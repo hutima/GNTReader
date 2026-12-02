@@ -11,7 +11,7 @@ is included, and none may be added except BSB or ASV (see ADR-0001).
 | Strong's lexicon (Greek + Hebrew, compact JSON) | James Strong, Exhaustive Concordance (1890, public domain) via the Open Scriptures machine-readable edition; compact JSON as prepared in hutima/ScriptureDiagrammer `public/lexicon/` | Open Scriptures edition: CC BY-SA | Bundled (`public/lexicon/`, ~1.2 MB), fetched on demand at runtime, never precached |
 | Dodson Greek definitions | [biblicalhumanities/Dodson-Greek-Lexicon](https://github.com/biblicalhumanities/Dodson-Greek-Lexicon) `dodson.csv`, pinned at `74f70358d4acfaf2f980bf2feb58ab7115cbbcbc` | Public domain; repository LICENSE is CC0 1.0 Universal | Fetched on demand from the pinned revision, indexed by Strong's number, and shown as the supplemental **Definition** in Greek token details; runtime-cached for offline reuse |
 | Brown-Driver-Briggs Hebrew definitions + Strong's crosswalk | [openscriptures/HebrewLexicon](https://github.com/openscriptures/HebrewLexicon) `BrownDriverBriggs.xml` + `LexicalIndex.xml`, pinned at `21c9add13bc727d3a951361778e97e3ff7afd1ce` | Original BDB text: public domain; Open Scriptures machine-readable transcription / lexical-index mappings: CC BY 4.0 | Fetched on demand from the pinned revision; `LexicalIndex.xml` maps Strong's numbers (including augmented homographs) to BDB entry ids, and the app shows the distinct BDB `<def>` sense labels as the supplemental **Definition** in Hebrew token details; runtime-cached for offline reuse |
-| Greek NT poetry layout | [Berean Standard Bible translation tables](https://berean.bible/downloads.htm), `Par` and Greek word alignment | Public domain | `src/ui/gnt-poetry.json` marks line starts on MACULA word references for the reader |
+| Greek NT and Hebrew OT poetry layout | [Berean Standard Bible translation tables](https://berean.bible/downloads.htm), `Par` and original-language word alignment | Public domain | `src/ui/{gnt,ot}-poetry.json` mark line starts on MACULA word references for the reader |
 | English glosses / transliterations | Token-level `gloss`/`english`/`transliteration` attributes inside the MACULA files above | Same as their containing corpus (CC BY 4.0) | Gloss display mode; token detail panel |
 | Gentium Book Plus (scripture face — Greek) | SIL International, via the `@fontsource/gentium-book-plus` package | SIL Open Font License 1.1 (`src/fonts/Gentium-Book-Plus-OFL.txt`) | Vendored woff2 (greek + greek-ext subsets, weights 400/700) in `src/fonts/`; scripture text and the logo Α/Ω |
 | Source Sans 3 / Source Sans Pro (UI face) | Adobe / SIL, via the `@fontsource/source-sans-3` package | SIL Open Font License 1.1 (`src/fonts/Source-Sans-3-OFL.txt`) | Vendored woff2 (latin + latin-ext subsets, weights 400/600/700) in `src/fonts/`; all non-scripture UI text |
@@ -62,6 +62,30 @@ The generator projects Berean poetry indents onto the SBLGNT word order.
 It prints skipped boundaries for review where the line cannot be aligned,
 such as reordered clauses. The reader uses the resulting word references
 for display and plain-text copying.
+
+Hebrew poetry uses the same publisher TSV and the pinned MACULA Hebrew
+revision. Run the following command with the complete WLC chapter directory.
+
+```sh
+python3 scripts/generate/hebrew_poetry.py bsb_tables.tsv macula-hebrew/WLC/lowfat > src/ui/ot-poetry.json
+```
+
+Hebrew word parts are joined for alignment, with line breaks attached to the
+first part of each word in the reader. Whole-book alignment accommodates
+English/Hebrew verse-number differences, including Psalm titles. Ambiguous
+boundaries are printed for review. Reviewed decisions live in
+`scripts/generate/{nt,ot}-poetry-review.json`, keyed by the BSB verse and
+original-language sort value. Each decision records a source-word anchor or
+a reason to leave the phrase unsplit. Overrides are checked against the pinned
+MACULA words during generation. The review covers the original 44 NT and 853
+OT ambiguous proposals. Positive decisions preserve complete source phrases
+when English word order prevents a direct transfer. Null decisions retain
+the automatic result, including cases recovered by stripping BSB's Hebrew
+paragraph marks from the alignment text.
+
+The mobile margin rule follows the reading
+direction, appearing on the right in Hebrew Original/Both and on the left in
+Gloss mode.
 
 Provenance notes:
 

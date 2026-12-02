@@ -115,6 +115,7 @@ def generate(berean, macula):
          "3 John|Jude|Revelation").split("|"),
         "MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV".split(),
     ))
+    review = json.loads(Path(__file__).with_name("nt-poetry-review.json").read_text())
     result = {}
     rejected = 0
     in_poetry = False
@@ -138,7 +139,12 @@ def generate(berean, macula):
         if not boundaries:
             continue
         words = macula.get((book_codes[name], verse), ())
-        for (_, indent), (ref, error) in zip(boundaries, align_verse(rows, words, boundaries)):
+        for (offset, indent), (ref, error) in zip(boundaries, align_verse(rows, words, boundaries)):
+            decision = review.get(f"{passage}@{rows[offset][0]}")
+            if decision and decision["ref"]:
+                ref = decision["ref"]
+                if ref not in {word_ref for _, _, word_ref in words}:
+                    raise ValueError(f"Reviewed NT boundary absent from MACULA: {ref}")
             if ref:
                 result[REVIEWED_STARTS.get(ref, ref)] = indent
             else:
