@@ -28,7 +28,13 @@ it('breaks before the second clause of Romans 3:11 and preserves verse navigatio
   const rendered = container.querySelector('#v-3-11')!;
   expect(rendered.firstElementChild).toHaveClass('poetry-break');
   expect(rendered.querySelectorAll('.verse-num')).toHaveLength(1);
-  const continuation = rendered.querySelector('.poetry-indent-2 + .token')!;
+  const lines = rendered.querySelectorAll('.poetry-line');
+  expect(lines).toHaveLength(2);
+  expect(lines[0]).toHaveClass('poetry-line-1');
+  expect(lines[1]).toHaveClass('poetry-line-2');
+  expect(lines[0].querySelectorAll('.token')).toHaveLength(4);
+  expect(lines[1].querySelectorAll('.token')).toHaveLength(6);
+  const continuation = lines[1].querySelector('.token')!;
   expect(continuation).toHaveTextContent('οὐκ');
   fireEvent.click(continuation);
   expect(onSelect).toHaveBeenCalledWith(verse.tokens[4]);

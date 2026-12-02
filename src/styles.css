@@ -225,12 +225,18 @@ button {
 .verses.mode-both .token-stack {
   padding-bottom: 0.3em;
 }
-.poetry-indent {
+.poetry-line {
+  --poetry-indent: 0.75em;
+  --poetry-hang: 0.75em;
   display: inline-block;
-  width: 0.75em;
+  vertical-align: top;
+  box-sizing: border-box;
+  max-inline-size: 100%;
+  padding-inline-start: calc(var(--poetry-indent) + var(--poetry-hang));
+  text-indent: calc(-1 * var(--poetry-hang));
 }
-.poetry-indent-2 {
-  width: 1.5em;
+.poetry-line-2 {
+  --poetry-indent: 1.5em;
 }
 .verse-num {
   color: var(--accent);
