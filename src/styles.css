@@ -336,6 +336,9 @@ button {
   color: var(--fg);
 }
 .token-stack {
+  /* Hanging indents belong to the poetry line. Flex items inherit text-indent,
+     which otherwise shifts each Greek word and gloss outside its own box. */
+  text-indent: 0;
   display: inline-flex;
   flex-direction: column;
   align-items: center;
