@@ -12,16 +12,19 @@ function lineIndent(token: ReadingToken | undefined): number | undefined {
   return token?.language === 'grc' && token.sourceRef ? lineIndents[token.sourceRef] : undefined;
 }
 
-function PoetryLineStart({ indent, atChapterStart = false }: {
-  indent: number;
-  atChapterStart?: boolean;
-}) {
-  return (
-    <>
-      {!atChapterStart && <br className="poetry-break" />}
-      {indent > 0 && <span className={`poetry-indent poetry-indent-${indent}`} aria-hidden="true" />}
-    </>
-  );
+function splitVerseLines(tokens: ReadingToken[]) {
+  const lines: { indent: number | undefined; tokens: ReadingToken[] }[] = [];
+  let line = { indent: lineIndent(tokens[0]), tokens: [] as ReadingToken[] };
+  lines.push(line);
+  for (const [index, token] of tokens.entries()) {
+    const indent = lineIndent(token);
+    if (index > 0 && indent !== undefined) {
+      line = { indent, tokens: [] };
+      lines.push(line);
+    }
+    line.tokens.push(token);
+  }
+  return lines;
 }
 
 interface Props {
@@ -63,43 +66,50 @@ export const VerseView = memo(function VerseView({
   onMark,
   onSelect,
 }: Props) {
-  const firstIndent = lineIndent(verse.tokens[0]);
   const rtl = verse.language === 'hbo' && mode !== 'gloss';
+  const dir = rtl ? 'rtl' : 'ltr';
   // Vocabulary marking / known-styling apply where glosses are in play.
   const vocabActive = vocabOn && (mode === 'gloss' || mode === 'both');
   const longPressAction = holdToSelect ? 'select' : vocabActive ? 'mark' : 'gloss';
+  const verseNumber = <sup className="verse-num">{verse.verse}</sup>;
+
+  function renderToken(token: ReadingToken) {
+    const synClass =
+      syntaxOn && selectedClauseId && token.syntax?.clauseId === selectedClauseId
+        ? roleClass(token.syntax?.role)
+        : undefined;
+    return (
+      <TokenSpan
+        key={token.id}
+        token={token}
+        mode={mode}
+        selected={token.id === selectedId}
+        synClass={synClass}
+        known={vocabOn && isKnown(token, knownLexemes, knownParses)}
+        longPressAction={longPressAction}
+        doubleTapMark={vocabOn}
+        onMark={onMark}
+        onSelect={onSelect}
+      />
+    );
+  }
+
   return (
     <span className="verse" id={`v-${verse.chapter}-${verse.verse}`}>
-      {firstIndent !== undefined && (
-        <PoetryLineStart indent={firstIndent} atChapterStart={atChapterStart} />
-      )}
-      <sup className="verse-num">{verse.verse}</sup>
-      <span className="verse-text" dir={rtl ? 'rtl' : 'ltr'}>
-        {verse.tokens.map((t, index) => {
-          const indent = index === 0 ? undefined : lineIndent(t);
-          const synClass =
-            syntaxOn && selectedClauseId && t.syntax?.clauseId === selectedClauseId
-              ? roleClass(t.syntax?.role)
-              : undefined;
-          const known = vocabOn && isKnown(t, knownLexemes, knownParses);
-          return (
-            <Fragment key={t.id}>
-              {indent !== undefined && <PoetryLineStart indent={indent} />}
-              <TokenSpan
-                token={t}
-                mode={mode}
-                selected={t.id === selectedId}
-                synClass={synClass}
-                known={known}
-                longPressAction={longPressAction}
-                doubleTapMark={vocabOn}
-                onMark={onMark}
-                onSelect={onSelect}
-              />
-            </Fragment>
-          );
-        })}
-      </span>{' '}
+      {splitVerseLines(verse.tokens).map(({ indent, tokens }, index) => {
+        const first = index === 0;
+        const poetic = indent !== undefined && indent > 0;
+        return (
+          <Fragment key={index}>
+            {indent !== undefined && !(first && atChapterStart) && <br className="poetry-break" />}
+            {first && !poetic && verseNumber}
+            <span className={poetic ? `verse-text poetry-line poetry-line-${indent}` : 'verse-text'} dir={dir}>
+              {first && poetic && verseNumber}
+              {tokens.map(renderToken)}
+            </span>
+          </Fragment>
+        );
+      })}{' '}
     </span>
   );
 });
