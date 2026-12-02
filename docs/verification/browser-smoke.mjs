@@ -393,14 +393,27 @@ try {
       );
     }
 
-    const gx = grabberBox.x + grabberBox.width / 2;
-    const gy = grabberBox.y + grabberBox.height / 2;
-    await p.mouse.move(gx, gy);
-    await p.mouse.down();
-    await p.mouse.move(gx, gy + 150, { steps: 8 });
-    await p.mouse.up();
+    const touch = await ctx.newCDPSession(p);
+    async function swipeHandle(endType) {
+      const box = await grabber.boundingBox();
+      if (!box) throw new Error('mobile handle is unavailable');
+      const x = Math.round(box.x + box.width / 2);
+      const y = Math.round(box.y + box.height / 2);
+      await touch.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y }] });
+      for (let offset = 30; offset <= 150; offset += 30) {
+        await touch.send('Input.dispatchTouchEvent', {
+          type: 'touchMove', touchPoints: [{ x, y: y + offset }],
+        });
+      }
+      await touch.send('Input.dispatchTouchEvent', { type: endType, touchPoints: [] });
+    }
+    await swipeHandle('touchCancel');
+    await mobileStrongs.waitFor({ state: 'visible' });
+    await p.waitForFunction(() => !document.querySelector('.panel-sheet').style.transform);
+    await mobileStrongs.evaluate((el) => Promise.all(el.getAnimations().map(a => a.finished)));
+    await swipeHandle('touchEnd');
     await mobileStrongs.waitFor({ state: 'detached', timeout: 5000 });
-    ok('390px Strong’s browse scrolls; sticky grabber remains reachable and swipe-down closes it');
+    ok('390px Strong’s: sticky handle survives scroll, canceled touch resets, next swipe dismisses');
     await ctx.close();
   }
 
