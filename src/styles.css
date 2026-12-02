@@ -238,6 +238,35 @@ button {
 .poetry-line-2 {
   --poetry-indent: 1.5em;
 }
+@media (width < 768px) {
+  .poetry-line {
+    position: relative;
+  }
+  /* Paint the rail and dot without adding selectable text or changing wraps. */
+  .poetry-line::before,
+  .poetry-line::after {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+  }
+  .poetry-line::before {
+    inset-block: 0;
+    inset-inline-start: 0;
+    border-inline-start: 1px solid var(--muted);
+    opacity: 0.45;
+  }
+  .poetry-line::after {
+    inset-block-start: 0.97em;
+    inset-inline-start: calc(var(--poetry-indent) - 0.43em);
+    inline-size: 0.16em;
+    block-size: 0.16em;
+    border-radius: 50%;
+    background: var(--muted);
+  }
+  .mode-both .poetry-line::after {
+    inset-block-start: 0.62em;
+  }
+}
 .verse-num {
   color: var(--accent);
   font-size: 0.7em;
