@@ -50,3 +50,52 @@ it('breaks before the second clause of Romans 3:11 and preserves verse navigatio
     'text/plain', 'οὐκ ἔστιν ὁ συνίων,\nοὐκ ἔστιν ὁ ἐκζητῶν τὸν θεόν·',
   );
 });
+
+it('keeps Hebrew word parts together and uses right-to-left poetry lines', () => {
+  const ref = { testament: 'ot', language: 'hbo', book: 'Psalms', bookNum: 19, chapter: 1, verse: 1 };
+  const verse = ReadingVerseSchema.parse({
+    ...ref, id: 'macula-hebrew-wlc-lowfat:Psalms 1:1', ref: 'Psalms 1:1',
+    tokens: [
+      { surface: 'אַשְׁרֵי', wordIndex: 1, subIndex: 0 },
+      { surface: 'הָ', wordIndex: 2, subIndex: 0 },
+      { surface: 'אִישׁ', wordIndex: 2, subIndex: 1 },
+      { surface: 'אֲשֶׁר', wordIndex: 3, subIndex: 0 },
+      { surface: 'וּ', wordIndex: 8, subIndex: 0 },
+      { surface: 'בְ', wordIndex: 8, subIndex: 1 },
+      { surface: 'דֶרֶךְ', wordIndex: 8, subIndex: 2 },
+    ].map((token, index) => ({
+      ...ref, ...token, id: String(index), sourceId: 'macula-hebrew-wlc-lowfat',
+      sourceRef: `PSA 1:1!${token.wordIndex}`,
+    })),
+  });
+  const props = {
+    verse, selectedId: null, selectedClauseId: null, syntaxOn: false, vocabOn: false,
+    holdToSelect: true, knownLexemes: new Set<string>(), knownParses: new Set<string>(),
+    onMark: vi.fn(), onSelect: vi.fn(),
+  };
+  const { container, rerender } = render(<VerseView {...props} mode="both" />);
+  const lines = container.querySelectorAll('.poetry-line');
+  expect(lines).toHaveLength(3);
+  expect(lines[2].querySelectorAll('.token')).toHaveLength(3);
+  expect(lines[0]).toHaveAttribute('dir', 'rtl');
+  expect(lines[0].querySelectorAll('.token')).toHaveLength(3);
+  expect(lines[1]).toHaveClass('poetry-line-2');
+  rerender(<VerseView {...props} mode="gloss" />);
+  expect(container.querySelector('.poetry-line')).toHaveAttribute('dir', 'ltr');
+});
+
+it('aligns Psalm poetry with Hebrew verses after the superscription', async () => {
+  const { default: layout } = await import('@/ui/ot-poetry.json');
+  expect(layout['PSA 3:1!1']).toBe(0);
+  expect(layout['PSA 3:2!1']).toBe(1);
+  expect(layout['PSA 51:3!1']).toBe(1);
+});
+
+it('keeps reviewed boundaries on the retained source words', async () => {
+  const { default: greek } = await import('@/ui/gnt-poetry.json');
+  const { default: hebrew } = await import('@/ui/ot-poetry.json');
+  expect(greek['MAT 4:6!26']).toBe(1); // SBLGNT combines μήποτε.
+  expect(greek['PHP 2:8!1']).toBe(2); // Appearance phrase belongs to 2:7.
+  expect(greek['REV 21:4!24']).toBe(2); // SBLGNT omits the table's ὅτι.
+  expect(hebrew['JOB 21:13!2']).toBe(1); // WLC retains the qere at index 2.
+});

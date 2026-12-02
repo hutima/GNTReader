@@ -1,0 +1,222 @@
+{
+  "Matthew 4:4@1960": {
+    "ref": "MAT 4:4!6",
+    "indent": 1,
+    "reason": "Start the quotation at οὐκ, keeping the article with ἄνθρωπος."
+  },
+  "Matthew 4:6@2031": {
+    "ref": "MAT 4:6!26",
+    "indent": 1,
+    "reason": "SBLGNT writes μήποτε as one word; start its purpose clause here."
+  },
+  "Matthew 4:6@2034": {
+    "ref": null,
+    "indent": 2,
+    "reason": "Keep πρὸς λίθον with the following object τὸν πόδα σου in the same clause."
+  },
+  "Matthew 13:15@11332": {
+    "ref": "MAT 13:15!18",
+    "indent": 1,
+    "reason": "Start at the single SBLGNT word μήποτε."
+  },
+  "Mark 4:12@32263": {
+    "ref": "MRK 4:12!13",
+    "indent": 1,
+    "reason": "Start the μήποτε clause at its unsplit SBLGNT word."
+  },
+  "Luke 1:50@48435": {
+    "ref": "LUK 1:50!5",
+    "indent": 2,
+    "reason": "Keep εἰς with the entire duration phrase γενεὰς καὶ γενεάς."
+  },
+  "Luke 1:70@48900": {
+    "ref": null,
+    "indent": 2,
+    "reason": "The intervening ἀπ᾽ αἰῶνος phrase belongs inside the holy-prophets noun phrase."
+  },
+  "Luke 1:74@48982": {
+    "ref": null,
+    "indent": 2,
+    "reason": "The fronted ἀφόβως modifies λατρεύειν across the intervening deliverance phrase."
+  },
+  "Luke 1:76@49018": {
+    "ref": "LUK 1:76!8",
+    "indent": 2,
+    "reason": "Begin the explanatory προπορεύσῃ γὰρ clause after κληθήσῃ."
+  },
+  "Luke 1:79@49085": {
+    "ref": "LUK 1:79!9",
+    "indent": 2,
+    "reason": "Keep the darkness/shadow phrase intact; start the following τοῦ κατευθῦναι purpose clause."
+  },
+  "Luke 2:29@49889": {
+    "ref": "LUK 2:29!11",
+    "indent": 2,
+    "reason": "The complete final ἐν εἰρήνῃ adjunct can start a separate line."
+  },
+  "Luke 2:35@50024": {
+    "ref": "LUK 2:35!1",
+    "indent": 2,
+    "reason": "The sword clause precedes the purpose clause in Greek; retain that clause order."
+  },
+  "Luke 4:11@51746": {
+    "ref": "LUK 4:11!7",
+    "indent": 2,
+    "reason": "SBLGNT combines μήποτε into one word at the purpose-clause start."
+  },
+  "John 1:23@78712": {
+    "ref": "JHN 1:23!2",
+    "indent": 1,
+    "reason": "Start the quotation with ἐγώ, leaving the attribution outside it."
+  },
+  "John 1:23@78718": {
+    "ref": "JHN 1:23!8",
+    "indent": 2,
+    "reason": "Start the imperative εὐθύνατε clause."
+  },
+  "Acts 4:25@106139": {
+    "ref": "ACT 4:25!13",
+    "indent": 1,
+    "reason": "SBLGNT combines ἱνατί; start the quotation at that word."
+  },
+  "Acts 28:27@131032": {
+    "ref": "ACT 28:27!18",
+    "indent": 1,
+    "reason": "SBLGNT combines μήποτε; start its purpose clause."
+  },
+  "Romans 3:14@133083": {
+    "ref": "ROM 3:14!4",
+    "indent": 2,
+    "reason": "Keep ἀρᾶς καὶ πικρίας γέμει together as the complete predicate."
+  },
+  "Romans 9:28@137855": {
+    "ref": "ROM 9:28!6",
+    "indent": 2,
+    "reason": "Keep the two coordinated participles together; break before the finite ποιήσει clause."
+  },
+  "Romans 11:8@138746": {
+    "ref": "ROM 11:8!3",
+    "indent": 1,
+    "reason": "Start the quotation at ἔδωκεν, including its following subject."
+  },
+  "Romans 15:9@141248": {
+    "ref": "ROM 15:9!17",
+    "indent": 2,
+    "reason": "The coordinated καὶ ... ψαλῶ clause is a complete poetic line."
+  },
+  "Romans 15:21@141575": {
+    "ref": "ROM 15:21!4",
+    "indent": 1,
+    "reason": "SBLGNT fronts the relative clause and places ὄψονται after it; start at οἷς."
+  },
+  "Romans 15:21@141580": {
+    "ref": "ROM 15:21!10",
+    "indent": 2,
+    "reason": "Start the parallel καὶ οἳ ... συνήσουσιν clause."
+  },
+  "Ephesians 4:8@166482": {
+    "ref": "EPH 4:8!8",
+    "indent": 2,
+    "reason": "SBLGNT omits the table’s καί; start the second clause at ἔδωκεν."
+  },
+  "Philippians 2:6@169470": {
+    "ref": null,
+    "indent": 2,
+    "reason": "Do not isolate ἁρπαγμόν from its governing ἡγήσατο and infinitival complement."
+  },
+  "Philippians 2:8@169511": {
+    "ref": "PHP 2:8!1",
+    "indent": 2,
+    "reason": "SBLGNT assigns the preceding appearance phrase to 2:7; 2:8 starts at ἐταπείνωσεν."
+  },
+  "Hebrews 3:10@185040": {
+    "ref": "HEB 3:10!8",
+    "indent": 1,
+    "reason": "Begin the reported ἀεὶ πλανῶνται clause."
+  },
+  "Hebrews 8:8@187544": {
+    "ref": null,
+    "indent": 1,
+    "reason": "The covenant object follows both house phrases in Greek; the English break would separate the verb from that object."
+  },
+  "Hebrews 8:8@187548": {
+    "ref": null,
+    "indent": 2,
+    "reason": "Retain both house phrases with the following covenant object in the same Greek clause."
+  },
+  "Hebrews 10:7@188679": {
+    "ref": "HEB 10:7!11",
+    "indent": 2,
+    "reason": "Start the τοῦ ποιῆσαι purpose phrase without moving ἥκω from its earlier position."
+  },
+  "Hebrews 10:37@189405": {
+    "ref": "HEB 10:37!1",
+    "indent": 1,
+    "reason": "Retain the fronted ἔτι with the complete μικρὸν ὅσον ὅσον phrase."
+  },
+  "1 Peter 2:6@195510": {
+    "ref": "1PE 2:6!10",
+    "indent": 2,
+    "reason": "SBLGNT places ἀκρογωνιαῖον before ἐκλεκτὸν; start the complete cornerstone phrase."
+  },
+  "1 Peter 3:10@196266": {
+    "ref": "1PE 3:10!1",
+    "indent": 1,
+    "reason": "Begin at ὁ and retain the Greek postpositive γάρ."
+  },
+  "1 Peter 4:18@197072": {
+    "ref": "1PE 4:18!7",
+    "indent": 2,
+    "reason": "Keep the fronted ungodly/sinner subject with its following ποῦ φανεῖται predicate."
+  },
+  "Revelation 5:10@206845": {
+    "ref": "REV 5:10!10",
+    "indent": 2,
+    "reason": "Keep kingdom and priests together; start the following reign clause."
+  },
+  "Revelation 11:15@210223": {
+    "ref": "REV 11:15!19",
+    "indent": 2,
+    "reason": "Begin the complete predicate genitive τοῦ κυρίου ἡμῶν."
+  },
+  "Revelation 13:10@211335": {
+    "ref": "REV 13:10!13",
+    "indent": 2,
+    "reason": "SBLGNT omits δεῖ; begin the apodosis at αὐτόν."
+  },
+  "Revelation 16:5@212844": {
+    "ref": "REV 16:5!10",
+    "indent": 2,
+    "reason": "Keep the full ὁ ὢν ... ὁ ὅσιος address together."
+  },
+  "Revelation 18:3@214074": {
+    "ref": null,
+    "indent": 2,
+    "reason": "Do not split the nested wine/passion/immorality genitive phrase."
+  },
+  "Revelation 18:3@214096": {
+    "ref": "REV 18:3!27",
+    "indent": 2,
+    "reason": "Keep ἐκ τῆς δυνάμεως ... with the following ἐπλούτησαν predicate."
+  },
+  "Revelation 18:17@214573": {
+    "ref": "REV 18:17!5",
+    "indent": 2,
+    "reason": "Begin the complete subject ὁ τοσοῦτος πλοῦτος after the destruction predicate."
+  },
+  "Revelation 18:19@214650": {
+    "ref": "REV 18:19!31",
+    "indent": 2,
+    "reason": "Begin the complete ἐκ τῆς τιμιότητος αὐτῆς adjunct."
+  },
+  "Revelation 18:20@214695": {
+    "ref": "REV 18:20!21",
+    "indent": 2,
+    "reason": "Keep τὸ κρίμα ὑμῶν intact; break at the final ἐξ αὐτῆς phrase."
+  },
+  "Revelation 21:4@216288": {
+    "ref": "REV 21:4!24",
+    "indent": 2,
+    "reason": "SBLGNT omits ὅτι; begin the former-things clause at τά."
+  }
+}

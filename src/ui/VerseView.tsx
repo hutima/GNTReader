@@ -2,14 +2,15 @@ import { Fragment, memo } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
+import hebrewPoetryLayout from './ot-poetry.json';
 import { TokenSpan } from './TokenSpan';
 import { roleClass } from './syntax';
 import { isKnown } from './vocab';
 
-const lineIndents: Readonly<Partial<Record<string, number>>> = poetryLayout;
+const lineIndents: Readonly<Partial<Record<string, number>>> = { ...poetryLayout, ...hebrewPoetryLayout };
 
 function lineIndent(token: ReadingToken | undefined): number | undefined {
-  return token?.language === 'grc' && token.sourceRef ? lineIndents[token.sourceRef] : undefined;
+  return token?.sourceRef && token.subIndex === 0 ? lineIndents[token.sourceRef] : undefined;
 }
 
 function splitVerseLines(tokens: ReadingToken[]) {

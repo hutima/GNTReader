@@ -217,6 +217,9 @@ button {
   direction: rtl;
   font-size: calc(1.45rem * var(--reading-scale, 1));
 }
+.hbo-chapter .verses.mode-gloss {
+  direction: ltr;
+}
 /* Both mode: the stacked gloss defines each row's height, so a row of only
    known words (no glosses) snaps up while glossed rows stay tall. */
 .verses.mode-both {
