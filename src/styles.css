@@ -225,6 +225,13 @@ button {
 .verses.mode-both .token-stack {
   padding-bottom: 0.3em;
 }
+.poetry-indent {
+  display: inline-block;
+  width: 0.75em;
+}
+.poetry-indent-2 {
+  width: 1.5em;
+}
 .verse-num {
   color: var(--accent);
   font-size: 0.7em;

@@ -1,12 +1,32 @@
-import { memo } from 'react';
+import { Fragment, memo } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import type { DisplayMode } from '@/state/store';
+import poetryLayout from './gnt-poetry.json';
 import { TokenSpan } from './TokenSpan';
 import { roleClass } from './syntax';
 import { isKnown } from './vocab';
 
+const lineIndents: Readonly<Partial<Record<string, number>>> = poetryLayout;
+
+function lineIndent(token: ReadingToken | undefined): number | undefined {
+  return token?.language === 'grc' && token.sourceRef ? lineIndents[token.sourceRef] : undefined;
+}
+
+function PoetryLineStart({ indent, atChapterStart = false }: {
+  indent: number;
+  atChapterStart?: boolean;
+}) {
+  return (
+    <>
+      {!atChapterStart && <br className="poetry-break" />}
+      {indent > 0 && <span className={`poetry-indent poetry-indent-${indent}`} aria-hidden="true" />}
+    </>
+  );
+}
+
 interface Props {
   verse: ReadingVerse;
+  atChapterStart?: boolean;
   mode: DisplayMode;
   selectedId: string | null;
   /** Clause id of the selected token; its clause-mates are highlighted. */
@@ -31,6 +51,7 @@ interface Props {
  */
 export const VerseView = memo(function VerseView({
   verse,
+  atChapterStart,
   mode,
   selectedId,
   selectedClauseId,
@@ -42,33 +63,40 @@ export const VerseView = memo(function VerseView({
   onMark,
   onSelect,
 }: Props) {
+  const firstIndent = lineIndent(verse.tokens[0]);
   const rtl = verse.language === 'hbo' && mode !== 'gloss';
   // Vocabulary marking / known-styling apply where glosses are in play.
   const vocabActive = vocabOn && (mode === 'gloss' || mode === 'both');
   const longPressAction = holdToSelect ? 'select' : vocabActive ? 'mark' : 'gloss';
   return (
     <span className="verse" id={`v-${verse.chapter}-${verse.verse}`}>
+      {firstIndent !== undefined && (
+        <PoetryLineStart indent={firstIndent} atChapterStart={atChapterStart} />
+      )}
       <sup className="verse-num">{verse.verse}</sup>
       <span className="verse-text" dir={rtl ? 'rtl' : 'ltr'}>
-        {verse.tokens.map((t) => {
+        {verse.tokens.map((t, index) => {
+          const indent = index === 0 ? undefined : lineIndent(t);
           const synClass =
             syntaxOn && selectedClauseId && t.syntax?.clauseId === selectedClauseId
               ? roleClass(t.syntax?.role)
               : undefined;
           const known = vocabOn && isKnown(t, knownLexemes, knownParses);
           return (
-            <TokenSpan
-              key={t.id}
-              token={t}
-              mode={mode}
-              selected={t.id === selectedId}
-              synClass={synClass}
-              known={known}
-              longPressAction={longPressAction}
-              doubleTapMark={vocabOn}
-              onMark={onMark}
-              onSelect={onSelect}
-            />
+            <Fragment key={t.id}>
+              {indent !== undefined && <PoetryLineStart indent={indent} />}
+              <TokenSpan
+                token={t}
+                mode={mode}
+                selected={t.id === selectedId}
+                synClass={synClass}
+                known={known}
+                longPressAction={longPressAction}
+                doubleTapMark={vocabOn}
+                onMark={onMark}
+                onSelect={onSelect}
+              />
+            </Fragment>
           );
         })}
       </span>{' '}

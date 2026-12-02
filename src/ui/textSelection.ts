@@ -12,7 +12,8 @@ export function copyReaderSelection(event: ClipboardEvent<HTMLDivElement>) {
   const fragment = range.cloneContents();
   fragment.querySelectorAll('.under, .verse-num, .gloss-bubble').forEach((el) => el.remove());
   fragment.querySelectorAll('.chapter-heading, .verses').forEach((el) => el.append('\n'));
-  const text = fragment.textContent?.trim();
+  fragment.querySelectorAll('.poetry-break').forEach((el) => el.replaceWith('\n'));
+  const text = fragment.textContent?.replace(/[ \t]+\n/g, '\n').trim();
   if (!text) return;
   event.clipboardData.setData('text/plain', text);
   event.preventDefault();

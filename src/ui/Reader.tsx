@@ -489,10 +489,11 @@ export function Reader() {
                 className={`verses mode-${displayMode}`}
                 lang={data.language === 'hbo' ? 'he' : 'el'}
               >
-                {data.verses.map((v) => (
+                {data.verses.map((v, index) => (
                   <VerseView
                     key={v.id}
                     verse={v}
+                    atChapterStart={index === 0}
                     mode={displayMode}
                     selectedId={selectedToken?.id ?? null}
                     selectedClauseId={selectedClauseId}
