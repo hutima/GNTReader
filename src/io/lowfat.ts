@@ -36,6 +36,19 @@ function xmlIdOf(el: Element): string | null {
   );
 }
 
+export function lowfatWordEntries(dom: Document): [string, Element][] {
+  // All <w> leaves, deduped by xml:id (discontinuous groups can repeat a
+  // word), then sorted by the fixed-width id to restore surface order.
+  const seen = new Map<string, Element>();
+  for (const w of Array.from(dom.getElementsByTagName('*')).filter(
+    (el) => el.tagName.toLowerCase() === 'w',
+  )) {
+    const id = xmlIdOf(w);
+    if (id && !seen.has(id)) seen.set(id, w);
+  }
+  return Array.from(seen.entries()).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
+}
+
 const REF_RE = /^(\S+)\s+(\d+):(\d+)!(\d+)$/;
 
 interface ParsedRef {
@@ -44,7 +57,7 @@ interface ParsedRef {
   wordIndex: number;
 }
 
-function parseRef(ref: string | null): ParsedRef | null {
+export function parseLowfatRef(ref: string | null): ParsedRef | null {
   const m = ref?.match(REF_RE);
   if (!m) return null;
   return { chapter: Number(m[2]), verse: Number(m[3]), wordIndex: Number(m[4]) };
@@ -66,7 +79,7 @@ const GRC_POS: Record<string, PartOfSpeech> = {
   intj: 'interjection',
 };
 
-function grcPosOf(w: Element): PartOfSpeech {
+export function grcPosOf(w: Element): PartOfSpeech {
   const cls = w.getAttribute('class') ?? '';
   const mood = w.getAttribute('mood');
   if (cls === 'verb' && mood === 'participle') return 'participle';
@@ -269,16 +282,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
     throw new Error(`Malformed ${opts.book.name} XML: ${parseError.textContent?.slice(0, 200)}`);
   }
 
-  // All <w> leaves, deduped by xml:id (discontinuous groups can repeat a
-  // word), then sorted by the fixed-width id to restore surface order.
-  const seen = new Map<string, Element>();
-  for (const w of Array.from(dom.getElementsByTagName('*')).filter(
-    (el) => el.tagName.toLowerCase() === 'w',
-  )) {
-    const id = xmlIdOf(w);
-    if (id && !seen.has(id)) seen.set(id, w);
-  }
-  const words = Array.from(seen.entries()).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
+  const words = lowfatWordEntries(dom);
 
   const chapters = new Map<number, Map<number, ReadingToken[]>>();
   const subCounter = new Map<string, number>();
@@ -286,7 +290,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
 
   for (const [id, w] of words) {
     const ref = w.getAttribute('ref');
-    const parsed = parseRef(ref);
+    const parsed = parseLowfatRef(ref);
     if (!parsed) continue; // an unplaceable word cannot be read in verse flow
     const surface = (w.textContent ?? '').trim();
     if (!surface) continue;

@@ -1,5 +1,5 @@
-// Real mobile Chromium against a production build, with pinned Swete files
-// mirrored into dist/lxx/ (see the PR validation workflow).
+// Real mobile Chromium against a production build, with pinned Swete and Matthew XML
+// mirrored into dist/ (see the PR validation workflow).
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { chromium } from 'playwright-core';
@@ -52,6 +52,43 @@ try {
     console.log('PASS '+name+' mobile Original/Both/Gloss, dictionary panel, native opening');
   }
   await checkBook('Genesis',/Ἐν\s+ἀρχῇ/u);
+  const detail = page.getByRole('dialog', { name: 'Word details' });
+  async function openCrosswalk() {
+    await page.locator('#v-1-1 .token').getByText('ἀρχῇ', { exact: true }).tap();
+    const section = detail.getByRole('region', { name: 'Also in the Greek NT' });
+    await section.getByText(/G746 · 55 occurrences/u).waitFor();
+    await detail.getByText('Genesis 1:1', { exact: true }).waitFor();
+    return section;
+  }
+  async function followCrosswalk(section) {
+    await section.getByRole('button', { name: 'Matthew 19:4', exact: true }).tap();
+    await detail.waitFor({ state: 'hidden' });
+    await page.getByRole('heading', { name: 'Matthew 19', exact: true }).waitFor();
+    const occurrence = page.locator('#v-19-4').getByText('ἀρχῆς', { exact: true });
+    await occurrence.waitFor();
+    await page.waitForFunction(() => {
+      const target = document.querySelector('#v-19-4')?.getBoundingClientRect();
+      return target && target.top >= 0 && target.bottom <= innerHeight;
+    });
+    return occurrence;
+  }
+  await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
+  await page.locator('#v-1-1 .hbo').first().waitFor();
+  await page.getByRole('button', { name: 'Greek (LXX)', exact: true }).tap();
+  await page.getByRole('tab', { name: 'Original', exact: true }).tap();
+  await page.locator('#v-1-1 .token').getByText(/^ἐπο[ίί]ησεν$/u).tap();
+  await detail.getByText(/ποι[έέ]ω/u, { exact: true }).waitFor();
+  assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  const section = await openCrosswalk();
+  await section.getByText('NT word study', { exact: true }).tap();
+  await section.getByText('Gloss distribution', { exact: true }).waitFor();
+  const occurrence = await followCrosswalk(section);
+  await occurrence.tap();
+  await detail.getByRole('region', { name: 'Word study', exact: true }).getByRole('heading', { name: 'Gloss distribution' }).waitFor();
+  assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  console.log('PASS Hebrew/Greek switch, matched and withheld links, NT word study and exact verse navigation');
   async function chooseBook(name) {
     await page.locator('.title-button').tap();
     const picker=page.getByRole('dialog',{name:'Choose book and chapter'});
@@ -73,7 +110,24 @@ try {
   await page.locator('#ch-1 .token-stack .under').first().waitFor();
   await page.getByRole('tab',{name:'Original',exact:true}).tap();
   assert.match(await page.locator('#ch-1 .verse').first().innerText(),/Τὸ/u);
+  await chooseBook('Genesis');
+  await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
+  await followCrosswalk(await openCrosswalk());
   assert.deepEqual(pageErrors,[]);
+  console.log('PASS bundled lexical links navigate offline to a cached NT verse');
+
+  const desktop = await browser.newContext({ viewport: { width: 1280, height: 900 } });
+  await desktop.addInitScript(() => {
+    localStorage.setItem('gr:tutorialSeen', 'on');
+    localStorage.setItem('gr:lastRef', JSON.stringify({ testament: 'ot', edition: 'lxx', bookNum: 1, chapter: 1 }));
+  });
+  const desktopPage = await desktop.newPage();
+  await desktopPage.goto(url);
+  await desktopPage.locator('#v-1-1 .token').getByText('ἀρχῇ', { exact: true }).click();
+  await desktopPage.getByRole('complementary', { name: 'Word details' })
+    .getByRole('button', { name: 'Matthew 19:4', exact: true }).waitFor();
+  await desktop.close();
+  console.log('PASS crosswalk details in desktop side panel');
   console.log('PASS offline reload preserves Greek and bundled glosses');
 } finally {
   await browser?.close();

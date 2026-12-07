@@ -77,7 +77,90 @@ Initial coverage (denominator = aligned Swete word chunks; excludes unmatched ch
 | Psalms | 1688 | 27527 / 29561 | 93.1% |
 | Jeremiah | 1563 | 23233 / 25324 | 91.7% |
 
-Next: build an NT occurrence crosswalk against pinned MACULA SBLGNT tokens (accented lemma, POS, Strong's identity and homograph checks; reject uncertain matches), then add links to actual verse occurrences in the panel. Do not use these gloss matches alone as NT identity claims. Extend morphology and regenerate glosses book by book; review low-coverage and ambiguous high-frequency entries before enabling further study features.
+## Greek OT to NT lexical crosswalk
+
+`npm run generate:lxx-crosswalk` produces one shared index for all annotated
+`LXX_WORKS`, plus [per-work coverage](verification/lxx-crosswalk-coverage.json).
+It checks the fingerprinted Swete alignments against the same pinned text and
+Rahlfs annotation sources listed above, and compares them with the pinned
+MACULA SBLGNT Lowfat revision in `scripts/generate/revisions.json`. The NT walk
+uses the reader's token deduplication, ordering, reference parser and part of
+speech. The generator checks every linked NT count against the existing
+Strong's-keyed word-study index from that revision.
+
+The generated crosswalk is a CC BY 4.0 adaptation. It redistributes normalized
+lemma/POS keys derived from the OpenScriptorium Rahlfs annotations, NT lemmas
+and occurrence metadata from Clear-Bible MACULA Greek (SBLGNT), and selected
+unified lexical IDs from [STEPBible.org / Tyndale House Cambridge TBESG](https://stepbible.github.io/STEPBible-Data/).
+The pinned [TBESG file](https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt)
+permits transformed redistribution in software and requests that the original
+file stay at its source. No running text, TBESG definitions, or original TBESG
+rows are copied into the crosswalk. Swete remains separately CC BY-SA 4.0.
+
+The matcher uses accent folding to find candidates. It checks each headword
+with its accents and breathings intact after case, sigma and Unicode
+normalization. Participles and infinitives resolve under the verb lemma.
+For each side, exact accented identity and compatible POS must establish
+one TBESG unified identity. Distinct extended and disambiguated IDs can split
+homographs or senses. Only explicit same-extended-ID sense splits and explicit
+spelling links to a verified canonical row can share an identity. General
+form, name and compound relations can cross POS or lexical boundaries and
+receive no automatic link. The corresponding NT Strong's bucket must contain
+one verified lexical form and have a complete word-study count. Identical
+English glosses play no role in matching.
+
+The shared index maps an accented LXX lemma/POS key to a MACULA Strong's
+study key, and stores the NT lemma, TBESG unified ID, total token count and up
+to three distinct verse examples per target. Examples favor different NT
+books. The panel keeps the Swete analysis intact and labels the NT links
+as shared lexemes whose meaning can vary by passage. The links and counts
+ship with the app shell. The destination chapter and expanded NT word study
+use their normal caches when offline. Mirrored NT text should use the same
+pinned MACULA revision for matching references and counts.
+
+### Pilot coverage
+
+| Work | Greek words | Annotated | Glossed | Distinct lemmas | Matched NT lexemes | Matched types | Matched occurrences (annotated / all) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Genesis | 32,154 | 25,579 | 22,271 | 1,568 | 917 | 917 / 1,619 (56.6%) | 8,382 (32.8% / 26.1%) |
+| Psalms | 34,231 | 29,561 | 27,527 | 1,899 | 1,117 | 1,117 / 1,968 (56.8%) | 10,923 (37.0% / 31.9%) |
+| Jeremiah | 28,768 | 25,324 | 23,233 | 1,780 | 1,052 | 1,052 / 1,820 (57.8%) | 9,220 (36.4% / 32.0%) |
+
+| Work | Ambiguous types / occurrences | Unmatched types / occurrences | Low-confidence-only types / excluded occurrences |
+| --- | ---: | ---: | ---: |
+| Genesis | 273 / 15,229 | 424 / 1,926 | 5 / 42 |
+| Psalms | 280 / 16,859 | 559 / 1,667 | 12 / 112 |
+| Jeremiah | 265 / 14,918 | 495 / 1,129 | 8 / 57 |
+
+Greek word counts use numbered Swete verse chunks, excluding headings.
+Annotated counts include low-confidence analyses. Gloss counts use the shipped
+PR #33 dictionaries. A type is an accented lemma plus lexical POS. Types
+with mixed annotation confidence use the status of their eligible occurrences.
+Ambiguous includes unresolved lexical evidence, e.g. a conflicting POS tag,
+a proper name shared by several referents or multiple recorded Strong's
+buckets. Unmatched means there was no compatible NT candidate under these
+rules. Treat that label as provisional when measuring LXX-only vocabulary.
+
+### Next stages
+
+Several high-frequency words, including `εἰμί` and `λέγω`, span multiple
+MACULA Strong's buckets. Audit those buckets against TBESG and actual NT
+forms before adding a verified many-to-one view. Prioritize the most
+frequent withheld types, then keep expanding text, morphology and glosses
+through `LXX_WORKS`, including Swete's deuterocanonical works. The crosswalk
+build discovers works through this registry and has no Hebrew counterpart
+or canon-number requirement.
+
+The existing known-word store uses language plus source lemma. Known-form
+keys add the source parse signature. Neither is written or migrated here.
+For shared vocabulary, introduce a versioned, source-aware vocabulary key
+and migrate only uniquely resolved legacy keys. Preserve unresolved keys,
+verify backup import/export and keep the migration reversible. Shared parsing
+retention also needs explicit feature and surface-form equivalence across
+tagsets beyond lexical identity. Cross-testament concordances and frequency
+reports can reuse the mapping and licensed source occurrences. Duff and
+Mounce integration would need their own reviewed key mappings before
+publishing shared progress.
 
 ## Generated data
 
