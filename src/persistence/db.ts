@@ -1,5 +1,6 @@
 import { openDB, type IDBPDatabase } from 'idb';
 import { ReadingChapterSchema, type ReadingChapter } from '@/domain/schema';
+import { LXX_CACHE_SOURCE, LXX_SOURCE } from '@/io/lxxBooks';
 
 /**
  * IndexedDB cache of NORMALIZED chapters, so a 12 MB GNT book parses at most
@@ -42,7 +43,8 @@ function db(): Promise<IDBPDatabase> {
 }
 
 export function chapterCacheKey(sourceId: string, bookNum: number, chapter: number): string {
-  return `${sourceId}/${bookNum}/${chapter}`;
+  const versionedSource = sourceId === LXX_SOURCE ? LXX_CACHE_SOURCE : sourceId;
+  return `${versionedSource}/${bookNum}/${chapter}`;
 }
 
 export async function getCachedChapter(key: string): Promise<ReadingChapter | undefined> {

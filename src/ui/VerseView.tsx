@@ -1,5 +1,7 @@
 import { Fragment, memo } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
+import { lxxOpeningText } from '@/io/lxx';
+import { lxxWordParts } from '@/io/lxxMorphology';
 import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
 import hebrewPoetryLayout from './ot-poetry.json';
@@ -69,11 +71,36 @@ export const VerseView = memo(function VerseView({
 }: Props) {
   if (verse.editionText) {
     const { label, heading, text } = verse.editionText;
+    const display = verse.editionText.display ??
+      (atChapterStart && verse.chapter === 1 ? lxxOpeningText(text, verse.bookNum) : text);
+    const tokens = new Map(verse.tokens.map((token) => [token.wordIndex, token]));
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
         {heading && <span className="lxx-heading grc">{heading}</span>}
         <sup className="verse-num">{label}</sup>
-        <span className="grc">{text}</span>{' '}
+        <span className="grc">
+          {tokens.size ? display.split(' ').map((chunk, index) => {
+            const token = tokens.get(index + 1);
+            const parts = token && lxxWordParts(chunk);
+            return (
+              <Fragment key={index}>
+                {index > 0 && ' '}
+                {token && parts ? (
+                  <>
+                    {parts.before}
+                    <TokenSpan
+                      token={token}
+                      mode="original"
+                      selected={token.id === selectedId}
+                      onSelect={onSelect}
+                    />
+                    {parts.after}
+                  </>
+                ) : chunk}
+              </Fragment>
+            );
+          }) : display}
+        </span>{' '}
       </span>
     );
   }

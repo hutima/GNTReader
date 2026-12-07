@@ -2,22 +2,48 @@ import { bookInfo, type BookInfo } from './books';
 
 export type OtEdition = 'hebrew' | 'lxx';
 
-const pilot = [
-  { bookNum: 1, chapters: 50, work: '001' },
-  { bookNum: 19, chapters: 151, work: '027' },
-  { bookNum: 24, chapters: 52, work: '049' },
-] as const;
+interface LxxWork {
+  bookNum: number;
+  chapters: number;
+  chapterLabels?: readonly string[];
+  /** First1KGreek CTS work number, independent of the reader's book number. */
+  work: string;
+  annotations?: string;
+  openingTypography?: { source: string; display: string };
+  /** Supply a title for a Greek book or edition without a shared Hebrew entry. */
+  title?: Pick<BookInfo, 'name' | 'abbr'>;
+}
 
-export const LXX_BOOKS: BookInfo[] = pilot.map(({ bookNum, chapters }) => ({
-  ...bookInfo('ot', bookNum)!,
-  chapters,
-}));
+export const LXX_WORKS: readonly LxxWork[] = [
+  {
+    bookNum: 1, chapters: 50, work: '001', annotations: 'genesis',
+    openingTypography: { source: 'ΕΝ ΑΡΧΗ', display: 'Ἐν ἀρχῇ' },
+  },
+  {
+    bookNum: 19, chapters: 151, work: '027', annotations: 'psalms-lxx',
+    openingTypography: { source: 'ΜΑΚAPΙΟΣ', display: 'Μακάριος' },
+  },
+  {
+    bookNum: 24, chapters: 52, work: '049', annotations: 'jeremiah-lxx',
+    openingTypography: { source: 'ΤΟ', display: 'Τὸ' },
+  },
+];
+
+export const LXX_BOOKS: BookInfo[] = LXX_WORKS.map(({ bookNum, chapters, chapterLabels, title }) => {
+  const names = title ?? bookInfo('ot', bookNum);
+  if (!names) throw new Error(`Missing Septuagint book title for ${bookNum}`);
+  if (chapterLabels && (chapterLabels.length !== chapters || new Set(chapterLabels).size !== chapters)) {
+    throw new Error(`Invalid chapter labels for ${names.name}`);
+  }
+  return { testament: 'ot', num: bookNum, chapters, chapterLabels, name: names.name, abbr: names.abbr };
+});
 
 export const LXX_REVISION = 'eb81494731fd632f582c4b94634127bdbd596b43';
 export const LXX_SOURCE = 'first1kgreek-swete-tei';
+export const LXX_CACHE_SOURCE = `${LXX_SOURCE}-v2`;
 
 export function lxxBookUrl(bookNum: number): string {
-  const work = pilot.find((entry) => entry.bookNum === bookNum)?.work;
+  const work = LXX_WORKS.find((entry) => entry.bookNum === bookNum)?.work;
   if (!work) throw new Error('This book is not yet available in Greek.');
   const dir = `tlg${work}`;
   return `https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/${LXX_REVISION}/data/tlg0527/${dir}/tlg0527.${dir}.1st1K-grc1.xml`;

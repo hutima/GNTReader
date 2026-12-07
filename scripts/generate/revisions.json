@@ -13,5 +13,15 @@
     "repo": "morphgnt/strongs-dictionary-xml",
     "rev": "dd6758b82f46b620804a8ea677d715844679eea1",
     "license": "CC0 (public-domain waiver)"
+  },
+  "swete": {
+    "repo": "OpenGreekAndLatin/First1KGreek",
+    "rev": "eb81494731fd632f582c4b94634127bdbd596b43",
+    "license": "CC BY-SA 4.0"
+  },
+  "lxxMorph": {
+    "repo": "OpenScriptorium/lxx-morph",
+    "rev": "c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2",
+    "license": "CC BY 4.0"
   }
 }

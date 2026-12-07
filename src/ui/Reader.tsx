@@ -488,7 +488,7 @@ export function Reader() {
               className={`chapter ${data.language}-chapter`}
             >
               <h2 className="chapter-heading">
-                {data.book} {data.chapter}
+                {data.book} {data.chapterLabel ?? data.chapter}
               </h2>
               <p
                 className={`verses mode-${mode}`}

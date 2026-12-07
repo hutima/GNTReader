@@ -9,6 +9,7 @@ is included, and none may be added except BSB or ASV (see ADR-0001).
 | Greek NT text + morphology (SBLGNT Lowfat) | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) `SBLGNT/lowfat/` | MACULA Greek: CC BY 4.0; SBLGNT text © Society of Biblical Literature, CC BY 4.0 | Fetched per book on demand; John 1 sliced into a bundled fixture (`public/fixtures/gnt/`) |
 | Hebrew OT text + morphology (WLC Lowfat) | [Clear-Bible/macula-hebrew](https://github.com/Clear-Bible/macula-hebrew) `WLC/lowfat/` | MACULA Hebrew: CC BY 4.0; Westminster Leningrad Codex: public domain | Fetched per chapter on demand; Genesis 1 bundled as fixture (`public/fixtures/ot/`) |
 | Greek OT text (Swete Septuagint preview) | [First Thousand Years of Greek / Open Greek and Latin](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527), Henry Barclay Swete (ed.), *The Old Testament in Greek* | Digital TEI: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Harvard College Library and the contributors identified in the linked TEI headers | Pinned Genesis, Psalms, Jeremiah XML fetched by book. A deployment can mirror the same pinned files under `public/lxx/`. The reader extracts running Greek and Psalm headings, normalizes whitespace, omits editorial notes, and retains source verse labels and order. The extracted text carries the same license. |
+| Greek OT word analysis | [OpenScriptorium / Seth Kush, `lxx-morph`](https://github.com/OpenScriptorium/lxx-morph/tree/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2), pinned Rahlfs annotations | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Per-word lemma, part of speech, parsing, and confidence adapted to the displayed Swete text by `npm run generate:lxx`. No Rahlfs running text is included. Generated book files load and cache on demand. |
 | Strong's lexicon (Greek + Hebrew, compact JSON) | James Strong, Exhaustive Concordance (1890, public domain) via the Open Scriptures machine-readable edition; compact JSON as prepared in hutima/ScriptureDiagrammer `public/lexicon/` | Open Scriptures edition: CC BY-SA | Bundled (`public/lexicon/`, ~1.2 MB), fetched on demand at runtime, never precached |
 | Dodson Greek definitions | [biblicalhumanities/Dodson-Greek-Lexicon](https://github.com/biblicalhumanities/Dodson-Greek-Lexicon) `dodson.csv`, pinned at `74f70358d4acfaf2f980bf2feb58ab7115cbbcbc` | Public domain; repository LICENSE is CC0 1.0 Universal | Fetched on demand from the pinned revision, indexed by Strong's number, and shown as the supplemental **Definition** in Greek token details; runtime-cached for offline reuse |
 | Brown-Driver-Briggs Hebrew definitions + Strong's crosswalk | [openscriptures/HebrewLexicon](https://github.com/openscriptures/HebrewLexicon) `BrownDriverBriggs.xml` + `LexicalIndex.xml`, pinned at `21c9add13bc727d3a951361778e97e3ff7afd1ce` | Original BDB text: public domain; Open Scriptures machine-readable transcription / lexical-index mappings: CC BY 4.0 | Fetched on demand from the pinned revision; `LexicalIndex.xml` maps Strong's numbers (including augmented homographs) to BDB entry ids, and the app shows the distinct BDB `<def>` sense labels as the supplemental **Definition** in Hebrew token details; runtime-cached for offline reuse |
@@ -28,6 +29,39 @@ CC BY 4.0) with edition-specific checks against Swete, including Jeremiah's
 placement of the Ammon and Egypt oracles. It navigates by chapter opening.
 The Greek book picker includes Psalm 151. Choosing Hebrew there opens the
 Hebrew book picker because Psalm 151 has no Hebrew chapter in this reader.
+
+## Extend Greek OT parsing to more books
+
+Register the shared book number or an edition-specific book number and title in
+`LXX_WORKS` in `src/io/lxxBooks.ts`. Set the First Thousand Years of Greek
+CTS work number, native chapter count, and matching OpenScriptorium filename
+stem. Set `chapterLabels` if the edition uses named or nonconsecutive sections. Run `npm run generate:lxx -- <work>`, or omit the work number to rebuild
+all registered annotation files. The generator uses the two pinned upstream
+revisions in `scripts/generate/revisions.json`. Book assets contain dictionary
+entries and indices into Swete verses, so differences in Greek punctuation and
+numbering do not alter the displayed text. The generation report counts
+annotated Greek word chunks, excluding unnumbered headings.
+
+The importer accepts identical verse sequences under the same reference. It
+uses shared three-word sequences to find confidently moved or changed verses
+and requires a clear margin between candidates. It checks the exact Greek
+spelling, with capitalization and contextual grave/acute handling, before
+transferring each individual parse. Unmatched words remain readable. The
+reader checks the verse fingerprint before applying the generated analysis
+to a local text mirror. The small-capitals opening of each book is displayed
+in mixed case. Checked opening spellings live in `LXX_WORKS`, including the
+repair of mixed Greek and Latin letters in Psalm 1:1. The importer uses those
+display forms while its fingerprints use the original verse text.
+
+For an editorial override, add a JSON array to
+`scripts/generate/lxx-corrections/<work>.json`. Each entry records `ref`
+(Swete chapter and verse label), `index` (one-based displayed whitespace
+chunk), `word` (exact displayed Greek without surrounding punctuation),
+`annotation` (array of lemma, parse, part of speech, or `null` to remove
+the analysis), and `note` (the basis for the decision). Generation rejects
+stale or duplicate overrides. Regenerate the affected asset and bump the
+runtime corpus and LXX normalized cache versions when changing published
+analyses.
 
 ## Generated data
 

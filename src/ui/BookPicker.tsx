@@ -120,7 +120,7 @@ export function BookPicker({ initialEdition }: { initialEdition?: 'hebrew' | 'lx
                     aria-current={isCurrent ? 'true' : undefined}
                     onClick={() => goTo(book.num, c)}
                   >
-                    {c}
+                    {book.chapterLabels?.[c - 1] ?? c}
                   </button>
                 );
               })}

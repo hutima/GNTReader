@@ -6,7 +6,8 @@ One row per configuration axis. Precedence: built-in < config file < env var
 | Name | Type | Default | Allowed | Status | Validated | Owner | Last verified |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `base` (vite) | build const | `./` | `./` only (GitHub Pages subpath) | active | invariant test (no absolute-root URLs in dist) | app | 2026-07-06 |
-| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v5` | `corpus-vN` | active | static check test | app | Bumped to v5 for the pinned Swete runtime source |
+| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v6` | `corpus-vN` | active | static check test | app | Bumped to v6 for Swete annotations |
+| LXX normalized cache | `LXX_CACHE_SOURCE` in `src/io/lxxBooks.ts` | `first1kgreek-swete-tei-v2` | versioned source ID | active | integration | app | v2 adds imported word details. The v1 reading cache is available on a failed reload. |
 | `DB_NAME` / `DB_VERSION` | idb consts (`src/persistence/db.ts`) | `gnt-reader` / 2 | bump version with schema change (v2 added token `syntax`) | active | unit test | app | 2026-07-06 |
 | Display mode | localStorage `gr:displayMode` | `both` | `original` \| `gloss` \| `both` | active | zod parse w/ fallback | ui | 2026-07-19 |
 | Theme | localStorage `gr:theme` | `system` | `system` \| `light` \| `dark` (sets `data-theme` on `<html>`) | active | zod parse w/ fallback | ui | 2026-07-06 |
