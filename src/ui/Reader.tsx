@@ -59,7 +59,7 @@ function verseVisualRect(verseEl: HTMLElement): { top: number; bottom: number } 
 export function Reader() {
   const { testament, edition, bookNum, chapter, targetVerse, displayMode, selectedToken } = useAppStore();
   const lxx = testament === 'ot' && edition === 'lxx';
-  const mode = lxx ? 'original' : displayMode;
+  const mode = displayMode;
   const selectToken = useAppStore((s) => s.selectToken);
   const clearTargetVerse = useAppStore((s) => s.clearTargetVerse);
   const syntaxHighlight = useAppStore((s) => s.syntaxHighlight);

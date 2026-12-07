@@ -3,6 +3,7 @@ import {
   loadSupplementalDefinition,
   type SupplementalDefinition,
 } from '@/io/lexiconDefinitions';
+import { lxxGlossForToken, LXX_GLOSS_SOURCE_URL } from '@/io/lxxGlosses';
 import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { useIsMobile } from './useViewport';
@@ -79,6 +80,7 @@ export function DetailPanel() {
     : null;
   const chips = morphChips(token);
   const lxx = token.lxxAnnotation;
+  const lxxGloss = lxxGlossForToken(token);
 
   const lexKey = lexemeKey(token);
   const pKey = parseKey(token);
@@ -114,6 +116,12 @@ export function DetailPanel() {
               <dd>{displayGloss(token)}</dd>
             </div>
           </>
+        )}
+        {lxx && lxxGloss && (
+          <div className="row">
+            <dt>Dictionary gloss</dt>
+            <dd>{lxxGloss} <a className="definition-source" href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">— STEPBible.org / Tyndale House</a></dd>
+          </div>
         )}
         {definition && (
           <div className="row">

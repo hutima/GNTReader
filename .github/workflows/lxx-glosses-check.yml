@@ -1,0 +1,41 @@
+name: LXX gloss validation
+on:
+  pull_request:
+    paths:
+      - 'src/**'
+      - 'public/lxx-morph/**'
+      - 'scripts/generate/**'
+      - 'tests/**'
+      - 'docs/verification/lxx-glosses-smoke.mjs'
+      - 'package*.json'
+      - '.github/workflows/lxx-glosses-check.yml'
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: node --import tsx --test scripts/generate/lxx-glosses.test.mjs
+      - run: npm run generate:lxx-glosses
+      - run: git diff --exit-code -- src/io/lxx-glosses
+      - run: npm run build
+      - name: Prepare pinned Swete mirror
+        run: |
+          mkdir -p dist/lxx
+          for work in 001 027 049; do
+            name="tlg0527.tlg${work}.1st1K-grc1.xml"
+            curl -fLsS --retry 3 "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527/tlg${work}/${name}" -o "dist/lxx/${name}"
+          done
+      - run: npm install --no-save --package-lock=false playwright-core@1.51.1
+      - run: npx playwright-core install --with-deps chromium
+      - run: node docs/verification/lxx-glosses-smoke.mjs

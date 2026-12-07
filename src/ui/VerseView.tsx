@@ -90,7 +90,7 @@ export const VerseView = memo(function VerseView({
                     {parts.before}
                     <TokenSpan
                       token={token}
-                      mode="original"
+                      mode={mode}
                       selected={token.id === selectedId}
                       onSelect={onSelect}
                     />
