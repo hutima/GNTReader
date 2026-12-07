@@ -100,18 +100,29 @@ rows are copied into the crosswalk. Swete remains separately CC BY-SA 4.0.
 The matcher uses accent folding to find candidates. It checks each headword
 with its accents and breathings intact after case, sigma and Unicode
 normalization. Participles and infinitives resolve under the verb lemma.
-For each side, exact accented identity and compatible POS must establish
-one TBESG unified identity. Distinct extended and disambiguated IDs can split
-homographs or senses. Only explicit same-extended-ID sense splits and explicit
-spelling links to a verified canonical row can share an identity. General
-form, name and compound relations can cross POS or lexical boundaries and
-receive no automatic link. The corresponding NT Strong's bucket must contain
-one verified lexical form and have a complete word-study count. Identical
-English glosses play no role in matching.
+Distinct extended and disambiguated IDs can split homographs or senses.
+The normal path requires compatible POS and a unique TBESG identity, and
+accepts explicit spelling links and same-extended-ID sense splits. Plain
+multiword TBESG phrases are looked up as phrases and do not compete with
+their individual components. An exact, independently verified Greek
+bucket can also use a TBESG row whose unified ID cross-references Hebrew.
+The Hebrew ID records provenance and never joins Greek headwords.
+
+One NT lexeme can span several Strong's buckets where TBESG explicitly
+relates the forms, MACULA assigns all member tokens the same accented
+lemma and compatible lexical POS, and each bucket agrees with its
+word-study count. A reviewed family file records the specific exceptions
+for tag conventions and forms that TBESG indexes separately, such as
+the suppletive εἶπον and ἐρῶ of λέγω. Generation checks those exception
+rows against the pinned sources. Incomplete or mixed buckets, unresolved
+single-word homographs, and conflicting POS without a reviewed basis
+remain unlinked. Identical English glosses play no role in matching.
 
 The shared index maps an accented LXX lemma/POS key to a MACULA Strong's
 study key, and stores the NT lemma, TBESG unified ID, total token count and up
-to three distinct verse examples per target. Examples favor different NT
+to three distinct verse examples per target. When several verified buckets
+share the study key, the index records their individual IDs and the panel
+combines their NT counts and gloss distributions. Examples favor different NT
 books. The panel keeps the Swete analysis intact and labels the NT links
 as shared lexemes whose meaning can vary by passage. The links and counts
 ship with the app shell. The destination chapter and expanded NT word study
@@ -122,15 +133,15 @@ pinned MACULA revision for matching references and counts.
 
 | Work | Greek words | Annotated | Glossed | Distinct lemmas | Matched NT lexemes | Matched types | Matched occurrences (annotated / all) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Genesis | 32,154 | 25,579 | 22,271 | 1,568 | 917 | 917 / 1,619 (56.6%) | 8,382 (32.8% / 26.1%) |
-| Psalms | 34,231 | 29,561 | 27,527 | 1,899 | 1,117 | 1,117 / 1,968 (56.8%) | 10,923 (37.0% / 31.9%) |
-| Jeremiah | 28,768 | 25,324 | 23,233 | 1,780 | 1,052 | 1,052 / 1,820 (57.8%) | 9,220 (36.4% / 32.0%) |
+| Genesis | 32,154 | 25,579 | 22,271 | 1,568 | 936 | 936 / 1,619 (57.8%) | 20,101 (78.6% / 62.5%) |
+| Psalms | 34,231 | 29,561 | 27,527 | 1,899 | 1,135 | 1,135 / 1,968 (57.7%) | 23,100 (78.1% / 67.5%) |
+| Jeremiah | 28,768 | 25,324 | 23,233 | 1,780 | 1,069 | 1,069 / 1,820 (58.7%) | 19,036 (75.2% / 66.2%) |
 
 | Work | Ambiguous types / occurrences | Unmatched types / occurrences | Low-confidence-only types / excluded occurrences |
 | --- | ---: | ---: | ---: |
-| Genesis | 273 / 15,229 | 424 / 1,926 | 5 / 42 |
-| Psalms | 280 / 16,859 | 559 / 1,667 | 12 / 112 |
-| Jeremiah | 265 / 14,918 | 495 / 1,129 | 8 / 57 |
+| Genesis | 256 / 4,350 | 422 / 1,086 | 5 / 42 |
+| Psalms | 264 / 4,839 | 557 / 1,510 | 12 / 112 |
+| Jeremiah | 250 / 5,129 | 493 / 1,102 | 8 / 57 |
 
 Greek word counts use numbered Swete verse chunks, excluding headings.
 Annotated counts include low-confidence analyses. Gloss counts use the shipped
@@ -143,13 +154,14 @@ rules. Treat that label as provisional when measuring LXX-only vocabulary.
 
 ### Next stages
 
-Several high-frequency words, including `εἰμί` and `λέγω`, span multiple
-MACULA Strong's buckets. Audit those buckets against TBESG and actual NT
-forms before adding a verified many-to-one view. Prioritize the most
-frequent withheld types, then keep expanding text, morphology and glosses
-through `LXX_WORKS`, including Swete's deuterocanonical works. The crosswalk
-build discovers works through this registry and has no Hebrew counterpart
-or canon-number requirement.
+The audited families include εἰμί, λέγω and the article ὁ. Some
+high-frequency words, including ἐν, ποιέω, οὐ and μή, are still withheld
+because MACULA has conflicting Strong's assignments or mixed lemmas in
+the same bucket. Narrow auditing at token level would be needed to report
+complete occurrence counts for those words. Keep expanding text,
+morphology and glosses through `LXX_WORKS`, including Swete's
+deuterocanonical works. The crosswalk build discovers works through this
+registry with no Hebrew counterpart or canon-number requirement.
 
 The existing known-word store uses language plus source lemma. Known-form
 keys add the source parse signature. Neither is written or migrated here.

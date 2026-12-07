@@ -80,6 +80,18 @@ try {
   await detail.getByText(/ποι[έέ]ω/u, { exact: true }).waitFor();
   assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
   await detail.getByRole('button', { name: 'Close details' }).tap();
+  await page.locator('#v-1-2 .token').getByText('ἦν', { exact: true }).tap();
+  const family = detail.getByRole('region', { name: 'Also in the Greek NT' });
+  await family.getByText(/G1510 · 2,458 occurrences/u).waitFor();
+  await family.getByText(/Includes 16 Strong’s entries/u).waitFor();
+  await family.getByText('NT word study', { exact: true }).tap();
+  await family.getByText('2,458×', { exact: true }).waitFor();
+  await family.getByRole('button', { name: 'Matthew 1:18', exact: true }).tap();
+  await detail.waitFor({ state: 'hidden' });
+  await page.locator('#v-1-18').getByText('ἦν', { exact: true }).waitFor();
+  console.log('PASS inflection family count, combined NT word study and link to a non-primary Strong’s bucket');
+  await chooseBook('Genesis');
+  await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
   const section = await openCrosswalk();
   await section.getByText('NT word study', { exact: true }).tap();
   await section.getByText('Gloss distribution', { exact: true }).waitFor();

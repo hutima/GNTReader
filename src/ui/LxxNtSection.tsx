@@ -15,7 +15,10 @@ export function LxxNtSection({ match }: { match: NonNullable<ReturnType<typeof n
       <p className="lxx-nt-identity">
         <strong className="grc">{match.lemma}</strong> · G{match.strong} · {match.count.toLocaleString()} occurrences
       </p>
-      <p className="ws-note">Same lexeme. Meaning can vary by passage.</p>
+      <p className="ws-note">
+        Same lexeme. Meaning can vary by passage.
+        {match.strongFamily && ` Includes ${match.strongFamily.length} Strong’s entries.`}
+      </p>
       <ul className="lxx-nt-refs" aria-label="Example NT passages">
         {match.refs.map(([bookNum, chapter, verse]) => (
           <li key={`${bookNum}:${chapter}:${verse}`}>
@@ -27,7 +30,13 @@ export function LxxNtSection({ match }: { match: NonNullable<ReturnType<typeof n
       </ul>
       <details className="ws-details" onToggle={event => setStudyOpen(event.currentTarget.open)}>
         <summary>NT word study</summary>
-        {studyOpen && <WordStudySection token={{ language: 'grc', lemma: match.lemma, strong: match.strong }} openStrongs={openStrongs} />}
+        {studyOpen && (
+          <WordStudySection
+            token={{ language: 'grc', lemma: match.lemma, strong: match.strong }}
+            strongFamily={match.strongFamily}
+            openStrongs={openStrongs}
+          />
+        )}
       </details>
     </section>
   );

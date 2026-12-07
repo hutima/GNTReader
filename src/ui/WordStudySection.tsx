@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import type { ReadingToken } from '@/domain/schema';
 import { loadStrongs, strongsEntry } from '@/io/strongs';
-import { loadWordStudy, wordStudyForToken, type WordStudyData, type WordStudyEntry } from '@/io/wordstudy';
+import { loadWordStudy, wordStudyForStrongFamily, wordStudyForToken, type WordStudyData, type WordStudyEntry } from '@/io/wordstudy';
 
 /**
  * "Word study" section of the detail panel: gloss distribution (Berean
@@ -28,9 +28,11 @@ const TOP_GLOSSES = 8;
 export function WordStudySection({
   token,
   openStrongs,
+  strongFamily,
 }: {
   token: Pick<ReadingToken, 'language' | 'strong' | 'lemma'>;
   openStrongs: (query: string) => void;
+  strongFamily?: readonly string[];
 }) {
   const [state, setState] = useState<WordStudyState>(
     token.language !== 'grc' ? { kind: 'hebrew' } : { kind: 'loading' },
@@ -50,7 +52,9 @@ export function WordStudySection({
           setState({ kind: 'error' });
           return;
         }
-        const entry = wordStudyForToken(data, token);
+        const entry = strongFamily
+          ? wordStudyForStrongFamily(data, strongFamily)
+          : wordStudyForToken(data, token);
         setState(entry ? { kind: 'ready', entry, meta: data.meta } : { kind: 'missing' });
       })
       .catch(() => {
@@ -60,7 +64,7 @@ export function WordStudySection({
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps -- token identity captured via its fields
-  }, [token.language, token.strong, token.lemma]);
+  }, [token.language, token.strong, token.lemma, strongFamily]);
 
   return (
     <section className="word-study" aria-label="Word study">

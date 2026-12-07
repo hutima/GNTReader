@@ -4,7 +4,7 @@ import { LXX_SOURCE } from './lxxBooks';
 import data from './lxxCrosswalkData.json';
 
 type NtVerse = [bookNum: number, chapter: number, verse: number];
-type NtLexeme = [lemma: string, unified: string, count: number, refs: NtVerse[]];
+type NtLexeme = [lemma: string, unified: string, count: number, refs: NtVerse[], strongFamily?: string[]];
 
 const matches: Readonly<Record<string, string>> = data.matches;
 const targets = data.targets as unknown as Readonly<Record<string, NtLexeme>>;
@@ -15,6 +15,6 @@ export function ntLexemeForLxxToken(token: ReadingToken) {
   const strong = matches[greekLexicalKey(token.lemma, token.pos)];
   const target = strong && targets[strong];
   if (!target) return undefined;
-  const [lemma, unified, count, refs] = target;
-  return { lemma, strong, unified, count, refs };
+  const [lemma, unified, count, refs, strongFamily] = target;
+  return { lemma, strong, unified, count, refs, strongFamily };
 }
