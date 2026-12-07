@@ -6,7 +6,7 @@ import {
 import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { useIsMobile } from './useViewport';
-import { describeMorph, displayGloss, morphChips, posHelp, posLabel } from './morph';
+import { describeMorph, displayGloss, expandLxxParsing, morphChips, posHelp, posLabel } from './morph';
 import { HelpTerm } from './HelpTerm';
 import { useSheetDrag } from './useSheetDrag';
 import { humanizeClauseRule, roleClass, roleLabel } from './syntax';
@@ -78,6 +78,7 @@ export function DetailPanel() {
     ? `${token.language === 'hbo' ? 'H' : 'G'}${token.strong}`
     : null;
   const chips = morphChips(token);
+  const lxx = token.lxxAnnotation;
 
   const lexKey = lexemeKey(token);
   const pKey = parseKey(token);
@@ -102,14 +103,18 @@ export function DetailPanel() {
           <dt>Lexical form</dt>
           <dd className={token.language}>{token.lemma ?? '—'}</dd>
         </div>
-        <div className="row">
-          <dt>Transliteration</dt>
-          <dd>{translit}</dd>
-        </div>
-        <div className="row">
-          <dt>Gloss</dt>
-          <dd>{displayGloss(token)}</dd>
-        </div>
+        {!lxx && (
+          <>
+            <div className="row">
+              <dt>Transliteration</dt>
+              <dd>{translit}</dd>
+            </div>
+            <div className="row">
+              <dt>Gloss</dt>
+              <dd>{displayGloss(token)}</dd>
+            </div>
+          </>
+        )}
         {definition && (
           <div className="row">
             <dt>Definition</dt>
@@ -119,7 +124,7 @@ export function DetailPanel() {
             </dd>
           </div>
         )}
-        {vocabMode && (
+        {vocabMode && !lxx && (
           <div className="row">
             <dt>Vocabulary</dt>
             <dd>
@@ -149,18 +154,20 @@ export function DetailPanel() {
             </dd>
           </div>
         )}
-        <div className="row">
-          <dt>Strong’s</dt>
-          <dd>
-            {strongLabel ? (
-              <button type="button" className="link" onClick={() => openStrongs(strongLabel)}>
-                {strongLabel}
-              </button>
-            ) : (
-              '—'
-            )}
-          </dd>
-        </div>
+        {!lxx && (
+          <div className="row">
+            <dt>Strong’s</dt>
+            <dd>
+              {strongLabel ? (
+                <button type="button" className="link" onClick={() => openStrongs(strongLabel)}>
+                  {strongLabel}
+                </button>
+              ) : (
+                '—'
+              )}
+            </dd>
+          </div>
+        )}
         <div className="row">
           <dt>Part of speech</dt>
           <dd>
@@ -189,7 +196,7 @@ export function DetailPanel() {
         <div className="row">
           <dt>Parsing</dt>
           <dd>
-            {chips.length ? (
+            {lxx ? (expandLxxParsing(lxx.parsing) || '—') : chips.length ? (
               <span className="chips">
                 {chips.map((c, i) => (
                   <span key={i} className="chip">
@@ -210,14 +217,24 @@ export function DetailPanel() {
             </dd>
           </div>
         )}
+        {lxx && (
+          <div className="row">
+            <dt>Analysis</dt>
+            <dd>
+              {lxx.confidence === 'reviewed'
+                ? 'Reviewed for Swete'
+                : `OpenScriptorium (Rahlfs) · ${lxx.confidence} source confidence`}
+            </dd>
+          </div>
+        )}
         <div className="row">
           <dt>Reference</dt>
           <dd>
-            {token.book} {token.chapter}:{token.verse}
+            {token.book} {lxx?.chapterLabel ?? token.chapter}:{lxx?.verseLabel ?? token.verse}
           </dd>
         </div>
       </dl>
-      <WordStudySection token={token} openStrongs={openStrongs} />
+      {!lxx && <WordStudySection token={token} openStrongs={openStrongs} />}
     </>
   );
 

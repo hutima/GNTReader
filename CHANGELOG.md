@@ -9,6 +9,9 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 - Greek Old Testament reading preview for Genesis, Psalms, and Jeremiah in
   Swete’s Septuagint, with native references and Hebrew/Greek chapter switching.
+- Tap-to-parse for matching Swete words, with a repeatable importer for later books
+  and OpenScriptorium attribution and confidence in the word panel.
+- Render Swete’s small-capital openings in normal mixed case.
 
 ### Changed
 

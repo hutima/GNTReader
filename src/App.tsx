@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { bookInfo } from '@/io/books';
-import { counterpartStart, type OtEdition } from '@/io/lxxBooks';
+import { counterpartStart, LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
 import { useAppStore } from '@/state/store';
 import { usePwa } from '@/pwa/pwa';
 import { BookPicker } from '@/ui/BookPicker';
@@ -39,7 +39,7 @@ export default function App() {
     }
   }
 
-  const book = bookInfo(testament, bookNum);
+  const book = lxx ? LXX_BOOKS.find((entry) => entry.num === bookNum) : bookInfo(testament, bookNum);
 
   return (
     <div className="app">
@@ -53,7 +53,7 @@ export default function App() {
           }}
           aria-haspopup="dialog"
         >
-          {book ? `${book.name} ${visibleChapter}` : 'GNT Reader'} <span className="chev">▾</span>
+          {book ? `${book.name} ${book.chapterLabels?.[visibleChapter - 1] ?? visibleChapter}` : 'GNT Reader'} <span className="chev">▾</span>
         </button>
         <div className="header-spacer" />
         {!lxx && <div className="segmented compact" role="tablist" aria-label="Display mode">

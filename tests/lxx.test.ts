@@ -44,7 +44,8 @@ describe('Swete reading edition', () => {
       ]);
       expect(first).toMatchObject({ sourceId: LXX_SOURCE, chapter: 1 });
       expect(second).toMatchObject({ sourceId: LXX_SOURCE, chapter: 2 });
-      expect(fetch.mock.calls.map(([url]) => url)).toEqual([
+      expect(fetch.mock.calls.map(([url]) => url).sort()).toEqual([
+        '/lxx-morph/001.json',
         '/lxx/tlg0527.tlg001.1st1K-grc1.xml',
         upstream,
       ]);

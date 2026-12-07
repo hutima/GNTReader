@@ -1,0 +1,219 @@
+/** Transfer OpenScriptorium's CC BY 4.0 annotations to pinned Swete readings. */
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { DOMParser } from '@xmldom/xmldom';
+import { PartOfSpeechSchema, type ReadingChapter } from '@/domain/schema';
+import { sweteDocumentToChapters } from '@/io/lxx';
+import { LXX_BOOKS, LXX_REVISION, LXX_WORKS } from '@/io/lxxBooks';
+import {
+  LxxAnnotationSchema, LXX_MORPH_REVISION, lxxVerseFingerprint, lxxWordParts,
+  type LxxAnnotation, type LxxMorphology,
+} from '@/io/lxxMorphology';
+import { fetchPinned, REPO_ROOT, REVISIONS } from './harness';
+
+interface UpstreamWord {
+  surface: string;
+  lemma: string;
+  parsing: string;
+  pos: string;
+  confidence: string;
+}
+interface UpstreamVerse {
+  ref: string;
+  words: UpstreamWord[];
+}
+interface Correction {
+  ref: string;
+  index: number; // 1-based whitespace chunk in the displayed Swete verse
+  word: string; // exact Greek spelling, checked before the correction is applied
+  annotation: [string, string, string] | null;
+  note: string;
+}
+
+function spelling(word: string): string {
+  // Grave can substitute for acute before another word. Preserve breathings,
+  // iota subscripts, and accent placement when transferring an analysis.
+  return word.toLowerCase().normalize('NFD').replace(/\u0300/gu, '\u0301').replace(/ς/gu, 'σ');
+}
+
+function comparison(word: string): string {
+  return spelling(word).replace(/[^\p{Script=Greek}]/gu, '');
+}
+
+type Pair = [sweteIndex: number, rahlfsIndex: number];
+
+function uniqueTrigrams(words: string[]): Map<string, number> {
+  const grams = new Map<string, number>();
+  for (let i = 0; i <= words.length - 3; i++) {
+    const keys = words.slice(i, i + 3);
+    if (keys.some((word) => !word)) continue;
+    const key = keys.join(' ');
+    grams.set(key, grams.has(key) ? -1 : i);
+  }
+  return grams;
+}
+
+function contextualPairs(
+  swete: string[], rahlfs: string[], sweteTrigrams: Map<string, number>,
+): Pair[] {
+  if (swete.length === rahlfs.length && swete.every((word, i) => word && word === rahlfs[i])) {
+    return swete.map((_, index) => [index, index]);
+  }
+  const sweteToRahlfs = new Map<number, Set<number>>();
+  const rahlfsToSwete = new Map<number, Set<number>>();
+  for (const [gram, right] of uniqueTrigrams(rahlfs)) {
+    const left = sweteTrigrams.get(gram) ?? -1;
+    if (left < 0 || right < 0) continue;
+    for (let offset = 0; offset < 3; offset++) {
+      const a = left + offset;
+      const b = right + offset;
+      if (!sweteToRahlfs.has(a)) sweteToRahlfs.set(a, new Set());
+      if (!rahlfsToSwete.has(b)) rahlfsToSwete.set(b, new Set());
+      sweteToRahlfs.get(a)!.add(b);
+      rahlfsToSwete.get(b)!.add(a);
+    }
+  }
+  const pairs: Pair[] = [];
+  for (const [a, targets] of sweteToRahlfs) {
+    const b = targets.values().next().value!;
+    if (targets.size === 1 && rahlfsToSwete.get(b)?.size === 1) pairs.push([a, b]);
+  }
+  pairs.sort(([a], [b]) => a - b);
+  // A crossing pair means the editions reordered some words. Skip that
+  // candidate so a reordered clause cannot inherit context-sensitive parsing.
+  return pairs.every(([, index], i) => i === 0 || index > pairs[i - 1]![1]) ? pairs : [];
+}
+
+function annotation(word: UpstreamWord, target: string): LxxAnnotation | undefined {
+  const surface = lxxWordParts(word.surface)?.word;
+  if (!surface || !word.lemma) return undefined;
+  const matches = spelling(surface) === spelling(target);
+  const unaccentedCapitals = target === target.toUpperCase() &&
+    !/\p{M}/u.test(target.normalize('NFD')) && comparison(surface) === comparison(target);
+  if (!matches && !unaccentedCapitals) return undefined;
+  const pos = PartOfSpeechSchema.safeParse(word.pos === 'proper noun' ? 'propernoun' : word.pos);
+  const result = LxxAnnotationSchema.safeParse([word.lemma, word.parsing, pos.success ? pos.data : 'unknown', word.confidence]);
+  return result.success ? result.data : undefined;
+}
+
+export function alignLxxMorphology(
+  work: string, chapters: ReadingChapter[], upstream: UpstreamVerse[], corrections: Correction[] = [],
+): { data: LxxMorphology; tagged: number; words: number } {
+  const data: LxxMorphology = {
+    textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work, entries: [], verses: {},
+  };
+  const entryIds = new Map<string, number>();
+  const byRef = new Map<string, number>();
+  const byTrigram = new Map<string, number[]>();
+  const source = upstream.map(({ ref, words }, index) => {
+    const label = ref.split(' ').pop()!;
+    if (byRef.has(label)) throw new Error(`Duplicate upstream verse ${ref}`);
+    byRef.set(label, index);
+    const keys = words.map(({ surface }) => comparison(lxxWordParts(surface)?.word ?? ''));
+    for (const [key, offset] of uniqueTrigrams(keys)) {
+      if (offset < 0) continue;
+      const list = byTrigram.get(key) ?? [];
+      list.push(index);
+      byTrigram.set(key, list);
+    }
+    return { words, keys };
+  });
+  const review = new Map(corrections.map((item) => [`${item.ref}!${item.index}`, item]));
+  if (review.size !== corrections.length) throw new Error('Duplicate reviewed correction');
+  let tagged = 0;
+  let words = 0;
+  for (const chapter of chapters) {
+    for (const verse of chapter.verses) {
+      if (!verse.editionText) continue;
+      const { label, text, display } = verse.editionText;
+      const ref = `${chapter.chapterLabel ?? chapter.chapter}:${label}`;
+      const surfaces = (display ?? text).split(' ').map((chunk) => lxxWordParts(chunk)?.word ?? '');
+      const keys = surfaces.map(comparison);
+      words += surfaces.filter(Boolean).length;
+      const trigrams = uniqueTrigrams(keys);
+      const direct = byRef.get(ref);
+      let selected = direct;
+      let pairs: Pair[] = [];
+      const sameReference = direct == null ? undefined : source[direct];
+      if (sameReference?.keys.length === keys.length && keys.every((word, i) => word && word === sameReference.keys[i])) {
+        pairs = keys.map((_, index) => [index, index]);
+      } else {
+        const candidateIds = new Set<number>();
+        if (direct != null) candidateIds.add(direct);
+        for (const [key, offset] of trigrams) {
+          if (offset < 0) continue;
+          for (const index of byTrigram.get(key) ?? []) candidateIds.add(index);
+        }
+        const ranked = [...candidateIds].map((index) => ({
+          index, pairs: contextualPairs(keys, source[index]!.keys, trigrams),
+        })).sort((a, b) => b.pairs.length - a.pairs.length);
+        const best = ranked[0];
+        if (best && best.pairs.length >= 4 &&
+            best.pairs.length / Math.max(keys.length, source[best.index]!.keys.length) >= 0.65 &&
+            best.pairs.length >= (ranked[1]?.pairs.length ?? 0) + 2) {
+          selected = best.index;
+          pairs = best.pairs;
+        }
+      }
+      const matched = new Map(pairs);
+      const ids = surfaces.map((word, index) => {
+        const reviewKey = `${ref}!${index + 1}`;
+        const correction = review.get(reviewKey);
+        const sourceIndex = matched.get(index);
+        let entry = selected != null && sourceIndex != null && word
+          ? annotation(source[selected]!.words[sourceIndex]!, word)
+          : undefined;
+        if (correction) {
+          if (word !== correction.word || !word || !correction.note.trim()) throw new Error(`Stale correction at ${reviewKey}`);
+          review.delete(reviewKey);
+          entry = correction.annotation
+            ? LxxAnnotationSchema.parse([...correction.annotation, 'reviewed'])
+            : undefined;
+        }
+        if (!entry) return 0;
+        tagged++;
+        const key = JSON.stringify(entry);
+        let id = entryIds.get(key);
+        if (!id) {
+          id = data.entries.push(entry);
+          entryIds.set(key, id);
+        }
+        return id;
+      });
+      if (ids.some(Boolean)) data.verses[ref] = [lxxVerseFingerprint(text), ids];
+    }
+  }
+  if (review.size) throw new Error(`Unapplied correction: ${review.keys().next().value}`);
+  return { data, tagged, words };
+}
+
+async function main(): Promise<void> {
+  if (REVISIONS.swete?.rev !== LXX_REVISION || REVISIONS.lxxMorph?.rev !== LXX_MORPH_REVISION) {
+    throw new Error('The generator and reader must use the same pinned LXX revisions');
+  }
+  const destination = join(REPO_ROOT, 'public/lxx-morph');
+  mkdirSync(destination, { recursive: true });
+  const requested = new Set(process.argv.slice(2));
+  const works = LXX_WORKS.filter(({ annotations, work }) => annotations && (!requested.size || requested.has(work)));
+  if (requested.size && requested.size !== works.length) throw new Error('Unknown LXX work code');
+  for (const { bookNum, annotations, work } of works) {
+    const title = `tlg0527.tlg${work}.1st1K-grc1.xml`;
+    const [swete, rahlfs] = await Promise.all([
+      fetchPinned('swete', `data/tlg0527/tlg${work}/${title}`),
+      fetchPinned('lxxMorph', `db/seeds/lxx_morph/${annotations}.json`),
+    ]);
+    const corrections = join(REPO_ROOT, 'scripts/generate/lxx-corrections', `${work}.json`);
+    const book = LXX_BOOKS.find((item) => item.num === bookNum)!;
+    const document = new DOMParser().parseFromString(readFileSync(swete, 'utf8'), 'application/xml');
+    const chapters = sweteDocumentToChapters(document as unknown as Document, book);
+    const { data, tagged, words } = alignLxxMorphology(work, chapters, JSON.parse(readFileSync(rahlfs, 'utf8')),
+      existsSync(corrections) ? JSON.parse(readFileSync(corrections, 'utf8')) : []);
+    writeFileSync(join(destination, `${work}.json`), JSON.stringify(data) + '\n');
+    console.log(`${book.name}: ${tagged}/${words} words annotated (${(100 * tagged / words).toFixed(1)}%)`);
+  }
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  void main().catch((error: unknown) => { console.error(error); process.exitCode = 1; });
+}

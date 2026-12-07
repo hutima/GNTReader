@@ -135,6 +135,12 @@ export const ReadingTokenSchema = z.object({
       clauseRule: z.string().optional(),
     })
     .optional(),
+  lxxAnnotation: z.object({
+    parsing: z.string(),
+    confidence: z.enum(['high', 'medium', 'low', 'reviewed']),
+    verseLabel: z.string(),
+    chapterLabel: z.string().optional(),
+  }).optional(),
   /** The source's own reference string, e.g. "JHN 1:1!4" / "GEN 1:1!2". */
   sourceRef: z.string().optional(),
   /** Where the analysis came from. Adapters always emit 'given'. */
@@ -154,7 +160,12 @@ export const ReadingVerseSchema = z.object({
   chapter: z.number().int().positive(),
   verse: z.number().int().positive(),
   tokens: z.array(ReadingTokenSchema),
-  editionText: z.object({ label: z.string(), text: z.string(), heading: z.string() }).optional(),
+  editionText: z.object({
+    label: z.string(),
+    text: z.string(),
+    heading: z.string(),
+    display: z.string().optional(),
+  }).optional(),
 });
 export type ReadingVerse = z.infer<typeof ReadingVerseSchema>;
 
@@ -165,6 +176,7 @@ export const ReadingChapterSchema = z.object({
   book: z.string(),
   bookNum: z.number().int().positive(),
   chapter: z.number().int().positive(),
+  chapterLabel: z.string().optional(),
   verses: z.array(ReadingVerseSchema),
 });
 export type ReadingChapter = z.infer<typeof ReadingChapterSchema>;

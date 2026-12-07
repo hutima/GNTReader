@@ -1,0 +1,89 @@
+import { describe, expect, it } from 'vitest';
+import { alignLxxMorphology } from '../scripts/generate/lxx-morphology';
+import { sweteXmlToChapters } from '@/io/lxx';
+import { LXX_BOOKS } from '@/io/lxxBooks';
+
+const book = { ...LXX_BOOKS[0]!, chapters: 1 };
+const xml = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><div subtype="chapter" n="1">
+  <div subtype="verse" n="1">ΕΝ ΑΡΧΗ ἐποίησεν ὁ θεὸς.</div>
+  <div subtype="verse" n="2">καὶ ἔστιν οὗ νῦν λόγος.</div>
+  <div subtype="verse" n="5a">ἄνθρωπος ἦλθεν εἰς τὸν οἶκον.</div>
+</div></TEI>`;
+
+function upstream(ref: string, text: string) {
+  return {
+    ref,
+    words: text.split(' ').map((surface) => ({
+      surface,
+      lemma: surface.startsWith('ἐποίησεν') ? 'ποιέω' : surface,
+      parsing: surface.startsWith('ἐποίησεν') ? 'aor ind act 3rd sg' : '',
+      pos: 'verb',
+      confidence: 'high',
+    })),
+  };
+}
+
+const source = [
+  upstream('Gen 1:1', 'ἐν ἀρχῇ ἐποίησεν ὁ θεός'),
+  upstream('Gen 1:2', 'καὶ ἔστιν οὐ νῦν λόγος'),
+  upstream('Gen 2:10', 'ἄνθρωπος ἦλθεν εἰς τὸν οἶκον'),
+];
+
+describe('LXX morphology alignment', () => {
+  it('transfers the lemma and parse to matching Swete words, including a moved verse', () => {
+    const { data } = alignLxxMorphology('001', sweteXmlToChapters(xml, book), source);
+    const [chapter] = sweteXmlToChapters(xml, book, data);
+    expect(chapter!.verses[0]!.tokens[2]).toMatchObject({
+      surface: 'ἐποίησεν',
+      lemma: 'ποιέω',
+      lxxAnnotation: { parsing: 'aor ind act 3rd sg', confidence: 'high', verseLabel: '1' },
+    });
+    expect(chapter!.verses[1]!.tokens.map((token) => token.surface)).not.toContain('οὗ');
+    expect(chapter!.verses[2]!.tokens[0]!.lxxAnnotation?.verseLabel).toBe('5a');
+  });
+
+  it('leaves duplicate moved passages and revised Swete text untagged', () => {
+    const { data } = alignLxxMorphology('001', sweteXmlToChapters(xml, book), [
+      ...source, upstream('Gen 3:10', 'ἄνθρωπος ἦλθεν εἰς τὸν οἶκον'),
+    ]);
+    const [chapter] = sweteXmlToChapters(xml.replace('θεὸς.', 'θεὸς!'), book, data);
+    expect(chapter!.verses[0]!.tokens).toEqual([]);
+    expect(chapter!.verses[2]!.tokens).toEqual([]);
+  });
+
+  it('renders typographic initials in mixed case and keeps the exact source for matching', () => {
+    const [chapter] = sweteXmlToChapters(xml, book);
+    expect(chapter!.verses[0]!.editionText).toMatchObject({
+      text: 'ΕΝ ΑΡΧΗ ἐποίησεν ὁ θεὸς.',
+      display: 'Ἐν ἀρχῇ ἐποίησεν ὁ θεὸς.',
+    });
+    const psalm = { ...LXX_BOOKS[1]!, chapters: 1 };
+    const [psalmChapter] = sweteXmlToChapters(xml.replace('ΕΝ ΑΡΧΗ', 'ΜΑΚAPΙΟΣ ἀνήρ'), psalm);
+    expect(psalmChapter!.verses[0]!.editionText?.display).toMatch(/^Μακάριος ἀνήρ/u);
+  });
+
+  it('supports native named sections and compound verse labels for later books', () => {
+    const esther = { ...book, num: 17, name: 'Esther', chapterLabels: ['prologue'] };
+    const text = xml.replace('n="1"', 'n="prologue"').replace('n="5a"', 'n="5a1"');
+    const chapters = sweteXmlToChapters(text, esther);
+    const { data } = alignLxxMorphology('019', chapters, source);
+    expect(chapters[0]).toMatchObject({ chapter: 1, chapterLabel: 'prologue' });
+    expect(chapters[0]!.verses[2]!.ref).toBe('Esther prologue:5a1');
+    expect(data.verses['prologue:5a1']).toBeDefined();
+  });
+
+  it('applies word-checked editorial overrides and rejects stale corrections', () => {
+    const chapters = sweteXmlToChapters(xml, book);
+    const correction = {
+      ref: '1:2', index: 3, word: 'οὗ', annotation: ['ὅς', 'gen sg', 'pronoun'] as [string, string, string],
+      note: 'Swete reads the relative pronoun.',
+    };
+    const { data } = alignLxxMorphology('001', chapters, source, [correction]);
+    const [chapter] = sweteXmlToChapters(xml, book, data);
+    expect(chapter!.verses[1]!.tokens[2]).toMatchObject({
+      lemma: 'ὅς', lxxAnnotation: { confidence: 'reviewed' },
+    });
+    expect(() => alignLxxMorphology('001', chapters, source, [{ ...correction, word: 'οὐ' }]))
+      .toThrow('Stale correction');
+  });
+});

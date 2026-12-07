@@ -165,6 +165,19 @@ export function morphChips(token: ReadingToken): string[] {
   return chips;
 }
 
+const LXX_PARSE_TERMS: Record<string, string> = {
+  pres: 'present', imperf: 'imperfect', fut: 'future', aor: 'aorist',
+  perf: 'perfect', plup: 'pluperfect', pluperf: 'pluperfect', ind: 'indicative', subj: 'subjunctive',
+  opt: 'optative', imperat: 'imperative', inf: 'infinitive', part: 'participle', ptcp: 'participle',
+  act: 'active', mid: 'middle', pass: 'passive', masc: 'masculine',
+  fem: 'feminine', neut: 'neuter', nom: 'nominative', gen: 'genitive',
+  dat: 'dative', acc: 'accusative', voc: 'vocative', sg: 'singular', pl: 'plural',
+};
+
+export function expandLxxParsing(parsing: string): string {
+  return parsing.replace(/\b[a-z]+\b/gu, (word) => LXX_PARSE_TERMS[word] ?? word);
+}
+
 /** Display gloss for a token ("he.created" → "he created"); '—' when absent. */
 export function displayGloss(token: ReadingToken): string {
   const g = tidyGloss(token.gloss);

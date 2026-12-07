@@ -6,7 +6,8 @@ for lemma, transliteration, gloss, parsing, and Strong's number; search by
 morphology or Strong's; track vocabulary-learning progress per book; read
 offline. The Old Testament has a Greek (LXX) reading preview in Swete’s edition
 for Genesis, Psalms, and Jeremiah. Open Greek OT (LXX) in the book picker or
-switch editions from the OT reader. No diagramming, no translation text — gloss mode is built from
+switch editions from the OT reader. Tap annotated LXX words for the lemma and
+parsing. No diagramming, no translation text — gloss mode is built from
 token-level source data.
 
 ## Quickstart

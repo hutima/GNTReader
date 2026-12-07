@@ -15,6 +15,8 @@ export interface BookInfo {
   name: string;
   abbr: string;
   chapters: number;
+  /** Optional native chapter labels in reading order, for editions with named sections. */
+  chapterLabels?: readonly string[];
   /** GNT: source file name. OT: file code used to build chapter file names. */
   file?: string;
   code?: string;

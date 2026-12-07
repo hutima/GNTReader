@@ -165,7 +165,10 @@ export function SettingsPanel() {
                 First Thousand Years of Greek project
               </a>{' '}
               under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
-              The preview includes Genesis, Psalms, and Jeremiah, with Greek text and verse numbers.
+              The preview includes Genesis, Psalms, and Jeremiah. Tap an annotated word for its
+              lemma and parsing, adapted from{' '}
+              <a href="https://github.com/OpenScriptorium/lxx-morph">OpenScriptorium</a>{' '}
+              under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
             </p>
             <p className="settings-note">
               Original, Gloss and Both are the three reading views. Both stacks the original text
