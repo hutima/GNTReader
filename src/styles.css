@@ -113,6 +113,21 @@ button {
   -webkit-backdrop-filter: saturate(180%) blur(16px);
   z-index: 4;
 }
+.ot-edition-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.25rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+.ot-edition-label {
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.lxx-heading {
+  display: block;
+  margin-block: 0.5em;
+}
 .title-button {
   font-weight: 600;
   min-height: var(--touch);

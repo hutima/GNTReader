@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { z } from 'zod';
 import type { ReadingToken, Testament } from '@/domain/schema';
+import { LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
 import type { SearchQuery } from '@/search/morphology';
 
 /**
@@ -11,11 +12,16 @@ import type { SearchQuery } from '@/search/morphology';
 
 export type DisplayMode = 'original' | 'gloss' | 'both';
 
-const PositionSchema = z.object({
+export const PositionSchema = z.object({
   testament: z.enum(['gnt', 'ot']),
   bookNum: z.number().int().positive(),
   chapter: z.number().int().positive(),
-});
+  edition: z.enum(['hebrew', 'lxx']).optional(),
+}).refine(
+  (ref) => ref.edition !== 'lxx' || (ref.testament === 'ot' &&
+    LXX_BOOKS.some((book) => book.num === ref.bookNum && ref.chapter <= book.chapters)),
+  { message: 'Unknown Septuagint chapter.' },
+);
 
 const DisplayModeSchema = z.enum(['original', 'gloss', 'both']);
 
@@ -222,6 +228,7 @@ export type PanelView = 'none' | 'picker' | 'search' | 'strongs' | 'settings';
 
 interface AppState {
   testament: Testament;
+  edition: OtEdition;
   bookNum: number;
   chapter: number;
   /** Chapter the reader is actually scrolled to right now — may lag `chapter`
@@ -257,13 +264,12 @@ interface AppState {
   /** One-shot prefill for the search panel ("find occurrences"). */
   searchPrefill: SearchQuery | null;
 
-  navigate(testament: Testament, bookNum: number, chapter: number, verse?: number): void;
+  navigate(testament: Testament, bookNum: number, chapter: number, verse?: number, edition?: OtEdition): void;
   /**
    * Restore a saved position (backup import) without navigate()'s other UI
-   * side effects (closing panels, clearing the selection/target verse) —
-   * the equivalent bulk setter for `lastRef`.
+   * panel-closing side effect. A restored passage clears transient selection.
    */
-  restorePosition(testament: Testament, bookNum: number, chapter: number): void;
+  restorePosition(testament: Testament, bookNum: number, chapter: number, edition?: OtEdition): void;
   /** Reader scroll tracking only (FL-008) — never call this to navigate. */
   setVisibleChapter(chapter: number): void;
   clearTargetVerse(): void;
@@ -304,6 +310,7 @@ const tutorialSeenInitial = loadTutorialSeen();
 
 export const useAppStore = create<AppState>((set) => ({
   testament: initial.testament,
+  edition: initial.edition ?? 'hebrew',
   bookNum: initial.bookNum,
   chapter: initial.chapter,
   visibleChapter: initial.chapter,
@@ -324,11 +331,14 @@ export const useAppStore = create<AppState>((set) => ({
   strongsQuery: '',
   searchPrefill: null,
 
-  navigate(testament, bookNum, chapter, verse) {
+  navigate(testament, bookNum, chapter, verse, edition = 'hebrew') {
     cancelPendingLastRefWrite();
-    safeSet(POSITION_KEY, JSON.stringify({ testament, bookNum, chapter }));
-    set({
+    safeSet(POSITION_KEY, JSON.stringify({
+      testament, bookNum, chapter, ...(edition === 'lxx' ? { edition } : {}),
+    }));
+    set((state) => ({
       testament,
+      edition,
       bookNum,
       chapter,
       visibleChapter: chapter,
@@ -336,18 +346,23 @@ export const useAppStore = create<AppState>((set) => ({
       panel: 'none',
       // Keep the selection when it lives in the destination chapter (gloss
       // toggles and search click-through must not lose it).
-      ...(verse === undefined ? { selectedToken: null } : {}),
-    });
+      ...(verse === undefined || state.edition !== edition ? { selectedToken: null } : {}),
+    }));
   },
-  restorePosition(testament, bookNum, chapter) {
+  restorePosition(testament, bookNum, chapter, edition = 'hebrew') {
     cancelPendingLastRefWrite();
-    safeSet(POSITION_KEY, JSON.stringify({ testament, bookNum, chapter }));
-    set({ testament, bookNum, chapter, visibleChapter: chapter });
+    safeSet(POSITION_KEY, JSON.stringify({
+      testament, bookNum, chapter, ...(edition === 'lxx' ? { edition } : {}),
+    }));
+    set({ testament, edition, bookNum, chapter, visibleChapter: chapter, targetVerse: null, selectedToken: null });
   },
   setVisibleChapter(chapter) {
     set((s) => {
       if (s.visibleChapter === chapter) return {};
-      scheduleLastRefWrite({ testament: s.testament, bookNum: s.bookNum, chapter });
+      scheduleLastRefWrite({
+        testament: s.testament, bookNum: s.bookNum, chapter,
+        ...(s.edition === 'lxx' ? { edition: s.edition } : {}),
+      });
       return { visibleChapter: chapter };
     });
   },

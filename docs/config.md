@@ -6,7 +6,7 @@ One row per configuration axis. Precedence: built-in < config file < env var
 | Name | Type | Default | Allowed | Status | Validated | Owner | Last verified |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `base` (vite) | build const | `./` | `./` only (GitHub Pages subpath) | active | invariant test (no absolute-root URLs in dist) | app | 2026-07-06 |
-| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v4` | `corpus-vN` | active | static check test | app | 2026-09-08 (bumped v3→v4: pinned Dodson + BDB/Open Scriptures supplemental lexicon sources added to the runtime cache) |
+| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v5` | `corpus-vN` | active | static check test | app | Bumped to v5 for the pinned Swete runtime source |
 | `DB_NAME` / `DB_VERSION` | idb consts (`src/persistence/db.ts`) | `gnt-reader` / 2 | bump version with schema change (v2 added token `syntax`) | active | unit test | app | 2026-07-06 |
 | Display mode | localStorage `gr:displayMode` | `both` | `original` \| `gloss` \| `both` | active | zod parse w/ fallback | ui | 2026-07-19 |
 | Theme | localStorage `gr:theme` | `system` | `system` \| `light` \| `dark` (sets `data-theme` on `<html>`) | active | zod parse w/ fallback | ui | 2026-07-06 |
@@ -17,7 +17,7 @@ One row per configuration axis. Precedence: built-in < config file < env var
 | Quick marking scope (double-tap / legacy hold) | localStorage `gr:vocabMarkLexeme` | `off` | `on` (whole lexeme) \| `off` (just this parse) | active | default-off unless `on` | ui | 2026-07-06 |
 | Known words | localStorage `gr:knownLexemes` / `gr:knownParses` | `[]` | JSON string arrays of lexeme / parse keys | active | parsed w/ fallback to empty; Reset in Settings | ui | 2026-07-06 |
 | Double-tap window | `DOUBLE_TAP_MS` in TokenSpan | `280` ms | touch/pen only; mouse and keyboard immediate | active | vocabulary mode required | ui | 2026-10-11 |
-| Last position | localStorage `gr:lastRef` | John 1 | any valid ref | active | zod parse w/ fallback | ui | 2026-07-06 |
+| Last position | localStorage `gr:lastRef` | John 1 | any valid ref with an optional OT edition | active | zod parse w/ fallback | ui | 2026-07-06 |
 | Tutorial seen | localStorage `gr:tutorialSeen` | `off` (unset) | `on` \| `off` — first-launch step-through tour (TutorialModal), teaches vocab mode in the Both view; persisted the moment the tour first auto-shows (fire-once), not only on dismissal, so an un-dismissed tour never re-fires after an app update; "Replay tour" in Settings reopens without resetting this flag | active | zod parse w/ fallback | ui | 2026-07-20 |
 | Search result cap | const `SEARCH_RESULT_CAP` | 300 | int > 0 | active | asserted in tests | search | 2026-07-06 |
 | Strong's result cap | const `STRONGS_RESULT_CAP` | 40 | int > 0 | active | asserted in tests | search | 2026-07-06 |

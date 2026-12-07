@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { Testament } from '@/domain/schema';
-import { bookInfo, booksOf } from '@/io/books';
+import { booksOf } from '@/io/books';
+import { LXX_BOOKS } from '@/io/lxxBooks';
 import { useAppStore } from '@/state/store';
 import { useSheetDrag } from './useSheetDrag';
 
@@ -8,8 +9,9 @@ import { useSheetDrag } from './useSheetDrag';
  * Book/chapter selector — a modal sheet with a testament segmented control,
  * book grid, then chapter grid. Two taps from anywhere to any chapter.
  */
-export function BookPicker() {
+export function BookPicker({ initialEdition }: { initialEdition?: 'hebrew' | 'lxx' } = {}) {
   const currentTestament = useAppStore((s) => s.testament);
+  const currentEdition = useAppStore((s) => s.edition);
   const currentBookNum = useAppStore((s) => s.bookNum);
   // The chapter actually scrolled to, not just last-navigated (FL-008) — so
   // the highlight below follows continuous-scroll reading, not just taps.
@@ -17,12 +19,19 @@ export function BookPicker() {
   const navigate = useAppStore((s) => s.navigate);
   const openPanel = useAppStore((s) => s.openPanel);
 
-  const [testament, setTestament] = useState<Testament>(currentTestament);
+  const [edition, setEdition] = useState<'gnt' | 'hebrew' | 'lxx'>(
+    initialEdition ?? (currentTestament === 'gnt' ? 'gnt' : currentEdition),
+  );
+  const testament: Testament = edition === 'gnt' ? 'gnt' : 'ot';
+  const books = edition === 'lxx' ? LXX_BOOKS : booksOf(testament);
+  const isCurrentEdition = testament === currentTestament && (testament === 'gnt' || edition === currentEdition);
+  const goTo = (num: number, chapter: number) =>
+    navigate(testament, num, chapter, undefined, edition === 'lxx' ? 'lxx' : 'hebrew');
   const [bookNum, setBookNum] = useState<number | null>(null);
 
   const { grabberProps, sheetStyle } = useSheetDrag(() => openPanel('none'));
 
-  const book = bookNum != null ? bookInfo(testament, bookNum) : undefined;
+  const book = books.find((b) => b.num === bookNum);
 
   return (
     <div className="sheet-backdrop" onClick={() => openPanel('none')}>
@@ -45,36 +54,31 @@ export function BookPicker() {
           </button>
         </div>
         <div className="segmented" role="tablist" aria-label="Testament">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={testament === 'ot'}
-            className={testament === 'ot' ? 'on' : ''}
-            onClick={() => {
-              setTestament('ot');
-              setBookNum(null);
-            }}
-          >
-            Hebrew OT
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={testament === 'gnt'}
-            className={testament === 'gnt' ? 'on' : ''}
-            onClick={() => {
-              setTestament('gnt');
-              setBookNum(null);
-            }}
-          >
-            Greek NT
-          </button>
+          {([
+            ['hebrew', 'Hebrew OT'],
+            ['lxx', 'Greek OT (LXX)'],
+            ['gnt', 'Greek NT'],
+          ] as const).map(([id, label]) => (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              aria-selected={edition === id}
+              className={edition === id ? 'on' : ''}
+              onClick={() => {
+                setEdition(id);
+                setBookNum(null);
+              }}
+            >
+              {label}
+            </button>
+          ))}
         </div>
 
         {!book ? (
           <div className="grid books">
-            {booksOf(testament).map((b) => {
-              const isCurrent = testament === currentTestament && b.num === currentBookNum;
+            {books.map((b) => {
+              const isCurrent = isCurrentEdition && b.num === currentBookNum;
               return (
                 <button
                   key={b.num}
@@ -83,7 +87,7 @@ export function BookPicker() {
                   aria-current={isCurrent ? 'true' : undefined}
                   onClick={() => {
                     if (b.chapters === 1) {
-                      navigate(testament, b.num, 1);
+                      goTo(b.num, 1);
                     } else {
                       setBookNum(b.num);
                     }
@@ -105,7 +109,7 @@ export function BookPicker() {
             <div className="grid chapters">
               {Array.from({ length: book.chapters }, (_, i) => i + 1).map((c) => {
                 const isCurrent =
-                  testament === currentTestament &&
+                  isCurrentEdition &&
                   book.num === currentBookNum &&
                   c === currentVisibleChapter;
                 return (
@@ -114,7 +118,7 @@ export function BookPicker() {
                     type="button"
                     className={isCurrent ? 'cell num current' : 'cell num'}
                     aria-current={isCurrent ? 'true' : undefined}
-                    onClick={() => navigate(testament, book.num, c)}
+                    onClick={() => goTo(book.num, c)}
                   >
                     {c}
                   </button>

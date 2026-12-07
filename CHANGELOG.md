@@ -5,6 +5,11 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+### Added
+
+- Greek Old Testament reading preview for Genesis, Psalms, and Jeremiah in
+  Swete’s Septuagint, with native references and Hebrew/Greek chapter switching.
+
 ### Changed
 
 - Quick double-tap now toggles known words with vocabulary mode on in every

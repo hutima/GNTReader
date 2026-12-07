@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { ReadingChapter, ReadingToken } from '@/domain/schema';
 import { bookInfo } from '@/io/books';
+import { LXX_BOOKS } from '@/io/lxxBooks';
 import { loadChapter, prefetchAdjacent } from '@/io/sources';
 import { useAppStore } from '@/state/store';
 import {
@@ -56,7 +57,9 @@ function verseVisualRect(verseEl: HTMLElement): { top: number; bottom: number } 
 }
 
 export function Reader() {
-  const { testament, bookNum, chapter, targetVerse, displayMode, selectedToken } = useAppStore();
+  const { testament, edition, bookNum, chapter, targetVerse, displayMode, selectedToken } = useAppStore();
+  const lxx = testament === 'ot' && edition === 'lxx';
+  const mode = lxx ? 'original' : displayMode;
   const selectToken = useAppStore((s) => s.selectToken);
   const clearTargetVerse = useAppStore((s) => s.clearTargetVerse);
   const syntaxHighlight = useAppStore((s) => s.syntaxHighlight);
@@ -119,7 +122,7 @@ export function Reader() {
    *  and re-enables capture. */
   const compensatedScrollTopRef = useRef<number | null>(null);
 
-  const book = bookInfo(testament, bookNum);
+  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum);
   const maxChapter = book?.chapters ?? 1;
 
   /** Record the top-most visible chapter and its offset so a prepend or a trim
@@ -224,23 +227,25 @@ export function Reader() {
   // Anchor load: navigation resets the range to the selected chapter.
   useEffect(() => {
     const mySeq = ++seq.current;
+    let cancelled = false;
     busyRef.current = false;
     anchorRef.current = null;
     setLoading(true);
     setError(null);
-    loadChapter(testament, bookNum, chapter)
+    loadChapter(testament, bookNum, chapter, edition)
       .then((ch) => {
-        if (seq.current !== mySeq) return;
+        if (cancelled || seq.current !== mySeq) return;
         setChapters([ch]);
         setLoading(false);
-        prefetchAdjacent(testament, bookNum, chapter);
+        prefetchAdjacent(testament, bookNum, chapter, edition);
       })
       .catch((e: unknown) => {
-        if (seq.current !== mySeq) return;
+        if (cancelled || seq.current !== mySeq) return;
         setError(e instanceof Error ? e.message : String(e));
         setLoading(false);
       });
-  }, [testament, bookNum, chapter]);
+    return () => { cancelled = true; };
+  }, [testament, bookNum, chapter, edition]);
 
   const extend = useCallback(
     (direction: 'up' | 'down') => {
@@ -252,7 +257,7 @@ export function Reader() {
           direction === 'up' ? current[0]!.chapter - 1 : current[current.length - 1]!.chapter + 1;
         if (next < 1 || next > maxChapter) return current;
         busyRef.current = true;
-        void loadChapter(testament, bookNum, next)
+        void loadChapter(testament, bookNum, next, edition)
           .then((ch) => {
             if (seq.current !== mySeq) return;
             setChapters((cs) => {
@@ -274,18 +279,18 @@ export function Reader() {
               captureAnchor();
               return out;
             });
-            prefetchAdjacent(testament, bookNum, next);
+            prefetchAdjacent(testament, bookNum, next, edition);
           })
           .catch(() => {
             /* stay at the current range; a retry happens on next intersection */
           })
           .finally(() => {
-            busyRef.current = false;
+            if (seq.current === mySeq) busyRef.current = false;
           });
         return current;
       });
     },
-    [testament, bookNum, maxChapter, captureAnchor],
+    [testament, bookNum, maxChapter, captureAnchor, edition],
   );
 
   // Keep the anchored chapter visually fixed across prepends and trims.
@@ -313,7 +318,7 @@ export function Reader() {
   // that are already intersecting, which a persisting observer never
   // re-fires for, so a newly opened chapter pulls in its neighbours
   // immediately.
-  const anchorKey = `${testament}/${bookNum}/${chapter}`;
+  const anchorKey = `${testament}/${edition}/${bookNum}/${chapter}`;
   const rangeKey = chapters.length
     ? `${anchorKey}:${chapters[0]!.chapter}-${chapters[chapters.length - 1]!.chapter}`
     : anchorKey;
@@ -401,7 +406,7 @@ export function Reader() {
 
   // Search/Strong's click-through: scroll the target verse into view.
   useEffect(() => {
-    if (!chapters.length || targetVerse == null) return;
+    if (targetVerse == null || !chapters.some((item) => item.chapter === chapter)) return;
     const el = document.getElementById(`v-${chapter}-${targetVerse}`);
     if (el) el.scrollIntoView({ block: 'center' });
     clearTargetVerse();
@@ -486,7 +491,7 @@ export function Reader() {
                 {data.book} {data.chapter}
               </h2>
               <p
-                className={`verses mode-${displayMode}`}
+                className={`verses mode-${mode}`}
                 lang={data.language === 'hbo' ? 'he' : 'el'}
               >
                 {data.verses.map((v, index) => (
@@ -494,7 +499,7 @@ export function Reader() {
                     key={v.id}
                     verse={v}
                     atChapterStart={index === 0}
-                    mode={displayMode}
+                    mode={mode}
                     selectedId={selectedToken?.id ?? null}
                     selectedClauseId={selectedClauseId}
                     syntaxOn={syntaxHighlight}

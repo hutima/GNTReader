@@ -67,6 +67,17 @@ export const VerseView = memo(function VerseView({
   onMark,
   onSelect,
 }: Props) {
+  if (verse.editionText) {
+    const { label, heading, text } = verse.editionText;
+    return (
+      <span className="verse" id={`v-${verse.chapter}-${label}`}>
+        {heading && <span className="lxx-heading grc">{heading}</span>}
+        <sup className="verse-num">{label}</sup>
+        <span className="grc">{text}</span>{' '}
+      </span>
+    );
+  }
+
   const rtl = verse.language === 'hbo' && mode !== 'gloss';
   const dir = rtl ? 'rtl' : 'ltr';
   // Vocabulary marking / known-styling apply where glosses are in play.
