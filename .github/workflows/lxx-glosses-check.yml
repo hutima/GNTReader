@@ -1,9 +1,11 @@
-name: LXX gloss validation
+name: LXX reading validation
 on:
   pull_request:
     paths:
       - 'src/**'
       - 'public/lxx-morph/**'
+      - 'public/wordstudy/**'
+      - 'docs/verification/lxx-crosswalk-coverage.json'
       - 'scripts/generate/**'
       - 'tests/**'
       - 'docs/verification/lxx-glosses-smoke.mjs'
@@ -26,16 +28,20 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: node --import tsx --test scripts/generate/lxx-glosses.test.mjs
+      - run: node --import tsx --test scripts/generate/lxx-crosswalk.test.mjs
       - run: npm run generate:lxx-glosses
       - run: git diff --exit-code -- src/io/lxx-glosses
+      - run: npm run generate:lxx-crosswalk
+      - run: git diff --exit-code -- src/io/lxxCrosswalkData.json docs/verification/lxx-crosswalk-coverage.json
       - run: npm run build
-      - name: Prepare pinned Swete mirror
+      - name: Prepare pinned corpus mirrors
         run: |
-          mkdir -p dist/lxx
+          mkdir -p dist/lxx dist/gnt
           for work in 001 027 049; do
             name="tlg0527.tlg${work}.1st1K-grc1.xml"
             curl -fLsS --retry 3 "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527/tlg${work}/${name}" -o "dist/lxx/${name}"
           done
+          curl -fLsS --retry 3 "https://raw.githubusercontent.com/Clear-Bible/macula-greek/8423afe47b9e8f24b7772e808af45c7159a6fe7e/SBLGNT/lowfat/01-matthew.xml" -o dist/gnt/01-matthew.xml
       - run: npm install --no-save --package-lock=false playwright-core@1.51.1
       - run: npx playwright-core install --with-deps chromium
       - run: node docs/verification/lxx-glosses-smoke.mjs

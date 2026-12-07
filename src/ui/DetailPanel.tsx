@@ -3,6 +3,7 @@ import {
   loadSupplementalDefinition,
   type SupplementalDefinition,
 } from '@/io/lexiconDefinitions';
+import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
 import { lxxGlossForToken, LXX_GLOSS_SOURCE_URL } from '@/io/lxxGlosses';
 import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
@@ -12,6 +13,7 @@ import { HelpTerm } from './HelpTerm';
 import { useSheetDrag } from './useSheetDrag';
 import { humanizeClauseRule, roleClass, roleLabel } from './syntax';
 import { lexemeKey, parseKey } from './vocab';
+import { LxxNtSection } from './LxxNtSection';
 import { WordStudySection } from './WordStudySection';
 
 /**
@@ -80,6 +82,7 @@ export function DetailPanel() {
     : null;
   const chips = morphChips(token);
   const lxx = token.lxxAnnotation;
+  const ntMatch = ntLexemeForLxxToken(token);
   const lxxGloss = lxxGlossForToken(token);
 
   const lexKey = lexemeKey(token);
@@ -242,6 +245,7 @@ export function DetailPanel() {
           </dd>
         </div>
       </dl>
+      {ntMatch && <LxxNtSection key={ntMatch.strong} match={ntMatch} />}
       {!lxx && <WordStudySection token={token} openStrongs={openStrongs} />}
     </>
   );
