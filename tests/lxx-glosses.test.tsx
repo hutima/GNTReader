@@ -1,0 +1,63 @@
+import { fireEvent, render, screen } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
+import type { ReadingToken, ReadingVerse } from '@/domain/schema';
+import { LXX_SOURCE } from '@/io/lxxBooks';
+import { lxxGlossForToken } from '@/io/lxxGlosses';
+import { VerseView } from '@/ui/VerseView';
+
+function token(overrides: Partial<ReadingToken> = {}): ReadingToken {
+  return {
+    id: 'one', sourceId: LXX_SOURCE, testament: 'ot', language: 'grc',
+    book: 'Genesis', bookNum: 1, chapter: 1, verse: 1, wordIndex: 1,
+    subIndex: 0, surface: 'ἀρχῇ', lemma: 'ἀρχή', pos: 'noun',
+    provenance: 'converted', lxxAnnotation: { parsing: 'fem dat sg', confidence: 'high', verseLabel: '1a' },
+    ...overrides,
+  };
+}
+
+describe('Swete dictionary glosses', () => {
+  it('resolves the exact accented lemma and POS for all three pilot books', () => {
+    expect(lxxGlossForToken(token())).toBe('beginning');
+    expect(lxxGlossForToken(token({ lemma: 'ἀρχή' }))).toBe('beginning');
+    expect(lxxGlossForToken(token({ bookNum: 19, lemma: 'μακάριος', pos: 'adjective' }))).toBe('blessed');
+    expect(lxxGlossForToken(token({ bookNum: 24, lemma: 'λόγος' }))).toBe('word');
+    expect(lxxGlossForToken(token({ lemma: 'ποιέω', pos: 'participle' }))).toBe('to do/make');
+    expect(lxxGlossForToken(token({ pos: 'verb' }))).toBeUndefined();
+    expect(lxxGlossForToken(token({ lemma: 'αρχη' }))).toBeUndefined();
+    expect(lxxGlossForToken(token({ bookNum: 2 }))).toBeUndefined();
+    expect(lxxGlossForToken(token({ sourceId: 'other' }))).toBeUndefined();
+    expect(lxxGlossForToken(token({ lxxAnnotation: { parsing: '', confidence: 'low', verseLabel: '1a' } }))).toBeUndefined();
+  });
+
+  it('keeps native labels, punctuation and unglossed Greek in all display modes', () => {
+    const known = token();
+    const missing = token({ id: 'two', wordIndex: 2, lemma: 'ἄγνωστον-test', surface: 'ἄγνωστον' });
+    const verse: ReadingVerse = {
+      id: 'verse', ref: 'Genesis 1:1a', sourceId: LXX_SOURCE, testament: 'ot', language: 'grc',
+      book: 'Genesis', bookNum: 1, chapter: 1, verse: 1, tokens: [known, missing],
+      editionText: { label: '1a', text: 'ἀρχῇ, ἄγνωστον. καί', heading: 'Ἐν', display: 'ἀρχῇ, ἄγνωστον. καί' },
+    };
+    const onSelect = vi.fn();
+    const props = {
+      verse, selectedId: 'one', selectedClauseId: null, syntaxOn: false, vocabOn: false,
+      holdToSelect: true, knownLexemes: new Set<string>(), knownParses: new Set<string>(),
+      onMark: vi.fn(), onSelect,
+    };
+    const { container, rerender } = render(<VerseView {...props} mode="original" />);
+    expect(container.querySelector('.verse')?.id).toBe('v-1-1a');
+    expect(screen.getByText('1a')).toBeInTheDocument();
+    expect(container.textContent).toContain('ἀρχῇ, ἄγνωστον. καί');
+    expect(screen.queryByText('beginning')).not.toBeInTheDocument();
+    rerender(<VerseView {...props} mode="both" />);
+    expect(screen.getByText('beginning')).toHaveClass('under');
+    expect(screen.getByText('ἀρχῇ')).toBeInTheDocument();
+    expect(screen.getByText('ἄγνωστον')).toBeInTheDocument();
+    expect(container.querySelectorAll('.under')).toHaveLength(1);
+    rerender(<VerseView {...props} mode="gloss" />);
+    expect(screen.queryByText('ἀρχῇ')).not.toBeInTheDocument();
+    expect(container.textContent).toContain('beginning, ἄγνωστον. καί');
+    fireEvent.click(screen.getByText('beginning'));
+    expect(onSelect).toHaveBeenCalledWith(known);
+    expect(container.querySelector('.token.selected')).toBeInTheDocument();
+  });
+});
