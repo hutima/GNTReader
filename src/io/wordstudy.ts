@@ -95,6 +95,31 @@ export function wordStudyForToken(
   return null;
 }
 
+/** Combine only buckets already verified as one lexeme by the crosswalk. */
+export function wordStudyForStrongFamily(
+  data: WordStudyData,
+  strongFamily: readonly string[],
+): WordStudyEntry | null {
+  const entries = [...new Set(strongFamily.map(normalizeStrong))].map(strong => data.strongs[strong]);
+  const [primary] = entries;
+  if (!primary || entries.some(entry => !entry)) return null;
+
+  const glosses = new Map<string, WordStudyEntry['g'][number]>();
+  for (const entry of entries) {
+    for (const [gloss, count] of entry.g) {
+      const key = gloss.toLowerCase();
+      const group = glosses.get(key);
+      if (group) group[1] += count;
+      else glosses.set(key, [gloss, count]);
+    }
+  }
+  return {
+    ...primary,
+    t: entries.reduce((total, entry) => total + entry.t, 0),
+    g: [...glosses.values()].sort(([a, aCount], [b, bCount]) => bCount - aCount || a.localeCompare(b)),
+  };
+}
+
 /** Test hook. */
 export function clearWordStudyCache(): void {
   cache = undefined;

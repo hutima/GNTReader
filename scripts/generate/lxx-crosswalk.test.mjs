@@ -89,3 +89,54 @@ test('does not link proper names or LXX vocabulary with no NT occurrences', () =
   assert.equal(match('Ἡρώδης', 'propernoun').status, 'ambiguous');
   assert.equal(match('ἀδελφότης', 'noun').status, 'unmatched');
 });
+
+test('combines explicit inflection buckets with the same MACULA lemma and full counts', () => {
+  const rows = [row('G1510', 'εἰμί', 'G:V'),
+    row('G2258', 'ἦν', 'G:V', 'G2258 = a Form of', 'G1510'),
+    row('G6040', 'ἐμμί', 'G:V', 'G6040 = a Spelling of', 'G1510')];
+  const tokens = [token('εἰμί', '1510'), token('εἰμί', '2258', 'verb', 2),
+    token('εἰμί', '2258', 'verb', 1, 2)];
+  const study = { 1510: { t: 1 }, 2258: { t: 2 } };
+  assert.deepEqual(makeMatcher(rows, tokens, study)('εἰμί', 'verb'), {
+    status: 'matched', strong: '1510',
+    target: ['εἰμί', 'G1510', 3, [[1, 1, 1], [2, 1, 1], [1, 1, 2]], ['1510', '2258']],
+  });
+  assert.deepEqual(makeMatcher(rows, tokens, study)('ἐμμί', 'verb'), makeMatcher(rows, tokens, study)('εἰμί', 'verb'));
+  assert.equal(makeMatcher(rows, tokens, study)('ἦν', 'verb').status, 'ambiguous');
+  assert.equal(makeMatcher(rows, [...tokens, token('ἵημι', '2258')], { ...study, 2258: { t: 3 } })('εἰμί', 'verb').status, 'ambiguous');
+  assert.equal(makeMatcher(rows, tokens, { ...study, 2258: { t: 3 } })('εἰμί', 'verb').status, 'ambiguous');
+});
+
+test('uses an audited spelling and TBESG relationship to admit a suppletive bucket', () => {
+  const rows = [row('G3004', 'λέγω', 'G:V'), row('G2036', 'εἶπον', 'G:V')];
+  const nt = createNtIndex([token('λέγω', '3004'), token('λέγω', '2036', 'verb', 2)]);
+  const study = { 3004: { t: 1 }, 2036: { t: 1 } };
+  const review = [{ lemma: 'λέγω', pos: 'verb', forms: { 2036: ['εἶπον', 'G2036', ''] } }];
+  assert.equal(createMatcher(parseStepLexicon(rows.join('\n')), nt, study)('λέγω', 'verb').status, 'ambiguous');
+  assert.equal(createMatcher(parseStepLexicon(rows.join('\n')), nt, study, review)('λέγω', 'verb').target[2], 2);
+  const changed = [rows[0], row('G2036', 'ἔρχομαι', 'G:V')];
+  assert.equal(createMatcher(parseStepLexicon(changed.join('\n')), nt, study, review)('λέγω', 'verb').status, 'ambiguous');
+});
+
+test('applies audited POS compatibility while keeping actual single-word homographs separate', () => {
+  const rows = [row('G2532', 'καί', 'G:CONJ'), row('G1499', 'εἰ καί', 'G:CONJ')];
+  const nt = createNtIndex([token('καί', '2532', 'conjunction'), token('καί', '2532', 'adverb')]);
+  const review = [{ lemma: 'καί', pos: 'conjunction', alternatePos: ['adverb'] }];
+  const study = { 2532: { t: 2 } };
+  const match = createMatcher(parseStepLexicon(rows.join('\n')), nt, study, review);
+  assert.equal(match('καί', 'conjunction').target[2], 2);
+  assert.equal(match('καί', 'adverb').strong, '2532');
+  const homograph = [...rows, row('G7999', 'καί', 'G:ADV')];
+  assert.equal(createMatcher(parseStepLexicon(homograph.join('\n')), nt, study, review)('καί', 'conjunction').status, 'ambiguous');
+});
+
+test('verifies a Greek headword with a Hebrew TBESG cross-reference on its own Greek ID', () => {
+  const rows = [row('G1484', 'ἔθνος', 'G:N', 'G1484 = the Greek of', 'H1471G'),
+    row('G6001', 'λαός', 'G:N', 'G6001 = the Greek of', 'H1471G')];
+  const tokens = [token('ἔθνος', '1484', 'noun'), token('λαός', '6001', 'noun')];
+  const study = { 1484: { t: 1 }, 6001: { t: 1 } };
+  assert.equal(makeMatcher(rows, tokens, study)('ἔθνος', 'noun').strong, '1484');
+  assert.equal(makeMatcher(rows, tokens, study)('λαός', 'noun').strong, '6001');
+  assert.equal(makeMatcher(rows, tokens, study)('ἔθνος', 'adjective').status, 'unmatched');
+  assert.equal(makeMatcher(rows, [token('ἔθνος', '6001', 'noun')], study)('ἔθνος', 'noun').status, 'ambiguous');
+});

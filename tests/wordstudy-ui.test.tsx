@@ -193,3 +193,25 @@ describe('WordStudySection', () => {
     await screen.findByText(/couldn’t be loaded/);
   });
 });
+
+it('combines verified Strong’s buckets in an LXX word study', async () => {
+  stubWordStudy({
+    meta: metaFixture(),
+    strongs: {
+      3004: { t: 3, g: [['say', 2]], r: 'root', dt: 'a primary verb' },
+      2036: { t: 5, g: [['Say', 1], ['said', 4]] },
+    },
+    lemmas: {},
+  });
+  render(<WordStudySection
+    token={{ language: 'grc', lemma: 'λέγω', strong: '3004' }}
+    strongFamily={['3004', '2036']}
+    openStrongs={vi.fn()}
+  />);
+  expect(await screen.findByText('8×')).toBeInTheDocument();
+  const user = userEvent.setup();
+  await user.click(screen.getByText('All 2 glosses'));
+  const table = screen.getByRole('table');
+  expect(within(table).getByText('said').closest('tr')).toHaveTextContent('4');
+  expect(within(table).getByText('say').closest('tr')).toHaveTextContent('3');
+});

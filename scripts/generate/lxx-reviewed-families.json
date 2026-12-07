@@ -1,0 +1,91 @@
+[
+  {
+    "lemma": "ὁ",
+    "pos": "article",
+    "forms": {
+      "5120": [
+        "τοῦ",
+        "G3588",
+        "a Form of"
+      ]
+    },
+    "note": "TBESG marks G5120 as demonstrative, but the sole MACULA token is the genitive article τοῦ, tagged det and lemmatized ὁ. TBESG explicitly points it to G3588."
+  },
+  {
+    "lemma": "λέγω",
+    "pos": "verb",
+    "forms": {
+      "2036": [
+        "εἶπον",
+        "G2036",
+        ""
+      ],
+      "2046": [
+        "ἐρῶ",
+        "G2036",
+        "a Form of"
+      ]
+    },
+    "note": "MACULA lemmatizes both buckets under λέγω. They carry its suppletive forms, including εἶπον (aorist) and ἐρῶ (future). TBESG/Strong separates the εἶπον family and lists ἐρῶ under it."
+  },
+  {
+    "lemma": "σύ",
+    "pos": "pronoun",
+    "forms": {
+      "5209": [
+        "ὑμᾶς",
+        "G4771",
+        "a Form of"
+      ]
+    },
+    "note": "TBESG names ὑμᾶς as a form of G4771 with an empty morphology code. Every MACULA G5209 token is the accusative plural personal pronoun ὑμᾶς, lemmatized σύ."
+  },
+  {
+    "lemma": "καί",
+    "pos": "conjunction",
+    "alternatePos": [
+      "adverb"
+    ],
+    "note": "MACULA tags the additive use (‘also’, ‘even’) as adverbial. Both uses belong to G2532 and use the same lemma and surface spelling with contextual accentuation."
+  },
+  {
+    "lemma": "ὅτι",
+    "pos": "conjunction",
+    "alternatePos": [
+      "adverb"
+    ],
+    "note": "MACULA uses both tags for the same G3754 conjunction. TBESG shares the unified ID across its uses in content and causal clauses."
+  },
+  {
+    "lemma": "αὐτός",
+    "pos": "pronoun",
+    "alternatePos": [
+      "adjective"
+    ],
+    "note": "The adjectival/intensive and personal pronoun uses belong to TBESG G0846 and occupy the MACULA G846 bucket with the same inflecting headword."
+  },
+  {
+    "lemma": "ἰδού",
+    "pos": "interjection",
+    "alternatePos": [
+      "particle"
+    ],
+    "note": "MACULA uses both labels for the same presentative G2400. TBESG labels it as an interjection."
+  },
+  {
+    "lemma": "δέ",
+    "pos": "conjunction",
+    "alternatePos": [
+      "particle"
+    ],
+    "note": "The LXX analysis can label postpositive δέ as a particle. MACULA and TBESG tag the same G1161 connective as a conjunction."
+  },
+  {
+    "lemma": "γάρ",
+    "pos": "conjunction",
+    "alternatePos": [
+      "particle"
+    ],
+    "note": "The LXX analysis can label postpositive γάρ as a particle. MACULA and TBESG tag the same G1063 connective as a conjunction."
+  }
+]

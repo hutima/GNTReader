@@ -44,10 +44,13 @@ export function parseStepLexicon(text) {
     const [extended, disambiguation, unified, head, , morph] = line.split('\t');
     if (!stepId.test(extended) || !head) continue;
     const [disambiguated, relation] = (disambiguation ?? '').split(/\s*=\s*/u);
+    // A phrase such as εἰ καί is a different lookup unit from its
+    // component καί. Still retain its ID for detecting mixed NT buckets.
+    const phrase = head.trim().split(/\s+/u);
     const parts = (morph ?? '').split(/\s*[/+]\s*(?=[A-Z]:)/u).map(part =>
       positions[/^G:([A-Z]+)(?:-|$)/u.exec(part)?.[1]]);
     const row = {
-      extended: normalizeStrong(extended), disambiguated, unified, relation,
+      extended: normalizeStrong(extended), disambiguated, unified, relation, head,
       pos: parts.every(Boolean) ? parts : [],
       single: headword.test(head),
     };
@@ -55,6 +58,7 @@ export function parseStepLexicon(text) {
     collect(byDisambiguated, disambiguated, row);
     // Recognizable components of compound/alternate labels can block a match.
     // They cannot establish identity on their own.
+    if (phrase.length > 1 && phrase.every(part => headword.test(part))) continue;
     for (const part of head.split(/[,;=\s]+/u).filter(part => headword.test(part))) {
       collect(byHead, foldedLemma(part), { row, lemma: accentedGreekLemma(part) });
     }
@@ -74,11 +78,15 @@ function stepIdentity(index, row, pos) {
       row.relation === 'a Spelling of') return base.unified;
 }
 
-function localIdentity(index, lemma, pos) {
+function stepHeadCandidates(index, lemma, pos) {
   const exact = (index.byHead.get(foldedLemma(lemma)) ?? [])
     .filter(head => head.lemma === accentedGreekLemma(lemma))
     .map(head => head.row);
-  const candidates = exact.filter(row => !row.pos.length || row.pos.includes(pos));
+  return exact.filter(row => !row.pos.length || row.pos.includes(pos));
+}
+
+function localIdentity(index, lemma, pos) {
+  const candidates = stepHeadCandidates(index, lemma, pos);
   if (!candidates.length) return { status: 'unmatched' };
   const identities = new Set(candidates.map(row => stepIdentity(index, row, pos)));
   if (identities.size !== 1 || identities.has(undefined)) return { status: 'ambiguous' };
@@ -114,7 +122,95 @@ export function createNtIndex(tokens) {
   return { byStrong, byHead };
 }
 
-export function createMatcher(step, nt, wordStudy) {
+function verseExamples(groups) {
+  const byBook = new Map();
+  const seen = new Set();
+  for (const group of groups) for (const verses of group.refs.values()) for (const ref of verses) {
+    const key = ref.join(':');
+    if (seen.has(key)) continue;
+    seen.add(key);
+    collect(byBook, ref[0], ref);
+  }
+  const books = [...byBook.entries()].sort(([a], [b]) => a - b)
+    .map(([, verses]) => verses.sort((a, b) => a[1] - b[1] || a[2] - b[2]));
+  const examples = [];
+  for (let i = 0; i < 3 && examples.length < 3; i++) {
+    for (const verses of books) {
+      if (verses[i]) examples.push(verses[i]);
+      if (examples.length === 3) break;
+    }
+  }
+  return examples;
+}
+
+function isFamilyRow(step, row, base, pos, reviewed) {
+  if (stepIdentity(step, row, pos) === base.unified) return true;
+  if (!row.single || !stepId.test(row.disambiguated) ||
+      step.byDisambiguated.get(row.disambiguated)?.length !== 1) return false;
+  if (row.relation === 'a Form of' && row.unified === base.unified && row.pos.includes(pos)) return true;
+  return reviewed && row.head.normalize('NFC') === reviewed[0].normalize('NFC') &&
+    row.unified === reviewed[1] && row.relation === reviewed[2];
+}
+
+function familyMatch(step, nt, wordStudy, byUnified, lemma, pos, review) {
+  const lexicalPos = review?.pos ?? pos;
+  const identity = localIdentity(step, lemma, lexicalPos);
+  if (!identity.unified) return;
+  const base = step.byDisambiguated.get(identity.unified)[0];
+  if (accentedGreekLemma(base.head) !== accentedGreekLemma(lemma)) return;
+  const positions = [lexicalPos, ...(review?.alternatePos ?? [])];
+  const keys = positions.map(candidate => greekLexicalKey(lemma, candidate));
+  const ids = new Set(positions.flatMap(candidate => [...(nt.byHead.get(greekLexicalKey(lemma, candidate)) ?? [])]));
+  for (const group of byUnified.get(identity.unified) ?? []) ids.add(group.strong);
+  if ((ids.size < 2 && !review) || !ids.has(base.extended)) return;
+  for (const candidate of positions) {
+    if (candidate === lexicalPos) continue;
+    const alternate = localIdentity(step, lemma, candidate);
+    if (alternate.status === 'ambiguous' || (alternate.unified && alternate.unified !== identity.unified)) return;
+  }
+  const members = [base.extended, ...[...ids].filter(id => id !== base.extended).sort()];
+  const groups = [];
+  for (const id of members) {
+    const group = nt.byStrong.get(id);
+    const rows = step.byExtended.get(id) ?? [];
+    // Every token in each bucket must have this same MACULA lemma and a
+    // compatible lexical POS. Mixed buckets cannot supply full totals.
+    if (!group || wordStudy[id]?.t !== group.count ||
+        [...group.forms.keys()].some(key => !keys.includes(key)) ||
+        !rows.length || rows.some(row => !isFamilyRow(step, row, base, lexicalPos, review?.forms?.[id]))) return;
+    groups.push(group);
+  }
+  const total = groups.reduce((sum, group) => sum + group.count, 0);
+  const target = [base.head.normalize('NFC'), base.unified, total, verseExamples(groups)];
+  if (members.length > 1) target.push(members);
+  return { status: 'matched', strong: base.extended, target };
+}
+
+// TBESG sometimes points a Greek lexeme's unified ID at a Hebrew entry.
+// Accept only the independently verified Greek bucket in this case. A
+// shared Hebrew ID is never evidence that two Greek headwords are synonyms.
+function greekOfMatch(step, nt, wordStudy, lemma, pos, exactIds) {
+  if (exactIds?.size !== 1) return;
+  const candidates = stepHeadCandidates(step, lemma, pos);
+  if (candidates.length !== 1) return;
+  const [row] = candidates;
+  const group = nt.byStrong.get(row.extended);
+  if (row.relation !== 'the Greek of' || !/^H\d{4}[A-Z]?$/u.test(row.unified) ||
+      !row.single || !row.pos.includes(pos) || !stepId.test(row.disambiguated) ||
+      step.byDisambiguated.get(row.disambiguated)?.length !== 1 ||
+      step.byExtended.get(row.extended)?.length !== 1 || !exactIds.has(row.extended) ||
+      !group || group.forms.size !== 1 || wordStudy[row.extended]?.t !== group.count) return;
+  const [{ lemma: ntLemma }] = group.forms.values();
+  return {
+    status: 'matched',
+    strong: row.extended,
+    target: [ntLemma.normalize('NFC'), row.unified, group.count, verseExamples([group])],
+  };
+}
+
+export function createMatcher(step, nt, wordStudy, reviews = []) {
+  const reviewedByKey = new Map(reviews.flatMap(review =>
+    [review.pos, ...(review.alternatePos ?? [])].map(pos => [greekLexicalKey(review.lemma, pos), review])));
   const byUnified = new Map();
   const proven = new Map();
   for (const group of nt.byStrong.values()) {
@@ -134,31 +230,33 @@ export function createMatcher(step, nt, wordStudy) {
     // A bucket with a conflicting TBESG identity or undocumented relation
     // cannot supply a trustworthy total, even when the headword agrees.
     if (relatedRows.some(row => stepIdentity(step, row, pos) !== identity.unified)) continue;
-    const refs = [...group.refs.values()];
-    const examples = [];
-    for (let i = 0; i < 3 && examples.length < 3; i++) {
-      for (const verses of refs) {
-        if (verses[i]) examples.push(verses[i]);
-        if (examples.length === 3) break;
-      }
-    }
-    proven.set(group.strong, [lemma.normalize('NFC'), identity.unified, group.count, examples]);
+    proven.set(group.strong, [lemma.normalize('NFC'), identity.unified, group.count, verseExamples([group])]);
   }
   return (lemma, rawPos) => {
     const pos = greekLexicalPos(rawPos);
-    const exactIds = nt.byHead.get(greekLexicalKey(lemma, pos));
+    const key = greekLexicalKey(lemma, pos);
+    const exactIds = nt.byHead.get(key);
     if (pos === 'propernoun' || pos === 'unknown') {
       return { status: exactIds ? 'ambiguous' : 'unmatched' };
     }
     const identity = localIdentity(step, lemma, pos);
-    if (!identity.unified) return { status: exactIds ? 'ambiguous' : identity.status };
+    const family = familyMatch(step, nt, wordStudy, byUnified, lemma, pos, reviewedByKey.get(key));
+    if (family) return family;
+    if (!identity.unified) {
+      return greekOfMatch(step, nt, wordStudy, lemma, pos, exactIds) ??
+        { status: exactIds ? 'ambiguous' : identity.status };
+    }
     const groups = byUnified.get(identity.unified) ?? [];
     if (!groups.length) return { status: exactIds ? 'ambiguous' : 'unmatched' };
     const [group] = groups;
     const target = proven.get(group.strong);
     if (groups.length !== 1 || !target || (exactIds && (exactIds.size !== 1 || !exactIds.has(group.strong))) ||
         !group.forms.has(greekLexicalKey(target[0], pos))) return { status: 'ambiguous' };
-    return { status: 'matched', strong: group.strong, target };
+    // An LXX spelling alias that resolves via the single-bucket path
+    // must still use the same complete NT study as the canonical headword.
+    const canonicalFamily = familyMatch(step, nt, wordStudy, byUnified, target[0], pos,
+      reviewedByKey.get(greekLexicalKey(target[0], pos)));
+    return canonicalFamily ?? { status: 'matched', strong: group.strong, target };
   };
 }
 
@@ -194,7 +292,15 @@ async function main() {
       globalThis.gc?.();
     }
   }
-  const match = createMatcher(step, createNtIndex(tokens), wordStudy.strongs);
+  const reviews = JSON.parse(fromRepo('scripts/generate/lxx-reviewed-families.json'));
+  const match = createMatcher(step, createNtIndex(tokens), wordStudy.strongs, reviews);
+  for (const review of reviews) {
+    const result = match(review.lemma, review.pos);
+    if (result.status !== 'matched' || Object.keys(review.forms ?? {}).some(id => !result.target[4]?.includes(id)) ||
+        (review.alternatePos ?? []).some(pos => match(review.lemma, pos).strong !== result.strong)) {
+      throw new Error('Stale reviewed lexical family: ' + review.lemma);
+    }
+  }
   const resolutions = new Map();
   const matches = {};
   const targets = {};
