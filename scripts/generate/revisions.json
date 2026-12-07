@@ -23,5 +23,10 @@
     "repo": "OpenScriptorium/lxx-morph",
     "rev": "c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2",
     "license": "CC BY 4.0"
+  },
+  "step-tbesg": {
+    "repo": "STEPBible/STEPBible-Data",
+    "rev": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+    "license": "CC BY 4.0 (Tyndale House Cambridge and STEPBible.org; redistributed only as transformed brief gloss subset)"
   }
 }

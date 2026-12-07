@@ -21,7 +21,8 @@
     "generate:smoke": "tsx scripts/generate/smoke.ts",
     "generate:progress": "node --expose-gc --import tsx scripts/generate/progress.ts",
     "generate:lxx": "node --import tsx scripts/generate/lxx-morphology.ts",
-    "generate:wordstudy": "node --expose-gc --import tsx scripts/generate/wordstudy.ts"
+    "generate:wordstudy": "node --expose-gc --import tsx scripts/generate/wordstudy.ts",
+    "generate:lxx-glosses": "node --import tsx scripts/generate/lxx-glosses.mjs"
   },
   "dependencies": {
     "idb": "^8.0.0",

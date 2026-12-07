@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from 'react';
 import type { ReadingToken } from '@/domain/schema';
 import type { DisplayMode } from '@/state/store';
+import { lxxGlossForToken } from '@/io/lxxGlosses';
 import { displayGloss } from './morph';
 
 interface Props {
@@ -54,6 +55,7 @@ export function TokenSpan({
 }: Props) {
   const { mark, space } = afterParts(token.after);
   const surface = <span className={token.language}>{token.surface}</span>;
+  const gloss = token.lxxAnnotation ? lxxGlossForToken(token) : displayGloss(token);
 
   const [showGloss, setShowGloss] = useState(false);
   const timer = useRef<number | null>(null);
@@ -199,18 +201,18 @@ export function TokenSpan({
         }}
       >
         {mode === 'original' && surface}
-        {mode === 'gloss' && <span className="token-gloss">{displayGloss(token)}</span>}
+        {mode === 'gloss' && (gloss ? <span className="token-gloss">{gloss}</span> : surface)}
         {/* Both mode: known words keep the stack slot but drop the gloss, so
             their surface stays aligned with the glossed words on the same row. */}
         {mode === 'both' && (
           <span className="token-stack">
             {surface}
-            {!known && <span className="token-gloss under">{displayGloss(token)}</span>}
+            {!known && gloss && <span className="token-gloss under">{gloss}</span>}
           </span>
         )}
         {showGloss && (
           <span className="gloss-bubble" role="tooltip">
-            {displayGloss(token)}
+            {gloss ?? token.surface}
           </span>
         )}
       </span>

@@ -63,6 +63,22 @@ stale or duplicate overrides. Regenerate the affected asset and bump the
 runtime corpus and LXX normalized cache versions when changing published
 analyses.
 
+## Greek OT dictionary glosses
+
+Source: [STEPBible TBESG](https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt), by Tyndale House Cambridge and STEPBible.org ([source and attribution](https://stepbible.github.io/STEPBible-Data/)). Its file header explicitly permits inclusion in software and reformatting under CC BY 4.0, requests attribution and asks that the original file not be mirrored. We ship only a transformed subset of its brief gloss column, not the source file or full definitions. The original dataset is the source of record.
+
+`npm run generate:lxx-glosses -- 001 027 049` consumes the existing per-work Swete morphology assets after `npm run generate:lxx`. The generator downloads the pinned TBESG revision through the shared harness. It finds accent-folded candidates, then requires the same accented headword and compatible POS (participles/infinitives use the verb lemma), rejects unclassified or ambiguous homographs, and combines explicit shared-prefix sense splits only under the same extended and unified Strong's IDs. Proper names, low-confidence annotations, multiword headwords and unmatched entries remain Greek. The output is per-work, deterministic and bundled with the app shell so even a previously cached normalized chapter can use it offline. Original text, fingerprints, headings and native verse references are unchanged. Glosses are dictionary aids, not contextual translations. The same display preference is shared across editions; LXX vocabulary marking and NT word-study links are intentionally unchanged.
+
+Initial coverage (denominator = aligned Swete word chunks; excludes unmatched chunks and headings):
+
+| Work | Distinct lemma/POS keys | Glossed / aligned | Coverage |
+| --- | ---: | ---: | ---: |
+| Genesis | 1344 | 22271 / 25579 | 87.1% |
+| Psalms | 1688 | 27527 / 29561 | 93.1% |
+| Jeremiah | 1563 | 23233 / 25324 | 91.7% |
+
+Next: build an NT occurrence crosswalk against pinned MACULA SBLGNT tokens (accented lemma, POS, Strong's identity and homograph checks; reject uncertain matches), then add links to actual verse occurrences in the panel. Do not use these gloss matches alone as NT identity claims. Extend morphology and regenerate glosses book by book; review low-coverage and ambiguous high-frequency entries before enabling further study features.
+
 ## Generated data
 
 | Data | Source | License | How used |

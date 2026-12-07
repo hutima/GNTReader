@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { bookInfo } from '@/io/books';
 import { counterpartStart, LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
+import { LXX_GLOSS_SOURCE_URL } from '@/io/lxxGlosses';
 import { useAppStore } from '@/state/store';
 import { usePwa } from '@/pwa/pwa';
 import { BookPicker } from '@/ui/BookPicker';
@@ -56,7 +57,7 @@ export default function App() {
           {book ? `${book.name} ${book.chapterLabels?.[visibleChapter - 1] ?? visibleChapter}` : 'GNT Reader'} <span className="chev">▾</span>
         </button>
         <div className="header-spacer" />
-        {!lxx && <div className="segmented compact" role="tablist" aria-label="Display mode">
+        <div className="segmented compact" role="tablist" aria-label="Display mode">
           {MODES.map((m) => (
             <button
               key={m.id}
@@ -69,7 +70,7 @@ export default function App() {
               {m.label}
             </button>
           ))}
-        </div>}
+        </div>
         {!lxx && <button
           type="button"
           className="icon-button"
@@ -105,6 +106,11 @@ export default function App() {
             ))}
           </div>
           {lxx && <span className="ot-edition-label">Swete</span>}
+          {lxx && displayMode !== 'original' && (
+            <span className="lxx-gloss-credit">
+              Dictionary glosses (not a translation) · <a href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">STEPBible.org / Tyndale House</a>
+            </span>
+          )}
         </div>
       )}
 

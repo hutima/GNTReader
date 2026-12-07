@@ -115,6 +115,7 @@ button {
 }
 .ot-edition-bar {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 0.6rem;
   padding: 0.25rem 0.75rem;
@@ -124,6 +125,12 @@ button {
   color: var(--muted);
   font-size: 0.8rem;
 }
+.lxx-gloss-credit {
+  flex-basis: 100%;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.lxx-gloss-credit a { color: inherit; }
 .lxx-heading {
   display: block;
   margin-block: 0.5em;

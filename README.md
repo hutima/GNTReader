@@ -78,7 +78,7 @@ All corpus data is CC BY 4.0 / public-domain material fetched on demand from
 per book; Hebrew: WLC Lowfat, per chapter), plus a bundled compact Strong's
 lexicon (public domain via Open Scriptures, CC BY-SA edition). Tiny fixtures
 (John 1, Genesis 1) are bundled for first-run/offline use. Details and
-attribution: `docs/data-sources-and-licenses.md`. No copyrighted English
+attribution: `docs/data-sources-and-licenses.md`. Greek OT dictionary glosses are drawn from [STEPBible.org / Tyndale House Cambridge](https://stepbible.github.io/STEPBible-Data/) (CC BY 4.0), transformed into per-book lemma/POS subsets; they are not a translation. No copyrighted English
 translation is included (see ADR-0001 for the BSB/ASV-only rule).
 
 ## Docs of record
