@@ -33,7 +33,7 @@ describe('Swete dictionary glosses', () => {
     const known = token();
     const missing = token({ id: 'two', wordIndex: 2, lemma: 'ἄγνωστον-test', surface: 'ἄγνωστον' });
     const verse: ReadingVerse = {
-      id: 'verse', ref: 'Genesis 1:1a', sourceId: LXX_SOURCE, testament: 'ot', language: 'grc',
+      id: 'verse', ref: 'Genesis 1:1a', testament: 'ot', language: 'grc',
       book: 'Genesis', bookNum: 1, chapter: 1, verse: 1, tokens: [known, missing],
       editionText: { label: '1a', text: 'ἀρχῇ, ἄγνωστον. καί', heading: 'Ἐν', display: 'ἀρχῇ, ἄγνωστον. καί' },
     };
