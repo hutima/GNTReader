@@ -1,6 +1,8 @@
 import type { ReadingChapter, Testament } from '@/domain/schema';
 import { chapterCacheKey, getCachedChapter, putCachedChapters } from '@/persistence/db';
 import { bookInfo, otChapterFile, type BookInfo } from './books';
+import { LXX_BOOKS, LXX_SOURCE, lxxBookUrl, type OtEdition } from './lxxBooks';
+import { sweteXmlToChapters } from './lxx';
 import { greekXmlToChapters, hebrewXmlToChapters } from './lowfat';
 
 /**
@@ -13,7 +15,7 @@ import { greekXmlToChapters, hebrewXmlToChapters } from './lowfat';
  * response cache-first (src/sw.ts), so anything opened once works offline.
  */
 
-export type SourceId = 'macula-greek-sblgnt-lowfat' | 'macula-hebrew-wlc-lowfat';
+export type SourceId = 'macula-greek-sblgnt-lowfat' | 'macula-hebrew-wlc-lowfat' | typeof LXX_SOURCE;
 
 export interface SourceInfo {
   id: SourceId;
@@ -37,7 +39,10 @@ export const SOURCES: SourceInfo[] = [
   },
 ];
 
-export function sourceFor(testament: Testament): SourceInfo {
+export function sourceFor(testament: Testament, edition: OtEdition = 'hebrew'): SourceInfo {
+  if (testament === 'ot' && edition === 'lxx') {
+    return { id: LXX_SOURCE, label: 'Septuagint (Swete)', testament, edition: 'swete' };
+  }
   return SOURCES.find((s) => s.testament === testament)!;
 }
 
@@ -66,10 +71,10 @@ export function otChapterUrls(book: BookInfo, chapter: number): string[] {
   return urls;
 }
 
-async function fetchFirst(urls: string[], what: string): Promise<string> {
+async function fetchFirst(urls: string[], what: string, options?: RequestInit): Promise<string> {
   for (const url of urls) {
     try {
-      const res = await fetch(url);
+      const res = await (options ? fetch(url, options) : fetch(url));
       if (res.ok) return await res.text();
     } catch {
       /* try the next candidate */
@@ -87,13 +92,13 @@ async function fetchFirst(urls: string[], what: string): Promise<string> {
 const memory = new Map<string, ReadingChapter>();
 const inflight = new Map<string, Promise<void>>();
 
-export function chapterKey(testament: Testament, bookNum: number, chapter: number): string {
-  return `${sourceFor(testament).id}/${bookNum}/${chapter}`;
+export function chapterKey(testament: Testament, bookNum: number, chapter: number, edition?: OtEdition): string {
+  return chapterCacheKey(sourceFor(testament, edition).id, bookNum, chapter);
 }
 
 function remember(chapters: ReadingChapter[]): void {
   for (const ch of chapters) {
-    memory.set(chapterKey(ch.testament, ch.bookNum, ch.chapter), ch);
+    memory.set(chapterCacheKey(ch.sourceId, ch.bookNum, ch.chapter), ch);
   }
   // Persist normalized chapters so a book parses at most once per device.
   void putCachedChapters(chapters);
@@ -114,26 +119,37 @@ async function loadOtChapterFile(book: BookInfo, chapter: number): Promise<void>
   remember(hebrewXmlToChapters(xml, { sourceId: 'macula-hebrew-wlc-lowfat', book }));
 }
 
+async function loadLxxBook(book: BookInfo): Promise<void> {
+  const upstream = lxxBookUrl(book.num);
+  const filename = upstream.slice(upstream.lastIndexOf('/') + 1);
+  const xml = await fetchFirst(
+    [`${base()}lxx/${filename}`, upstream],
+    `${book.name} in Greek`,
+    { headers: { Accept: 'application/xml' } },
+  );
+  remember(sweteXmlToChapters(xml, book));
+}
+
 /** Load one chapter (memory-cached; fetches/parses on miss). */
 export async function loadChapter(
   testament: Testament,
   bookNum: number,
   chapter: number,
+  edition: OtEdition = 'hebrew',
 ): Promise<ReadingChapter> {
-  const key = chapterKey(testament, bookNum, chapter);
+  const lxx = testament === 'ot' && edition === 'lxx';
+  const key = chapterKey(testament, bookNum, chapter, edition);
   const hit = memory.get(key);
   if (hit) return hit;
 
-  const book = bookInfo(testament, bookNum);
+  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum);
   if (!book) throw new Error(`Unknown ${testament} book ${bookNum}`);
   if (chapter < 1 || chapter > book.chapters) {
     throw new Error(`${book.name} has ${book.chapters} chapters (asked for ${chapter}).`);
   }
 
   // IndexedDB: normalized chapters survive sessions (validated on read).
-  const cached = await getCachedChapter(
-    chapterCacheKey(sourceFor(testament).id, bookNum, chapter),
-  );
+  const cached = await getCachedChapter(key);
   if (cached) {
     memory.set(key, cached);
     return cached;
@@ -141,7 +157,7 @@ export async function loadChapter(
 
   // Deduplicate concurrent loads of the same file (a GNT book load serves
   // many chapter requests at once).
-  const loadKey = testament === 'gnt' ? `gnt/${bookNum}` : key;
+  const loadKey = lxx ? `lxx/${bookNum}` : testament === 'gnt' ? `gnt/${bookNum}` : key;
   const track = (p: Promise<void>): Promise<void> => {
     inflight.set(loadKey, p);
     // Cleanup must not spawn a floating rejected promise — swallow first.
@@ -151,7 +167,7 @@ export async function loadChapter(
     return p;
   };
   await (inflight.get(loadKey) ??
-    track(testament === 'gnt' ? loadGntBook(book) : loadOtChapterFile(book, chapter)));
+    track(lxx ? loadLxxBook(book) : testament === 'gnt' ? loadGntBook(book) : loadOtChapterFile(book, chapter)));
 
   let loaded = memory.get(key);
   if (!loaded && testament === 'gnt') {
@@ -170,13 +186,15 @@ export async function loadChapter(
 export const PREFETCH_CHAPTERS = 2;
 
 /** Warm the caches for chapters adjacent to `chapter` — fire and forget. */
-export function prefetchAdjacent(testament: Testament, bookNum: number, chapter: number): void {
-  const book = bookInfo(testament, bookNum);
+export function prefetchAdjacent(testament: Testament, bookNum: number, chapter: number, edition?: OtEdition): void {
+  const book = testament === 'ot' && edition === 'lxx'
+    ? LXX_BOOKS.find((b) => b.num === bookNum)
+    : bookInfo(testament, bookNum);
   if (!book) return;
   for (let d = 1; d <= PREFETCH_CHAPTERS; d++) {
     for (const c of [chapter - d, chapter + d]) {
       if (c >= 1 && c <= book.chapters) {
-        void loadChapter(testament, bookNum, c).catch(() => {
+        void loadChapter(testament, bookNum, c, edition).catch(() => {
           /* prefetch is best-effort */
         });
       }

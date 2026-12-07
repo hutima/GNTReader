@@ -154,6 +154,7 @@ export const ReadingVerseSchema = z.object({
   chapter: z.number().int().positive(),
   verse: z.number().int().positive(),
   tokens: z.array(ReadingTokenSchema),
+  editionText: z.object({ label: z.string(), text: z.string(), heading: z.string() }).optional(),
 });
 export type ReadingVerse = z.infer<typeof ReadingVerseSchema>;
 

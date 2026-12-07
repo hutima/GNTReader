@@ -160,6 +160,14 @@ export function SettingsPanel() {
           <section className="settings-section">
             <h3>How to use</h3>
             <p className="settings-note">
+              Greek OT uses Henry Barclay Swete&apos;s Septuagint, digitized by the{' '}
+              <a href="https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527">
+                First Thousand Years of Greek project
+              </a>{' '}
+              under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+              The preview includes Genesis, Psalms, and Jeremiah, with Greek text and verse numbers.
+            </p>
+            <p className="settings-note">
               Original, Gloss and Both are the three reading views. Both stacks the original text
               over its English gloss — that&apos;s where vocabulary mode lives.
             </p>

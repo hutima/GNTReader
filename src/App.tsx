@@ -1,4 +1,6 @@
+import { useState } from 'react';
 import { bookInfo } from '@/io/books';
+import { counterpartStart, type OtEdition } from '@/io/lxxBooks';
 import { useAppStore } from '@/state/store';
 import { usePwa } from '@/pwa/pwa';
 import { BookPicker } from '@/ui/BookPicker';
@@ -17,12 +19,25 @@ const MODES = [
 ] as const;
 
 export default function App() {
-  const { testament, bookNum, visibleChapter, displayMode, panel } = useAppStore();
+  const { testament, edition, bookNum, visibleChapter, displayMode, panel, navigate } = useAppStore();
   const setDisplayMode = useAppStore((s) => s.setDisplayMode);
   const openPanel = useAppStore((s) => s.openPanel);
   const openSearch = useAppStore((s) => s.openSearch);
   const openSettings = useAppStore((s) => s.openSettings);
   const pwa = usePwa();
+  const [pickerEdition, setPickerEdition] = useState<OtEdition>();
+  const lxx = testament === 'ot' && edition === 'lxx';
+
+  function switchEdition(next: OtEdition) {
+    if (next === edition) return;
+    const target = counterpartStart(bookNum, useAppStore.getState().visibleChapter, edition);
+    if (target) {
+      navigate('ot', bookNum, target.chapter, target.verse, next);
+    } else {
+      setPickerEdition(next);
+      openPanel('picker');
+    }
+  }
 
   const book = bookInfo(testament, bookNum);
 
@@ -32,13 +47,16 @@ export default function App() {
         <button
           type="button"
           className="title-button"
-          onClick={() => openPanel(panel === 'picker' ? 'none' : 'picker')}
+          onClick={() => {
+            setPickerEdition(undefined);
+            openPanel(panel === 'picker' ? 'none' : 'picker');
+          }}
           aria-haspopup="dialog"
         >
           {book ? `${book.name} ${visibleChapter}` : 'GNT Reader'} <span className="chev">▾</span>
         </button>
         <div className="header-spacer" />
-        <div className="segmented compact" role="tablist" aria-label="Display mode">
+        {!lxx && <div className="segmented compact" role="tablist" aria-label="Display mode">
           {MODES.map((m) => (
             <button
               key={m.id}
@@ -51,15 +69,15 @@ export default function App() {
               {m.label}
             </button>
           ))}
-        </div>
-        <button
+        </div>}
+        {!lxx && <button
           type="button"
           className="icon-button"
           aria-label="Morphology search"
           onClick={() => openSearch()}
         >
           🔍
-        </button>
+        </button>}
         <button
           type="button"
           className="icon-button"
@@ -71,12 +89,31 @@ export default function App() {
         {pwa.offline && <span className="badge">offline</span>}
       </header>
 
+      {testament === 'ot' && (
+        <div className="ot-edition-bar">
+          <div className="segmented compact" role="group" aria-label="Old Testament edition">
+            {([['hebrew', 'Hebrew'], ['lxx', 'Greek (LXX)']] as const).map(([id, label]) => (
+              <button
+                key={id}
+                type="button"
+                aria-pressed={edition === id}
+                className={edition === id ? 'on' : ''}
+                onClick={() => switchEdition(id)}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+          {lxx && <span className="ot-edition-label">Swete</span>}
+        </div>
+      )}
+
       <div className="content">
-        <Reader />
+        <Reader key={edition} />
         <DetailPanel />
       </div>
 
-      {panel === 'picker' && <BookPicker />}
+      {panel === 'picker' && <BookPicker key={pickerEdition} initialEdition={pickerEdition} />}
       {panel === 'search' && <SearchPanel />}
       {panel === 'strongs' && <StrongsPanel />}
       {panel === 'settings' && <SettingsPanel />}

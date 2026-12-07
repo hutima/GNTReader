@@ -4,7 +4,9 @@ A reading-focused Progressive Web App for the Greek New Testament (SBLGNT,
 MACULA Lowfat) and Hebrew Old Testament (WLC, MACULA Lowfat): tap any word
 for lemma, transliteration, gloss, parsing, and Strong's number; search by
 morphology or Strong's; track vocabulary-learning progress per book; read
-offline. No diagramming, no translation text — gloss mode is built from
+offline. The Old Testament has a Greek (LXX) reading preview in Swete’s edition
+for Genesis, Psalms, and Jeremiah. Open Greek OT (LXX) in the book picker or
+switch editions from the OT reader. No diagramming, no translation text — gloss mode is built from
 token-level source data.
 
 ## Quickstart

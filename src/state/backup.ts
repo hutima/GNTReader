@@ -1,6 +1,5 @@
 import { z } from 'zod';
-import { TestamentSchema } from '@/domain/schema';
-import { useAppStore, type DisplayMode, type ThemeChoice } from './store';
+import { PositionSchema, useAppStore, type DisplayMode, type ThemeChoice } from './store';
 
 /**
  * Backup / restore: a JSON snapshot of the persisted `gr:*` axes (see
@@ -16,12 +15,6 @@ export const BACKUP_VERSION = 1 as const;
 
 const DisplayModeSchema = z.enum(['original', 'gloss', 'both']);
 const ThemeSchema = z.enum(['system', 'light', 'dark']);
-
-const PositionSchema = z.object({
-  testament: TestamentSchema,
-  bookNum: z.number().int().positive(),
-  chapter: z.number().int().positive(),
-});
 
 const SettingsSchema = z.object({
   displayMode: DisplayModeSchema.optional(),
@@ -71,7 +64,10 @@ export function buildBackup(): BackupFile {
       // The visible (scrolled-to) chapter, not just the last navigated one —
       // a long continuous-scroll session should resume where it was reading,
       // not snap back to the chapter it happened to have last tapped (FL-008).
-      lastRef: { testament: s.testament, bookNum: s.bookNum, chapter: s.visibleChapter },
+      lastRef: {
+        testament: s.testament, bookNum: s.bookNum, chapter: s.visibleChapter,
+        ...(s.edition === 'lxx' ? { edition: s.edition } : {}),
+      },
       knownLexemes: [...s.knownLexemes],
       knownParses: [...s.knownParses],
     },
@@ -134,7 +130,8 @@ export function applyBackup(backup: BackupFile): ApplyBackupSummary {
   const summary: ApplyBackupSummary = { knownLexemes: null, knownParses: null };
   if (progress) {
     if (progress.lastRef) {
-      s.restorePosition(progress.lastRef.testament, progress.lastRef.bookNum, progress.lastRef.chapter);
+      const { testament, bookNum, chapter, edition } = progress.lastRef;
+      s.restorePosition(testament, bookNum, chapter, edition);
     }
     if (progress.knownLexemes !== undefined || progress.knownParses !== undefined) {
       const cur = useAppStore.getState();
