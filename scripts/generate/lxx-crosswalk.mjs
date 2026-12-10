@@ -55,7 +55,7 @@ export function parseStepLexicon(text) {
       extended: normalizeStrong(extended), disambiguated, unified, relation, head,
       pos: parts.every(Boolean) ? parts : [],
       single: headword.test(head),
-      properName: /^N:N-[MFN]-[LP]$/u.test(morph ?? ''),
+      properName: /^N:N-(?:[MFN]-[LP]|-L)$/u.test(morph ?? ''),
     };
     collect(byExtended, row.extended, row);
     collect(byDisambiguated, disambiguated, row);

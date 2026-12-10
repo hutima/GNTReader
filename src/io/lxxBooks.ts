@@ -36,6 +36,25 @@ export const LXX_WORKS: readonly LxxWork[] = [
     },
   },
   {
+    bookNum: 34, chapters: 3, work: '042', annotations: 'nahum',
+    openingTypography: { source: 'ΑΗΜΜA', display: 'Λῆμμα' },
+    // First1KGreek transcription slips verified against Swete III, pp. 53–56.
+    textCorrections: {
+      '1:6': ['προσώπου ἀργῆς', 'προσώπου ὀργῆς'],
+      '1:15': ['δοὺ ἐπὶ', 'ἰδοὺ ἐπὶ'],
+      '2:7': ['διέπεσεθ', 'διέπεσεν'],
+      '2:9': ['οὐκ ἣν', 'οὐκ ἦν'],
+      '2:11': ['ἐκβραγμὸς καὶ καρδίας θραυσμός, καὶ ὑπόλυσις γονάτων καὶ ὠδῖυες',
+        'ἐκβρασμὸς καὶ καρδίας θραυσμός, καὶ ὑπόλυσις γονάτων καὶ ὠδῖνες'],
+      '3:1': ['ψηλαφηθῇσεται', 'ψηλαφηθήσεται'],
+      '3:8': ['ἅρμόσοι', 'ἅρμοσαι'],
+      '3:9': ['Aἵγυπτος', 'Αἴγυπτος'],
+      '3:11': ['ὑπερεαωραμένη', 'ὑπερεωραμένη'],
+      '3:12': ['ὐχυρώματά σου συκαῖ σκοποὺς ἔχουσαι· ἐὰν σαλευθῶσιν, πεσοῦνται εἰς στόμα ἕσθοντος',
+        'ὀχυρώματά σου συκαῖ σκοποὺς ἔχουσαι· ἐὰν σαλευθῶσιν, πεσοῦνται εἰς στόμα ἔσθοντος'],
+    },
+  },
+  {
     bookNum: 24, chapters: 52, work: '049', annotations: 'jeremiah-lxx', morphologyRevision: 3,
     openingTypography: { source: 'ΤΟ', display: 'Τὸ' },
   },
@@ -87,6 +106,13 @@ export function counterpartStart(
 ): ChapterStart | undefined {
   const towardGreek = from === 'hebrew';
   if (bookNum === 1 || (bookNum === 32 && chapter >= 1 && chapter <= 4)) return { chapter };
+  if (bookNum === 34) {
+    if (chapter === 1 || chapter === 3) return { chapter };
+    // WLC 2:1 spans the messenger passage and the closing clause that Swete
+    // places at 2:1. When opening the Greek, start at the messenger passage.
+    if (chapter === 2) return towardGreek ? { chapter: 1, verse: 15 } : { chapter: 2, verse: 1 };
+    return undefined;
+  }
   if (bookNum === 19) {
     if (chapter === 151) return undefined;
     if (chapter <= 8 || chapter >= 148) {
