@@ -27,6 +27,12 @@ export const LXX_WORKS: readonly LxxWork[] = [
     bookNum: 24, chapters: 52, work: '049', annotations: 'jeremiah-lxx',
     openingTypography: { source: 'ΤΟ', display: 'Τὸ' },
   },
+  {
+    // LXX-only ID: 1000 + Swete CTS work number.
+    bookNum: 1050, chapters: 5, work: '050', annotations: 'baruch',
+    title: { name: 'Baruch', abbr: 'Bar' },
+    openingTypography: { source: 'ΚAI', display: 'Καὶ' },
+  },
 ];
 
 export const LXX_BOOKS: BookInfo[] = LXX_WORKS.map(({ bookNum, chapters, chapterLabels, title }) => {

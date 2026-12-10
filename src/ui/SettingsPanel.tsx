@@ -165,7 +165,7 @@ export function SettingsPanel() {
                 First Thousand Years of Greek project
               </a>{' '}
               under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
-              The preview includes Genesis, Psalms, and Jeremiah. Tap an annotated word for its
+              Tap an annotated word for its
               lemma and parsing, adapted from{' '}
               <a href="https://github.com/OpenScriptorium/lxx-morph">OpenScriptorium</a>{' '}
               under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.

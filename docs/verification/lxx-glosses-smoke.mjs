@@ -113,7 +113,21 @@ try {
     await picker.getByRole('button',{name,exact:true}).tap();
     await picker.getByRole('button',{name:'1',exact:true}).tap();
   }
-  await chooseBook('Psalms');
+  await chooseBook('Baruch');
+  await checkBook('Baruch', /Καὶ\s+οὗτοι/u);
+  await page.locator('#v-1-1 .token').getByText('λόγοι', { exact: true }).tap();
+  await detail.getByText('Baruch 1:1', { exact: true }).waitFor();
+  await detail.getByText('masculine nominative/vocative plural', { exact: true }).waitFor();
+  await detail.getByRole('region', { name: 'Also in the Greek NT' }).getByText(/G3056 ·/u).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
+  const noCounterpart = page.getByRole('dialog', { name: 'Choose book and chapter' });
+  await noCounterpart.getByRole('tab', { name: 'Hebrew OT', selected: true }).waitFor();
+  assert.equal(await noCounterpart.getByRole('button', { name: 'Baruch', exact: true }).count(), 0);
+  await noCounterpart.getByRole('tab', { name: 'Greek OT (LXX)' }).tap();
+  await noCounterpart.getByRole('button', { name: 'Psalms', exact: true }).tap();
+  await noCounterpart.getByRole('button', { name: '1', exact: true }).tap();
+  console.log('PASS Baruch Swete reference, parsing, NT link, and Hebrew picker fallback');
   await checkBook('Psalms',/Μακάριος/u);
   await chooseBook('Jeremiah');
   await checkBook('Jeremiah',/Τὸ/u);
@@ -132,7 +146,8 @@ try {
   await lexicon.getByRole('searchbox', { name: 'Greek lemma' }).fill('αρχη');
   await lexicon.getByText('ἀρχή · Shared', { exact: true }).tap();
   await lexicon.getByRole('heading', { name: 'Greek NT · 55 occurrences' }).waitFor();
-  await lexicon.getByRole('heading', { name: 'Swete LXX · 31 annotated occurrences' }).waitFor();
+  await lexicon.getByRole('heading', { name: 'Swete LXX · 32 annotated occurrences' }).waitFor();
+  await lexicon.getByRole('button', { name: 'Baruch 3:26', exact: true }).waitFor();
   await lexicon.getByRole('button', { name: 'Genesis 1:1', exact: true }).tap();
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
   const separate = await openLexicon();
@@ -145,6 +160,10 @@ try {
   await separate.waitFor({ state: 'hidden' });
   await chooseBook('Jeremiah');
   await context.setOffline(true);
+  await chooseBook('Baruch');
+  await checkBook('Baruch', /Καὶ\s+οὗτοι/u);
+  await chooseBook('Jeremiah');
+  await page.getByRole('heading', { name: 'Jeremiah 1', exact: true }).waitFor();
   await page.reload();
   await page.getByRole('heading',{name:'Jeremiah 1',exact:true}).waitFor();
   await page.locator('#ch-1 .token-stack .under').first().waitFor();

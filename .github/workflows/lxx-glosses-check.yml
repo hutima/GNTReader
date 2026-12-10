@@ -29,6 +29,8 @@ jobs:
       - run: npm test
       - run: node --import tsx --test scripts/generate/lxx-glosses.test.mjs
       - run: node --import tsx --test scripts/generate/lxx-crosswalk.test.mjs
+      - run: npm run generate:lxx -- 050
+      - run: git diff --exit-code -- public/lxx-morph/050.json
       - run: npm run generate:lxx-glosses
       - run: git diff --exit-code -- src/io/lxx-glosses
       - run: npm run generate:lxx-crosswalk
@@ -37,7 +39,7 @@ jobs:
       - name: Prepare pinned corpus mirrors
         run: |
           mkdir -p dist/lxx dist/gnt
-          for work in 001 027 049; do
+          for work in 001 027 049 050; do
             name="tlg0527.tlg${work}.1st1K-grc1.xml"
             curl -fLsS --retry 3 "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527/tlg${work}/${name}" -o "dist/lxx/${name}"
           done
