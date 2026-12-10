@@ -141,7 +141,8 @@ try {
   await separate.getByText(/NT identity unresolved/u).waitFor();
   await separate.getByLabel('Corpus').selectOption('nt');
   await separate.getByText('πᾶς · NT only', { exact: true }).first().waitFor();
-  await separate.getByRole('button', { name: 'Close Strong’s lexicon' }).tap();
+  await page.locator('.sheet-backdrop').tap({ position: { x: 5, y: 5 } });
+  await separate.waitFor({ state: 'hidden' });
   await chooseBook('Jeremiah');
   await context.setOffline(true);
   await page.reload();
