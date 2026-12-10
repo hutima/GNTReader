@@ -72,9 +72,46 @@ inflections and references. The name John in the wider TBESG family is
 separate. Ἰόππη links to ten reviewed tokens in Acts via G2445 (H3305).
 Νινευή is the city. The NT demonym Νινευίτης has a separate identity.
 
+### Gloss and verse display follow-up
+
+The pinned TEI starts Jonah 1:2 with the modifier-letter apostrophe ʼ.
+The word splitter now keeps it as punctuation and transfers the existing
+OpenScriptorium analysis of Ἀνάστηθι, an aorist active second-person
+singular imperative of ἀνίστημι. The same tokenizer fix recovers the
+opening article in Jeremiah 51:16. Both preserve the original verse
+fingerprints. The reader suppresses a leading plain or superscript
+number when it repeats that verse's structural label, as in Jonah 2:5,
+2:8, and 2:10. The native references remain the structural labels.
+
+The 14 new editorial entries were reviewed against the pinned Swete
+passages, with TBESG checked for existing dictionary coverage. Genesis
+includes Αἰθιοπία (Cush, 2:13), Βουνός (Mound, 31:47–48), Εἶδος
+(Appearance, in the name at 32:30–31), and κάνεον (basket, 40:16–18).
+Psalms includes Τάνις (Tanis, 77:12, 43) and δεκάχορδος (ten-stringed,
+32:2 and 143:9). Jeremiah includes Μέμφις (Memphis, 26:14, 19),
+συριγμός (hissing, 19:8) and χειροπέδη (shackle, 47:1, 4).
+Baruch includes ἐξευρίσκω (to find out, 3:32, 37). These are original
+editorial glosses. The pinned text, morphology and TBESG attribution
+remains in the [source notes](../data-sources-and-licenses.md).
+
+| Work | Glossed occurrences before → after | Annotated / all words after | Linked occurrences after | Verified NT lexemes |
+| --- | ---: | ---: | ---: | ---: |
+| Genesis | 25,382 → 25,395 | 25,579 / 32,154 | 21,271 | 941 |
+| Psalms | 29,308 → 29,321 | 29,561 / 34,231 | 25,053 | 1,140 |
+| Jonah | 1,079 → 1,080 | 1,080 / 1,080 | 898 | 196 |
+| Jeremiah | 25,138 → 25,149 | 25,325 / 28,769 | 21,057 | 1,074 |
+| Baruch | 2,250 → 2,252 | 2,282 / 2,590 | 1,938 | 313 |
+
+The [machine-readable report](lxx-crosswalk-coverage.json) includes
+ambiguous, unmatched, and low-confidence counts by occurrence and
+lemma/POS type. The newly represented Jonah imperative remains in the
+existing ambiguous NT identity bucket for ἀνίστημι. The Jeremiah article
+inherits the existing verified article link. The combined lexicon still
+has 1,719 shared entries.
+
 ### Remaining Jonah NT-link gaps
 
-There are 128 words with unresolved identity and 53 with no verified NT
+There are 129 words with unresolved identity and 53 with no verified NT
 match. The highest-frequency candidates were checked against the pinned
 TBESG and MACULA data.
 

@@ -122,6 +122,11 @@ try {
   }
   await chooseBook('Jonah');
   await checkBook('Jonah', /Καὶ\s+ἐγένετο/u);
+  const command = page.locator('#v-1-2 .token-stack').filter({ hasText: 'Ἀνάστηθι' });
+  await command.getByText('to arise', { exact: true }).tap();
+  await detail.getByText('Jonah 1:2', { exact: true }).waitFor();
+  await detail.getByText('aorist imperative active 2nd singular', { exact: true }).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
   const prophet = page.locator('#v-1-1 .token-stack').filter({ hasText: 'Ἰωνᾶν' });
   await prophet.getByText('Jonah', { exact: true }).tap();
   await detail.getByText('Jonah 1:1', { exact: true }).waitFor();
@@ -139,6 +144,11 @@ try {
   await detail.getByText('Jonah 2:1', { exact: true }).waitFor();
   await detail.getByRole('button', { name: 'Close details' }).tap();
   await page.locator('#v-2-5 .token').getByText('ναὸν', { exact: true }).waitFor();
+  for (const [label, firstWord] of [[5, 'καὶ'], [8, 'ἐν'], [10, 'ἐγὼ']]) {
+    const verse = page.locator('#v-2-' + label);
+    assert.equal(await verse.locator('.verse-num').textContent(), String(label));
+    assert.ok((await verse.locator('.grc').first().textContent()).trimStart().startsWith(firstWord));
+  }
   await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
   await page.locator('#v-2-1 .hbo').first().waitFor();
   await page.getByRole('button', { name: 'Greek (LXX)', exact: true }).tap();
@@ -175,7 +185,11 @@ try {
     await page.getByRole('button', { name: 'Settings', exact: true }).tap();
     await page.getByRole('button', { name: 'Browse Strong’s lexicon' }).tap();
     const lexicon = page.getByRole('dialog', { name: 'Strong’s lexicon' });
-    await lexicon.getByRole('button', { name: 'LXX + NT', exact: true }).tap();
+    const combined = lexicon.getByRole('button', { name: 'LXX + NT', exact: true });
+    // Activate the native button without depending on the sheet's changing
+    // height as the Strong's results load.
+    if (await combined.getAttribute('aria-pressed') !== 'true') await combined.press('Enter');
+    await lexicon.getByRole('button', { name: 'LXX + NT', exact: true, pressed: true }).waitFor();
     return lexicon;
   }
   const lexicon = await openLexicon();
@@ -197,7 +211,12 @@ try {
   await chooseBook('Jeremiah');
   await context.setOffline(true);
   await chooseBook('Jonah');
+  await page.getByRole('heading', { name: 'Jonah 1', exact: true }).waitFor();
+  await page.reload();
   await checkBook('Jonah', /Καὶ\s+ἐγένετο/u);
+  await command.getByText('to arise', { exact: true }).tap();
+  await detail.getByText('Jonah 1:2', { exact: true }).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
   await chooseBook('Baruch');
   await checkBook('Baruch', /Καὶ\s+οὗτοι/u);
   await chooseBook('Jeremiah');

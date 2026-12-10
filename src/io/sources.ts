@@ -1,7 +1,7 @@
 import type { ReadingChapter, Testament } from '@/domain/schema';
 import { chapterCacheKey, getCachedChapter, putCachedChapters } from '@/persistence/db';
 import { bookInfo, otChapterFile, type BookInfo } from './books';
-import { LXX_BOOKS, LXX_SOURCE, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
+import { LXX_BOOKS, LXX_CACHE_SOURCE, LXX_SOURCE, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
 import { LxxMorphologySchema, type LxxMorphology } from './lxxMorphology';
 import { sweteXmlToChapters } from './lxx';
 import { greekXmlToChapters, hebrewXmlToChapters } from './lowfat';
@@ -120,9 +120,10 @@ async function loadOtChapterFile(book: BookInfo, chapter: number): Promise<void>
   remember(hebrewXmlToChapters(xml, { sourceId: 'macula-hebrew-wlc-lowfat', book }));
 }
 
-async function loadLxxMorphology(work: string): Promise<LxxMorphology | undefined> {
+async function loadLxxMorphology(work: string, revision?: number): Promise<LxxMorphology | undefined> {
   try {
-    const res = await fetch(`${base()}lxx-morph/${work}.json`, {
+    const version = revision ? `?v=${revision}` : '';
+    const res = await fetch(`${base()}lxx-morph/${work}.json${version}`, {
       headers: { Accept: 'application/json' },
     });
     if (!res.ok) return undefined;
@@ -144,10 +145,18 @@ async function loadLxxBook(book: BookInfo): Promise<void> {
       `${book.name} in Greek`,
       { headers: { Accept: 'application/xml' } },
     ),
-    work?.annotations ? loadLxxMorphology(work.work) : undefined,
+    work?.annotations ? loadLxxMorphology(work.work, work.morphologyRevision) : undefined,
   ]);
   // Retry an unavailable annotation file on the next app start.
-  remember(sweteXmlToChapters(xml, book, morphology), Boolean(morphology) || !work?.annotations);
+  const chapters = sweteXmlToChapters(xml, book, morphology);
+  if (!morphology && work?.morphologyRevision) {
+    const previous = await Promise.all(chapters.map(async (chapter) =>
+      await getCachedChapter(chapterCacheKey(LXX_SOURCE, book.num, chapter.chapter)) ??
+      await getCachedChapter(`${LXX_CACHE_SOURCE}/${book.num}/${chapter.chapter}`) ?? chapter));
+    remember(previous, false);
+    return;
+  }
+  remember(chapters, Boolean(morphology) || !work?.annotations);
 }
 
 /** Load one chapter (memory-cached; fetches/parses on miss). */
@@ -190,9 +199,11 @@ export async function loadChapter(
     await (inflight.get(loadKey) ??
       track(lxx ? loadLxxBook(book) : testament === 'gnt' ? loadGntBook(book) : loadOtChapterFile(book, chapter)));
   } catch (error) {
-    // A device upgrading offline may have the original reading-only cache.
-    // Leave its old entry intact and retry annotation loading when reconnected.
-    const previous = lxx ? await getCachedChapter(`${LXX_SOURCE}/${bookNum}/${chapter}`) : undefined;
+    // An offline upgrade can use either the previous annotated or reading-only chapter.
+    const previous = lxx
+      ? await getCachedChapter(`${LXX_CACHE_SOURCE}/${bookNum}/${chapter}`) ??
+        await getCachedChapter(`${LXX_SOURCE}/${bookNum}/${chapter}`)
+      : undefined;
     if (previous) return previous;
     throw error;
   }

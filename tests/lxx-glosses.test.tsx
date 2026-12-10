@@ -40,6 +40,27 @@ describe('Swete dictionary glosses', () => {
     expect(lxxGlossForToken(token({ lemma: 'τις', pos: 'pronoun' }))).toBe('someone');
   });
 
+  it.each(['⁸', '8', '8 '])('renders one native label for an embedded %s', (marker) => {
+    const known = token({ wordIndex: marker.endsWith(' ') ? 2 : 1, verse: 8 });
+    const verse: ReadingVerse = {
+      id: 'eight', ref: 'Genesis 1:8', testament: 'ot', language: 'grc',
+      book: 'Genesis', bookNum: 1, chapter: 1, verse: 8, tokens: [known],
+      editionText: { label: '8', heading: '', text: marker + 'ἀρχῇ, 11 λόγοι.' },
+    };
+    const props = {
+      selectedId: null, selectedClauseId: null, syntaxOn: false, vocabOn: false,
+      holdToSelect: true, knownLexemes: new Set<string>(), knownParses: new Set<string>(),
+      onMark: vi.fn(), onSelect: vi.fn(), mode: 'gloss' as const,
+    };
+    const { container, rerender } = render(<VerseView {...props} verse={verse} />);
+    expect(container.querySelector('.verse-num')).toHaveTextContent(/^8$/u);
+    expect(container.querySelector('.grc')?.textContent?.trim()).toBe('beginning, 11 λόγοι.');
+    fireEvent.click(screen.getByText('beginning'));
+    expect(props.onSelect).toHaveBeenCalledWith(known);
+    rerender(<VerseView {...props} verse={{ ...verse, tokens: [] }} />);
+    expect(container.querySelector('.grc')).toHaveTextContent('ἀρχῇ, 11 λόγοι.');
+  });
+
   it('keeps native labels, punctuation and unglossed Greek in all display modes', () => {
     const known = token();
     const missing = token({ id: 'two', wordIndex: 2, lemma: 'ἄγνωστον-test', surface: 'ἄγνωστον' });

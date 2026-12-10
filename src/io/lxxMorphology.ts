@@ -24,7 +24,8 @@ export type LxxMorphology = z.infer<typeof LxxMorphologySchema>;
 export function lxxWordParts(chunk: string) {
   // Annotations are restricted to single Greek words. Keep punctuation,
   // superscript verse markers and any unrecognized chunks exactly as printed.
-  const match = /^([^\p{L}]*)([\p{Script=Greek}\p{M}]+(?:['’ʼ᾿])?)([^\p{L}]*)$/u.exec(chunk);
+  // A leading modifier-letter apostrophe (ʼ) is punctuation in the TEI.
+  const match = /^((?:[^\p{L}]|ʼ)*)([\p{Script=Greek}\p{M}]+(?:['’ʼ᾿])?)([^\p{L}]*)$/u.exec(chunk);
   return match ? { before: match[1]!, word: match[2]!, after: match[3]! } : undefined;
 }
 

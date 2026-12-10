@@ -63,9 +63,9 @@ For an editorial override, add a JSON array to
 chunk), `word` (exact displayed Greek without surrounding punctuation),
 `annotation` (array of lemma, parse, part of speech, or `null` to remove
 the analysis), and `note` (the basis for the decision). Generation rejects
-stale or duplicate overrides. Regenerate the affected asset and bump the
-runtime corpus and LXX normalized cache versions when changing published
-analyses.
+stale or duplicate overrides. Regenerate the affected asset and bump its `morphologyRevision` in
+`LXX_WORKS` when changing published analyses. This refreshes the runtime
+request URL and the normalized cache key for the affected work.
 
 ## Greek OT dictionary glosses
 
