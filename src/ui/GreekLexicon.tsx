@@ -92,7 +92,7 @@ export function GreekLexicon() {
   const results = useMemo(() => entries ? searchGreekLexicon(entries, query, kind) : [], [entries, query, kind]);
   return (
     <>
-      <p className="ws-note">SBLGNT and annotated Swete Greek in Genesis, Psalms, and Jeremiah.</p>
+      <p className="ws-note">SBLGNT and annotated Swete Greek in {LXX_BOOKS.map(book => book.name).join(', ')}.</p>
       <div className="field-row">
         <label className="field grow">
           <span>Greek lemma</span>

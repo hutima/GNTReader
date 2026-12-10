@@ -8,7 +8,7 @@ is included, and none may be added except BSB or ASV (see ADR-0001).
 | --- | --- | --- | --- |
 | Greek NT text + morphology (SBLGNT Lowfat) | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) `SBLGNT/lowfat/` | MACULA Greek: CC BY 4.0; SBLGNT text © Society of Biblical Literature, CC BY 4.0 | Fetched per book on demand; John 1 sliced into a bundled fixture (`public/fixtures/gnt/`) |
 | Hebrew OT text + morphology (WLC Lowfat) | [Clear-Bible/macula-hebrew](https://github.com/Clear-Bible/macula-hebrew) `WLC/lowfat/` | MACULA Hebrew: CC BY 4.0; Westminster Leningrad Codex: public domain | Fetched per chapter on demand; Genesis 1 bundled as fixture (`public/fixtures/ot/`) |
-| Greek OT text (Swete Septuagint preview) | [First Thousand Years of Greek / Open Greek and Latin](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527), Henry Barclay Swete (ed.), *The Old Testament in Greek* | Digital TEI: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Harvard College Library and the contributors identified in the linked TEI headers | Pinned Genesis, Psalms, Jeremiah XML fetched by book. A deployment can mirror the same pinned files under `public/lxx/`. The reader extracts running Greek and Psalm headings, normalizes whitespace, omits editorial notes, and retains source verse labels and order. The extracted text carries the same license. |
+| Greek OT text (Swete Septuagint preview) | [First Thousand Years of Greek / Open Greek and Latin](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527), Henry Barclay Swete (ed.), *The Old Testament in Greek* | Digital TEI: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Harvard College Library and the contributors identified in the linked TEI headers | Pinned Genesis, Psalms, Jeremiah, and Baruch XML fetched by book. A deployment can mirror the same pinned files under `public/lxx/`. The reader extracts running Greek and Psalm headings, normalizes whitespace, omits editorial notes, and retains source verse labels and order. The extracted text carries the same license. |
 | Greek OT word analysis | [OpenScriptorium / Seth Kush, `lxx-morph`](https://github.com/OpenScriptorium/lxx-morph/tree/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2), pinned Rahlfs annotations | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Per-word lemma, part of speech, parsing, and confidence adapted to the displayed Swete text by `npm run generate:lxx`. No Rahlfs running text is included. Generated book files load and cache on demand. |
 | Strong's lexicon (Greek + Hebrew, compact JSON) | James Strong, Exhaustive Concordance (1890, public domain) via the Open Scriptures machine-readable edition; compact JSON as prepared in hutima/ScriptureDiagrammer `public/lexicon/` | Open Scriptures edition: CC BY-SA | Bundled (`public/lexicon/`, ~1.2 MB), fetched on demand at runtime, never precached |
 | Dodson Greek definitions | [biblicalhumanities/Dodson-Greek-Lexicon](https://github.com/biblicalhumanities/Dodson-Greek-Lexicon) `dodson.csv`, pinned at `74f70358d4acfaf2f980bf2feb58ab7115cbbcbc` | Public domain; repository LICENSE is CC0 1.0 Universal | Fetched on demand from the pinned revision, indexed by Strong's number, and shown as the supplemental **Definition** in Greek token details; runtime-cached for offline reuse |
@@ -67,7 +67,7 @@ analyses.
 
 Source: [STEPBible TBESG](https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt), by Tyndale House Cambridge and STEPBible.org ([source and attribution](https://stepbible.github.io/STEPBible-Data/)). Its file header explicitly permits inclusion in software and reformatting under CC BY 4.0, requests attribution and asks that the original file not be mirrored. We ship only a transformed subset of its brief gloss column, not the source file or full definitions. The original dataset is the source of record.
 
-`npm run generate:lxx-glosses -- 001 027 049` consumes the existing per-work Swete morphology assets after `npm run generate:lxx`. The generator downloads the pinned TBESG revision through the shared harness. It finds accent-folded candidates, then requires the same accented headword and compatible POS (participles/infinitives use the verb lemma), rejects unclassified or ambiguous homographs, and combines explicit shared-prefix sense splits only under the same extended and unified Strong's IDs. Proper names, low-confidence annotations, multiword headwords and unmatched entries remain Greek. The output is per-work, deterministic and bundled with the app shell so even a previously cached normalized chapter can use it offline. Original text, fingerprints, headings and native verse references are unchanged. Glosses are dictionary aids, not contextual translations. The same display preference is shared across editions; LXX vocabulary marking and NT word-study links are intentionally unchanged.
+`npm run generate:lxx-glosses -- 001 027 049 050` consumes the existing per-work Swete morphology assets after `npm run generate:lxx`. The generator downloads the pinned TBESG revision through the shared harness. It finds accent-folded candidates, then requires the same accented headword and compatible POS (participles/infinitives use the verb lemma), rejects unclassified or ambiguous homographs, and combines explicit shared-prefix sense splits only under the same extended and unified Strong's IDs. Proper names, low-confidence annotations, multiword headwords and unmatched entries remain Greek. The output is per-work, deterministic and bundled with the app shell so even a previously cached normalized chapter can use it offline. Original text, fingerprints, headings and native verse references are unchanged. Glosses are dictionary aids, not contextual translations. The same display preference is shared across editions; LXX vocabulary marking and NT word-study links are intentionally unchanged.
 
 Initial coverage (denominator = aligned Swete word chunks; excludes unmatched chunks and headings):
 
@@ -180,10 +180,10 @@ they can count a different set of tokens.
 | Psalms | 23,100 → 25,053 | +1,953 | 67.5% → 73.2% | 1,135 → 1,140 |
 | Jeremiah | 19,036 → 21,056 | +2,020 | 66.2% → 73.2% | 1,069 → 1,074 |
 
-Keep expanding text,
-morphology and glosses through `LXX_WORKS`, including Swete's
-deuterocanonical works. The crosswalk build discovers works through this
-registry with no Hebrew counterpart or canon-number requirement.
+The [Swete work inventory](verification/lxx-expansion.md) records source and
+alignment readiness beyond the pilot. The crosswalk discovers works through
+`LXX_WORKS`, including Baruch, which has its own Swete identifier and no
+Hebrew reader counterpart.
 
 ### Combined Greek lexicon
 
@@ -196,8 +196,9 @@ NT-only results with a possible LXX match.
 
 `npm run generate:lxx-crosswalk` emits three sorted shards under
 `public/wordstudy/greek-lexicon-v1-*.json`. They contain 1,693 shared entries,
-3,911 NT-only entries and 1,610 LXX-only entries in the pilot. All books retain
-the previous crosswalk counts. NT-only entries are MACULA source groups keyed
+3,911 NT-only entries and 1,610 LXX-only entries in the original pilot.
+Baruch expands the same index to 1,705 shared, 3,899 NT-only and 1,644 LXX-only
+entries. The original pilot books retain their previous crosswalk counts. NT-only entries are MACULA source groups keyed
 by Strong’s, accented lemma and lexical POS. LXX entries use annotated lemma
 and POS. Approved crosswalk entries combine the explicitly verified NT group
 and the linked Swete attestations. For mixed buckets the counts, glosses and
