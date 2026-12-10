@@ -42,6 +42,20 @@ describe('LXX morphology alignment', () => {
     expect(chapter!.verses[2]!.tokens[0]!.lxxAnnotation?.verseLabel).toBe('5a');
   });
 
+  it('transfers morphology through leading quotation punctuation and preserves elision', () => {
+    const text = xml.replace('καὶ ἔστιν οὗ νῦν λόγος.', 'ʼἈνάστηθι μετʼ ἐμοῦ.');
+    const entry = upstream('Gen 1:2', 'ἀνάστηθι μετʼ ἐμοῦ');
+    entry.words[0]!.lemma = 'ἀνίστημι';
+    entry.words[0]!.parsing = 'aor imperat act 2nd sg';
+    const { data } = alignLxxMorphology('001', sweteXmlToChapters(text, book), [entry]);
+    const verse = sweteXmlToChapters(text, book, data)[0]!.verses[1]!;
+    expect(verse.editionText?.text).toBe('ʼἈνάστηθι μετʼ ἐμοῦ.');
+    expect(verse.tokens.map((part) => part.surface)).toEqual(['Ἀνάστηθι', 'μετʼ', 'ἐμοῦ']);
+    expect(verse.tokens[0]).toMatchObject({
+      lemma: 'ἀνίστημι', lxxAnnotation: { parsing: 'aor imperat act 2nd sg' },
+    });
+  });
+
   it('leaves duplicate moved passages and revised Swete text untagged', () => {
     const { data } = alignLxxMorphology('001', sweteXmlToChapters(xml, book), [
       ...source, upstream('Gen 3:10', 'ἄνθρωπος ἦλθεν εἰς τὸν οἶκον'),

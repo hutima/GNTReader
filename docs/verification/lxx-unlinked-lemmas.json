@@ -20,7 +20,7 @@
   {"lemma":"μέσος","pos":"noun","status":"unmatched","total":108,"books":{"001":62,"027":21,"049":25}},
   {"lemma":"εὐλογέω","pos":"verb","status":"ambiguous","total":97,"books":{"001":45,"027":49,"049":3}},
   {"lemma":"ἐξέρχομαι","pos":"verb","status":"ambiguous","total":92,"books":{"001":44,"027":9,"041":1,"049":37,"050":1}},
-  {"lemma":"ἀνίστημι","pos":"verb","status":"ambiguous","total":85,"books":{"001":34,"027":23,"041":4,"049":23,"050":1}},
+  {"lemma":"ἀνίστημι","pos":"verb","status":"ambiguous","total":86,"books":{"001":34,"027":23,"041":5,"049":23,"050":1}},
   {"lemma":"κακός","pos":"noun","status":"unmatched","total":84,"books":{"001":5,"027":23,"041":1,"049":49,"050":6}},
   {"lemma":"περί","pos":"preposition","status":"ambiguous","total":80,"books":{"001":30,"027":8,"049":39,"050":3}},
   {"lemma":"πολύς","pos":"adjective","status":"ambiguous","total":79,"books":{"001":11,"027":40,"041":2,"049":22,"050":4}},

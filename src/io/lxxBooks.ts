@@ -9,6 +9,7 @@ interface LxxWork {
   /** First1KGreek CTS work number, independent of the reader's book number. */
   work: string;
   annotations?: string;
+  morphologyRevision?: number;
   textCorrections?: Readonly<Record<string, readonly [string, string]>>;
   openingTypography?: { source: string; display: string };
   /** Supply a title for a Greek book or edition without a shared Hebrew entry. */
@@ -25,7 +26,7 @@ export const LXX_WORKS: readonly LxxWork[] = [
     openingTypography: { source: 'ΜΑΚAPΙΟΣ', display: 'Μακάριος' },
   },
   {
-    bookNum: 32, chapters: 4, work: '041', annotations: 'jonah',
+    bookNum: 32, chapters: 4, work: '041', annotations: 'jonah', morphologyRevision: 3,
     openingTypography: { source: 'ΚΑΙ', display: 'Καὶ' },
     // First1KGreek transcription slips verified against Swete III, pp. 48, 50, 52.
     textCorrections: {
@@ -35,7 +36,7 @@ export const LXX_WORKS: readonly LxxWork[] = [
     },
   },
   {
-    bookNum: 24, chapters: 52, work: '049', annotations: 'jeremiah-lxx',
+    bookNum: 24, chapters: 52, work: '049', annotations: 'jeremiah-lxx', morphologyRevision: 3,
     openingTypography: { source: 'ΤΟ', display: 'Τὸ' },
   },
   {

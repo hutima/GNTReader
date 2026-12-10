@@ -29,8 +29,8 @@ jobs:
       - run: npm test
       - run: node --import tsx --test scripts/generate/lxx-glosses.test.mjs
       - run: node --import tsx --test scripts/generate/lxx-crosswalk.test.mjs
-      - run: npm run generate:lxx -- 041 050
-      - run: git diff --exit-code -- public/lxx-morph/{041,050}.json
+      - run: npm run generate:lxx -- 041 049 050
+      - run: git diff --exit-code -- public/lxx-morph/{041,049,050}.json
       - run: npm run generate:lxx-glosses
       - run: git diff --exit-code -- src/io/lxx-glosses
       - run: npm run generate:lxx-crosswalk

@@ -73,13 +73,17 @@ export const VerseView = memo(function VerseView({
     const { label, heading, text } = verse.editionText;
     const display = verse.editionText.display ??
       (atChapterStart && verse.chapter === 1 ? lxxOpeningText(text, verse.bookNum) : text);
+    // Some TEI verses repeat their structural label as printed digits in the text.
+    const marker = /^[0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+(?=\s|\p{Script=Greek})/u.exec(display)?.[0];
+    const markerLength = marker?.normalize('NFKC') === label ? marker.length : 0;
     const tokens = new Map(verse.tokens.map((token) => [token.wordIndex, token]));
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
         {heading && <span className="lxx-heading grc">{heading}</span>}
         <sup className="verse-num">{label}</sup>
         <span className="grc">
-          {tokens.size ? display.split(' ').map((chunk, index) => {
+          {tokens.size ? display.split(' ').map((sourceChunk, index) => {
+            const chunk = index === 0 ? sourceChunk.slice(markerLength) : sourceChunk;
             const token = tokens.get(index + 1);
             const parts = token && lxxWordParts(chunk);
             return (
@@ -99,7 +103,7 @@ export const VerseView = memo(function VerseView({
                 ) : chunk}
               </Fragment>
             );
-          }) : display}
+          }) : display.slice(markerLength).trimStart()}
         </span>{' '}
       </span>
     );
