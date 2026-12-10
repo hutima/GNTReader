@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { bookInfo } from '@/io/books';
 import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { loadGreekLexicon, searchGreekLexicon, type GreekLexiconEntry, type GreekLexiconKind } from '@/io/greekLexicon';
+import { isEditorialLxxGloss } from '@/io/lxxGlosses';
 import { useAppStore } from '@/state/store';
 
 const kindLabels = { shared: 'Shared', nt: 'NT only', lxx: 'LXX only' };
@@ -41,7 +42,7 @@ function EntryDetails({ entry }: { entry: GreekLexiconEntry }) {
               <div key={id}>
                 <p><span className="grc">{lemma}</span> · {id.split('|')[0]?.slice(4)}
                   {status === 'ambiguous' && ' · NT identity unresolved'}
-                  {glosses.length > 0 && ` · TBESG gloss: ${glosses.join(' · ')}`}</p>
+                  {glosses.length > 0 && ` · ${glosses.join(' · ')} (${isEditorialLxxGloss(id.slice(4)) ? 'GNT Reader' : 'TBESG'})`}</p>
                 {Object.entries(books).map(([work, [count, refs]]) => {
                   const bookNum = LXX_WORKS.find(item => item.work === work)?.bookNum;
                   const book = LXX_BOOKS.find(item => item.num === bookNum);
@@ -66,6 +67,7 @@ function EntryDetails({ entry }: { entry: GreekLexiconEntry }) {
             ))}
           </section>
         )}
+        <p className="ws-note">Lexicon ID <code>{entry.id}</code></p>
       </details>
     </li>
   );

@@ -2,7 +2,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { LXX_SOURCE } from '@/io/lxxBooks';
-import { lxxGlossForToken } from '@/io/lxxGlosses';
+import { inlineLxxGlossForToken, lxxGlossForToken } from '@/io/lxxGlosses';
 import { VerseView } from '@/ui/VerseView';
 
 function token(overrides: Partial<ReadingToken> = {}): ReadingToken {
@@ -27,6 +27,17 @@ describe('Swete dictionary glosses', () => {
     expect(lxxGlossForToken(token({ bookNum: 2 }))).toBeUndefined();
     expect(lxxGlossForToken(token({ sourceId: 'other' }))).toBeUndefined();
     expect(lxxGlossForToken(token({ lxxAnnotation: { parsing: '', confidence: 'low', verseLabel: '1a' } }))).toBeUndefined();
+  });
+
+  it('shows one inline gloss while keeping the dictionary senses', () => {
+    const article = token({ lemma: 'ὁ', surface: 'τὸν', pos: 'article' });
+    expect(lxxGlossForToken(article)).toBe('the/this/who');
+    expect(inlineLxxGlossForToken(article)).toBe('the');
+    expect(inlineLxxGlossForToken(token({ lemma: 'ἐν', pos: 'preposition' }))).toBe('in');
+    expect(inlineLxxGlossForToken(token({ lemma: 'εὐλογέω', pos: 'verb' }))).toBe('to bless');
+    expect(lxxGlossForToken(token({ lemma: 'πορεύομαι', pos: 'verb' }))).toBe('to go');
+    expect(lxxGlossForToken(token({ lemma: 'τίς', pos: 'pronoun' }))).toBe('who?');
+    expect(lxxGlossForToken(token({ lemma: 'τις', pos: 'pronoun' }))).toBe('someone');
   });
 
   it('keeps native labels, punctuation and unglossed Greek in all display modes', () => {

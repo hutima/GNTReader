@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from 'react';
 import type { ReadingToken } from '@/domain/schema';
 import type { DisplayMode } from '@/state/store';
-import { lxxGlossForToken } from '@/io/lxxGlosses';
+import { inlineLxxGlossForToken } from '@/io/lxxGlosses';
 import { displayGloss } from './morph';
 
 interface Props {
@@ -55,7 +55,7 @@ export function TokenSpan({
 }: Props) {
   const { mark, space } = afterParts(token.after);
   const surface = <span className={token.language}>{token.surface}</span>;
-  const gloss = token.lxxAnnotation ? lxxGlossForToken(token) : displayGloss(token);
+  const gloss = token.lxxAnnotation ? inlineLxxGlossForToken(token) : displayGloss(token);
 
   const [showGloss, setShowGloss] = useState(false);
   const timer = useRef<number | null>(null);

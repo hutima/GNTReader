@@ -4,7 +4,8 @@ import {
   type SupplementalDefinition,
 } from '@/io/lexiconDefinitions';
 import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
-import { lxxGlossForToken, LXX_GLOSS_SOURCE_URL } from '@/io/lxxGlosses';
+import { greekLexicalKey } from '@/io/greekLexicalKey';
+import { isEditorialLxxGloss, lxxGlossForToken, LXX_GLOSS_SOURCE_URL } from '@/io/lxxGlosses';
 import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { useIsMobile } from './useViewport';
@@ -84,6 +85,7 @@ export function DetailPanel() {
   const lxx = token.lxxAnnotation;
   const ntMatch = ntLexemeForLxxToken(token);
   const lxxGloss = lxxGlossForToken(token);
+  const editorialGloss = token.lemma && token.pos && isEditorialLxxGloss(greekLexicalKey(token.lemma, token.pos));
 
   const lexKey = lexemeKey(token);
   const pKey = parseKey(token);
@@ -123,7 +125,10 @@ export function DetailPanel() {
         {lxx && lxxGloss && (
           <div className="row">
             <dt>Dictionary gloss</dt>
-            <dd>{lxxGloss} <a className="definition-source" href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">— STEPBible.org / Tyndale House</a></dd>
+            <dd>{lxxGloss} {editorialGloss
+              ? <span className="definition-source">— GNT Reader</span>
+              : <a className="definition-source" href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">— STEPBible.org / Tyndale House</a>}
+            </dd>
           </div>
         )}
         {definition && (

@@ -108,7 +108,7 @@ export default function App() {
           {lxx && <span className="ot-edition-label">Swete</span>}
           {lxx && displayMode !== 'original' && (
             <span className="lxx-gloss-credit">
-              Dictionary glosses (not a translation) · <a href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">STEPBible.org / Tyndale House</a>
+              Dictionary glosses (not a translation) · <a href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">STEPBible.org / Tyndale House</a> and GNT Reader
             </span>
           )}
         </div>
