@@ -13,10 +13,11 @@ export function LxxNtSection({ match }: { match: NonNullable<ReturnType<typeof n
     <section className="word-study lxx-nt" aria-label="Also in the Greek NT">
       <h3 className="word-study-heading">Also in the Greek NT</h3>
       <p className="lxx-nt-identity">
-        <strong className="grc">{match.lemma}</strong> · G{match.strong} · {match.count.toLocaleString()} occurrences
+        <strong className="grc">{match.lemma}</strong> · G{match.strong} · {match.count.toLocaleString()} {match.reviewedOccurrences ? 'verified occurrences' : 'occurrences'}
       </p>
       <p className="ws-note">
         Same lexeme. Meaning can vary by passage.
+        {match.reviewedOccurrences && ' Counts and examples use individually verified NT tokens.'}
         {match.strongFamily && ` Includes ${match.strongFamily.length} Strong’s entries.`}
       </p>
       <ul className="lxx-nt-refs" aria-label="Example NT passages">
@@ -28,7 +29,7 @@ export function LxxNtSection({ match }: { match: NonNullable<ReturnType<typeof n
           </li>
         ))}
       </ul>
-      <details className="ws-details" onToggle={event => setStudyOpen(event.currentTarget.open)}>
+      {!match.reviewedOccurrences && <details className="ws-details" onToggle={event => setStudyOpen(event.currentTarget.open)}>
         <summary>NT word study</summary>
         {studyOpen && (
           <WordStudySection
@@ -37,7 +38,7 @@ export function LxxNtSection({ match }: { match: NonNullable<ReturnType<typeof n
             openStrongs={openStrongs}
           />
         )}
-      </details>
+      </details>}
     </section>
   );
 }

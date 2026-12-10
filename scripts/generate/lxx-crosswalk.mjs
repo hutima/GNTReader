@@ -107,11 +107,12 @@ export function createNtIndex(tokens) {
     }
     if (!strong) continue;
     if (!byStrong.has(strong)) byStrong.set(strong, {
-      strong, forms: new Map(), count: 0, refs: new Map(),
+      strong, forms: new Map(), count: 0, refs: new Map(), tokens: [],
     });
     const group = byStrong.get(strong);
     group.forms.set(key, { lemma: token.lemma, pos });
     group.count++;
+    group.tokens.push(token);
     const ref = [token.bookNum, token.chapter, token.verse];
     // One example per NT book first, then fill from other verses if needed.
     if (!group.refs.has(token.bookNum)) group.refs.set(token.bookNum, []);
@@ -208,7 +209,48 @@ function greekOfMatch(step, nt, wordStudy, lemma, pos, exactIds) {
   };
 }
 
-export function createMatcher(step, nt, wordStudy, reviews = []) {
+// A reviewed subset is independent of aggregate Word Study bucket statistics.
+function reviewedOccurrences(step, nt, wordStudy, review) {
+  const [primaryPos] = review.pos;
+  const baseRows = step.byExtended.get(review.strong) ?? [];
+  if (!baseRows.length || baseRows.some(row => stepIdentity(step, row, primaryPos) !== review.unified) ||
+      !baseRows.some(row => accentedGreekLemma(row.head) === accentedGreekLemma(review.lemma)) ||
+      !review.buckets[review.strong]) return;
+  const keys = [review.lemma, ...(review.aliases ?? [])].flatMap(lemma => review.pos.map(pos => {
+    const identity = localIdentity(step, lemma, pos);
+    return identity.status !== 'ambiguous' && (!identity.unified || identity.unified === review.unified)
+      ? greekLexicalKey(lemma, pos) : undefined;
+  }));
+  if (keys.includes(undefined)) return;
+  const morphology = new RegExp(review.morphology, 'u');
+  const surface = review.surface && new RegExp(review.surface, 'u');
+  const selected = [];
+  for (const [strong, bucket] of Object.entries(review.buckets)) {
+    const group = nt.byStrong.get(strong);
+    if (!group || wordStudy[strong]?.t !== group.count || (strong !== review.strong && !bucket.refs)) return;
+    const verified = group.tokens.filter(token =>
+      keys.includes(greekLexicalKey(token.lemma ?? '', token.pos)) &&
+      morphology.test(token.morphology) && (!surface || surface.test(accentedGreekLemma(token.surface))) &&
+      (!bucket.refs || bucket.refs.includes(token.ref)));
+    if (verified.length !== bucket.count ||
+        (bucket.refs && new Set(verified.map(token => token.ref)).size !== bucket.refs.length)) return;
+    selected.push(...verified);
+  }
+  const groups = [...createNtIndex(selected).byStrong.values()];
+  return {
+    keys,
+    result: { status: 'matched', strong: review.strong,
+      target: [review.lemma, review.unified, selected.length, verseExamples(groups), null, true] },
+  };
+}
+
+export function createMatcher(step, nt, wordStudy, reviews = [], subsetReviews = []) {
+  const subsetByKey = new Map();
+  for (const review of subsetReviews) {
+    const subset = reviewedOccurrences(step, nt, wordStudy, review);
+    if (!subset) throw new Error('Stale reviewed NT occurrences: ' + review.lemma);
+    for (const key of subset.keys) subsetByKey.set(key, subset.result);
+  }
   const reviewedByKey = new Map(reviews.flatMap(review =>
     [review.pos, ...(review.alternatePos ?? [])].map(pos => [greekLexicalKey(review.lemma, pos), review])));
   const byUnified = new Map();
@@ -235,6 +277,8 @@ export function createMatcher(step, nt, wordStudy, reviews = []) {
   return (lemma, rawPos) => {
     const pos = greekLexicalPos(rawPos);
     const key = greekLexicalKey(lemma, pos);
+    const subset = subsetByKey.get(key);
+    if (subset) return subset;
     const exactIds = nt.byHead.get(key);
     if (pos === 'propernoun' || pos === 'unknown') {
       return { status: exactIds ? 'ambiguous' : 'unmatched' };
@@ -284,6 +328,9 @@ async function main() {
           lemma: word.getAttribute('lemma'),
           strong: word.getAttribute('strong'),
           pos: grcPosOf(word),
+          morphology: word.getAttribute('morph') ?? '',
+          surface: word.textContent.trim(),
+          ref: word.getAttribute('ref'),
           bookNum: book.num,
           chapter: ref.chapter,
           verse: ref.verse,
@@ -293,7 +340,8 @@ async function main() {
     }
   }
   const reviews = JSON.parse(fromRepo('scripts/generate/lxx-reviewed-families.json'));
-  const match = createMatcher(step, createNtIndex(tokens), wordStudy.strongs, reviews);
+  const subsetReviews = JSON.parse(fromRepo('scripts/generate/lxx-reviewed-occurrences.json'));
+  const match = createMatcher(step, createNtIndex(tokens), wordStudy.strongs, reviews, subsetReviews);
   for (const review of reviews) {
     const result = match(review.lemma, review.pos);
     if (result.status !== 'matched' || Object.keys(review.forms ?? {}).some(id => !result.target[4]?.includes(id)) ||
@@ -305,6 +353,7 @@ async function main() {
   const matches = {};
   const targets = {};
   const books = {};
+  const unlinked = new Map();
   for (const { work, annotations, bookNum } of LXX_WORKS) {
     if (!annotations) continue;
     const book = LXX_BOOKS.find(item => item.num === bookNum);
@@ -335,6 +384,13 @@ async function main() {
         const result = resolutions.get(key);
         counts[result.status]++;
         types.set(key, result.status);
+        if (result.status !== 'matched') {
+          if (!unlinked.has(key)) unlinked.set(key, { lemma: token.lemma, pos: greekLexicalPos(token.pos),
+            status: result.status, total: 0, books: {} });
+          const row = unlinked.get(key);
+          row.total++;
+          row.books[work] = (row.books[work] ?? 0) + 1;
+        }
         if (result.status === 'matched') {
           matches[key] = result.strong;
           targets[result.strong] = result.target;
@@ -349,6 +405,10 @@ async function main() {
   }
   writeJson('src/io/lxxCrosswalkData.json', { matches: sortRecord(matches), targets: sortRecord(targets) });
   writeJson('docs/verification/lxx-crosswalk-coverage.json', books);
+  const ranked = [...unlinked.values()].sort((a, b) => b.total - a.total ||
+    (a.lemma < b.lemma ? -1 : a.lemma > b.lemma ? 1 : a.pos < b.pos ? -1 : a.pos > b.pos ? 1 : 0));
+  writeFileSync(join(REPO_ROOT, 'docs/verification/lxx-unlinked-lemmas.json'),
+    '[\n' + ranked.map(row => '  ' + JSON.stringify(row)).join(',\n') + '\n]\n');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

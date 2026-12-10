@@ -1,0 +1,27 @@
+[
+  {
+    "lemma": "ἐν", "pos": ["preposition"], "strong": "1722", "unified": "G1722",
+    "morphology": "^PREP$", "surface": "^(ἐν|ἔν)$",
+    "buckets": { "1722": { "count": 2734 }, "1519": { "count": 3, "refs": ["ACT 2:5!3", "ACT 9:21!13", "LUK 23:42!8"] } }
+  },
+  {
+    "lemma": "εἰς", "pos": ["preposition"], "strong": "1519", "unified": "G1519",
+    "morphology": "^PREP$", "surface": "^(εἰσ|εἴσ)$",
+    "buckets": { "1519": { "count": 1759 } }
+  },
+  {
+    "lemma": "ποιέω", "pos": ["verb"], "strong": "4160", "unified": "G4160G",
+    "morphology": "^V-",
+    "buckets": { "4160": { "count": 566 }, "4610": { "count": 2, "refs": ["1CO 5:2!18", "LUK 23:34!12"] } }
+  },
+  {
+    "lemma": "οὐ", "pos": ["particle", "adverb"], "strong": "3756", "unified": "G3756",
+    "aliases": ["οὔ"], "morphology": "^(PRT(-N)?|ADV)$", "surface": "^(οὐ[κχ]?|οὔ|οὒ)$",
+    "buckets": { "3756": { "count": 1622 } }
+  },
+  {
+    "lemma": "μή", "pos": ["particle", "adverb", "conjunction"], "strong": "3361", "unified": "G3361",
+    "morphology": "^(PRT-N|ADV)$", "surface": "^(μή|μὴ)$",
+    "buckets": { "3361": { "count": 1037 } }
+  }
+]

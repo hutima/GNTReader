@@ -53,6 +53,11 @@ try {
   }
   await checkBook('Genesis',/Ἐν\s+ἀρχῇ/u);
   const detail = page.getByRole('dialog', { name: 'Word details' });
+  await page.locator('#v-1-1 .token').getByText('Ἐν', { exact: true }).tap();
+  const reviewed = detail.getByRole('region', { name: 'Also in the Greek NT' });
+  await reviewed.getByText(/G1722 · 2,737 verified occurrences/u).waitFor();
+  assert.equal(await reviewed.getByText('NT word study', { exact: true }).count(), 0);
+  await detail.getByRole('button', { name: 'Close details' }).tap();
   async function openCrosswalk() {
     await page.locator('#v-1-1 .token').getByText('ἀρχῇ', { exact: true }).tap();
     const section = detail.getByRole('region', { name: 'Also in the Greek NT' });
