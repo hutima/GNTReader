@@ -140,3 +140,22 @@ test('verifies a Greek headword with a Hebrew TBESG cross-reference on its own G
   assert.equal(makeMatcher(rows, tokens, study)('ἔθνος', 'adjective').status, 'unmatched');
   assert.equal(makeMatcher(rows, [token('ἔθνος', '6001', 'noun')], study)('ἔθνος', 'noun').status, 'ambiguous');
 });
+
+test('counts and samples only reviewed tokens in a mixed Strong’s bucket', () => {
+  const rows = [row('G3756', 'οὐ', 'G:PRT'), row('G3757', 'οὗ', 'G:ADV')];
+  const nt = createNtIndex([
+    { ...token('οὐ', '3756', 'adverb'), surface: 'οὐκ', morphology: 'PRT-N' },
+    { ...token('οὔ', '3756', 'particle', 2), surface: 'οὔ', morphology: 'PRT-N' },
+    { ...token('οὗ', '3756', 'adverb', 3), surface: 'οὗ', morphology: 'ADV' },
+  ]);
+  const review = {
+    lemma: 'οὐ', pos: ['particle', 'adverb'], strong: '3756', unified: 'G3756', aliases: ['οὔ'],
+    morphology: '^PRT-N$', surface: '^(οὐκ|οὔ)$', buckets: { 3756: { count: 2 } },
+  };
+  const match = createMatcher(parseStepLexicon(rows.join('\n')), nt, { 3756: { t: 3 } }, [], [review]);
+  assert.deepEqual(match('οὐ', 'particle').target,
+    ['οὐ', 'G3756', 2, [[1, 1, 1], [1, 1, 2]], null, true]);
+  assert.notEqual(match('οὗ', 'adverb').status, 'matched');
+  assert.throws(() => createMatcher(parseStepLexicon(rows.join('\n')), nt, { 3756: { t: 2 } }, [], [review]),
+    /Stale reviewed NT occurrences/u);
+});

@@ -133,15 +133,15 @@ pinned MACULA revision for matching references and counts.
 
 | Work | Greek words | Annotated | Glossed | Distinct lemmas | Matched NT lexemes | Matched types | Matched occurrences (annotated / all) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Genesis | 32,154 | 25,579 | 22,271 | 1,568 | 936 | 936 / 1,619 (57.8%) | 20,101 (78.6% / 62.5%) |
-| Psalms | 34,231 | 29,561 | 27,527 | 1,899 | 1,135 | 1,135 / 1,968 (57.7%) | 23,100 (78.1% / 67.5%) |
-| Jeremiah | 28,768 | 25,324 | 23,233 | 1,780 | 1,069 | 1,069 / 1,820 (58.7%) | 19,036 (75.2% / 66.2%) |
+| Genesis | 32,154 | 25,579 | 22,271 | 1,568 | 941 | 941 / 1,619 (58.1%) | 21,271 (83.2% / 66.2%) |
+| Psalms | 34,231 | 29,561 | 27,527 | 1,899 | 1,140 | 1,140 / 1,968 (57.9%) | 25,053 (84.8% / 73.2%) |
+| Jeremiah | 28,768 | 25,324 | 23,233 | 1,780 | 1,074 | 1,074 / 1,820 (59.0%) | 21,056 (83.1% / 73.2%) |
 
 | Work | Ambiguous types / occurrences | Unmatched types / occurrences | Low-confidence-only types / excluded occurrences |
 | --- | ---: | ---: | ---: |
-| Genesis | 256 / 4,350 | 422 / 1,086 | 5 / 42 |
-| Psalms | 264 / 4,839 | 557 / 1,510 | 12 / 112 |
-| Jeremiah | 250 / 5,129 | 493 / 1,102 | 8 / 57 |
+| Genesis | 251 / 3,180 | 422 / 1,086 | 5 / 42 |
+| Psalms | 259 / 2,886 | 557 / 1,510 | 12 / 112 |
+| Jeremiah | 245 / 3,109 | 493 / 1,102 | 8 / 57 |
 
 Greek word counts use numbered Swete verse chunks, excluding headings.
 Annotated counts include low-confidence analyses. Gloss counts use the shipped
@@ -154,11 +154,33 @@ rules. Treat that label as provisional when measuring LXX-only vocabulary.
 
 ### Next stages
 
-The audited families include εἰμί, λέγω and the article ὁ. Some
-high-frequency words, including ἐν, ποιέω, οὐ and μή, are still withheld
-because MACULA has conflicting Strong's assignments or mixed lemmas in
-the same bucket. Narrow auditing at token level would be needed to report
-complete occurrence counts for those words. Keep expanding text,
+The [ranked unlinked lemma report](verification/lxx-unlinked-lemmas.json)
+counts eligible annotated occurrences by accented lemma and lexical POS.
+Its baseline leaders included ἐν (2,045), εἰς (1,199), οὐ (965), πᾶς (963),
+οὗτος (673), ὅς (615), μή (547), ἀπό (537), and ποιέω (387).
+Among the entries still awaiting audit, πᾶς is now the highest priority.
+
+The occurrence audit adds five verified targets, from 1,688 to 1,693.
+The counts below include all tokens verified under the pinned MACULA snapshot
+and reviewed rules. Verse examples come from those same tokens. The reader
+withholds aggregate Strong’s Word Study statistics for these entries because
+they can count a different set of tokens.
+
+| Lemma | Verified NT tokens | Audit evidence |
+| --- | ---: | --- |
+| ἐν | 2,737 | 2,734 G1722 tokens plus three PREP tokens spelled and lemmatized ἐν in G1519 (Acts 2:5, Acts 9:21, Luke 23:42). TBESG identifies G1722 as ἐν and G1519 as εἰς. |
+| εἰς | 1,759 | G1519 prepositions with accented lemma εἰς and matching surface. Excludes the three ἐν tokens. |
+| ποιέω | 568 | 566 G4160 verb tokens plus ποιοῦσιν (present active indicative, Luke 23:34) and ποιήσας (aorist active participle, 1 Corinthians 5:2) mislabeled G4610. The four actual Σιλουανός tokens in G4610 remain separate. TBESG’s G4160 senses unify at G4160G. |
+| οὐ | 1,622 | G3756 negative forms οὐ, οὐκ, οὐχ and accented οὔ (including contextual grave). Includes 1,605 tokens lemmatized οὐ and 17 lemmatized οὔ with negative morphology. Excludes the relative adverb οὗ in Acts 20:6, whose separate TBESG ID is G3757. |
+| μή | 1,037 | G3361 tokens spelled μή or μὴ and lemmatized μή, tagged as particle, adverb or conjunction with compatible morphology. Excludes five distinct μήγε tokens. |
+
+| Work | Linked words before → after | Change | Share of all Swete words before → after | Distinct NT lexemes before → after |
+| --- | ---: | ---: | ---: | ---: |
+| Genesis | 20,101 → 21,271 | +1,170 | 62.5% → 66.2% | 936 → 941 |
+| Psalms | 23,100 → 25,053 | +1,953 | 67.5% → 73.2% | 1,135 → 1,140 |
+| Jeremiah | 19,036 → 21,056 | +2,020 | 66.2% → 73.2% | 1,069 → 1,074 |
+
+Keep expanding text,
 morphology and glosses through `LXX_WORKS`, including Swete's
 deuterocanonical works. The crosswalk build discovers works through this
 registry with no Hebrew counterpart or canon-number requirement.
