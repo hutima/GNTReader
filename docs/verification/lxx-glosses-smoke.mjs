@@ -146,7 +146,8 @@ try {
   await lexicon.getByRole('searchbox', { name: 'Greek lemma' }).fill('αρχη');
   await lexicon.getByText('ἀρχή · Shared', { exact: true }).tap();
   await lexicon.getByRole('heading', { name: 'Greek NT · 55 occurrences' }).waitFor();
-  await lexicon.getByRole('heading', { name: 'Swete LXX · 31 annotated occurrences' }).waitFor();
+  await lexicon.getByRole('heading', { name: 'Swete LXX · 32 annotated occurrences' }).waitFor();
+  await lexicon.getByRole('button', { name: 'Baruch 3:26', exact: true }).waitFor();
   await lexicon.getByRole('button', { name: 'Genesis 1:1', exact: true }).tap();
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
   const separate = await openLexicon();
