@@ -185,16 +185,51 @@ morphology and glosses through `LXX_WORKS`, including Swete's
 deuterocanonical works. The crosswalk build discovers works through this
 registry with no Hebrew counterpart or canon-number requirement.
 
-The existing known-word store uses language plus source lemma. Known-form
-keys add the source parse signature. Neither is written or migrated here.
-For shared vocabulary, introduce a versioned, source-aware vocabulary key
-and migrate only uniquely resolved legacy keys. Preserve unresolved keys,
-verify backup import/export and keep the migration reversible. Shared parsing
-retention also needs explicit feature and surface-form equivalence across
-tagsets beyond lexical identity. Cross-testament concordances and frequency
-reports can reuse the mapping and licensed source occurrences. Duff and
-Mounce integration would need their own reviewed key mappings before
-publishing shared progress.
+### Combined Greek lexicon
+
+Open Settings → Browse Strong’s lexicon → LXX + NT. Searches accept accented
+and plain Greek. Exact accented matches rank first. Counts and links are
+corpus-specific, with up to three verse examples per covered LXX work or per
+NT entry. The LXX denominator is eligible annotated words. An LXX-only
+result can have an NT candidate awaiting review. The same applies to some
+NT-only results with a possible LXX match.
+
+`npm run generate:lxx-crosswalk` emits three sorted shards under
+`public/wordstudy/greek-lexicon-v1-*.json`. They contain 1,693 shared entries,
+3,911 NT-only entries and 1,610 LXX-only entries in the pilot. All books retain
+the previous crosswalk counts. NT-only entries are MACULA source groups keyed
+by Strong’s, accented lemma and lexical POS. LXX entries use annotated lemma
+and POS. Approved crosswalk entries combine the explicitly verified NT group
+and the linked Swete attestations. For mixed buckets the counts, glosses and
+examples come from the verified MACULA token subset. The NT glosses reuse the
+existing word-study index for whole verified buckets and use its same Berean
+Interlinear source column (public domain) for subsets. Swete locations and
+Rahlfs-derived analyses retain their source attribution above. The LXX glosses
+are the already-distributed transformed TBESG subset (CC BY 4.0). The app
+loads the shards on demand and the service worker caches them under a
+content-derived revision for offline access after opening the lexicon once.
+
+Combined entry IDs for verified matches use the primary NT Strong’s key
+(`nt:G746` for ἀρχή). Each row also retains corpus source IDs independently
+of its current membership, such as `nt:G746:noun|ἀρχή` and
+`lxx:noun|ἀρχή`. Unmatched source IDs use those same spellings as their row
+IDs, so a later link can resolve the old ID through its source membership.
+These IDs use the accented lexical key. Accent folding is only a search
+operation. Future review must keep a released rollup ID as an alias when
+reassigning a primary or retiring a whole rollup, and require explicit
+resolution if an old ID could lead to multiple new entries. Book IDs,
+counts and example verse order never determine identity.
+
+The existing known-word store uses language plus source lemma. Preserve
+those marks and their backup/export representation when introducing a
+versioned shared ID store. A token from a verified match could resolve
+its corpus source ID to the shared ID and use one “Mark word known” state
+for both reader editions. Keep unresolved or multiply mapped legacy marks
+in their original store. A same-headword, same-POS ambiguity with no
+source disambiguator needs review before it can participate. Known-form
+keys add the source parse signature and remain edition-specific until
+feature and surface-form equivalence is checked across tagsets.
+The combined browser reads these data purely for display.
 
 ## Generated data
 

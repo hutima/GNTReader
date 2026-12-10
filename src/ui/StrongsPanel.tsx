@@ -3,6 +3,7 @@ import { foldAccents } from '@/domain/normalize';
 import type { ReadingLanguage } from '@/domain/schema';
 import { loadStrongs, searchStrongs, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
+import { GreekLexicon } from './GreekLexicon';
 import { useSheetDrag } from './useSheetDrag';
 
 const GREEK_ALPHABET = [
@@ -63,6 +64,7 @@ export function StrongsPanel() {
     if (/^g/i.test(initialQuery.trim())) return 'grc';
     return testament === 'ot' ? 'hbo' : 'grc';
   });
+  const [combined, setCombined] = useState(false);
   const [query, setQuery] = useState(initialQuery);
   const [entries, setEntries] = useState<StrongsEntry[] | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -141,109 +143,117 @@ export function StrongsPanel() {
             ✕
           </button>
         </div>
-        <div className="field-row">
-          <label className="field grow">
-            <span>Strong’s search</span>
-            <input
-              type="search"
-              value={query}
-              placeholder="number (746 / G746), lemma, transliteration, gloss…"
-              onChange={(e) => setQuery(e.target.value)}
-              autoFocus={Boolean(initialQuery.trim())}
-            />
-          </label>
-          <div className="segmented" role="tablist" aria-label="Lexicon language">
-            <button
-              type="button"
-              role="tab"
-              aria-selected={language === 'grc'}
-              className={language === 'grc' ? 'on' : ''}
-              onClick={() => setLanguage('grc')}
-            >
-              Greek
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={language === 'hbo'}
-              className={language === 'hbo' ? 'on' : ''}
-              onClick={() => setLanguage('hbo')}
-            >
-              Hebrew
-            </button>
-          </div>
+        <div className="segmented" role="group" aria-label="Lexicon">
+          <button type="button" aria-pressed={!combined} className={!combined ? 'on' : ''}
+            onClick={() => setCombined(false)}>Strong’s</button>
+          <button type="button" aria-pressed={combined} className={combined ? 'on' : ''}
+            onClick={() => setCombined(true)}>LXX + NT</button>
         </div>
-
-        {error && (
-          <div className="notice error" role="alert">
-            {error}
-          </div>
-        )}
-        {!entries && !error && <div className="notice">Loading lexicon…</div>}
-
-        {entries && (
-          <>
-            <div className="results-count" aria-live="polite">
-              {browsing
-                ? `${results.length.toLocaleString()} entries · Strong’s number order`
-                : `${results.length} search ${results.length === 1 ? 'match' : 'matches'}`}
+        {combined ? <GreekLexicon /> : <>
+          <div className="field-row">
+            <label className="field grow">
+              <span>Strong’s search</span>
+              <input
+                type="search"
+                value={query}
+                placeholder="number (746 / G746), lemma, transliteration, gloss…"
+                onChange={(e) => setQuery(e.target.value)}
+                autoFocus={Boolean(initialQuery.trim())}
+              />
+            </label>
+            <div className="segmented" role="tablist" aria-label="Lexicon language">
+              <button
+                type="button"
+                role="tab"
+                aria-selected={language === 'grc'}
+                className={language === 'grc' ? 'on' : ''}
+                onClick={() => setLanguage('grc')}
+              >
+                Greek
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={language === 'hbo'}
+                className={language === 'hbo' ? 'on' : ''}
+                onClick={() => setLanguage('hbo')}
+              >
+                Hebrew
+              </button>
             </div>
+          </div>
 
-            {browsing && language === 'grc' && (
-              <nav className="strongs-alpha-nav" aria-label="Greek alphabet">
-                {GREEK_ALPHABET.map(({ key, symbol, name }) => {
-                  const available = greekLetterStarts.has(key);
-                  return (
-                    <button
-                      key={key}
-                      type="button"
-                      className="strongs-alpha-button"
-                      aria-label={`Jump to ${name}`}
-                      title={name}
-                      disabled={!available}
-                      onClick={() => jumpToGreekLetter(key)}
-                    >
-                      {symbol}
-                    </button>
-                  );
-                })}
-              </nav>
-            )}
+          {error && (
+            <div className="notice error" role="alert">
+              {error}
+            </div>
+          )}
+          {!entries && !error && <div className="notice">Loading lexicon…</div>}
 
-            <ul className="hit-list strongs-browse-list">
-              {results.map((e) => (
-                <li
-                  id={entryId(e.language, e.strong)}
-                  className="strongs-entry-anchor"
-                  key={`${e.language}${e.strong}`}
-                >
-                  <div className="hit strongs-hit">
-                    <span className="hit-ref">
-                      {e.language === 'hbo' ? 'H' : 'G'}
-                      {e.strong}
-                    </span>
-                    <span className={`hit-surface ${e.language}`}>{e.lemma}</span>
-                    <span className="hit-meta">
-                      {e.translit ?? '—'}
-                      {e.gloss ? ` · ${e.gloss}` : ''}
-                    </span>
-                    {/* Occurrence search runs over the CURRENT book — only
-                        offered when the entry's language matches it, so a
-                        Hebrew number is never counted against Greek tokens. */}
-                    {((e.language === 'grc') === (testament === 'gnt')) && (
-                      <button type="button" className="link" onClick={() => findOccurrences(e)}>
-                        Occurrences ›
+          {entries && (
+            <>
+              <div className="results-count" aria-live="polite">
+                {browsing
+                  ? `${results.length.toLocaleString()} entries · Strong’s number order`
+                  : `${results.length} search ${results.length === 1 ? 'match' : 'matches'}`}
+              </div>
+
+              {browsing && language === 'grc' && (
+                <nav className="strongs-alpha-nav" aria-label="Greek alphabet">
+                  {GREEK_ALPHABET.map(({ key, symbol, name }) => {
+                    const available = greekLetterStarts.has(key);
+                    return (
+                      <button
+                        key={key}
+                        type="button"
+                        className="strongs-alpha-button"
+                        aria-label={`Jump to ${name}`}
+                        title={name}
+                        disabled={!available}
+                        onClick={() => jumpToGreekLetter(key)}
+                      >
+                        {symbol}
                       </button>
-                    )}
-                  </div>
-                </li>
-              ))}
-              {!browsing && results.length === 0 && (
-                <li className="notice">No matches.</li>
+                    );
+                  })}
+                </nav>
               )}
-            </ul>
-          </>
-        )}
+
+              <ul className="hit-list strongs-browse-list">
+                {results.map((e) => (
+                  <li
+                    id={entryId(e.language, e.strong)}
+                    className="strongs-entry-anchor"
+                    key={`${e.language}${e.strong}`}
+                  >
+                    <div className="hit strongs-hit">
+                      <span className="hit-ref">
+                        {e.language === 'hbo' ? 'H' : 'G'}
+                        {e.strong}
+                      </span>
+                      <span className={`hit-surface ${e.language}`}>{e.lemma}</span>
+                      <span className="hit-meta">
+                        {e.translit ?? '—'}
+                        {e.gloss ? ` · ${e.gloss}` : ''}
+                      </span>
+                      {/* Occurrence search runs over the CURRENT book — only
+                          offered when the entry's language matches it, so a
+                          Hebrew number is never counted against Greek tokens. */}
+                      {((e.language === 'grc') === (testament === 'gnt')) && (
+                        <button type="button" className="link" onClick={() => findOccurrences(e)}>
+                          Occurrences ›
+                        </button>
+                      )}
+                    </div>
+                  </li>
+                ))}
+                {!browsing && results.length === 0 && (
+                  <li className="notice">No matches.</li>
+                )}
+              </ul>
+            </>
+          )}
+        </>}
       </section>
     </div>
   );

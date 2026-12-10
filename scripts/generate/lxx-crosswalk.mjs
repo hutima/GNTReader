@@ -1,5 +1,6 @@
 // Match lexical identities using pinned TBESG, Swete/Rahlfs, and MACULA.
 // English glosses play no part in identity resolution.
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -11,6 +12,7 @@ import { sweteDocumentToChapters } from '../../src/io/lxx.ts';
 import { LXX_BOOKS, LXX_WORKS } from '../../src/io/lxxBooks.ts';
 import { LxxMorphologySchema, lxxWordParts } from '../../src/io/lxxMorphology.ts';
 import { normalizeStrong } from '../../src/io/strongs.ts';
+import { buildCombinedLexicon, collectLxxLexicon } from './combined-greek-lexicon.mjs';
 import { fetchPinned, REPO_ROOT, REVISIONS } from './harness.ts';
 
 const stepPath = 'Lexicons/TBESG - Translators Brief lexicon of Extended Strongs for Greek - STEPBible.org CC BY.txt';
@@ -238,18 +240,22 @@ function reviewedOccurrences(step, nt, wordStudy, review) {
   }
   const groups = [...createNtIndex(selected).byStrong.values()];
   return {
-    keys,
+    keys, selected,
     result: { status: 'matched', strong: review.strong,
       target: [review.lemma, review.unified, selected.length, verseExamples(groups), null, true] },
   };
 }
 
-export function createMatcher(step, nt, wordStudy, reviews = [], subsetReviews = []) {
+export function createMatcher(step, nt, wordStudy, reviews = [], subsetReviews = [], reviewedTokens = new Map()) {
   const subsetByKey = new Map();
   for (const review of subsetReviews) {
     const subset = reviewedOccurrences(step, nt, wordStudy, review);
     if (!subset) throw new Error('Stale reviewed NT occurrences: ' + review.lemma);
     for (const key of subset.keys) subsetByKey.set(key, subset.result);
+    for (const token of subset.selected) {
+      if (token.ref && reviewedTokens.has(token.ref)) throw new Error('Overlapping reviewed NT occurrence: ' + token.ref);
+      if (token.ref) reviewedTokens.set(token.ref, review.strong);
+    }
   }
   const reviewedByKey = new Map(reviews.flatMap(review =>
     [review.pos, ...(review.alternatePos ?? [])].map(pos => [greekLexicalKey(review.lemma, pos), review])));
@@ -331,6 +337,7 @@ async function main() {
           morphology: word.getAttribute('morph') ?? '',
           surface: word.textContent.trim(),
           ref: word.getAttribute('ref'),
+          gloss: word.getAttribute('gloss')?.trim().replace(/\s+/gu, ' '),
           bookNum: book.num,
           chapter: ref.chapter,
           verse: ref.verse,
@@ -341,7 +348,8 @@ async function main() {
   }
   const reviews = JSON.parse(fromRepo('scripts/generate/lxx-reviewed-families.json'));
   const subsetReviews = JSON.parse(fromRepo('scripts/generate/lxx-reviewed-occurrences.json'));
-  const match = createMatcher(step, createNtIndex(tokens), wordStudy.strongs, reviews, subsetReviews);
+  const reviewedTokens = new Map();
+  const match = createMatcher(step, createNtIndex(tokens), wordStudy.strongs, reviews, subsetReviews, reviewedTokens);
   for (const review of reviews) {
     const result = match(review.lemma, review.pos);
     if (result.status !== 'matched' || Object.keys(review.forms ?? {}).some(id => !result.target[4]?.includes(id)) ||
@@ -354,6 +362,7 @@ async function main() {
   const targets = {};
   const books = {};
   const unlinked = new Map();
+  const lxx = new Map();
   for (const { work, annotations, bookNum } of LXX_WORKS) {
     if (!annotations) continue;
     const book = LXX_BOOKS.find(item => item.num === bookNum);
@@ -383,6 +392,7 @@ async function main() {
         if (!resolutions.has(key)) resolutions.set(key, match(token.lemma, token.pos));
         const result = resolutions.get(key);
         counts[result.status]++;
+        collectLxxLexicon(lxx, { token, work, strong: result.strong, gloss: glossary[key], status: result.status });
         types.set(key, result.status);
         if (result.status !== 'matched') {
           if (!unlinked.has(key)) unlinked.set(key, { lemma: token.lemma, pos: greekLexicalPos(token.pos),
@@ -403,6 +413,15 @@ async function main() {
     books[work] = { book: book.name, counts, distinctLemmas: lemmas.size, types: typeCounts, ntLexemes: seenTargets.size };
     console.log(book.name, JSON.stringify(books[work]));
   }
+  const lexicon = buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewedTokens });
+  const revisions = {};
+  for (const [kind, entries] of Object.entries(lexicon)) {
+    const json = '{\n' + Object.entries(entries).map(([id, row]) => '  ' + JSON.stringify(id) + ':' + JSON.stringify(row)).join(',\n') + '\n}\n';
+    writeFileSync(join(REPO_ROOT, `public/wordstudy/greek-lexicon-v1-${kind}.json`), json);
+    revisions[kind] = createHash('sha256').update(json).digest('hex').slice(0, 16);
+    console.log('Combined Greek lexicon', kind, Object.keys(entries).length);
+  }
+  writeJson('src/io/greekLexiconRevision.json', revisions);
   writeJson('src/io/lxxCrosswalkData.json', { matches: sortRecord(matches), targets: sortRecord(targets) });
   writeJson('docs/verification/lxx-crosswalk-coverage.json', books);
   const ranked = [...unlinked.values()].sort((a, b) => b.total - a.total ||

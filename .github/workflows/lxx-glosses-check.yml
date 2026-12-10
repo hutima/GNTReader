@@ -32,7 +32,7 @@ jobs:
       - run: npm run generate:lxx-glosses
       - run: git diff --exit-code -- src/io/lxx-glosses
       - run: npm run generate:lxx-crosswalk
-      - run: git diff --exit-code -- src/io/lxxCrosswalkData.json docs/verification/lxx-crosswalk-coverage.json docs/verification/lxx-unlinked-lemmas.json
+      - run: git diff --exit-code -- src/io/lxxCrosswalkData.json docs/verification/lxx-crosswalk-coverage.json docs/verification/lxx-unlinked-lemmas.json public/wordstudy/greek-lexicon-v1-*.json src/io/greekLexiconRevision.json
       - run: npm run build
       - name: Prepare pinned corpus mirrors
         run: |
