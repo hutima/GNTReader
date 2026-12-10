@@ -82,8 +82,8 @@ try {
   await page.getByRole('button', { name: 'Greek (LXX)', exact: true }).tap();
   await page.getByRole('tab', { name: 'Original', exact: true }).tap();
   await page.locator('#v-1-1 .token').getByText(/^ἐπο[ίί]ησεν$/u).tap();
-  await detail.getByText(/ποι[έέ]ω/u, { exact: true }).waitFor();
-  assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
+  await detail.getByRole('region', { name: 'Also in the Greek NT' })
+    .getByText(/G4160 · 568 verified occurrences/u).waitFor();
   await detail.getByRole('button', { name: 'Close details' }).tap();
   await page.locator('#v-1-2 .token').getByText('ἦν', { exact: true }).tap();
   const family = detail.getByRole('region', { name: 'Also in the Greek NT' });
