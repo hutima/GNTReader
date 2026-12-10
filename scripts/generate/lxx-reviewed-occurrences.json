@@ -23,5 +23,21 @@
     "lemma": "μή", "pos": ["particle", "adverb", "conjunction"], "strong": "3361", "unified": "G3361",
     "morphology": "^(PRT-N|ADV)$", "surface": "^(μή|μὴ)$",
     "buckets": { "3361": { "count": 1037 } }
+  },
+  {
+    "lemma": "Ἰωνᾶς", "pos": ["propernoun"], "strong": "2495", "unified": "H3124",
+    "greekOf": "G2495H", "morphology": "^N-[GN]SM$", "surface": "^ἰωνᾶσ?$",
+    "buckets": { "2495": { "count": 9, "refs": [
+      "MAT 12:39!21", "MAT 12:40!4", "MAT 12:41!19", "MAT 12:41!23", "MAT 16:4!16",
+      "LUK 11:29!24", "LUK 11:30!4", "LUK 11:32!19", "LUK 11:32!23"
+    ] } }
+  },
+  {
+    "lemma": "Ἰόππη", "pos": ["propernoun"], "strong": "2445", "unified": "H3305",
+    "greekOf": "G2445", "morphology": "^N-[ADG]SF$", "surface": "^ἰόππ(η[νσ]|ῃ)$",
+    "buckets": { "2445": { "count": 10, "refs": [
+      "ACT 9:36!2", "ACT 9:38!6", "ACT 9:42!7", "ACT 9:43!7", "ACT 10:5!6",
+      "ACT 10:8!9", "ACT 10:23!18", "ACT 10:32!4", "ACT 11:5!5", "ACT 11:13!17"
+    ] } }
   }
 ]

@@ -159,3 +159,24 @@ test('counts and samples only reviewed tokens in a mixed Strong’s bucket', () 
   assert.throws(() => createMatcher(parseStepLexicon(rows.join('\n')), nt, { 3756: { t: 2 } }, [], [review]),
     /Stale reviewed NT occurrences/u);
 });
+
+test('links only pinned proper-name tokens when TBESG also lists an unrelated namesake', () => {
+  const rows = [
+    row('G2495', 'Ἰωνᾶς', 'N:N-M-P', 'G2491K =', 'G2491K'),
+    row('G2495', 'Ἰωνᾶς', 'N:N-M-P', 'G2495H = the Greek of', 'H3124'),
+  ];
+  const base = token('Ἰωνᾶς', '2495', 'propernoun');
+  const nt = createNtIndex([
+    { ...base, morphology: 'N-GSM', surface: 'Ἰωνᾶ', ref: 'MAT 12:39!21', chapter: 12, verse: 39 },
+    { ...base, morphology: 'N-GSM', surface: 'Ἰωνᾶ', ref: 'JHN 1:42!1', bookNum: 4, verse: 42 },
+  ]);
+  const study = { 2495: { t: 2 } };
+  const review = {
+    lemma: 'Ἰωνᾶς', pos: ['propernoun'], strong: '2495', unified: 'H3124', greekOf: 'G2495H',
+    surface: '^ἰωνᾶ$', morphology: '^N-GSM$', buckets: { 2495: { count: 1, refs: ['MAT 12:39!21'] } },
+  };
+  const match = createMatcher(parseStepLexicon(rows.join('\n')), nt, study, [], [review]);
+  assert.deepEqual(match('Ἰωνᾶς', 'propernoun').target, ['Ἰωνᾶς', 'H3124', 1, [[1, 12, 39]], null, true]);
+  assert.throws(() => createMatcher(parseStepLexicon(rows.join('\n')), nt, study, [],
+    [{ ...review, greekOf: 'G2491K' }]), /Stale reviewed NT occurrences/u);
+});

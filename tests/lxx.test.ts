@@ -55,6 +55,27 @@ describe('Swete reading edition', () => {
     }
   });
 
+  it('keeps native Jonah references and fingerprints while displaying print corrections', () => {
+    const book = LXX_BOOKS.find((entry) => entry.num === 32)!;
+    const source = ['ΚΑΙ ἐγένετο', 'τὸν λαὸν τὸν ἅγιόν', 'καὶ', 'ἐν σκιῷ'];
+    const labels = [1, 5, 1, 5];
+    const xml = `<root>${source.map((line, i) =>
+      `<div subtype="chapter" n="${i + 1}"><div subtype="verse" n="${labels[i]}"><p>${line}</p></div></div>`,
+    ).join('')}</root>`;
+    const chapters = sweteXmlToChapters(xml, book);
+    expect(chapters.map((chapter) => chapter.verses[0]?.ref)).toEqual([
+      'Jonah 1:1', 'Jonah 2:5', 'Jonah 3:1', 'Jonah 4:5',
+    ]);
+    expect(chapters[1]!.verses[0]!.editionText).toMatchObject({
+      text: 'τὸν λαὸν τὸν ἅγιόν', display: 'τὸν ναὸν τὸν ἅγιόν',
+    });
+    for (const chapter of chapters) {
+      expect(counterpartStart(32, chapter.chapter, 'lxx')).toEqual({ chapter: chapter.chapter });
+      expect(counterpartStart(32, chapter.chapter, 'hebrew')).toEqual({ chapter: chapter.chapter });
+    }
+    expect(counterpartStart(32, 5, 'lxx')).toBeUndefined();
+  });
+
   it('maps chapter openings across combined Psalms and moved Jeremiah passages', () => {
     expect(counterpartStart(19, 23, 'hebrew')).toEqual({ chapter: 22 });
     expect(counterpartStart(19, 22, 'lxx')).toEqual({ chapter: 23 });
