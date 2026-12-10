@@ -800,6 +800,12 @@ button {
   border-top: 1px solid var(--line);
   min-height: var(--touch);
 }
+.greek-lexicon-entry {
+  display: block;
+}
+.greek-lexicon-entry summary {
+  cursor: pointer;
+}
 button.hit:active {
   background: var(--accent-soft);
 }

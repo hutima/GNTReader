@@ -237,7 +237,7 @@ interface AppState {
    *  picker's current-chapter highlight, and the persisted last-read ref. */
   visibleChapter: number;
   /** Verse to scroll to after a navigation (search click-through). */
-  targetVerse: number | null;
+  targetVerse: number | string | null;
   displayMode: DisplayMode;
   theme: ThemeChoice;
   /** Reading font-size multiplier (applied via CSS var, not viewport zoom). */
@@ -264,7 +264,7 @@ interface AppState {
   /** One-shot prefill for the search panel ("find occurrences"). */
   searchPrefill: SearchQuery | null;
 
-  navigate(testament: Testament, bookNum: number, chapter: number, verse?: number, edition?: OtEdition): void;
+  navigate(testament: Testament, bookNum: number, chapter: number, verse?: number | string, edition?: OtEdition): void;
   /**
    * Restore a saved position (backup import) without navigate()'s other UI
    * panel-closing side effect. A restored passage clears transient selection.
