@@ -185,7 +185,11 @@ try {
     await page.getByRole('button', { name: 'Settings', exact: true }).tap();
     await page.getByRole('button', { name: 'Browse Strong’s lexicon' }).tap();
     const lexicon = page.getByRole('dialog', { name: 'Strong’s lexicon' });
-    await lexicon.getByRole('button', { name: 'LXX + NT', exact: true }).tap();
+    const combined = lexicon.getByRole('button', { name: 'LXX + NT', exact: true });
+    // Activate the native button without depending on the sheet's changing
+    // height as the Strong's results load.
+    if (await combined.getAttribute('aria-pressed') !== 'true') await combined.press('Enter');
+    await lexicon.getByRole('button', { name: 'LXX + NT', exact: true, pressed: true }).waitFor();
     return lexicon;
   }
   const lexicon = await openLexicon();
@@ -207,6 +211,8 @@ try {
   await chooseBook('Jeremiah');
   await context.setOffline(true);
   await chooseBook('Jonah');
+  await page.getByRole('heading', { name: 'Jonah 1', exact: true }).waitFor();
+  await page.reload();
   await checkBook('Jonah', /Καὶ\s+ἐγένετο/u);
   await command.getByText('to arise', { exact: true }).tap();
   await detail.getByText('Jonah 1:2', { exact: true }).waitFor();
