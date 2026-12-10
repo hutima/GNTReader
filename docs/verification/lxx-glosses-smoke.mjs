@@ -159,6 +159,55 @@ try {
   assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
   await detail.getByRole('button', { name: 'Close details' }).tap();
   console.log('PASS Jonah native references, Hebrew round trip, editorial parsing and gloss, and verified NT occurrence');
+  await chooseBook('Nahum');
+  await checkBook('Nahum', /Λῆμμα\s+Νινευή/u);
+  const oracle = page.locator('#v-1-1 .token-stack').filter({ hasText: 'Λῆμμα' });
+  await oracle.getByText('oracle', { exact: true }).tap();
+  await detail.getByText('Nahum 1:1', { exact: true }).waitFor();
+  await detail.getByText('— GNT Reader', { exact: true }).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+
+  await chooseBook('Nahum', 2);
+  await page.getByRole('tab', { name: 'Original', exact: true }).tap();
+  const nahumOpening = page.locator('#v-2-1');
+  await nahumOpening.locator('.token').getByText('Συντετέλεσται', { exact: true }).tap();
+  assert.equal(await nahumOpening.locator('.verse-num').textContent(), '1');
+  assert.ok((await nahumOpening.locator(':scope > .grc').textContent()).trimStart().startsWith('Συντετέλεσται'));
+  await detail.getByText('Nahum 2:1', { exact: true }).waitFor();
+  await detail.getByText('perfect indicative middle/passive 3rd singular', { exact: true }).waitFor();
+  await detail.getByRole('region', { name: 'Also in the Greek NT' }).getByText(/G4931 · 6 occurrences/u).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+
+  async function waitForNahumAnchor(selector) {
+    await page.waitForFunction((selector) => {
+      const verse = document.querySelector(selector);
+      const scroller = verse?.closest('.reader');
+      if (!verse || !scroller) return false;
+      const target = verse.getBoundingClientRect();
+      const viewport = scroller.getBoundingClientRect();
+      return target.top >= viewport.top && target.bottom <= viewport.bottom;
+    }, selector);
+  }
+  await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
+  await page.locator('#v-2-1 .hbo').getByText('מְבַשֵּׂר֙', { exact: true }).waitFor();
+  await waitForNahumAnchor('#v-2-1');
+  await page.getByRole('button', { name: 'Greek (LXX)', exact: true }).tap();
+  const messenger = page.locator('#v-1-15 .token').getByText('εὐαγγελιζομένου', { exact: true });
+  await messenger.waitFor();
+  await waitForNahumAnchor('#v-1-15');
+  await messenger.tap();
+  await detail.getByText('Nahum 1:15', { exact: true }).waitFor();
+  await detail.getByRole('region', { name: 'Also in the Greek NT' })
+    .getByText(/G2097 · 54 verified occurrences/u).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  await chooseBook('Nahum', 2);
+  await page.locator('#v-2-3 .token').getByText('Ἰσραήλ', { exact: true }).tap();
+  const israelLinks = detail.getByRole('region', { name: 'Also in the Greek NT' });
+  await israelLinks.getByText(/G2474 · 67 verified occurrences/u).waitFor();
+  await israelLinks.getByRole('button', { name: 'Matthew 2:6', exact: true }).tap();
+  await detail.waitFor({ state: 'hidden' });
+  await page.locator('#v-2-6 .token').getByText('Ἰσραήλ', { exact: true }).waitFor();
+  console.log('PASS Nahum native verse label, parsing, NT occurrence and Hebrew messenger boundary');
   await chooseBook('Baruch');
   await checkBook('Baruch', /Καὶ\s+οὗτοι/u);
   await page.locator('#v-1-1 .token').getByText('λόγοι', { exact: true }).tap();
@@ -196,7 +245,7 @@ try {
   await lexicon.getByRole('searchbox', { name: 'Greek lemma' }).fill('αρχη');
   await lexicon.getByText('ἀρχή · Shared', { exact: true }).tap();
   await lexicon.getByRole('heading', { name: 'Greek NT · 55 occurrences' }).waitFor();
-  await lexicon.getByRole('heading', { name: 'Swete LXX · 32 annotated occurrences' }).waitFor();
+  await lexicon.getByRole('heading', { name: 'Swete LXX · 35 annotated occurrences' }).waitFor();
   await lexicon.getByRole('button', { name: 'Baruch 3:26', exact: true }).waitFor();
   await lexicon.getByRole('button', { name: 'Genesis 1:1', exact: true }).tap();
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
@@ -210,6 +259,14 @@ try {
   await separate.waitFor({ state: 'hidden' });
   await chooseBook('Jeremiah');
   await context.setOffline(true);
+  await chooseBook('Nahum');
+  await page.getByRole('heading', { name: 'Nahum 1', exact: true }).waitFor();
+  await page.reload();
+  await checkBook('Nahum', /Λῆμμα\s+Νινευή/u);
+  await oracle.getByText('oracle', { exact: true }).tap();
+  await detail.getByText('Nahum 1:1', { exact: true }).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  console.log('PASS cached Nahum reopens offline with editorial glosses and parsing');
   await chooseBook('Jonah');
   await page.getByRole('heading', { name: 'Jonah 1', exact: true }).waitFor();
   await page.reload();

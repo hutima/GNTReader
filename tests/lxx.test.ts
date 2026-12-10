@@ -76,6 +76,36 @@ describe('Swete reading edition', () => {
     expect(counterpartStart(32, 5, 'lxx')).toBeUndefined();
   });
 
+  it('keeps Swete Nahum references and the unmodified source for fingerprinting', () => {
+    const book = LXX_BOOKS.find((entry) => entry.num === 34)!;
+    const xml = `<root>
+      <div subtype="chapter" n="1">
+        <div subtype="verse" n="1"><p>ΑΗΜΜA Νινευή</p></div>
+        <div subtype="verse" n="15"><p>δοὺ ἐπὶ τὰ ὄρη</p></div>
+      </div>
+      <div subtype="chapter" n="2"><div subtype="verse" n="1"><p>Συντετέλεσται, ἐξῆρται·</p></div></div>
+      <div subtype="chapter" n="3"><div subtype="verse" n="1"><p>οὐ ψηλαφηθῇσεται θήρα.</p></div></div>
+    </root>`;
+    const chapters = sweteXmlToChapters(xml, book);
+    expect(chapters.flatMap((chapter) => chapter.verses.map((verse) => verse.ref)))
+      .toEqual(['Nahum 1:1', 'Nahum 1:15', 'Nahum 2:1', 'Nahum 3:1']);
+    expect(chapters[0]!.verses.map((verse) => verse.editionText)).toMatchObject([
+      { text: 'ΑΗΜΜA Νινευή', display: 'Λῆμμα Νινευή' },
+      { text: 'δοὺ ἐπὶ τὰ ὄρη', display: 'ἰδοὺ ἐπὶ τὰ ὄρη' },
+    ]);
+    expect(chapters[2]!.verses[0]!.editionText?.display).toBe('οὐ ψηλαφηθήσεται θήρα.');
+  });
+
+  it('switches Nahum chapter openings across the split messenger passage', () => {
+    for (const edition of ['hebrew', 'lxx'] as const) {
+      expect(counterpartStart(34, 1, edition)).toEqual({ chapter: 1 });
+      expect(counterpartStart(34, 3, edition)).toEqual({ chapter: 3 });
+      expect(counterpartStart(34, 4, edition)).toBeUndefined();
+    }
+    expect(counterpartStart(34, 2, 'lxx')).toEqual({ chapter: 2, verse: 1 });
+    expect(counterpartStart(34, 2, 'hebrew')).toEqual({ chapter: 1, verse: 15 });
+  });
+
   it('maps chapter openings across combined Psalms and moved Jeremiah passages', () => {
     expect(counterpartStart(19, 23, 'hebrew')).toEqual({ chapter: 22 });
     expect(counterpartStart(19, 22, 'lxx')).toEqual({ chapter: 23 });

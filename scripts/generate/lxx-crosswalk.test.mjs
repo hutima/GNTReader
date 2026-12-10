@@ -180,3 +180,18 @@ test('links only pinned proper-name tokens when TBESG also lists an unrelated na
   assert.throws(() => createMatcher(parseStepLexicon(rows.join('\n')), nt, study, [],
     [{ ...review, greekOf: 'G2491K' }]), /Stale reviewed NT occurrences/u);
 });
+
+test('accepts a reviewed indeclinable place name without a TBESG gender', () => {
+  const step = parseStepLexicon(row('G2474', 'Ἰσραήλ', 'N:N--L', 'G2474 = the Greek of', 'H3478'));
+  const base = { ...token('Ἰσραήλ', '2474', 'propernoun'), morphology: 'N-PRI', surface: 'Ἰσραήλ' };
+  const nt = createNtIndex([
+    { ...base, chapter: 2, verse: 6, ref: 'MAT 2:6!24' },
+    { ...base, pos: 'noun', bookNum: 27, chapter: 21, verse: 12, ref: 'REV 21:12!24' },
+  ]);
+  const review = {
+    lemma: 'Ἰσραήλ', pos: ['propernoun'], strong: '2474', unified: 'H3478', greekOf: 'G2474',
+    surface: '^ἰσρα[ήὴ]λ$', morphology: '^N-PRI$', buckets: { 2474: { count: 1, refs: ['MAT 2:6!24'] } },
+  };
+  const match = createMatcher(step, nt, { 2474: { t: 2 } }, [], [review]);
+  assert.deepEqual(match('Ἰσραήλ', 'propernoun').target, ['Ἰσραήλ', 'H3478', 1, [[1, 2, 6]], null, true]);
+});

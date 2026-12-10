@@ -128,6 +128,81 @@ TBESG and MACULA data.
 | ἀπόλλυμι, ὑπέρ, τρεῖς | 4 each | TBESG uses ἀπολλύω for G622. MACULA splits ὑπέρ between preposition and adverb tags. The τρεῖς candidate uses adjective in TBESG and MACULA, versus numeral in Swete. |
 | Θαρσείς, κολοκύνθη | 4 each | There is no verified NT counterpart for the place or plant. |
 
+## Nahum (042)
+
+The reader imports all 48 numbered verses (15, 14, and 19 by chapter) of
+[First1KGreek Swete Nahum](https://github.com/OpenGreekAndLatin/First1KGreek/blob/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527/tlg042/tlg0527.tlg042.1st1K-grc1.xml),
+CTS `tlg0527.tlg042.1st1K-grc1`. The Harvard College Library TEI credits
+Digital Divide Data and the other contributors listed in the header. The
+transcription and the displayed text are CC BY-SA 4.0. Morphology adapts
+[Seth Kushniryk’s OpenScriptorium Nahum seed](https://github.com/OpenScriptorium/lxx-morph/blob/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2/db/seeds/lxx_morph/nahum.json),
+derived from the Rahlfs Septuagint (Eliran Wong digital edition), under
+[CC BY 4.0](https://github.com/OpenScriptorium/lxx-morph/blob/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2/LICENSE-DATA).
+The generated analyses indicate reviews, and the glosses credit the pinned
+STEPBible TBESG subset (CC BY 4.0) or GNT Reader in the word panel.
+
+[Printed Swete, vol. III, pp. 53–57](https://dir.sermon-online.com/greek/HenryBarclaySwete/Greek-The_Old_Testament_In_Greek_According_To_The_Septuagint_Part_3_1907.pdf#page=38)
+reads ΛΗΜΜΑ at 1:1. The reader displays Λῆμμα and keeps the underlying
+`ΑΗΜΜA` for the verse fingerprint. The print also confirms display
+corrections at 1:6, 1:15, 2:7, 2:9, 2:11, 3:1, 3:8, 3:9, 3:11 and 3:12.
+The two mixed-script words at 1:1 and 3:9 explain the increase from 929
+recognized Greek word occurrences to 931 after display corrections.
+The pinned text and seed have SHA-256 fingerprints
+`b0c232fefdbfd9e33862157e20f12137ae50227556fa01668561cfb5864a8359` and
+`c7f807601d0e3f96324a2d3722d87d18abae71bd877ef5c1ef70cb002f64d817`,
+respectively. Per-verse fingerprints use the underlying TEI text.
+
+The pinned [MACULA WLC Lowfat files](https://github.com/Clear-Bible/macula-hebrew/tree/47db250bd55d0d8577f2a94fba114ef16c35b23c/WLC/lowfat)
+have 14, 14, and 19 verses. Chapters 1 and 3 start with the oracle title
+and the bloody-city lament, respectively, in both editions. Hebrew 2:1
+opens with the messenger, Swete 1:15, and ends with the clause Swete
+prints separately at 2:1. The edition switch from Hebrew chapter 2 anchors
+at Swete 1:15. From Swete chapter 2 it anchors at Hebrew 2:1, the verse
+containing the matching closing clause. Both texts begin 2:2 with the
+one who comes up against the city. The picker handles unavailable mappings.
+
+Automatic morphology left 2:1 and 2:7 unaligned. The two perfect verbs
+at 2:1 occur at the tail of the seed’s 2:1. Swete’s πόλεων at 2:7
+differs from the seed’s ποταμῶν, and the TEI’s διέπεσεθ is a transcription
+slip for printed διέπεσεν. The reviewed analyses use Swete’s actual words.
+Other reviews cover elision, divergent inflections, proper names, and
+rare vocabulary. The 18 editorial entries include λῆμμα (“oracle”),
+Ἐλκεσαῖος (“Elkoshite”), and Ἄμμων (“Amon”, the river city in 3:8).
+They also supply glosses for four previously unglossed words in Psalms
+and three in Jeremiah.
+
+| Metric | Automatic, before print corrections | Reviewed |
+| --- | ---: | ---: |
+| Numbered Swete verses | 48 | 48 |
+| Verses with morphology | 46 | 48 |
+| Greek word occurrences | 929 | 931 |
+| Morphology, occurrences | 856 (92.1%) | 931 (100%) |
+| Morphology, lemma/POS types | 333 | 365 |
+| Glosses, occurrences | 844 (90.9%) | 931 (100%) |
+| Glosses, lemma/POS types | 321 | 365 |
+| Verified NT links, occurrences | 704 (75.8%) | 749 (80.5%) |
+| Verified NT links, lemma/POS types | 219 | 233 |
+| Ambiguous NT identity, occurrences / types | 89 / 54 | 105 / 62 |
+| Unmatched NT identity, occurrences / types | 63 / 60 | 77 / 70 |
+| Low-confidence analysis, occurrences / types | 0 / 0 | 0 / 0 |
+| Distinct shared entries across the reader | 1,735 | 1,738 |
+
+Print corrections alone yield 874/931 annotated words (93.9%). The
+combined lexicon on main had 1,719 shared entries before adding Nahum.
+The larger ambiguous and unmatched totals include newly parsed words.
+
+The G2097 review checks all 54 MACULA inflections under εὐαγγελίζω
+against the TBESG εὐαγγελίζομαι headword, including Romans 10:15.
+The Ἰσραήλ review pins 67 proper-name tokens (G2474, H3478). Revelation
+21:12 carries a common-noun tag in MACULA and remains outside that verified
+subset. Ναούμ in Luke 3:25 names another person, and the NT demonym
+Νινευίτης has a different identity from the city Νινευή. Ἰούδα and
+Ἰακώβ remain unlinked pending review of the proper-name buckets. The
+largest unresolved groups are πᾶς (12), ὡς (11), ἀπό (7), and τίς (5),
+where the independent POS or identity checks do not verify the full
+buckets. See the [coverage report](lxx-crosswalk-coverage.json) and
+[unlinked lemmas](lxx-unlinked-lemmas.json) for the complete counts.
+
 ## Pinned work inventory
 
 The work IDs come from the [First1KGreek text-group tree](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527)
@@ -181,8 +256,8 @@ own reviewed corrections, which were outside the preliminary probe.
 | `039` | Joel | `grc1` | `joel` | 68/73 · 86.1% | Preserve the three Swete chapter labels. Review the Hebrew chapter boundaries separately. |
 | `040` | Obadiah | `grc1` | `obadiah` | 19/21 · 82.8% | Review before release. |
 | `041` | Jonah | `grc1` | `jonah` | 48/48 · 100% | Complete in this PR. WLC chapter openings match. |
-| `042` | Nahum | `grc1` | `nahum` | 46/48 · 92.1% | Recommended next. Audit the two unaligned verses and WLC chapter openings. |
-| `043` | Habakkuk | `grc1` | `habakkuk` | 54/56 · 91.3% | Review before release. |
+| `042` | Nahum | `grc1` | `nahum` | 48/48 · 100% | Released with reviewed morphology, glosses, and anchored WLC switching. |
+| `043` | Habakkuk | `grc1` | `habakkuk` | 54/56 · 91.3% | Recommended next. Audit the two unaligned verses and WLC chapter openings. |
 | `044` | Zephaniah | `grc1` | `zephaniah` | 48/51 · 88.0% | Review before release. |
 | `045` | Haggai | `grc1` | `haggai` | 35/37 · 87.0% | Review before release. |
 | `046` | Zechariah | `grc1` | `zechariah` | 200/210 · 85.6% | Review before release. |
@@ -238,9 +313,7 @@ and redistribution terms are available.
    Chromium workflow. Exercise Original/Both/Gloss, parsing, source labels,
    a verified NT link, Hebrew fallback and a cached offline reopen.
 
-Import Nahum next. The pinned sources cover a similarly short book, with
-proposed analyses in 46 of 48 Swete verse divisions and 92.1% of its words.
-Review the two unaligned verses and compare the native chapter openings
-with WLC. For the next LXX-only book, 3 Maccabees and Judith have the
-strongest combination of text readiness and automatic verse coverage in
-the inventory.
+Import Habakkuk next. The pinned sources cover a short book with proposed
+analyses in 54 of 56 Swete verse divisions and 91.3% of its words. Review
+the two unaligned verses and check the WLC chapter openings. For an LXX-only
+book, 3 Maccabees and Judith are strong candidates in the inventory.
