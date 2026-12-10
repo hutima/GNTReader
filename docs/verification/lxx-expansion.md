@@ -23,6 +23,74 @@ Genesis, Psalms, and Jeremiah retain their existing totals. Twelve NT-only
 entries gain a verified Swete attestation. Their original NT source IDs
 resolve through the new shared rows’ source membership.
 
+## Jonah (041)
+
+The reader exposes all 48 numbered verses of
+[First1KGreek Swete Jonah](https://github.com/OpenGreekAndLatin/First1KGreek/blob/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527/tlg041/tlg0527.tlg041.1st1K-grc1.xml)
+(CTS `tlg0527.tlg041.1st1K-grc1`, Harvard College Library and TEI contributors,
+CC BY-SA 4.0). The four chapters have 16, 11, 10, and 11 verses respectively.
+The chapter openings in the
+[pinned MACULA WLC files](https://github.com/Clear-Bible/macula-hebrew/tree/47db250bd55d0d8577f2a94fba114ef16c35b23c/WLC/lowfat)
+are the first commission, the great fish, the second commission, and Jonah’s
+distress. Map the openings directly in both directions. The fish remains at
+2:1 in both Swete and WLC, where some English editions number it 1:17.
+
+The [1905 Swete volume III facsimile, pp. 48–52](https://dir.sermon-online.com/greek/HenryBarclaySwete/Greek-The_Old_Testament_In_Greek_According_To_The_Septuagint_Part_3_1907.pdf#page=36)
+confirms the chapter boundaries and three transcription slips corrected for
+display and alignment. At 1:7 read εἶπεν, at 2:5 read ναὸν, and at 4:5 read
+σκιᾷ. Verse fingerprints use the underlying pinned TEI text. Retain the
+printed Ἰωνᾶν at 2:1, which the TEI wraps in a deletion element, and the
+source spellings in the running text, including συνκαίοντι at 4:8.
+
+Morphology comes from the pinned
+[Jonah seed](https://github.com/OpenScriptorium/lxx-morph/blob/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2/db/seeds/lxx_morph/jonah.json)
+by Seth Kushniryk, derived from the Rahlfs Septuagint (Eliran Wong digital
+edition), [CC BY 4.0](https://github.com/OpenScriptorium/lxx-morph/blob/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2/LICENSE-DATA).
+The correction file records reviewed Swete forms and reasons, including the
+accented names, elided prepositions, different inflections, and contextually
+wrong Rahlfs-derived analyses such as the tense of ἀπολώμεθα. Glosses use the
+pinned STEPBible TBESG subset (CC BY 4.0), plus GNT Reader glosses identified
+in the word panel. The 12 new editorial headword/POS glosses also cover four
+previously unglossed occurrences each in Genesis and Jeremiah.
+
+| Metric | Automatic before print corrections | After review |
+| --- | ---: | ---: |
+| Greek word occurrences | 1,079 | 1,079 |
+| Words with morphology | 993 (92.0%) | 1,079 (100%) |
+| Words with a gloss | 980 (90.8%) | 1,079 (100%) |
+| Gloss coverage among annotated words | 980 / 993 (98.7%) | 1,079 / 1,079 (100%) |
+| Words with a verified Greek NT link | 832 (77.1%) | 898 (83.2%) |
+| Distinct verified NT lexemes in Jonah | 183 | 196 |
+| Distinct shared entries across the reader | 1,715 | 1,719 |
+
+The printed readings alone raise automatic morphology to 997/1,079 (92.4%).
+The prior main branch had 1,705 shared entries. Jonah adds 14, preserves all
+prior shared IDs, and keeps promoted NT source IDs resolvable through the
+new shared rows. The 20 Swete occurrences of Ἰωνᾶς now link to nine verified
+tokens in Matthew and Luke, using TBESG G2495H (H3124) and the actual NT
+inflections and references. The name John in the wider TBESG family is
+separate. Ἰόππη links to ten reviewed tokens in Acts via G2445 (H3305).
+Νινευή is the city. The NT demonym Νινευίτης has a separate identity.
+
+### Remaining Jonah NT-link gaps
+
+There are 128 words with unresolved identity and 53 with no verified NT
+match. The highest-frequency candidates were checked against the pinned
+TBESG and MACULA data.
+
+| Jonah lemma | Occurrences | Finding |
+| --- | ---: | --- |
+| ἀπό | 12 | G575 has 644 MACULA prepositions and one adverb-tagged token. Review the outlier and actual elided forms before enabling the bucket. |
+| μέγας | 12 | MACULA uses three buckets, including adjectival μείζων and adverbial μεῖζον. Audit the positive/adjectival family and its POS boundary. |
+| ὅς | 9 | G3739 includes 1,407 pronoun-tagged tokens and one determiner-tagged token. Review that occurrence and multiword usages. |
+| Νινευή | 9 | The city has no NT lemma match. Keep the demonym separate. |
+| τίς | 7 | MACULA mixes interrogative and indefinite morphology across G5101 and G5100. Review case forms and accented versus enclitic readings at the token level. |
+| οὗτος | 6 | MACULA uses G3778 and 12 additional inflected Strong’s buckets. Verify all members before combining totals. |
+| πορεύομαι | 5 | MACULA uses πορεύομαι under G4198, while TBESG heads the entry πορεύω. Review voice and forms as a family. |
+| προστάσσω | 5 | MACULA places six occurrences in G4367 and one in G4384, which TBESG assigns to προτάσσω. Investigate the outlier before linking. |
+| ἀπόλλυμι, ὑπέρ, τρεῖς | 4 each | TBESG uses ἀπολλύω for G622. MACULA splits ὑπέρ between preposition and adverb tags. The τρεῖς candidate uses adjective in TBESG and MACULA, versus numeral in Swete. |
+| Θαρσείς, κολοκύνθη | 4 each | There is no verified NT counterpart for the place or plant. |
+
 ## Pinned work inventory
 
 The work IDs come from the [First1KGreek text-group tree](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527)
@@ -75,8 +143,8 @@ own reviewed corrections, which were outside the preliminary probe.
 | `038` | Micah | `grc1` | `micah` | 99/105 · 83.6% | Review before release. |
 | `039` | Joel | `grc1` | `joel` | 68/73 · 86.1% | Preserve the three Swete chapter labels. Review the Hebrew chapter boundaries separately. |
 | `040` | Obadiah | `grc1` | `obadiah` | 19/21 · 82.8% | Review before release. |
-| `041` | Jonah | `grc1` | `jonah` | 48/48 · 91.9% | Recommended next import. All 48 verses receive analyses in the probe. |
-| `042` | Nahum | `grc1` | `nahum` | 46/48 · 92.1% | Review before release. |
+| `041` | Jonah | `grc1` | `jonah` | 48/48 · 100% | Complete in this PR. WLC chapter openings match. |
+| `042` | Nahum | `grc1` | `nahum` | 46/48 · 92.1% | Recommended next. Audit the two unaligned verses and WLC chapter openings. |
 | `043` | Habakkuk | `grc1` | `habakkuk` | 54/56 · 91.3% | Review before release. |
 | `044` | Zephaniah | `grc1` | `zephaniah` | 48/51 · 88.0% | Review before release. |
 | `045` | Haggai | `grc1` | `haggai` | 35/37 · 87.0% | Review before release. |
@@ -133,9 +201,9 @@ and redistribution terms are available.
    Chromium workflow. Exercise Original/Both/Gloss, parsing, source labels,
    a verified NT link, Hebrew fallback and a cached offline reopen.
 
-Import Jonah next. The short Swete work has 48 verse divisions, all receive
-analyses, and 992 of 1,079 word chunks align in the probe (91.9%). Compare its
-native chapter openings with the Hebrew reader before enabling the edition
-switch for Jonah. For the next LXX-only book, 3 Maccabees and Judith have the
+Import Nahum next. The pinned sources cover a similarly short book, with
+proposed analyses in 46 of 48 Swete verse divisions and 92.1% of its words.
+Review the two unaligned verses and compare the native chapter openings
+with WLC. For the next LXX-only book, 3 Maccabees and Judith have the
 strongest combination of text readiness and automatic verse coverage in
 the inventory.

@@ -9,6 +9,7 @@ interface LxxWork {
   /** First1KGreek CTS work number, independent of the reader's book number. */
   work: string;
   annotations?: string;
+  textCorrections?: Readonly<Record<string, readonly [string, string]>>;
   openingTypography?: { source: string; display: string };
   /** Supply a title for a Greek book or edition without a shared Hebrew entry. */
   title?: Pick<BookInfo, 'name' | 'abbr'>;
@@ -22,6 +23,16 @@ export const LXX_WORKS: readonly LxxWork[] = [
   {
     bookNum: 19, chapters: 151, work: '027', annotations: 'psalms-lxx',
     openingTypography: { source: 'ΜΑΚAPΙΟΣ', display: 'Μακάριος' },
+  },
+  {
+    bookNum: 32, chapters: 4, work: '041', annotations: 'jonah',
+    openingTypography: { source: 'ΚΑΙ', display: 'Καὶ' },
+    // First1KGreek transcription slips verified against Swete III, pp. 48, 50, 52.
+    textCorrections: {
+      '1:7': ['εἶπευ ἕκαστος', 'εἶπεν ἕκαστος'],
+      '2:5': ['τὸν λαὸν τὸν ἅγιόν', 'τὸν ναὸν τὸν ἅγιόν'],
+      '4:5': ['ἐν σκιῷ', 'ἐν σκιᾷ'],
+    },
   },
   {
     bookNum: 24, chapters: 52, work: '049', annotations: 'jeremiah-lxx',
@@ -74,7 +85,7 @@ export function counterpartStart(
   from: OtEdition,
 ): ChapterStart | undefined {
   const towardGreek = from === 'hebrew';
-  if (bookNum === 1) return { chapter };
+  if (bookNum === 1 || (bookNum === 32 && chapter >= 1 && chapter <= 4)) return { chapter };
   if (bookNum === 19) {
     if (chapter === 151) return undefined;
     if (chapter <= 8 || chapter >= 148) {

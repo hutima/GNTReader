@@ -113,13 +113,42 @@ try {
   assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
   await detail.getByRole('button', { name: 'Close details' }).tap();
   console.log('PASS Hebrew/Greek switch, matched and withheld links, NT word study and exact verse navigation');
-  async function chooseBook(name) {
+  async function chooseBook(name, chapter = 1) {
     await page.locator('.title-button').tap();
     const picker=page.getByRole('dialog',{name:'Choose book and chapter'});
     await picker.getByRole('tab',{name:'Greek OT (LXX)'}).tap();
     await picker.getByRole('button',{name,exact:true}).tap();
-    await picker.getByRole('button',{name:'1',exact:true}).tap();
+    await picker.getByRole('button',{name:String(chapter),exact:true}).tap();
   }
+  await chooseBook('Jonah');
+  await checkBook('Jonah', /Καὶ\s+ἐγένετο/u);
+  const prophet = page.locator('#v-1-1 .token-stack').filter({ hasText: 'Ἰωνᾶν' });
+  await prophet.getByText('Jonah', { exact: true }).tap();
+  await detail.getByText('Jonah 1:1', { exact: true }).waitFor();
+  await detail.getByText('masculine accusative singular', { exact: true }).waitFor();
+  await detail.getByText('— GNT Reader', { exact: true }).waitFor();
+  const prophetLinks = detail.getByRole('region', { name: 'Also in the Greek NT' });
+  await prophetLinks.getByText(/G2495 · 9 verified occurrences/u).waitFor();
+  await prophetLinks.getByRole('button', { name: 'Matthew 12:39', exact: true }).tap();
+  await detail.waitFor({ state: 'hidden' });
+  await page.locator('#v-12-39 .token').getByText('Ἰωνᾶ', { exact: true }).waitFor();
+
+  await chooseBook('Jonah', 2);
+  await page.getByRole('tab', { name: 'Original', exact: true }).tap();
+  await page.locator('#v-2-1 .token').getByText('κήτει', { exact: true }).tap();
+  await detail.getByText('Jonah 2:1', { exact: true }).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  await page.locator('#v-2-5 .token').getByText('ναὸν', { exact: true }).waitFor();
+  await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
+  await page.locator('#v-2-1 .hbo').first().waitFor();
+  await page.getByRole('button', { name: 'Greek (LXX)', exact: true }).tap();
+  await page.locator('#v-2-1 .token').getByText('κήτει', { exact: true }).waitFor();
+  await chooseBook('Jonah', 4);
+  await page.locator('#v-4-11 .token').getByText('Νινευὴ', { exact: true }).tap();
+  await detail.getByText('Jonah 4:11', { exact: true }).waitFor();
+  assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  console.log('PASS Jonah native references, Hebrew round trip, editorial parsing and gloss, and verified NT occurrence');
   await chooseBook('Baruch');
   await checkBook('Baruch', /Καὶ\s+οὗτοι/u);
   await page.locator('#v-1-1 .token').getByText('λόγοι', { exact: true }).tap();
@@ -167,6 +196,8 @@ try {
   await separate.waitFor({ state: 'hidden' });
   await chooseBook('Jeremiah');
   await context.setOffline(true);
+  await chooseBook('Jonah');
+  await checkBook('Jonah', /Καὶ\s+ἐγένετο/u);
   await chooseBook('Baruch');
   await checkBook('Baruch', /Καὶ\s+οὗτοι/u);
   await chooseBook('Jeremiah');

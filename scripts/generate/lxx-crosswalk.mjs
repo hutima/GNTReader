@@ -55,6 +55,7 @@ export function parseStepLexicon(text) {
       extended: normalizeStrong(extended), disambiguated, unified, relation, head,
       pos: parts.every(Boolean) ? parts : [],
       single: headword.test(head),
+      properName: /^N:N-[MFN]-[LP]$/u.test(morph ?? ''),
     };
     collect(byExtended, row.extended, row);
     collect(byDisambiguated, disambiguated, row);
@@ -215,14 +216,25 @@ function greekOfMatch(step, nt, wordStudy, lemma, pos, exactIds) {
 function reviewedOccurrences(step, nt, wordStudy, review) {
   const [primaryPos] = review.pos;
   const baseRows = step.byExtended.get(review.strong) ?? [];
-  if (!baseRows.length || baseRows.some(row => stepIdentity(step, row, primaryPos) !== review.unified) ||
-      !baseRows.some(row => accentedGreekLemma(row.head) === accentedGreekLemma(review.lemma)) ||
-      !review.buckets[review.strong]) return;
-  const keys = [review.lemma, ...(review.aliases ?? [])].flatMap(lemma => review.pos.map(pos => {
-    const identity = localIdentity(step, lemma, pos);
-    return identity.status !== 'ambiguous' && (!identity.unified || identity.unified === review.unified)
-      ? greekLexicalKey(lemma, pos) : undefined;
-  }));
+  const sameHead = row => accentedGreekLemma(row.head) === accentedGreekLemma(review.lemma);
+  if (!review.buckets[review.strong]) return;
+  if (review.greekOf) {
+    // A named referent may share a Strong’s bucket or spelling with another
+    // person. Require the explicit TBESG identity and pin the actual NT tokens.
+    const rows = step.byDisambiguated.get(review.greekOf) ?? [];
+    if (rows.length !== 1 || !baseRows.includes(rows[0]) || !sameHead(rows[0]) ||
+        !rows[0].single || !rows[0].properName || rows[0].unified !== review.unified ||
+        rows[0].relation !== 'the Greek of' || !/^H\d{4}[A-Z]?$/u.test(review.unified) ||
+        primaryPos !== 'propernoun' || review.pos.length !== 1 || review.aliases?.length ||
+        !review.surface || Object.values(review.buckets).some(bucket => !bucket.refs)) return;
+  } else if (baseRows.some(row => stepIdentity(step, row, primaryPos) !== review.unified) ||
+      !baseRows.some(sameHead)) return;
+  const keys = review.greekOf ? [greekLexicalKey(review.lemma, primaryPos)]
+    : [review.lemma, ...(review.aliases ?? [])].flatMap(lemma => review.pos.map(pos => {
+      const identity = localIdentity(step, lemma, pos);
+      return identity.status !== 'ambiguous' && (!identity.unified || identity.unified === review.unified)
+        ? greekLexicalKey(lemma, pos) : undefined;
+    }));
   if (keys.includes(undefined)) return;
   const morphology = new RegExp(review.morphology, 'u');
   const surface = review.surface && new RegExp(review.surface, 'u');

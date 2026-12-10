@@ -7,6 +7,9 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ### Added
 
+- Complete Swete Jonah (48 verses), with Hebrew chapter switching, word parsing,
+  dictionary glosses, and verified links into the Greek New Testament.
+
 - Greek Old Testament reading preview for Genesis, Psalms, and Jeremiah in
   Swete’s Septuagint, with native references and Hebrew/Greek chapter switching.
 - Tap-to-parse for matching Swete words, with a repeatable importer for later books

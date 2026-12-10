@@ -38,6 +38,7 @@ export function sweteDocumentToChapters(doc: Document, book: BookInfo, morpholog
   const chapters = Array.from(doc.getElementsByTagName('div'))
     .filter((element) => element.getAttribute('subtype') === 'chapter');
   if (chapters.length !== book.chapters) throw new Error(`Incomplete Greek text for ${book.name}.`);
+  const corrections = LXX_WORKS.find((entry) => entry.bookNum === book.num)?.textCorrections;
   return chapters.map((element, index) => {
     const chapter = index + 1;
     const chapterLabel = book.chapterLabels?.[index] ?? String(chapter);
@@ -62,7 +63,13 @@ export function sweteDocumentToChapters(doc: Document, book: BookInfo, morpholog
       const verse = Number(number[1]);
       const text = readingText(part);
       const [fingerprint, ids] = morphology?.verses[`${chapterLabel}:${verseLabel}`] ?? [];
-      const display = chapter === 1 && verses.length === 0 ? lxxOpeningText(text, book.num) : text;
+      let display = chapter === 1 && verses.length === 0 ? lxxOpeningText(text, book.num) : text;
+      const correction = corrections?.[`${chapterLabel}:${verseLabel}`];
+      if (correction) {
+        const [source, printed] = correction;
+        if (!display.includes(source)) throw new Error(`Stale Greek transcription correction at ${ref}.`);
+        display = display.replace(source, printed);
+      }
       const chunks = display.split(' ');
       const tokens = morphology && ids?.length === chunks.length && fingerprint === lxxVerseFingerprint(text)
         ? chunks.flatMap((chunk, wordIndex) => {
