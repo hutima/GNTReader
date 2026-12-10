@@ -803,6 +803,9 @@ button {
 .greek-lexicon-entry {
   display: block;
 }
+.greek-lexicon-entry code {
+  overflow-wrap: anywhere;
+}
 .greek-lexicon-entry summary {
   cursor: pointer;
 }

@@ -67,7 +67,7 @@ analyses.
 
 Source: [STEPBible TBESG](https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt), by Tyndale House Cambridge and STEPBible.org ([source and attribution](https://stepbible.github.io/STEPBible-Data/)). Its file header explicitly permits inclusion in software and reformatting under CC BY 4.0, requests attribution and asks that the original file not be mirrored. We ship only a transformed subset of its brief gloss column, not the source file or full definitions. The original dataset is the source of record.
 
-`npm run generate:lxx-glosses -- 001 027 049 050` consumes the existing per-work Swete morphology assets after `npm run generate:lxx`. The generator downloads the pinned TBESG revision through the shared harness. It finds accent-folded candidates, then requires the same accented headword and compatible POS (participles/infinitives use the verb lemma), rejects unclassified or ambiguous homographs, and combines explicit shared-prefix sense splits only under the same extended and unified Strong's IDs. Proper names, low-confidence annotations, multiword headwords and unmatched entries remain Greek. The output is per-work, deterministic and bundled with the app shell so even a previously cached normalized chapter can use it offline. Original text, fingerprints, headings and native verse references are unchanged. Glosses are dictionary aids, not contextual translations. The same display preference is shared across editions; LXX vocabulary marking and NT word-study links are intentionally unchanged.
+`npm run generate:lxx-glosses -- 001 027 049 050` consumes the existing per-work Swete morphology assets after `npm run generate:lxx`. The generator downloads the pinned TBESG revision through the shared harness. It finds accent-folded candidates, then requires the same accented headword and compatible POS (participles/infinitives use the verb lemma), rejects unclassified or ambiguous homographs, and combines explicit sense splits under the same extended and unified Strong's IDs. Low-confidence annotations, unmatched entries and unreviewed multiword headwords remain Greek. The output is per-work, deterministic and bundled with the app shell so even a previously cached normalized chapter can use it offline. Original text, fingerprints, headings and native verse references are unchanged. Glosses are dictionary aids, not contextual translations. The same display preference is shared across editions; LXX vocabulary marking and NT word-study links are intentionally unchanged.
 
 Initial coverage (denominator = aligned Swete word chunks; excludes unmatched chunks and headings):
 
@@ -144,8 +144,7 @@ pinned MACULA revision for matching references and counts.
 | Jeremiah | 245 / 3,109 | 493 / 1,102 | 8 / 57 |
 
 Greek word counts use numbered Swete verse chunks, excluding headings.
-Annotated counts include low-confidence analyses. Gloss counts use the shipped
-PR #33 dictionaries. A type is an accented lemma plus lexical POS. Types
+Annotated counts include low-confidence analyses. Gloss counts in the original pilot table use the dictionaries at the time of the occurrence audit. The representative-gloss table tracks current coverage. A type is an accented lemma plus lexical POS. Types
 with mixed annotation confidence use the status of their eligible occurrences.
 Ambiguous includes unresolved lexical evidence, e.g. a conflicting POS tag,
 a proper name shared by several referents or multiple recorded Strong's
@@ -185,6 +184,31 @@ alignment readiness beyond the pilot. The crosswalk discovers works through
 `LXX_WORKS`, including Baruch, which has its own Swete identifier and no
 Hebrew reader counterpart.
 
+### Representative inline glosses and editorial coverage
+
+Both and Gloss show one dictionary gloss for each eligible Swete token.
+The default is the leading sense, with a small set of reviewed choices
+for common alternatives. For example, the inline article ὁ shows “the”.
+Word details retain the full dictionary gloss and show its source. These
+glosses are lexical reading aids and can differ from a contextual translation.
+
+The generator recognizes TBESG’s proper-name and numeral classes and uses
+the unique primary gloss where explicit sense rows point to that same
+headword and identity. `src/io/lxxEditorialGlosses.json` adds GNT Reader
+glosses for known gaps and tagging differences. Editorial entries key on
+accented lemma and lexical POS, for example `pronoun|τίσ` and `pronoun|τισ`.
+Low-confidence morphology and unresolved source identities continue to
+limit coverage. Editorial English is independent of the evidence used to
+create cross-corpus links. The combined lexicon displays the gloss source
+and its stable lexicon ID alongside source IDs and verse references.
+
+| Work | Glossed occurrences before → after | Share of annotated words before → after | Share of all Swete words before → after |
+| --- | ---: | ---: | ---: |
+| Genesis | 22,271 → 25,378 | 87.1% → 99.2% | 69.3% → 78.9% |
+| Psalms | 27,527 → 29,308 | 93.1% → 99.1% | 80.4% → 85.6% |
+| Jeremiah | 23,233 → 25,134 | 91.8% → 99.2% | 80.8% → 87.4% |
+| Baruch | 2,127 → 2,250 | 93.2% → 98.6% | 82.1% → 86.9% |
+
 ### Combined Greek lexicon
 
 Open Settings → Browse Strong’s lexicon → LXX + NT. Searches accept accented
@@ -205,8 +229,7 @@ and the linked Swete attestations. For mixed buckets the counts, glosses and
 examples come from the verified MACULA token subset. The NT glosses reuse the
 existing word-study index for whole verified buckets and use its same Berean
 Interlinear source column (public domain) for subsets. Swete locations and
-Rahlfs-derived analyses retain their source attribution above. The LXX glosses
-are the already-distributed transformed TBESG subset (CC BY 4.0). The app
+Rahlfs-derived analyses retain their source attribution above. The LXX glosses include the transformed TBESG subset (CC BY 4.0) and GNT Reader editorial glosses. The app
 loads the shards on demand and the service worker caches them under a
 content-derived revision for offline access after opening the lexicon once.
 

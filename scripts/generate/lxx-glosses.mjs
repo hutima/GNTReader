@@ -4,6 +4,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { greekLexicalKey } from '../../src/io/greekLexicalKey.ts';
 import { fetchPinned, REPO_ROOT } from './harness.ts';
 import { LXX_WORKS, LXX_REVISION } from '../../src/io/lxxBooks.ts';
 import { LXX_MORPH_REVISION, LxxMorphologySchema } from '../../src/io/lxxMorphology.ts';
@@ -14,10 +15,11 @@ function foldedLemma(s) { return exactLemma(s).normalize('NFD').replace(/\p{M}/g
 
 function lexPos(morph) {
   const map={V:'verb',N:'noun',A:'adjective',ADV:'adverb',PREP:'preposition',CONJ:'conjunction',COND:'conjunction',PRT:'particle',INJ:'interjection',T:'article',P:'pronoun',R:'pronoun',D:'pronoun',Q:'pronoun',NUM:'numeral'};
-  return morph.split(/\s*[+/]\s*/u).flatMap(part=>{const m=/^G:([A-Z]+)(?:-|$)/u.exec(part);return m&&map[m[1]]?[map[m[1]]]:[];});
+  return morph.split(/\s*[+/]\s*/u).flatMap(part=>{if (/^N:[AN](?:-|$)/u.test(part)) return ['propernoun'];
+    if (/^G:A-NUI$/u.test(part)) return ['adjective', 'numeral'];
+    const m=/^G:([A-Z]+)(?:-|$)/u.exec(part);return m&&map[m[1]]?[map[m[1]]]:[];});
 }
 
-function annotationKey(lemma,pos) { return `${pos==='participle'||pos==='infinitive'?'verb':pos}|${exactLemma(lemma)}`; }
 
 function buildLexicon(text) {
   const index=new Map();
@@ -27,7 +29,8 @@ function buildLexicon(text) {
     const pos=lexPos(morph??'');
     const key=foldedLemma(lemma);
     const entries=index.get(key)??[];
-    entries.push({e,d:(d??'').split(/\s/u)[0],u,lemma:exactLemma(lemma),pos,gloss:gloss.trim()});
+    const [id, relation] = (d ?? '').split(/\s*=\s*/u);
+    entries.push({e,d:id,relation,u,lemma:exactLemma(lemma),pos,gloss:gloss.trim()});
     index.set(key,entries);
   }
   return index;
@@ -35,7 +38,7 @@ function buildLexicon(text) {
 
 function chooseGloss(index,lemma,pos) {
   const target=pos==='participle'||pos==='infinitive'?'verb':pos;
-  if(target==='propernoun'||target==='unknown')return undefined;
+  if(target==='unknown')return undefined;
   const matches=(index.get(foldedLemma(lemma))??[]).filter(row=>row.lemma===exactLemma(lemma));
   // An unclassified homograph cannot be ruled out by POS.
   if(matches.some(row=>!row.pos.length))return undefined;
@@ -47,18 +50,23 @@ function chooseGloss(index,lemma,pos) {
   if(candidates.some(row=>row.e!==first.e||row.u!==first.u))return undefined;
   const glosses=[...new Set(candidates.map(row=>row.gloss))];
   if(glosses.length===1)return glosses[0];
-  if(!first.u||!candidates.every(row=>row.d&&row.gloss.includes(': ')))return undefined;
-  const shared=[...new Set(glosses.map(gloss=>gloss.split(': ')[0].trim()))];
-  return shared.length===1&&shared[0]?shared[0]:undefined;
+  if (!first.u || !candidates.every(row => row.d)) return undefined;
+  const shared = [...new Set(glosses.map(gloss => gloss.split(': ')[0].trim()))];
+  if (shared.length === 1) return shared[0];
+  const primary = candidates.find(row => row.d === row.u && row.relation === '');
+  if (primary && candidates.every(row => row === primary || row.relation === 'a Meaning of')) {
+    return primary.gloss.split(': ')[0].trim();
+  }
+  return undefined;
 }
 
-function generateBook(index,morph) {
+function generateBook(index,morph,editorial = {}) {
   const glossary={};
   let aligned=0,glossed=0;
   const ids=morph.entries.map(([lemma,,pos,confidence])=>{
-    if(confidence==='low')return false;
-    const key=annotationKey(lemma,pos);
-    const gloss=chooseGloss(index,lemma,pos);
+    if(confidence==='low' || pos === 'unknown')return false;
+    const key=greekLexicalKey(lemma,pos);
+    const gloss=editorial[key] ?? chooseGloss(index,lemma,pos);
     if(!gloss)return false;
     glossary[key]=gloss;
     return true;
@@ -72,6 +80,7 @@ export { buildLexicon, chooseGloss, generateBook };
 async function main() {
   const source = await fetchPinned('step-tbesg', "Lexicons/TBESG - Translators Brief lexicon of Extended Strongs for Greek - STEPBible.org CC BY.txt");
   const index = buildLexicon(readFileSync(source, 'utf8'));
+  const editorial = JSON.parse(readFileSync(join(REPO_ROOT, 'src/io/lxxEditorialGlosses.json'), 'utf8'));
   const requested = new Set(process.argv.slice(2));
   const works = LXX_WORKS.filter(({ annotations, work }) => annotations && (!requested.size || requested.has(work)));
   if (requested.size && requested.size !== works.length) throw new Error('Unknown LXX work code');
@@ -80,7 +89,7 @@ async function main() {
   for (const { work } of works) {
     const morph = LxxMorphologySchema.parse(JSON.parse(readFileSync(join(REPO_ROOT, 'public/lxx-morph', work + '.json'), 'utf8')));
     if (morph.work !== work || morph.textRevision !== LXX_REVISION || morph.annotationRevision !== LXX_MORPH_REVISION) throw new Error('Wrong morphology revision/work');
-    const { glossary, aligned, glossed } = generateBook(index, morph);
+    const { glossary, aligned, glossed } = generateBook(index, morph, editorial);
     writeFileSync(join(destination, work + '.json'), JSON.stringify(glossary) + '\n');
     console.log(work + ': ' + glossed + '/' + aligned + ' annotated words glossed (' + (100 * glossed / aligned).toFixed(1) + '%)');
   }

@@ -28,3 +28,25 @@ test('accented lemma, POS, and homograph ambiguity are checked', () => {
   assert.equal(result.glossed,2);
   assert.deepEqual(Object.values(result.glossary),['beginning']);
 });
+
+test('fills reviewed gaps and resolves explicit TBESG sense and proper-name classes', () => {
+  const index = buildLexicon([
+    row('G3004', 'G3004G =', 'G3004G', 'λέγω', 'G:V', 'to say'),
+    row('G3004', 'G3004H = a Meaning of', 'G3004G', 'λέγω', 'G:V', 'to say: call'),
+    row('G4690', 'G4690G =', 'G4690G', 'σπέρμα', 'G:N-N', 'seed: offspring'),
+    row('G4690', 'G4690H = a Meaning of', 'G4690G', 'σπέρμα', 'G:N-N', 'seed(s)'),
+    row('G0897', 'G0897 = the Greek of', 'H0894', 'Βαβυλών', 'N:N-F-L', 'Babylon'),
+    row('G2033', 'G2033 =', 'G2033', 'ἑπτά', 'G:A-NUI', 'seven'),
+  ].join('\n'));
+  assert.equal(chooseGloss(index, 'λέγω', 'verb'), 'to say');
+  assert.equal(chooseGloss(index, 'σπέρμα', 'noun'), 'seed');
+  assert.equal(chooseGloss(index, 'Βαβυλών', 'noun'), undefined);
+  assert.equal(chooseGloss(index, 'Βαβυλών', 'propernoun'), 'Babylon');
+  assert.equal(chooseGloss(index, 'ἑπτά', 'numeral'), 'seven');
+  const result = generateBook(index, {
+    entries: [['πορεύομαι', '', 'verb', 'high'], ['πορεύομαι', '', 'verb', 'low']],
+    verses: { '1:1': ['hash', [1, 2]] },
+  }, { 'verb|πορεύομαι': 'to go' });
+  assert.equal(result.glossed, 1);
+  assert.equal(result.glossary['verb|πορεύομαι'], 'to go');
+});

@@ -53,6 +53,13 @@ try {
   }
   await checkBook('Genesis',/Ἐν\s+ἀρχῇ/u);
   const detail = page.getByRole('dialog', { name: 'Word details' });
+  const article = page.locator('#v-1-1 .token-stack').filter({ hasText: 'τὸν' });
+  await article.getByText('the', { exact: true }).tap();
+  await detail.getByText(/the\/this\/who/u).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  await page.getByRole('tab', { name: 'Gloss', exact: true }).tap();
+  assert.equal(await page.locator('#v-1-1 .token-gloss').getByText('the/this/who', { exact: true }).count(), 0);
+  await page.getByRole('tab', { name: 'Both', exact: true }).tap();
   await page.locator('#v-1-1 .token').getByText('Ἐν', { exact: true }).tap();
   const reviewed = detail.getByRole('region', { name: 'Also in the Greek NT' });
   await reviewed.getByText(/G1722 · 2,737 verified occurrences/u).waitFor();
