@@ -284,6 +284,54 @@ The First1KGreek text-group pin lacks working text files for some items in
 the print edition. Track those as source gaps until a verified transcription
 and redistribution terms are available.
 
+## Restored text in square brackets
+
+[Printed Swete I, pp. 2–3](https://dir.sermon-online.com/greek/HenryBarclaySwete/Greek-The_Old_Testament_In_Greek_According_To_The_Septuagint_Part_1_1907.pdf#page=15)
+uses square brackets in Genesis 1:20–25 and 1:29–2:3 for letters
+and words missing from Codex Alexandrinus (A). The brackets can cross
+word, verse, and chapter boundaries. For instance, the printed span
+starting at `[γῆς` in 1:22 closes within `ἐγέ]νετο` in 1:23. The
+pinned TEI omits the opening bracket at `γῆς` and the breathing on
+the second `ἐγ[ένετο`. The reader corrects these two display forms
+and restores the printed accent on `τοῦ` in 1:20 and the opening
+bracket before `ὁ οὐρανός` in 2:1. Raw TEI fingerprints and whitespace
+indices are retained. The second `ἡμέρα` in 1:31 is a duplicated
+word in the pinned transcription. Its removal is outside this
+bracket fix.
+
+The reader displays `θ[εὸς`, `πληθ[ύνεσθε` and `θα]λάσσαις` as
+single tap targets. Alignment and gloss lookup use θεὸς, πληθύνεσθε
+and θαλάσσαις. Square brackets stay at their source positions in the
+Greek display, including the unpaired mark at Psalm 96:12. The new
+morphology URL and normalized cache key refresh prior installations.
+While offline without the current assets, the reader can fall back to
+a previously cached normalized chapter and retry on a later launch.
+
+The paired coverage counts below use the same words for each selected
+subset. “Bracket-bearing” counts the chunks touched by a bracket in
+the reviewed display. Whole words inside a restoration are also
+included in the book-wide and Genesis 1:22–23 counts.
+
+| Scope | Bracket-bearing verses / word chunks | Morphology before → after | Glosses before → after | Verified NT links before → after |
+| --- | ---: | ---: | ---: | ---: |
+| Genesis, whole book | 12 / 71 | 25,579 → 25,675 | 25,395 → 25,493 | 21,271 → 21,352 |
+| Genesis, bracket-bearing words | 12 / 71 | 23 → 71 | 21 → 71 | 18 → 61 |
+| Genesis 1:22–23, all 31 words | 2 / 12 | 16 → 31 | 16 → 31 | 14 → 27 |
+| Psalms, whole book | 1 / 1 | 29,561 | 29,325 | 25,056 |
+| Psalms, bracket-bearing words | 1 / 1 | 1 | 1 | 1 |
+| Jeremiah, whole book | 0 / 0 | 25,325 | 25,152 | 21,058 |
+| Baruch, whole book | 0 / 0 | 2,282 | 2,252 | 1,938 |
+| Jonah, whole book | 0 / 0 | 1,080 | 1,080 | 898 |
+| Nahum, whole book | 0 / 0 | 931 | 931 | 749 |
+
+Genesis has 38 additional recognized Greek word chunks. Aligning more
+of the affected verses accounts for gains beyond those 38 words. Its
+ambiguous NT-link occurrences rose from 3,180 to 3,192 and unmatched
+occurrences from 1,086 to 1,089. Ten bracket-bearing words lack a
+verified NT match. The shared lexicon retains all 1,738 prior shared
+entries and adds ζῷον. The [coverage report](lxx-crosswalk-coverage.json)
+lists the bracket-bearing verses and their counts.
+
 ## Import and validation
 
 1. Find the full CTS edition URN and check the TEI publication metadata.
@@ -295,7 +343,11 @@ and redistribution terms are available.
    distinct edition-native work ID for Greek-only works or parallel versions.
    Reserve a distinct reader number for LXX-only works and map to Hebrew only
    after verifying chapter openings. Keep single-chapter and chapterless
-   citations distinct.
+   citations distinct. Inspect square brackets in the running text against
+   print, including spans crossing verse or chapter boundaries and isolated
+   marks. The shared tokenizer preserves these marks in Greek display and
+   omits them from lexical lookup. Check unfamiliar editorial conventions
+   before relying on the rule.
 3. Register the work and matching morphology seed in `LXX_WORKS`. Extend
    the pinned filename handling when the Swete edition uses a suffix other
    than `grc1`. Register special label handling only after comparing the
@@ -305,6 +357,10 @@ and redistribution terms are available.
    `npm run generate:lxx-glosses -- WORK`, and
    `npm run generate:lxx-crosswalk`. Review coverage by work, the changed
    lexeme identities, real examples, and the combined lexicon source IDs.
+   Use `bracketedVerses` in the machine-readable coverage report to find
+   every displayed verse with square brackets and the morphology, gloss,
+   and NT-link counts for word chunks carrying those marks. Check adjacent
+   words where normalization affects verse alignment.
    Rerun generation against the same pins and check for byte-identical
    output. Record attribution for Swete (CC BY-SA 4.0), OpenScriptorium,
    MACULA/SBLGNT and TBESG (CC BY 4.0), and the Berean gloss column

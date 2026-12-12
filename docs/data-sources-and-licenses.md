@@ -60,10 +60,17 @@ in mixed case. Checked opening spellings live in `LXX_WORKS`, including the
 repair of mixed Greek and Latin letters in Psalm 1:1. The importer uses those
 display forms while its fingerprints use the original verse text.
 
+Square brackets around restored running text stay visible in Greek display.
+The shared tokenizer omits the bracket characters from lexical lookup
+while retaining the letters, punctuation, and original chunk indices.
+Notes remain outside the reading text. Audit the `bracketedVerses` inventory
+in the [coverage report](verification/lxx-crosswalk-coverage.json) for each
+new import and check unfamiliar marks against the printed edition.
+
 For an editorial override, add a JSON array to
 `scripts/generate/lxx-corrections/<work>.json`. Each entry records `ref`
 (Swete chapter and verse label), `index` (one-based displayed whitespace
-chunk), `word` (exact displayed Greek without surrounding punctuation),
+chunk), `word` (exact analysis word without restoration brackets or surrounding punctuation),
 `annotation` (array of lemma, parse, part of speech, or `null` to remove
 the analysis), and `note` (the basis for the decision). Generation rejects
 stale or duplicate overrides. Regenerate the affected asset and bump its `morphologyRevision` in
@@ -74,7 +81,7 @@ request URL and the normalized cache key for the affected work.
 
 Source: [STEPBible TBESG](https://github.com/STEPBible/STEPBible-Data/blob/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt), by Tyndale House Cambridge and STEPBible.org ([source and attribution](https://stepbible.github.io/STEPBible-Data/)). Its file header explicitly permits inclusion in software and reformatting under CC BY 4.0, requests attribution and asks that the original file not be mirrored. We ship only a transformed subset of its brief gloss column, not the source file or full definitions. The original dataset is the source of record.
 
-`npm run generate:lxx-glosses -- 001 027 041 049 050` consumes the existing per-work Swete morphology assets after `npm run generate:lxx`. The generator downloads the pinned TBESG revision through the shared harness. It finds accent-folded candidates, then requires the same accented headword and compatible POS (participles/infinitives use the verb lemma), rejects unclassified or ambiguous homographs, and combines explicit sense splits under the same extended and unified Strong's IDs. Low-confidence annotations, unmatched entries and unreviewed multiword headwords remain Greek. The output is per-work, deterministic and bundled with the app shell so even a previously cached normalized chapter can use it offline. Original text, fingerprints, headings and native verse references are unchanged. Glosses are dictionary aids, not contextual translations. The same display preference is shared across editions; LXX vocabulary marking and NT word-study links are intentionally unchanged.
+`npm run generate:lxx-glosses -- 001 027 041 042 049 050` consumes the existing per-work Swete morphology assets after `npm run generate:lxx`. The generator downloads the pinned TBESG revision through the shared harness. It finds accent-folded candidates, then requires the same accented headword and compatible POS (participles/infinitives use the verb lemma), rejects unclassified or ambiguous homographs, and combines explicit sense splits under the same extended and unified Strong's IDs. Low-confidence annotations, unmatched entries and unreviewed multiword headwords remain Greek. The output is per-work, deterministic and bundled with the app shell so even a previously cached normalized chapter can use it offline. Original text, fingerprints, headings and native verse references are unchanged. Glosses are dictionary aids, not contextual translations. The same display preference is shared across editions; LXX vocabulary marking and NT word-study links are intentionally unchanged.
 
 Initial coverage (denominator = aligned Swete word chunks; excludes unmatched chunks and headings):
 

@@ -53,6 +53,34 @@ try {
   }
   await checkBook('Genesis',/Ἐν\s+ἀρχῇ/u);
   const detail = page.getByRole('dialog', { name: 'Word details' });
+  async function checkGenesisBrackets() {
+    const verse = page.locator('#v-1-22');
+    const restored = verse.locator('.token').filter({ has: page.getByText('θ[εὸς', { exact: true }) });
+    await page.getByRole('tab', { name: 'Original', exact: true }).tap();
+    await restored.waitFor();
+    assert.equal(await restored.count(), 1);
+    assert.equal(await verse.locator('.verse-num').textContent(), '22');
+    assert.match(await verse.locator(':scope > .grc').textContent(), /θ\[εὸς λέγων\]/u);
+    assert.equal(await page.locator('#v-1-23 .token').getByText('ἐγέ]νετο', { exact: true }).count(), 1);
+
+    await page.getByRole('tab', { name: 'Both', exact: true }).tap();
+    assert.equal(await restored.locator('.under').count(), 1);
+    assert.equal(await verse.locator('.token').filter({ has: page.getByText('θα]λάσσαις', { exact: true }) })
+      .locator('.under').count(), 1);
+    const restoredIndex = await restored.evaluate(element =>
+      [...element.closest('.verse').querySelectorAll('.token')].indexOf(element));
+    await page.getByRole('tab', { name: 'Gloss', exact: true }).tap();
+    const gloss = verse.locator('.token').nth(restoredIndex).locator('.token-gloss');
+    assert.equal(await gloss.count(), 1);
+    await gloss.tap();
+    await detail.getByText('Genesis 1:22', { exact: true }).waitFor();
+    await detail.getByText('masculine nominative singular', { exact: true }).waitFor();
+    await detail.getByRole('region', { name: 'Also in the Greek NT' }).getByText(/G2316 ·/u).waitFor();
+    await detail.getByRole('button', { name: 'Close details' }).tap();
+    await page.getByRole('tab', { name: 'Both', exact: true }).tap();
+  }
+  await checkGenesisBrackets();
+  console.log('PASS restored Genesis words preserve brackets and have one gloss and one tap target');
   const article = page.locator('#v-1-1 .token-stack').filter({ hasText: 'τὸν' });
   await article.getByText('the', { exact: true }).tap();
   await detail.getByText(/the\/this\/who/u).waitFor();
@@ -289,6 +317,10 @@ try {
   await offlineLexicon.getByRole('button', { name: 'Genesis 1:1', exact: true }).tap();
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
   console.log('PASS combined lexicon Greek search, unresolved entries and cached Swete links offline');
+  await page.reload();
+  await page.locator('#v-1-22 .token').first().waitFor();
+  await checkGenesisBrackets();
+  console.log('PASS cached Genesis reopens offline with bracketed glosses and morphology');
   await chooseBook('Genesis');
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
   await followCrosswalk(await openCrosswalk());

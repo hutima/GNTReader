@@ -94,6 +94,7 @@ export const VerseView = memo(function VerseView({
                     {parts.before}
                     <TokenSpan
                       token={token}
+                      printedSurface={parts.printed}
                       mode={mode}
                       selected={token.id === selectedId}
                       onSelect={onSelect}
