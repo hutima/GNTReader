@@ -61,6 +61,31 @@ describe('Swete dictionary glosses', () => {
     expect(container.querySelector('.grc')).toHaveTextContent('ἀρχῇ, 11 λόγοι.');
   });
 
+  it('keeps brackets within one tap target and glosses the restored word once', () => {
+    const restored = token({ surface: 'θεὸς', lemma: 'θεός' });
+    const verse: ReadingVerse = {
+      id: 'verse', ref: 'Genesis 1:22', testament: 'ot', language: 'grc',
+      book: 'Genesis', bookNum: 1, chapter: 1, verse: 22, tokens: [restored],
+      editionText: { label: '22', text: 'θ[εὸς],', heading: '' },
+    };
+    const props = {
+      verse, selectedId: null, selectedClauseId: null, syntaxOn: false, vocabOn: false,
+      holdToSelect: false, knownLexemes: new Set<string>(), knownParses: new Set<string>(),
+      onMark: vi.fn(), onSelect: vi.fn(),
+    };
+    const { container, rerender } = render(<VerseView {...props} mode="original" />);
+    expect(container.querySelector('.verse > .grc')?.textContent).toBe('θ[εὸς],');
+    expect(screen.getByRole('button')).toHaveTextContent('θ[εὸς');
+    rerender(<VerseView {...props} mode="both" />);
+    expect(screen.getByRole('button').querySelectorAll('.under')).toHaveLength(1);
+    expect(screen.getByRole('button')).toHaveTextContent('θ[εὸς');
+    rerender(<VerseView {...props} mode="gloss" />);
+    const target = screen.getByRole('button');
+    expect(target.querySelectorAll('.token-gloss')).toHaveLength(1);
+    fireEvent.click(target);
+    expect(props.onSelect).toHaveBeenCalledWith(restored);
+  });
+
   it('keeps native labels, punctuation and unglossed Greek in all display modes', () => {
     const known = token();
     const missing = token({ id: 'two', wordIndex: 2, lemma: 'ἄγνωστον-test', surface: 'ἄγνωστον' });

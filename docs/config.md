@@ -6,8 +6,8 @@ One row per configuration axis. Precedence: built-in < config file < env var
 | Name | Type | Default | Allowed | Status | Validated | Owner | Last verified |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `base` (vite) | build const | `./` | `./` only (GitHub Pages subpath) | active | invariant test (no absolute-root URLs in dist) | app | 2026-07-06 |
-| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v7` | `corpus-vN` | active | static check test | app | Revised Swete morphology assets use a versioned request URL in this cache |
-| LXX normalized cache | `LXX_CACHE_SOURCE` in `src/io/lxxBooks.ts` | `first1kgreek-swete-tei-v2` | versioned source ID | active | integration | app | v2 stores imported word details. Jonah and Jeremiah use v3. The previous annotated and reading-only entries are available on a failed reload. |
+| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v7` | `corpus-vN` | active | static check test | app | Swete morphology requests include the shared tokenizer revision and any per-work revision |
+| LXX normalized cache | `LXX_CACHE_SOURCE` in `src/io/lxxBooks.ts` | `first1kgreek-swete-tei-v2` | versioned source ID | active | integration | app | The per-work version is suffixed with `LXX_TOKENIZATION_REVISION`. Older normalized chapters remain available when the current assets are unreachable. |
 | `DB_NAME` / `DB_VERSION` | idb consts (`src/persistence/db.ts`) | `gnt-reader` / 2 | bump version with schema change (v2 added token `syntax`) | active | unit test | app | 2026-07-06 |
 | Display mode | localStorage `gr:displayMode` | `both` | `original` \| `gloss` \| `both` | active | zod parse w/ fallback | ui | 2026-07-19 |
 | Theme | localStorage `gr:theme` | `system` | `system` \| `light` \| `dark` (sets `data-theme` on `<html>`) | active | zod parse w/ fallback | ui | 2026-07-06 |

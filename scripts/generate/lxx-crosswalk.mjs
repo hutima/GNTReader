@@ -388,11 +388,24 @@ async function main() {
     const lemmas = new Set();
     const seenTargets = new Set();
     const counts = { words: 0, annotated: 0, glossed: 0, matched: 0, ambiguous: 0, unmatched: 0, lowConfidence: 0 };
+    const bracketedVerses = {};
     for (const chapter of chapters) for (const verse of chapter.verses) {
-      counts.words += (verse.editionText.display ?? verse.editionText.text).split(' ')
-        .filter(word => lxxWordParts(word)).length;
+      const display = verse.editionText.display ?? verse.editionText.text;
+      const chunks = display.split(' ');
+      const markedWordIndices = new Set();
+      for (const [index, chunk] of chunks.entries()) {
+        if (!lxxWordParts(chunk)) continue;
+        counts.words++;
+        if (/[[\]]/u.test(chunk)) markedWordIndices.add(index + 1);
+      }
+      const bracketed = { words: markedWordIndices.size, annotated: 0, glossed: 0, matched: 0 };
+      if (/[[\]]/u.test(display)) {
+        bracketedVerses[`${chapter.chapterLabel ?? chapter.chapter}:${verse.editionText.label}`] = bracketed;
+      }
       for (const token of verse.tokens) {
         counts.annotated++;
+        const marked = markedWordIndices.has(token.wordIndex);
+        if (marked) bracketed.annotated++;
         lemmas.add(accentedGreekLemma(token.lemma));
         const key = greekLexicalKey(token.lemma, token.pos);
         if (token.lxxAnnotation.confidence === 'low') {
@@ -400,7 +413,10 @@ async function main() {
           if (!types.has(key)) types.set(key, 'lowConfidence');
           continue;
         }
-        if (glossary[key]) counts.glossed++;
+        if (glossary[key]) {
+          counts.glossed++;
+          if (marked) bracketed.glossed++;
+        }
         if (!resolutions.has(key)) resolutions.set(key, match(token.lemma, token.pos));
         const result = resolutions.get(key);
         counts[result.status]++;
@@ -414,6 +430,7 @@ async function main() {
           row.books[work] = (row.books[work] ?? 0) + 1;
         }
         if (result.status === 'matched') {
+          if (marked) bracketed.matched++;
           matches[key] = result.strong;
           targets[result.strong] = result.target;
           seenTargets.add(result.strong);
@@ -422,7 +439,7 @@ async function main() {
     }
     const typeCounts = { matched: 0, ambiguous: 0, unmatched: 0, lowConfidence: 0 };
     for (const status of types.values()) typeCounts[status]++;
-    books[work] = { book: book.name, counts, distinctLemmas: lemmas.size, types: typeCounts, ntLexemes: seenTargets.size };
+    books[work] = { book: book.name, counts, distinctLemmas: lemmas.size, types: typeCounts, ntLexemes: seenTargets.size, bracketedVerses };
     console.log(book.name, JSON.stringify(books[work]));
   }
   const lexicon = buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewedTokens });

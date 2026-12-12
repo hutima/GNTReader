@@ -16,7 +16,7 @@ export const LxxMorphologySchema = z.object({
   annotationRevision: z.literal(LXX_MORPH_REVISION),
   work: z.string(),
   entries: z.array(LxxAnnotationSchema),
-  // Ref -> [hash of displayed Swete verse, entry ids by display word]. 0 = no match.
+  // Ref -> [hash of source Swete verse, entry ids by display chunk]. 0 = no match.
   verses: z.record(z.tuple([z.string(), z.array(z.number().int().nonnegative())])),
 });
 export type LxxMorphology = z.infer<typeof LxxMorphologySchema>;
@@ -25,13 +25,17 @@ export function lxxWordParts(chunk: string) {
   // Annotations are restricted to single Greek words. Keep punctuation,
   // superscript verse markers and any unrecognized chunks exactly as printed.
   // A leading modifier-letter apostrophe (ʼ) is punctuation in the TEI.
-  const match = /^((?:[^\p{L}]|ʼ)*)([\p{Script=Greek}\p{M}]+(?:['’ʼ᾿])?)([^\p{L}]*)$/u.exec(chunk);
-  return match ? { before: match[1]!, word: match[2]!, after: match[3]! } : undefined;
+  // These square brackets delimit restored running text. Match the printed
+  // chunk first so brackets inside a word remain at their exact positions.
+  const match = /^((?:[^\p{L}]|ʼ)*)([\p{Script=Greek}\p{M}]+(?:[[\]]+[\p{Script=Greek}\p{M}]+)*(?:[[\]]*['’ʼ᾿])?)([^\p{L}]*)$/u.exec(chunk);
+  if (!match) return undefined;
+  const [, before, printed, after] = match;
+  return { before: before!, word: printed!.replace(/[[\]]/gu, ''), printed: printed!, after: after! };
 }
 
 const encoder = new TextEncoder();
 
-/** Stable fingerprint of the actual displayed text used to generate the alignment. */
+/** Stable fingerprint of the source text, before display corrections. */
 export function lxxVerseFingerprint(text: string): string {
   let hash = 2166136261;
   for (const byte of encoder.encode(text)) hash = Math.imul(hash ^ byte, 16777619);

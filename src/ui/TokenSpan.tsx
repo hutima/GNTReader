@@ -6,6 +6,7 @@ import { displayGloss } from './morph';
 
 interface Props {
   token: ReadingToken;
+  printedSurface?: string;
   mode: DisplayMode;
   selected: boolean;
   /** Syntax-role highlight class when this token is in the selected clause. */
@@ -44,6 +45,7 @@ const MOVE_CANCEL_PX = 10;
  */
 export function TokenSpan({
   token,
+  printedSurface = token.surface,
   mode,
   selected,
   synClass,
@@ -54,7 +56,7 @@ export function TokenSpan({
   onSelect,
 }: Props) {
   const { mark, space } = afterParts(token.after);
-  const surface = <span className={token.language}>{token.surface}</span>;
+  const surface = <span className={token.language}>{printedSurface}</span>;
   const gloss = token.lxxAnnotation ? inlineLxxGlossForToken(token) : displayGloss(token);
 
   const [showGloss, setShowGloss] = useState(false);

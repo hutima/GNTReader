@@ -1,6 +1,8 @@
 import { describe, expect, it, vi } from 'vitest';
-import { LXX_BOOKS, LXX_SOURCE, counterpartStart, lxxBookUrl } from '@/io/lxxBooks';
+import { LXX_BOOKS, LXX_REVISION, LXX_SOURCE, counterpartStart, lxxBookUrl } from '@/io/lxxBooks';
 import { sweteXmlToChapters } from '@/io/lxx';
+import { lxxVerseFingerprint, LXX_MORPH_REVISION } from '@/io/lxxMorphology';
+import { chapterCacheKey } from '@/persistence/db';
 import { chapterKey, clearMemoryCache, loadChapter } from '@/io/sources';
 
 const XML = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body>
@@ -20,6 +22,33 @@ describe('Swete reading edition', () => {
       { label: '9', heading: '', text: 'καί' },
       { label: '5b', heading: '', text: 'λόγος.' },
     ]);
+  });
+
+  it('maps printed bracket fragments to single lexical tokens at their original indices', () => {
+    const text = 'θ[εὸς λέγων], [ἀπ]ʼ [ ἐπὶ τῆς [γῆς.';
+    const next = 'καὶ ἐγέ]νετο.';
+    const xml = `<root><div subtype="chapter" n="1">
+      <div subtype="verse" n="5"><p>${text}<note>[app. excluded]</note></p></div>
+      <div subtype="verse" n="6"><p>${next}</p></div>
+    </div></root>`;
+    const [chapter] = sweteXmlToChapters(xml, { ...LXX_BOOKS[0]!, chapters: 1 }, {
+      textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work: '001',
+      entries: [['θεός', 'masc nom sg', 'noun', 'high'], ['λέγω', '', 'participle', 'high'],
+        ['ἀπό', '', 'preposition', 'high'], ['γῆ', 'fem gen sg', 'noun', 'high'],
+        ['γίνομαι', '', 'verb', 'high']],
+      verses: {
+        '1:5': [lxxVerseFingerprint(text), [1, 2, 3, 0, 0, 0, 4]],
+        '1:6': [lxxVerseFingerprint(next), [0, 5]],
+      },
+    });
+    expect(chapter!.verses.map(verse => verse.editionText?.text)).toEqual([text, next]);
+    expect(chapter!.verses.flatMap(verse => verse.tokens.map(word => [word.wordIndex, word.surface])))
+      .toEqual([[1, 'θεὸς'], [2, 'λέγων'], [3, 'ἀπʼ'], [7, 'γῆς'], [2, 'ἐγένετο']]);
+  });
+
+  it('versions the bracket-aware cache while retaining keys for an offline upgrade', () => {
+    expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v2-brackets-1/1/1`);
+    expect(chapterCacheKey(LXX_SOURCE, 32, 2, true)).toBe(`${LXX_SOURCE}-v3/32/2`);
   });
 
   it('requires a complete, ordered set of chapters', () => {
@@ -45,7 +74,7 @@ describe('Swete reading edition', () => {
       expect(first).toMatchObject({ sourceId: LXX_SOURCE, chapter: 1 });
       expect(second).toMatchObject({ sourceId: LXX_SOURCE, chapter: 2 });
       expect(fetch.mock.calls.map(([url]) => url).sort()).toEqual([
-        '/lxx-morph/001.json',
+        '/lxx-morph/001.json?v=brackets-1',
         '/lxx/tlg0527.tlg001.1st1K-grc1.xml',
         upstream,
       ]);

@@ -1,7 +1,7 @@
 import type { ReadingChapter, Testament } from '@/domain/schema';
 import { chapterCacheKey, getCachedChapter, putCachedChapters } from '@/persistence/db';
 import { bookInfo, otChapterFile, type BookInfo } from './books';
-import { LXX_BOOKS, LXX_CACHE_SOURCE, LXX_SOURCE, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
+import { LXX_BOOKS, LXX_CACHE_SOURCE, LXX_SOURCE, LXX_TOKENIZATION_REVISION, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
 import { LxxMorphologySchema, type LxxMorphology } from './lxxMorphology';
 import { sweteXmlToChapters } from './lxx';
 import { greekXmlToChapters, hebrewXmlToChapters } from './lowfat';
@@ -122,7 +122,7 @@ async function loadOtChapterFile(book: BookInfo, chapter: number): Promise<void>
 
 async function loadLxxMorphology(work: string, revision?: number): Promise<LxxMorphology | undefined> {
   try {
-    const version = revision ? `?v=${revision}` : '';
+    const version = `?v=${LXX_TOKENIZATION_REVISION}${revision ? `-${revision}` : ''}`;
     const res = await fetch(`${base()}lxx-morph/${work}.json${version}`, {
       headers: { Accept: 'application/json' },
     });
@@ -133,6 +133,12 @@ async function loadLxxMorphology(work: string, revision?: number): Promise<LxxMo
     // Reading still works if the annotation file is unavailable.
   }
   return undefined;
+}
+
+async function previousLxxChapter(bookNum: number, chapter: number): Promise<ReadingChapter | undefined> {
+  return await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, true)) ??
+    await getCachedChapter(`${LXX_CACHE_SOURCE}/${bookNum}/${chapter}`) ??
+    await getCachedChapter(`${LXX_SOURCE}/${bookNum}/${chapter}`);
 }
 
 async function loadLxxBook(book: BookInfo): Promise<void> {
@@ -149,10 +155,10 @@ async function loadLxxBook(book: BookInfo): Promise<void> {
   ]);
   // Retry an unavailable annotation file on the next app start.
   const chapters = sweteXmlToChapters(xml, book, morphology);
-  if (!morphology && work?.morphologyRevision) {
+  if (!morphology && work?.annotations) {
     const previous = await Promise.all(chapters.map(async (chapter) =>
       await getCachedChapter(chapterCacheKey(LXX_SOURCE, book.num, chapter.chapter)) ??
-      await getCachedChapter(`${LXX_CACHE_SOURCE}/${book.num}/${chapter.chapter}`) ?? chapter));
+      await previousLxxChapter(book.num, chapter.chapter) ?? chapter));
     remember(previous, false);
     return;
   }
@@ -201,8 +207,7 @@ export async function loadChapter(
   } catch (error) {
     // An offline upgrade can use either the previous annotated or reading-only chapter.
     const previous = lxx
-      ? await getCachedChapter(`${LXX_CACHE_SOURCE}/${bookNum}/${chapter}`) ??
-        await getCachedChapter(`${LXX_SOURCE}/${bookNum}/${chapter}`)
+      ? await previousLxxChapter(bookNum, chapter)
       : undefined;
     if (previous) return previous;
     throw error;

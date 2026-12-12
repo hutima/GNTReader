@@ -20,6 +20,13 @@ export const LXX_WORKS: readonly LxxWork[] = [
   {
     bookNum: 1, chapters: 50, work: '001', annotations: 'genesis',
     openingTypography: { source: 'ΕΝ ΑΡΧΗ', display: 'Ἐν ἀρχῇ' },
+    // Restore the printed breathing, accent and brackets verified in Swete I, pp. 2–3.
+    textCorrections: {
+      '1:20': ['στερέωμ[α του]', 'στερέωμ[α τοῦ]'],
+      '1:22': ['ἐπὶ τῆς γῆς.', 'ἐπὶ τῆς [γῆς.'],
+      '1:23': ['εγ[ένετο', 'ἐγ[ένετο'],
+      '2:1': ['συνετε]λέσθησαν ὁ', 'συνετε]λέσθησαν [ὁ'],
+    },
   },
   {
     bookNum: 19, chapters: 151, work: '027', annotations: 'psalms-lxx',
@@ -77,6 +84,9 @@ export const LXX_BOOKS: BookInfo[] = LXX_WORKS.map(({ bookNum, chapters, chapter
 
 export const LXX_REVISION = 'eb81494731fd632f582c4b94634127bdbd596b43';
 export const LXX_SOURCE = 'first1kgreek-swete-tei';
+// Invalidate normalized chapters and morphology responses produced before
+// bracketed words could be analyzed. Keep the old keys for offline readers.
+export const LXX_TOKENIZATION_REVISION = 'brackets-1';
 export const LXX_CACHE_SOURCE = `${LXX_SOURCE}-v2`;
 
 export function lxxBookUrl(bookNum: number): string {
