@@ -203,6 +203,57 @@ where the independent POS or identity checks do not verify the full
 buckets. See the [coverage report](lxx-crosswalk-coverage.json) and
 [unlinked lemmas](lxx-unlinked-lemmas.json) for the complete counts.
 
+## Habakkuk (043)
+
+Import all 56 verses (17, 20, 19) from the pinned
+[First1KGreek TEI](https://github.com/OpenGreekAndLatin/First1KGreek/blob/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527/tlg043/tlg0527.tlg043.1st1K-grc1.xml)
+(`tlg0527.tlg043.1st1K-grc1`, Harvard College Library and contributors,
+CC BY-SA 4.0). The shared importer adapts the pinned
+[OpenScriptorium Habakkuk seed](https://github.com/OpenScriptorium/lxx-morph/blob/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2/db/seeds/lxx_morph/habakkuk.json)
+(Seth Kushniryk, Rahlfs via Eliran Wong, CC BY 4.0). The input SHA-256
+hashes are `41d53a9ba5343d4b6a1659f0b30574690343d7d88b2893355f931c57c53aa3de`
+and `b9152de8edb5bd52f16d6b4c307c034f57fa92540a5b80bd43c3a779740827de`.
+Raw per-verse fingerprints keep using the pinned TEI.
+
+[Printed Swete III, pp. 58–63](https://dir.sermon-online.com/greek/HenryBarclaySwete/Greek-The_Old_Testament_In_Greek_According_To_The_Septuagint_Part_3_1907.pdf#page=41)
+confirms the opening ΤΟ, rendered Τὸ after the TEI's mixed-script Τ0.
+Corrections also restore clearly printed forms and remove duplicate
+numbers within 3:6 and 3:11 from display. Chapter 3 retains the title at
+3:1 and the musical marker διάψαλμα, including the occurrence at 3:10
+in the pinned TEI. The Greek display uses existing continuous verse
+layout. The TEI puts κατὰ πόδας αὐτοῦ at the start of 3:6, while print
+ends 3:5 with it. The reader keeps the pinned TEI division. The bracket
+audit found no marked Greek word chunks. The three chapter openings
+match the [pinned MACULA WLC](https://github.com/Clear-Bible/macula-hebrew/tree/47db250bd55d0d8577f2a94fba114ef16c35b23c/WLC/lowfat)
+by passage, with the oracle title, the watch post, and the prayer.
+
+| Metric | Automatic | Reviewed |
+| --- | ---: | ---: |
+| Verses with morphology | 54 / 56 | 56 / 56 |
+| Recognized Greek words | 1,088 | 1,091 |
+| Morphology, words / lemma-POS types | 998 / 380 | 1,087 / 407 |
+| Glosses, words | 989 | 1,084 |
+| Verified NT links, words / lemma-POS types | 826 / 271 | 887 / 286 |
+| Ambiguous NT identity, words / types | 112 / 54 | 127 / 60 |
+| Unmatched NT identity, words / types | 57 / 53 | 70 / 59 |
+| Low-confidence morphology, words / types | 3 / 2 | 3 / 2 |
+
+The two unaligned verses were 1:3 and 3:5. At 1:3 the printed spellings
+recover automatic transfer, with four reviewed tags for the reordering
+and enclitic accent at the opening. At 3:5 Swete reads εἰς πεδία
+and separates κατὰ πόδας αὐτοῦ from that TEI verse. The reviewed tags
+preserve the Swete words and their syntax. Add 13 editorial glosses
+under the existing GNT Reader credit, including Habakkuk, Teman,
+Paran, and Midian. Their reuse supplies a handful of glosses in
+already supported books. The Greek NT crosswalk links πίστις in
+2:4 to verified occurrences, including Romans 1:17 in the pinned
+MACULA text. The shared lexicon grows from 1,741 to 1,761 entries.
+
+The reading κατοιόμενος at 2:5, the case of πορείας αἰωνίας at
+3:6, and the tense of ἐπιβιβᾶς at 3:15 remain unannotated.
+The [coverage report](lxx-crosswalk-coverage.json) and
+[unlinked lemmas](lxx-unlinked-lemmas.json) record the other gaps.
+
 ## Pinned work inventory
 
 The work IDs come from the [First1KGreek text-group tree](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527)
@@ -257,8 +308,8 @@ own reviewed corrections, which were outside the preliminary probe.
 | `040` | Obadiah | `grc1` | `obadiah` | 19/21 · 82.8% | Review before release. |
 | `041` | Jonah | `grc1` | `jonah` | 48/48 · 100% | Complete in this PR. WLC chapter openings match. |
 | `042` | Nahum | `grc1` | `nahum` | 48/48 · 100% | Released with reviewed morphology, glosses, and anchored WLC switching. |
-| `043` | Habakkuk | `grc1` | `habakkuk` | 54/56 · 91.3% | Recommended next. Audit the two unaligned verses and WLC chapter openings. |
-| `044` | Zephaniah | `grc1` | `zephaniah` | 48/51 · 88.0% | Review before release. |
+| `043` | Habakkuk | `grc1` | `habakkuk` | 56/56 · 99.6% | Released with reviewed morphology, glosses, and WLC chapter switching. |
+| `044` | Zephaniah | `grc1` | `zephaniah` | 48/51 · 88.0% | Recommended next. Review the three unaligned verses and WLC chapter openings. |
 | `045` | Haggai | `grc1` | `haggai` | 35/37 · 87.0% | Review before release. |
 | `046` | Zechariah | `grc1` | `zechariah` | 200/210 · 85.6% | Review before release. |
 | `047` | Malachi | `grc1` | `malachi` | 52/55 · 83.2% | Review before release. |
@@ -383,7 +434,7 @@ elsewhere in Genesis, Psalms, Jeremiah, and Baruch.
    Chromium workflow. Exercise Original/Both/Gloss, parsing, source labels,
    a verified NT link, Hebrew fallback and a cached offline reopen.
 
-Import Habakkuk next. The pinned sources cover a short book with proposed
-analyses in 54 of 56 Swete verse divisions and 91.3% of its words. Review
-the two unaligned verses and check the WLC chapter openings. For an LXX-only
-book, 3 Maccabees and Judith are strong candidates in the inventory.
+Import Zephaniah next. The probe transferred morphology to 48 of 51
+verses and 88.0% of words. Its length makes the remaining alignment
+review manageable. For an LXX-only book, 3 Maccabees and Judith are
+strong candidates in the inventory.

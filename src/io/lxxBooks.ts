@@ -63,6 +63,22 @@ export const LXX_WORKS: readonly LxxWork[] = [
     },
   },
   {
+    bookNum: 35, chapters: 3, work: '043', annotations: 'habakkuk',
+    openingTypography: { source: 'Τ0', display: 'Τὸ' },
+    // Running-text transcription slips checked against Swete III, pp. 58–63.
+    textCorrections: {
+      '1:3': ['ταλαιπαωρίαν καὶ ἀσέβειαυ', 'ταλαιπωρίαν καὶ ἀσέβειαν'],
+      '1:5': ['ἀφανίσθητε·διότιδιότι', 'ἀφανίσθητε· διότι'],
+      '1:13': ['ἐπὶ καταφρονοῦντα', 'ἐπὶ καταφρονοῦντας'],
+      '1:17': ['ἀποκτενειν', 'ἀποκτέννειν'],
+      '2:5': ['δὲ κατοιόμενος καταφρονητής· οὐδέν μὴ περάνῃ· ὃς ἐπλάτυνεν καθὼς ᾅης',
+        'ὁ δὲ κατοιόμενος καταφρονητής· οὐδὲν μὴ περάνῃ· ὃς ἐπλάτυνεν καθὼς ᾅδης'],
+      '2:15': ['ἀνατροπῇ θολερῷ', 'ἀνατροπῇ θολερᾷ'],
+      '3:6': ['αὐτοῦ ⁶ἔστη', 'αὐτοῦ ἔστη'],
+      '3:11': ['ἐπήρθη ¹¹ὁ', 'ἐπήρθη ὁ'],
+    },
+  },
+  {
     bookNum: 24, chapters: 52, work: '049', annotations: 'jeremiah-lxx', morphologyRevision: 3,
     openingTypography: { source: 'ΤΟ', display: 'Τὸ' },
   },
@@ -116,7 +132,8 @@ export function counterpartStart(
   from: OtEdition,
 ): ChapterStart | undefined {
   const towardGreek = from === 'hebrew';
-  if (bookNum === 1 || (bookNum === 32 && chapter >= 1 && chapter <= 4)) return { chapter };
+  if (bookNum === 1 || (bookNum === 32 && chapter >= 1 && chapter <= 4) ||
+      (bookNum === 35 && chapter >= 1 && chapter <= 3)) return { chapter };
   if (bookNum === 34) {
     if (chapter === 1 || chapter === 3) return { chapter };
     // WLC 2:1 spans the messenger passage and the closing clause that Swete
