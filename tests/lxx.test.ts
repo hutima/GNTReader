@@ -135,6 +135,15 @@ describe('Swete reading edition', () => {
     expect(counterpartStart(34, 2, 'hebrew')).toEqual({ chapter: 1, verse: 15 });
   });
 
+  it('maps the three Habakkuk chapter openings to the corresponding WLC passages', () => {
+    for (const edition of ['hebrew', 'lxx'] as const) {
+      for (const chapter of [1, 2, 3]) {
+        expect(counterpartStart(35, chapter, edition)).toEqual({ chapter });
+      }
+      expect(counterpartStart(35, 4, edition)).toBeUndefined();
+    }
+  });
+
   it('maps chapter openings across combined Psalms and moved Jeremiah passages', () => {
     expect(counterpartStart(19, 23, 'hebrew')).toEqual({ chapter: 22 });
     expect(counterpartStart(19, 22, 'lxx')).toEqual({ chapter: 23 });
