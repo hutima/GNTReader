@@ -332,6 +332,20 @@ verified NT match. The shared lexicon retains all 1,738 prior shared
 entries and adds ζῷον. The [coverage report](lxx-crosswalk-coverage.json)
 lists the bracket-bearing verses and their counts.
 
+## Genesis spelling and elision follow-up
+
+Printed Swete I, p. 1, reads συστήματα at Genesis 1:10. The TEI has
+συστέματα. The display correction keeps the original fingerprint, and
+the morphology transfers from the seed’s σύστημα. The representative
+editorial gloss is “collection,” in context a collection of waters.
+
+At 1:11–12, the Swete text reads καθ’ before rough-breathed ὁμοιότης.
+It is κατά with its final vowel elided and τ aspirated to θ. The seed
+writes καθ᾿ and already assigns the lemma κατά. The aligner treats the
+two terminal apostrophe glyphs as equivalent while preserving the word
+as printed. This also recovers analyses lost to the same glyph mismatch
+elsewhere in Genesis, Psalms, Jeremiah, and Baruch.
+
 ## Import and validation
 
 1. Find the full CTS edition URN and check the TEI publication metadata.

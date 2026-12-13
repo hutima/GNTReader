@@ -42,11 +42,11 @@ function db(): Promise<IDBPDatabase> {
   return dbPromise;
 }
 
-export function chapterCacheKey(sourceId: string, bookNum: number, chapter: number, previousLxx = false): string {
+export function chapterCacheKey(sourceId: string, bookNum: number, chapter: number, tokenizationRevision: string | null = LXX_TOKENIZATION_REVISION): string {
   if (sourceId !== LXX_SOURCE) return `${sourceId}/${bookNum}/${chapter}`;
   const revision = LXX_WORKS.find((work) => work.bookNum === bookNum)?.morphologyRevision;
   const source = revision ? `${LXX_SOURCE}-v${revision}` : LXX_CACHE_SOURCE;
-  const version = previousLxx ? source : `${source}-${LXX_TOKENIZATION_REVISION}`;
+  const version = tokenizationRevision ? `${source}-${tokenizationRevision}` : source;
   return `${version}/${bookNum}/${chapter}`;
 }
 

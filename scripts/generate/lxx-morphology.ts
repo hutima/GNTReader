@@ -34,7 +34,9 @@ interface Correction {
 function spelling(word: string): string {
   // Grave can substitute for acute before another word. Preserve breathings,
   // iota subscripts, and accent placement when transferring an analysis.
-  return word.toLowerCase().normalize('NFD').replace(/\u0300/gu, '\u0301').replace(/ς/gu, 'σ');
+  // The two sources use different glyphs for the same final elision mark.
+  return word.replace(/['’ʼ᾿]$/u, 'ʼ')
+    .toLowerCase().normalize('NFD').replace(/\u0300/gu, '\u0301').replace(/ς/gu, 'σ');
 }
 
 function comparison(word: string): string {

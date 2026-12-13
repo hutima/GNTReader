@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { bookInfo } from '@/io/books';
 import { counterpartStart, LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
-import { LXX_GLOSS_SOURCE_URL } from '@/io/lxxGlosses';
 import { useAppStore } from '@/state/store';
 import { usePwa } from '@/pwa/pwa';
 import { BookPicker } from '@/ui/BookPicker';
@@ -106,11 +105,6 @@ export default function App() {
             ))}
           </div>
           {lxx && <span className="ot-edition-label">Swete</span>}
-          {lxx && displayMode !== 'original' && (
-            <span className="lxx-gloss-credit">
-              Dictionary glosses (not a translation) · <a href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">STEPBible.org / Tyndale House</a> and GNT Reader
-            </span>
-          )}
         </div>
       )}
 
