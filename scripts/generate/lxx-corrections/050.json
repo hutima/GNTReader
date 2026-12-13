@@ -1,0 +1,7 @@
+[
+  {"ref": "1:12", "index": 12, "word": "ζησόμεθα", "annotation": ["ζάω", "fut ind mid 1st pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
+  {"ref": "3:10", "index": 11, "word": "ἐπαλαιώθης", "annotation": ["παλαιόω", "aor ind pass 2nd sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
+  {"ref": "3:30", "index": 1, "word": "τίς", "annotation": ["τίς", "masc/fem nom sg", "pronoun"], "note": "Accented interrogative introducing a question."},
+  {"ref": "4:12", "index": 10, "word": "ἠρημώθην", "annotation": ["ἐρημόω", "aor ind pass 1st sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
+  {"ref": "4:16", "index": 13, "word": "ἠρήμωσαν", "annotation": ["ἐρημόω", "aor ind act 3rd pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."}
+]

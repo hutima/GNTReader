@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { alignLxxMorphology } from '../scripts/generate/lxx-morphology';
 import { sweteXmlToChapters } from '@/io/lxx';
 import { LXX_BOOKS } from '@/io/lxxBooks';
+import type { LxxAnnotation } from '@/io/lxxMorphology';
 
 const book = { ...LXX_BOOKS[0]!, chapters: 1 };
 const xml = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><div subtype="chapter" n="1">
@@ -72,6 +73,33 @@ describe('LXX morphology alignment', () => {
     const [chapter] = sweteXmlToChapters(xml.replace('θεὸς.', 'θεὸς!'), book, data);
     expect(chapter!.verses[0]!.tokens).toEqual([]);
     expect(chapter!.verses[2]!.tokens).toEqual([]);
+  });
+
+  it('recovers the middle word of a unique accented context in a longer seed verse', () => {
+    const moved = upstream('Gen 3:1', 'ἀδελφὸς αὐτοῦ ἐκεῖ ἄνθρωπος ἦλθεν εἰς τὸν οἶκον ἐν τῇ πόλει');
+    Object.assign(moved.words[5]!, { lemma: 'εἰς', pos: 'preposition' });
+    const chapters = sweteXmlToChapters(xml, book);
+    const { data } = alignLxxMorphology('001', chapters, [moved]);
+    const verse = sweteXmlToChapters(xml, book, data)[0]!.verses[2]!;
+    expect(verse.tokens).toMatchObject([{ wordIndex: 3, lemma: 'εἰς', pos: 'preposition' }]);
+    const duplicate = { ...moved, ref: 'Gen 3:2' };
+    expect(alignLxxMorphology('001', chapters, [moved, duplicate]).data.verses['1:5a']).toBeUndefined();
+  });
+
+  it('only adds explicit reviewed forms to empty positions and respects a withheld annotation', () => {
+    const chapters = sweteXmlToChapters(xml, book);
+    const reviewed = new Map<string, LxxAnnotation>([
+      ['οἶκον'.normalize('NFD'), ['οἶκος', 'masc acc sg', 'noun', 'reviewed']],
+      ['εἰσ'.normalize('NFD'), ['εἰς', '', 'preposition', 'reviewed']],
+    ]);
+    const normal = alignLxxMorphology('001', chapters, source, [], reviewed);
+    expect(sweteXmlToChapters(xml, book, normal.data)[0]!.verses[2]!.tokens[4]!.lemma).toBe('οἶκον');
+    const withheld = alignLxxMorphology('001', chapters, [], [{
+      ref: '1:5a', index: 5, word: 'οἶκον', annotation: null, note: 'An editor withheld the annotation.',
+    }], reviewed);
+    expect(sweteXmlToChapters(xml, book, withheld.data)[0]!.verses[2]!.tokens).toMatchObject([
+      { wordIndex: 3, lemma: 'εἰς', pos: 'preposition' },
+    ]);
   });
 
   it('renders typographic initials in mixed case and keeps the exact source for matching', () => {

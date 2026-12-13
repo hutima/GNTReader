@@ -11,6 +11,7 @@
   {"ref": "1:13", "index": 5, "word": "ὁρᾷν", "annotation": ["ὁράω", "pres inf act", "infinitive"], "note": "Articular infinitive with Swete’s printed iota subscript."},
   {"ref": "1:13", "index": 11, "word": "ὀδύνης", "annotation": ["ὀδύνη", "fem gen sg", "noun"], "note": "Swete reads a genitive dependent on πόνους."},
   {"ref": "1:13", "index": 12, "word": "ἴνα", "annotation": ["ἵνα", "", "conjunction"], "note": "Introduces the question with τί despite the breath in the pinned transcription."},
+  {"ref": "1:13", "index": 18, "word": "παρασιωπήσῃ", "annotation": ["παρασιωπάω", "fut ind mid 2nd sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "1:16", "index": 1, "word": "ἕνεκεν", "annotation": ["ἕνεκεν", "", "preposition"], "note": "First of two instances of the causal phrase in Swete."},
   {"ref": "1:16", "index": 2, "word": "τούτου", "annotation": ["οὗτος", "masc/neut gen sg", "pronoun"], "note": "Genitive following ἕνεκεν."},
   {"ref": "1:16", "index": 3, "word": "εὐφρανθήσεται", "annotation": ["εὐφραίνω", "fut ind pass 3rd sg", "verb"], "note": "Future passive in the clause preserved by Swete."},
@@ -21,6 +22,7 @@
   {"ref": "1:16", "index": 8, "word": "αὐτοῦ", "annotation": ["αὐτός", "3rd gen sg", "pronoun"], "note": "Possessive dependent on καρδία."},
   {"ref": "2:2", "index": 4, "word": "μέ", "annotation": ["ἐγώ", "1st acc sg", "pronoun"], "note": "Object of πρός, with accentual variation between editions."},
   {"ref": "2:2", "index": 12, "word": "εἰς", "annotation": ["εἰς", "", "preposition"], "note": "Preposition governing πυξίον."},
+  {"ref": "2:3", "index": 15, "word": "ὑστερήσῃ", "annotation": ["ὑστερέω", "aor subj act 3rd sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "2:4", "index": 14, "word": "πίστεως", "annotation": ["πίστις", "fem gen sg", "noun"], "note": "Genitive following ἐκ. Retains Swete’s following possessive μου."},
   {"ref": "2:5", "index": 1, "word": "ὁ", "annotation": ["ὁ", "masc nom sg", "article"], "note": "Restored from print, with the following participial expression."},
   {"ref": "2:5", "index": 2, "word": "δὲ", "annotation": ["δέ", "", "particle"], "note": "Connects the sentence to the preceding oracle."},
@@ -55,7 +57,10 @@
   {"ref": "3:6", "index": 1, "word": "κατὰ", "annotation": ["κατά", "", "preposition"], "note": "The TEI assigns these opening words to 3:6, while print places them at the end of 3:5."},
   {"ref": "3:6", "index": 2, "word": "πόδας", "annotation": ["πούς", "masc acc pl", "noun"], "note": "Accusative following κατά."},
   {"ref": "3:6", "index": 3, "word": "αὐτοῦ", "annotation": ["αὐτός", "3rd gen sg", "pronoun"], "note": "Genitive dependent on πόδας."},
+  {"ref": "3:6", "index": 20, "word": "πορείας", "annotation": ["πορεία", "fem gen sg or fem acc pl", "noun"], "note": "Printed Swete III p. 61 confirms the form. It permits genitive singular or accusative plural."},
+  {"ref": "3:6", "index": 21, "word": "αἰωνίας", "annotation": ["αἰώνιος", "fem gen sg or fem acc pl", "adjective"], "note": "Printed Swete III p. 61 confirms the form, which agrees with πορείας."},
   {"ref": "3:6", "index": 22, "word": "αὐτοῦ", "annotation": ["αὐτός", "3rd gen sg", "pronoun"], "note": "Possessive with πορείας."},
+  {"ref": "3:7", "index": 3, "word": "εἶδον", "annotation": ["ὁράω", "aor ind act 1st sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "3:7", "index": 11, "word": "Μαδιάμ", "annotation": ["Μαδιάμ", "indeclinable", "propernoun"], "note": "Midian, dependent on γῆς."},
   {"ref": "3:9", "index": 1, "word": "ἐντείνων", "annotation": ["ἐντείνω", "pres ptc act masc nom sg", "participle"], "note": "Cognate participle before the finite ἐνέτεινας."},
   {"ref": "3:9", "index": 2, "word": "ἐνέτεινας", "annotation": ["ἐντείνω", "aor ind act 2nd sg", "verb"], "note": "Printed aorist where Rahlfs has a future form."},
@@ -66,5 +71,6 @@
   {"ref": "3:13", "index": 11, "word": "βαλεῖς", "annotation": ["βάλλω", "fut ind act 2nd sg", "verb"], "note": "Printed future form introducing the next clause."},
   {"ref": "3:14", "index": 15, "word": "λάθρα", "annotation": ["λάθρα", "", "adverb"], "note": "Modifies ἔσθων."},
   {"ref": "3:15", "index": 1, "word": "καὶ", "annotation": ["καί", "", "conjunction"], "note": "Continues the description with the sea and horses."},
+  {"ref": "3:15", "index": 2, "word": "ἐπιβιβᾶς", "annotation": ["ἐπιβιβάζω", "ind act 2nd sg", "verb"], "note": "Printed Swete III p. 62 has the contracted second person, with the horses as object. Compare 3:19 for the same lexical stem."},
   {"ref": "3:17", "index": 21, "word": "ἐξέλιπεν", "annotation": ["ἐκλείπω", "aor ind act 3rd sg", "verb"], "note": "Printed Swete has a singular verb with the neuter plural subject πρόβατα."}
 ]

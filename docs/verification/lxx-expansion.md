@@ -321,6 +321,64 @@ new shared records retain the previous NT source IDs as members of
 their verified Strong’s entries. Reading and study storage keys are
 unchanged.
 
+## Gloss review of the eight supported books
+
+The inventory counts running-text chunks recognized by the shared Swete
+tokenizer. It checks the pinned raw verse fingerprint and the same
+generated dictionary keys used by the reader. Low-confidence tags
+counted as unglossed in the baseline. Text outside the tokenizer is
+reported in a separate column so OCR artifacts do not inflate coverage.
+
+| Book | Recognized words | Glossed before | Glossed after | Missing morphology | Unrecognized Greek-containing chunks |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Genesis | 32,192 | 25,972 | 28,588 | 3,604 | 31 |
+| Psalms | 34,231 | 29,795 | 31,849 | 2,382 | 9 |
+| Jonah | 1,080 | 1,080 | 1,080 | 0 | 0 |
+| Nahum | 931 | 931 | 931 | 0 | 0 |
+| Habakkuk | 1,091 | 1,084 | 1,090 | 1 | 0 |
+| Zephaniah | 1,223 | 1,223 | 1,223 | 0 | 0 |
+| Jeremiah | 28,769 | 25,592 | 26,844 | 1,925 | 12 |
+| Baruch | 2,590 | 2,282 | 2,422 | 168 | 0 |
+| Total | 102,107 | 87,959 | 94,027 | 8,080 | 52 |
+
+Every word with a morphology tag now has a representative gloss. The
+review resolved the 399 previously missing dictionary gloss occurrences
+and reviewed all 220 low-confidence analyses against their Swete
+clauses. For example, ἔκχεον is tagged as a command to pour out, and
+the tense is left open. In Genesis 44:4, the theft of the cup identifies
+ἐκλέψατε under κλέπτω. Editorial glosses use accented lemma and part of
+speech and appear with the GNT Reader credit. Rare senses were checked
+against the Swete context, the pinned TBESG, and select references in
+[NETS](https://ccat.sas.upenn.edu/nets/edition/) and
+[Hiebert's discussion of the Genesis loanword ἄχει](https://septuaginta.uni-goettingen.de/static/ioscs/pdf/volumes/bioscs37.pdf#page=87).
+
+For missing morphology, the generator recovers the middle word of a
+unique, accent-matched five-word span in the seed. The span must occur
+once in the pinned book and the recovered tag must clear the existing
+confidence check. Explicit reviewed forms fill remaining occurrences of
+articles, common particles and prepositions, personal pronouns, and
+unambiguous names. Existing alignments and occurrence-level decisions
+take precedence. The updates leave reader references and known-word
+keys in their existing formats. Cached chapters from the previous
+revision remain available offline.
+
+The remaining 8,080 recognized words need morphology before they can
+receive glosses. Habakkuk 2:5 still has the unresolved printed
+κατοιόμενος. At 3:6, πορείας and αἰωνίας receive glosses with both
+supported case/number readings, and 3:15 receives a gloss for ἐπιβιβᾶς
+with the tense left open. See
+[printed Swete III, pp. 59–62](https://dir.sermon-online.com/greek/HenryBarclaySwete/Greek-The_Old_Testament_In_Greek_According_To_The_Septuagint_Part_3_1907.pdf#page=41).
+The 52 unrecognized chunks include mixed scripts and missing spacing
+between adjacent words. Keep source references and inspect print before
+correcting them. The existing NT crosswalk adds 16 shared entries,
+bringing the total to 1,782.
+
+Run `node --import tsx scripts/generate/audit-lxx-glosses.ts` for a TSV
+of every remaining occurrence, including verse, position, reason and
+nearby Greek. Pass work IDs such as `001 027 049` to focus the inventory.
+Genesis, Psalms, and Jeremiah account for nearly all remaining
+recognized gaps.
+
 ## Pinned work inventory
 
 The work IDs come from the [First1KGreek text-group tree](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527)
@@ -375,7 +433,7 @@ own reviewed corrections, which were outside the preliminary probe.
 | `040` | Obadiah | `grc1` | `obadiah` | 19/21 · 82.8% | Review before release. |
 | `041` | Jonah | `grc1` | `jonah` | 48/48 · 100% | Complete in this PR. WLC chapter openings match. |
 | `042` | Nahum | `grc1` | `nahum` | 48/48 · 100% | Released with reviewed morphology, glosses, and anchored WLC switching. |
-| `043` | Habakkuk | `grc1` | `habakkuk` | 56/56 · 99.6% | Released with reviewed morphology, glosses, and WLC chapter switching. |
+| `043` | Habakkuk | `grc1` | `habakkuk` | 56/56 · 99.9% | Released with reviewed morphology, glosses, and WLC chapter switching. |
 | `044` | Zephaniah | `grc1` | `zephaniah` | 51/51 · 100% | Released with complete morphology and glosses and anchored WLC switching. |
 | `045` | Haggai | `grc1` | `haggai` | 35/37 · 87.0% | Recommended next. Check the two unaligned verses and chapter boundaries against WLC. |
 | `046` | Zechariah | `grc1` | `zechariah` | 200/210 · 85.6% | Review before release. |

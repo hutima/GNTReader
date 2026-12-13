@@ -99,8 +99,45 @@ function annotation(word: UpstreamWord, target: string): LxxAnnotation | undefin
   return result.success ? result.data : undefined;
 }
 
+// Reserve a stricter fallback for verse breaks or local readings that block
+// verse-level alignment. Transfer only the middle word of an exact five-word
+// context that occurs once in the seed, retaining marks that distinguish lemmas.
+const contextRadius = 2;
+
+function exactContext(words: readonly string[], index: number): string | undefined {
+  const context = words.slice(index - contextRadius, index + contextRadius + 1);
+  if (context.length === 2 * contextRadius + 1 && context.every(Boolean)) return context.join(' ');
+  return undefined;
+}
+
+function indexExactContexts(upstream: readonly UpstreamVerse[]): Map<string, UpstreamWord | null> {
+  const index = new Map<string, UpstreamWord | null>();
+  for (const verse of upstream) {
+    const forms = verse.words.map(({ surface }) => spelling(lxxWordParts(surface)?.word ?? ''));
+    for (let i = contextRadius; i < forms.length - contextRadius; i++) {
+      const key = exactContext(forms, i);
+      if (key) index.set(key, index.has(key) ? null : verse.words[i]!);
+    }
+  }
+  return index;
+}
+
+// Only explicit, accented forms with context-independent lexical identity
+// are eligible. These supply missing tags without replacing source analyses.
+function loadReviewedForms(): ReadonlyMap<string, LxxAnnotation> {
+  const file = join(REPO_ROOT, 'scripts/generate/lxx-reviewed-forms.json');
+  const forms = new Map<string, LxxAnnotation>();
+  for (const [word, parts] of Object.entries(JSON.parse(readFileSync(file, 'utf8')) as Record<string, unknown[]>)) {
+    const key = spelling(word);
+    if (forms.has(key)) throw new Error(`Duplicate reviewed form: ${word}`);
+    forms.set(key, LxxAnnotationSchema.parse([...parts, 'reviewed']));
+  }
+  return forms;
+}
+
 export function alignLxxMorphology(
   work: string, chapters: ReadingChapter[], upstream: UpstreamVerse[], corrections: Correction[] = [],
+  reviewedForms: ReadonlyMap<string, LxxAnnotation> = new Map(),
 ): { data: LxxMorphology; tagged: number; words: number } {
   const data: LxxMorphology = {
     textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work, entries: [], verses: {},
@@ -121,6 +158,7 @@ export function alignLxxMorphology(
     }
     return { words, keys };
   });
+  const exactContexts = indexExactContexts(upstream);
   const review = new Map(corrections.map((item) => [`${item.ref}!${item.index}`, item]));
   if (review.size !== corrections.length) throw new Error('Duplicate reviewed correction');
   let tagged = 0;
@@ -132,6 +170,7 @@ export function alignLxxMorphology(
       const ref = `${chapter.chapterLabel ?? chapter.chapter}:${label}`;
       const surfaces = (display ?? text).split(' ').map((chunk) => lxxWordParts(chunk)?.word ?? '');
       const keys = surfaces.map(comparison);
+      const accented = surfaces.map(spelling);
       words += surfaces.filter(Boolean).length;
       const trigrams = uniqueTrigrams(keys);
       const direct = byRef.get(ref);
@@ -173,6 +212,12 @@ export function alignLxxMorphology(
             ? LxxAnnotationSchema.parse([...correction.annotation, 'reviewed'])
             : undefined;
         }
+        if (!entry && !correction && word) {
+          const context = exactContext(accented, index);
+          const example = context && exactContexts.get(context);
+          if (example && example.confidence !== 'low') entry = annotation(example, word);
+          entry ??= reviewedForms.get(accented[index]!);
+        }
         if (!entry) return 0;
         tagged++;
         const key = JSON.stringify(entry);
@@ -197,6 +242,7 @@ async function main(): Promise<void> {
   const destination = join(REPO_ROOT, 'public/lxx-morph');
   mkdirSync(destination, { recursive: true });
   const requested = new Set(process.argv.slice(2));
+  const reviewedForms = loadReviewedForms();
   const works = LXX_WORKS.filter(({ annotations, work }) => annotations && (!requested.size || requested.has(work)));
   if (requested.size && requested.size !== works.length) throw new Error('Unknown LXX work code');
   for (const { bookNum, annotations, work } of works) {
@@ -210,7 +256,7 @@ async function main(): Promise<void> {
     const document = new DOMParser().parseFromString(readFileSync(swete, 'utf8'), 'application/xml');
     const chapters = sweteDocumentToChapters(document as unknown as Document, book);
     const { data, tagged, words } = alignLxxMorphology(work, chapters, JSON.parse(readFileSync(rahlfs, 'utf8')),
-      existsSync(corrections) ? JSON.parse(readFileSync(corrections, 'utf8')) : []);
+      existsSync(corrections) ? JSON.parse(readFileSync(corrections, 'utf8')) : [], reviewedForms);
     writeFileSync(join(destination, `${work}.json`), JSON.stringify(data) + '\n');
     console.log(`${book.name}: ${tagged}/${words} words annotated (${(100 * tagged / words).toFixed(1)}%)`);
   }

@@ -117,7 +117,7 @@ export const LXX_REVISION = 'eb81494731fd632f582c4b94634127bdbd596b43';
 export const LXX_SOURCE = 'first1kgreek-swete-tei';
 // Invalidate normalized chapters and morphology responses produced before
 // the current alignment rules. Keep the old keys for offline readers.
-export const LXX_TOKENIZATION_REVISION = 'elision-2';
+export const LXX_TOKENIZATION_REVISION = 'gloss-review-1';
 export const LXX_CACHE_SOURCE = `${LXX_SOURCE}-v2`;
 
 export function lxxBookUrl(bookNum: number): string {
