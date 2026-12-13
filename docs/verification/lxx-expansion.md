@@ -444,10 +444,10 @@ morphology files, Strong's links, or combined lexicon.
 | Habakkuk | 1 | 0 |
 | Zephaniah | 0 | 0 |
 | Jeremiah | 204 | 1,003 |
-| Baruch | 129 | 4 |
-| Total | 994 | 3,823 |
+| Baruch | 129 | 0 |
+| Total | 994 | 3,819 |
 
-Overall, 98,300 of 102,123 recognized words have a displayable gloss
+Overall, 98,302 of 102,121 recognized words have a displayable gloss
 (96.3%). This pass adds 262 contextual glosses. Earlier passes supplied
 732, including ἔφαγες (“you ate”) in Genesis 3:17, Εὕαν (“Eve”) in
 Genesis 4:1, and τίς (“who?”) in Swete Psalms 23:10.
@@ -475,10 +475,14 @@ raw verse fingerprint.
    only supports the meaning in that passage.
 4. Check the printed Swete when the reading appears corrupted or split.
    For example, the TEI form ἱστᾶι in Genesis 15:1 receives “will be”
-   based on Swete’s ἔσται and the corresponding Brenton clause. Keep the
-   four recognized fragments in Baruch 2:24 and 3:3 in the queue
-   pending verification of the printed word boundaries. The audit
-   separately reports 38 unrecognized Greek chunks.
+   based on Swete’s ἔσται and the corresponding Brenton clause. In
+   [Swete III, pp. 354–355](https://dir.sermon-online.com/greek/HenryBarclaySwete/Greek-The_Old_Testament_In_Greek_According_To_The_Septuagint_Part_3_1907.pdf#page=189),
+   Baruch 2:24 prints οὓς as one word, and Baruch 3:3 splits ἀπολλύμενοι
+   at a line break. The display restores the two words, which both
+   receive dictionary glosses through the pinned alignment. This reduces
+   the recognized-word denominator by two, preserves the raw TEI and
+   clears Baruch's last four unglossed fragments. The audit separately
+   reports 38 unrecognized Greek chunks.
 
 For the full queue, use Brenton’s verse-per-line (VPL) text as follows.
 Supply work IDs after the flags to review specific books.
