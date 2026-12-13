@@ -435,21 +435,25 @@ fingerprint and exact displayed word at its position. Dictionary
 entries retain precedence, and contextual choices do not go into the
 morphology files, Strong's links, or combined lexicon.
 
-| Book | New contextual glosses | Recognized words still unglossed |
+| Book | Contextual glosses | Recognized words still unglossed |
 | --- | ---: | ---: |
-| Genesis | 117 | 2,028 |
-| Psalms | 90 | 1,241 |
+| Genesis | 328 | 1,817 |
+| Psalms | 130 | 1,201 |
 | Jonah | 0 | 0 |
 | Nahum | 0 | 0 |
 | Habakkuk | 1 | 0 |
 | Zephaniah | 0 | 0 |
-| Jeremiah | 124 | 1,083 |
-| Baruch | 128 | 5 |
-| Total | 460 | 4,357 |
+| Jeremiah | 144 | 1,063 |
+| Baruch | 129 | 4 |
+| Total | 732 | 4,085 |
 
-Overall, 97,766 of 102,123 recognized words now have a displayable
-gloss. The 460 contextual entries include “arrogant” for κατοιόμενος in
-Habakkuk 2:5 and “beloved” for the malformed form at Baruch 3:37.
+Overall, 98,038 of 102,123 recognized words now have a displayable gloss
+(96.0%). The second contextual pass adds 272 glosses to the initial 460.
+The reader can gloss a word when its meaning in the clause is clear and
+its morphology remains unverified. Examples include ἔφαγες (“you ate”)
+in Genesis 3:17, Εὕαν (“Eve”) in Genesis 4:1, and τίς (“who?”) in
+Swete Psalms 23:10. Earlier examples include “arrogant” for
+κατοιόμενος in Habakkuk 2:5 and “beloved” in Swete Baruch 3:37.
 Unrecognized Greek chunks remain outside the coverage denominator,
 including apparent split words in Baruch 2:24 and 3:3 that need
 print-checked transcription work to reunite the fragments.
