@@ -27,6 +27,14 @@ export const LXX_WORKS: readonly LxxWork[] = [
       '1:22': ['ἐπὶ τῆς γῆς.', 'ἐπὶ τῆς [γῆς.'],
       '1:23': ['εγ[ένετο', 'ἐγ[ένετο'],
       '2:1': ['συνετε]λέσθησαν ὁ', 'συνετε]λέσθησαν [ὁ'],
+      // Verified in printed Swete I, pp. 20 and 26.
+      '12:14': ['Μrπτον', 'Αἴγυπτον'],
+      '12:15': ['αm̓ὴν', 'αὐτὴν'],
+      '12:16': ["δι' αm̓ήν", 'διʼ αὐτήν'],
+      '17:15': ['αm̓ῆς', 'αὐτῆς'],
+      '17:17': ['λέγων.Εἰ', 'λέγων Εἰ'],
+      '17:19': ['σ,ήσω', 'στήσω'],
+      '17:20': ['πεπὶ δὲ ’lσμαὴλ', 'περὶ δὲ Ἰσμαὴλ'],
     },
   },
   {
@@ -95,12 +103,27 @@ export const LXX_WORKS: readonly LxxWork[] = [
   {
     bookNum: 24, chapters: 52, work: '049', annotations: 'jeremiah-lxx', morphologyRevision: 3,
     openingTypography: { source: 'ΤΟ', display: 'Τὸ' },
+    // Swete III, pp. 232–233 and 244–245. Keep the alphabetic verse suffixes as labels.
+    textCorrections: {
+      '4:19': ['Tῆν', 'Τὴν'],
+      '4:30': ['μiταιον', 'μάταιον'],
+      '4:31': ['Σειών·ἐκλυθήσεται', 'Σειών· ἐκλυθήσεται'],
+      '5:6': ['sἴσχυσαν', 'ἴσχυσαν'],
+      '9:14': ['zxὀπίσω', 'ὀπίσω'],
+      '10:5a': ['aἀργύριον', 'ἀργύριον'],
+      '10:5b': ['bαἰρόμενα', 'αἰρόμενα'],
+    },
   },
   {
     // LXX-only ID: 1000 + Swete CTS work number.
     bookNum: 1050, chapters: 5, work: '050', annotations: 'baruch',
     title: { name: 'Baruch', abbr: 'Bar' },
     openingTypography: { source: 'ΚAI', display: 'Καὶ' },
+    // Swete III, pp. 354–355. The second word is hyphenated at a printed line break.
+    textCorrections: {
+      '2:24': ['οὓ ς', 'οὓς'],
+      '3:3': ['ἀπολ. λύμενοι', 'ἀπολλύμενοι'],
+    },
   },
 ];
 
@@ -117,7 +140,7 @@ export const LXX_REVISION = 'eb81494731fd632f582c4b94634127bdbd596b43';
 export const LXX_SOURCE = 'first1kgreek-swete-tei';
 // Invalidate normalized chapters and morphology responses produced before
 // the current alignment rules. Keep the old keys for offline readers.
-export const LXX_TOKENIZATION_REVISION = 'elision-2';
+export const LXX_TOKENIZATION_REVISION = 'gloss-review-3';
 export const LXX_CACHE_SOURCE = `${LXX_SOURCE}-v2`;
 
 export function lxxBookUrl(bookNum: number): string {

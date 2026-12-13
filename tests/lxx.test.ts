@@ -46,8 +46,25 @@ describe('Swete reading edition', () => {
       .toEqual([[1, 'θεὸς'], [2, 'λέγων'], [3, 'ἀπʼ'], [7, 'γῆς'], [2, 'ἐγένετο']]);
   });
 
+  it('joins the printed Baruch words while retaining the raw TEI text', () => {
+    const book = LXX_BOOKS.find(({ num }) => num === 1050)!;
+    const xml = `<root>
+      <div subtype="chapter" n="1"><div subtype="verse" n="1"><p>λόγος</p></div></div>
+      <div subtype="chapter" n="2"><div subtype="verse" n="24"><p>σου οὓ ς ἐλάλησας</p></div></div>
+      <div subtype="chapter" n="3"><div subtype="verse" n="3"><p>ἡμεῖς ἀπολ. λύμενοι τὸν</p></div></div>
+      <div subtype="chapter" n="4"><div subtype="verse" n="1"><p>λόγος</p></div></div>
+      <div subtype="chapter" n="5"><div subtype="verse" n="1"><p>λόγος</p></div></div>
+    </root>`;
+    const chapters = sweteXmlToChapters(xml, book);
+    expect(chapters.slice(1, 3).map(chapter => chapter.verses[0]?.editionText)).toMatchObject([
+      { label: '24', text: 'σου οὓ ς ἐλάλησας', display: 'σου οὓς ἐλάλησας' },
+      { label: '3', text: 'ἡμεῖς ἀπολ. λύμενοι τὸν', display: 'ἡμεῖς ἀπολλύμενοι τὸν' },
+    ]);
+  });
+
   it('versions the bracket-aware cache while retaining keys for an offline upgrade', () => {
-    expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v2-elision-2/1/1`);
+    expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v2-gloss-review-3/1/1`);
+    expect(chapterCacheKey(LXX_SOURCE, 1, 1, 'elision-2')).toBe(`${LXX_SOURCE}-v2-elision-2/1/1`);
     expect(chapterCacheKey(LXX_SOURCE, 32, 2, null)).toBe(`${LXX_SOURCE}-v3/32/2`);
   });
 
@@ -74,7 +91,7 @@ describe('Swete reading edition', () => {
       expect(first).toMatchObject({ sourceId: LXX_SOURCE, chapter: 1 });
       expect(second).toMatchObject({ sourceId: LXX_SOURCE, chapter: 2 });
       expect(fetch.mock.calls.map(([url]) => url).sort()).toEqual([
-        '/lxx-morph/001.json?v=elision-2',
+        '/lxx-morph/001.json?v=gloss-review-3',
         '/lxx/tlg0527.tlg001.1st1K-grc1.xml',
         upstream,
       ]);

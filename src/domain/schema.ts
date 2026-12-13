@@ -135,6 +135,12 @@ export const ReadingTokenSchema = z.object({
       clauseRule: z.string().optional(),
     })
     .optional(),
+  lxxContextGloss: z.object({
+    gloss: z.string(),
+    source: z.enum(['brenton', 'openlxx']),
+    sourceReference: z.string(),
+    reference: z.string(),
+  }).optional(),
   lxxAnnotation: z.object({
     parsing: z.string(),
     confidence: z.enum(['high', 'medium', 'low', 'reviewed']),
