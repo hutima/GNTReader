@@ -1,4 +1,4 @@
-import { BRENTON_SOURCE_URL } from '@/io/lxxContextGlosses';
+import { BRENTON_SOURCE_URL, OPEN_LXX_SOURCE_URL } from '@/io/lxxContextGlosses';
 import { useEffect, useState } from 'react';
 import {
   loadSupplementalDefinition,
@@ -85,6 +85,7 @@ export function DetailPanel() {
   const chips = morphChips(token);
   const lxx = token.lxxAnnotation;
   const contextual = token.lxxContextGloss;
+  const openLxx = contextual?.source === 'openlxx';
   const isLxx = Boolean(lxx || contextual);
   const ntMatch = ntLexemeForLxxToken(token);
   const lxxGloss = lxxGlossForToken(token);
@@ -129,8 +130,8 @@ export function DetailPanel() {
           <div className="row">
             <dt>Contextual gloss</dt>
             <dd>{contextual.gloss}{' '}
-              <a className="definition-source" href={BRENTON_SOURCE_URL} target="_blank" rel="noopener noreferrer">
-                Brenton LXX, {contextual.brentonReference}
+              <a className="definition-source" href={openLxx ? OPEN_LXX_SOURCE_URL : BRENTON_SOURCE_URL} target="_blank" rel="noopener noreferrer">
+                {openLxx ? 'Open LXX' : 'Brenton LXX'}, {contextual.sourceReference}
               </a>
             </dd>
           </div>

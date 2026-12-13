@@ -2,6 +2,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { LXX_SOURCE } from '@/io/lxxBooks';
+import { lxxContextTokens } from '@/io/lxxContextGlosses';
 import { inlineLxxGlossForToken, lxxGlossForToken } from '@/io/lxxGlosses';
 import { VerseView } from '@/ui/VerseView';
 
@@ -77,12 +78,27 @@ describe('Swete dictionary glosses', () => {
     const { rerender } = render(<VerseView {...props} verse={verse} />);
     fireEvent.click(screen.getByText('arrogant'));
     expect(onSelect).toHaveBeenCalledWith(expect.objectContaining({
-      surface: 'κατοιόμενος', lxxContextGloss: { gloss: 'arrogant', brentonReference: 'Habakkuk 2:5', reference: 'Habakkuk 2:5' },
+      surface: 'κατοιόμενος', lxxContextGloss: { gloss: 'arrogant', source: 'brenton', sourceReference: 'Habakkuk 2:5', reference: 'Habakkuk 2:5' },
     }));
     expect(onSelect.mock.calls[0]![0].lemma).toBeUndefined();
     expect(onSelect.mock.calls[0]![0].lxxAnnotation).toBeUndefined();
     rerender(<VerseView {...props} verse={{ ...verse, editionText: { ...verse.editionText!, text: text + '!' } }} />);
     expect(screen.queryByText('arrogant')).not.toBeInTheDocument();
+  });
+
+  it('exposes an Open LXX contextual gloss at the reviewed word and raw fingerprint', () => {
+    const text = 'Ἀβρὰμ δὲ ἢν πλούσιος σφόδρα κτήνεσιν καὶ ἀργυρίῳ κοὶ χρυσίῳ.';
+    const verse: ReadingVerse = {
+      id: 'gen', ref: 'Genesis 13:2', testament: 'ot', language: 'grc',
+      book: 'Genesis', bookNum: 1, chapter: 13, verse: 2, tokens: [],
+      editionText: { label: '2', text, heading: '' },
+    };
+    expect(lxxContextTokens(verse, text)).toEqual([expect.objectContaining({
+      surface: 'ἢν', wordIndex: 3,
+      lxxContextGloss: { gloss: 'was', source: 'openlxx', sourceReference: 'Genesis 13:2', reference: 'Genesis 13:2' },
+    })]);
+    expect(lxxContextTokens(verse, text)[0]?.lxxAnnotation).toBeUndefined();
+    expect(lxxContextTokens(verse, text.replace('ἢν', 'ἦν'))).toEqual([]);
   });
 
   it('keeps brackets within one tap target and glosses the restored word once', () => {

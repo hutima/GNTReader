@@ -137,7 +137,8 @@ export const ReadingTokenSchema = z.object({
     .optional(),
   lxxContextGloss: z.object({
     gloss: z.string(),
-    brentonReference: z.string(),
+    source: z.enum(['brenton', 'openlxx']),
+    sourceReference: z.string(),
     reference: z.string(),
   }).optional(),
   lxxAnnotation: z.object({

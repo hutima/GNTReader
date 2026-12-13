@@ -429,7 +429,7 @@ matching English cue in the verse. The release records the checked
 occurrence and the Brenton passage.
 
 The reader displays a dotted underline beneath a contextual gloss and
-shows its Brenton reference in Word Details. It leaves the lexical
+shows its source and passage reference in Word Details. It leaves the lexical
 form and parsing unverified. The lookup requires both the raw Swete
 fingerprint and exact displayed word at its position. Dictionary
 entries retain precedence, and contextual choices do not go into the
@@ -437,28 +437,46 @@ morphology files, Strong's links, or combined lexicon.
 
 | Book | Contextual glosses | Recognized words still unglossed |
 | --- | ---: | ---: |
-| Genesis | 469 | 1,676 |
-| Psalms | 191 | 1,140 |
+| Genesis | 1,006 | 1,139 |
+| Psalms | 643 | 688 |
 | Jonah | 0 | 0 |
 | Nahum | 0 | 0 |
 | Habakkuk | 1 | 0 |
 | Zephaniah | 0 | 0 |
-| Jeremiah | 204 | 1,003 |
+| Jeremiah | 635 | 572 |
 | Baruch | 129 | 0 |
-| Total | 994 | 3,819 |
+| Total | 2,414 | 2,399 |
 
-Overall, 98,302 of 102,121 recognized words have a displayable gloss
-(96.3%). This pass adds 262 contextual glosses. Earlier passes supplied
-732, including ἔφαγες (“you ate”) in Genesis 3:17, Εὕαν (“Eve”) in
-Genesis 4:1, and τίς (“who?”) in Swete Psalms 23:10.
+Overall, 99,722 of 102,121 recognized words have a displayable gloss
+(97.7%). The concordance pass added 1,420 glosses to 994 previously
+recorded contextual glosses.
+
+[Open LXX's word-aligned concordance](https://openlxx.org/data/) is CC0.
+The December 11, 2026 snapshot of `gsb.sqlite.gz` used here has SHA-256
+`f078e2a6531799d27d43ca689908906d5ccdfe345ca081012ef1d8f88a520d5a`.
+The review paired source words with the same native Swete label, then
+compared the word and its surrounding Greek. Candidates required a
+unique best position with supporting neighboring words. Diacritic-only
+matches needed more matching neighbors. The available corroboration
+included a lemma witnessed elsewhere in the book, an English form shared
+with Brenton, or a reviewed Greek lemma and sense. The project describes
+the Open LXX translation as a draft, so the review used its concordance
+and Greek alignment as evidence for individual words. It excluded
+ambiguous anchors and generic source labels. An independently checked
+source gloss can retain its dictionary form when the English rendering
+covers a whole phrase.
+
+The same First1K Greek spelling ἢν is glossed “which” in Genesis 12:1
+and “was” in Genesis 13:2. The contextual entries preserve the displayed
+spelling and carry no grammar tag or NT link.
 
 #### Review queue for remaining forms
 
-The 4,085 recognized occurrences at the start of this pass reduced to 3,304
+The 4,085 recognized occurrences before the preceding Brenton pass reduced to 3,304
 spelling groups when grouped by case, Unicode form, acute or grave accent,
 and final sigma. The audit found 610 occurrences with an exact-in-group
-Swete witness, 677 with a candidate differing in diacritics, and 107 with an adjacent pair that matches a known word when
-joined. The lists can overlap. The queue retains each occurrence and its
+Swete witness, 677 with a candidate differing in diacritics, and 107 with an adjacent pair that matches a known word
+when joined. The lists can overlap. The queue retains each occurrence and its
 raw verse fingerprint.
 
 1. Review repeated spellings first. Compare the attested Swete lemma, part
@@ -470,7 +488,7 @@ raw verse fingerprint.
    different word in the same verse, so check the Greek before applying
    any proposed gloss.
 3. When the contextual sense is clear, record one English gloss with the
-   Greek position, exact chunk, raw fingerprint, and Brenton reference.
+   Greek position, exact chunk, raw fingerprint, and source reference.
    Keep morphology and lexical identity unverified when the evidence
    only supports the meaning in that passage.
 4. Check the printed Swete when the reading appears corrupted or split.

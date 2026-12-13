@@ -327,6 +327,14 @@ try {
   await noCounterpart.getByRole('button', { name: '1', exact: true }).tap();
   console.log('PASS Baruch Swete reference, parsing, NT link, and Hebrew picker fallback');
   await checkBook('Psalms',/Μακάριος/u);
+  await chooseBook('Genesis', 13);
+  const contextualVerb = page.locator('#v-13-2 .token').filter({ hasText: 'ἢν' });
+  await contextualVerb.getByText('was', { exact: true }).tap();
+  await detail.getByText('Unverified', { exact: true }).waitFor();
+  await detail.getByRole('link', { name: 'Open LXX, Genesis 13:2' }).waitFor();
+  assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  console.log('PASS Open LXX contextual gloss, attribution, and unverified parsing');
   await chooseBook('Jeremiah');
   await checkBook('Jeremiah',/Τὸ/u);
   await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
