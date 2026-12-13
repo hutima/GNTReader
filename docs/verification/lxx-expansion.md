@@ -379,6 +379,43 @@ nearby Greek. Pass work IDs such as `001 027 049` to focus the inventory.
 Genesis, Psalms, and Jeremiah account for nearly all remaining
 recognized gaps.
 
+### Follow-up on the remaining words
+
+The next pass added 3,279 glossed occurrences and corrected 14 mixed-script
+or fused chunks against printed Swete I, pp. 20 and 26, and III,
+pp. 232–233 and 244–245. It retains the pinned raw-text fingerprints,
+chapter labels and verse suffixes. The recognized-word denominator grew
+by 16 because two formerly fused chunks contain two words each.
+
+The importer can now recover a missing analysis from the center of
+a matching accented three-word span attested in at least two seed
+verses. For isolated exact forms, five attested verses must agree on
+the lemma and part of speech. Three suffice when the exact form is
+also present in an already aligned verse. If at most three parses
+remain plausible after five attestations, the word panel reports the
+alternatives with the same representative gloss. A competing lexical
+identity vetoes the transfer. Existing tags and reviewed word-level
+corrections retain precedence. The reviewed form list also covers
+frequent names and unambiguous inflections encountered in the audit.
+
+| Book | Recognized words | Glossed | Missing morphology | Unrecognized Greek-containing chunks |
+| --- | ---: | ---: | ---: | ---: |
+| Genesis | 32,200 | 30,055 | 2,145 | 24 |
+| Psalms | 34,231 | 32,900 | 1,331 | 9 |
+| Jonah | 1,080 | 1,080 | 0 | 0 |
+| Nahum | 931 | 931 | 0 | 0 |
+| Habakkuk | 1,091 | 1,090 | 1 | 0 |
+| Zephaniah | 1,223 | 1,223 | 0 | 0 |
+| Jeremiah | 28,777 | 27,570 | 1,207 | 5 |
+| Baruch | 2,590 | 2,457 | 133 | 0 |
+| Total | 102,123 | 97,306 | 4,817 | 38 |
+
+All tagged words have glosses. The same per-verse TSV command above
+lists the remaining occurrences. Swete text and scan discrepancies
+should be checked against print before editing display text. The
+remaining Greek forms need corroboration from their verse context,
+another reliable morphology source, or a word-level review.
+
 ## Pinned work inventory
 
 The work IDs come from the [First1KGreek text-group tree](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527)

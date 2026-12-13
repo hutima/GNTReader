@@ -122,6 +122,62 @@ function indexExactContexts(upstream: readonly UpstreamVerse[]): Map<string, Ups
   return index;
 }
 
+interface Attestation {
+  entry: LxxAnnotation;
+  references: number;
+  lastVerse: number;
+  disputed: boolean;
+  parses: Set<string>;
+}
+
+function attest(index: Map<string, Attestation>, key: string, word: UpstreamWord, surface: string, verse: number) {
+  const entry = annotation(word, surface);
+  if (!entry || entry[2] === 'unknown') return;
+  const previous = index.get(key);
+  if (!previous) {
+    const accepted = entry[3] !== 'low';
+    index.set(key, {
+      entry, references: accepted ? 1 : 0, lastVerse: accepted ? verse : -1,
+      disputed: false, parses: new Set(accepted ? [entry[1]] : []),
+    });
+    return;
+  }
+  previous.disputed ||= spelling(previous.entry[0]) !== spelling(entry[0]) ||
+    previous.entry[2] !== entry[2];
+  if (entry[3] === 'low') return;
+  previous.parses.add(entry[1]);
+  if (previous.lastVerse !== verse) previous.references++;
+  previous.lastVerse = verse;
+  if (previous.entry[3] === 'low') previous.entry = entry;
+}
+
+function recoverAttestation(
+  record: Attestation | undefined, minimumReferences: number, allowAlternativeParses = false,
+): LxxAnnotation | undefined {
+  if (!record || record.disputed || record.references < minimumReferences || record.parses.size === 0) return undefined;
+  if (record.parses.size === 1) return record.entry;
+  if (!allowAlternativeParses || record.parses.size > 3 || record.parses.has('')) return undefined;
+  return [record.entry[0], [...record.parses].sort().join(' or '), record.entry[2], 'medium'];
+}
+
+function indexAttestations(upstream: readonly UpstreamVerse[]) {
+  const contexts = new Map<string, Attestation>();
+  const forms = new Map<string, Attestation>();
+  upstream.forEach(({ words }, verse) => {
+    const surfaces = words.map(({ surface }) => lxxWordParts(surface)?.word ?? '');
+    const exact = surfaces.map(spelling);
+    for (const [i, word] of words.entries()) {
+      const surface = surfaces[i]!;
+      if (!surface) continue;
+      attest(forms, exact[i]!, word, surface, verse);
+      if (i === 0 || i === words.length - 1) continue;
+      const context = exact.slice(i - 1, i + 2);
+      if (context.every(Boolean)) attest(contexts, context.join(' '), word, surface, verse);
+    }
+  });
+  return { contexts, forms };
+}
+
 // Only explicit, accented forms with context-independent lexical identity
 // are eligible. These supply missing tags without replacing source analyses.
 function loadReviewedForms(): ReadonlyMap<string, LxxAnnotation> {
@@ -159,6 +215,7 @@ export function alignLxxMorphology(
     return { words, keys };
   });
   const exactContexts = indexExactContexts(upstream);
+  const attestations = indexAttestations(upstream);
   const review = new Map(corrections.map((item) => [`${item.ref}!${item.index}`, item]));
   if (review.size !== corrections.length) throw new Error('Duplicate reviewed correction');
   let tagged = 0;
@@ -217,6 +274,19 @@ export function alignLxxMorphology(
           const example = context && exactContexts.get(context);
           if (example && example.confidence !== 'low') entry = annotation(example, word);
           entry ??= reviewedForms.get(accented[index]!);
+          const nearby = accented.slice(Math.max(0, index - 1), index + 2);
+          if (!entry && index > 0 && nearby.length === 3 && nearby.every(Boolean)) {
+            entry = recoverAttestation(attestations.contexts.get(nearby.join(' ')), 2);
+          }
+          if (!entry) {
+            // Isolated forms need agreement across more seed verses. The
+            // cutoff is lower inside a verse already aligned by its context.
+            const exact = accented[index]!;
+            const sameVerse = pairs.length >= 4 && selected != null &&
+              source[selected]!.words.some(({ surface }) => spelling(lxxWordParts(surface)?.word ?? '') === exact);
+            entry = recoverAttestation(attestations.forms.get(exact), sameVerse ? 3 : 5) ??
+              recoverAttestation(attestations.forms.get(exact), 5, true);
+          }
         }
         if (!entry) return 0;
         tagged++;

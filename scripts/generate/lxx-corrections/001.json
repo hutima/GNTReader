@@ -17,6 +17,7 @@
   {"ref": "3:8", "index": 16, "word": "ὅ", "annotation": ["ὁ", "masc nom sg", "article"], "note": "Orthotone article before enclitic τε and nominative Ἀδάμ."},
   {"ref": "6:4", "index": 29, "word": "ἐγεννῶσαν", "annotation": ["γεννάω", "imperf ind act 3rd pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "6:7", "index": 26, "word": "ἐθυμώθην", "annotation": ["θυμόω", "aor ind pass 1st sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
+  {"ref": "12:15", "index": 8, "word": "ἐπῄνεσαν", "annotation": ["ἐπαινέω", "aor ind act 3rd pl", "verb"], "note": "Printed Swete I, p. 20. The rulers are the plural subject of the active aorist."},
   {"ref": "13:3", "index": 19, "word": "πρότερον", "annotation": ["πρότερος", "", "adverb"], "note": "Reviewed against the Swete clause, correcting the seed lemma or part of speech before glossing."},
   {"ref": "18:15", "index": 6, "word": "ἐγέλασα", "annotation": ["γελάω", "aor ind act 1st sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "19:4", "index": 8, "word": "περιεκύκλωσαν", "annotation": ["περικυκλόω", "aor ind act 3rd pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
