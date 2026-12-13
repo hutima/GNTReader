@@ -1,3 +1,4 @@
+import { BRENTON_SOURCE_URL } from '@/io/lxxContextGlosses';
 import { useEffect, useState } from 'react';
 import {
   loadSupplementalDefinition,
@@ -83,6 +84,8 @@ export function DetailPanel() {
     : null;
   const chips = morphChips(token);
   const lxx = token.lxxAnnotation;
+  const contextual = token.lxxContextGloss;
+  const isLxx = Boolean(lxx || contextual);
   const ntMatch = ntLexemeForLxxToken(token);
   const lxxGloss = lxxGlossForToken(token);
   const editorialGloss = token.lemma && token.pos && isEditorialLxxGloss(greekLexicalKey(token.lemma, token.pos));
@@ -110,7 +113,7 @@ export function DetailPanel() {
           <dt>Lexical form</dt>
           <dd className={token.language}>{token.lemma ?? '—'}</dd>
         </div>
-        {!lxx && (
+        {!isLxx && (
           <>
             <div className="row">
               <dt>Transliteration</dt>
@@ -121,6 +124,16 @@ export function DetailPanel() {
               <dd>{displayGloss(token)}</dd>
             </div>
           </>
+        )}
+        {contextual && (
+          <div className="row">
+            <dt>Contextual gloss</dt>
+            <dd>{contextual.gloss}{' '}
+              <a className="definition-source" href={BRENTON_SOURCE_URL} target="_blank" rel="noopener noreferrer">
+                Brenton LXX, {contextual.brentonReference}
+              </a>
+            </dd>
+          </div>
         )}
         {lxx && lxxGloss && (
           <div className="row">
@@ -140,7 +153,7 @@ export function DetailPanel() {
             </dd>
           </div>
         )}
-        {vocabMode && !lxx && (
+        {vocabMode && !isLxx && (
           <div className="row">
             <dt>Vocabulary</dt>
             <dd>
@@ -170,7 +183,7 @@ export function DetailPanel() {
             </dd>
           </div>
         )}
-        {!lxx && (
+        {!isLxx && (
           <div className="row">
             <dt>Strong’s</dt>
             <dd>
@@ -212,7 +225,7 @@ export function DetailPanel() {
         <div className="row">
           <dt>Parsing</dt>
           <dd>
-            {lxx ? (expandLxxParsing(lxx.parsing) || '—') : chips.length ? (
+            {contextual ? 'Unverified' : lxx ? (expandLxxParsing(lxx.parsing) || '—') : chips.length ? (
               <span className="chips">
                 {chips.map((c, i) => (
                   <span key={i} className="chip">
@@ -246,12 +259,12 @@ export function DetailPanel() {
         <div className="row">
           <dt>Reference</dt>
           <dd>
-            {token.book} {lxx?.chapterLabel ?? token.chapter}:{lxx?.verseLabel ?? token.verse}
+            {contextual?.reference ?? `${token.book} ${lxx?.chapterLabel ?? token.chapter}:${lxx?.verseLabel ?? token.verse}`}
           </dd>
         </div>
       </dl>
       {ntMatch && <LxxNtSection key={ntMatch.strong} match={ntMatch} />}
-      {!lxx && <WordStudySection token={token} openStrongs={openStrongs} />}
+      {!isLxx && <WordStudySection token={token} openStrongs={openStrongs} />}
     </>
   );
 

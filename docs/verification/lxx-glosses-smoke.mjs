@@ -249,6 +249,14 @@ try {
   await detail.getByText('feminine genitive singular', { exact: true }).waitFor();
   await detail.getByRole('region', { name: 'Also in the Greek NT' }).getByText(/G4102 ·/u).waitFor();
   await detail.getByRole('button', { name: 'Close details' }).tap();
+  await page.getByRole('tab', { name: 'Both', exact: true }).tap();
+  await page.locator('#v-2-5 .token').getByText('arrogant', { exact: true }).tap();
+  await detail.getByText('Contextual gloss', { exact: true }).waitFor();
+  await detail.getByText('Unverified', { exact: true }).waitFor();
+  await detail.getByRole('link', { name: 'Brenton LXX, Habakkuk 2:5' }).waitFor();
+  assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  await page.getByRole('tab', { name: 'Original', exact: true }).tap();
   await chooseBook('Habakkuk', 3);
   const prayer = page.locator('#v-3-1 .token').getByText('Προσευχὴ', { exact: true });
   await prayer.waitFor();

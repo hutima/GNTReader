@@ -416,6 +416,53 @@ should be checked against print before editing display text. The
 remaining Greek forms need corroboration from their verse context,
 another reliable morphology source, or a word-level review.
 
+### Translation-assisted contextual glosses
+
+[Brenton's 1851 English Septuagint](https://ebible.org/bible/details.php?id=eng-Brenton)
+is public domain. The comparison used eBible's verse-per-line text with
+SHA-256 `395f6caf674a6503f236493bb10e71731185823cd27881e1c6b59cf939b9c821`.
+Review the Greek clause against the corresponding translated passage.
+Matching verse labels are only a starting point. For example, Swete
+Baruch 3:37 corresponds to Brenton 3:36 for the clause about Israel.
+Common names and repeated forms use the reviewed Greek spelling and a
+matching English cue in the verse. The release records the checked
+occurrence and the Brenton passage.
+
+The reader displays a dotted underline beneath a contextual gloss and
+shows its Brenton reference in Word Details. It leaves the lexical
+form and parsing unverified. The lookup requires both the raw Swete
+fingerprint and exact displayed word at its position. Dictionary
+entries retain precedence, and contextual choices do not go into the
+morphology files, Strong's links, or combined lexicon.
+
+| Book | New contextual glosses | Recognized words still unglossed |
+| --- | ---: | ---: |
+| Genesis | 117 | 2,028 |
+| Psalms | 90 | 1,241 |
+| Jonah | 0 | 0 |
+| Nahum | 0 | 0 |
+| Habakkuk | 1 | 0 |
+| Zephaniah | 0 | 0 |
+| Jeremiah | 124 | 1,083 |
+| Baruch | 128 | 5 |
+| Total | 460 | 4,357 |
+
+Overall, 97,766 of 102,123 recognized words now have a displayable
+gloss. The 460 contextual entries include “arrogant” for κατοιόμενος in
+Habakkuk 2:5 and “beloved” for the malformed form at Baruch 3:37.
+Unrecognized Greek chunks remain outside the coverage denominator,
+including apparent split words in Baruch 2:24 and 3:3 that need
+print-checked transcription work to reunite the fragments.
+
+Supply the downloaded Brenton VPL text to view English candidates
+alongside the remaining Greek occurrences. The comparison column uses
+the same reference when available and should be checked against
+the Greek before a gloss is recorded.
+
+```sh
+node --import tsx scripts/generate/audit-lxx-glosses.ts --brenton eng-Brenton_vpl.txt
+```
+
 ## Pinned work inventory
 
 The work IDs come from the [First1KGreek text-group tree](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527)
