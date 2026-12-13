@@ -437,34 +437,54 @@ morphology files, Strong's links, or combined lexicon.
 
 | Book | Contextual glosses | Recognized words still unglossed |
 | --- | ---: | ---: |
-| Genesis | 328 | 1,817 |
-| Psalms | 130 | 1,201 |
+| Genesis | 469 | 1,676 |
+| Psalms | 191 | 1,140 |
 | Jonah | 0 | 0 |
 | Nahum | 0 | 0 |
 | Habakkuk | 1 | 0 |
 | Zephaniah | 0 | 0 |
-| Jeremiah | 144 | 1,063 |
+| Jeremiah | 204 | 1,003 |
 | Baruch | 129 | 4 |
-| Total | 732 | 4,085 |
+| Total | 994 | 3,823 |
 
-Overall, 98,038 of 102,123 recognized words now have a displayable gloss
-(96.0%). The second contextual pass adds 272 glosses to the initial 460.
-The reader can gloss a word when its meaning in the clause is clear and
-its morphology remains unverified. Examples include ἔφαγες (“you ate”)
-in Genesis 3:17, Εὕαν (“Eve”) in Genesis 4:1, and τίς (“who?”) in
-Swete Psalms 23:10. Earlier examples include “arrogant” for
-κατοιόμενος in Habakkuk 2:5 and “beloved” in Swete Baruch 3:37.
-Unrecognized Greek chunks remain outside the coverage denominator,
-including apparent split words in Baruch 2:24 and 3:3 that need
-print-checked transcription work to reunite the fragments.
+Overall, 98,300 of 102,123 recognized words have a displayable gloss
+(96.3%). This pass adds 262 contextual glosses. Earlier passes supplied
+732, including ἔφαγες (“you ate”) in Genesis 3:17, Εὕαν (“Eve”) in
+Genesis 4:1, and τίς (“who?”) in Swete Psalms 23:10.
 
-Supply the downloaded Brenton VPL text to view English candidates
-alongside the remaining Greek occurrences. The comparison column uses
-the same reference when available and should be checked against
-the Greek before a gloss is recorded.
+#### Review queue for remaining forms
+
+The 4,085 recognized occurrences at the start of this pass reduced to 3,304
+spelling groups when grouped by case, Unicode form, acute or grave accent,
+and final sigma. The audit found 610 occurrences with an exact-in-group
+Swete witness, 677 with a candidate differing in diacritics, and 107 with an adjacent pair that matches a known word when
+joined. The lists can overlap. The queue retains each occurrence and its
+raw verse fingerprint.
+
+1. Review repeated spellings first. Compare the attested Swete lemma, part
+   of speech, and dictionary gloss against the target Greek clause.
+2. Use the Brenton passage to check the sense, name, or sentence role.
+   Verify the clause across adjacent verses if numbering or verse
+   boundaries differ. The Brenton cue flags an exact English word shared
+   by the candidate verse and a single attested gloss. It can flag a
+   different word in the same verse, so check the Greek before applying
+   any proposed gloss.
+3. When the contextual sense is clear, record one English gloss with the
+   Greek position, exact chunk, raw fingerprint, and Brenton reference.
+   Keep morphology and lexical identity unverified when the evidence
+   only supports the meaning in that passage.
+4. Check the printed Swete when the reading appears corrupted or split.
+   For example, the TEI form ἱστᾶι in Genesis 15:1 receives “will be”
+   based on Swete’s ἔσται and the corresponding Brenton clause. Keep the
+   four recognized fragments in Baruch 2:24 and 3:3 in the queue
+   pending verification of the printed word boundaries. The audit
+   separately reports 38 unrecognized Greek chunks.
+
+For the full queue, use Brenton’s verse-per-line (VPL) text as follows.
+Supply work IDs after the flags to review specific books.
 
 ```sh
-node --import tsx scripts/generate/audit-lxx-glosses.ts --brenton eng-Brenton_vpl.txt
+node --import tsx scripts/generate/audit-lxx-glosses.ts --review --brenton eng-Brenton_vpl.txt
 ```
 
 ## Pinned work inventory
