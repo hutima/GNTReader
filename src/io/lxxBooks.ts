@@ -79,6 +79,20 @@ export const LXX_WORKS: readonly LxxWork[] = [
     },
   },
   {
+    bookNum: 36, chapters: 3, work: '044', annotations: 'zephaniah',
+    openingTypography: { source: 'ΑΟΓΟΣ', display: 'Λόγος' },
+    // Running text and alternate verse numbers checked against Swete III, pp. 64–69.
+    textCorrections: {
+      '3:1': ['Aὕτη ἡ πόλις ἡ φαυλίστρια, ἡ κατοικοῦσα ἐπ᾿ ἐλπίδι, ἡ λέγουσα ἐν καρδίᾳ αὐτῆς Ἐγὼ εἰμι, καὶ οὐκ ἔστιν μετʼ ἐμὲ ἔτι. πῶς ἐγενήθη εἰς ἀφανισμόν, νομὴ θηρίων· πᾶς ὁ διαπορευόμενος (1)',
+        'Αὕτη ἡ πόλις ἡ φαυλίστρια, ἡ κατοικοῦσα ἐπ᾿ ἐλπίδι, ἡ λέγουσα ἐν καρδίᾳ αὐτῆς Ἐγὼ εἰμι, καὶ οὐκ ἔστιν μετʼ ἐμὲ ἔτι. πῶς ἐγενήθη εἰς ἀφανισμόν, νομὴ θηρίων· πᾶς ὁ διαπορευόμενος'],
+      '3:2': ['ἐπιφανὴς (2) καὶ ἀπολελυτρωμένη πόλις, ἡ περιστερά· (2)οὐκ',
+        'ἐπιφανὴς καὶ ἀπολελυτρωμένη πόλις, ἡ περιστερά· οὐκ'],
+      '3:11': ['ὃτι τότε', 'ὅτι τότε'],
+      '3:12': ['Κυρίου ¹³οἱ', 'Κυρίου οἱ'],
+      '3:14': ['Καῖρε', 'Χαῖρε'],
+    },
+  },
+  {
     bookNum: 24, chapters: 52, work: '049', annotations: 'jeremiah-lxx', morphologyRevision: 3,
     openingTypography: { source: 'ΤΟ', display: 'Τὸ' },
   },
@@ -134,6 +148,13 @@ export function counterpartStart(
   const towardGreek = from === 'hebrew';
   if (bookNum === 1 || (bookNum === 32 && chapter >= 1 && chapter <= 4) ||
       (bookNum === 35 && chapter >= 1 && chapter <= 3)) return { chapter };
+  if (bookNum === 36) {
+    if (chapter === 1 || chapter === 2) return { chapter };
+    // The Greek chapter starts with Nineveh (WLC 2:15); the WLC chapter
+    // starts with the woe against the city in Swete 3:2.
+    if (chapter === 3) return towardGreek ? { chapter: 3, verse: 2 } : { chapter: 2, verse: 15 };
+    return undefined;
+  }
   if (bookNum === 34) {
     if (chapter === 1 || chapter === 3) return { chapter };
     // WLC 2:1 spans the messenger passage and the closing clause that Swete

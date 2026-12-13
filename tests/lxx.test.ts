@@ -144,6 +144,16 @@ describe('Swete reading edition', () => {
     }
   });
 
+  it('anchors Zephaniah edition changes to the corresponding chapter openings', () => {
+    for (const edition of ['hebrew', 'lxx'] as const) {
+      expect(counterpartStart(36, 1, edition)).toEqual({ chapter: 1 });
+      expect(counterpartStart(36, 2, edition)).toEqual({ chapter: 2 });
+      expect(counterpartStart(36, 4, edition)).toBeUndefined();
+    }
+    expect(counterpartStart(36, 3, 'lxx')).toEqual({ chapter: 2, verse: 15 });
+    expect(counterpartStart(36, 3, 'hebrew')).toEqual({ chapter: 3, verse: 2 });
+  });
+
   it('maps chapter openings across combined Psalms and moved Jeremiah passages', () => {
     expect(counterpartStart(19, 23, 'hebrew')).toEqual({ chapter: 22 });
     expect(counterpartStart(19, 22, 'lxx')).toEqual({ chapter: 23 });

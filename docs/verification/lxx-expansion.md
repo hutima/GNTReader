@@ -254,6 +254,73 @@ The reading κατοιόμενος at 2:5, the case of πορείας αἰω�
 The [coverage report](lxx-crosswalk-coverage.json) and
 [unlinked lemmas](lxx-unlinked-lemmas.json) record the other gaps.
 
+## Zephaniah (044)
+
+Import all 51 native verse divisions (18, 14, 19) from the
+[First1KGreek TEI](https://github.com/OpenGreekAndLatin/First1KGreek/blob/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527/tlg044/tlg0527.tlg044.1st1K-grc1.xml)
+(`tlg0527.tlg044.1st1K-grc1`, Harvard College Library and contributors,
+CC BY-SA 4.0). The importer adapts the
+[OpenScriptorium Zephaniah seed](https://github.com/OpenScriptorium/lxx-morph/blob/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2/db/seeds/lxx_morph/zephaniah.json)
+(Seth Kushniryk, Rahlfs via Eliran Wong, CC BY 4.0). The SHA-256s of
+the TEI and seed are
+`c80657e88e5c59c466bf8c301b9b9442a5277762e9a0dbbf987c75e52465cbf1`
+and `56c9b5d8f351e938b4568e13acb2993fbaff1319852d8648af1ee66e870a216b`.
+Gloss and crosswalk pins are TBESG `5de0a47f35f0fc13dfe1430d104e5db8a4285f9c`
+and MACULA Greek/SBLGNT `8423afe47b9e8f24b7772e808af45c7159a6fe7e`
+(see [data sources and licenses](../data-sources-and-licenses.md)).
+
+[Printed Swete III, pp. 64–69](https://dir.sermon-online.com/greek/HenryBarclaySwete/Greek-The_Old_Testament_In_Greek_According_To_The_Septuagint_Part_3_1907.pdf#page=44)
+confirms the opening ΛΟΓΟΣ, displayed as Λόγος, and supports the
+typographical and transcription corrections at 3:1–2, 3:11, and
+3:14. The reader omits alternate verse numbers transcribed in the
+running text at 3:1–2. The pinned TEI combines the printed 3:12 and
+3:13 into a single 3:12 division. The text and verse order are
+retained, while display shows one verse label and removes the embedded
+superscript 13. The fingerprints use the raw TEI verse text before
+display correction. The bracket audit found zero marked words. Elided
+forms use the shared tokenizer.
+
+Against the [pinned MACULA WLC](https://github.com/Clear-Bible/macula-hebrew/tree/47db250bd55d0d8577f2a94fba114ef16c35b23c/WLC/lowfat),
+both directions use chapter starts 1:1 and 2:1. Swete 3:1 opens with
+the description of Nineveh in WLC 2:15. WLC 3:1 opens with the woe
+found in Swete 3:2, whose following clause corresponds to WLC 3:2.
+At the other split, WLC 3:12 and 3:13 are in one pinned Greek division.
+Edition switching uses the reviewed chapter-opening anchors. The
+existing picker handles chapter openings without a verified mapping.
+
+| Metric | Automatic | Reviewed |
+| --- | ---: | ---: |
+| Verses with morphology | 48 / 51 | 51 / 51 |
+| Recognized Greek words | 1,222 | 1,223 |
+| Morphology, occurrences / lemma-POS types | 1,090 / 329 | 1,223 / 375 |
+| Glosses, occurrences / types | 1,078 / 318 | 1,223 / 375 |
+| Verified NT links, occurrences / types | 910 / 217 | 1,005 / 242 |
+| Ambiguous NT identity, occurrences / types | 105 / 50 | 125 / 60 |
+| Unmatched NT identity, occurrences / types | 71 / 59 | 93 / 74 |
+| Low-confidence morphology, occurrences / types | 4 / 3 | 0 / 0 |
+
+The automatic run uses the current parser and pre-review editorial
+glosses. The older readiness probe reported 88.0%, while this baseline
+transfers 89.2%. The three initially unaligned verses were 1:2 (Swete
+omits Rahlfs’s πάντα), 3:2 (Swete includes the woe and reads παιδίαν,
+an alternate spelling of παιδείαν here), and 3:10 (Swete includes
+προσδέξομαι ἐν διεσπαρμένοις μου). The review also covers proper
+names, the combined 3:12, and all four low-confidence occurrences.
+
+There are 19 new accented lemma/POS glosses credited to GNT Reader.
+Swete’s running text and the WLC identify the names, and the printed
+context supplies the sense of rare forms such as θιμωνιά. Application
+of these entries also supplies four previously missing gloss occurrences
+in Psalms and Jeremiah. λόγος at 1:1 opens verified MACULA occurrences
+including Matthew 5:32. Ambiguous types such as Jerusalem and unmatched
+types such as the toponym Judah retain their glosses. See the
+[coverage report](lxx-crosswalk-coverage.json) and
+[unlinked lemmas](lxx-unlinked-lemmas.json) for the full counts.
+The combined lexicon grows from 1,761 to 1,766 shared entries. The five
+new shared records retain the previous NT source IDs as members of
+their verified Strong’s entries. Reading and study storage keys are
+unchanged.
+
 ## Pinned work inventory
 
 The work IDs come from the [First1KGreek text-group tree](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527)
@@ -309,8 +376,8 @@ own reviewed corrections, which were outside the preliminary probe.
 | `041` | Jonah | `grc1` | `jonah` | 48/48 · 100% | Complete in this PR. WLC chapter openings match. |
 | `042` | Nahum | `grc1` | `nahum` | 48/48 · 100% | Released with reviewed morphology, glosses, and anchored WLC switching. |
 | `043` | Habakkuk | `grc1` | `habakkuk` | 56/56 · 99.6% | Released with reviewed morphology, glosses, and WLC chapter switching. |
-| `044` | Zephaniah | `grc1` | `zephaniah` | 48/51 · 88.0% | Recommended next. Review the three unaligned verses and WLC chapter openings. |
-| `045` | Haggai | `grc1` | `haggai` | 35/37 · 87.0% | Review before release. |
+| `044` | Zephaniah | `grc1` | `zephaniah` | 51/51 · 100% | Released with complete morphology and glosses and anchored WLC switching. |
+| `045` | Haggai | `grc1` | `haggai` | 35/37 · 87.0% | Recommended next. Check the two unaligned verses and chapter boundaries against WLC. |
 | `046` | Zechariah | `grc1` | `zechariah` | 200/210 · 85.6% | Review before release. |
 | `047` | Malachi | `grc1` | `malachi` | 52/55 · 83.2% | Review before release. |
 | `048` | Isaiah | `grc1` | `isaiah` | Blocked | At 32:1 the TEI has a preceding verse division labeled head. Handle it as a heading. The grc2 file is Ottley’s edition. |
@@ -422,6 +489,10 @@ elsewhere in Genesis, Psalms, Jeremiah, and Baruch.
    `npm run generate:lxx-glosses -- WORK`, and
    `npm run generate:lxx-crosswalk`. Review coverage by work, the changed
    lexeme identities, real examples, and the combined lexicon source IDs.
+   Aim for one credited representative gloss on every recognized word.
+   Review unglossed words by lemma and part of speech against reliable
+   sources, including words that first need morphology review. Record
+   any remaining gaps in occurrences and lemma/POS types.
    Use `bracketedVerses` in the machine-readable coverage report to find
    every displayed verse with square brackets and the morphology, gloss,
    and NT-link counts for word chunks carrying those marks. Check adjacent
@@ -434,7 +505,7 @@ elsewhere in Genesis, Psalms, Jeremiah, and Baruch.
    Chromium workflow. Exercise Original/Both/Gloss, parsing, source labels,
    a verified NT link, Hebrew fallback and a cached offline reopen.
 
-Import Zephaniah next. The probe transferred morphology to 48 of 51
-verses and 88.0% of words. Its length makes the remaining alignment
-review manageable. For an LXX-only book, 3 Maccabees and Judith are
-strong candidates in the inventory.
+Import Haggai next. The probe transferred morphology to 35 of 37
+verses and 87.0% of words. Review the two unaligned verses and verify
+the WLC chapter openings. For an LXX-only book, 3 Maccabees and Judith
+are strong candidates in the inventory.
