@@ -56,6 +56,15 @@ describe('LXX morphology alignment', () => {
     });
   });
 
+  it('aligns distinct elision marks without changing the printed form', () => {
+    const text = xml.replace('καὶ ἔστιν οὗ νῦν λόγος.', 'καθ’ ὁμοιότητα.');
+    const entry = upstream('Gen 1:2', 'καθ᾿ ὁμοιότητα');
+    Object.assign(entry.words[0]!, { lemma: 'κατά', pos: 'preposition' });
+    const { data } = alignLxxMorphology('001', sweteXmlToChapters(text, book), [entry]);
+    const verse = sweteXmlToChapters(text, book, data)[0]!.verses[1]!;
+    expect(verse.tokens[0]).toMatchObject({ surface: 'καθ’', lemma: 'κατά', pos: 'preposition' });
+  });
+
   it('leaves duplicate moved passages and revised Swete text untagged', () => {
     const { data } = alignLxxMorphology('001', sweteXmlToChapters(xml, book), [
       ...source, upstream('Gen 3:10', 'ἄνθρωπος ἦλθεν εἰς τὸν οἶκον'),

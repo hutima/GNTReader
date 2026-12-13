@@ -37,7 +37,7 @@ try {
     await page.getByRole('tab',{name:'Both',exact:true}).tap();
     const gloss=chapter.locator('.token-stack .under').first();
     await gloss.waitFor();
-    await page.getByText('Dictionary glosses (not a translation)',{exact:false}).waitFor();
+    assert.equal(await page.getByText('Dictionary glosses (not a translation)',{exact:false}).count(),0);
     await gloss.tap();
     const detail=page.getByRole('dialog',{name:'Word details'});
     await detail.waitFor();
@@ -80,6 +80,10 @@ try {
     await page.getByRole('tab', { name: 'Both', exact: true }).tap();
   }
   await checkGenesisBrackets();
+  await page.locator('#v-1-10 .token').filter({ hasText: 'συστήματα' })
+    .getByText('collection', { exact: true }).waitFor();
+  await page.locator('#v-1-11 .token').filter({ hasText: 'καθ’' })
+    .getByText('according to', { exact: true }).waitFor();
   console.log('PASS restored Genesis words preserve brackets and have one gloss and one tap target');
   const article = page.locator('#v-1-1 .token-stack').filter({ hasText: 'τὸν' });
   await article.getByText('the', { exact: true }).tap();

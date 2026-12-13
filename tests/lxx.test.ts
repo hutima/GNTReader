@@ -47,8 +47,8 @@ describe('Swete reading edition', () => {
   });
 
   it('versions the bracket-aware cache while retaining keys for an offline upgrade', () => {
-    expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v2-brackets-1/1/1`);
-    expect(chapterCacheKey(LXX_SOURCE, 32, 2, true)).toBe(`${LXX_SOURCE}-v3/32/2`);
+    expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v2-elision-2/1/1`);
+    expect(chapterCacheKey(LXX_SOURCE, 32, 2, null)).toBe(`${LXX_SOURCE}-v3/32/2`);
   });
 
   it('requires a complete, ordered set of chapters', () => {
@@ -74,7 +74,7 @@ describe('Swete reading edition', () => {
       expect(first).toMatchObject({ sourceId: LXX_SOURCE, chapter: 1 });
       expect(second).toMatchObject({ sourceId: LXX_SOURCE, chapter: 2 });
       expect(fetch.mock.calls.map(([url]) => url).sort()).toEqual([
-        '/lxx-morph/001.json?v=brackets-1',
+        '/lxx-morph/001.json?v=elision-2',
         '/lxx/tlg0527.tlg001.1st1K-grc1.xml',
         upstream,
       ]);

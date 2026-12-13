@@ -136,7 +136,8 @@ async function loadLxxMorphology(work: string, revision?: number): Promise<LxxMo
 }
 
 async function previousLxxChapter(bookNum: number, chapter: number): Promise<ReadingChapter | undefined> {
-  return await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, true)) ??
+  return await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'brackets-1')) ??
+    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, null)) ??
     await getCachedChapter(`${LXX_CACHE_SOURCE}/${bookNum}/${chapter}`) ??
     await getCachedChapter(`${LXX_SOURCE}/${bookNum}/${chapter}`);
 }
