@@ -310,6 +310,52 @@ their remaining 2,399 gloss gaps in isolation.
   1,000 running words. Report missing inputs separately. Choose the
   simplest approach that reduces review without degrading checked accuracy.
   Keep any unreliable rule as a suggestion only.
+
+#### Checkpoint 1 findings (2026-12-28)
+
+Implemented the 59-entry build manifest (`src/io/lxxManifest.ts`), unblocked all
+three parser-blocked works (`028` Odes, `048` Isaiah, `052` Letter of Jeremiah),
+and ran the offline parallel corpus comparison (`npm run report:lxx-corpus`,
+output in [lxx-corpus-report.json](lxx-corpus-report.json)). All 55 available
+Swete TEI files (1,137 chapters, 29,292 verses, 586,305 recognized running
+words) parsed cleanly with zero errors; byte-identical determinism was verified
+across `--concurrency 1` and `--concurrency 6`.
+
+Pinned inputs: Swete `eb81494731fd632f582c4b94634127bdbd596b43`, OpenScriptorium
+`c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2`, TBESG
+`5de0a47f35f0fc13dfe1430d104e5db8a4285f9c`.
+
+**Full-LXX coverage remains unknown** because four source-blocked entries lack
+pinned transcriptions (`swete:030` Ecclesiastes, `swete:judges-b`,
+`swete:tobit-s`, `swete:enoch`).
+
+| Measured subset | Works | Recognized words | Baseline glossed | Pooled glossed | Pooled gain |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Released baseline | 8 | 102,121 | 99,722 (97.65%) | 99,940 (97.86%) | +218 (+0.21 pp) |
+| Validation holdback (Ruth, Judith, Haggai) | 3 | 12,047 | 11,118 (92.29%) | 11,209 (93.04%) | +91 (+0.75 pp) |
+| All available Swete works | 55 | 586,305 | 534,878 (91.23%) | 541,618 (92.38%) | +6,740 (+1.15 pp) |
+
+Pooled form evidence was trained strictly on non-holdback Rahlfs seeds and
+withholds disputed homographs (such as `ἕως` and `ἢν`). Largest single-work
+automatic gain: Judges (Alexandrinus) `008` rose from 77.4% to 86.2%.
+
+**Corpus-wide review queues after pooled recovery:**
+- **Missing dictionary glosses (already tagged):** 2,671 `lemma|pos` types
+  (6,603 occurrences), led by `propernoun|ἰησοῦσ` (263 occ / 19 works),
+  `adverb|ποτέ` (116 occ / 28 works), `propernoun|ἀντίοχοσ` (62),
+  `propernoun|κῦροσ` (57), `propernoun|δαρεῖοσ` (55), `propernoun|μαρδοχαῖοσ` (55).
+- **Unresolved recognized forms:** 19,311 forms (38,084 occurrences), led by
+  indeclinable accented names (`Σαοὺλ` 352, `Σαλωμών` 299, `Δανιὴλ` 221,
+  `Ἰωναθὰν` 183, `Ἰωὰβ` 146) and recurring OCR truncations (`κα` 250, `τῆ` 211).
+- **Unrecognized Greek-containing chunks:** 478 distinct chunks (533
+  occurrences), led by mixed-script Latin capitals (`Aἴγυπτον` 21 across
+  punctuation variants, `’lσραὴλ` 5, `ΚAI` 3, `‘Yμεῖς` 3, `Nεφθαλεὶ` 3) and
+  fused elisions (`μετ’αὐτοῦ` 5).
+
+**Next reproducible step:** Benchmark direct Open LXX alignment alongside
+pooled evidence, add high-frequency missing editorial glosses from the top of
+`queues.missingDictionaryGlosses`, and batch-review recurring mixed-script OCR
+patterns from `queues.unrecognizedChunks`.
 ### Measuring completion
 
 Publish per-work counts and corpus totals for each run. Keep partial
