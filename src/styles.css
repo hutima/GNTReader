@@ -246,6 +246,12 @@ button {
   text-decoration: underline dotted;
   text-underline-offset: 0.15em;
 }
+.token-gloss.provisional {
+  font-style: italic;
+  text-decoration: underline dotted;
+  text-underline-offset: 0.15em;
+  opacity: 0.8;
+}
 .token-stack {
   padding-bottom: 0.3em;
 }

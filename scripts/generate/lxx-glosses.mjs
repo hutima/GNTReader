@@ -65,7 +65,7 @@ function generateBook(index,morph,editorial = {},openLxx = {}) {
   const sources={};
   let aligned=0,glossed=0;
   const ids=morph.entries.map(([lemma,,pos,confidence])=>{
-    if(confidence==='low' || pos === 'unknown')return false;
+    if(pos === 'unknown')return false;
     const key=greekLexicalKey(lemma,pos);
     let gloss;
     let source;
@@ -85,7 +85,7 @@ function generateBook(index,morph,editorial = {},openLxx = {}) {
     if(!gloss)return false;
     glossary[key]=gloss;
     sources[key]=source;
-    return true;
+    return confidence !== 'low';
   });
   for(const [,words] of Object.values(morph.verses))for(const id of words)if(id>0){aligned++;if(ids[id-1])glossed++;}
   return {glossary:Object.fromEntries(Object.entries(glossary).sort(([a],[b])=>a<b?-1:a>b?1:0)),sources,aligned,glossed};
