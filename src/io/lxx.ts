@@ -30,41 +30,65 @@ export function lxxOpeningText(text: string, bookNum: number): string {
   return words.join(' ');
 }
 
+export function sweteBookInfoFromDocument(
+  doc: Document,
+  meta: Pick<BookInfo, 'num' | 'name' | 'abbr'>,
+): BookInfo {
+  const chapterDivs = Array.from(doc.getElementsByTagName('div'))
+    .filter((element) => element.getAttribute('subtype') === 'chapter');
+  if (chapterDivs.length > 0) {
+    const labels = chapterDivs.map((element) => element.getAttribute('n') ?? '');
+    const sequential = labels.every((label, index) => label === String(index + 1));
+    return {
+      testament: 'ot',
+      ...meta,
+      chapters: chapterDivs.length,
+      ...(sequential ? {} : { chapterLabels: labels }),
+    };
+  }
+  const hasDirectVerses = Array.from(doc.getElementsByTagName('div'))
+    .some((element) => element.getAttribute('subtype') === 'verse');
+  if (!hasDirectVerses) throw new Error(`Incomplete Greek text for ${meta.name}.`);
+  return { testament: 'ot', ...meta, chapters: 1, chapterLabels: [''] };
+}
+
 export function sweteXmlToChapters(xml: string, book: BookInfo, morphology?: LxxMorphology): ReadingChapter[] {
   return sweteDocumentToChapters(parseXml(xml), book, morphology);
 }
 
 export function sweteDocumentToChapters(doc: Document, book: BookInfo, morphology?: LxxMorphology): ReadingChapter[] {
-  const chapters = Array.from(doc.getElementsByTagName('div'))
+  const chapterDivs = Array.from(doc.getElementsByTagName('div'))
     .filter((element) => element.getAttribute('subtype') === 'chapter');
-  if (chapters.length !== book.chapters) throw new Error(`Incomplete Greek text for ${book.name}.`);
+  const chapterless = chapterDivs.length === 0 && book.chapters === 1 && book.chapterLabels?.[0] === '';
+  let chapters: Element[];
+  if (chapterless) {
+    const edition = Array.from(doc.getElementsByTagName('div'))
+      .find((element) => element.getAttribute('type') === 'edition' &&
+        Array.from(element.childNodes).some((node) => node.nodeType === 1 && (node as Element).getAttribute('subtype') === 'verse'));
+    const fallback = edition ?? Array.from(doc.getElementsByTagName('div'))
+      .find((element) => Array.from(element.childNodes).some((node) => node.nodeType === 1 && (node as Element).getAttribute('subtype') === 'verse'));
+    if (!fallback) throw new Error(`Incomplete Greek text for ${book.name}.`);
+    chapters = [fallback];
+  } else {
+    if (chapterDivs.length !== book.chapters) throw new Error(`Incomplete Greek text for ${book.name}.`);
+    chapters = chapterDivs;
+  }
   const corrections = LXX_WORKS.find((entry) => entry.bookNum === book.num)?.textCorrections;
   return chapters.map((element, index) => {
     const chapter = index + 1;
     const chapterLabel = book.chapterLabels?.[index] ?? String(chapter);
-    if (element.getAttribute('n') !== chapterLabel) {
+    if (!chapterless && element.getAttribute('n') !== chapterLabel) {
       throw new Error(`Unexpected Greek chapter order in ${book.name}.`);
     }
     const identity = { testament: 'ot', language: 'grc', book: book.name, bookNum: book.num, chapter } as const;
     const verses: ReadingVerse[] = [];
     let headings: string[] = [];
-    for (const node of Array.from(element.childNodes)) {
-      if (node.nodeType !== 1) continue;
-      const part = node as Element;
-      if (part.localName === 'lg') {
-        headings.push(readingText(part));
-        continue;
-      }
-      if (part.getAttribute('subtype') !== 'verse') continue;
-      const verseLabel = part.getAttribute('n') ?? '';
-      const number = /^(\d+)(?:[a-z][a-z0-9]*)?$/iu.exec(verseLabel);
-      if (!number || Number(number[1]) < 1) throw new Error(`Invalid verse in ${book.name} ${chapter}.`);
-      const ref = `${book.name} ${chapterLabel}:${verseLabel}`;
-      const verse = Number(number[1]);
-      const text = readingText(part);
-      const [fingerprint, ids] = morphology?.verses[`${chapterLabel}:${verseLabel}`] ?? [];
+    const pushVerse = (verseLabel: string, verse: number, text: string) => {
+      const verseKey = chapterLabel ? `${chapterLabel}:${verseLabel}` : verseLabel;
+      const ref = chapterLabel ? `${book.name} ${chapterLabel}:${verseLabel}` : `${book.name} ${verseLabel}`;
+      const [fingerprint, ids] = morphology?.verses[verseKey] ?? [];
       let display = chapter === 1 && verses.length === 0 ? lxxOpeningText(text, book.num) : text;
-      const correction = corrections?.[`${chapterLabel}:${verseLabel}`];
+      const correction = corrections?.[verseKey];
       if (correction) {
         const [source, printed] = correction;
         if (!display.includes(source)) throw new Error(`Stale Greek transcription correction at ${ref}.`);
@@ -104,6 +128,43 @@ export function sweteDocumentToChapters(doc: Document, book: BookInfo, morpholog
         },
       });
       headings = [];
+    };
+    for (const node of Array.from(element.childNodes)) {
+      if (node.nodeType !== 1) continue;
+      const part = node as Element;
+      if (part.localName === 'lg') {
+        headings.push(readingText(part));
+        continue;
+      }
+      if (chapterless && part.localName === 'p' && verses.length === 0) {
+        const heading = readingText(part);
+        if (heading) headings.push(heading);
+        continue;
+      }
+      if (part.getAttribute('subtype') !== 'verse') continue;
+      const verseLabel = part.getAttribute('n') ?? '';
+      if (verseLabel === 'head') {
+        const heading = readingText(part);
+        if (heading) headings.push(heading);
+        continue;
+      }
+      const number = /^(\d+)(?:[a-z][a-z0-9]*)?$/iu.exec(verseLabel);
+      if (!number || Number(number[1]) < 1) throw new Error(`Invalid verse in ${book.name} ${chapter}.`);
+      pushVerse(verseLabel, Number(number[1]), readingText(part));
+    }
+    if (!verses.length) {
+      // Verseless poetic divisions (such as Odes 14) store lines in <lg>/<l>.
+      headings = [];
+      let lineNumber = 0;
+      for (const node of Array.from(element.childNodes)) {
+        if (node.nodeType !== 1 || (node as Element).localName !== 'lg') continue;
+        for (const line of Array.from((node as Element).getElementsByTagName('l'))) {
+          const text = readingText(line);
+          if (!text) continue;
+          lineNumber++;
+          pushVerse(String(lineNumber), lineNumber, text);
+        }
+      }
     }
     if (!verses.length) throw new Error(`Missing Greek verses for ${book.name} ${chapter}.`);
     return { ...identity, chapterLabel, sourceId: LXX_SOURCE, verses };

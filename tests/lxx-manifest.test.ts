@@ -20,8 +20,8 @@ describe('Full-LXX Swete build manifest', () => {
     const sourceBlocked = LXX_MANIFEST.filter((entry) => entry.state === 'blocked' && entry.blockReason === 'source');
 
     expect(released).toHaveLength(8);
-    expect(pending).toHaveLength(44);
-    expect(parserBlocked.map((e) => e.work)).toEqual(['028', '048', '052']);
+    expect(pending).toHaveLength(47);
+    expect(parserBlocked).toHaveLength(0);
     expect(sourceBlocked.map((e) => e.id)).toEqual([
       'swete:030', 'swete:judges-b', 'swete:tobit-s', 'swete:enoch',
     ]);
