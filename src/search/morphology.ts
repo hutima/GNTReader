@@ -1,6 +1,9 @@
 import { foldAccents, foldGreekSearch, tidyGloss } from '@/domain/normalize';
 import type { ReadingToken, ReadingVerse, Testament } from '@/domain/schema';
 import { booksOf } from '@/io/books';
+import { LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
+import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
+import { lxxGlossForToken } from '@/io/lxxGlosses';
 import { loadChapter } from '@/io/sources';
 import { normalizeStrong } from '@/io/strongs';
 
@@ -42,14 +45,86 @@ export function isEmptyQuery(q: SearchQuery): boolean {
   );
 }
 
+const LXX_FEATURE_MAP: Record<string, [keyof LxxParsedFeatures, string[]]> = {
+  nom: ['case', ['nominative']],
+  gen: ['case', ['genitive']],
+  dat: ['case', ['dative']],
+  acc: ['case', ['accusative']],
+  voc: ['case', ['vocative']],
+  masc: ['gender', ['masculine']],
+  fem: ['gender', ['feminine']],
+  neut: ['gender', ['neuter']],
+  sg: ['number', ['singular']],
+  pl: ['number', ['plural']],
+  '1st': ['person', ['first']],
+  '2nd': ['person', ['second']],
+  '3rd': ['person', ['third']],
+  pres: ['tense', ['present']],
+  imperf: ['tense', ['imperfect']],
+  impf: ['tense', ['imperfect']],
+  fut: ['tense', ['future']],
+  aor: ['tense', ['aorist']],
+  perf: ['tense', ['perfect']],
+  plup: ['tense', ['pluperfect']],
+  act: ['voice', ['active']],
+  mid: ['voice', ['middle']],
+  pass: ['voice', ['passive']],
+  'mid/pass': ['voice', ['middle', 'passive', 'middlepassive']],
+  ind: ['mood', ['indicative']],
+  subj: ['mood', ['subjunctive']],
+  opt: ['mood', ['optative']],
+  imperat: ['mood', ['imperative']],
+  inf: ['mood', ['infinitive']],
+  ptc: ['mood', ['participle']],
+};
+
+export interface LxxParsedFeatures {
+  case: Set<string>;
+  gender: Set<string>;
+  number: Set<string>;
+  person: Set<string>;
+  tense: Set<string>;
+  voice: Set<string>;
+  mood: Set<string>;
+}
+
+/** Map Swete/OpenScriptorium/OpenLXX parsing text into structured feature sets, retaining alternatives. */
+export function parseLxxMorphologyFeatures(parsing: string): LxxParsedFeatures {
+  const features: LxxParsedFeatures = {
+    case: new Set(),
+    gender: new Set(),
+    number: new Set(),
+    person: new Set(),
+    tense: new Set(),
+    voice: new Set(),
+    mood: new Set(),
+  };
+  for (const part of parsing.toLowerCase().split(/\s+/u)) {
+    if (!part || part === 'or') continue;
+    const direct = LXX_FEATURE_MAP[part];
+    if (direct) {
+      for (const value of direct[1]) features[direct[0]].add(value);
+      continue;
+    }
+    if (part.includes('/')) {
+      for (const alt of part.split('/')) {
+        const mapped = LXX_FEATURE_MAP[alt];
+        if (mapped) for (const value of mapped[1]) features[mapped[0]].add(value);
+      }
+    }
+  }
+  return features;
+}
+
 export function matchToken(token: ReadingToken, q: SearchQuery): boolean {
   const text = q.text?.trim();
   if (text) {
     const needle = foldGreekSearch(text);
     const field = q.field ?? 'any';
+    const tokenGloss = token.gloss ?? lxxGlossForToken(token);
     const surface = () => foldGreekSearch(token.surface).includes(needle);
     const lemma = () => !!token.lemma && foldGreekSearch(token.lemma).includes(needle);
-    const gloss = () => !!token.gloss && foldAccents(tidyGloss(token.gloss)).includes(needle);
+    const gloss = () => !!tokenGloss && foldAccents(tidyGloss(tokenGloss)).includes(needle);
     const ok =
       field === 'surface'
         ? surface()
@@ -61,13 +136,23 @@ export function matchToken(token: ReadingToken, q: SearchQuery): boolean {
     if (!ok) return false;
   }
   if (q.strong?.trim()) {
-    if (!token.strong) return false;
-    if (normalizeStrong(token.strong) !== normalizeStrong(q.strong)) return false;
+    const tokenStrong = token.strong ?? ntLexemeForLxxToken(token)?.strong;
+    if (!tokenStrong) return false;
+    if (normalizeStrong(tokenStrong) !== normalizeStrong(q.strong)) return false;
   }
   if (q.pos && token.pos !== q.pos) return false;
   const m = token.morphology;
+  const lxxFeatures = !m && token.lxxAnnotation?.parsing
+    ? parseLxxMorphologyFeatures(token.lxxAnnotation.parsing)
+    : undefined;
   for (const k of ['case', 'gender', 'number', 'person', 'tense', 'voice', 'mood'] as const) {
-    if (q[k] && m?.[k] !== q[k]) return false;
+    const expected = q[k];
+    if (!expected) continue;
+    if (m) {
+      if (m[k] !== expected) return false;
+    } else if (!lxxFeatures || !lxxFeatures[k].has(expected)) {
+      return false;
+    }
   }
   return true;
 }
@@ -104,6 +189,7 @@ export function contextLine(verse: ReadingVerse, hit: ReadingToken): string {
 
 export interface SearchScope {
   testament: Testament;
+  edition?: OtEdition;
   bookNum: number;
   startChapter: number;
   endChapter: number;
@@ -147,7 +233,7 @@ export async function searchScope(
   outer: for (let c = scope.startChapter; c <= scope.endChapter; c++) {
     if (opts.signal?.aborted) break;
     try {
-      const chapter = await loadChapter(scope.testament, scope.bookNum, c);
+      const chapter = await loadChapter(scope.testament, scope.bookNum, c, scope.edition);
       for (const verse of chapter.verses) {
         for (const token of verse.tokens) {
           if (!matchToken(token, query)) continue;
@@ -183,6 +269,7 @@ export async function searchTestament(
   testament: Testament,
   query: SearchQuery,
   opts?: {
+    edition?: OtEdition;
     signal?: AbortSignal;
     onProgress?: (p: TestamentProgress) => void;
     cap?: number;
@@ -195,7 +282,8 @@ export async function searchTestament(
   if (isEmptyQuery(query)) return { hits, capped, failedChapters };
 
   const cap = opts?.cap ?? SEARCH_RESULT_CAP;
-  const books = booksOf(testament);
+  const edition = opts?.edition;
+  const books = testament === 'ot' && edition === 'lxx' ? LXX_BOOKS : booksOf(testament);
   const chaptersTotal = books.reduce((sum, b) => sum + b.chapters, 0);
   let done = 0;
 
@@ -203,7 +291,7 @@ export async function searchTestament(
     for (let c = 1; c <= book.chapters; c++) {
       if (opts?.signal?.aborted) break outer;
       try {
-        const chapter = await loadChapter(testament, book.num, c);
+        const chapter = await loadChapter(testament, book.num, c, edition);
         for (const verse of chapter.verses) {
           for (const token of verse.tokens) {
             if (!matchToken(token, query)) continue;

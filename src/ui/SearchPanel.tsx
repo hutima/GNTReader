@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { bookInfo } from '@/io/books';
+import { LXX_BOOKS } from '@/io/lxxBooks';
 import {
   searchScope,
   searchTestament,
@@ -70,6 +71,9 @@ function Select({
 
 export function SearchPanel() {
   const testament = useAppStore((s) => s.testament);
+  const edition = useAppStore((s) => s.edition);
+  const lxx = testament === 'ot' && edition === 'lxx';
+  const greek = testament === 'gnt' || lxx;
   const bookNum = useAppStore((s) => s.bookNum);
   const chapter = useAppStore((s) => s.chapter);
   const prefill = useAppStore((s) => s.searchPrefill);
@@ -86,7 +90,7 @@ export function SearchPanel() {
   const [running, setRunning] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
 
-  const book = bookInfo(testament, bookNum);
+  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum);
 
   useEffect(() => {
     if (prefill) {
@@ -110,12 +114,14 @@ export function SearchPanel() {
       const r =
         scope === 'testament'
           ? await searchTestament(testament, q, {
+              edition: lxx ? 'lxx' : 'hebrew',
               signal: abortRef.current.signal,
               onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
             })
           : await searchScope(
               {
                 testament,
+                edition: lxx ? 'lxx' : 'hebrew',
                 bookNum,
                 startChapter: scope === 'chapter' ? chapter : 1,
                 endChapter: scope === 'chapter' ? chapter : book.chapters,
@@ -131,7 +137,8 @@ export function SearchPanel() {
 
   function openHit(hit: SearchHit) {
     selectToken(hit.token);
-    navigate(testament, hit.token.bookNum, hit.token.chapter, hit.token.verse);
+    const verseTarget = lxx ? (hit.token.lxxAnnotation?.verseLabel ?? hit.token.verse) : hit.token.verse;
+    navigate(testament, hit.token.bookNum, hit.token.chapter, verseTarget, lxx ? 'lxx' : 'hebrew');
   }
 
   return (
@@ -167,7 +174,7 @@ export function SearchPanel() {
               <input
                 type="search"
                 value={q.text ?? ''}
-                placeholder={testament === 'gnt' ? 'λογος, λέγω, word…' : 'ברא, אלהים, God…'}
+                placeholder={greek ? 'λογος, λέγω, word…' : 'ברא, אלהים, God…'}
                 onChange={(e) => patch({ text: e.target.value })}
               />
             </label>
@@ -189,7 +196,7 @@ export function SearchPanel() {
                 type="search"
                 className="narrow"
                 value={q.strong ?? ''}
-                placeholder={testament === 'gnt' ? 'G3056' : 'H430'}
+                placeholder={greek ? 'G3056' : 'H430'}
                 onChange={(e) => patch({ strong: e.target.value })}
               />
             </label>
@@ -197,7 +204,7 @@ export function SearchPanel() {
 
           <div className="field-row">
             <Select label="POS" value={q.pos ?? ''} options={POS} onChange={(v) => patch({ pos: v || undefined })} />
-            {testament === 'gnt' && (
+            {greek && (
               <>
                 <Select label="Case" value={q.case ?? ''} options={CASES} onChange={(v) => patch({ case: v || undefined })} />
                 <Select label="Tense" value={q.tense ?? ''} options={TENSES} onChange={(v) => patch({ tense: v || undefined })} />
@@ -237,7 +244,7 @@ export function SearchPanel() {
                 className={scope === 'testament' ? 'on' : ''}
                 onClick={() => setScope('testament')}
               >
-                All {testament === 'gnt' ? 'NT' : 'OT'}
+                All {testament === 'gnt' ? 'NT' : lxx ? 'LXX' : 'OT'}
               </button>
             </div>
             <div className="grow" />

@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { greekXmlToChapters, hebrewXmlToChapters } from '@/io/lowfat';
 import { GNT_BOOKS, OT_BOOKS } from '@/io/books';
-import { contextLine, matchToken, type SearchQuery } from '@/search/morphology';
+import { contextLine, matchToken, parseLxxMorphologyFeatures, type SearchQuery } from '@/search/morphology';
+import { LXX_SOURCE } from '@/io/lxxBooks';
+import type { ReadingToken } from '@/domain/schema';
 import { fixtureXml } from './fixtures';
 
 const john1 = greekXmlToChapters(fixtureXml('gnt/john-1.xml'), {
@@ -70,5 +72,44 @@ describe('morphology search on fixtures', () => {
     const ctx = contextLine(v1, logos);
     expect(ctx).toContain('λόγος');
     expect(ctx.endsWith('…')).toBe(true);
+  });
+
+  it('matches LXX tokens by lemma, dictionary gloss, Strong’s crosswalk, and alternative morphology parses', () => {
+    const lxxToken: ReadingToken = {
+      id: `${LXX_SOURCE}:Genesis 1:1!2`,
+      sourceId: LXX_SOURCE,
+      testament: 'ot',
+      language: 'grc',
+      book: 'Genesis',
+      bookNum: 1,
+      chapter: 1,
+      verse: 1,
+      wordIndex: 2,
+      subIndex: 0,
+      surface: 'ἀρχῇ',
+      lemma: 'ἀρχή',
+      pos: 'noun',
+      provenance: 'converted',
+      lxxAnnotation: {
+        parsing: 'fem nom/dat sg',
+        confidence: 'high',
+        chapterLabel: '1',
+        verseLabel: '1',
+      },
+    };
+    const parsed = parseLxxMorphologyFeatures('aor ptc mid/pass fem nom/voc pl');
+    expect(parsed.tense.has('aorist')).toBe(true);
+    expect(parsed.mood.has('participle')).toBe(true);
+    expect(parsed.voice.has('middle')).toBe(true);
+    expect(parsed.voice.has('passive')).toBe(true);
+    expect(parsed.case.has('nominative')).toBe(true);
+    expect(parsed.case.has('vocative')).toBe(true);
+
+    expect(matchToken(lxxToken, { text: 'αρχη', field: 'lemma' })).toBe(true);
+    expect(matchToken(lxxToken, { text: 'beginning', field: 'gloss' })).toBe(true);
+    expect(matchToken(lxxToken, { strong: 'G746' })).toBe(true);
+    expect(matchToken(lxxToken, { pos: 'noun', case: 'dative', gender: 'feminine', number: 'singular' })).toBe(true);
+    expect(matchToken(lxxToken, { pos: 'noun', case: 'nominative' })).toBe(true);
+    expect(matchToken(lxxToken, { pos: 'noun', case: 'accusative' })).toBe(false);
   });
 });

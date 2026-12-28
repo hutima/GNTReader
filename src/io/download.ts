@@ -1,5 +1,6 @@
 import type { Testament } from '@/domain/schema';
 import { booksOf, type BookInfo } from '@/io/books';
+import { LXX_BOOKS } from '@/io/lxxBooks';
 import { loadChapter } from '@/io/sources';
 
 /**
@@ -73,6 +74,17 @@ function otTask(book: BookInfo, chapter: number): DownloadTask {
   };
 }
 
+function lxxTask(book: BookInfo): DownloadTask {
+  return {
+    weight: book.chapters,
+    label: `${book.name} (LXX)`,
+    failure: { testament: 'ot', bookNum: book.num, bookName: `${book.name} (LXX)` },
+    run: async () => {
+      await loadChapter('ot', book.num, 1, 'lxx');
+    },
+  };
+}
+
 function buildTasks(): { tasks: DownloadTask[]; total: number } {
   const tasks: DownloadTask[] = [];
   let total = 0;
@@ -85,6 +97,10 @@ function buildTasks(): { tasks: DownloadTask[]; total: number } {
     for (let chapter = 1; chapter <= book.chapters; chapter++) {
       tasks.push(otTask(book, chapter));
     }
+    total += book.chapters;
+  }
+  for (const book of LXX_BOOKS) {
+    tasks.push(lxxTask(book));
     total += book.chapters;
   }
 
