@@ -864,6 +864,73 @@ button.hit:active {
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+.search-sheet {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 78vh;
+}
+.search-frozen {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.35rem 0 0.6rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel);
+}
+.search-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  overflow: hidden;
+}
+.search-scroll {
+  flex: 1;
+  min-width: 0;
+  overflow-y: auto;
+  padding-top: 0.5rem;
+}
+.lexeme-pane {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  gap: 0.4rem;
+}
+.alpha-scroller {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  overflow-y: auto;
+  padding: 0.35rem 0.15rem;
+  border-right: 1px solid var(--line);
+}
+.alpha-btn {
+  min-width: 1.65rem;
+  min-height: 1.5rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+  border-radius: 6px;
+}
+.alpha-btn:hover,
+.alpha-btn:active {
+  background: var(--accent-soft);
+}
+.lexeme-list > li {
+  content-visibility: auto;
+  contain-intrinsic-size: 44px;
+}
+.check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  cursor: pointer;
+}
 .strongs-hit {
   display: grid;
   grid-template-columns: auto auto 1fr auto;

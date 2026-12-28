@@ -20,6 +20,8 @@ export interface SearchQuery {
   field?: 'any' | 'surface' | 'lemma' | 'gloss';
   /** Strong's number ("746", "G746", "0871a"). Exact, prefix-normalized. */
   strong?: string;
+  /** Restrict matches to tokens carrying a Strong's number (or verified NT crosswalk). */
+  strongsOnly?: boolean;
   pos?: string;
   case?: string;
   gender?: string;
@@ -34,6 +36,7 @@ export function isEmptyQuery(q: SearchQuery): boolean {
   return !(
     q.text?.trim() ||
     q.strong?.trim() ||
+    q.strongsOnly ||
     q.pos ||
     q.case ||
     q.gender ||
@@ -135,8 +138,9 @@ export function matchToken(token: ReadingToken, q: SearchQuery): boolean {
             : surface() || lemma() || gloss();
     if (!ok) return false;
   }
+  const tokenStrong = token.strong ?? ntLexemeForLxxToken(token)?.strong;
+  if (q.strongsOnly && !tokenStrong) return false;
   if (q.strong?.trim()) {
-    const tokenStrong = token.strong ?? ntLexemeForLxxToken(token)?.strong;
     if (!tokenStrong) return false;
     if (normalizeStrong(tokenStrong) !== normalizeStrong(q.strong)) return false;
   }
