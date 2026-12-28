@@ -356,6 +356,43 @@ automatic gain: Judges (Alexandrinus) `008` rose from 77.4% to 86.2%.
 pooled evidence, add high-frequency missing editorial glosses from the top of
 `queues.missingDictionaryGlosses`, and batch-review recurring mixed-script OCR
 patterns from `queues.unrecognizedChunks`.
+
+#### Batches 4–9 progress (2026-12-28)
+
+1. **Full accessible LXX in the reader (PR #53, PR #57):** Staged all 55
+   available First1KGreek Swete works plus CC0-1.0 Swete transcriptions of
+   **Ecclesiastes (`030`)** and **Tobit (Sinaiticus, `022`)** exported from
+   Open LXX (`gsb.sqlite.gz`, updated `2026-12-11`, SHA-256
+   `2ff945f5bd5a7e1982d7539eaefce8579e60e89ade10c0a97b26183376c50895`). All
+   **57 of 59** manifest entries are now accessible in the reader (8 `released`,
+   49 `staged`), with a single deduplicated `src/io/lxx-glosses/corpus.json`
+   and chapterless reference formatting for Letter of Jeremiah.
+2. **Corpus editorial glosses & CC0 Open LXX fallback (PR #54, PR #55, Batch 9):**
+   Added 104 high-frequency editorial glosses, 18 unambiguous reviewed forms,
+   18,487 verified CC0 Open LXX fallback analyses (98.4%–99.0% exact lemma
+   agreement on the four reviewed minor prophets), and 6,452 CC0 default
+   dictionary glosses behind TBESG and editorial overrides.
+3. **Reader parity — LXX search & offline downloads (PR #56):** Enabled
+   morphology/lemma/gloss/Strong's search across all accessible LXX works
+   (with alternative-parse matching and native verse-suffix navigation),
+   included all accessible LXX books in `downloadAllScripture`, and fixed
+   mobile `.header` wrapping and `BookPicker` scroll reset.
+
+| Measured subset | Works | Recognized words | Glossed | Tagged |
+| --- | ---: | ---: | ---: | ---: |
+| Released baseline | 8 | 102,121 | 100,812 (98.72%) | 99,987 (97.91%) |
+| Validation holdback (Ruth, Judith, Haggai) | 3 | 12,047 | 11,666 (96.84%) | 11,690 (97.04%) |
+| **All accessible Swete works** | **57** | **598,052** | **578,660+ (~96.76%)** | **578,444 (96.72%)** |
+
+**Remaining gaps to 100% full-LXX coverage:**
+- **Source-blocked (2 of 59):** `swete:judges-b` (Judges Vaticanus) and
+  `swete:enoch` (Enoch Greek fragments) still lack licensed Swete transcriptions.
+  Full-LXX coverage therefore remains labeled `unknown` until both are acquired.
+- **Unresolved forms & OCR chunks:** ~18.6k untagged forms and 478 mixed-script
+  or fused Greek chunks across the 57 accessible works (tracked in
+  [lxx-corpus-report.json](lxx-corpus-report.json)).
+- **Remaining reader parity items:** Native LXX word-study tabs/distributions
+  and LXX vocabulary progress shards.
 ### Measuring completion
 
 Publish per-work counts and corpus totals for each run. Keep partial

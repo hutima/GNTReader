@@ -39,18 +39,18 @@
       "pooled": {
         "tagged": 99987,
         "lowConfidence": 0,
-        "dictionaryGlosses": 99984,
+        "dictionaryGlosses": 99986,
         "contextOnlyGlosses": 828,
-        "anyGloss": 100812,
+        "anyGloss": 100814,
         "missingMorphology": 2134,
-        "missingDictionaryGloss": 3,
+        "missingDictionaryGloss": 1,
         "tagRate": 97.91,
         "glossRate": 98.72
       },
       "pooledGain": {
         "tagged": 2598,
-        "dictionaryGlosses": 2595,
-        "anyGloss": 1085,
+        "dictionaryGlosses": 2597,
+        "anyGloss": 1087,
         "glossRateDelta": 1.06
       }
     },
@@ -62,30 +62,30 @@
       "baseline": {
         "tagged": 11248,
         "lowConfidence": 24,
-        "dictionaryGlosses": 11146,
+        "dictionaryGlosses": 11155,
         "contextOnlyGlosses": 0,
-        "anyGloss": 11146,
+        "anyGloss": 11155,
         "missingMorphology": 775,
-        "missingDictionaryGloss": 102,
+        "missingDictionaryGloss": 93,
         "tagRate": 93.37,
-        "glossRate": 92.52
+        "glossRate": 92.6
       },
       "pooled": {
         "tagged": 11690,
         "lowConfidence": 24,
-        "dictionaryGlosses": 11666,
+        "dictionaryGlosses": 11675,
         "contextOnlyGlosses": 0,
-        "anyGloss": 11666,
+        "anyGloss": 11675,
         "missingMorphology": 333,
-        "missingDictionaryGloss": 24,
+        "missingDictionaryGloss": 15,
         "tagRate": 97.04,
-        "glossRate": 96.84
+        "glossRate": 96.91
       },
       "pooledGain": {
         "tagged": 442,
         "dictionaryGlosses": 520,
         "anyGloss": 520,
-        "glossRateDelta": 4.32
+        "glossRateDelta": 4.31
       }
     },
     "availableAll": {
@@ -96,30 +96,30 @@
       "baseline": {
         "tagged": 552362,
         "lowConfidence": 938,
-        "dictionaryGlosses": 547488,
+        "dictionaryGlosses": 547669,
         "contextOnlyGlosses": 2338,
-        "anyGloss": 549826,
+        "anyGloss": 550007,
         "missingMorphology": 44752,
-        "missingDictionaryGloss": 4874,
+        "missingDictionaryGloss": 4693,
         "tagRate": 92.36,
-        "glossRate": 91.94
+        "glossRate": 91.97
       },
       "pooled": {
         "tagged": 578444,
         "lowConfidence": 938,
-        "dictionaryGlosses": 577611,
+        "dictionaryGlosses": 577828,
         "contextOnlyGlosses": 828,
-        "anyGloss": 578439,
+        "anyGloss": 578656,
         "missingMorphology": 18670,
-        "missingDictionaryGloss": 833,
+        "missingDictionaryGloss": 616,
         "tagRate": 96.72,
-        "glossRate": 96.72
+        "glossRate": 96.76
       },
       "pooledGain": {
         "tagged": 26082,
-        "dictionaryGlosses": 30123,
-        "anyGloss": 28613,
-        "glossRateDelta": 4.78
+        "dictionaryGlosses": 30159,
+        "anyGloss": 28649,
+        "glossRateDelta": 4.79
       }
     }
   },
@@ -153,17 +153,17 @@
       "pooled": {
         "tagged": 31093,
         "lowConfidence": 0,
-        "dictionaryGlosses": 31090,
+        "dictionaryGlosses": 31092,
         "contextOnlyGlosses": 388,
-        "anyGloss": 31478,
+        "anyGloss": 31480,
         "missingMorphology": 1107,
-        "missingDictionaryGloss": 3,
+        "missingDictionaryGloss": 1,
         "distinctLexemes": 2050
       },
       "pooledGain": {
         "tagged": 1012,
-        "dictionaryGlosses": 1009,
-        "anyGloss": 415
+        "dictionaryGlosses": 1011,
+        "anyGloss": 417
       },
       "note": "Released pilot with reviewed corrections."
     },
@@ -186,27 +186,27 @@
       "baseline": {
         "tagged": 22869,
         "lowConfidence": 44,
-        "dictionaryGlosses": 22767,
+        "dictionaryGlosses": 22775,
         "contextOnlyGlosses": 0,
-        "anyGloss": 22767,
+        "anyGloss": 22775,
         "missingMorphology": 1461,
-        "missingDictionaryGloss": 102,
+        "missingDictionaryGloss": 94,
         "distinctLexemes": 1678
       },
       "pooled": {
         "tagged": 23469,
         "lowConfidence": 44,
-        "dictionaryGlosses": 23444,
+        "dictionaryGlosses": 23454,
         "contextOnlyGlosses": 0,
-        "anyGloss": 23444,
+        "anyGloss": 23454,
         "missingMorphology": 861,
-        "missingDictionaryGloss": 25,
+        "missingDictionaryGloss": 15,
         "distinctLexemes": 1840
       },
       "pooledGain": {
         "tagged": 600,
-        "dictionaryGlosses": 677,
-        "anyGloss": 677
+        "dictionaryGlosses": 679,
+        "anyGloss": 679
       },
       "note": "Accessible in reader (partially reviewed)."
     },
@@ -229,27 +229,27 @@
       "baseline": {
         "tagged": 18242,
         "lowConfidence": 28,
-        "dictionaryGlosses": 18117,
+        "dictionaryGlosses": 18120,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18117,
+        "anyGloss": 18120,
         "missingMorphology": 634,
-        "missingDictionaryGloss": 125,
+        "missingDictionaryGloss": 122,
         "distinctLexemes": 1182
       },
       "pooled": {
         "tagged": 18460,
         "lowConfidence": 28,
-        "dictionaryGlosses": 18446,
+        "dictionaryGlosses": 18450,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18446,
+        "anyGloss": 18450,
         "missingMorphology": 416,
-        "missingDictionaryGloss": 14,
+        "missingDictionaryGloss": 10,
         "distinctLexemes": 1253
       },
       "pooledGain": {
         "tagged": 218,
-        "dictionaryGlosses": 329,
-        "anyGloss": 329
+        "dictionaryGlosses": 330,
+        "anyGloss": 330
       },
       "note": "Accessible in reader (partially reviewed)."
     },
@@ -272,21 +272,21 @@
       "baseline": {
         "tagged": 22712,
         "lowConfidence": 39,
-        "dictionaryGlosses": 22628,
+        "dictionaryGlosses": 22632,
         "contextOnlyGlosses": 0,
-        "anyGloss": 22628,
+        "anyGloss": 22632,
         "missingMorphology": 1964,
-        "missingDictionaryGloss": 84,
+        "missingDictionaryGloss": 80,
         "distinctLexemes": 1342
       },
       "pooled": {
         "tagged": 23752,
         "lowConfidence": 39,
-        "dictionaryGlosses": 23738,
+        "dictionaryGlosses": 23742,
         "contextOnlyGlosses": 0,
-        "anyGloss": 23738,
+        "anyGloss": 23742,
         "missingMorphology": 924,
-        "missingDictionaryGloss": 14,
+        "missingDictionaryGloss": 10,
         "distinctLexemes": 1658
       },
       "pooledGain": {
@@ -315,27 +315,27 @@
       "baseline": {
         "tagged": 20927,
         "lowConfidence": 45,
-        "dictionaryGlosses": 20845,
+        "dictionaryGlosses": 20850,
         "contextOnlyGlosses": 0,
-        "anyGloss": 20845,
+        "anyGloss": 20850,
         "missingMorphology": 1326,
-        "missingDictionaryGloss": 82,
+        "missingDictionaryGloss": 77,
         "distinctLexemes": 1466
       },
       "pooled": {
         "tagged": 21595,
         "lowConfidence": 45,
-        "dictionaryGlosses": 21571,
+        "dictionaryGlosses": 21578,
         "contextOnlyGlosses": 0,
-        "anyGloss": 21571,
+        "anyGloss": 21578,
         "missingMorphology": 658,
-        "missingDictionaryGloss": 24,
+        "missingDictionaryGloss": 17,
         "distinctLexemes": 1659
       },
       "pooledGain": {
         "tagged": 668,
-        "dictionaryGlosses": 726,
-        "anyGloss": 726
+        "dictionaryGlosses": 728,
+        "anyGloss": 728
       },
       "note": "Accessible in reader (partially reviewed)."
     },
@@ -358,21 +358,21 @@
       "baseline": {
         "tagged": 13034,
         "lowConfidence": 16,
-        "dictionaryGlosses": 12985,
+        "dictionaryGlosses": 12987,
         "contextOnlyGlosses": 0,
-        "anyGloss": 12985,
+        "anyGloss": 12987,
         "missingMorphology": 1545,
-        "missingDictionaryGloss": 49,
+        "missingDictionaryGloss": 47,
         "distinctLexemes": 959
       },
       "pooled": {
         "tagged": 14091,
         "lowConfidence": 16,
-        "dictionaryGlosses": 14078,
+        "dictionaryGlosses": 14080,
         "contextOnlyGlosses": 0,
-        "anyGloss": 14078,
+        "anyGloss": 14080,
         "missingMorphology": 488,
-        "missingDictionaryGloss": 13,
+        "missingDictionaryGloss": 11,
         "distinctLexemes": 1484
       },
       "pooledGain": {
@@ -401,27 +401,27 @@
       "baseline": {
         "tagged": 12113,
         "lowConfidence": 5,
-        "dictionaryGlosses": 12097,
+        "dictionaryGlosses": 12099,
         "contextOnlyGlosses": 0,
-        "anyGloss": 12097,
+        "anyGloss": 12099,
         "missingMorphology": 3414,
-        "missingDictionaryGloss": 16,
+        "missingDictionaryGloss": 14,
         "distinctLexemes": 619
       },
       "pooled": {
         "tagged": 14268,
         "lowConfidence": 5,
-        "dictionaryGlosses": 14260,
+        "dictionaryGlosses": 14263,
         "contextOnlyGlosses": 0,
-        "anyGloss": 14260,
+        "anyGloss": 14263,
         "missingMorphology": 1259,
-        "missingDictionaryGloss": 8,
+        "missingDictionaryGloss": 5,
         "distinctLexemes": 1078
       },
       "pooledGain": {
         "tagged": 2155,
-        "dictionaryGlosses": 2163,
-        "anyGloss": 2163
+        "dictionaryGlosses": 2164,
+        "anyGloss": 2164
       },
       "note": "Alexandrinus only in this pin. Compare witness-specific morphology and acquire the Vaticanus text separately."
     },
@@ -487,27 +487,27 @@
       "baseline": {
         "tagged": 18256,
         "lowConfidence": 37,
-        "dictionaryGlosses": 18215,
+        "dictionaryGlosses": 18219,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18215,
+        "anyGloss": 18219,
         "missingMorphology": 1387,
-        "missingDictionaryGloss": 41,
+        "missingDictionaryGloss": 37,
         "distinctLexemes": 1163
       },
       "pooled": {
         "tagged": 19000,
         "lowConfidence": 37,
-        "dictionaryGlosses": 18981,
+        "dictionaryGlosses": 18988,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18981,
+        "anyGloss": 18988,
         "missingMorphology": 643,
-        "missingDictionaryGloss": 19,
+        "missingDictionaryGloss": 12,
         "distinctLexemes": 1384
       },
       "pooledGain": {
         "tagged": 744,
-        "dictionaryGlosses": 766,
-        "anyGloss": 766
+        "dictionaryGlosses": 769,
+        "anyGloss": 769
       },
       "note": "Accessible in reader (partially reviewed)."
     },
@@ -530,27 +530,27 @@
       "baseline": {
         "tagged": 15927,
         "lowConfidence": 20,
-        "dictionaryGlosses": 15863,
+        "dictionaryGlosses": 15866,
         "contextOnlyGlosses": 0,
-        "anyGloss": 15863,
+        "anyGloss": 15866,
         "missingMorphology": 1706,
-        "missingDictionaryGloss": 64,
+        "missingDictionaryGloss": 61,
         "distinctLexemes": 1236
       },
       "pooled": {
         "tagged": 16646,
         "lowConfidence": 20,
-        "dictionaryGlosses": 16621,
+        "dictionaryGlosses": 16625,
         "contextOnlyGlosses": 0,
-        "anyGloss": 16621,
+        "anyGloss": 16625,
         "missingMorphology": 987,
-        "missingDictionaryGloss": 25,
+        "missingDictionaryGloss": 21,
         "distinctLexemes": 1440
       },
       "pooledGain": {
         "tagged": 719,
-        "dictionaryGlosses": 758,
-        "anyGloss": 758
+        "dictionaryGlosses": 759,
+        "anyGloss": 759
       },
       "note": "Accessible in reader (partially reviewed)."
     },
@@ -573,21 +573,21 @@
       "baseline": {
         "tagged": 18177,
         "lowConfidence": 19,
-        "dictionaryGlosses": 18091,
+        "dictionaryGlosses": 18100,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18091,
+        "anyGloss": 18100,
         "missingMorphology": 2040,
-        "missingDictionaryGloss": 86,
+        "missingDictionaryGloss": 77,
         "distinctLexemes": 1234
       },
       "pooled": {
         "tagged": 19152,
         "lowConfidence": 19,
-        "dictionaryGlosses": 19123,
+        "dictionaryGlosses": 19132,
         "contextOnlyGlosses": 0,
-        "anyGloss": 19123,
+        "anyGloss": 19132,
         "missingMorphology": 1065,
-        "missingDictionaryGloss": 29,
+        "missingDictionaryGloss": 20,
         "distinctLexemes": 1545
       },
       "pooledGain": {
@@ -616,21 +616,21 @@
       "baseline": {
         "tagged": 16547,
         "lowConfidence": 31,
-        "dictionaryGlosses": 16481,
+        "dictionaryGlosses": 16487,
         "contextOnlyGlosses": 0,
-        "anyGloss": 16481,
+        "anyGloss": 16487,
         "missingMorphology": 1703,
-        "missingDictionaryGloss": 66,
+        "missingDictionaryGloss": 60,
         "distinctLexemes": 1113
       },
       "pooled": {
         "tagged": 17215,
         "lowConfidence": 31,
-        "dictionaryGlosses": 17189,
+        "dictionaryGlosses": 17195,
         "contextOnlyGlosses": 0,
-        "anyGloss": 17189,
+        "anyGloss": 17195,
         "missingMorphology": 1035,
-        "missingDictionaryGloss": 26,
+        "missingDictionaryGloss": 20,
         "distinctLexemes": 1289
       },
       "pooledGain": {
@@ -659,21 +659,21 @@
       "baseline": {
         "tagged": 13080,
         "lowConfidence": 10,
-        "dictionaryGlosses": 13029,
+        "dictionaryGlosses": 13035,
         "contextOnlyGlosses": 0,
-        "anyGloss": 13029,
+        "anyGloss": 13035,
         "missingMorphology": 2840,
-        "missingDictionaryGloss": 51,
+        "missingDictionaryGloss": 45,
         "distinctLexemes": 977
       },
       "pooled": {
         "tagged": 15177,
         "lowConfidence": 10,
-        "dictionaryGlosses": 15156,
+        "dictionaryGlosses": 15162,
         "contextOnlyGlosses": 0,
-        "anyGloss": 15156,
+        "anyGloss": 15162,
         "missingMorphology": 743,
-        "missingDictionaryGloss": 21,
+        "missingDictionaryGloss": 15,
         "distinctLexemes": 2200
       },
       "pooledGain": {
@@ -702,21 +702,21 @@
       "baseline": {
         "tagged": 19369,
         "lowConfidence": 38,
-        "dictionaryGlosses": 19307,
+        "dictionaryGlosses": 19312,
         "contextOnlyGlosses": 0,
-        "anyGloss": 19307,
+        "anyGloss": 19312,
         "missingMorphology": 1636,
-        "missingDictionaryGloss": 62,
+        "missingDictionaryGloss": 57,
         "distinctLexemes": 1294
       },
       "pooled": {
         "tagged": 20292,
         "lowConfidence": 38,
-        "dictionaryGlosses": 20261,
+        "dictionaryGlosses": 20266,
         "contextOnlyGlosses": 0,
-        "anyGloss": 20261,
+        "anyGloss": 20266,
         "missingMorphology": 713,
-        "missingDictionaryGloss": 31,
+        "missingDictionaryGloss": 26,
         "distinctLexemes": 1593
       },
       "pooledGain": {
@@ -745,21 +745,21 @@
       "baseline": {
         "tagged": 7805,
         "lowConfidence": 7,
-        "dictionaryGlosses": 7670,
+        "dictionaryGlosses": 7672,
         "contextOnlyGlosses": 0,
-        "anyGloss": 7670,
+        "anyGloss": 7672,
         "missingMorphology": 994,
-        "missingDictionaryGloss": 135,
+        "missingDictionaryGloss": 133,
         "distinctLexemes": 1013
       },
       "pooled": {
         "tagged": 8593,
         "lowConfidence": 7,
-        "dictionaryGlosses": 8576,
+        "dictionaryGlosses": 8578,
         "contextOnlyGlosses": 0,
-        "anyGloss": 8576,
+        "anyGloss": 8578,
         "missingMorphology": 206,
-        "missingDictionaryGloss": 17,
+        "missingDictionaryGloss": 15,
         "distinctLexemes": 1445
       },
       "pooledGain": {
@@ -788,21 +788,21 @@
       "baseline": {
         "tagged": 11230,
         "lowConfidence": 21,
-        "dictionaryGlosses": 11184,
+        "dictionaryGlosses": 11188,
         "contextOnlyGlosses": 0,
-        "anyGloss": 11184,
+        "anyGloss": 11188,
         "missingMorphology": 1413,
-        "missingDictionaryGloss": 46,
+        "missingDictionaryGloss": 42,
         "distinctLexemes": 965
       },
       "pooled": {
         "tagged": 12389,
         "lowConfidence": 21,
-        "dictionaryGlosses": 12376,
+        "dictionaryGlosses": 12380,
         "contextOnlyGlosses": 0,
-        "anyGloss": 12376,
+        "anyGloss": 12380,
         "missingMorphology": 254,
-        "missingDictionaryGloss": 13,
+        "missingDictionaryGloss": 9,
         "distinctLexemes": 1612
       },
       "pooledGain": {
@@ -831,21 +831,21 @@
       "baseline": {
         "tagged": 5418,
         "lowConfidence": 6,
-        "dictionaryGlosses": 5314,
+        "dictionaryGlosses": 5318,
         "contextOnlyGlosses": 0,
-        "anyGloss": 5314,
+        "anyGloss": 5318,
         "missingMorphology": 407,
-        "missingDictionaryGloss": 104,
+        "missingDictionaryGloss": 100,
         "distinctLexemes": 900
       },
       "pooled": {
         "tagged": 5610,
         "lowConfidence": 6,
-        "dictionaryGlosses": 5596,
+        "dictionaryGlosses": 5600,
         "contextOnlyGlosses": 0,
-        "anyGloss": 5596,
+        "anyGloss": 5600,
         "missingMorphology": 215,
-        "missingDictionaryGloss": 14,
+        "missingDictionaryGloss": 10,
         "distinctLexemes": 951
       },
       "pooledGain": {
@@ -874,21 +874,21 @@
       "baseline": {
         "tagged": 8555,
         "lowConfidence": 20,
-        "dictionaryGlosses": 8463,
+        "dictionaryGlosses": 8472,
         "contextOnlyGlosses": 0,
-        "anyGloss": 8463,
+        "anyGloss": 8472,
         "missingMorphology": 497,
-        "missingDictionaryGloss": 92,
+        "missingDictionaryGloss": 83,
         "distinctLexemes": 1184
       },
       "pooled": {
         "tagged": 8878,
         "lowConfidence": 20,
-        "dictionaryGlosses": 8858,
+        "dictionaryGlosses": 8867,
         "contextOnlyGlosses": 0,
-        "anyGloss": 8858,
+        "anyGloss": 8867,
         "missingMorphology": 174,
-        "missingDictionaryGloss": 20,
+        "missingDictionaryGloss": 11,
         "distinctLexemes": 1292
       },
       "pooledGain": {
@@ -960,21 +960,21 @@
       "baseline": {
         "tagged": 17012,
         "lowConfidence": 36,
-        "dictionaryGlosses": 16735,
+        "dictionaryGlosses": 16748,
         "contextOnlyGlosses": 0,
-        "anyGloss": 16735,
+        "anyGloss": 16748,
         "missingMorphology": 1245,
-        "missingDictionaryGloss": 277,
+        "missingDictionaryGloss": 264,
         "distinctLexemes": 1491
       },
       "pooled": {
         "tagged": 17968,
         "lowConfidence": 36,
-        "dictionaryGlosses": 17922,
+        "dictionaryGlosses": 17935,
         "contextOnlyGlosses": 0,
-        "anyGloss": 17922,
+        "anyGloss": 17935,
         "missingMorphology": 289,
-        "missingDictionaryGloss": 46,
+        "missingDictionaryGloss": 33,
         "distinctLexemes": 1750
       },
       "pooledGain": {
@@ -1003,21 +1003,21 @@
       "baseline": {
         "tagged": 10991,
         "lowConfidence": 17,
-        "dictionaryGlosses": 10216,
+        "dictionaryGlosses": 10231,
         "contextOnlyGlosses": 0,
-        "anyGloss": 10216,
+        "anyGloss": 10231,
         "missingMorphology": 841,
-        "missingDictionaryGloss": 775,
+        "missingDictionaryGloss": 760,
         "distinctLexemes": 2149
       },
       "pooled": {
         "tagged": 11635,
         "lowConfidence": 17,
-        "dictionaryGlosses": 11557,
+        "dictionaryGlosses": 11572,
         "contextOnlyGlosses": 0,
-        "anyGloss": 11557,
+        "anyGloss": 11572,
         "missingMorphology": 197,
-        "missingDictionaryGloss": 78,
+        "missingDictionaryGloss": 63,
         "distinctLexemes": 2368
       },
       "pooledGain": {
@@ -1046,21 +1046,21 @@
       "baseline": {
         "tagged": 4763,
         "lowConfidence": 11,
-        "dictionaryGlosses": 4370,
+        "dictionaryGlosses": 4374,
         "contextOnlyGlosses": 0,
-        "anyGloss": 4370,
+        "anyGloss": 4374,
         "missingMorphology": 285,
-        "missingDictionaryGloss": 393,
+        "missingDictionaryGloss": 389,
         "distinctLexemes": 1343
       },
       "pooled": {
         "tagged": 5006,
         "lowConfidence": 11,
-        "dictionaryGlosses": 4976,
+        "dictionaryGlosses": 4980,
         "contextOnlyGlosses": 0,
-        "anyGloss": 4976,
+        "anyGloss": 4980,
         "missingMorphology": 42,
-        "missingDictionaryGloss": 30,
+        "missingDictionaryGloss": 26,
         "distinctLexemes": 1459
       },
       "pooledGain": {
@@ -1089,21 +1089,21 @@
       "baseline": {
         "tagged": 6763,
         "lowConfidence": 12,
-        "dictionaryGlosses": 6262,
+        "dictionaryGlosses": 6277,
         "contextOnlyGlosses": 0,
-        "anyGloss": 6262,
+        "anyGloss": 6277,
         "missingMorphology": 1114,
-        "missingDictionaryGloss": 501,
+        "missingDictionaryGloss": 486,
         "distinctLexemes": 1331
       },
       "pooled": {
         "tagged": 7498,
         "lowConfidence": 12,
-        "dictionaryGlosses": 7457,
+        "dictionaryGlosses": 7472,
         "contextOnlyGlosses": 0,
-        "anyGloss": 7457,
+        "anyGloss": 7472,
         "missingMorphology": 379,
-        "missingDictionaryGloss": 41,
+        "missingDictionaryGloss": 26,
         "distinctLexemes": 1610
       },
       "pooledGain": {
@@ -1175,21 +1175,21 @@
       "baseline": {
         "tagged": 3905,
         "lowConfidence": 11,
-        "dictionaryGlosses": 3883,
+        "dictionaryGlosses": 3889,
         "contextOnlyGlosses": 0,
-        "anyGloss": 3883,
+        "anyGloss": 3889,
         "missingMorphology": 243,
-        "missingDictionaryGloss": 22,
+        "missingDictionaryGloss": 16,
         "distinctLexemes": 787
       },
       "pooled": {
         "tagged": 4016,
         "lowConfidence": 11,
-        "dictionaryGlosses": 4009,
+        "dictionaryGlosses": 4015,
         "contextOnlyGlosses": 0,
-        "anyGloss": 4009,
+        "anyGloss": 4015,
         "missingMorphology": 132,
-        "missingDictionaryGloss": 7,
+        "missingDictionaryGloss": 1,
         "distinctLexemes": 828
       },
       "pooledGain": {
@@ -1218,21 +1218,21 @@
       "baseline": {
         "tagged": 10616,
         "lowConfidence": 24,
-        "dictionaryGlosses": 10466,
+        "dictionaryGlosses": 10468,
         "contextOnlyGlosses": 0,
-        "anyGloss": 10466,
+        "anyGloss": 10468,
         "missingMorphology": 416,
-        "missingDictionaryGloss": 150,
+        "missingDictionaryGloss": 148,
         "distinctLexemes": 1685
       },
       "pooled": {
         "tagged": 10936,
         "lowConfidence": 24,
-        "dictionaryGlosses": 10919,
+        "dictionaryGlosses": 10921,
         "contextOnlyGlosses": 0,
-        "anyGloss": 10919,
+        "anyGloss": 10921,
         "missingMorphology": 96,
-        "missingDictionaryGloss": 17,
+        "missingDictionaryGloss": 15,
         "distinctLexemes": 1772
       },
       "pooledGain": {
@@ -1261,21 +1261,21 @@
       "baseline": {
         "tagged": 4273,
         "lowConfidence": 16,
-        "dictionaryGlosses": 4260,
+        "dictionaryGlosses": 4261,
         "contextOnlyGlosses": 0,
-        "anyGloss": 4260,
+        "anyGloss": 4261,
         "missingMorphology": 228,
-        "missingDictionaryGloss": 13,
+        "missingDictionaryGloss": 12,
         "distinctLexemes": 593
       },
       "pooled": {
         "tagged": 4466,
         "lowConfidence": 16,
-        "dictionaryGlosses": 4455,
+        "dictionaryGlosses": 4456,
         "contextOnlyGlosses": 0,
-        "anyGloss": 4455,
+        "anyGloss": 4456,
         "missingMorphology": 35,
-        "missingDictionaryGloss": 11,
+        "missingDictionaryGloss": 10,
         "distinctLexemes": 647
       },
       "pooledGain": {
@@ -1347,21 +1347,21 @@
       "baseline": {
         "tagged": 12435,
         "lowConfidence": 47,
-        "dictionaryGlosses": 12275,
+        "dictionaryGlosses": 12282,
         "contextOnlyGlosses": 0,
-        "anyGloss": 12275,
+        "anyGloss": 12282,
         "missingMorphology": 1009,
-        "missingDictionaryGloss": 160,
+        "missingDictionaryGloss": 153,
         "distinctLexemes": 1772
       },
       "pooled": {
         "tagged": 12901,
         "lowConfidence": 47,
-        "dictionaryGlosses": 12875,
+        "dictionaryGlosses": 12882,
         "contextOnlyGlosses": 0,
-        "anyGloss": 12875,
+        "anyGloss": 12882,
         "missingMorphology": 543,
-        "missingDictionaryGloss": 26,
+        "missingDictionaryGloss": 19,
         "distinctLexemes": 1880
       },
       "pooledGain": {
@@ -1390,21 +1390,21 @@
       "baseline": {
         "tagged": 6252,
         "lowConfidence": 14,
-        "dictionaryGlosses": 5915,
+        "dictionaryGlosses": 5917,
         "contextOnlyGlosses": 0,
-        "anyGloss": 5915,
+        "anyGloss": 5917,
         "missingMorphology": 461,
-        "missingDictionaryGloss": 337,
+        "missingDictionaryGloss": 335,
         "distinctLexemes": 1604
       },
       "pooled": {
         "tagged": 6431,
         "lowConfidence": 14,
-        "dictionaryGlosses": 6416,
+        "dictionaryGlosses": 6418,
         "contextOnlyGlosses": 0,
-        "anyGloss": 6416,
+        "anyGloss": 6418,
         "missingMorphology": 282,
-        "missingDictionaryGloss": 15,
+        "missingDictionaryGloss": 13,
         "distinctLexemes": 1660
       },
       "pooledGain": {
@@ -1433,21 +1433,21 @@
       "baseline": {
         "tagged": 17024,
         "lowConfidence": 67,
-        "dictionaryGlosses": 16671,
+        "dictionaryGlosses": 16682,
         "contextOnlyGlosses": 0,
-        "anyGloss": 16671,
+        "anyGloss": 16682,
         "missingMorphology": 1323,
-        "missingDictionaryGloss": 353,
+        "missingDictionaryGloss": 342,
         "distinctLexemes": 2153
       },
       "pooled": {
         "tagged": 17792,
         "lowConfidence": 67,
-        "dictionaryGlosses": 17759,
+        "dictionaryGlosses": 17770,
         "contextOnlyGlosses": 0,
-        "anyGloss": 17759,
+        "anyGloss": 17770,
         "missingMorphology": 555,
-        "missingDictionaryGloss": 33,
+        "missingDictionaryGloss": 22,
         "distinctLexemes": 2368
       },
       "pooledGain": {
@@ -1519,21 +1519,21 @@
       "baseline": {
         "tagged": 3736,
         "lowConfidence": 12,
-        "dictionaryGlosses": 3725,
+        "dictionaryGlosses": 3726,
         "contextOnlyGlosses": 0,
-        "anyGloss": 3725,
+        "anyGloss": 3726,
         "missingMorphology": 167,
-        "missingDictionaryGloss": 11,
+        "missingDictionaryGloss": 10,
         "distinctLexemes": 739
       },
       "pooled": {
         "tagged": 3868,
         "lowConfidence": 12,
-        "dictionaryGlosses": 3865,
+        "dictionaryGlosses": 3866,
         "contextOnlyGlosses": 0,
-        "anyGloss": 3865,
+        "anyGloss": 3866,
         "missingMorphology": 35,
-        "missingDictionaryGloss": 3,
+        "missingDictionaryGloss": 2,
         "distinctLexemes": 791
       },
       "pooledGain": {
@@ -2035,21 +2035,21 @@
       "baseline": {
         "tagged": 25158,
         "lowConfidence": 78,
-        "dictionaryGlosses": 25037,
+        "dictionaryGlosses": 25043,
         "contextOnlyGlosses": 0,
-        "anyGloss": 25037,
+        "anyGloss": 25043,
         "missingMorphology": 1681,
-        "missingDictionaryGloss": 121,
+        "missingDictionaryGloss": 115,
         "distinctLexemes": 2060
       },
       "pooled": {
         "tagged": 26216,
         "lowConfidence": 78,
-        "dictionaryGlosses": 26190,
+        "dictionaryGlosses": 26196,
         "contextOnlyGlosses": 0,
-        "anyGloss": 26190,
+        "anyGloss": 26196,
         "missingMorphology": 623,
-        "missingDictionaryGloss": 26,
+        "missingDictionaryGloss": 20,
         "distinctLexemes": 2307
       },
       "pooledGain": {
@@ -2207,21 +2207,21 @@
       "baseline": {
         "tagged": 1068,
         "lowConfidence": 0,
-        "dictionaryGlosses": 1032,
+        "dictionaryGlosses": 1034,
         "contextOnlyGlosses": 0,
-        "anyGloss": 1032,
+        "anyGloss": 1034,
         "missingMorphology": 192,
-        "missingDictionaryGloss": 36,
+        "missingDictionaryGloss": 34,
         "distinctLexemes": 322
       },
       "pooled": {
         "tagged": 1158,
         "lowConfidence": 0,
-        "dictionaryGlosses": 1151,
+        "dictionaryGlosses": 1153,
         "contextOnlyGlosses": 0,
-        "anyGloss": 1151,
+        "anyGloss": 1153,
         "missingMorphology": 102,
-        "missingDictionaryGloss": 7,
+        "missingDictionaryGloss": 5,
         "distinctLexemes": 364
       },
       "pooledGain": {
@@ -2250,21 +2250,21 @@
       "baseline": {
         "tagged": 28040,
         "lowConfidence": 62,
-        "dictionaryGlosses": 27914,
+        "dictionaryGlosses": 27921,
         "contextOnlyGlosses": 0,
-        "anyGloss": 27914,
+        "anyGloss": 27921,
         "missingMorphology": 1259,
-        "missingDictionaryGloss": 126,
+        "missingDictionaryGloss": 119,
         "distinctLexemes": 1794
       },
       "pooled": {
         "tagged": 28670,
         "lowConfidence": 62,
-        "dictionaryGlosses": 28636,
+        "dictionaryGlosses": 28643,
         "contextOnlyGlosses": 0,
-        "anyGloss": 28636,
+        "anyGloss": 28643,
         "missingMorphology": 629,
-        "missingDictionaryGloss": 34,
+        "missingDictionaryGloss": 27,
         "distinctLexemes": 1947
       },
       "pooledGain": {
@@ -2293,21 +2293,21 @@
       "baseline": {
         "tagged": 786,
         "lowConfidence": 3,
-        "dictionaryGlosses": 774,
+        "dictionaryGlosses": 775,
         "contextOnlyGlosses": 0,
-        "anyGloss": 774,
+        "anyGloss": 775,
         "missingMorphology": 101,
-        "missingDictionaryGloss": 12,
+        "missingDictionaryGloss": 11,
         "distinctLexemes": 254
       },
       "pooled": {
         "tagged": 863,
         "lowConfidence": 3,
-        "dictionaryGlosses": 859,
+        "dictionaryGlosses": 860,
         "contextOnlyGlosses": 0,
-        "anyGloss": 859,
+        "anyGloss": 860,
         "missingMorphology": 24,
-        "missingDictionaryGloss": 4,
+        "missingDictionaryGloss": 3,
         "distinctLexemes": 287
       },
       "pooledGain": {
@@ -2336,27 +2336,27 @@
       "baseline": {
         "tagged": 1060,
         "lowConfidence": 2,
-        "dictionaryGlosses": 1052,
+        "dictionaryGlosses": 1054,
         "contextOnlyGlosses": 0,
-        "anyGloss": 1052,
+        "anyGloss": 1054,
         "missingMorphology": 76,
-        "missingDictionaryGloss": 8,
+        "missingDictionaryGloss": 6,
         "distinctLexemes": 302
       },
       "pooled": {
         "tagged": 1078,
         "lowConfidence": 2,
-        "dictionaryGlosses": 1074,
+        "dictionaryGlosses": 1077,
         "contextOnlyGlosses": 0,
-        "anyGloss": 1074,
+        "anyGloss": 1077,
         "missingMorphology": 58,
-        "missingDictionaryGloss": 4,
+        "missingDictionaryGloss": 1,
         "distinctLexemes": 304
       },
       "pooledGain": {
         "tagged": 18,
-        "dictionaryGlosses": 22,
-        "anyGloss": 22
+        "dictionaryGlosses": 23,
+        "anyGloss": 23
       },
       "note": "Separate Theodotion work."
     },
@@ -2379,21 +2379,21 @@
       "baseline": {
         "tagged": 10413,
         "lowConfidence": 39,
-        "dictionaryGlosses": 10332,
+        "dictionaryGlosses": 10336,
         "contextOnlyGlosses": 0,
-        "anyGloss": 10332,
+        "anyGloss": 10336,
         "missingMorphology": 505,
-        "missingDictionaryGloss": 81,
+        "missingDictionaryGloss": 77,
         "distinctLexemes": 1185
       },
       "pooled": {
         "tagged": 10681,
         "lowConfidence": 39,
-        "dictionaryGlosses": 10672,
+        "dictionaryGlosses": 10676,
         "contextOnlyGlosses": 0,
-        "anyGloss": 10672,
+        "anyGloss": 10676,
         "missingMorphology": 237,
-        "missingDictionaryGloss": 9,
+        "missingDictionaryGloss": 5,
         "distinctLexemes": 1238
       },
       "pooledGain": {
@@ -2422,21 +2422,21 @@
       "baseline": {
         "tagged": 9559,
         "lowConfidence": 17,
-        "dictionaryGlosses": 9521,
+        "dictionaryGlosses": 9524,
         "contextOnlyGlosses": 0,
-        "anyGloss": 9521,
+        "anyGloss": 9524,
         "missingMorphology": 528,
-        "missingDictionaryGloss": 38,
+        "missingDictionaryGloss": 35,
         "distinctLexemes": 999
       },
       "pooled": {
         "tagged": 9639,
         "lowConfidence": 17,
-        "dictionaryGlosses": 9626,
+        "dictionaryGlosses": 9629,
         "contextOnlyGlosses": 0,
-        "anyGloss": 9626,
+        "anyGloss": 9629,
         "missingMorphology": 448,
-        "missingDictionaryGloss": 13,
+        "missingDictionaryGloss": 10,
         "distinctLexemes": 1015
       },
       "pooledGain": {
@@ -2465,21 +2465,21 @@
       "baseline": {
         "tagged": 829,
         "lowConfidence": 2,
-        "dictionaryGlosses": 814,
+        "dictionaryGlosses": 816,
         "contextOnlyGlosses": 0,
-        "anyGloss": 814,
+        "anyGloss": 816,
         "missingMorphology": 69,
-        "missingDictionaryGloss": 15,
+        "missingDictionaryGloss": 13,
         "distinctLexemes": 227
       },
       "pooled": {
         "tagged": 880,
         "lowConfidence": 2,
-        "dictionaryGlosses": 876,
+        "dictionaryGlosses": 878,
         "contextOnlyGlosses": 0,
-        "anyGloss": 876,
+        "anyGloss": 878,
         "missingMorphology": 18,
-        "missingDictionaryGloss": 4,
+        "missingDictionaryGloss": 2,
         "distinctLexemes": 249
       },
       "pooledGain": {
@@ -2572,27 +2572,27 @@
       "baseline": {
         "tagged": 6690,
         "lowConfidence": 14,
-        "dictionaryGlosses": 6594,
+        "dictionaryGlosses": 6595,
         "contextOnlyGlosses": 0,
-        "anyGloss": 6594,
+        "anyGloss": 6595,
         "missingMorphology": 526,
-        "missingDictionaryGloss": 96,
+        "missingDictionaryGloss": 95,
         "distinctLexemes": 791
       },
       "pooled": {
         "tagged": 7125,
         "lowConfidence": 14,
-        "dictionaryGlosses": 7041,
+        "dictionaryGlosses": 7065,
         "contextOnlyGlosses": 0,
-        "anyGloss": 7041,
+        "anyGloss": 7065,
         "missingMorphology": 91,
-        "missingDictionaryGloss": 84,
+        "missingDictionaryGloss": 60,
         "distinctLexemes": 896
       },
       "pooledGain": {
         "tagged": 435,
-        "dictionaryGlosses": 447,
-        "anyGloss": 447
+        "dictionaryGlosses": 470,
+        "anyGloss": 470
       },
       "note": "Sinaiticus Swete witness sourced from Open LXX (CC0-1.0, gsb.sqlite). Accessible in reader."
     },
@@ -2620,417 +2620,9 @@
   ],
   "queues": {
     "missingDictionaryGlosses": {
-      "totalTypes": 479,
-      "totalOccurrences": 833,
+      "totalTypes": 449,
+      "totalOccurrences": 616,
       "top": [
-        {
-          "key": "propernoun|τωβείθ",
-          "lemma": "Τωβείθ",
-          "pos": "propernoun",
-          "occurrences": 23,
-          "works": 1,
-          "sampleWorks": [
-            "022"
-          ],
-          "sampleSurface": "Τωβεὶθ"
-        },
-        {
-          "key": "particle|τοι",
-          "lemma": "τοι",
-          "pos": "particle",
-          "occurrences": 11,
-          "works": 5,
-          "sampleWorks": [
-            "003",
-            "005",
-            "008",
-            "026",
-            "055"
-          ],
-          "sampleSurface": "τοι"
-        },
-        {
-          "key": "noun|ψαλτωδόσ",
-          "lemma": "ψαλτωδός",
-          "pos": "noun",
-          "occurrences": 11,
-          "works": 4,
-          "sampleWorks": [
-            "015",
-            "016",
-            "017",
-            "034"
-          ],
-          "sampleSurface": "ψαλτῳδοί"
-        },
-        {
-          "key": "propernoun|σιν",
-          "lemma": "Σιν",
-          "pos": "propernoun",
-          "occurrences": 10,
-          "works": 6,
-          "sampleWorks": [
-            "001",
-            "002",
-            "004",
-            "005",
-            "011"
-          ],
-          "sampleSurface": "σιν"
-        },
-        {
-          "key": "verb|διίστημι",
-          "lemma": "διίστημι",
-          "pos": "verb",
-          "occurrences": 9,
-          "works": 9,
-          "sampleWorks": [
-            "002",
-            "022",
-            "024",
-            "025",
-            "028"
-          ],
-          "sampleSurface": "διέστη"
-        },
-        {
-          "key": "pronoun|οὐθείσ",
-          "lemma": "οὐθείς",
-          "pos": "pronoun",
-          "occurrences": 9,
-          "works": 7,
-          "sampleWorks": [
-            "020",
-            "023",
-            "024",
-            "025",
-            "052"
-          ],
-          "sampleSurface": "οὐθὲν"
-        },
-        {
-          "key": "adverb|περικύκλω",
-          "lemma": "περικύκλω",
-          "pos": "adverb",
-          "occurrences": 9,
-          "works": 5,
-          "sampleWorks": [
-            "005",
-            "008",
-            "014",
-            "048",
-            "053"
-          ],
-          "sampleSurface": "περικύκλῳ"
-        },
-        {
-          "key": "noun|παραλία",
-          "lemma": "παραλία",
-          "pos": "noun",
-          "occurrences": 9,
-          "works": 3,
-          "sampleWorks": [
-            "020",
-            "023",
-            "053"
-          ],
-          "sampleSurface": "παραλίας"
-        },
-        {
-          "key": "verb|σοφίζομαι",
-          "lemma": "σοφίζομαι",
-          "pos": "verb",
-          "occurrences": 8,
-          "works": 3,
-          "sampleWorks": [
-            "011",
-            "030",
-            "034"
-          ],
-          "sampleSurface": "ἐσοφίσατο"
-        },
-        {
-          "key": "adjective|ὑπερύμνητοσ",
-          "lemma": "ὑπερύμνητος",
-          "pos": "adjective",
-          "occurrences": 7,
-          "works": 3,
-          "sampleWorks": [
-            "028",
-            "056",
-            "057"
-          ],
-          "sampleSurface": "ὑπερυμνητὸς"
-        },
-        {
-          "key": "noun|βάτοσ",
-          "lemma": "βάτος",
-          "pos": "noun",
-          "occurrences": 7,
-          "works": 3,
-          "sampleWorks": [
-            "002",
-            "005",
-            "032"
-          ],
-          "sampleSurface": "βάτου"
-        },
-        {
-          "key": "noun|νεώσ",
-          "lemma": "νεώς",
-          "pos": "noun",
-          "occurrences": 7,
-          "works": 2,
-          "sampleWorks": [
-            "001",
-            "024"
-          ],
-          "sampleSurface": "νεώ"
-        },
-        {
-          "key": "propernoun|βακχιδησ",
-          "lemma": "Βακχιδης",
-          "pos": "propernoun",
-          "occurrences": 7,
-          "works": 1,
-          "sampleWorks": [
-            "023"
-          ],
-          "sampleSurface": "Βακχίδης"
-        },
-        {
-          "key": "verb|ἄπειμι",
-          "lemma": "ἄπειμι",
-          "pos": "verb",
-          "occurrences": 6,
-          "works": 6,
-          "sampleWorks": [
-            "024",
-            "026",
-            "029",
-            "032",
-            "033"
-          ],
-          "sampleSurface": "ἀπῄει"
-        },
-        {
-          "key": "adjective|νεώτεροσ",
-          "lemma": "νεώτερος",
-          "pos": "adjective",
-          "occurrences": 6,
-          "works": 5,
-          "sampleWorks": [
-            "008",
-            "023",
-            "026",
-            "054",
-            "055"
-          ],
-          "sampleSurface": "νεώτερον"
-        },
-        {
-          "key": "adverb|ποτε",
-          "lemma": "ποτε",
-          "pos": "adverb",
-          "occurrences": 6,
-          "works": 5,
-          "sampleWorks": [
-            "018",
-            "020",
-            "023",
-            "056",
-            "057"
-          ],
-          "sampleSurface": "πότε"
-        },
-        {
-          "key": "noun|ὠδίσ",
-          "lemma": "ὠδίς",
-          "pos": "noun",
-          "occurrences": 6,
-          "works": 5,
-          "sampleWorks": [
-            "002",
-            "011",
-            "012",
-            "026",
-            "032"
-          ],
-          "sampleSurface": "ὠδῖνες"
-        },
-        {
-          "key": "verb|χειρόομαι",
-          "lemma": "χειρόομαι",
-          "pos": "verb",
-          "occurrences": 6,
-          "works": 3,
-          "sampleWorks": [
-            "024",
-            "025",
-            "032"
-          ],
-          "sampleSurface": "χειρώσασθαι"
-        },
-        {
-          "key": "propernoun|αδερ",
-          "lemma": "Αδερ",
-          "pos": "propernoun",
-          "occurrences": 6,
-          "works": 2,
-          "sampleWorks": [
-            "013",
-            "014"
-          ],
-          "sampleSurface": "Αδερ"
-        },
-        {
-          "key": "propernoun|ισραηλ",
-          "lemma": "Ισραηλ",
-          "pos": "propernoun",
-          "occurrences": 6,
-          "works": 2,
-          "sampleWorks": [
-            "013",
-            "014"
-          ],
-          "sampleSurface": "Ισραηλ"
-        },
-        {
-          "key": "verb|ἑψέω",
-          "lemma": "ἑψέω",
-          "pos": "participle",
-          "occurrences": 5,
-          "works": 5,
-          "sampleWorks": [
-            "002",
-            "016",
-            "017",
-            "053",
-            "058"
-          ],
-          "sampleSurface": "ἡψημένον"
-        },
-        {
-          "key": "noun|εὐθεῖα",
-          "lemma": "εὐθεῖα",
-          "pos": "noun",
-          "occurrences": 5,
-          "works": 4,
-          "sampleWorks": [
-            "006",
-            "034",
-            "048",
-            "053"
-          ],
-          "sampleSurface": "εὐθείας"
-        },
-        {
-          "key": "verb|συμπίτνω",
-          "lemma": "συμπίτνω",
-          "pos": "verb",
-          "occurrences": 5,
-          "works": 4,
-          "sampleWorks": [
-            "011",
-            "015",
-            "048",
-            "053"
-          ],
-          "sampleSurface": "συνέπεσεν"
-        },
-        {
-          "key": "verb|ἐλυτρόω",
-          "lemma": "ἐλυτρόω",
-          "pos": "verb",
-          "occurrences": 5,
-          "works": 4,
-          "sampleWorks": [
-            "005",
-            "012",
-            "018",
-            "019"
-          ],
-          "sampleSurface": "ἐλυτρώσατό"
-        },
-        {
-          "key": "adjective|πατρῶοσ",
-          "lemma": "πατρῶος",
-          "pos": "adjective",
-          "occurrences": 5,
-          "works": 3,
-          "sampleWorks": [
-            "024",
-            "025",
-            "026"
-          ],
-          "sampleSurface": "πατρῴους"
-        },
-        {
-          "key": "adverb|κοινῆ",
-          "lemma": "κοινῆ",
-          "pos": "adverb",
-          "occurrences": 5,
-          "works": 3,
-          "sampleWorks": [
-            "024",
-            "034",
-            "055"
-          ],
-          "sampleSurface": "κοινῇ"
-        },
-        {
-          "key": "verb|ἔξεστι",
-          "lemma": "ἔξεστι",
-          "pos": "verb",
-          "occurrences": 5,
-          "works": 3,
-          "sampleWorks": [
-            "018",
-            "019",
-            "026"
-          ],
-          "sampleSurface": "ἔξεστιν"
-        },
-        {
-          "key": "noun|ὕσσωπον",
-          "lemma": "ὕσσωπον",
-          "pos": "noun",
-          "occurrences": 5,
-          "works": 2,
-          "sampleWorks": [
-            "003",
-            "004"
-          ],
-          "sampleSurface": "ὕσσωπον"
-        },
-        {
-          "key": "adjective|ἔχθιστοσ",
-          "lemma": "ἔχθιστος",
-          "pos": "adjective",
-          "occurrences": 4,
-          "works": 4,
-          "sampleWorks": [
-            "019",
-            "028",
-            "033",
-            "056"
-          ],
-          "sampleSurface": "ἔχθιστος"
-        },
-        {
-          "key": "verb|περιίστημι",
-          "lemma": "περιίστημι",
-          "pos": "verb",
-          "occurrences": 4,
-          "works": 4,
-          "sampleWorks": [
-            "006",
-            "011",
-            "012",
-            "052"
-          ],
-          "sampleSurface": "περίστησον"
-        },
         {
           "key": "verb|ἐξουδενέω",
           "lemma": "ἐξουδενέω",
@@ -4417,6 +4009,336 @@
             "026"
           ],
           "sampleSurface": "γελοῖον"
+        },
+        {
+          "key": "adjective|δεξιά",
+          "lemma": "δεξιά",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "014"
+          ],
+          "sampleSurface": "δεξιὰ"
+        },
+        {
+          "key": "adjective|εφραθαῖοσ",
+          "lemma": "Εφραθαῖος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "010"
+          ],
+          "sampleSurface": "Εφραθαῖοι"
+        },
+        {
+          "key": "adjective|κατάκλιτον",
+          "lemma": "κατάκλιτον",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "048"
+          ],
+          "sampleSurface": "κατάκλιτα"
+        },
+        {
+          "key": "adjective|κατάχρυσοσ",
+          "lemma": "κατάχρυσος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "005"
+          ],
+          "sampleSurface": "Καταχρύσεα"
+        },
+        {
+          "key": "adjective|μελωδόσ",
+          "lemma": "μελωδός",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "026"
+          ],
+          "sampleSurface": "μελῳδὸν"
+        },
+        {
+          "key": "adjective|μιαίφονοσ",
+          "lemma": "μιαίφονος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "μιαιφόνους"
+        },
+        {
+          "key": "adjective|ναζιραῖοσ",
+          "lemma": "ναζιραῖος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "023"
+          ],
+          "sampleSurface": "Ναζιραίους"
+        },
+        {
+          "key": "adjective|οἴκτιστοσ",
+          "lemma": "οἴκτιστος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "οἰκτίστῳ"
+        },
+        {
+          "key": "adjective|πάνουργοσ",
+          "lemma": "πάνουργος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "029"
+          ],
+          "sampleSurface": "πανουργότερος"
+        },
+        {
+          "key": "adjective|περικατάληπτοσ",
+          "lemma": "περικατάληπτος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "περικατάλημπτος"
+        },
+        {
+          "key": "adjective|πετρόβολοσ",
+          "lemma": "πετρόβολος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "033"
+          ],
+          "sampleSurface": "πετροβόλου"
+        },
+        {
+          "key": "adjective|πρόιμοσ",
+          "lemma": "πρόιμος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "005"
+          ],
+          "sampleSurface": "πρόιμον"
+        },
+        {
+          "key": "adjective|πρότερον",
+          "lemma": "πρότερον",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "023"
+          ],
+          "sampleSurface": "πρότερον"
+        },
+        {
+          "key": "adjective|σιδηροδέσμοσ",
+          "lemma": "σιδηροδέσμος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "025"
+          ],
+          "sampleSurface": "σιδηροδέσμοις"
+        },
+        {
+          "key": "adjective|τάχιστοσ",
+          "lemma": "τάχιστος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "023"
+          ],
+          "sampleSurface": "ταχίστην"
+        },
+        {
+          "key": "adjective|τριπλόοσ",
+          "lemma": "τριπλόος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "053"
+          ],
+          "sampleSurface": "τριπλαῖ"
+        },
+        {
+          "key": "adjective|φροντιστέον",
+          "lemma": "φροντιστέον",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "φροντιστέον"
+        },
+        {
+          "key": "adjective|χετταία",
+          "lemma": "Χετταία",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "053"
+          ],
+          "sampleSurface": "Χετταία"
+        },
+        {
+          "key": "adjective|ἀποστάτισ",
+          "lemma": "ἀποστάτις",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "017"
+          ],
+          "sampleSurface": "ἀποστάτιν"
+        },
+        {
+          "key": "adjective|ἀρθρέμβολον",
+          "lemma": "ἀρθρέμβολον",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "026"
+          ],
+          "sampleSurface": "ἀρθρεμβόλοις"
+        },
+        {
+          "key": "adjective|ἄνισχυσ",
+          "lemma": "ἄνισχυς",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "048"
+          ],
+          "sampleSurface": "ἀνίσχυες"
+        },
+        {
+          "key": "adjective|ἐλευστέον",
+          "lemma": "ἐλευστέον",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "ἐλευστέον"
+        },
+        {
+          "key": "adjective|ἐξεταστέον",
+          "lemma": "ἐξεταστέον",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "ἐξεταστέον"
+        },
+        {
+          "key": "adjective|ἐξόδιοσ",
+          "lemma": "ἐξόδιος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "003"
+          ],
+          "sampleSurface": "ἐξόδιόν"
+        },
+        {
+          "key": "adjective|ἐσχατόγηροσ",
+          "lemma": "ἐσχατόγηρος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "034"
+          ],
+          "sampleSurface": "ἐσχατογήρῳ"
+        },
+        {
+          "key": "adjective|ἱλαστήριον",
+          "lemma": "ἱλαστήριον",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "026"
+          ],
+          "sampleSurface": "ἱλαστηρίου"
+        },
+        {
+          "key": "adjective|ὀρεινή",
+          "lemma": "ὀρεινή",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "016"
+          ],
+          "sampleSurface": "ὀρεινῇ"
+        },
+        {
+          "key": "adjective|ὁμοῖοσ",
+          "lemma": "ὁμοῖος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "057"
+          ],
+          "sampleSurface": "ὅμοιοι"
+        },
+        {
+          "key": "adjective|ὑπαίθριοσ",
+          "lemma": "ὑπαίθριος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "ὑπαίθρῳ"
+        },
+        {
+          "key": "adjective|ὑπόγυιοσ",
+          "lemma": "ὑπόγυιος",
+          "pos": "adjective",
+          "occurrences": 1,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "ὑπογύου"
         }
       ]
     },
