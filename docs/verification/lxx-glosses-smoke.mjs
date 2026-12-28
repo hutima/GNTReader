@@ -363,7 +363,7 @@ try {
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
   const separate = await openLexicon();
   await separate.getByRole('searchbox', { name: 'Greek lemma' }).fill('πᾶς');
-  await separate.getByText('πᾶς · LXX only', { exact: true }).tap();
+  await separate.getByText('πᾶς · LXX only', { exact: true }).first().tap();
   await separate.getByText(/NT identity unresolved/u).waitFor();
   await separate.getByLabel('Corpus').selectOption('nt');
   await separate.getByText('πᾶς · NT only', { exact: true }).first().waitFor();
