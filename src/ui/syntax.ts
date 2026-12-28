@@ -34,6 +34,7 @@ const RULE_PART: Record<string, string> = {
   S: 'Subject',
   V: 'Verb',
   O: 'Object',
+  O2: 'Second obj',
   IO: 'Indirect obj',
   P: 'Predicate',
   VC: 'Copula',
@@ -60,7 +61,7 @@ export function roleLabel(role: string | undefined): string {
  */
 export function humanizeClauseRule(rule: string | undefined): string {
   if (!rule) return '';
-  if (/^[A-Z]+(-[A-Z]+)+$/.test(rule)) {
+  if (/^[A-Z0-9]+(-[A-Z0-9]+)+$/.test(rule)) {
     return rule
       .split('-')
       .map((p) => RULE_PART[p] ?? p)

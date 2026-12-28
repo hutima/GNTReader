@@ -1,4 +1,5 @@
 import { BRENTON_SOURCE_URL, OPEN_LXX_SOURCE_URL } from '@/io/lxxContextGlosses';
+import { LXX_SOURCE } from '@/io/lxxBooks';
 import { useEffect, useState } from 'react';
 import {
   loadSupplementalDefinition,
@@ -96,7 +97,7 @@ export function DetailPanel() {
   const lxx = token.lxxAnnotation;
   const contextual = token.lxxContextGloss;
   const openLxx = contextual?.source === 'openlxx';
-  const isLxx = Boolean(lxx || contextual);
+  const isLxx = Boolean(lxx || contextual || token.sourceId === LXX_SOURCE);
   const ntMatch = ntLexemeForLxxToken(token);
   const lxxGloss = lxxGlossForToken(token);
   const provisionalGloss = lxxProvisionalGlossForToken(token);
@@ -241,6 +242,9 @@ export function DetailPanel() {
                 <span className="clause-structure">
                   {humanizeClauseRule(token.syntax.clauseRule)}
                 </span>
+              )}
+              {isLxx && (
+                <span className="definition-source"> — Automated · provisional</span>
               )}
             </dd>
           </div>

@@ -4,6 +4,7 @@ import { LXX_SOURCE, LXX_WORKS } from './lxxBooks';
 import {
   lxxVerseFingerprint, lxxWordParts, normalizeLxxHomoglyphs, type LxxMorphology,
 } from './lxxMorphology';
+import { lxxTokenSyntax, type LxxSyntax } from './lxxSyntax';
 import { parseXml } from './lowfat';
 
 function readingText(element: Element): string {
@@ -52,11 +53,21 @@ export function sweteBookInfoFromDocument(
   return { testament: 'ot', ...meta, chapters: 1, chapterLabels: [''] };
 }
 
-export function sweteXmlToChapters(xml: string, book: BookInfo, morphology?: LxxMorphology): ReadingChapter[] {
-  return sweteDocumentToChapters(parseXml(xml), book, morphology);
+export function sweteXmlToChapters(
+  xml: string,
+  book: BookInfo,
+  morphology?: LxxMorphology,
+  syntax?: LxxSyntax,
+): ReadingChapter[] {
+  return sweteDocumentToChapters(parseXml(xml), book, morphology, syntax);
 }
 
-export function sweteDocumentToChapters(doc: Document, book: BookInfo, morphology?: LxxMorphology): ReadingChapter[] {
+export function sweteDocumentToChapters(
+  doc: Document,
+  book: BookInfo,
+  morphology?: LxxMorphology,
+  syntax?: LxxSyntax,
+): ReadingChapter[] {
   const chapterDivs = Array.from(doc.getElementsByTagName('div'))
     .filter((element) => element.getAttribute('subtype') === 'chapter');
   const chapterless = chapterDivs.length === 0 && book.chapters === 1 && book.chapterLabels?.[0] === '';
@@ -95,11 +106,17 @@ export function sweteDocumentToChapters(doc: Document, book: BookInfo, morpholog
         display = display.replace(source, printed);
       }
       const chunks = display.split(' ');
+      const extraSyntax: Record<string, NonNullable<ReadingVerse['lxxExtraSyntax']>[string]> = {};
       const tokens = morphology && ids?.length === chunks.length && fingerprint === lxxVerseFingerprint(text)
         ? chunks.flatMap((chunk, wordIndex) => {
           const entry = morphology.entries[ids[wordIndex]! - 1];
           const parts = lxxWordParts(chunk);
-          if (!entry || !parts) return [];
+          const tokSyntax = lxxTokenSyntax(syntax, book.num, verseKey, text, chunks.length, wordIndex);
+          if (!parts) return [];
+          if (!entry) {
+            if (tokSyntax) extraSyntax[String(wordIndex + 1)] = tokSyntax;
+            return [];
+          }
           const [lemma, parsing, pos, confidence] = entry;
           return [{
             ...identity,
@@ -113,9 +130,18 @@ export function sweteDocumentToChapters(doc: Document, book: BookInfo, morpholog
             pos,
             provenance: 'converted' as const,
             lxxAnnotation: { parsing, confidence, verseLabel, chapterLabel },
+            ...(tokSyntax ? { syntax: tokSyntax } : {}),
           }];
         })
         : [];
+      if (tokens.length === 0 && syntax) {
+        chunks.forEach((chunk, wordIndex) => {
+          const parts = lxxWordParts(chunk);
+          if (!parts) return;
+          const tokSyntax = lxxTokenSyntax(syntax, book.num, verseKey, text, chunks.length, wordIndex);
+          if (tokSyntax) extraSyntax[String(wordIndex + 1)] = tokSyntax;
+        });
+      }
       verses.push({
         ...identity,
         id: `${LXX_SOURCE}:${ref}`,
@@ -126,6 +152,7 @@ export function sweteDocumentToChapters(doc: Document, book: BookInfo, morpholog
           label: verseLabel, text, heading: headings.join(' '),
           ...(display === text ? {} : { display }),
         },
+        ...(Object.keys(extraSyntax).length ? { lxxExtraSyntax: extraSyntax } : {}),
       });
       headings = [];
     };

@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-07-06 (Phases 0–6 complete; MVP done, PR open)
+Last updated: 2026-12-28 (LXX syntax plumbing + 6/57 books merged; remaining 51 books queued for budget-capped restart)
 
 ## What this project is
 
@@ -71,6 +71,40 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   (shared wordIndex), transliteration, strongnumberx (suffix "0871a"),
   state/stem/type, lang H|A, after (maqqef ־ joins).
 - Strong's JSON: `{ "746": {l,t,g,k} }` in `public/lexicon/`.
+
+## LXX Syntax Tagging — Cold-Session Restart Guide (2026-12-28)
+
+### What is shipped and live on `main`
+- **Plumbing & UI (complete):**
+  - `src/io/lxxSyntax.ts` — compact verse-fingerprinted schema (`LxxSyntaxSchema`, 9 MACULA roles: `s`, `v`, `o`, `o2`, `io`, `p`, `vc`, `adv`, `aux`, `clauseId`, derived `clauseRule`).
+  - `src/io/lxx.ts`, `src/io/sources.ts`, `src/domain/schema.ts` — parallel lazy loading of `public/lxx-syntax/<work>.json` (`LXX_TOKENIZATION_REVISION = 'lxx-syntax-1'`, `lxx-corpus-2` retained for offline upgrades) + `lxxExtraSyntax` so even un-lemmatized Swete words participate in clause highlighting.
+  - `src/sw.ts` (`CORPUS_CACHE = 'corpus-v9'`), `vite.config.ts` (`lxx-syntax/**` in `globIgnores`) — runtime-cached on demand, never precached.
+  - `src/ui/VerseView.tsx` & `src/ui/DetailPanel.tsx` & `src/ui/syntax.ts` — colored tap-to-highlight clause tinting (`.syn-*`, identical to GNT / Hebrew OT) and `Automated · provisional` provenance label in `DetailPanel`.
+- **Completed & compiled books (`public/lxx-syntax/*.json` — 6 of 57 works, 103,335 words, 89.7% roled, 0 fallbacks):**
+  - `001` Genesis (`32,211` words, 17 batches, `258.8 KB`)
+  - `002` Exodus (`24,390` words, 12 batches, `195.0 KB`)
+  - `003` Leviticus (`18,906` words, 10 batches, `147.8 KB`)
+  - `004` Numbers (`24,721` words, 13 batches, `197.9 KB`)
+  - `010` Ruth (`2,027` words, 4 batches, `14.8 KB`)
+  - `041` Jonah (`1,080` words, 2 batches, `7.8 KB`)
+
+### Token usage & hard budget limit for future waves
+- **Observed spend:**
+  - Pilot (`041`, `010` — 6 batches / 3,107 words): `280,406` total tokens (`176,038` in / `104,368` out).
+  - Wave 1 (`001`–`005` — 62 of 63 batches / ~120k words): **`6,966,547` total tokens** (`3,746,428` in / `3,165,771` out / `54,348` cache read; ~`112k` tokens/batch). Batch `005_b0007` hit individual HTTP 429 quota on `Retry1`.
+- **Enforced limit (~30% of Wave 1):**
+  - `scripts/generate/lxx-syntax-workflow.py` now defaults to `max_tokens=2_100_000` (enforced via `with_budget`), `max_batches=16`, `batch_words=2200`, `concurrency=8`.
+  - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
+
+### Remaining work & exact restart steps
+- **Partial (1 book):** `005` Deuteronomy — **10/11 batches already checkpointed** in `.generate-cache/lxx-syntax/chunks/005/` (`1,048`/`1,161` sentences). Only `005_b0007` remains.
+- **Pending (50 books):** `472,627` words across works `006`, `008`, `011`–`040`, `042`–`059`.
+- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **21 budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words, starting with Wave 1: `["005", "006"]`).
+- **How to resume one wave in a future session:**
+  1. Ensure extracted Swete files exist (if `.generate-cache/lxx-syntax/extracted/` was cleared, regenerate deterministically with `npm run generate:lxx-syntax:extract`).
+  2. Pick the next wave from `scripts/generate/lxx-syntax-progress.json` (`restart_waves[i].works`) and run `run_workflow` with `ScriptPath=".../scripts/generate/lxx-syntax-workflow.py"` and `Args={"works": [...], "batch_words": 2200, "concurrency": 8, "max_batches": 16, "max_tokens": 2100000}`. Existing chunks in `.generate-cache/lxx-syntax/chunks/<work>/` are skipped automatically.
+  3. Compile newly completed books: `npm run generate:lxx-syntax:compile -- <work1> <work2> ...`
+  4. Update `scripts/generate/lxx-syntax-progress.json` and `docs/restart.md`, then run `npm run typecheck && npm run lint && npm run build && NODE_OPTIONS=--no-experimental-webstorage npm test` (Note: Node 26 requires `--no-experimental-webstorage` for Vitest + happy-dom `localStorage`, or use Node 22 via `.nvmrc`).
 
 ## Open issues
 

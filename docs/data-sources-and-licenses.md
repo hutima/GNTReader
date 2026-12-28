@@ -304,6 +304,36 @@ this harness:
   and lexicon search; the generated index drives the "Word study" section;
   Dodson/BDB supply the separate supplemental "Definition" row.
 
+### Greek OT (LXX) automated light syntax
+
+No complete open-licensed MACULA-style clause/role syntax treebank exists for
+the Septuagint (`UD_Ancient_Greek-PTNK` covers Genesis and Ruth only; GLAUx
+uses automated AGDT dependency parses with mixed per-work licenses). GNT Reader
+generates per-book, verse-fingerprinted light syntax files under
+`public/lxx-syntax/<work>.json` for all 57 active Swete works using the same
+9-role MACULA Greek taxonomy (`s`, `v`, `o`, `o2`, `io`, `p`, `vc`, `adv`,
+`aux`) and innermost clause IDs/rules:
+
+- Extraction (`npm run generate:lxx-syntax:extract`) uses the reader's own
+  `sweteDocumentToChapters` parser to segment Swete strictly within the
+  editor's sentence stops (`.`, `;`, `;`, `?`, `·`, `·`) and paragraph breaks
+  (chapter starts, headings, and Swete paragraph-initial capitals after
+  sentence stops; editorial `¶`/`§` collation marks excluded). Clauses may span
+  verses within a single Swete sentence but never cross a sentence or paragraph
+  boundary.
+- Tagging (`scripts/generate/lxx-syntax-workflow.py`) runs Gemini Flash agents
+  over extracted paragraphs/sentences with existing Swete morphology hints,
+  validates exact word counts and role codes (retrying invalid sentences), and
+  checkpoints chunks under `.generate-cache/lxx-syntax/chunks/`.
+- Compilation (`npm run generate:lxx-syntax:compile`) deterministically derives
+  each clause's constituent-order `clauseRule` (collapsing consecutive
+  duplicate role codes), validates each file against `LxxSyntaxSchema`, and
+  emits compact per-book JSON loaded lazily on demand and runtime-cached in
+  `src/sw.ts` (`CORPUS_CACHE = 'corpus-v9'`, excluded from precache).
+- Because these annotations are automated rather than hand-curated like
+  MACULA SBLGNT/WLC, `DetailPanel` labels LXX syntax rows
+  **Automated · provisional**.
+
 ### Regenerate Greek poetry layout
 
 Download the publisher's BSB Translation Tables TSV (input SHA-256
