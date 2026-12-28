@@ -71,9 +71,26 @@ describe('SearchPanel modes and scopes', () => {
     expect(list).toHaveTextContent('G746 - ἀρχή - beginning');
     expect(list).toHaveTextContent('ἀκατασκεύαστος - unformed');
 
+    // Left A-Z / A-Ω scroller is present
+    const scroller = screen.getByRole('navigation', { name: 'Jump to letter' });
+    expect(within(scroller).getByRole('button', { name: 'Α' })).toBeInTheDocument();
+
+    // Strong's words only checkbox filters out non-Strong's LXX-only lexemes
+    await user.click(screen.getByLabelText('Strong’s words only'));
+    expect(list).toHaveTextContent('G746 - ἀρχή - beginning');
+    expect(list).not.toHaveTextContent('ἀκατασκεύαστος');
+    await user.click(screen.getByLabelText('Strong’s words only'));
+
     await user.click(screen.getByRole('tab', { name: 'English gloss' }));
     const buttons = within(list).getAllByRole('button');
     expect(buttons.map((b) => b.textContent)).toEqual(['beginning', 'unformed']);
+    expect(within(scroller).getByRole('button', { name: 'B' })).toBeInTheDocument();
+    expect(within(scroller).getByRole('button', { name: 'U' })).toBeInTheDocument();
+
+    // Can toggle directly to Hebrew (OT only) from Greek mode
+    await user.click(screen.getByRole('tab', { name: 'Hebrew (OT only)' }));
+    await screen.findByText(/2 lexemes/);
+    expect(screen.queryByLabelText('Strong’s words only')).not.toBeInTheDocument();
   });
 
   it('hides All OT/NT in Hebrew mode and formats Hebrew lexemes as Strongs - root - gloss', async () => {
