@@ -1,8 +1,12 @@
 import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { clearGreekLexiconCache } from '@/io/greekLexicon';
 import { clearStrongsCache } from '@/io/strongs';
 import { clearWordStudyCache, type WordStudyData } from '@/io/wordstudy';
+import { useAppStore } from '@/state/store';
+import { GntLxxSection } from '@/ui/GntLxxSection';
+import { LxxWordStudySection } from '@/ui/LxxWordStudySection';
 import { WordStudySection } from '@/ui/WordStudySection';
 
 /**
@@ -82,11 +86,13 @@ afterEach(() => {
   vi.unstubAllGlobals();
   clearWordStudyCache();
   clearStrongsCache();
+  clearGreekLexiconCache();
 });
 
 beforeEach(() => {
   clearWordStudyCache();
   clearStrongsCache();
+  clearGreekLexiconCache();
 });
 
 describe('WordStudySection', () => {
@@ -214,4 +220,78 @@ it('combines verified Strong’s buckets in an LXX word study', async () => {
   const table = screen.getByRole('table');
   expect(within(table).getByText('said').closest('tr')).toHaveTextContent('4');
   expect(within(table).getByText('say').closest('tr')).toHaveTextContent('3');
+});
+
+describe('LXX and reverse GNT->LXX word study sections', () => {
+  function stubGreekLexicon() {
+    const shared = {
+      'nt:G746': [
+        'ἀρχή',
+        [55, [[40, 19, 4]], ['beginning'], ['nt:G746:noun|ἀρχή'], 'G0746', false],
+        [[
+          'lxx:noun|ἀρχή',
+          'ἀρχή',
+          'matched',
+          ['beginning'],
+          {
+            '001': [12, [[1, '1', '1']]],
+            '027': [5, [[110, '110', '10']]],
+          },
+        ]],
+      ],
+    };
+    const lxxOnly = {
+      'lxx:noun|στερέωμα': [
+        'στερέωμα',
+        null,
+        [[
+          'lxx:noun|στερέωμα',
+          'στερέωμα',
+          'unmatched',
+          ['firmament'],
+          { '001': [9, [[1, '1', '6']]] },
+        ]],
+      ],
+    };
+    vi.stubGlobal('fetch', async (input: RequestInfo | URL) => {
+      const url = new URL(String(input), 'http://localhost/');
+      if (url.pathname.endsWith('greek-lexicon-v1-shared.json')) {
+        return { ok: true, status: 200, json: async () => shared } as unknown as Response;
+      }
+      if (url.pathname.endsWith('greek-lexicon-v1-nt.json')) {
+        return { ok: true, status: 200, json: async () => ({}) } as unknown as Response;
+      }
+      if (url.pathname.endsWith('greek-lexicon-v1-lxx.json')) {
+        return { ok: true, status: 200, json: async () => lxxOnly } as unknown as Response;
+      }
+      return { ok: false, status: 404 } as Response;
+    });
+  }
+
+  it('renders native LXX word study counts, per-work bars, and navigable example passages', async () => {
+    stubGreekLexicon();
+    const navigate = vi.fn();
+    useAppStore.setState({ navigate } as never);
+    render(<LxxWordStudySection lexicalKey="noun|στερέωμα" />);
+
+    await screen.findByText((_, el) => el?.textContent === '9× across 1 LXX work');
+    const summary = screen.getByText('Example passages (1 work)');
+    await userEvent.click(summary);
+    const refBtn = await screen.findByRole('button', { name: 'Genesis 1:6' });
+    await userEvent.click(refBtn);
+    expect(navigate).toHaveBeenCalledWith('ot', 1, 1, '6', 'lxx');
+  });
+
+  it('renders reverse GNT -> Septuagint link and navigates to LXX passages', async () => {
+    stubGreekLexicon();
+    const navigate = vi.fn();
+    useAppStore.setState({ navigate } as never);
+    render(<GntLxxSection strong="746" />);
+
+    await screen.findByText('Also in the Septuagint');
+    expect(screen.getByText(/17 annotated occurrences across 2 works/)).toBeInTheDocument();
+    const refBtn = screen.getByRole('button', { name: 'Genesis 1:1' });
+    await userEvent.click(refBtn);
+    expect(navigate).toHaveBeenCalledWith('ot', 1, 1, '1', 'lxx');
+  });
 });

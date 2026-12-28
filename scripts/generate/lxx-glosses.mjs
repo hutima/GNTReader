@@ -62,17 +62,33 @@ function chooseGloss(index,lemma,pos) {
 
 function generateBook(index,morph,editorial = {},openLxx = {}) {
   const glossary={};
+  const sources={};
   let aligned=0,glossed=0;
   const ids=morph.entries.map(([lemma,,pos,confidence])=>{
     if(confidence==='low' || pos === 'unknown')return false;
     const key=greekLexicalKey(lemma,pos);
-    const gloss=editorial[key] ?? chooseGloss(index,lemma,pos) ?? openLxx[key];
+    let gloss;
+    let source;
+    if (editorial[key] !== undefined) {
+      gloss = editorial[key];
+      source = 'e';
+    } else {
+      const tbesg = chooseGloss(index,lemma,pos);
+      if (tbesg !== undefined) {
+        gloss = tbesg;
+        source = 't';
+      } else if (openLxx[key] !== undefined) {
+        gloss = openLxx[key];
+        source = 'o';
+      }
+    }
     if(!gloss)return false;
     glossary[key]=gloss;
+    sources[key]=source;
     return true;
   });
   for(const [,words] of Object.values(morph.verses))for(const id of words)if(id>0){aligned++;if(ids[id-1])glossed++;}
-  return {glossary:Object.fromEntries(Object.entries(glossary).sort(([a],[b])=>a<b?-1:a>b?1:0)),aligned,glossed};
+  return {glossary:Object.fromEntries(Object.entries(glossary).sort(([a],[b])=>a<b?-1:a>b?1:0)),sources,aligned,glossed};
 }
 
 export { buildLexicon, chooseGloss, generateBook };
@@ -89,22 +105,27 @@ async function main() {
   const destination = join(REPO_ROOT, 'src/io/lxx-glosses');
   mkdirSync(destination, { recursive: true });
   const combined = {};
+  const combinedSources = {};
   let totalAligned = 0;
   let totalGlossed = 0;
   for (const { work } of works) {
     const morph = LxxMorphologySchema.parse(JSON.parse(readFileSync(join(REPO_ROOT, 'public/lxx-morph', work + '.json'), 'utf8')));
     if (morph.work !== work || morph.textRevision !== LXX_REVISION || morph.annotationRevision !== LXX_MORPH_REVISION) throw new Error('Wrong morphology revision/work');
-    const { glossary, aligned, glossed } = generateBook(index, morph, editorial, openLxx);
+    const { glossary, sources, aligned, glossed } = generateBook(index, morph, editorial, openLxx);
     for (const [key, value] of Object.entries(glossary)) {
       if (combined[key] && combined[key] !== value) throw new Error('Conflicting dictionary gloss for ' + key);
       combined[key] = value;
+      combinedSources[key] = sources[key];
     }
     totalAligned += aligned;
     totalGlossed += glossed;
     console.log(work + ': ' + glossed + '/' + aligned + ' annotated words glossed (' + (100 * glossed / aligned).toFixed(1) + '%)');
   }
-  const sorted = Object.fromEntries(Object.entries(combined).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0));
+  const sortedEntries = Object.entries(combined).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0);
+  const sorted = Object.fromEntries(sortedEntries);
+  const sourceCodes = sortedEntries.map(([key]) => combinedSources[key]).join('');
   writeFileSync(join(destination, 'corpus.json'), JSON.stringify(sorted) + '\n');
+  writeFileSync(join(destination, 'sources.json'), JSON.stringify(sourceCodes) + '\n');
   console.log('corpus: ' + Object.keys(sorted).length + ' distinct lexemes, ' + totalGlossed + '/' + totalAligned + ' annotated words glossed (' + (100 * totalGlossed / totalAligned).toFixed(1) + '%)');
 }
 
