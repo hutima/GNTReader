@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Testament } from '@/domain/schema';
 import { booksOf } from '@/io/books';
 import { LXX_BOOKS } from '@/io/lxxBooks';
@@ -28,6 +28,11 @@ export function BookPicker({ initialEdition }: { initialEdition?: 'hebrew' | 'lx
   const goTo = (num: number, chapter: number) =>
     navigate(testament, num, chapter, undefined, edition === 'lxx' ? 'lxx' : 'hebrew');
   const [bookNum, setBookNum] = useState<number | null>(null);
+  const sheetRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (sheetRef.current) sheetRef.current.scrollTop = 0;
+  }, [bookNum, edition]);
 
   const { grabberProps, sheetStyle } = useSheetDrag(() => openPanel('none'));
 
@@ -36,6 +41,7 @@ export function BookPicker({ initialEdition }: { initialEdition?: 'hebrew' | 'lx
   return (
     <div className="sheet-backdrop" onClick={() => openPanel('none')}>
       <section
+        ref={sheetRef}
         className="panel-sheet"
         role="dialog"
         aria-label="Choose book and chapter"

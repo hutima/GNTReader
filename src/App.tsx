@@ -74,14 +74,14 @@ export default function App() {
             </button>
           ))}
         </div>
-        {!lxx && <button
+        <button
           type="button"
           className="icon-button"
           aria-label="Morphology search"
           onClick={() => openSearch()}
         >
           🔍
-        </button>}
+        </button>
         <button
           type="button"
           className="icon-button"
