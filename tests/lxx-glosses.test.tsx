@@ -171,4 +171,31 @@ describe('Swete dictionary glosses', () => {
     expect(onSelect).toHaveBeenCalledWith(known);
     expect(container.querySelector('.token.selected')).toBeInTheDocument();
   });
+
+  it('strips stray pilcrow and section symbols from LXX display without shifting token indices', () => {
+    const first = token({ id: 'w1', wordIndex: 1, surface: 'ἀρχῇ', lemma: 'ἀρχή' });
+    const third = token({ id: 'w3', wordIndex: 3, surface: 'λόγος', lemma: 'λόγος' });
+    const verse: ReadingVerse = {
+      id: 'marks', ref: 'Genesis 1:5', testament: 'ot', language: 'grc',
+      book: 'Genesis', bookNum: 1, chapter: 1, verse: 5, tokens: [first, third],
+      editionText: { label: '5', text: '§ἀρχῇ ¶ λόγος.¶', heading: '§Heading ¶' },
+    };
+    const { container } = render(
+      <VerseView
+        verse={verse}
+        mode="original"
+        selectedId={null}
+        selectedClauseId={null}
+        syntaxOn={false}
+        vocabOn={false}
+        holdToSelect={true}
+        knownLexemes={new Set()}
+        knownParses={new Set()}
+        onMark={vi.fn()}
+        onSelect={vi.fn()}
+      />,
+    );
+    expect(container.querySelector('.lxx-heading')?.textContent).toBe('Heading');
+    expect(container.querySelector('.verse > .grc:not(.lxx-heading)')?.textContent).toBe('ἀρχῇ λόγος.');
+  });
 });

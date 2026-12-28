@@ -1,4 +1,4 @@
-import { Fragment, memo } from 'react';
+import { Fragment, memo, type ReactNode } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { lxxOpeningText } from '@/io/lxx';
 import { lxxContextTokens } from '@/io/lxxContextGlosses';
@@ -11,6 +11,10 @@ import { roleClass } from './syntax';
 import { isKnown } from './vocab';
 
 const lineIndents: Readonly<Partial<Record<string, number>>> = { ...poetryLayout, ...hebrewPoetryLayout };
+
+function stripLxxEditorialMarks(s: string): string {
+  return s.replace(/[¶§]/gu, '');
+}
 
 function lineIndent(token: ReadingToken | undefined): number | undefined {
   return token?.sourceRef && token.subIndex === 0 ? lineIndents[token.sourceRef] : undefined;
@@ -83,37 +87,43 @@ export const VerseView = memo(function VerseView({
     const longPressAction = holdToSelect ? 'select' : vocabActive ? 'mark' : 'gloss';
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
-        {heading && <span className="lxx-heading grc">{heading}</span>}
+        {heading && <span className="lxx-heading grc">{stripLxxEditorialMarks(heading).replace(/\s+/gu, ' ').trim()}</span>}
         <sup className="verse-num">{label}</sup>
         <span className="grc">
-          {tokens.size ? display.split(' ').map((sourceChunk, index) => {
-            const chunk = index === 0 ? sourceChunk.slice(markerLength) : sourceChunk;
-            const token = tokens.get(index + 1);
-            const parts = token && lxxWordParts(chunk);
-            const markable = Boolean(token?.lxxAnnotation && token.lxxAnnotation.confidence !== 'low');
-            return (
-              <Fragment key={index}>
-                {index > 0 && ' '}
-                {token && parts ? (
-                  <>
-                    {parts.before}
-                    <TokenSpan
-                      token={token}
-                      printedSurface={parts.printed}
-                      mode={mode}
-                      selected={token.id === selectedId}
-                      known={vocabOn && markable && isKnown(token, knownLexemes, knownParses)}
-                      longPressAction={markable ? longPressAction : 'select'}
-                      doubleTapMark={vocabOn && markable}
-                      onMark={markable ? onMark : undefined}
-                      onSelect={onSelect}
-                    />
-                    {parts.after}
-                  </>
-                ) : chunk}
-              </Fragment>
-            );
-          }) : display.slice(markerLength).trimStart()}
+          {tokens.size ? (() => {
+            const rendered: ReactNode[] = [];
+            display.split(' ').forEach((sourceChunk, index) => {
+              const rawChunk = index === 0 ? sourceChunk.slice(markerLength) : sourceChunk;
+              const chunk = stripLxxEditorialMarks(rawChunk);
+              if (!chunk) return;
+              const token = tokens.get(index + 1);
+              const parts = token && lxxWordParts(chunk);
+              const markable = Boolean(token?.lxxAnnotation && token.lxxAnnotation.confidence !== 'low');
+              if (rendered.length > 0) rendered.push(' ');
+              rendered.push(
+                <Fragment key={index}>
+                  {token && parts ? (
+                    <>
+                      {parts.before}
+                      <TokenSpan
+                        token={token}
+                        printedSurface={parts.printed}
+                        mode={mode}
+                        selected={token.id === selectedId}
+                        known={vocabOn && markable && isKnown(token, knownLexemes, knownParses)}
+                        longPressAction={markable ? longPressAction : 'select'}
+                        doubleTapMark={vocabOn && markable}
+                        onMark={markable ? onMark : undefined}
+                        onSelect={onSelect}
+                      />
+                      {parts.after}
+                    </>
+                  ) : chunk}
+                </Fragment>,
+              );
+            });
+            return rendered;
+          })() : stripLxxEditorialMarks(display.slice(markerLength)).replace(/\s+/gu, ' ').trimStart()}
         </span>{' '}
       </span>
     );
