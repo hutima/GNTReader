@@ -74,19 +74,18 @@ const jeremiah = [
 ];
 
 interface ChapterStart {
+  bookNum?: number;
   chapter: number;
   verse?: number;
 }
 
-/** Chapter opening, with explicit verse targets where Greek combines chapters. */
+/** Chapter opening, with explicit book/verse targets where Hebrew and Greek differ. */
 export function counterpartStart(
   bookNum: number,
   chapter: number,
   from: OtEdition,
 ): ChapterStart | undefined {
   const towardGreek = from === 'hebrew';
-  if (bookNum === 1 || (bookNum === 32 && chapter >= 1 && chapter <= 4) ||
-      (bookNum === 35 && chapter >= 1 && chapter <= 3)) return { chapter };
   if (bookNum === 36) {
     if (chapter === 1 || chapter === 2) return { chapter };
     // The Greek chapter starts with Nineveh (WLC 2:15); the WLC chapter
@@ -133,5 +132,66 @@ export function counterpartStart(
     const index = jeremiah.indexOf(chapter);
     return index === -1 ? undefined : { chapter: index + 25 };
   }
-  return undefined;
+  if (bookNum === 29) {
+    // Joel: Hebrew has 4 chapters (ch. 3 = LXX 2:28-32, ch. 4 = LXX 3).
+    if (towardGreek) {
+      if (chapter === 1 || chapter === 2) return { chapter };
+      if (chapter === 3) return { chapter: 2, verse: 28 };
+      if (chapter === 4) return { chapter: 3 };
+      return undefined;
+    }
+    if (chapter === 1 || chapter === 2) return { chapter };
+    if (chapter === 3) return { chapter: 4 };
+    return undefined;
+  }
+  if (bookNum === 39) {
+    // Malachi: Hebrew has 3 chapters (Heb 3:19-24 = LXX 4:1-6).
+    if (towardGreek) {
+      return chapter >= 1 && chapter <= 3 ? { chapter } : undefined;
+    }
+    if (chapter >= 1 && chapter <= 3) return { chapter };
+    if (chapter === 4) return { chapter: 3, verse: 19 };
+    return undefined;
+  }
+  // Cross-book canonical counterparts:
+  // Judges (7) <-> Judges Alexandrinus (1008)
+  if (bookNum === 7 && towardGreek) {
+    return chapter >= 1 && chapter <= 21 ? { bookNum: 1008, chapter } : undefined;
+  }
+  if (bookNum === 1008 && !towardGreek) {
+    return chapter >= 1 && chapter <= 21 ? { bookNum: 7, chapter } : undefined;
+  }
+  // Ezra (15, ch 1-10) + Nehemiah (16, ch 1-13) <-> 2 Esdras (1018, ch 1-23)
+  if (bookNum === 15 && towardGreek) {
+    return chapter >= 1 && chapter <= 10 ? { bookNum: 1018, chapter } : undefined;
+  }
+  if (bookNum === 16 && towardGreek) {
+    return chapter >= 1 && chapter <= 13 ? { bookNum: 1018, chapter: chapter + 10 } : undefined;
+  }
+  if (bookNum === 1018 && !towardGreek) {
+    if (chapter >= 1 && chapter <= 10) return { bookNum: 15, chapter };
+    if (chapter >= 11 && chapter <= 23) return { bookNum: 16, chapter: chapter - 10 };
+    return undefined;
+  }
+  // Daniel (27) <-> Daniel Old Greek (1056) / Daniel Theodotion (1057)
+  if (bookNum === 27 && towardGreek) {
+    return chapter >= 1 && chapter <= 12 ? { bookNum: 1057, chapter } : undefined;
+  }
+  if ((bookNum === 1056 || bookNum === 1057) && !towardGreek) {
+    return chapter >= 1 && chapter <= 12 ? { bookNum: 27, chapter } : undefined;
+  }
+  // All remaining canonical OT books sharing a bookNum (including 1-2 Samuel <->
+  // 1-2 Kingdoms [9, 10], 1-2 Kings <-> 3-4 Kingdoms [11, 12], Pentateuch,
+  // Chronicles, Esther 1-10, Job, Proverbs 1-29, Ecclesiastes, Song, Isaiah,
+  // Lamentations, Ezekiel, and Minor Prophets).
+  const targetBook = towardGreek
+    ? LXX_BOOKS.find((entry) => entry.num === bookNum)
+    : bookInfo('ot', bookNum);
+  const sourceBook = towardGreek
+    ? bookInfo('ot', bookNum)
+    : LXX_BOOKS.find((entry) => entry.num === bookNum);
+  if (!targetBook || !sourceBook) return undefined;
+  if (chapter < 1 || chapter > sourceBook.chapters) return undefined;
+  if (chapter > targetBook.chapters) return undefined;
+  return { chapter };
 }

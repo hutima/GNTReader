@@ -32,7 +32,7 @@ export default function App() {
     if (next === edition) return;
     const target = counterpartStart(bookNum, useAppStore.getState().visibleChapter, edition);
     if (target) {
-      navigate('ot', bookNum, target.chapter, target.verse, next);
+      navigate('ot', target.bookNum ?? bookNum, target.chapter, target.verse, next);
     } else {
       setPickerEdition(next);
       openPanel('picker');
@@ -60,20 +60,22 @@ export default function App() {
             : 'GNT Reader'} <span className="chev">▾</span>
         </button>
         <div className="header-spacer" />
-        <div className="segmented compact" role="tablist" aria-label="Display mode">
-          {MODES.map((m) => (
-            <button
-              key={m.id}
-              type="button"
-              role="tab"
-              aria-selected={displayMode === m.id}
-              className={displayMode === m.id ? 'on' : ''}
-              onClick={() => setDisplayMode(m.id)}
-            >
-              {m.label}
-            </button>
-          ))}
-        </div>
+        {testament !== 'ot' && (
+          <div className="segmented compact" role="tablist" aria-label="Display mode">
+            {MODES.map((m) => (
+              <button
+                key={m.id}
+                type="button"
+                role="tab"
+                aria-selected={displayMode === m.id}
+                className={displayMode === m.id ? 'on' : ''}
+                onClick={() => setDisplayMode(m.id)}
+              >
+                {m.label}
+              </button>
+            ))}
+          </div>
+        )}
         <button
           type="button"
           className="icon-button"
@@ -109,6 +111,21 @@ export default function App() {
             ))}
           </div>
           {lxx && <span className="ot-edition-label">Swete</span>}
+          <div className="header-spacer" />
+          <div className="segmented compact" role="tablist" aria-label="Display mode">
+            {MODES.map((m) => (
+              <button
+                key={m.id}
+                type="button"
+                role="tab"
+                aria-selected={displayMode === m.id}
+                className={displayMode === m.id ? 'on' : ''}
+                onClick={() => setDisplayMode(m.id)}
+              >
+                {m.label}
+              </button>
+            ))}
+          </div>
         </div>
       )}
 

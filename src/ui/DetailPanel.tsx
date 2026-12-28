@@ -150,7 +150,9 @@ export function DetailPanel() {
               ? <span className="definition-source">— GNT Reader</span>
               : glossSource === 'openlxx'
                 ? <a className="definition-source" href={OPEN_LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">— Open LXX (CC0)</a>
-                : <a className="definition-source" href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">— STEPBible.org / Tyndale House</a>}
+                : glossSource === 'tbesg'
+                  ? <a className="definition-source" href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">— STEPBible.org / Tyndale House</a>
+                  : <span className="definition-source">— transliterated</span>}
             </dd>
           </div>
         )}

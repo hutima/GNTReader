@@ -6,6 +6,7 @@ import { lxxContextTokens } from '@/io/lxxContextGlosses';
 import {
   inlineLxxGlossForToken, inlineLxxProvisionalGlossForToken,
   lxxGlossForToken, lxxGlossSource, lxxProvisionalGlossForToken,
+  transliterateGreekProperNoun,
 } from '@/io/lxxGlosses';
 import { VerseView } from '@/ui/VerseView';
 
@@ -38,6 +39,9 @@ describe('Swete dictionary glosses', () => {
     expect(lxxGlossSource('noun|ἀρχή')).toBe('tbesg');
     expect(lxxGlossSource('verb|πορεύομαι')).toBe('editorial');
     expect(lxxGlossSource('noun|ἄγνωστον-missing-key')).toBeUndefined();
+    expect(transliterateGreekProperNoun('Ἱεροσόλυμα')).toBe('Hierosolyma');
+    expect(transliterateGreekProperNoun('Χερουβίμ')).toBe('Cheroubim');
+    expect(lxxGlossForToken(token({ lemma: 'Ζαβουλών-unlisted', pos: 'propernoun' }))).toBe('Zaboulon-unlisted');
   });
 
   it('shows one inline gloss while keeping the dictionary senses', () => {
