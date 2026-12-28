@@ -1,6 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { LXX_BOOKS, LXX_REVISION, LXX_SOURCE, counterpartStart, lxxBookUrl } from '@/io/lxxBooks';
-import { sweteXmlToChapters } from '@/io/lxx';
+import { sweteBookInfoFromDocument, sweteXmlToChapters } from '@/io/lxx';
+import { parseXml } from '@/io/lowfat';
 import { lxxVerseFingerprint, LXX_MORPH_REVISION } from '@/io/lxxMorphology';
 import { chapterCacheKey } from '@/persistence/db';
 import { chapterKey, clearMemoryCache, loadChapter } from '@/io/sources';
@@ -181,5 +182,60 @@ describe('Swete reading edition', () => {
     expect(counterpartStart(24, 38, 'lxx')).toEqual({ chapter: 31 });
     expect(counterpartStart(24, 46, 'hebrew')).toEqual({ chapter: 26, verse: 2 });
     expect(counterpartStart(2, 1, 'hebrew')).toBeUndefined();
+  });
+
+  it('handles Isaiah 32:head verse divisions as headings on the following verse', () => {
+    const xml = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body><div type="edition">
+      <div subtype="chapter" n="32">
+        <div subtype="verse" n="head"><p>Τάδε λέγει Κύριος</p></div>
+        <div subtype="verse" n="1"><p>ἰδοὺ γὰρ βασιλεὺς</p></div>
+      </div>
+    </div></body></text></TEI>`;
+    const book = sweteBookInfoFromDocument(parseXml(xml), { num: 23, name: 'Isaiah', abbr: 'Isa' });
+    expect(book.chapterLabels).toEqual(['32']);
+    const [chapter] = sweteXmlToChapters(xml, book);
+    expect(chapter!.verses).toHaveLength(1);
+    expect(chapter!.verses[0]).toMatchObject({
+      ref: 'Isaiah 32:1',
+      editionText: { label: '1', heading: 'Τάδε λέγει Κύριος', text: 'ἰδοὺ γὰρ βασιλεὺς' },
+    });
+  });
+
+  it('parses chapterless works like Letter of Jeremiah with native verse-only references', () => {
+    const xml = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body><div type="edition">
+      <head>ΕΠΙΣΤΟΛΗ ΙΕΡΕΜΙΟΥ</head>
+      <p>Ἀντίγραφον ἐπιστολῆς</p>
+      <div subtype="verse" n="1"><p>Διὰ τὰς ἁμαρτίας</p></div>
+      <div subtype="verse" n="2"><p>εἰσελθόντες οὖν</p></div>
+    </div></body></text></TEI>`;
+    const book = sweteBookInfoFromDocument(parseXml(xml), { num: 1052, name: 'Letter of Jeremiah', abbr: 'EpJer' });
+    expect(book).toMatchObject({ chapters: 1, chapterLabels: [''] });
+    const [chapter] = sweteXmlToChapters(xml, book);
+    expect(chapter!.chapterLabel).toBe('');
+    expect(chapter!.verses.map((v) => ({ ref: v.ref, heading: v.editionText?.heading, text: v.editionText?.text }))).toEqual([
+      { ref: 'Letter of Jeremiah 1', heading: 'Ἀντίγραφον ἐπιστολῆς', text: 'Διὰ τὰς ἁμαρτίας' },
+      { ref: 'Letter of Jeremiah 2', heading: '', text: 'εἰσελθόντες οὖν' },
+    ]);
+  });
+
+  it('parses Odes IVa/IVb labels and verseless poetic divisions like Ode 14', () => {
+    const xml = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body><div type="edition">
+      <div subtype="chapter" n="iva"><div subtype="verse" n="1"><p>Κύριε εἰσακήκοα</p></div></div>
+      <div subtype="chapter" n="ivb"><div subtype="verse" n="9"><p>ποταμῶν ῥαγήσεται</p></div></div>
+      <div subtype="chapter" n="14">
+        <head>XIV</head>
+        <lg><l>Ὕμνος ἑωθινός.</l><l>Δόξα ἐν ὑψίστοις θεῷ,</l></lg>
+        <lg><l>καὶ ἐπὶ γῆς εἰρήνη,</l></lg>
+      </div>
+    </div></body></text></TEI>`;
+    const book = sweteBookInfoFromDocument(parseXml(xml), { num: 1028, name: 'Odes', abbr: 'Odes' });
+    expect(book.chapterLabels).toEqual(['iva', 'ivb', '14']);
+    const chapters = sweteXmlToChapters(xml, book);
+    expect(chapters.map((c) => c.chapterLabel)).toEqual(['iva', 'ivb', '14']);
+    expect(chapters[2]!.verses.map((v) => [v.ref, v.editionText?.text])).toEqual([
+      ['Odes 14:1', 'Ὕμνος ἑωθινός.'],
+      ['Odes 14:2', 'Δόξα ἐν ὑψίστοις θεῷ,'],
+      ['Odes 14:3', 'καὶ ἐπὶ γῆς εἰρήνη,'],
+    ]);
   });
 });

@@ -224,13 +224,14 @@ export function alignLxxMorphology(
     for (const verse of chapter.verses) {
       if (!verse.editionText) continue;
       const { label, text, display } = verse.editionText;
-      const ref = `${chapter.chapterLabel ?? chapter.chapter}:${label}`;
+      const chapterLabel = chapter.chapterLabel ?? String(chapter.chapter);
+      const ref = chapterLabel ? `${chapterLabel}:${label}` : label;
       const surfaces = (display ?? text).split(' ').map((chunk) => lxxWordParts(chunk)?.word ?? '');
       const keys = surfaces.map(comparison);
       const accented = surfaces.map(spelling);
       words += surfaces.filter(Boolean).length;
       const trigrams = uniqueTrigrams(keys);
-      const direct = byRef.get(ref);
+      const direct = byRef.get(ref) ?? (!chapterLabel ? byRef.get(`1:${label}`) : undefined);
       let selected = direct;
       let pairs: Pair[] = [];
       const sameReference = direct == null ? undefined : source[direct];

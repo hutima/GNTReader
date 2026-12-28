@@ -197,8 +197,8 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
   }),
   entry({
     work: '028', name: 'Odes', abbr: 'Odes', annotations: 'odes',
-    state: 'blocked', blockReason: 'parser',
-    note: 'Odes IVa and IVb and the division at Ode XIV require structural handling.',
+    state: 'pending',
+    note: 'Parser supports Odes IVa/IVb labels and verseless Ode XIV lines. Review before release.',
   }),
   entry({ work: '029', name: 'Proverbs', abbr: 'Prov', annotations: 'proverbs', state: 'pending', note: 'Review before release.' }),
   entry({
@@ -318,8 +318,8 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
   entry({ work: '047', name: 'Malachi', abbr: 'Mal', annotations: 'malachi', state: 'pending', note: 'Review before release.' }),
   entry({
     work: '048', name: 'Isaiah', abbr: 'Isa', annotations: 'isaiah',
-    state: 'blocked', blockReason: 'parser',
-    note: 'At 32:1 the TEI has a preceding verse division labeled head. Handle it as a heading. The grc2 file is Ottley’s edition.',
+    state: 'pending',
+    note: 'Parser handles 32:head as a heading on 32:1. The grc2 file is Ottley’s edition. Review before release.',
   }),
   entry({
     work: '049', name: 'Jeremiah', abbr: 'Jer', annotations: 'jeremiah-lxx',
@@ -359,8 +359,8 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
   entry({ work: '051', name: 'Lamentations', abbr: 'Lam', annotations: 'lamentations', state: 'pending', note: 'Review before release.' }),
   entry({
     work: '052', name: 'Letter of Jeremiah', abbr: 'EpJer', annotations: 'letter-of-jeremiah',
-    state: 'blocked', blockReason: 'parser',
-    note: 'Swete puts 72 verse divisions directly under the work. Support a chapterless native reference.',
+    state: 'pending',
+    note: 'Parser supports chapterless native references (72 verses + superscription). Review before release.',
   }),
   entry({ work: '053', name: 'Ezekiel', abbr: 'Ezek', annotations: 'ezekiel', state: 'pending', note: 'Review before release.' }),
   entry({ work: '054', name: 'Susanna (Old Greek)', abbr: 'Sus-OG', annotations: 'susanna', state: 'pending', note: 'Separate Old Greek work.' }),
