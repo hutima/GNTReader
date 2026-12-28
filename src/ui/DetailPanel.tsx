@@ -13,7 +13,7 @@ import {
 import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { useIsMobile } from './useViewport';
-import { describeMorph, displayGloss, expandLxxParsing, morphChips, posHelp, posLabel } from './morph';
+import { chipHelp, describeMorph, displayGloss, expandLxxParsing, morphChips, posHelp, posLabel } from './morph';
 import { HelpTerm } from './HelpTerm';
 import { useSheetDrag } from './useSheetDrag';
 import { humanizeClauseRule, roleClass, roleLabel } from './syntax';
@@ -46,6 +46,11 @@ export function DetailPanel() {
   const { grabberProps, sheetStyle } = useSheetDrag(() => selectToken(null));
   const [entry, setEntry] = useState<StrongsEntry | null>(null);
   const [definition, setDefinition] = useState<SupplementalDefinition | null>(null);
+  const [activeChip, setActiveChip] = useState<string | null>(null);
+
+  useEffect(() => {
+    setActiveChip(null);
+  }, [token?.id]);
 
   useEffect(() => {
     setEntry(null);
@@ -243,14 +248,41 @@ export function DetailPanel() {
         <div className="row">
           <dt>Parsing</dt>
           <dd>
-            {contextual ? 'Unverified' : lxx ? (expandLxxParsing(lxx.parsing) || '—') : chips.length ? (
-              <span className="chips">
-                {chips.map((c, i) => (
-                  <span key={i} className="chip">
-                    {c}
+            {contextual ? 'Unverified' : chips.length ? (
+              <>
+                <span className="chips">
+                  {chips.map((c, i) => {
+                    const help = chipHelp(c);
+                    const isOpen = activeChip === c;
+                    return help ? (
+                      <button
+                        key={`${c}-${i}`}
+                        type="button"
+                        className={`chip chip-btn${isOpen ? ' active' : ''}`}
+                        title={help}
+                        aria-expanded={isOpen}
+                        onClick={() => setActiveChip(isOpen ? null : c)}
+                      >
+                        {c}
+                      </button>
+                    ) : (
+                      <span key={`${c}-${i}`} className="chip">
+                        {c}
+                      </span>
+                    );
+                  })}
+                </span>
+                {activeChip && chipHelp(activeChip) && (
+                  <span className="help-note" role="note">
+                    {chipHelp(activeChip)}
                   </span>
-                ))}
-              </span>
+                )}
+                {lxx && expandLxxParsing(lxx.parsing) && (
+                  <span className="lxx-parse-expanded">{expandLxxParsing(lxx.parsing)}</span>
+                )}
+              </>
+            ) : lxx ? (
+              expandLxxParsing(lxx.parsing) || '—'
             ) : (
               '—'
             )}

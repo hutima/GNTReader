@@ -4,7 +4,10 @@ import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 import App from '@/App';
+import type { ReadingToken } from '@/domain/schema';
+import { LXX_SOURCE } from '@/io/lxxBooks';
 import { clearMemoryCache } from '@/io/sources';
+import { chipHelp, morphChips } from '@/ui/morph';
 
 /**
  * The part-of-speech / morph-code help terms must be tappable: on touch there
@@ -58,5 +61,29 @@ describe('detail-panel help terms', () => {
     expect(detail).not.toHaveTextContent('Names a person, place, thing');
     await user.click(term);
     expect(detail).toHaveTextContent('Names a person, place, thing, or idea.');
+
+    // Tapping a parsing chip (e.g. "dat") reveals its concise definition.
+    const datChip = within(detail).getByRole('button', { name: 'dat' });
+    await user.click(datChip);
+    expect(detail).toHaveTextContent(/Dative case/i);
+  });
+
+  it('aligns LXX parsing chips with NT Greek and explains Greek and Hebrew terms', () => {
+    const lxxVerb: ReadingToken = {
+      id: 'lxx-1', sourceId: LXX_SOURCE, testament: 'ot', language: 'grc',
+      book: 'Jonah', bookNum: 32, chapter: 1, verse: 2, wordIndex: 1, subIndex: 0,
+      surface: 'Ἀνάστηθι', lemma: 'ἀνίστημι', pos: 'verb', provenance: 'converted',
+      lxxAnnotation: { parsing: 'aor imperat act 2nd sg', confidence: 'high', verseLabel: '2' },
+    };
+    const lxxNoun: ReadingToken = {
+      ...lxxVerb, id: 'lxx-2', surface: 'ἀρχῇ', lemma: 'ἀρχή', pos: 'noun',
+      lxxAnnotation: { parsing: 'fem dat sg', confidence: 'high', verseLabel: '1' },
+    };
+    expect(morphChips(lxxVerb)).toEqual(['aor', 'act', 'impv', '2', 'sg']);
+    expect(morphChips(lxxNoun)).toEqual(['dat', 'f', 'sg']);
+    expect(chipHelp('dat')).toMatch(/Dative case/i);
+    expect(chipHelp('qatal')).toMatch(/Qatal/i);
+    expect(chipHelp('hiphil')).toMatch(/Hiphil/i);
+    expect(chipHelp('cstr')).toMatch(/Construct state/i);
   });
 });
