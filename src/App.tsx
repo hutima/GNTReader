@@ -14,8 +14,7 @@ import { UpdateModal } from '@/ui/UpdateModal';
 
 const MODES = [
   { id: 'original', label: 'Original' },
-  { id: 'gloss', label: 'Gloss' },
-  { id: 'both', label: 'Both' },
+  { id: 'both', label: 'Gloss' },
 ] as const;
 
 export default function App() {

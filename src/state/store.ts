@@ -39,6 +39,7 @@ const HOLD_SELECT_KEY = 'gr:holdToSelect';
 const KNOWN_LEX_KEY = 'gr:knownLexemes';
 const KNOWN_PARSE_KEY = 'gr:knownParses';
 const TUTORIAL_KEY = 'gr:tutorialSeen';
+const LXX_BRACKETS_KEY = 'gr:lxxBrackets';
 
 export type KnownScope = 'lexeme' | 'parse';
 
@@ -65,11 +66,22 @@ function loadPosition(): z.infer<typeof PositionSchema> {
 function loadMode(): DisplayMode {
   try {
     const raw = localStorage.getItem(MODE_KEY);
-    if (raw) return DisplayModeSchema.parse(raw);
+    if (raw) {
+      const parsed = DisplayModeSchema.parse(raw);
+      return parsed === 'gloss' ? 'both' : parsed;
+    }
   } catch {
     /* fall through to default */
   }
   return 'both';
+}
+
+function loadLxxBrackets(): boolean {
+  try {
+    return localStorage.getItem(LXX_BRACKETS_KEY) === 'on';
+  } catch {
+    return false;
+  }
 }
 
 function loadTheme(): ThemeChoice {
@@ -250,6 +262,8 @@ interface AppState {
   vocabMarkLexeme: boolean;
   /** Native text selection; off restores hold-to-mark / reveal-gloss. */
   holdToSelect: boolean;
+  /** Render Swete LXX restoration brackets literally (off = render as italics). */
+  lxxBrackets: boolean;
   /** Known dictionary headwords (lexeme keys) and known exact forms (parse keys). */
   knownLexemes: Set<string>;
   knownParses: Set<string>;
@@ -280,6 +294,7 @@ interface AppState {
   setVocabMode(on: boolean): void;
   setVocabMarkLexeme(on: boolean): void;
   setHoldToSelect(on: boolean): void;
+  setLxxBrackets(on: boolean): void;
   markKnown(scope: KnownScope, key: string): void;
   unmarkKnown(scope: KnownScope, key: string): void;
   resetKnown(): void;
@@ -322,6 +337,7 @@ export const useAppStore = create<AppState>((set) => ({
   vocabMode: loadVocab(),
   vocabMarkLexeme: loadVocabMarkLexeme(),
   holdToSelect: loadHoldToSelect(),
+  lxxBrackets: loadLxxBrackets(),
   knownLexemes: loadKnownSet(KNOWN_LEX_KEY),
   knownParses: loadKnownSet(KNOWN_PARSE_KEY),
   tutorialSeen: tutorialSeenInitial,
@@ -389,6 +405,10 @@ export const useAppStore = create<AppState>((set) => ({
   setVocabMode(on) {
     safeSet(VOCAB_KEY, on ? 'on' : 'off');
     set({ vocabMode: on });
+  },
+  setLxxBrackets(on) {
+    safeSet(LXX_BRACKETS_KEY, on ? 'on' : 'off');
+    set({ lxxBrackets: on });
   },
   setHoldToSelect(on) {
     safeSet(HOLD_SELECT_KEY, on ? 'on' : 'off');

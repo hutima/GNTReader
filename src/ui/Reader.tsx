@@ -64,6 +64,7 @@ export function Reader() {
   const clearTargetVerse = useAppStore((s) => s.clearTargetVerse);
   const syntaxHighlight = useAppStore((s) => s.syntaxHighlight);
   const holdToSelect = useAppStore((s) => s.holdToSelect);
+  const lxxBrackets = useAppStore((s) => s.lxxBrackets);
   const vocabMode = useAppStore((s) => s.vocabMode);
   const vocabMarkLexeme = useAppStore((s) => s.vocabMarkLexeme);
   const knownLexemes = useAppStore((s) => s.knownLexemes);
@@ -494,23 +495,38 @@ export function Reader() {
                 className={`verses mode-${mode}`}
                 lang={data.language === 'hbo' ? 'he' : 'el'}
               >
-                {data.verses.map((v, index) => (
-                  <VerseView
-                    key={v.id}
-                    verse={v}
-                    atChapterStart={index === 0}
-                    mode={mode}
-                    selectedId={selectedToken?.id ?? null}
-                    selectedClauseId={selectedClauseId}
-                    syntaxOn={syntaxHighlight}
-                    vocabOn={vocabMode}
-                    holdToSelect={holdToSelect}
-                    knownLexemes={knownLexemes}
-                    knownParses={knownParses}
-                    onMark={toggleKnown}
-                    onSelect={selectToken}
-                  />
-                ))}
+                {(() => {
+                  let inBracket = false;
+                  return data.verses.map((v, index) => {
+                    const startsInBracket = inBracket;
+                    if (v.editionText) {
+                      const raw = v.editionText.display ?? v.editionText.text;
+                      for (const ch of raw) {
+                        if (ch === '[') inBracket = true;
+                        else if (ch === ']') inBracket = false;
+                      }
+                    }
+                    return (
+                      <VerseView
+                        key={v.id}
+                        verse={v}
+                        atChapterStart={index === 0}
+                        lxxBrackets={lxxBrackets}
+                        startsInBracket={startsInBracket}
+                        mode={mode}
+                        selectedId={selectedToken?.id ?? null}
+                        selectedClauseId={selectedClauseId}
+                        syntaxOn={syntaxHighlight}
+                        vocabOn={vocabMode}
+                        holdToSelect={holdToSelect}
+                        knownLexemes={knownLexemes}
+                        knownParses={knownParses}
+                        onMark={toggleKnown}
+                        onSelect={selectToken}
+                      />
+                    );
+                  });
+                })()}
               </p>
             </article>
           ))}

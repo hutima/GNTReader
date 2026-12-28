@@ -88,9 +88,9 @@ describe('reader UI smoke', () => {
       expect(detail).toHaveTextContent('beginning, origin, first cause or authority. — Dodson');
     });
 
-    // Gloss mode: token text becomes the gloss…
+    // Gloss mode stacks the English gloss beneath the original text…
     await user.click(screen.getByRole('tab', { name: 'Gloss' }));
-    expect(screen.queryAllByText('Ἐν')).toHaveLength(0);
+    expect(screen.getAllByText('Ἐν').length).toBeGreaterThan(0);
     expect(screen.getAllByText('In [the]').length).toBeGreaterThan(0);
     // …and the selection (detail panel) survives the mode switch.
     expect(screen.getByRole('complementary', { name: 'Word details' })).toHaveTextContent('G746');

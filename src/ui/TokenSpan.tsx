@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from 'react';
+import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { ReadingToken } from '@/domain/schema';
 import type { DisplayMode } from '@/state/store';
 import { inlineLxxGlossForToken, inlineLxxProvisionalGlossForToken } from '@/io/lxxGlosses';
@@ -6,7 +6,7 @@ import { displayGloss } from './morph';
 
 interface Props {
   token: ReadingToken;
-  printedSurface?: string;
+  printedSurface?: ReactNode;
   mode: DisplayMode;
   selected: boolean;
   /** Syntax-role highlight class when this token is in the selected clause. */

@@ -1,6 +1,7 @@
 import { Fragment, memo, type ReactNode } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { lxxOpeningText } from '@/io/lxx';
+import { LXX_SOURCE } from '@/io/lxxBooks';
 import { lxxContextTokens } from '@/io/lxxContextGlosses';
 import { lxxWordParts } from '@/io/lxxMorphology';
 import type { DisplayMode } from '@/state/store';
@@ -14,6 +15,42 @@ const lineIndents: Readonly<Partial<Record<string, number>>> = { ...poetryLayout
 
 function stripLxxEditorialMarks(s: string): string {
   return s.replace(/[¶§]/gu, '');
+}
+
+function renderBracketedSegment(
+  segment: string,
+  state: { inBracket: boolean },
+  showBrackets: boolean,
+): ReactNode {
+  if (showBrackets) return segment;
+  if (!segment.includes('[') && !segment.includes(']')) {
+    return state.inBracket ? <em className="lxx-restored">{segment}</em> : segment;
+  }
+  const nodes: ReactNode[] = [];
+  let buf = '';
+  let key = 0;
+  const flush = (italic: boolean) => {
+    if (!buf) return;
+    nodes.push(italic ? <em key={key++} className="lxx-restored">{buf}</em> : buf);
+    buf = '';
+  };
+  for (const ch of segment) {
+    if (ch === '[') {
+      flush(state.inBracket);
+      state.inBracket = true;
+    } else if (ch === ']') {
+      flush(true);
+      state.inBracket = false;
+    } else {
+      buf += ch;
+    }
+  }
+  flush(state.inBracket);
+  return nodes.length === 1 ? nodes[0] : nodes;
+}
+
+function isSentenceBreak(chunk: string): boolean {
+  return /[.·;:?!]$/u.test(chunk.replace(/[[\]»”’'")]*$/u, ''));
 }
 
 function lineIndent(token: ReadingToken | undefined): number | undefined {
@@ -38,6 +75,8 @@ function splitVerseLines(tokens: ReadingToken[]) {
 interface Props {
   verse: ReadingVerse;
   atChapterStart?: boolean;
+  lxxBrackets?: boolean;
+  startsInBracket?: boolean;
   mode: DisplayMode;
   selectedId: string | null;
   /** Clause id of the selected token; its clause-mates are highlighted. */
@@ -63,6 +102,8 @@ interface Props {
 export const VerseView = memo(function VerseView({
   verse,
   atChapterStart,
+  lxxBrackets = false,
+  startsInBracket = false,
   mode,
   selectedId,
   selectedClauseId,
@@ -85,6 +126,7 @@ export const VerseView = memo(function VerseView({
       .map((token) => [token.wordIndex, token]));
     const vocabActive = vocabOn && (mode === 'gloss' || mode === 'both');
     const longPressAction = holdToSelect ? 'select' : vocabActive ? 'mark' : 'gloss';
+    const bracketState = { inBracket: startsInBracket };
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
         {heading && <span className="lxx-heading grc">{stripLxxEditorialMarks(heading).replace(/\s+/gu, ' ').trim()}</span>}
@@ -92,38 +134,80 @@ export const VerseView = memo(function VerseView({
         <span className="grc">
           {tokens.size ? (() => {
             const rendered: ReactNode[] = [];
+            let prevChunk = '';
             display.split(' ').forEach((sourceChunk, index) => {
               const rawChunk = index === 0 ? sourceChunk.slice(markerLength) : sourceChunk;
               const chunk = stripLxxEditorialMarks(rawChunk);
               if (!chunk) return;
-              const token = tokens.get(index + 1);
-              const parts = token && lxxWordParts(chunk);
+              let token = tokens.get(index + 1);
+              const parts = lxxWordParts(chunk);
+              // Untagged mid-sentence capitalized Greek words in Swete are proper nouns;
+              // synthesize a provisional proper-noun token so they get a transliterated gloss.
+              if (
+                !token &&
+                parts &&
+                index > 0 &&
+                !isSentenceBreak(prevChunk) &&
+                parts.word.length >= 2 &&
+                /^\p{Lu}/u.test(parts.word)
+              ) {
+                const roughPrefix = /^[῾ʽ‘]/u.test(parts.before) ? '῾' : '';
+                token = {
+                  id: `${LXX_SOURCE}:${verse.ref}!${index + 1}:pn`,
+                  sourceId: LXX_SOURCE,
+                  testament: 'ot',
+                  language: 'grc',
+                  book: verse.book,
+                  bookNum: verse.bookNum,
+                  chapter: verse.chapter,
+                  verse: verse.verse,
+                  wordIndex: index + 1,
+                  subIndex: 0,
+                  surface: parts.word,
+                  lemma: `${roughPrefix}${parts.word}`,
+                  pos: 'propernoun',
+                  provenance: 'converted',
+                  lxxAnnotation: { parsing: '', confidence: 'low', verseLabel: label },
+                };
+              }
+              prevChunk = chunk;
               const markable = Boolean(token?.lxxAnnotation && token.lxxAnnotation.confidence !== 'low');
               if (rendered.length > 0) rendered.push(' ');
-              rendered.push(
-                <Fragment key={index}>
-                  {token && parts ? (
-                    <>
-                      {parts.before}
-                      <TokenSpan
-                        token={token}
-                        printedSurface={parts.printed}
-                        mode={mode}
-                        selected={token.id === selectedId}
-                        known={vocabOn && markable && isKnown(token, knownLexemes, knownParses)}
-                        longPressAction={markable ? longPressAction : 'select'}
-                        doubleTapMark={vocabOn && markable}
-                        onMark={markable ? onMark : undefined}
-                        onSelect={onSelect}
-                      />
-                      {parts.after}
-                    </>
-                  ) : chunk}
-                </Fragment>,
-              );
+              if (token && parts) {
+                const beforeNode = renderBracketedSegment(parts.before, bracketState, lxxBrackets);
+                const printedNode = renderBracketedSegment(parts.printed, bracketState, lxxBrackets);
+                const afterNode = renderBracketedSegment(parts.after, bracketState, lxxBrackets);
+                rendered.push(
+                  <Fragment key={index}>
+                    {beforeNode}
+                    <TokenSpan
+                      token={token}
+                      printedSurface={printedNode}
+                      mode={mode}
+                      selected={token.id === selectedId}
+                      known={vocabOn && markable && isKnown(token, knownLexemes, knownParses)}
+                      longPressAction={markable ? longPressAction : 'select'}
+                      doubleTapMark={vocabOn && markable}
+                      onMark={markable ? onMark : undefined}
+                      onSelect={onSelect}
+                    />
+                    {afterNode}
+                  </Fragment>,
+                );
+              } else {
+                rendered.push(
+                  <Fragment key={index}>
+                    {renderBracketedSegment(chunk, bracketState, lxxBrackets)}
+                  </Fragment>,
+                );
+              }
             });
             return rendered;
-          })() : stripLxxEditorialMarks(display.slice(markerLength)).replace(/\s+/gu, ' ').trimStart()}
+          })() : renderBracketedSegment(
+            stripLxxEditorialMarks(display.slice(markerLength)).replace(/\s+/gu, ' ').trimStart(),
+            bracketState,
+            lxxBrackets,
+          )}
         </span>{' '}
       </span>
     );

@@ -47,6 +47,8 @@ export function SettingsPanel() {
   const setTheme = useAppStore((s) => s.setTheme);
   const readingScale = useAppStore((s) => s.readingScale);
   const setReadingScale = useAppStore((s) => s.setReadingScale);
+  const lxxBrackets = useAppStore((s) => s.lxxBrackets);
+  const setLxxBrackets = useAppStore((s) => s.setLxxBrackets);
   const syntaxHighlight = useAppStore((s) => s.syntaxHighlight);
   const setSyntaxHighlight = useAppStore((s) => s.setSyntaxHighlight);
   const holdToSelect = useAppStore((s) => s.holdToSelect);
@@ -239,6 +241,32 @@ export function SettingsPanel() {
                   onClick={() => setReadingScale(readingScale + READING_SCALE_STEP)}
                 >
                   A+
+                </button>
+              </div>
+            </div>
+            <div className="settings-row">
+              <div className="label">
+                <span>LXX restored text</span>
+                <small>Show Swete brackets as italics or brackets</small>
+              </div>
+              <div className="segmented" role="tablist" aria-label="LXX restored text">
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={!lxxBrackets}
+                  className={!lxxBrackets ? 'on' : ''}
+                  onClick={() => setLxxBrackets(false)}
+                >
+                  Italics
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={lxxBrackets}
+                  className={lxxBrackets ? 'on' : ''}
+                  onClick={() => setLxxBrackets(true)}
+                >
+                  Brackets
                 </button>
               </div>
             </div>
