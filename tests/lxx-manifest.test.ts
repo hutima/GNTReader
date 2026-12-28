@@ -21,11 +21,11 @@ describe('Full-LXX Swete build manifest', () => {
     const sourceBlocked = LXX_MANIFEST.filter((entry) => entry.state === 'blocked' && entry.blockReason === 'source');
 
     expect(released).toHaveLength(8);
-    expect(staged).toHaveLength(47);
+    expect(staged).toHaveLength(49);
     expect(pending).toHaveLength(0);
     expect(parserBlocked).toHaveLength(0);
     expect(sourceBlocked.map((e) => e.id)).toEqual([
-      'swete:030', 'swete:judges-b', 'swete:tobit-s', 'swete:enoch',
+      'swete:judges-b', 'swete:enoch',
     ]);
     for (const entry of sourceBlocked) {
       expect(entry.filename).toBeNull();
@@ -50,12 +50,14 @@ describe('Full-LXX Swete build manifest', () => {
     expect(holdbacks).toEqual(['010', '020', '045']);
   });
 
-  it('exposes all 55 available works in LXX_WORKS and LXX_BOOKS with unique book numbers', () => {
-    expect(LXX_WORKS).toHaveLength(55);
-    expect(LXX_BOOKS).toHaveLength(55);
-    expect(new Set(LXX_WORKS.map((w) => w.bookNum)).size).toBe(55);
+  it('exposes all 57 available works in LXX_WORKS and LXX_BOOKS with unique book numbers', () => {
+    expect(LXX_WORKS).toHaveLength(57);
+    expect(LXX_BOOKS).toHaveLength(57);
+    expect(new Set(LXX_WORKS.map((w) => w.bookNum)).size).toBe(57);
     expect(lxxBookUrl(1)).toBe(lxxSweteRawUrl('001', 'grc1'));
     expect(lxxBookUrl(1050)).toBe(lxxSweteRawUrl('050', 'grc1'));
     expect(lxxBookUrl(1034)).toBe(lxxSweteRawUrl('034', 'grc2'));
+    expect(lxxBookUrl(21)).toBe('/lxx/tlg0527.tlg030.openlxx-grc1.xml');
+    expect(lxxBookUrl(1022)).toBe('/lxx/tlg0527.tobit-s.openlxx-grc1.xml');
   });
 });

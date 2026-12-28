@@ -82,7 +82,7 @@ async function main() {
   const reviewRows: { form: string; fields: (string | number | undefined)[]; hints: string[] }[] = [];
   for (const { bookNum, work, swetePath, brentonCode } of works) {
     const book = LXX_BOOKS.find(({ num }) => num === bookNum)!;
-    const xml = await fetchPinned('swete', swetePath);
+    const xml = swetePath.startsWith('public/') ? join(REPO_ROOT, swetePath) : await fetchPinned('swete', swetePath);
     const document = new DOMParser().parseFromString(readFileSync(xml, 'utf8'), 'application/xml');
     const morph = LxxMorphologySchema.parse(JSON.parse(
       readFileSync(join(REPO_ROOT, 'public/lxx-morph', `${work}.json`), 'utf8')));

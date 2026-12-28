@@ -11,13 +11,11 @@
     "released": 8,
     "pending": 0,
     "blockedParser": 0,
-    "blockedSource": 4,
+    "blockedSource": 2,
     "errors": 0,
     "holdbacks": 3,
     "blockedSourceIds": [
-      "swete:030",
       "swete:judges-b",
-      "swete:tobit-s",
       "swete:enoch"
     ]
   },
@@ -91,37 +89,37 @@
       }
     },
     "availableAll": {
-      "works": 55,
-      "recognizedWords": 586305,
-      "unrecognizedGreekChunks": 533,
+      "works": 57,
+      "recognizedWords": 598052,
+      "unrecognizedGreekChunks": 536,
       "headingWords": 343,
       "baseline": {
-        "tagged": 541399,
-        "lowConfidence": 908,
-        "dictionaryGlosses": 536634,
+        "tagged": 552362,
+        "lowConfidence": 938,
+        "dictionaryGlosses": 547488,
         "contextOnlyGlosses": 2338,
-        "anyGloss": 538972,
-        "missingMorphology": 43998,
-        "missingDictionaryGloss": 4765,
-        "tagRate": 92.34,
-        "glossRate": 91.93
+        "anyGloss": 549826,
+        "missingMorphology": 44752,
+        "missingDictionaryGloss": 4874,
+        "tagRate": 92.36,
+        "glossRate": 91.94
       },
       "pooled": {
-        "tagged": 566853,
-        "lowConfidence": 908,
-        "dictionaryGlosses": 566115,
+        "tagged": 578444,
+        "lowConfidence": 938,
+        "dictionaryGlosses": 577611,
         "contextOnlyGlosses": 828,
-        "anyGloss": 566943,
-        "missingMorphology": 18544,
-        "missingDictionaryGloss": 738,
-        "tagRate": 96.68,
-        "glossRate": 96.7
+        "anyGloss": 578439,
+        "missingMorphology": 18670,
+        "missingDictionaryGloss": 833,
+        "tagRate": 96.72,
+        "glossRate": 96.72
       },
       "pooledGain": {
-        "tagged": 25454,
-        "dictionaryGlosses": 29481,
-        "anyGloss": 27971,
-        "glossRateDelta": 4.77
+        "tagged": 26082,
+        "dictionaryGlosses": 30123,
+        "anyGloss": 28613,
+        "glossRateDelta": 4.78
       }
     }
   },
@@ -1251,19 +1249,41 @@
       "abbr": "Eccl",
       "editionSuffix": null,
       "annotations": "ecclesiastes",
-      "state": "blocked",
-      "blockReason": "source",
+      "state": "staged",
+      "blockReason": null,
       "holdback": false,
-      "status": "blocked",
-      "chapters": null,
-      "verses": null,
-      "recognizedWords": null,
-      "unrecognizedGreekChunks": null,
-      "headingWords": null,
-      "baseline": null,
-      "pooled": null,
-      "pooledGain": null,
-      "note": "CTS metadata only. A pinned Swete transcription must be acquired."
+      "status": "ok",
+      "chapters": 12,
+      "verses": 222,
+      "recognizedWords": 4517,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 4273,
+        "lowConfidence": 16,
+        "dictionaryGlosses": 4260,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 4260,
+        "missingMorphology": 228,
+        "missingDictionaryGloss": 13,
+        "distinctLexemes": 593
+      },
+      "pooled": {
+        "tagged": 4466,
+        "lowConfidence": 16,
+        "dictionaryGlosses": 4455,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 4455,
+        "missingMorphology": 35,
+        "missingDictionaryGloss": 11,
+        "distinctLexemes": 647
+      },
+      "pooledGain": {
+        "tagged": 193,
+        "dictionaryGlosses": 195,
+        "anyGloss": 195
+      },
+      "note": "Swete transcription sourced from Open LXX (CC0-1.0, gsb.sqlite). Accessible in reader."
     },
     {
       "id": "swete:031",
@@ -2535,24 +2555,46 @@
     },
     {
       "id": "swete:tobit-s",
-      "work": null,
+      "work": "022",
       "name": "Tobit (Sinaiticus)",
       "abbr": "Tob-S",
       "editionSuffix": null,
       "annotations": "tobit-sinaiticus",
-      "state": "blocked",
-      "blockReason": "source",
+      "state": "staged",
+      "blockReason": null,
       "holdback": false,
-      "status": "blocked",
-      "chapters": null,
-      "verses": null,
-      "recognizedWords": null,
-      "unrecognizedGreekChunks": null,
-      "headingWords": null,
-      "baseline": null,
-      "pooled": null,
-      "pooledGain": null,
-      "note": "Acquire a pinned transcription of the separate witness."
+      "status": "ok",
+      "chapters": 14,
+      "verses": 228,
+      "recognizedWords": 7230,
+      "unrecognizedGreekChunks": 2,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 6690,
+        "lowConfidence": 14,
+        "dictionaryGlosses": 6594,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 6594,
+        "missingMorphology": 526,
+        "missingDictionaryGloss": 96,
+        "distinctLexemes": 791
+      },
+      "pooled": {
+        "tagged": 7125,
+        "lowConfidence": 14,
+        "dictionaryGlosses": 7041,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 7041,
+        "missingMorphology": 91,
+        "missingDictionaryGloss": 84,
+        "distinctLexemes": 896
+      },
+      "pooledGain": {
+        "tagged": 435,
+        "dictionaryGlosses": 447,
+        "anyGloss": 447
+      },
+      "note": "Sinaiticus Swete witness sourced from Open LXX (CC0-1.0, gsb.sqlite). Accessible in reader."
     },
     {
       "id": "swete:enoch",
@@ -2578,9 +2620,20 @@
   ],
   "queues": {
     "missingDictionaryGlosses": {
-      "totalTypes": 420,
-      "totalOccurrences": 738,
+      "totalTypes": 479,
+      "totalOccurrences": 833,
       "top": [
+        {
+          "key": "propernoun|τωβείθ",
+          "lemma": "Τωβείθ",
+          "pos": "propernoun",
+          "occurrences": 23,
+          "works": 1,
+          "sampleWorks": [
+            "022"
+          ],
+          "sampleSurface": "Τωβεὶθ"
+        },
         {
           "key": "particle|τοι",
           "lemma": "τοι",
@@ -2626,6 +2679,21 @@
           "sampleSurface": "σιν"
         },
         {
+          "key": "verb|διίστημι",
+          "lemma": "διίστημι",
+          "pos": "verb",
+          "occurrences": 9,
+          "works": 9,
+          "sampleWorks": [
+            "002",
+            "022",
+            "024",
+            "025",
+            "028"
+          ],
+          "sampleSurface": "διέστη"
+        },
+        {
           "key": "pronoun|οὐθείσ",
           "lemma": "οὐθείς",
           "pos": "pronoun",
@@ -2669,19 +2737,17 @@
           "sampleSurface": "παραλίας"
         },
         {
-          "key": "verb|διίστημι",
-          "lemma": "διίστημι",
+          "key": "verb|σοφίζομαι",
+          "lemma": "σοφίζομαι",
           "pos": "verb",
           "occurrences": 8,
-          "works": 8,
+          "works": 3,
           "sampleWorks": [
-            "002",
-            "024",
-            "025",
-            "028",
-            "029"
+            "011",
+            "030",
+            "034"
           ],
-          "sampleSurface": "διέστη"
+          "sampleSurface": "ἐσοφίσατο"
         },
         {
           "key": "adjective|ὑπερύμνητοσ",
@@ -2720,18 +2786,6 @@
             "024"
           ],
           "sampleSurface": "νεώ"
-        },
-        {
-          "key": "verb|σοφίζομαι",
-          "lemma": "σοφίζομαι",
-          "pos": "verb",
-          "occurrences": 7,
-          "works": 2,
-          "sampleWorks": [
-            "011",
-            "034"
-          ],
-          "sampleSurface": "ἐσοφίσατο"
         },
         {
           "key": "propernoun|βακχιδησ",
@@ -3125,6 +3179,17 @@
           "sampleSurface": "Ναθαν"
         },
         {
+          "key": "propernoun|ἀχίκαροσ",
+          "lemma": "Ἀχίκαρος",
+          "pos": "propernoun",
+          "occurrences": 4,
+          "works": 1,
+          "sampleWorks": [
+            "022"
+          ],
+          "sampleSurface": "Ἀχεικὰρ"
+        },
+        {
           "key": "verb|καταγιγνώσκω",
           "lemma": "καταγιγνώσκω",
           "pos": "verb",
@@ -3148,6 +3213,18 @@
             "059"
           ],
           "sampleSurface": "σῶα"
+        },
+        {
+          "key": "adjective|ὑπερῶον",
+          "lemma": "ὑπερῶον",
+          "pos": "adjective",
+          "occurrences": 3,
+          "works": 2,
+          "sampleWorks": [
+            "022",
+            "053"
+          ],
+          "sampleSurface": "ὑπερῷα"
         },
         {
           "key": "noun|ζυγόν",
@@ -3308,6 +3385,17 @@
             "023"
           ],
           "sampleSurface": "Πτολεμαίδα"
+        },
+        {
+          "key": "propernoun|ἀχείχαροσ",
+          "lemma": "Ἀχείχαρος",
+          "pos": "propernoun",
+          "occurrences": 3,
+          "works": 1,
+          "sampleWorks": [
+            "022"
+          ],
+          "sampleSurface": "Ἀχείχαρον"
         },
         {
           "key": "verb|διανέω",
@@ -3869,17 +3957,6 @@
           "sampleSurface": "ἀτάραχα"
         },
         {
-          "key": "adjective|ὑπερῶον",
-          "lemma": "ὑπερῶον",
-          "pos": "adjective",
-          "occurrences": 2,
-          "works": 1,
-          "sampleWorks": [
-            "053"
-          ],
-          "sampleSurface": "ὑπερῷα"
-        },
-        {
           "key": "adjective|ῥάδιοσ",
           "lemma": "ῥάδιος",
           "pos": "adjective",
@@ -3900,6 +3977,17 @@
             "024"
           ],
           "sampleSurface": "θᾶττον"
+        },
+        {
+          "key": "adverb|κατωτάτω",
+          "lemma": "κατωτάτω",
+          "pos": "adverb",
+          "occurrences": 2,
+          "works": 1,
+          "sampleWorks": [
+            "022"
+          ],
+          "sampleSurface": "κατωτάτω"
         },
         {
           "key": "adverb|πυκνότερον",
@@ -4034,6 +4122,17 @@
           "sampleSurface": "Βαιτυλουα"
         },
         {
+          "key": "propernoun|γαβαηλ",
+          "lemma": "Γαβαηλ",
+          "pos": "propernoun",
+          "occurrences": 2,
+          "works": 1,
+          "sampleWorks": [
+            "022"
+          ],
+          "sampleSurface": "Γαβαήλῳ"
+        },
+        {
           "key": "propernoun|γαβαηλοσ",
           "lemma": "Γαβαηλος",
           "pos": "propernoun",
@@ -4043,6 +4142,17 @@
             "021"
           ],
           "sampleSurface": "Γαβαήλῳ"
+        },
+        {
+          "key": "propernoun|γαβρεί",
+          "lemma": "Γαβρεί",
+          "pos": "propernoun",
+          "occurrences": 2,
+          "works": 1,
+          "sampleWorks": [
+            "022"
+          ],
+          "sampleSurface": "Γαβρεὶ"
         },
         {
           "key": "propernoun|γαλααδ",
@@ -4155,6 +4265,28 @@
           "sampleSurface": "Ἀβούβου"
         },
         {
+          "key": "propernoun|ἀσμοδαῖοσ",
+          "lemma": "Ἀσμοδαῖος",
+          "pos": "propernoun",
+          "occurrences": 2,
+          "works": 1,
+          "sampleWorks": [
+            "022"
+          ],
+          "sampleSurface": "Ἀσμοδαῖος"
+        },
+        {
+          "key": "propernoun|ῥάγαι",
+          "lemma": "Ῥάγαι",
+          "pos": "propernoun",
+          "occurrences": 2,
+          "works": 1,
+          "sampleWorks": [
+            "022"
+          ],
+          "sampleSurface": "Ῥάγας"
+        },
+        {
           "key": "verb|δειλόομαι",
           "lemma": "δειλόομαι",
           "pos": "verb",
@@ -4208,6 +4340,17 @@
             "032"
           ],
           "sampleSurface": "συνεπίσταμαι"
+        },
+        {
+          "key": "verb|ἀπολεπίζω",
+          "lemma": "ἀπολεπίζω",
+          "pos": "verb",
+          "occurrences": 2,
+          "works": 1,
+          "sampleWorks": [
+            "022"
+          ],
+          "sampleSurface": "ἀπολεπίσει"
         },
         {
           "key": "verb|ἐντιμόομαι",
@@ -4274,111 +4417,12 @@
             "026"
           ],
           "sampleSurface": "γελοῖον"
-        },
-        {
-          "key": "adjective|δεξιά",
-          "lemma": "δεξιά",
-          "pos": "adjective",
-          "occurrences": 1,
-          "works": 1,
-          "sampleWorks": [
-            "014"
-          ],
-          "sampleSurface": "δεξιὰ"
-        },
-        {
-          "key": "adjective|εφραθαῖοσ",
-          "lemma": "Εφραθαῖος",
-          "pos": "adjective",
-          "occurrences": 1,
-          "works": 1,
-          "sampleWorks": [
-            "010"
-          ],
-          "sampleSurface": "Εφραθαῖοι"
-        },
-        {
-          "key": "adjective|κατάκλιτον",
-          "lemma": "κατάκλιτον",
-          "pos": "adjective",
-          "occurrences": 1,
-          "works": 1,
-          "sampleWorks": [
-            "048"
-          ],
-          "sampleSurface": "κατάκλιτα"
-        },
-        {
-          "key": "adjective|κατάχρυσοσ",
-          "lemma": "κατάχρυσος",
-          "pos": "adjective",
-          "occurrences": 1,
-          "works": 1,
-          "sampleWorks": [
-            "005"
-          ],
-          "sampleSurface": "Καταχρύσεα"
-        },
-        {
-          "key": "adjective|μελωδόσ",
-          "lemma": "μελωδός",
-          "pos": "adjective",
-          "occurrences": 1,
-          "works": 1,
-          "sampleWorks": [
-            "026"
-          ],
-          "sampleSurface": "μελῳδὸν"
-        },
-        {
-          "key": "adjective|μιαίφονοσ",
-          "lemma": "μιαίφονος",
-          "pos": "adjective",
-          "occurrences": 1,
-          "works": 1,
-          "sampleWorks": [
-            "024"
-          ],
-          "sampleSurface": "μιαιφόνους"
-        },
-        {
-          "key": "adjective|ναζιραῖοσ",
-          "lemma": "ναζιραῖος",
-          "pos": "adjective",
-          "occurrences": 1,
-          "works": 1,
-          "sampleWorks": [
-            "023"
-          ],
-          "sampleSurface": "Ναζιραίους"
-        },
-        {
-          "key": "adjective|οἴκτιστοσ",
-          "lemma": "οἴκτιστος",
-          "pos": "adjective",
-          "occurrences": 1,
-          "works": 1,
-          "sampleWorks": [
-            "024"
-          ],
-          "sampleSurface": "οἰκτίστῳ"
-        },
-        {
-          "key": "adjective|πάνουργοσ",
-          "lemma": "πάνουργος",
-          "pos": "adjective",
-          "occurrences": 1,
-          "works": 1,
-          "sampleWorks": [
-            "029"
-          ],
-          "sampleSurface": "πανουργότερος"
         }
       ]
     },
     "unresolvedForms": {
-      "totalTypes": 11052,
-      "totalOccurrences": 18624,
+      "totalTypes": 11073,
+      "totalOccurrences": 18780,
       "top": [
         {
           "form": "κα",
@@ -4442,8 +4486,8 @@
         },
         {
           "form": "εἶδον",
-          "occurrences": 78,
-          "works": 24,
+          "occurrences": 87,
+          "works": 26,
           "sampleWorks": [
             "002",
             "004",
@@ -4521,6 +4565,21 @@
           "candidates": []
         },
         {
+          "form": "Ἰουδαίας",
+          "occurrences": 57,
+          "works": 15,
+          "sampleWorks": [
+            "006",
+            "011",
+            "012",
+            "016",
+            "017"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "ὦν",
           "occurrences": 56,
           "works": 25,
@@ -4530,21 +4589,6 @@
             "005",
             "008",
             "011"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
-          "form": "Ἰουδαίας",
-          "occurrences": 56,
-          "works": 14,
-          "sampleWorks": [
-            "006",
-            "011",
-            "012",
-            "016",
-            "017"
           ],
           "disputed": false,
           "pooledReferences": 0,
@@ -4712,8 +4756,8 @@
         },
         {
           "form": "Ναθὰν",
-          "occurrences": 38,
-          "works": 8,
+          "occurrences": 39,
+          "works": 9,
           "sampleWorks": [
             "012",
             "013",
@@ -4756,24 +4800,9 @@
           "candidates": []
         },
         {
-          "form": "ἄμα",
-          "occurrences": 31,
-          "works": 15,
-          "sampleWorks": [
-            "016",
-            "017",
-            "018",
-            "020",
-            "023"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
           "form": "ποιήσῃ",
-          "occurrences": 31,
-          "works": 13,
+          "occurrences": 32,
+          "works": 14,
           "sampleWorks": [
             "002",
             "003",
@@ -4789,6 +4818,21 @@
               "count": 43
             }
           ]
+        },
+        {
+          "form": "ἄμα",
+          "occurrences": 31,
+          "works": 15,
+          "sampleWorks": [
+            "016",
+            "017",
+            "018",
+            "020",
+            "023"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
         },
         {
           "form": "Ἄμμων",
@@ -4853,6 +4897,19 @@
             "006",
             "012",
             "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "μετ᾽",
+          "occurrences": 30,
+          "works": 3,
+          "sampleWorks": [
+            "012",
+            "022",
+            "030"
           ],
           "disputed": false,
           "pooledReferences": 0,
@@ -5108,6 +5165,20 @@
           "candidates": []
         },
         {
+          "form": "ἐπ᾽",
+          "occurrences": 23,
+          "works": 4,
+          "sampleWorks": [
+            "003",
+            "012",
+            "022",
+            "030"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "ἀλλ",
           "occurrences": 22,
           "works": 11,
@@ -5353,6 +5424,41 @@
           "candidates": []
         },
         {
+          "form": "ἴδῃ",
+          "occurrences": 19,
+          "works": 11,
+          "sampleWorks": [
+            "002",
+            "003",
+            "022",
+            "028",
+            "029"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": [
+            {
+              "key": "ὁράω|verb",
+              "count": 24
+            }
+          ]
+        },
+        {
+          "form": "Ἰεροσόλυμα",
+          "occurrences": 19,
+          "works": 5,
+          "sampleWorks": [
+            "021",
+            "022",
+            "023",
+            "024",
+            "025"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "ὶ",
           "occurrences": 18,
           "works": 12,
@@ -5443,6 +5549,26 @@
           "candidates": []
         },
         {
+          "form": "ἐκύκλωσαν",
+          "occurrences": 17,
+          "works": 11,
+          "sampleWorks": [
+            "008",
+            "012",
+            "013",
+            "014",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": [
+            {
+              "key": "κυκλόω|verb",
+              "count": 19
+            }
+          ]
+        },
+        {
           "form": "εἰπεν",
           "occurrences": 17,
           "works": 10,
@@ -5472,40 +5598,6 @@
             "005",
             "008",
             "011"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
-          "form": "ἴδῃ",
-          "occurrences": 17,
-          "works": 9,
-          "sampleWorks": [
-            "002",
-            "003",
-            "028",
-            "029",
-            "048"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": [
-            {
-              "key": "ὁράω|verb",
-              "count": 24
-            }
-          ]
-        },
-        {
-          "form": "Ἰεροσόλυμα",
-          "occurrences": 17,
-          "works": 4,
-          "sampleWorks": [
-            "021",
-            "023",
-            "024",
-            "025"
           ],
           "disputed": false,
           "pooledReferences": 0,
@@ -5561,22 +5653,34 @@
           "candidates": []
         },
         {
-          "form": "ἐκύκλωσαν",
+          "form": "οἳ",
           "occurrences": 16,
-          "works": 10,
+          "works": 9,
           "sampleWorks": [
             "008",
-            "012",
             "013",
-            "014",
-            "016"
+            "021",
+            "024",
+            "026"
           ],
-          "disputed": false,
-          "pooledReferences": 0,
+          "disputed": true,
+          "pooledReferences": 173,
           "candidates": [
             {
-              "key": "κυκλόω|verb",
-              "count": 19
+              "key": "ὅς|pronoun",
+              "count": 168
+            },
+            {
+              "key": "ὁ|article",
+              "count": 7
+            },
+            {
+              "key": "ὁ|pronoun",
+              "count": 1
+            },
+            {
+              "key": "ὅς|article",
+              "count": 1
             }
           ]
         },
@@ -5673,6 +5777,19 @@
           "candidates": []
         },
         {
+          "form": "ἀπ᾽",
+          "occurrences": 16,
+          "works": 3,
+          "sampleWorks": [
+            "003",
+            "022",
+            "030"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "Ἑζεκίαν",
           "occurrences": 16,
           "works": 2,
@@ -5728,38 +5845,6 @@
           "disputed": false,
           "pooledReferences": 0,
           "candidates": []
-        },
-        {
-          "form": "οἳ",
-          "occurrences": 15,
-          "works": 8,
-          "sampleWorks": [
-            "008",
-            "013",
-            "021",
-            "024",
-            "026"
-          ],
-          "disputed": true,
-          "pooledReferences": 173,
-          "candidates": [
-            {
-              "key": "ὅς|pronoun",
-              "count": 168
-            },
-            {
-              "key": "ὁ|article",
-              "count": 7
-            },
-            {
-              "key": "ὁ|pronoun",
-              "count": 1
-            },
-            {
-              "key": "ὅς|article",
-              "count": 1
-            }
-          ]
         },
         {
           "form": "ἀγαπᾷν",
@@ -5888,6 +5973,21 @@
           "candidates": []
         },
         {
+          "form": "Ἀμήν",
+          "occurrences": 14,
+          "works": 9,
+          "sampleWorks": [
+            "015",
+            "017",
+            "018",
+            "020",
+            "021"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "ἔνα",
           "occurrences": 14,
           "works": 8,
@@ -5931,6 +6031,26 @@
           "disputed": false,
           "pooledReferences": 0,
           "candidates": []
+        },
+        {
+          "form": "ἐκάλεσα",
+          "occurrences": 14,
+          "works": 7,
+          "sampleWorks": [
+            "005",
+            "018",
+            "022",
+            "028",
+            "031"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": [
+            {
+              "key": "καλέω|verb",
+              "count": 19
+            }
+          ]
         },
         {
           "form": "ἤκει",
@@ -6087,6 +6207,21 @@
           "candidates": []
         },
         {
+          "form": "ζῇν",
+          "occurrences": 13,
+          "works": 8,
+          "sampleWorks": [
+            "012",
+            "013",
+            "020",
+            "022",
+            "024"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "Κεδρὼν",
           "occurrences": 13,
           "works": 6,
@@ -6171,21 +6306,6 @@
           "candidates": []
         },
         {
-          "form": "Ἀμήν",
-          "occurrences": 12,
-          "works": 8,
-          "sampleWorks": [
-            "015",
-            "017",
-            "018",
-            "020",
-            "021"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
           "form": "Ἀμαλὴκ",
           "occurrences": 12,
           "works": 6,
@@ -6199,26 +6319,6 @@
           "disputed": false,
           "pooledReferences": 0,
           "candidates": []
-        },
-        {
-          "form": "ἐκάλεσα",
-          "occurrences": 12,
-          "works": 6,
-          "sampleWorks": [
-            "005",
-            "018",
-            "028",
-            "031",
-            "048"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": [
-            {
-              "key": "καλέω|verb",
-              "count": 19
-            }
-          ]
         },
         {
           "form": "Ααρὼν",
@@ -6394,21 +6494,6 @@
             "020",
             "034",
             "035"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
-          "form": "ζῇν",
-          "occurrences": 11,
-          "works": 7,
-          "sampleWorks": [
-            "012",
-            "013",
-            "020",
-            "024",
-            "025"
           ],
           "disputed": false,
           "pooledReferences": 0,
@@ -6603,49 +6688,12 @@
           "disputed": false,
           "pooledReferences": 0,
           "candidates": []
-        },
-        {
-          "form": "Μειχαία",
-          "occurrences": 11,
-          "works": 1,
-          "sampleWorks": [
-            "008"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
-          "form": "Μειχαίας",
-          "occurrences": 11,
-          "works": 1,
-          "sampleWorks": [
-            "008"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
-          "form": "ι",
-          "occurrences": 10,
-          "works": 9,
-          "sampleWorks": [
-            "001",
-            "003",
-            "005",
-            "008",
-            "010"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
         }
       ]
     },
     "unrecognizedChunks": {
-      "totalTypes": 478,
-      "totalOccurrences": 533,
+      "totalTypes": 481,
+      "totalOccurrences": 536,
       "top": [
         {
           "chunk": "Aἴγυπτον",

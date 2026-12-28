@@ -70,6 +70,8 @@ interface ManifestSeed {
   id?: string;
   work: string | null;
   editionSuffix?: LxxEditionSuffix | null;
+  filename?: string;
+  swetePath?: string;
   name: string;
   abbr: string;
   annotations: string | null;
@@ -83,14 +85,16 @@ interface ManifestSeed {
 
 function entry(seed: ManifestSeed): LxxManifestEntry {
   const editionSuffix = seed.work === null ? null : (seed.editionSuffix === undefined ? 'grc1' : seed.editionSuffix);
-  const hasFile = seed.work !== null && editionSuffix !== null;
+  const hasCtsFile = seed.work !== null && editionSuffix !== null;
+  const filename = seed.filename ?? (hasCtsFile ? lxxSweteFilename(seed.work!, editionSuffix!) : null);
+  const swetePath = seed.swetePath ?? (hasCtsFile ? lxxSweteRepoPath(seed.work!, editionSuffix!) : null);
   return {
     id: seed.id ?? `swete:${seed.work}`,
     work: seed.work,
     editionSuffix,
-    ctsUrn: hasFile ? `urn:cts:greekLit:tlg0527.tlg${seed.work}.1st1K-${editionSuffix}` : null,
-    filename: hasFile ? lxxSweteFilename(seed.work!, editionSuffix!) : null,
-    swetePath: hasFile ? lxxSweteRepoPath(seed.work!, editionSuffix!) : null,
+    ctsUrn: hasCtsFile ? `urn:cts:greekLit:tlg0527.tlg${seed.work}.1st1K-${editionSuffix}` : null,
+    filename,
+    swetePath,
     name: seed.name,
     abbr: seed.abbr,
     annotations: seed.annotations,
@@ -217,8 +221,11 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
   entry({ work: '029', name: 'Proverbs', abbr: 'Prov', annotations: 'proverbs', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 20, chapters: 29 } }),
   entry({
     work: '030', editionSuffix: null, name: 'Ecclesiastes', abbr: 'Eccl', annotations: 'ecclesiastes',
-    state: 'blocked', blockReason: 'source',
-    note: 'CTS metadata only. A pinned Swete transcription must be acquired.',
+    filename: 'tlg0527.tlg030.openlxx-grc1.xml',
+    swetePath: 'public/lxx/tlg0527.tlg030.openlxx-grc1.xml',
+    state: 'staged',
+    note: 'Swete transcription sourced from Open LXX (CC0-1.0, gsb.sqlite). Accessible in reader.',
+    reader: { bookNum: 21, chapters: 12 },
   }),
   entry({ work: '031', name: 'Song of Songs', abbr: 'Song', annotations: 'song-of-solomon', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 22, chapters: 8 } }),
   entry({ work: '032', name: 'Job', abbr: 'Job', annotations: 'job-lxx', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 18, chapters: 42 } }),
@@ -401,9 +408,12 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
     note: 'Acquire a pinned transcription of the separate witness.',
   }),
   entry({
-    id: 'swete:tobit-s', work: null, name: 'Tobit (Sinaiticus)', abbr: 'Tob-S',
-    annotations: 'tobit-sinaiticus', state: 'blocked', blockReason: 'source',
-    note: 'Acquire a pinned transcription of the separate witness.',
+    id: 'swete:tobit-s', work: '022', editionSuffix: null, name: 'Tobit (Sinaiticus)', abbr: 'Tob-S',
+    filename: 'tlg0527.tobit-s.openlxx-grc1.xml',
+    swetePath: 'public/lxx/tlg0527.tobit-s.openlxx-grc1.xml',
+    annotations: 'tobit-sinaiticus', state: 'staged',
+    note: 'Sinaiticus Swete witness sourced from Open LXX (CC0-1.0, gsb.sqlite). Accessible in reader.',
+    reader: { bookNum: 1022, chapters: 14, title: { name: 'Tobit (Sinaiticus)', abbr: 'Tob-S' } },
   }),
   entry({
     id: 'swete:enoch', work: null, name: 'Enoch (Greek fragments)', abbr: '1En-Gr',
