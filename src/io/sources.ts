@@ -4,6 +4,7 @@ import { bookInfo, otChapterFile, type BookInfo } from './books';
 import { bsbChapterUrl, bsbJsonToChapter, bsbSourceId, type BsbSourceId } from './bsb';
 import { LXX_BOOKS, LXX_CACHE_SOURCE, LXX_SOURCE, LXX_TOKENIZATION_REVISION, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
 import { LxxMorphologySchema, type LxxMorphology } from './lxxMorphology';
+import { LxxSyntaxSchema, type LxxSyntax } from './lxxSyntax';
 import { sweteXmlToChapters } from './lxx';
 import { greekXmlToChapters, hebrewXmlToChapters } from './lowfat';
 
@@ -147,8 +148,24 @@ async function loadLxxMorphology(work: string, revision?: number): Promise<LxxMo
   return undefined;
 }
 
+async function loadLxxSyntax(work: string): Promise<LxxSyntax | undefined> {
+  try {
+    const version = `?v=${LXX_TOKENIZATION_REVISION}`;
+    const res = await fetch(`${base()}lxx-syntax/${work}.json${version}`, {
+      headers: { Accept: 'application/json' },
+    });
+    if (!res.ok) return undefined;
+    const data = LxxSyntaxSchema.safeParse(await res.json());
+    if (data.success && data.data.work === work) return data.data;
+  } catch {
+    // Reading still works if the syntax file is unavailable.
+  }
+  return undefined;
+}
+
 async function previousLxxChapter(bookNum: number, chapter: number): Promise<ReadingChapter | undefined> {
-  return await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-1')) ??
+  return await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-2')) ??
+    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-1')) ??
     await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-3')) ??
     await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-2')) ??
     await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-1')) ??
@@ -163,16 +180,17 @@ async function loadLxxBook(book: BookInfo): Promise<void> {
   const upstream = lxxBookUrl(book.num);
   const filename = upstream.slice(upstream.lastIndexOf('/') + 1);
   const work = LXX_WORKS.find((entry) => entry.bookNum === book.num);
-  const [xml, morphology] = await Promise.all([
+  const [xml, morphology, syntax] = await Promise.all([
     fetchFirst(
       [`${base()}lxx/${filename}`, upstream],
       `${book.name} in Greek`,
       { headers: { Accept: 'application/xml' } },
     ),
     work?.annotations ? loadLxxMorphology(work.work, work.morphologyRevision) : undefined,
+    work?.annotations ? loadLxxSyntax(work.work) : undefined,
   ]);
   // Retry an unavailable annotation file on the next app start.
-  const chapters = sweteXmlToChapters(xml, book, morphology);
+  const chapters = sweteXmlToChapters(xml, book, morphology, syntax);
   if (!morphology && work?.annotations) {
     const previous = await Promise.all(chapters.map(async (chapter) =>
       await getCachedChapter(chapterCacheKey(LXX_SOURCE, book.num, chapter.chapter)) ??

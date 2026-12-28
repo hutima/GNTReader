@@ -1,0 +1,246 @@
+{
+  "token_budget": {
+    "pilot_tokens": 280406,
+    "wave1_tokens": 6966547,
+    "wave1_batches_completed": 62,
+    "tokens_per_batch_avg": 112364,
+    "future_wave_max_tokens": 2100000,
+    "future_wave_ratio_of_wave1": 0.3,
+    "recommended_batch_words": 2200,
+    "recommended_max_batches_per_run": 16,
+    "recommended_concurrency": 8
+  },
+  "completed_works": [
+    {
+      "work": "001",
+      "name": "Genesis",
+      "words": 32211,
+      "batches": 17
+    },
+    {
+      "work": "002",
+      "name": "Exodus",
+      "words": 24390,
+      "batches": 12
+    },
+    {
+      "work": "003",
+      "name": "Leviticus",
+      "words": 18906,
+      "batches": 10
+    },
+    {
+      "work": "004",
+      "name": "Numbers",
+      "words": 24721,
+      "batches": 13
+    },
+    {
+      "work": "010",
+      "name": "Ruth",
+      "words": 2027,
+      "batches": 4
+    },
+    {
+      "work": "041",
+      "name": "Jonah",
+      "words": 1080,
+      "batches": 2
+    }
+  ],
+  "partial_works": {
+    "005": {
+      "name": "Deuteronomy",
+      "words": 22303,
+      "completed_batches": 10,
+      "total_batches": 11,
+      "missing_batches": [
+        "005_b0007"
+      ],
+      "checkpointed_sentences": 1048,
+      "total_sentences": 1161,
+      "status": "restart_needed",
+      "note": "Hit HTTP 429 quota on Retry1; remaining batch(es) resume automatically from .generate-cache/lxx-syntax/chunks/."
+    }
+  },
+  "pending_works_count": 50,
+  "restart_waves": [
+    {
+      "works": [
+        "005",
+        "006"
+      ],
+      "est_batches": 8,
+      "est_words": 16629
+    },
+    {
+      "works": [
+        "008"
+      ],
+      "est_batches": 9,
+      "est_words": 15547
+    },
+    {
+      "works": [
+        "011"
+      ],
+      "est_batches": 10,
+      "est_words": 19697
+    },
+    {
+      "works": [
+        "012"
+      ],
+      "est_batches": 10,
+      "est_words": 17659
+    },
+    {
+      "works": [
+        "013"
+      ],
+      "est_batches": 11,
+      "est_words": 20241
+    },
+    {
+      "works": [
+        "014"
+      ],
+      "est_batches": 9,
+      "est_words": 18303
+    },
+    {
+      "works": [
+        "015"
+      ],
+      "est_batches": 8,
+      "est_words": 15943
+    },
+    {
+      "works": [
+        "016",
+        "017"
+      ],
+      "est_batches": 16,
+      "est_words": 29854
+    },
+    {
+      "works": [
+        "018",
+        "019",
+        "020"
+      ],
+      "est_batches": 15,
+      "est_words": 27576
+    },
+    {
+      "works": [
+        "021",
+        "022",
+        "023"
+      ],
+      "est_batches": 16,
+      "est_words": 30973
+    },
+    {
+      "works": [
+        "024",
+        "025",
+        "026"
+      ],
+      "est_batches": 13,
+      "est_words": 24801
+    },
+    {
+      "works": [
+        "027"
+      ],
+      "est_batches": 17,
+      "est_words": 34239
+    },
+    {
+      "works": [
+        "028",
+        "029",
+        "030",
+        "031"
+      ],
+      "est_batches": 13,
+      "est_words": 21722
+    },
+    {
+      "works": [
+        "032",
+        "033"
+      ],
+      "est_batches": 11,
+      "est_words": 20220
+    },
+    {
+      "works": [
+        "034",
+        "035",
+        "036",
+        "037"
+      ],
+      "est_batches": 16,
+      "est_words": 30355
+    },
+    {
+      "works": [
+        "038",
+        "039",
+        "040",
+        "042",
+        "043",
+        "044",
+        "045",
+        "046",
+        "047"
+      ],
+      "est_batches": 12,
+      "est_words": 14923
+    },
+    {
+      "works": [
+        "048"
+      ],
+      "est_batches": 13,
+      "est_words": 26931
+    },
+    {
+      "works": [
+        "049"
+      ],
+      "est_batches": 15,
+      "est_words": 28780
+    },
+    {
+      "works": [
+        "050",
+        "051",
+        "052"
+      ],
+      "est_batches": 5,
+      "est_words": 6130
+    },
+    {
+      "works": [
+        "053",
+        "054"
+      ],
+      "est_batches": 16,
+      "est_words": 30265
+    },
+    {
+      "works": [
+        "055",
+        "056",
+        "057",
+        "058",
+        "059"
+      ],
+      "est_batches": 15,
+      "est_words": 23867
+    }
+  ]
+}

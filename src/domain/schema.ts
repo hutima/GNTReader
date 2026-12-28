@@ -172,6 +172,8 @@ export const ReadingVerseSchema = z.object({
     heading: z.string(),
     display: z.string().optional(),
   }).optional(),
+  /** Syntax metadata for Greek word slots lacking a morphology entry (keyed by 1-based wordIndex). */
+  lxxExtraSyntax: z.record(ReadingTokenSchema.shape.syntax.unwrap()).optional(),
 });
 export type ReadingVerse = z.infer<typeof ReadingVerseSchema>;
 

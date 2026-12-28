@@ -24,6 +24,8 @@
     "generate:wordstudy": "node --expose-gc --import tsx scripts/generate/wordstudy.ts",
     "generate:lxx-glosses": "node --import tsx scripts/generate/lxx-glosses.mjs",
     "generate:lxx-crosswalk": "node --expose-gc --import tsx scripts/generate/lxx-crosswalk.mjs",
+    "generate:lxx-syntax:extract": "node --import tsx scripts/generate/lxx-syntax-extract.ts",
+    "generate:lxx-syntax:compile": "node --import tsx scripts/generate/lxx-syntax-compile.ts",
     "report:lxx-corpus": "node --import tsx scripts/generate/lxx-corpus-report.ts"
   },
   "dependencies": {

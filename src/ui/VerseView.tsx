@@ -134,6 +134,8 @@ export const VerseView = memo(function VerseView({
     const markerLength = marker?.normalize('NFKC') === label ? marker.length : 0;
     const tokens = new Map([...lxxContextTokens(verse, display), ...verse.tokens]
       .map((token) => [token.wordIndex, token]));
+    const extraSyntax = verse.lxxExtraSyntax;
+    const hasInteractiveTokens = tokens.size > 0 || Boolean(extraSyntax && Object.keys(extraSyntax).length);
     const vocabActive = vocabOn && (mode === 'gloss' || mode === 'both');
     const longPressAction = holdToSelect ? 'select' : vocabActive ? 'mark' : 'gloss';
     const bracketState = { inBracket: startsInBracket };
@@ -142,13 +144,14 @@ export const VerseView = memo(function VerseView({
         {heading && <span className="lxx-heading grc">{stripLxxEditorialMarks(heading).replace(/\s+/gu, ' ').trim()}</span>}
         <sup className="verse-num">{label}</sup>
         <span className="grc">
-          {tokens.size ? (() => {
+          {hasInteractiveTokens ? (() => {
             const rendered: ReactNode[] = [];
             let prevChunk = '';
             display.split(' ').forEach((sourceChunk, index) => {
               const rawChunk = index === 0 ? sourceChunk.slice(markerLength) : sourceChunk;
               const chunk = stripLxxEditorialMarks(rawChunk);
               if (!chunk) return;
+              const extraTokSyntax = extraSyntax?.[String(index + 1)];
               let token = tokens.get(index + 1);
               const parts = lxxWordParts(chunk);
               // Untagged mid-sentence capitalized Greek words in Swete are proper nouns;
@@ -178,12 +181,36 @@ export const VerseView = memo(function VerseView({
                   pos: 'propernoun',
                   provenance: 'converted',
                   lxxAnnotation: { parsing: '', confidence: 'low', verseLabel: label },
+                  ...(extraTokSyntax ? { syntax: extraTokSyntax } : {}),
                 };
+              } else if (!token && parts && extraTokSyntax) {
+                // Un-lemmatized Greek word that still has syntax metadata so clause highlights have no gaps.
+                token = {
+                  id: `${LXX_SOURCE}:${verse.ref}!${index + 1}:syn`,
+                  sourceId: LXX_SOURCE,
+                  testament: 'ot',
+                  language: 'grc',
+                  book: verse.book,
+                  bookNum: verse.bookNum,
+                  chapter: verse.chapter,
+                  verse: verse.verse,
+                  wordIndex: index + 1,
+                  subIndex: 0,
+                  surface: parts.word,
+                  provenance: 'converted',
+                  syntax: extraTokSyntax,
+                };
+              } else if (token && !token.syntax && extraTokSyntax) {
+                token = { ...token, syntax: extraTokSyntax };
               }
               prevChunk = chunk;
               const markable = Boolean(token?.lxxAnnotation && token.lxxAnnotation.confidence !== 'low');
               if (rendered.length > 0) rendered.push(' ');
               if (token && parts) {
+                const synClass =
+                  syntaxOn && selectedClauseId && token.syntax?.clauseId === selectedClauseId
+                    ? roleClass(token.syntax?.role)
+                    : undefined;
                 const beforeNode = renderBracketedSegment(parts.before, bracketState, lxxBrackets);
                 const printedNode = renderBracketedSegment(parts.printed, bracketState, lxxBrackets);
                 const afterNode = renderBracketedSegment(parts.after, bracketState, lxxBrackets);
@@ -195,6 +222,7 @@ export const VerseView = memo(function VerseView({
                       printedSurface={printedNode}
                       mode={mode}
                       selected={token.id === selectedId}
+                      synClass={synClass}
                       known={vocabOn && markable && isKnown(token, knownLexemes, knownParses)}
                       longPressAction={markable ? longPressAction : 'select'}
                       doubleTapMark={vocabOn && markable}
