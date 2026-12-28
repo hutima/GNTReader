@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from 'vitest';
 import { LXX_BOOKS, LXX_REVISION, LXX_SOURCE, counterpartStart, lxxBookUrl } from '@/io/lxxBooks';
-import { sweteBookInfoFromDocument, sweteXmlToChapters } from '@/io/lxx';
+import { lxxOpeningText, sweteBookInfoFromDocument, sweteXmlToChapters } from '@/io/lxx';
 import { parseXml } from '@/io/lowfat';
-import { lxxVerseFingerprint, LXX_MORPH_REVISION } from '@/io/lxxMorphology';
+import { lxxVerseFingerprint, lxxWordParts, LXX_MORPH_REVISION } from '@/io/lxxMorphology';
 import { chapterCacheKey } from '@/persistence/db';
 import { chapterKey, clearMemoryCache, loadChapter } from '@/io/sources';
 
@@ -237,5 +237,34 @@ describe('Swete reading edition', () => {
       ['Odes 14:2', 'Δόξα ἐν ὑψίστοις θεῷ,'],
       ['Odes 14:3', 'καὶ ἐπὶ γῆς εἰρήνη,'],
     ]);
+  });
+
+  it('normalizes mixed-script OCR homoglyphs and leading markers in lookup form while preserving printed spans', () => {
+    expect(lxxWordParts('Aἴγυπτον,')).toEqual({
+      before: '', printed: 'Aἴγυπτον', word: 'Αἴγυπτον', after: ',',
+    });
+    expect(lxxWordParts('’lσραὴλ')).toEqual({
+      before: '’', printed: 'lσραὴλ', word: 'Ισραὴλ', after: '',
+    });
+    expect(lxxWordParts('ΚAI')).toEqual({
+      before: '', printed: 'ΚAI', word: 'ΚΑΙ', after: '',
+    });
+    expect(lxxWordParts('(10b)καὶ')).toEqual({
+      before: '(10b)', printed: 'καὶ', word: 'καὶ', after: '',
+    });
+    expect(lxxWordParts('(⁴ª)Ναβουχοδονοσόρ,')).toEqual({
+      before: '(⁴ª)', printed: 'Ναβουχοδονοσόρ', word: 'Ναβουχοδονοσόρ', after: ',',
+    });
+    expect(lxxWordParts('XXXIIκαὶ')).toEqual({
+      before: 'XXXII', printed: 'καὶ', word: 'καὶ', after: '',
+    });
+    expect(lxxWordParts('IVἤκουσεν')).toEqual({
+      before: 'IV', printed: 'ἤκουσεν', word: 'ἤκουσεν', after: '',
+    });
+    expect(lxxWordParts('XXXII')).toBeUndefined();
+    expect(lxxWordParts('A')).toBeUndefined();
+    expect(lxxWordParts('o')).toBeUndefined();
+    expect(lxxOpeningText('ΚAI ἐγένετο', 33)).toBe('Και ἐγένετο');
+    expect(lxxOpeningText('AΣΩΜΕΝ τῷ κυρίῳ', 1028)).toBe('Ασωμεν τῷ κυρίῳ');
   });
 });

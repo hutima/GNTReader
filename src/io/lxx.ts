@@ -2,7 +2,7 @@ import type { ReadingChapter, ReadingVerse } from '@/domain/schema';
 import type { BookInfo } from './books';
 import { LXX_SOURCE, LXX_WORKS } from './lxxBooks';
 import {
-  lxxVerseFingerprint, lxxWordParts, type LxxMorphology,
+  lxxVerseFingerprint, lxxWordParts, normalizeLxxHomoglyphs, type LxxMorphology,
 } from './lxxMorphology';
 import { parseXml } from './lowfat';
 
@@ -23,7 +23,7 @@ export function lxxOpeningText(text: string, bookNum: number): string {
   for (let index = 0; index < words.length; index++) {
     const parts = lxxWordParts(words[index]!);
     if (!parts || parts.word.length < 2 || parts.word !== parts.word.toUpperCase()) break;
-    const lower = parts.printed.toLowerCase();
+    const lower = normalizeLxxHomoglyphs(parts.printed).toLowerCase();
     const display = index === 0 ? lower[0]!.toUpperCase() + lower.slice(1) : lower;
     words[index] = parts.before + display + parts.after;
   }

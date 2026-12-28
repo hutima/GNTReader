@@ -22,60 +22,60 @@
   "subsets": {
     "released8": {
       "works": 8,
-      "recognizedWords": 102121,
-      "unrecognizedGreekChunks": 38,
+      "recognizedWords": 102143,
+      "unrecognizedGreekChunks": 16,
       "headingWords": 273,
       "baseline": {
-        "tagged": 97389,
+        "tagged": 97401,
         "lowConfidence": 0,
-        "dictionaryGlosses": 97389,
+        "dictionaryGlosses": 97401,
         "contextOnlyGlosses": 2338,
-        "anyGloss": 99727,
-        "missingMorphology": 4732,
+        "anyGloss": 99739,
+        "missingMorphology": 4742,
         "missingDictionaryGloss": 0,
-        "tagRate": 95.37,
-        "glossRate": 97.66
+        "tagRate": 95.36,
+        "glossRate": 97.65
       },
       "pooled": {
-        "tagged": 99987,
+        "tagged": 99997,
         "lowConfidence": 0,
-        "dictionaryGlosses": 99986,
+        "dictionaryGlosses": 99996,
         "contextOnlyGlosses": 828,
-        "anyGloss": 100814,
-        "missingMorphology": 2134,
+        "anyGloss": 100824,
+        "missingMorphology": 2146,
         "missingDictionaryGloss": 1,
-        "tagRate": 97.91,
-        "glossRate": 98.72
+        "tagRate": 97.9,
+        "glossRate": 98.71
       },
       "pooledGain": {
-        "tagged": 2598,
-        "dictionaryGlosses": 2597,
-        "anyGloss": 1087,
+        "tagged": 2596,
+        "dictionaryGlosses": 2595,
+        "anyGloss": 1085,
         "glossRateDelta": 1.06
       }
     },
     "holdback3": {
       "works": 3,
-      "recognizedWords": 12047,
-      "unrecognizedGreekChunks": 7,
+      "recognizedWords": 12053,
+      "unrecognizedGreekChunks": 1,
       "headingWords": 0,
       "baseline": {
-        "tagged": 11248,
+        "tagged": 11254,
         "lowConfidence": 24,
-        "dictionaryGlosses": 11155,
+        "dictionaryGlosses": 11161,
         "contextOnlyGlosses": 0,
-        "anyGloss": 11155,
+        "anyGloss": 11161,
         "missingMorphology": 775,
         "missingDictionaryGloss": 93,
         "tagRate": 93.37,
         "glossRate": 92.6
       },
       "pooled": {
-        "tagged": 11690,
+        "tagged": 11696,
         "lowConfidence": 24,
-        "dictionaryGlosses": 11675,
+        "dictionaryGlosses": 11681,
         "contextOnlyGlosses": 0,
-        "anyGloss": 11675,
+        "anyGloss": 11681,
         "missingMorphology": 333,
         "missingDictionaryGloss": 15,
         "tagRate": 97.04,
@@ -90,35 +90,35 @@
     },
     "availableAll": {
       "works": 57,
-      "recognizedWords": 598052,
-      "unrecognizedGreekChunks": 536,
-      "headingWords": 343,
+      "recognizedWords": 598265,
+      "unrecognizedGreekChunks": 323,
+      "headingWords": 344,
       "baseline": {
-        "tagged": 552362,
+        "tagged": 552481,
         "lowConfidence": 938,
-        "dictionaryGlosses": 547669,
+        "dictionaryGlosses": 547788,
         "contextOnlyGlosses": 2338,
-        "anyGloss": 550007,
-        "missingMorphology": 44752,
+        "anyGloss": 550126,
+        "missingMorphology": 44846,
         "missingDictionaryGloss": 4693,
-        "tagRate": 92.36,
-        "glossRate": 91.97
+        "tagRate": 92.35,
+        "glossRate": 91.95
       },
       "pooled": {
-        "tagged": 578444,
+        "tagged": 578547,
         "lowConfidence": 938,
-        "dictionaryGlosses": 577828,
+        "dictionaryGlosses": 577931,
         "contextOnlyGlosses": 828,
-        "anyGloss": 578656,
-        "missingMorphology": 18670,
+        "anyGloss": 578759,
+        "missingMorphology": 18780,
         "missingDictionaryGloss": 616,
-        "tagRate": 96.72,
-        "glossRate": 96.76
+        "tagRate": 96.7,
+        "glossRate": 96.74
       },
       "pooledGain": {
-        "tagged": 26082,
-        "dictionaryGlosses": 30159,
-        "anyGloss": 28649,
+        "tagged": 26066,
+        "dictionaryGlosses": 30143,
+        "anyGloss": 28633,
         "glossRateDelta": 4.79
       }
     }
@@ -137,26 +137,26 @@
       "status": "ok",
       "chapters": 50,
       "verses": 1523,
-      "recognizedWords": 32200,
-      "unrecognizedGreekChunks": 24,
+      "recognizedWords": 32211,
+      "unrecognizedGreekChunks": 13,
       "headingWords": 0,
       "baseline": {
-        "tagged": 30081,
+        "tagged": 30085,
         "lowConfidence": 0,
-        "dictionaryGlosses": 30081,
+        "dictionaryGlosses": 30085,
         "contextOnlyGlosses": 982,
-        "anyGloss": 31063,
-        "missingMorphology": 2119,
+        "anyGloss": 31067,
+        "missingMorphology": 2126,
         "missingDictionaryGloss": 0,
         "distinctLexemes": 1696
       },
       "pooled": {
-        "tagged": 31093,
+        "tagged": 31097,
         "lowConfidence": 0,
-        "dictionaryGlosses": 31092,
+        "dictionaryGlosses": 31096,
         "contextOnlyGlosses": 388,
-        "anyGloss": 31480,
-        "missingMorphology": 1107,
+        "anyGloss": 31484,
+        "missingMorphology": 1114,
         "missingDictionaryGloss": 1,
         "distinctLexemes": 2050
       },
@@ -180,33 +180,33 @@
       "status": "ok",
       "chapters": 40,
       "verses": 1160,
-      "recognizedWords": 24374,
-      "unrecognizedGreekChunks": 34,
+      "recognizedWords": 24390,
+      "unrecognizedGreekChunks": 18,
       "headingWords": 0,
       "baseline": {
-        "tagged": 22869,
+        "tagged": 22877,
         "lowConfidence": 44,
-        "dictionaryGlosses": 22775,
+        "dictionaryGlosses": 22783,
         "contextOnlyGlosses": 0,
-        "anyGloss": 22775,
-        "missingMorphology": 1461,
+        "anyGloss": 22783,
+        "missingMorphology": 1469,
         "missingDictionaryGloss": 94,
-        "distinctLexemes": 1678
+        "distinctLexemes": 1679
       },
       "pooled": {
-        "tagged": 23469,
+        "tagged": 23476,
         "lowConfidence": 44,
-        "dictionaryGlosses": 23454,
+        "dictionaryGlosses": 23461,
         "contextOnlyGlosses": 0,
-        "anyGloss": 23454,
-        "missingMorphology": 861,
+        "anyGloss": 23461,
+        "missingMorphology": 870,
         "missingDictionaryGloss": 15,
         "distinctLexemes": 1840
       },
       "pooledGain": {
-        "tagged": 600,
-        "dictionaryGlosses": 679,
-        "anyGloss": 679
+        "tagged": 599,
+        "dictionaryGlosses": 678,
+        "anyGloss": 678
       },
       "note": "Accessible in reader (partially reviewed)."
     },
@@ -223,25 +223,25 @@
       "status": "ok",
       "chapters": 27,
       "verses": 858,
-      "recognizedWords": 18904,
-      "unrecognizedGreekChunks": 6,
+      "recognizedWords": 18906,
+      "unrecognizedGreekChunks": 4,
       "headingWords": 0,
       "baseline": {
-        "tagged": 18242,
+        "tagged": 18244,
         "lowConfidence": 28,
-        "dictionaryGlosses": 18120,
+        "dictionaryGlosses": 18122,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18120,
+        "anyGloss": 18122,
         "missingMorphology": 634,
         "missingDictionaryGloss": 122,
         "distinctLexemes": 1182
       },
       "pooled": {
-        "tagged": 18460,
+        "tagged": 18462,
         "lowConfidence": 28,
-        "dictionaryGlosses": 18450,
+        "dictionaryGlosses": 18452,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18450,
+        "anyGloss": 18452,
         "missingMorphology": 416,
         "missingDictionaryGloss": 10,
         "distinctLexemes": 1253
@@ -266,26 +266,26 @@
       "status": "ok",
       "chapters": 36,
       "verses": 1285,
-      "recognizedWords": 24715,
-      "unrecognizedGreekChunks": 16,
+      "recognizedWords": 24721,
+      "unrecognizedGreekChunks": 10,
       "headingWords": 0,
       "baseline": {
-        "tagged": 22712,
+        "tagged": 22714,
         "lowConfidence": 39,
-        "dictionaryGlosses": 22632,
+        "dictionaryGlosses": 22634,
         "contextOnlyGlosses": 0,
-        "anyGloss": 22632,
-        "missingMorphology": 1964,
+        "anyGloss": 22634,
+        "missingMorphology": 1968,
         "missingDictionaryGloss": 80,
         "distinctLexemes": 1342
       },
       "pooled": {
-        "tagged": 23752,
+        "tagged": 23754,
         "lowConfidence": 39,
-        "dictionaryGlosses": 23742,
+        "dictionaryGlosses": 23744,
         "contextOnlyGlosses": 0,
-        "anyGloss": 23742,
-        "missingMorphology": 924,
+        "anyGloss": 23744,
+        "missingMorphology": 928,
         "missingDictionaryGloss": 10,
         "distinctLexemes": 1658
       },
@@ -309,26 +309,26 @@
       "status": "ok",
       "chapters": 34,
       "verses": 948,
-      "recognizedWords": 22298,
-      "unrecognizedGreekChunks": 11,
+      "recognizedWords": 22303,
+      "unrecognizedGreekChunks": 6,
       "headingWords": 0,
       "baseline": {
-        "tagged": 20927,
+        "tagged": 20930,
         "lowConfidence": 45,
-        "dictionaryGlosses": 20850,
+        "dictionaryGlosses": 20853,
         "contextOnlyGlosses": 0,
-        "anyGloss": 20850,
-        "missingMorphology": 1326,
+        "anyGloss": 20853,
+        "missingMorphology": 1328,
         "missingDictionaryGloss": 77,
         "distinctLexemes": 1466
       },
       "pooled": {
-        "tagged": 21595,
+        "tagged": 21598,
         "lowConfidence": 45,
-        "dictionaryGlosses": 21578,
+        "dictionaryGlosses": 21581,
         "contextOnlyGlosses": 0,
-        "anyGloss": 21578,
-        "missingMorphology": 658,
+        "anyGloss": 21581,
+        "missingMorphology": 660,
         "missingDictionaryGloss": 17,
         "distinctLexemes": 1659
       },
@@ -352,26 +352,26 @@
       "status": "ok",
       "chapters": 24,
       "verses": 661,
-      "recognizedWords": 14595,
-      "unrecognizedGreekChunks": 8,
+      "recognizedWords": 14601,
+      "unrecognizedGreekChunks": 2,
       "headingWords": 0,
       "baseline": {
-        "tagged": 13034,
+        "tagged": 13038,
         "lowConfidence": 16,
-        "dictionaryGlosses": 12987,
+        "dictionaryGlosses": 12991,
         "contextOnlyGlosses": 0,
-        "anyGloss": 12987,
-        "missingMorphology": 1545,
+        "anyGloss": 12991,
+        "missingMorphology": 1547,
         "missingDictionaryGloss": 47,
         "distinctLexemes": 959
       },
       "pooled": {
-        "tagged": 14091,
+        "tagged": 14095,
         "lowConfidence": 16,
-        "dictionaryGlosses": 14080,
+        "dictionaryGlosses": 14084,
         "contextOnlyGlosses": 0,
-        "anyGloss": 14080,
-        "missingMorphology": 488,
+        "anyGloss": 14084,
+        "missingMorphology": 490,
         "missingDictionaryGloss": 11,
         "distinctLexemes": 1484
       },
@@ -395,26 +395,26 @@
       "status": "ok",
       "chapters": 21,
       "verses": 618,
-      "recognizedWords": 15532,
-      "unrecognizedGreekChunks": 25,
+      "recognizedWords": 15547,
+      "unrecognizedGreekChunks": 10,
       "headingWords": 0,
       "baseline": {
-        "tagged": 12113,
+        "tagged": 12122,
         "lowConfidence": 5,
-        "dictionaryGlosses": 12099,
+        "dictionaryGlosses": 12108,
         "contextOnlyGlosses": 0,
-        "anyGloss": 12099,
-        "missingMorphology": 3414,
+        "anyGloss": 12108,
+        "missingMorphology": 3420,
         "missingDictionaryGloss": 14,
         "distinctLexemes": 619
       },
       "pooled": {
-        "tagged": 14268,
+        "tagged": 14277,
         "lowConfidence": 5,
-        "dictionaryGlosses": 14263,
+        "dictionaryGlosses": 14272,
         "contextOnlyGlosses": 0,
-        "anyGloss": 14263,
-        "missingMorphology": 1259,
+        "anyGloss": 14272,
+        "missingMorphology": 1265,
         "missingDictionaryGloss": 5,
         "distinctLexemes": 1078
       },
@@ -481,33 +481,33 @@
       "status": "ok",
       "chapters": 31,
       "verses": 769,
-      "recognizedWords": 19680,
-      "unrecognizedGreekChunks": 21,
+      "recognizedWords": 19697,
+      "unrecognizedGreekChunks": 4,
       "headingWords": 0,
       "baseline": {
-        "tagged": 18256,
+        "tagged": 18263,
         "lowConfidence": 37,
-        "dictionaryGlosses": 18219,
+        "dictionaryGlosses": 18226,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18219,
-        "missingMorphology": 1387,
+        "anyGloss": 18226,
+        "missingMorphology": 1397,
         "missingDictionaryGloss": 37,
         "distinctLexemes": 1163
       },
       "pooled": {
-        "tagged": 19000,
+        "tagged": 19006,
         "lowConfidence": 37,
-        "dictionaryGlosses": 18988,
+        "dictionaryGlosses": 18994,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18988,
-        "missingMorphology": 643,
+        "anyGloss": 18994,
+        "missingMorphology": 654,
         "missingDictionaryGloss": 12,
         "distinctLexemes": 1384
       },
       "pooledGain": {
-        "tagged": 744,
-        "dictionaryGlosses": 769,
-        "anyGloss": 769
+        "tagged": 743,
+        "dictionaryGlosses": 768,
+        "anyGloss": 768
       },
       "note": "Accessible in reader (partially reviewed)."
     },
@@ -524,26 +524,26 @@
       "status": "ok",
       "chapters": 24,
       "verses": 695,
-      "recognizedWords": 17653,
-      "unrecognizedGreekChunks": 28,
+      "recognizedWords": 17659,
+      "unrecognizedGreekChunks": 22,
       "headingWords": 0,
       "baseline": {
-        "tagged": 15927,
+        "tagged": 15934,
         "lowConfidence": 20,
-        "dictionaryGlosses": 15866,
+        "dictionaryGlosses": 15873,
         "contextOnlyGlosses": 0,
-        "anyGloss": 15866,
-        "missingMorphology": 1706,
+        "anyGloss": 15873,
+        "missingMorphology": 1705,
         "missingDictionaryGloss": 61,
         "distinctLexemes": 1236
       },
       "pooled": {
-        "tagged": 16646,
+        "tagged": 16653,
         "lowConfidence": 20,
-        "dictionaryGlosses": 16625,
+        "dictionaryGlosses": 16632,
         "contextOnlyGlosses": 0,
-        "anyGloss": 16625,
-        "missingMorphology": 987,
+        "anyGloss": 16632,
+        "missingMorphology": 986,
         "missingDictionaryGloss": 21,
         "distinctLexemes": 1440
       },
@@ -567,26 +567,26 @@
       "status": "ok",
       "chapters": 22,
       "verses": 830,
-      "recognizedWords": 20236,
-      "unrecognizedGreekChunks": 27,
+      "recognizedWords": 20241,
+      "unrecognizedGreekChunks": 22,
       "headingWords": 0,
       "baseline": {
-        "tagged": 18177,
+        "tagged": 18179,
         "lowConfidence": 19,
-        "dictionaryGlosses": 18100,
+        "dictionaryGlosses": 18102,
         "contextOnlyGlosses": 0,
-        "anyGloss": 18100,
-        "missingMorphology": 2040,
+        "anyGloss": 18102,
+        "missingMorphology": 2043,
         "missingDictionaryGloss": 77,
         "distinctLexemes": 1234
       },
       "pooled": {
-        "tagged": 19152,
+        "tagged": 19154,
         "lowConfidence": 19,
-        "dictionaryGlosses": 19132,
+        "dictionaryGlosses": 19134,
         "contextOnlyGlosses": 0,
-        "anyGloss": 19132,
-        "missingMorphology": 1065,
+        "anyGloss": 19134,
+        "missingMorphology": 1068,
         "missingDictionaryGloss": 20,
         "distinctLexemes": 1545
       },
@@ -610,33 +610,33 @@
       "status": "ok",
       "chapters": 25,
       "verses": 721,
-      "recognizedWords": 18281,
-      "unrecognizedGreekChunks": 32,
+      "recognizedWords": 18303,
+      "unrecognizedGreekChunks": 10,
       "headingWords": 0,
       "baseline": {
-        "tagged": 16547,
+        "tagged": 16557,
         "lowConfidence": 31,
-        "dictionaryGlosses": 16487,
+        "dictionaryGlosses": 16497,
         "contextOnlyGlosses": 0,
-        "anyGloss": 16487,
-        "missingMorphology": 1703,
+        "anyGloss": 16497,
+        "missingMorphology": 1715,
         "missingDictionaryGloss": 60,
         "distinctLexemes": 1113
       },
       "pooled": {
-        "tagged": 17215,
+        "tagged": 17222,
         "lowConfidence": 31,
-        "dictionaryGlosses": 17195,
+        "dictionaryGlosses": 17202,
         "contextOnlyGlosses": 0,
-        "anyGloss": 17195,
-        "missingMorphology": 1035,
+        "anyGloss": 17202,
+        "missingMorphology": 1050,
         "missingDictionaryGloss": 20,
         "distinctLexemes": 1289
       },
       "pooledGain": {
-        "tagged": 668,
-        "dictionaryGlosses": 708,
-        "anyGloss": 708
+        "tagged": 665,
+        "dictionaryGlosses": 705,
+        "anyGloss": 705
       },
       "note": "Accessible in reader (partially reviewed)."
     },
@@ -653,26 +653,26 @@
       "status": "ok",
       "chapters": 29,
       "verses": 922,
-      "recognizedWords": 15930,
-      "unrecognizedGreekChunks": 25,
+      "recognizedWords": 15943,
+      "unrecognizedGreekChunks": 12,
       "headingWords": 0,
       "baseline": {
-        "tagged": 13080,
+        "tagged": 13081,
         "lowConfidence": 10,
-        "dictionaryGlosses": 13035,
+        "dictionaryGlosses": 13036,
         "contextOnlyGlosses": 0,
-        "anyGloss": 13035,
-        "missingMorphology": 2840,
+        "anyGloss": 13036,
+        "missingMorphology": 2852,
         "missingDictionaryGloss": 45,
         "distinctLexemes": 977
       },
       "pooled": {
-        "tagged": 15177,
+        "tagged": 15178,
         "lowConfidence": 10,
-        "dictionaryGlosses": 15162,
+        "dictionaryGlosses": 15163,
         "contextOnlyGlosses": 0,
-        "anyGloss": 15162,
-        "missingMorphology": 743,
+        "anyGloss": 15163,
+        "missingMorphology": 755,
         "missingDictionaryGloss": 15,
         "distinctLexemes": 2200
       },
@@ -696,26 +696,26 @@
       "status": "ok",
       "chapters": 36,
       "verses": 827,
-      "recognizedWords": 21043,
-      "unrecognizedGreekChunks": 10,
+      "recognizedWords": 21047,
+      "unrecognizedGreekChunks": 6,
       "headingWords": 0,
       "baseline": {
-        "tagged": 19369,
+        "tagged": 19371,
         "lowConfidence": 38,
-        "dictionaryGlosses": 19312,
+        "dictionaryGlosses": 19314,
         "contextOnlyGlosses": 0,
-        "anyGloss": 19312,
-        "missingMorphology": 1636,
+        "anyGloss": 19314,
+        "missingMorphology": 1638,
         "missingDictionaryGloss": 57,
         "distinctLexemes": 1294
       },
       "pooled": {
-        "tagged": 20292,
+        "tagged": 20294,
         "lowConfidence": 38,
-        "dictionaryGlosses": 20266,
+        "dictionaryGlosses": 20268,
         "contextOnlyGlosses": 0,
-        "anyGloss": 20266,
-        "missingMorphology": 713,
+        "anyGloss": 20268,
+        "missingMorphology": 715,
         "missingDictionaryGloss": 26,
         "distinctLexemes": 1593
       },
@@ -739,33 +739,33 @@
       "status": "ok",
       "chapters": 9,
       "verses": 430,
-      "recognizedWords": 8806,
-      "unrecognizedGreekChunks": 3,
+      "recognizedWords": 8807,
+      "unrecognizedGreekChunks": 2,
       "headingWords": 0,
       "baseline": {
-        "tagged": 7805,
+        "tagged": 7808,
         "lowConfidence": 7,
-        "dictionaryGlosses": 7672,
+        "dictionaryGlosses": 7675,
         "contextOnlyGlosses": 0,
-        "anyGloss": 7672,
-        "missingMorphology": 994,
+        "anyGloss": 7675,
+        "missingMorphology": 992,
         "missingDictionaryGloss": 133,
-        "distinctLexemes": 1013
+        "distinctLexemes": 1014
       },
       "pooled": {
-        "tagged": 8593,
+        "tagged": 8594,
         "lowConfidence": 7,
-        "dictionaryGlosses": 8578,
+        "dictionaryGlosses": 8579,
         "contextOnlyGlosses": 0,
-        "anyGloss": 8578,
+        "anyGloss": 8579,
         "missingMorphology": 206,
         "missingDictionaryGloss": 15,
         "distinctLexemes": 1445
       },
       "pooledGain": {
-        "tagged": 788,
-        "dictionaryGlosses": 906,
-        "anyGloss": 906
+        "tagged": 786,
+        "dictionaryGlosses": 904,
+        "anyGloss": 904
       },
       "note": "Separate work from 2 Esdras. No WLC counterpart."
     },
@@ -782,8 +782,8 @@
       "status": "ok",
       "chapters": 23,
       "verses": 649,
-      "recognizedWords": 12664,
-      "unrecognizedGreekChunks": 3,
+      "recognizedWords": 12666,
+      "unrecognizedGreekChunks": 1,
       "headingWords": 0,
       "baseline": {
         "tagged": 11230,
@@ -791,7 +791,7 @@
         "dictionaryGlosses": 11188,
         "contextOnlyGlosses": 0,
         "anyGloss": 11188,
-        "missingMorphology": 1413,
+        "missingMorphology": 1415,
         "missingDictionaryGloss": 42,
         "distinctLexemes": 965
       },
@@ -801,7 +801,7 @@
         "dictionaryGlosses": 12380,
         "contextOnlyGlosses": 0,
         "anyGloss": 12380,
-        "missingMorphology": 254,
+        "missingMorphology": 256,
         "missingDictionaryGloss": 9,
         "distinctLexemes": 1612
       },
@@ -825,25 +825,25 @@
       "status": "ok",
       "chapters": 11,
       "verses": 266,
-      "recognizedWords": 5831,
-      "unrecognizedGreekChunks": 1,
+      "recognizedWords": 5832,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
-        "tagged": 5418,
+        "tagged": 5419,
         "lowConfidence": 6,
-        "dictionaryGlosses": 5318,
+        "dictionaryGlosses": 5319,
         "contextOnlyGlosses": 0,
-        "anyGloss": 5318,
+        "anyGloss": 5319,
         "missingMorphology": 407,
         "missingDictionaryGloss": 100,
         "distinctLexemes": 900
       },
       "pooled": {
-        "tagged": 5610,
+        "tagged": 5611,
         "lowConfidence": 6,
-        "dictionaryGlosses": 5600,
+        "dictionaryGlosses": 5601,
         "contextOnlyGlosses": 0,
-        "anyGloss": 5600,
+        "anyGloss": 5601,
         "missingMorphology": 215,
         "missingDictionaryGloss": 10,
         "distinctLexemes": 951
@@ -868,25 +868,25 @@
       "status": "ok",
       "chapters": 16,
       "verses": 339,
-      "recognizedWords": 9072,
-      "unrecognizedGreekChunks": 6,
+      "recognizedWords": 9078,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
-        "tagged": 8555,
+        "tagged": 8561,
         "lowConfidence": 20,
-        "dictionaryGlosses": 8472,
+        "dictionaryGlosses": 8478,
         "contextOnlyGlosses": 0,
-        "anyGloss": 8472,
+        "anyGloss": 8478,
         "missingMorphology": 497,
         "missingDictionaryGloss": 83,
         "distinctLexemes": 1184
       },
       "pooled": {
-        "tagged": 8878,
+        "tagged": 8884,
         "lowConfidence": 20,
-        "dictionaryGlosses": 8867,
+        "dictionaryGlosses": 8873,
         "contextOnlyGlosses": 0,
-        "anyGloss": 8867,
+        "anyGloss": 8873,
         "missingMorphology": 174,
         "missingDictionaryGloss": 11,
         "distinctLexemes": 1292
@@ -911,33 +911,33 @@
       "status": "ok",
       "chapters": 14,
       "verses": 243,
-      "recognizedWords": 5445,
-      "unrecognizedGreekChunks": 3,
+      "recognizedWords": 5448,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
-        "tagged": 4948,
+        "tagged": 4950,
         "lowConfidence": 10,
-        "dictionaryGlosses": 4885,
+        "dictionaryGlosses": 4887,
         "contextOnlyGlosses": 0,
-        "anyGloss": 4885,
-        "missingMorphology": 487,
+        "anyGloss": 4887,
+        "missingMorphology": 488,
         "missingDictionaryGloss": 63,
         "distinctLexemes": 706
       },
       "pooled": {
-        "tagged": 5355,
+        "tagged": 5356,
         "lowConfidence": 10,
-        "dictionaryGlosses": 5347,
+        "dictionaryGlosses": 5348,
         "contextOnlyGlosses": 0,
-        "anyGloss": 5347,
-        "missingMorphology": 80,
+        "anyGloss": 5348,
+        "missingMorphology": 82,
         "missingDictionaryGloss": 8,
         "distinctLexemes": 799
       },
       "pooledGain": {
-        "tagged": 407,
-        "dictionaryGlosses": 462,
-        "anyGloss": 462
+        "tagged": 406,
+        "dictionaryGlosses": 461,
+        "anyGloss": 461
       },
       "note": "Check the Vaticanus/Alexandrinus rendition against the separate Sinaiticus text and analyses."
     },
@@ -954,26 +954,26 @@
       "status": "ok",
       "chapters": 16,
       "verses": 921,
-      "recognizedWords": 18293,
-      "unrecognizedGreekChunks": 5,
+      "recognizedWords": 18295,
+      "unrecognizedGreekChunks": 3,
       "headingWords": 0,
       "baseline": {
-        "tagged": 17012,
+        "tagged": 17013,
         "lowConfidence": 36,
-        "dictionaryGlosses": 16748,
+        "dictionaryGlosses": 16749,
         "contextOnlyGlosses": 0,
-        "anyGloss": 16748,
-        "missingMorphology": 1245,
+        "anyGloss": 16749,
+        "missingMorphology": 1246,
         "missingDictionaryGloss": 264,
         "distinctLexemes": 1491
       },
       "pooled": {
-        "tagged": 17968,
+        "tagged": 17969,
         "lowConfidence": 36,
-        "dictionaryGlosses": 17935,
+        "dictionaryGlosses": 17936,
         "contextOnlyGlosses": 0,
-        "anyGloss": 17935,
-        "missingMorphology": 289,
+        "anyGloss": 17936,
+        "missingMorphology": 290,
         "missingDictionaryGloss": 33,
         "distinctLexemes": 1750
       },
@@ -1040,25 +1040,25 @@
       "status": "ok",
       "chapters": 7,
       "verses": 227,
-      "recognizedWords": 5059,
-      "unrecognizedGreekChunks": 3,
+      "recognizedWords": 5060,
+      "unrecognizedGreekChunks": 2,
       "headingWords": 0,
       "baseline": {
-        "tagged": 4763,
+        "tagged": 4764,
         "lowConfidence": 11,
-        "dictionaryGlosses": 4374,
+        "dictionaryGlosses": 4375,
         "contextOnlyGlosses": 0,
-        "anyGloss": 4374,
+        "anyGloss": 4375,
         "missingMorphology": 285,
         "missingDictionaryGloss": 389,
         "distinctLexemes": 1343
       },
       "pooled": {
-        "tagged": 5006,
+        "tagged": 5007,
         "lowConfidence": 11,
-        "dictionaryGlosses": 4980,
+        "dictionaryGlosses": 4981,
         "contextOnlyGlosses": 0,
-        "anyGloss": 4980,
+        "anyGloss": 4981,
         "missingMorphology": 42,
         "missingDictionaryGloss": 26,
         "distinctLexemes": 1459
@@ -1083,28 +1083,28 @@
       "status": "ok",
       "chapters": 18,
       "verses": 481,
-      "recognizedWords": 7889,
-      "unrecognizedGreekChunks": 20,
+      "recognizedWords": 7892,
+      "unrecognizedGreekChunks": 17,
       "headingWords": 0,
       "baseline": {
-        "tagged": 6763,
+        "tagged": 6764,
         "lowConfidence": 12,
-        "dictionaryGlosses": 6277,
+        "dictionaryGlosses": 6278,
         "contextOnlyGlosses": 0,
-        "anyGloss": 6277,
-        "missingMorphology": 1114,
+        "anyGloss": 6278,
+        "missingMorphology": 1116,
         "missingDictionaryGloss": 486,
-        "distinctLexemes": 1331
+        "distinctLexemes": 1332
       },
       "pooled": {
-        "tagged": 7498,
+        "tagged": 7499,
         "lowConfidence": 12,
-        "dictionaryGlosses": 7472,
+        "dictionaryGlosses": 7473,
         "contextOnlyGlosses": 0,
-        "anyGloss": 7472,
-        "missingMorphology": 379,
+        "anyGloss": 7473,
+        "missingMorphology": 381,
         "missingDictionaryGloss": 26,
-        "distinctLexemes": 1610
+        "distinctLexemes": 1611
       },
       "pooledGain": {
         "tagged": 735,
@@ -1126,33 +1126,33 @@
       "status": "ok",
       "chapters": 151,
       "verses": 2509,
-      "recognizedWords": 34231,
-      "unrecognizedGreekChunks": 9,
+      "recognizedWords": 34239,
+      "unrecognizedGreekChunks": 1,
       "headingWords": 273,
       "baseline": {
-        "tagged": 32911,
+        "tagged": 32917,
         "lowConfidence": 0,
-        "dictionaryGlosses": 32911,
+        "dictionaryGlosses": 32917,
         "contextOnlyGlosses": 633,
-        "anyGloss": 33544,
-        "missingMorphology": 1320,
+        "anyGloss": 33550,
+        "missingMorphology": 1322,
         "missingDictionaryGloss": 0,
         "distinctLexemes": 2011
       },
       "pooled": {
-        "tagged": 33722,
+        "tagged": 33727,
         "lowConfidence": 0,
-        "dictionaryGlosses": 33722,
+        "dictionaryGlosses": 33727,
         "contextOnlyGlosses": 170,
-        "anyGloss": 33892,
-        "missingMorphology": 509,
+        "anyGloss": 33897,
+        "missingMorphology": 512,
         "missingDictionaryGloss": 0,
         "distinctLexemes": 2181
       },
       "pooledGain": {
-        "tagged": 811,
-        "dictionaryGlosses": 811,
-        "anyGloss": 348
+        "tagged": 810,
+        "dictionaryGlosses": 810,
+        "anyGloss": 347
       },
       "note": "Released pilot. Direct reader verses exclude five nested TEI verse elements in the Psalm 3 headings. Preserve Psalm 151."
     },
@@ -1169,8 +1169,8 @@
       "status": "ok",
       "chapters": 15,
       "verses": 276,
-      "recognizedWords": 4159,
-      "unrecognizedGreekChunks": 2,
+      "recognizedWords": 4160,
+      "unrecognizedGreekChunks": 1,
       "headingWords": 34,
       "baseline": {
         "tagged": 3905,
@@ -1178,7 +1178,7 @@
         "dictionaryGlosses": 3889,
         "contextOnlyGlosses": 0,
         "anyGloss": 3889,
-        "missingMorphology": 243,
+        "missingMorphology": 244,
         "missingDictionaryGloss": 16,
         "distinctLexemes": 787
       },
@@ -1188,7 +1188,7 @@
         "dictionaryGlosses": 4015,
         "contextOnlyGlosses": 0,
         "anyGloss": 4015,
-        "missingMorphology": 132,
+        "missingMorphology": 133,
         "missingDictionaryGloss": 1,
         "distinctLexemes": 828
       },
@@ -1212,25 +1212,25 @@
       "status": "ok",
       "chapters": 29,
       "verses": 928,
-      "recognizedWords": 11056,
-      "unrecognizedGreekChunks": 29,
+      "recognizedWords": 11057,
+      "unrecognizedGreekChunks": 28,
       "headingWords": 0,
       "baseline": {
-        "tagged": 10616,
+        "tagged": 10617,
         "lowConfidence": 24,
-        "dictionaryGlosses": 10468,
+        "dictionaryGlosses": 10469,
         "contextOnlyGlosses": 0,
-        "anyGloss": 10468,
+        "anyGloss": 10469,
         "missingMorphology": 416,
         "missingDictionaryGloss": 148,
         "distinctLexemes": 1685
       },
       "pooled": {
-        "tagged": 10936,
+        "tagged": 10937,
         "lowConfidence": 24,
-        "dictionaryGlosses": 10921,
+        "dictionaryGlosses": 10922,
         "contextOnlyGlosses": 0,
-        "anyGloss": 10921,
+        "anyGloss": 10922,
         "missingMorphology": 96,
         "missingDictionaryGloss": 15,
         "distinctLexemes": 1772
@@ -1298,25 +1298,25 @@
       "status": "ok",
       "chapters": 8,
       "verses": 116,
-      "recognizedWords": 1987,
-      "unrecognizedGreekChunks": 1,
+      "recognizedWords": 1988,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
-        "tagged": 1833,
+        "tagged": 1834,
         "lowConfidence": 7,
-        "dictionaryGlosses": 1819,
+        "dictionaryGlosses": 1820,
         "contextOnlyGlosses": 0,
-        "anyGloss": 1819,
+        "anyGloss": 1820,
         "missingMorphology": 147,
         "missingDictionaryGloss": 14,
         "distinctLexemes": 454
       },
       "pooled": {
-        "tagged": 1914,
+        "tagged": 1915,
         "lowConfidence": 7,
-        "dictionaryGlosses": 1913,
+        "dictionaryGlosses": 1914,
         "contextOnlyGlosses": 0,
-        "anyGloss": 1913,
+        "anyGloss": 1914,
         "missingMorphology": 66,
         "missingDictionaryGloss": 1,
         "distinctLexemes": 490
@@ -1341,26 +1341,26 @@
       "status": "ok",
       "chapters": 42,
       "verses": 1077,
-      "recognizedWords": 13491,
-      "unrecognizedGreekChunks": 11,
+      "recognizedWords": 13493,
+      "unrecognizedGreekChunks": 9,
       "headingWords": 0,
       "baseline": {
-        "tagged": 12435,
+        "tagged": 12436,
         "lowConfidence": 47,
-        "dictionaryGlosses": 12282,
+        "dictionaryGlosses": 12283,
         "contextOnlyGlosses": 0,
-        "anyGloss": 12282,
-        "missingMorphology": 1009,
+        "anyGloss": 12283,
+        "missingMorphology": 1010,
         "missingDictionaryGloss": 153,
         "distinctLexemes": 1772
       },
       "pooled": {
-        "tagged": 12901,
+        "tagged": 12902,
         "lowConfidence": 47,
-        "dictionaryGlosses": 12882,
+        "dictionaryGlosses": 12883,
         "contextOnlyGlosses": 0,
-        "anyGloss": 12882,
-        "missingMorphology": 543,
+        "anyGloss": 12883,
+        "missingMorphology": 544,
         "missingDictionaryGloss": 19,
         "distinctLexemes": 1880
       },
@@ -1427,8 +1427,8 @@
       "status": "ok",
       "chapters": 51,
       "verses": 1369,
-      "recognizedWords": 18414,
-      "unrecognizedGreekChunks": 16,
+      "recognizedWords": 18416,
+      "unrecognizedGreekChunks": 14,
       "headingWords": 0,
       "baseline": {
         "tagged": 17024,
@@ -1436,7 +1436,7 @@
         "dictionaryGlosses": 16682,
         "contextOnlyGlosses": 0,
         "anyGloss": 16682,
-        "missingMorphology": 1323,
+        "missingMorphology": 1325,
         "missingDictionaryGloss": 342,
         "distinctLexemes": 2153
       },
@@ -1446,7 +1446,7 @@
         "dictionaryGlosses": 17770,
         "contextOnlyGlosses": 0,
         "anyGloss": 17770,
-        "missingMorphology": 555,
+        "missingMorphology": 557,
         "missingDictionaryGloss": 22,
         "distinctLexemes": 2368
       },
@@ -1470,8 +1470,8 @@
       "status": "ok",
       "chapters": 18,
       "verses": 332,
-      "recognizedWords": 4823,
-      "unrecognizedGreekChunks": 5,
+      "recognizedWords": 4824,
+      "unrecognizedGreekChunks": 4,
       "headingWords": 0,
       "baseline": {
         "tagged": 4157,
@@ -1479,7 +1479,7 @@
         "dictionaryGlosses": 4143,
         "contextOnlyGlosses": 0,
         "anyGloss": 4143,
-        "missingMorphology": 651,
+        "missingMorphology": 652,
         "missingDictionaryGloss": 14,
         "distinctLexemes": 658
       },
@@ -1489,7 +1489,7 @@
         "dictionaryGlosses": 4605,
         "contextOnlyGlosses": 0,
         "anyGloss": 4605,
-        "missingMorphology": 200,
+        "missingMorphology": 201,
         "missingDictionaryGloss": 3,
         "distinctLexemes": 800
       },
@@ -1556,8 +1556,8 @@
       "status": "ok",
       "chapters": 9,
       "verses": 146,
-      "recognizedWords": 3198,
-      "unrecognizedGreekChunks": 2,
+      "recognizedWords": 3200,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
         "tagged": 2991,
@@ -1565,7 +1565,7 @@
         "dictionaryGlosses": 2985,
         "contextOnlyGlosses": 0,
         "anyGloss": 2985,
-        "missingMorphology": 200,
+        "missingMorphology": 202,
         "missingDictionaryGloss": 6,
         "distinctLexemes": 623
       },
@@ -1575,7 +1575,7 @@
         "dictionaryGlosses": 3108,
         "contextOnlyGlosses": 0,
         "anyGloss": 3108,
-        "missingMorphology": 81,
+        "missingMorphology": 83,
         "missingDictionaryGloss": 2,
         "distinctLexemes": 680
       },
@@ -1599,8 +1599,8 @@
       "status": "ok",
       "chapters": 7,
       "verses": 105,
-      "recognizedWords": 2341,
-      "unrecognizedGreekChunks": 2,
+      "recognizedWords": 2343,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
         "tagged": 2152,
@@ -1608,7 +1608,7 @@
         "dictionaryGlosses": 2145,
         "contextOnlyGlosses": 0,
         "anyGloss": 2145,
-        "missingMorphology": 185,
+        "missingMorphology": 187,
         "missingDictionaryGloss": 7,
         "distinctLexemes": 539
       },
@@ -1618,7 +1618,7 @@
         "dictionaryGlosses": 2256,
         "contextOnlyGlosses": 0,
         "anyGloss": 2256,
-        "missingMorphology": 81,
+        "missingMorphology": 83,
         "missingDictionaryGloss": 0,
         "distinctLexemes": 588
       },
@@ -1642,8 +1642,8 @@
       "status": "ok",
       "chapters": 3,
       "verses": 73,
-      "recognizedWords": 1573,
-      "unrecognizedGreekChunks": 1,
+      "recognizedWords": 1574,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
         "tagged": 1464,
@@ -1651,7 +1651,7 @@
         "dictionaryGlosses": 1458,
         "contextOnlyGlosses": 0,
         "anyGloss": 1458,
-        "missingMorphology": 107,
+        "missingMorphology": 108,
         "missingDictionaryGloss": 6,
         "distinctLexemes": 393
       },
@@ -1661,7 +1661,7 @@
         "dictionaryGlosses": 1511,
         "contextOnlyGlosses": 0,
         "anyGloss": 1511,
-        "missingMorphology": 59,
+        "missingMorphology": 60,
         "missingDictionaryGloss": 1,
         "distinctLexemes": 415
       },
@@ -1986,8 +1986,8 @@
       "status": "ok",
       "chapters": 4,
       "verses": 55,
-      "recognizedWords": 1404,
-      "unrecognizedGreekChunks": 6,
+      "recognizedWords": 1408,
+      "unrecognizedGreekChunks": 2,
       "headingWords": 0,
       "baseline": {
         "tagged": 1289,
@@ -1995,7 +1995,7 @@
         "dictionaryGlosses": 1285,
         "contextOnlyGlosses": 0,
         "anyGloss": 1285,
-        "missingMorphology": 115,
+        "missingMorphology": 119,
         "missingDictionaryGloss": 4,
         "distinctLexemes": 296
       },
@@ -2005,7 +2005,7 @@
         "dictionaryGlosses": 1343,
         "contextOnlyGlosses": 0,
         "anyGloss": 1343,
-        "missingMorphology": 61,
+        "missingMorphology": 65,
         "missingDictionaryGloss": 0,
         "distinctLexemes": 324
       },
@@ -2029,33 +2029,33 @@
       "status": "ok",
       "chapters": 66,
       "verses": 1276,
-      "recognizedWords": 26917,
-      "unrecognizedGreekChunks": 15,
+      "recognizedWords": 26931,
+      "unrecognizedGreekChunks": 1,
       "headingWords": 13,
       "baseline": {
-        "tagged": 25158,
+        "tagged": 25173,
         "lowConfidence": 78,
-        "dictionaryGlosses": 25043,
+        "dictionaryGlosses": 25058,
         "contextOnlyGlosses": 0,
-        "anyGloss": 25043,
-        "missingMorphology": 1681,
+        "anyGloss": 25058,
+        "missingMorphology": 1680,
         "missingDictionaryGloss": 115,
         "distinctLexemes": 2060
       },
       "pooled": {
-        "tagged": 26216,
+        "tagged": 26226,
         "lowConfidence": 78,
-        "dictionaryGlosses": 26196,
+        "dictionaryGlosses": 26206,
         "contextOnlyGlosses": 0,
-        "anyGloss": 26196,
-        "missingMorphology": 623,
+        "anyGloss": 26206,
+        "missingMorphology": 627,
         "missingDictionaryGloss": 20,
         "distinctLexemes": 2307
       },
       "pooledGain": {
-        "tagged": 1058,
-        "dictionaryGlosses": 1153,
-        "anyGloss": 1153
+        "tagged": 1053,
+        "dictionaryGlosses": 1148,
+        "anyGloss": 1148
       },
       "note": "Parser handles 32:head as a heading on 32:1. The grc2 file is Ottley’s edition. Accessible in reader (partially reviewed)."
     },
@@ -2072,33 +2072,33 @@
       "status": "ok",
       "chapters": 52,
       "verses": 1293,
-      "recognizedWords": 28777,
-      "unrecognizedGreekChunks": 5,
+      "recognizedWords": 28780,
+      "unrecognizedGreekChunks": 2,
       "headingWords": 0,
       "baseline": {
-        "tagged": 27614,
+        "tagged": 27616,
         "lowConfidence": 0,
-        "dictionaryGlosses": 27614,
+        "dictionaryGlosses": 27616,
         "contextOnlyGlosses": 593,
-        "anyGloss": 28207,
-        "missingMorphology": 1163,
+        "anyGloss": 28209,
+        "missingMorphology": 1164,
         "missingDictionaryGloss": 0,
-        "distinctLexemes": 1878
+        "distinctLexemes": 1879
       },
       "pooled": {
-        "tagged": 28343,
+        "tagged": 28344,
         "lowConfidence": 0,
-        "dictionaryGlosses": 28343,
+        "dictionaryGlosses": 28344,
         "contextOnlyGlosses": 186,
-        "anyGloss": 28529,
-        "missingMorphology": 434,
+        "anyGloss": 28530,
+        "missingMorphology": 436,
         "missingDictionaryGloss": 0,
         "distinctLexemes": 2122
       },
       "pooledGain": {
-        "tagged": 729,
-        "dictionaryGlosses": 729,
-        "anyGloss": 322
+        "tagged": 728,
+        "dictionaryGlosses": 728,
+        "anyGloss": 321
       },
       "note": "Released pilot. Retain its displaced oracles and chapter-opening Hebrew mapping."
     },
@@ -2158,8 +2158,8 @@
       "status": "ok",
       "chapters": 5,
       "verses": 150,
-      "recognizedWords": 2279,
-      "unrecognizedGreekChunks": 80,
+      "recognizedWords": 2280,
+      "unrecognizedGreekChunks": 79,
       "headingWords": 0,
       "baseline": {
         "tagged": 2067,
@@ -2167,7 +2167,7 @@
         "dictionaryGlosses": 2065,
         "contextOnlyGlosses": 0,
         "anyGloss": 2065,
-        "missingMorphology": 203,
+        "missingMorphology": 204,
         "missingDictionaryGloss": 2,
         "distinctLexemes": 519
       },
@@ -2177,7 +2177,7 @@
         "dictionaryGlosses": 2164,
         "contextOnlyGlosses": 0,
         "anyGloss": 2164,
-        "missingMorphology": 105,
+        "missingMorphology": 106,
         "missingDictionaryGloss": 1,
         "distinctLexemes": 563
       },
@@ -2201,16 +2201,16 @@
       "status": "ok",
       "chapters": 1,
       "verses": 72,
-      "recognizedWords": 1260,
-      "unrecognizedGreekChunks": 2,
-      "headingWords": 23,
+      "recognizedWords": 1262,
+      "unrecognizedGreekChunks": 0,
+      "headingWords": 24,
       "baseline": {
         "tagged": 1068,
         "lowConfidence": 0,
         "dictionaryGlosses": 1034,
         "contextOnlyGlosses": 0,
         "anyGloss": 1034,
-        "missingMorphology": 192,
+        "missingMorphology": 194,
         "missingDictionaryGloss": 34,
         "distinctLexemes": 322
       },
@@ -2220,7 +2220,7 @@
         "dictionaryGlosses": 1153,
         "contextOnlyGlosses": 0,
         "anyGloss": 1153,
-        "missingMorphology": 102,
+        "missingMorphology": 104,
         "missingDictionaryGloss": 5,
         "distinctLexemes": 364
       },
@@ -2244,26 +2244,26 @@
       "status": "ok",
       "chapters": 48,
       "verses": 1262,
-      "recognizedWords": 29361,
-      "unrecognizedGreekChunks": 17,
+      "recognizedWords": 29375,
+      "unrecognizedGreekChunks": 3,
       "headingWords": 0,
       "baseline": {
-        "tagged": 28040,
+        "tagged": 28052,
         "lowConfidence": 62,
-        "dictionaryGlosses": 27921,
+        "dictionaryGlosses": 27933,
         "contextOnlyGlosses": 0,
-        "anyGloss": 27921,
-        "missingMorphology": 1259,
+        "anyGloss": 27933,
+        "missingMorphology": 1261,
         "missingDictionaryGloss": 119,
         "distinctLexemes": 1794
       },
       "pooled": {
-        "tagged": 28670,
+        "tagged": 28682,
         "lowConfidence": 62,
-        "dictionaryGlosses": 28643,
+        "dictionaryGlosses": 28655,
         "contextOnlyGlosses": 0,
-        "anyGloss": 28643,
-        "missingMorphology": 629,
+        "anyGloss": 28655,
+        "missingMorphology": 631,
         "missingDictionaryGloss": 27,
         "distinctLexemes": 1947
       },
@@ -2330,8 +2330,8 @@
       "status": "ok",
       "chapters": 1,
       "verses": 64,
-      "recognizedWords": 1138,
-      "unrecognizedGreekChunks": 1,
+      "recognizedWords": 1139,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
         "tagged": 1060,
@@ -2339,7 +2339,7 @@
         "dictionaryGlosses": 1054,
         "contextOnlyGlosses": 0,
         "anyGloss": 1054,
-        "missingMorphology": 76,
+        "missingMorphology": 77,
         "missingDictionaryGloss": 6,
         "distinctLexemes": 302
       },
@@ -2349,7 +2349,7 @@
         "dictionaryGlosses": 1077,
         "contextOnlyGlosses": 0,
         "anyGloss": 1077,
-        "missingMorphology": 58,
+        "missingMorphology": 59,
         "missingDictionaryGloss": 1,
         "distinctLexemes": 304
       },
@@ -2373,25 +2373,25 @@
       "status": "ok",
       "chapters": 12,
       "verses": 416,
-      "recognizedWords": 10957,
-      "unrecognizedGreekChunks": 2,
+      "recognizedWords": 10959,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
-        "tagged": 10413,
+        "tagged": 10415,
         "lowConfidence": 39,
-        "dictionaryGlosses": 10336,
+        "dictionaryGlosses": 10338,
         "contextOnlyGlosses": 0,
-        "anyGloss": 10336,
+        "anyGloss": 10338,
         "missingMorphology": 505,
         "missingDictionaryGloss": 77,
         "distinctLexemes": 1185
       },
       "pooled": {
-        "tagged": 10681,
+        "tagged": 10683,
         "lowConfidence": 39,
-        "dictionaryGlosses": 10676,
+        "dictionaryGlosses": 10678,
         "contextOnlyGlosses": 0,
-        "anyGloss": 10676,
+        "anyGloss": 10678,
         "missingMorphology": 237,
         "missingDictionaryGloss": 5,
         "distinctLexemes": 1238
@@ -2416,33 +2416,33 @@
       "status": "ok",
       "chapters": 12,
       "verses": 412,
-      "recognizedWords": 10104,
-      "unrecognizedGreekChunks": 6,
+      "recognizedWords": 10107,
+      "unrecognizedGreekChunks": 3,
       "headingWords": 0,
       "baseline": {
-        "tagged": 9559,
+        "tagged": 9562,
         "lowConfidence": 17,
-        "dictionaryGlosses": 9524,
+        "dictionaryGlosses": 9527,
         "contextOnlyGlosses": 0,
-        "anyGloss": 9524,
+        "anyGloss": 9527,
         "missingMorphology": 528,
         "missingDictionaryGloss": 35,
         "distinctLexemes": 999
       },
       "pooled": {
-        "tagged": 9639,
+        "tagged": 9641,
         "lowConfidence": 17,
-        "dictionaryGlosses": 9629,
+        "dictionaryGlosses": 9631,
         "contextOnlyGlosses": 0,
-        "anyGloss": 9629,
-        "missingMorphology": 448,
+        "anyGloss": 9631,
+        "missingMorphology": 449,
         "missingDictionaryGloss": 10,
         "distinctLexemes": 1015
       },
       "pooledGain": {
-        "tagged": 80,
-        "dictionaryGlosses": 105,
-        "anyGloss": 105
+        "tagged": 79,
+        "dictionaryGlosses": 104,
+        "anyGloss": 104
       },
       "note": "Separate Theodotion work."
     },
@@ -2502,8 +2502,8 @@
       "status": "ok",
       "chapters": 1,
       "verses": 36,
-      "recognizedWords": 761,
-      "unrecognizedGreekChunks": 1,
+      "recognizedWords": 762,
+      "unrecognizedGreekChunks": 0,
       "headingWords": 0,
       "baseline": {
         "tagged": 684,
@@ -2511,7 +2511,7 @@
         "dictionaryGlosses": 672,
         "contextOnlyGlosses": 0,
         "anyGloss": 672,
-        "missingMorphology": 75,
+        "missingMorphology": 76,
         "missingDictionaryGloss": 12,
         "distinctLexemes": 199
       },
@@ -2521,7 +2521,7 @@
         "dictionaryGlosses": 705,
         "contextOnlyGlosses": 0,
         "anyGloss": 705,
-        "missingMorphology": 49,
+        "missingMorphology": 50,
         "missingDictionaryGloss": 5,
         "distinctLexemes": 206
       },
@@ -4343,8 +4343,8 @@
       ]
     },
     "unresolvedForms": {
-      "totalTypes": 11073,
-      "totalOccurrences": 18780,
+      "totalTypes": 11137,
+      "totalOccurrences": 18890,
       "top": [
         {
           "form": "κα",
@@ -4692,6 +4692,21 @@
           "candidates": []
         },
         {
+          "form": "και",
+          "occurrences": 38,
+          "works": 20,
+          "sampleWorks": [
+            "002",
+            "006",
+            "008",
+            "010",
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "π",
           "occurrences": 36,
           "works": 9,
@@ -4701,21 +4716,6 @@
             "003",
             "004",
             "013"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
-          "form": "και",
-          "occurrences": 35,
-          "works": 17,
-          "sampleWorks": [
-            "002",
-            "006",
-            "008",
-            "010",
-            "011"
           ],
           "disputed": false,
           "pooledReferences": 0,
@@ -4868,8 +4868,23 @@
           "candidates": []
         },
         {
+          "form": "ἤσαν",
+          "occurrences": 27,
+          "works": 13,
+          "sampleWorks": [
+            "006",
+            "008",
+            "015",
+            "016",
+            "017"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "ἕως",
-          "occurrences": 28,
+          "occurrences": 27,
           "works": 8,
           "sampleWorks": [
             "002",
@@ -4890,21 +4905,6 @@
               "count": 477
             }
           ]
-        },
-        {
-          "form": "ἤσαν",
-          "occurrences": 27,
-          "works": 13,
-          "sampleWorks": [
-            "006",
-            "008",
-            "015",
-            "016",
-            "017"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
         },
         {
           "form": "οὕτε",
@@ -5008,6 +5008,21 @@
           "candidates": []
         },
         {
+          "form": "αἶμα",
+          "occurrences": 24,
+          "works": 11,
+          "sampleWorks": [
+            "002",
+            "003",
+            "015",
+            "016",
+            "028"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "τίς",
           "occurrences": 24,
           "works": 9,
@@ -5066,21 +5081,6 @@
             "016",
             "020",
             "027"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
-          "form": "αἶμα",
-          "occurrences": 23,
-          "works": 10,
-          "sampleWorks": [
-            "002",
-            "003",
-            "016",
-            "028",
-            "034"
           ],
           "disputed": false,
           "pooledReferences": 0,
@@ -5459,6 +5459,18 @@
           "candidates": []
         },
         {
+          "form": "Βαλτασὰρ",
+          "occurrences": 18,
+          "works": 2,
+          "sampleWorks": [
+            "056",
+            "057"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
           "form": "Σαδὼκ",
           "occurrences": 18,
           "works": 2,
@@ -5520,18 +5532,6 @@
             "005",
             "008",
             "011"
-          ],
-          "disputed": false,
-          "pooledReferences": 0,
-          "candidates": []
-        },
-        {
-          "form": "Βαλτασὰρ",
-          "occurrences": 17,
-          "works": 2,
-          "sampleWorks": [
-            "056",
-            "057"
           ],
           "disputed": false,
           "pooledReferences": 0,
@@ -6614,39 +6614,9 @@
       ]
     },
     "unrecognizedChunks": {
-      "totalTypes": 481,
-      "totalOccurrences": 536,
+      "totalTypes": 311,
+      "totalOccurrences": 323,
       "top": [
-        {
-          "chunk": "Aἴγυπτον",
-          "occurrences": 11,
-          "works": 5,
-          "sampleRefs": [
-            "3 Maccabees 7:1",
-            "4 Maccabees 4:22",
-            "Isaiah 19:4"
-          ]
-        },
-        {
-          "chunk": "Aἴγυπτον,",
-          "occurrences": 8,
-          "works": 5,
-          "sampleRefs": [
-            "2 Chronicles 36:3",
-            "2 Chronicles 36:4",
-            "Psalms 104:23"
-          ]
-        },
-        {
-          "chunk": "’lσραὴλ",
-          "occurrences": 5,
-          "works": 4,
-          "sampleRefs": [
-            "Exodus 1:7",
-            "Joshua 7:8",
-            "1 Kingdoms 14:22"
-          ]
-        },
         {
           "chunk": "μετ’αὐτοῦ",
           "occurrences": 5,
@@ -6655,117 +6625,6 @@
             "2 Kingdoms 9:1",
             "2 Kingdoms 10:13",
             "2 Kingdoms 15:30"
-          ]
-        },
-        {
-          "chunk": "ΚAI",
-          "occurrences": 3,
-          "works": 3,
-          "sampleRefs": [
-            "1 Maccabees 1:1",
-            "Micah 1:1",
-            "Bel and the Dragon (Theodotion) 1:1"
-          ]
-        },
-        {
-          "chunk": "‘Yμεῖς",
-          "occurrences": 3,
-          "works": 3,
-          "sampleRefs": [
-            "Exodus 20:22",
-            "Numbers 16:41",
-            "1 Kingdoms 14:40"
-          ]
-        },
-        {
-          "chunk": "Nεφθαλεὶ",
-          "occurrences": 3,
-          "works": 1,
-          "sampleRefs": [
-            "1 Chronicles 6:76",
-            "1 Chronicles 12:34",
-            "1 Chronicles 12:40"
-          ]
-        },
-        {
-          "chunk": "(10b)καὶ",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "Leviticus 8:11",
-            "Judith 4:12"
-          ]
-        },
-        {
-          "chunk": "Aἰλὰμ",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "1 Chronicles 1:17",
-            "Jeremiah 32:11"
-          ]
-        },
-        {
-          "chunk": "Aἴγυπτον·",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "Isaiah 36:6",
-            "Daniel (Old Greek) 11:8"
-          ]
-        },
-        {
-          "chunk": "Aἶγυπτος",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "Joel 3:19",
-            "Lamentations 5:6"
-          ]
-        },
-        {
-          "chunk": "Nεφθαλεί,",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "1 Chronicles 6:62",
-            "Ezekiel 48:4"
-          ]
-        },
-        {
-          "chunk": "Oὐ",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "Exodus 16:23",
-            "Esther 1:16"
-          ]
-        },
-        {
-          "chunk": "Tὰ",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "1 Maccabees 12:23",
-            "Ezekiel 37:4"
-          ]
-        },
-        {
-          "chunk": "XXXIIκαὶ",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "Numbers 32:1",
-            "Deuteronomy 32:1"
-          ]
-        },
-        {
-          "chunk": "oἱ",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "Exodus 12:35",
-            "Job 7:8"
           ]
         },
         {
@@ -6814,33 +6673,6 @@
           ]
         },
         {
-          "chunk": "’Hσαὺ",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "Genesis 27:23",
-            "Deuteronomy 2:29"
-          ]
-        },
-        {
-          "chunk": "’lσραήλ,",
-          "occurrences": 2,
-          "works": 2,
-          "sampleRefs": [
-            "Joshua 9:32",
-            "1 Kingdoms 24:3"
-          ]
-        },
-        {
-          "chunk": "Oὑαὶ",
-          "occurrences": 2,
-          "works": 1,
-          "sampleRefs": [
-            "Isaiah 5:8",
-            "Isaiah 5:20"
-          ]
-        },
-        {
           "chunk": "Οὐαό.Καὶ",
           "occurrences": 2,
           "works": 1,
@@ -6865,42 +6697,6 @@
           "sampleRefs": [
             "Lamentations 1:1",
             "Lamentations 2:1"
-          ]
-        },
-        {
-          "chunk": "’Eλιὰβ",
-          "occurrences": 2,
-          "works": 1,
-          "sampleRefs": [
-            "Exodus 35:34",
-            "Exodus 36:2"
-          ]
-        },
-        {
-          "chunk": "’Iεροβοὰμ",
-          "occurrences": 2,
-          "works": 1,
-          "sampleRefs": [
-            "4 Kingdoms 17:22",
-            "4 Kingdoms 23:15"
-          ]
-        },
-        {
-          "chunk": "’Iωναθὰν",
-          "occurrences": 2,
-          "works": 1,
-          "sampleRefs": [
-            "1 Kingdoms 20:30",
-            "1 Kingdoms 20:35"
-          ]
-        },
-        {
-          "chunk": "’lωσήφ",
-          "occurrences": 2,
-          "works": 1,
-          "sampleRefs": [
-            "Genesis 37:13",
-            "Genesis 40:12"
           ]
         },
         {
@@ -6936,14 +6732,6 @@
           ]
         },
         {
-          "chunk": "(2a)τείχη",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Judith 1:2"
-          ]
-        },
-        {
           "chunk": "(38)ἐs",
           "occurrences": 1,
           "works": 1,
@@ -6952,243 +6740,11 @@
           ]
         },
         {
-          "chunk": "(¹¹ª)καὶ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Judith 5:12"
-          ]
-        },
-        {
-          "chunk": "(⁴)Zήτησον",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Tobit 5:3"
-          ]
-        },
-        {
-          "chunk": "(⁴ª)Ναβουχοδονοσόρ,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Judith 6:4"
-          ]
-        },
-        {
-          "chunk": "(⁵a)καὶ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Judith 2:4"
-          ]
-        },
-        {
-          "chunk": "20oὐ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Isaiah 13:19"
-          ]
-        },
-        {
-          "chunk": "AΣΩΜΕΝ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Odes 1:1"
-          ]
-        },
-        {
-          "chunk": "Aβεισοὺ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "1 Chronicles 6:5"
-          ]
-        },
-        {
-          "chunk": "Aἱ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Psalms 118:73"
-          ]
-        },
-        {
-          "chunk": "Aἴγυπτον.",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Isaiah 10:26"
-          ]
-        },
-        {
-          "chunk": "Aἴγυπτος",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Psalms 104:38"
-          ]
-        },
-        {
-          "chunk": "Aἴνει,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Psalms 145:1"
-          ]
-        },
-        {
-          "chunk": "Aἴτησαι",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Isaiah 7:11"
-          ]
-        },
-        {
-          "chunk": "Aἵγυπτον",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Judith 1:10"
-          ]
-        },
-        {
-          "chunk": "Aἵγυπτον,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Jeremiah 50:7"
-          ]
-        },
-        {
-          "chunk": "Aἶμα",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "1 Chronicles 22:8"
-          ]
-        },
-        {
-          "chunk": "Aἶτησαι",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "2 Chronicles 1:7"
-          ]
-        },
-        {
-          "chunk": "Aὑταίας,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "1 Esdras 9:48"
-          ]
-        },
-        {
-          "chunk": "Aὔας",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "1 Chronicles 2:3"
-          ]
-        },
-        {
-          "chunk": "Aὗται",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Proverbs 25:1"
-          ]
-        },
-        {
-          "chunk": "BΙBΛΟΣ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Tobit 1:1"
-          ]
-        },
-        {
-          "chunk": "Bαιθήλ,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Judges (Alexandrinus) 21:2"
-          ]
-        },
-        {
-          "chunk": "Bαλτασὰρ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Daniel (Theodotion) 5:1"
-          ]
-        },
-        {
-          "chunk": "Bασανεῖτιν",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Micah 7:14"
-          ]
-        },
-        {
-          "chunk": "Bενιομεὶν",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Judges (Alexandrinus) 20:46"
-          ]
-        },
-        {
-          "chunk": "Bλλʼ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "4 Maccabees 15:11"
-          ]
-        },
-        {
-          "chunk": "Bλλ᾿",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Daniel (Theodotion) 2:28"
-          ]
-        },
-        {
-          "chunk": "Bουκείας",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "1 Chronicles 25:4"
-          ]
-        },
-        {
-          "chunk": "Bἰς",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Psalms 63:1"
-          ]
-        },
-        {
           "chunk": "Bή.υἱοὶ",
           "occurrences": 1,
           "works": 1,
           "sampleRefs": [
             "Lamentations 4:2"
-          ]
-        },
-        {
-          "chunk": "Eἰς",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Psalms 61:1"
           ]
         },
         {
@@ -7205,182 +6761,6 @@
           "works": 1,
           "sampleRefs": [
             "Lamentations 2:5"
-          ]
-        },
-        {
-          "chunk": "IIIἀνὰ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "2 Kingdoms 3:1"
-          ]
-        },
-        {
-          "chunk": "IIτὸ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Leviticus 2:1"
-          ]
-        },
-        {
-          "chunk": "IIἡ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "1 Kingdoms 2:1"
-          ]
-        },
-        {
-          "chunk": "IVσυνετέλεσεν",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Joshua 4:1"
-          ]
-        },
-        {
-          "chunk": "IVἤκουσεν",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "2 Kingdoms 4:1"
-          ]
-        },
-        {
-          "chunk": "IXκαὶ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Genesis 9:1"
-          ]
-        },
-        {
-          "chunk": "IXἈρὲδ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "1 Kingdoms 9:1"
-          ]
-        },
-        {
-          "chunk": "IΙαντοκράτορι.",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Malachi 2:12"
-          ]
-        },
-        {
-          "chunk": "IΙαντοκράτωρ,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Malachi 3:17"
-          ]
-        },
-        {
-          "chunk": "Kένεζ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "4 Kingdoms 15:29"
-          ]
-        },
-        {
-          "chunk": "Kκαὶ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "3 Kingdoms 2:46a"
-          ]
-        },
-        {
-          "chunk": "Kύριος",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Judges (Alexandrinus) 3:28"
-          ]
-        },
-        {
-          "chunk": "Kύριος,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Ezekiel 20:3"
-          ]
-        },
-        {
-          "chunk": "Moλχὸν",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "4 Kingdoms 23:13"
-          ]
-        },
-        {
-          "chunk": "Mεθλὰ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Judges (Alexandrinus) 20:48"
-          ]
-        },
-        {
-          "chunk": "Mωσῆ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Exodus 33:8"
-          ]
-        },
-        {
-          "chunk": "Nαβάτ,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "3 Kingdoms 16:31"
-          ]
-        },
-        {
-          "chunk": "Nεεμία·",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "2 Esdras 17:7"
-          ]
-        },
-        {
-          "chunk": "Nεκωδά,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "2 Esdras 2:60"
-          ]
-        },
-        {
-          "chunk": "Nετωφατεὶ",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "1 Chronicles 27:15"
-          ]
-        },
-        {
-          "chunk": "Nεφθαλεί",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "1 Chronicles 7:13"
-          ]
-        },
-        {
-          "chunk": "Nεφιθαλείμ,",
-          "occurrences": 1,
-          "works": 1,
-          "sampleRefs": [
-            "Isaiah 9:1"
           ]
         },
         {
@@ -7416,43 +6796,635 @@
           ]
         },
         {
-          "chunk": "Nόομ.",
+          "chunk": "Tήθ.Ἀγαθὸν",
           "occurrences": 1,
           "works": 1,
           "sampleRefs": [
-            "1 Chronicles 4:15"
+            "Lamentations 3:27"
           ]
         },
         {
-          "chunk": "Nῦν",
+          "chunk": "Tήθ.Ἐνεπάγησαν",
           "occurrences": 1,
           "works": 1,
           "sampleRefs": [
-            "Ezekiel 39:25"
+            "Lamentations 2:9"
           ]
         },
         {
-          "chunk": "OPAΣΙΣ",
+          "chunk": "Uολέ·",
           "occurrences": 1,
           "works": 1,
           "sampleRefs": [
-            "Isaiah 1:1"
+            "1 Chronicles 7:2"
           ]
         },
         {
-          "chunk": "Oὐκ",
+          "chunk": "Vκαὶ",
           "occurrences": 1,
           "works": 1,
           "sampleRefs": [
-            "Exodus 20:17"
+            "Exodus 5:1"
           ]
         },
         {
-          "chunk": "Oὑρεὶ",
+          "chunk": "Vχρίσαι",
           "occurrences": 1,
           "works": 1,
           "sampleRefs": [
-            "1 Chronicles 5:14"
+            "3 Kingdoms 5:1"
+          ]
+        },
+        {
+          "chunk": "Vἦσαν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judges (Alexandrinus) 5:1"
+          ]
+        },
+        {
+          "chunk": "Xάφ.Ὅτι",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:32"
+          ]
+        },
+        {
+          "chunk": "Xσέν.Ἥκουσας",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:61"
+          ]
+        },
+        {
+          "chunk": "Zάι.ʼΚἘμνήσθην",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:19"
+          ]
+        },
+        {
+          "chunk": "aβδέλυγμα",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 27:20a"
+          ]
+        },
+        {
+          "chunk": "aγέγραπται",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Job 42:17a"
+          ]
+        },
+        {
+          "chunk": "aεἰσὶν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 22:14a"
+          ]
+        },
+        {
+          "chunk": "aκαρδία",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 27:21a"
+          ]
+        },
+        {
+          "chunk": "aκαὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Sirach 17:1"
+          ]
+        },
+        {
+          "chunk": "aλόγον",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 24:22a"
+          ]
+        },
+        {
+          "chunk": "aνίκην",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 22:9a"
+          ]
+        },
+        {
+          "chunk": "aπαίδευε",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 28:17a"
+          ]
+        },
+        {
+          "chunk": "aτοῦ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 17:6a"
+          ]
+        },
+        {
+          "chunk": "aυἱέ,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 7:1a"
+          ]
+        },
+        {
+          "chunk": "aυἱὸς",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 10:4a"
+          ]
+        },
+        {
+          "chunk": "aόνον",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "4 Maccabees 14:9"
+          ]
+        },
+        {
+          "chunk": "aἀλλὰ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 9:18a"
+          ]
+        },
+        {
+          "chunk": "aἐὰν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 8:21a"
+          ]
+        },
+        {
+          "chunk": "aἔσται",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 3:22a"
+          ]
+        },
+        {
+          "chunk": "aἢ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 6:8a"
+          ]
+        },
+        {
+          "chunk": "aὁδοὺς",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 4:27a"
+          ]
+        },
+        {
+          "chunk": "aὃς",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 9:12a"
+          ]
+        },
+        {
+          "chunk": "aὥσπερ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 25:29a"
+          ]
+        },
+        {
+          "chunk": "bαρσείς.",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "2 Chronicles 20:37"
+          ]
+        },
+        {
+          "chunk": "bκαὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Sirach 36:16b"
+          ]
+        },
+        {
+          "chunk": "bλαμπρὰ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Sirach 30:13b"
+          ]
+        },
+        {
+          "chunk": "bμηδὲν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 24:22b"
+          ]
+        },
+        {
+          "chunk": "bύσεται",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Psalms of Solomon 4:27"
+          ]
+        },
+        {
+          "chunk": "bἰβοὺ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Job 2:9b"
+          ]
+        },
+        {
+          "chunk": "cλαβὼν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Job 42:17c"
+          ]
+        },
+        {
+          "chunk": "cμάχαιρα",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 24:22c"
+          ]
+        },
+        {
+          "chunk": "cσύ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Job 2:9c"
+          ]
+        },
+        {
+          "chunk": "cἵνᾷ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 9:18c"
+          ]
+        },
+        {
+          "chunk": "dΜοολεὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 23:21"
+          ]
+        },
+        {
+          "chunk": "dκἀγὼ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Job 2:9d"
+          ]
+        },
+        {
+          "chunk": "dἐὰν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 24:22d"
+          ]
+        },
+        {
+          "chunk": "eκαὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 24:22e"
+          ]
+        },
+        {
+          "chunk": "eοἱ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Job 42:17e"
+          ]
+        },
+        {
+          "chunk": "nἅμα,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Isaiah 48:13"
+          ]
+        },
+        {
+          "chunk": "nἐξαπέστειλεν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Genesis 45:24"
+          ]
+        },
+        {
+          "chunk": "nὗ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Sirach 36:30"
+          ]
+        },
+        {
+          "chunk": "sὅτι",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Bel and the Dragon (Old Greek) 1:9"
+          ]
+        },
+        {
+          "chunk": "§iκαὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Psalms of Solomon 8:13"
+          ]
+        },
+        {
+          "chunk": "¹⁶aἐκ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 3:16a"
+          ]
+        },
+        {
+          "chunk": "Áραρἀτ.",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Genesis 8:4"
+          ]
+        },
+        {
+          "chunk": "Íέεθ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 6:20"
+          ]
+        },
+        {
+          "chunk": "Óμουσεί.",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 6:19"
+          ]
+        },
+        {
+          "chunk": "ʼiερεμειὰ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 12:13"
+          ]
+        },
+        {
+          "chunk": "͎܎ҏďĎ̠εἰμι",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 19:6"
+          ]
+        },
+        {
+          "chunk": "ΑΣ1ΛΕmΝ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Kingdoms 8:2"
+          ]
+        },
+        {
+          "chunk": "Αάβδ.Οὐκ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 4:12"
+          ]
+        },
+        {
+          "chunk": "Αάμεδ.Οἱ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 1:12"
+          ]
+        },
+        {
+          "chunk": "ΒΟΗΘεαc,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "2 Maccabees 8:23"
+          ]
+        },
+        {
+          "chunk": "Βαλτασ.ὶρ,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Daniel (Theodotion) 4:15"
+          ]
+        },
+        {
+          "chunk": "Βή.ʼΑνκοδόμησεν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:5"
+          ]
+        },
+        {
+          "chunk": "Βήθ.Ἐν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 2:2"
+          ]
+        },
+        {
+          "chunk": "Γμελ.Καί",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:8"
+          ]
+        },
+        {
+          "chunk": "Γωδή.Δίκαιός",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 1:18"
+          ]
+        },
+        {
+          "chunk": "Δάλεθ.Ἐκολλήθη",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 4:4"
+          ]
+        },
+        {
+          "chunk": "Δάλεθ.Ἐνέτεινεν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 2:4"
+          ]
+        },
+        {
+          "chunk": "Δάλεθ.Ὁδοὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 1:4"
+          ]
+        },
+        {
+          "chunk": "Δάλεθ.’Ανῳκοδόμησεν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:9"
+          ]
+        },
+        {
+          "chunk": "Ζάιν.Ἀπώσατο",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 2:7"
+          ]
+        },
+        {
+          "chunk": "Ζάιν.Ἐκαθαριώθησαν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 4:7"
+          ]
+        },
+        {
+          "chunk": "Ζάιν.Ἐμνήσθη",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 1:7"
+          ]
+        },
+        {
+          "chunk": "Ζαφωείν·οὗτοι",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 1:54"
+          ]
+        },
+        {
+          "chunk": "Θαύ.Εἰσέλθοι",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 1:22"
+          ]
+        },
+        {
+          "chunk": "Θαύ.Ἀποδώσεις",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:65"
+          ]
+        },
+        {
+          "chunk": "Ι’εθθαίου·",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "2 Kingdoms 18:2"
+          ]
+        },
+        {
+          "chunk": "Κσέν.Ἐκοιμήθησαν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 2:21"
+          ]
+        },
+        {
+          "chunk": "Κώφ.Ἀνάστα",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 2:19"
+          ]
+        },
+        {
+          "chunk": "Κώφ.Ἐκάλεσα",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 1:19"
+          ]
+        },
+        {
+          "chunk": "Κὼφ.Ἐπεκαλεσάμην",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:55"
+          ]
+        },
+        {
+          "chunk": "Κὼφ.Ἤγγικεν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 4:19"
           ]
         }
       ]
