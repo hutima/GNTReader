@@ -161,7 +161,7 @@ export function DetailPanel() {
             </dd>
           </div>
         )}
-        {vocabMode && !isLxx && (
+        {vocabMode && (!isLxx || Boolean(lxx)) && (
           <div className="row">
             <dt>Vocabulary</dt>
             <dd>

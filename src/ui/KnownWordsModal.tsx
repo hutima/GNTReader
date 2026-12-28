@@ -22,7 +22,11 @@ export function KnownWordsModal({ onClose }: { onClose: () => void }) {
 
   const lexemes: KnownItem[] = [...knownLexemes]
     .map((key) => {
-      const [lang, lemma] = key.split('|');
+      const parts = key.split('|');
+      if (parts[0] === 'lxx' && parts.length >= 3) {
+        return { key, lang: 'grc', lemma: parts.slice(2).join('|'), sig: `LXX · ${parts[1]}` };
+      }
+      const [lang, lemma] = parts;
       return { key, lang: lang ?? 'grc', lemma: lemma ?? key };
     })
     .sort(byLemma);
@@ -30,6 +34,9 @@ export function KnownWordsModal({ onClose }: { onClose: () => void }) {
   const parses: KnownItem[] = [...knownParses]
     .map((key) => {
       const parts = key.split('|');
+      if (parts[0] === 'lxx') {
+        return { key, lang: 'grc', lemma: parts[1] ?? '', sig: `LXX · ${parts.slice(2).join('|')}` };
+      }
       return { key, lang: parts[0] ?? 'grc', lemma: parts[1] ?? '', sig: parts.slice(2).join('|') };
     })
     .sort(byLemma);
@@ -57,6 +64,7 @@ export function KnownWordsModal({ onClose }: { onClose: () => void }) {
                   {lexemes.map((it) => (
                     <li key={it.key}>
                       <span className={`known-lemma ${it.lang}`}>{it.lemma}</span>
+                      {it.sig && <span className="known-sig">{it.sig}</span>}
                       <span className="grow" />
                       <button
                         type="button"

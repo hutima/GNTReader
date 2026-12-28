@@ -79,6 +79,8 @@ export const VerseView = memo(function VerseView({
     const markerLength = marker?.normalize('NFKC') === label ? marker.length : 0;
     const tokens = new Map([...lxxContextTokens(verse, display), ...verse.tokens]
       .map((token) => [token.wordIndex, token]));
+    const vocabActive = vocabOn && (mode === 'gloss' || mode === 'both');
+    const longPressAction = holdToSelect ? 'select' : vocabActive ? 'mark' : 'gloss';
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
         {heading && <span className="lxx-heading grc">{heading}</span>}
@@ -88,6 +90,7 @@ export const VerseView = memo(function VerseView({
             const chunk = index === 0 ? sourceChunk.slice(markerLength) : sourceChunk;
             const token = tokens.get(index + 1);
             const parts = token && lxxWordParts(chunk);
+            const markable = Boolean(token?.lxxAnnotation);
             return (
               <Fragment key={index}>
                 {index > 0 && ' '}
@@ -99,6 +102,10 @@ export const VerseView = memo(function VerseView({
                       printedSurface={parts.printed}
                       mode={mode}
                       selected={token.id === selectedId}
+                      known={vocabOn && markable && isKnown(token, knownLexemes, knownParses)}
+                      longPressAction={markable ? longPressAction : 'select'}
+                      doubleTapMark={vocabOn && markable}
+                      onMark={markable ? onMark : undefined}
                       onSelect={onSelect}
                     />
                     {parts.after}

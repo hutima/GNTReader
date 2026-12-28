@@ -1,14 +1,27 @@
 import type { ReadingToken } from '@/domain/schema';
+import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
 
 /**
  * "Known vocabulary" keys. A reader can mark a whole LEXEME known (they know
  * the word in any inflection) or just this PARSE known (this specific form).
  * Keys are stable strings so they persist across sessions (localStorage).
+ *
+ * For annotated Swete LXX tokens:
+ * - Lexemes with a unique verified NT crosswalk mapping share the GNT key
+ *   (`grc|<ntLemma>`), so known words transfer cleanly in both directions.
+ * - LXX-only or ambiguous lexemes stay edition-specific (`lxx|<pos>|<lemma>`).
+ * - Known inflected forms (`parseKey`) are always edition-specific for LXX.
  */
 
-/** The dictionary headword: language + lemma. Null when the token has no lemma. */
+/** The dictionary headword key. Null when the token has no lemma. */
 export function lexemeKey(token: ReadingToken): string | null {
-  return token.lemma ? `${token.language}|${token.lemma}` : null;
+  if (!token.lemma) return null;
+  if (token.lxxAnnotation) {
+    const ntMatch = ntLexemeForLxxToken(token);
+    if (ntMatch) return `grc|${ntMatch.lemma}`;
+    return `lxx|${token.pos ?? 'unknown'}|${token.lemma.normalize('NFC')}`;
+  }
+  return `${token.language}|${token.lemma}`;
 }
 
 function parseSignature(token: ReadingToken): string {
@@ -35,8 +48,11 @@ function parseSignature(token: ReadingToken): string {
   return token.surface;
 }
 
-/** This specific inflected form: language + lemma + parse signature. */
+/** This specific inflected form: edition/language + lemma + parse signature. */
 export function parseKey(token: ReadingToken): string {
+  if (token.lxxAnnotation) {
+    return `lxx|${token.lemma ?? ''}|${token.lxxAnnotation.parsing || token.surface}`;
+  }
   return `${token.language}|${token.lemma ?? ''}|${parseSignature(token)}`;
 }
 
