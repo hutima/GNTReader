@@ -86,7 +86,7 @@ async function main() {
     const document = new DOMParser().parseFromString(readFileSync(xml, 'utf8'), 'application/xml');
     const morph = LxxMorphologySchema.parse(JSON.parse(
       readFileSync(join(REPO_ROOT, 'public/lxx-morph', `${work}.json`), 'utf8')));
-    const glossary = JSON.parse(readFileSync(join(REPO_ROOT, 'src/io/lxx-glosses', `${work}.json`), 'utf8')) as
+    const glossary = JSON.parse(readFileSync(join(REPO_ROOT, 'src/io/lxx-glosses/corpus.json'), 'utf8')) as
       Partial<Record<string, string>>;
     const chapters = sweteDocumentToChapters(document as unknown as Document, book, morph);
     const witnesses = values.review ? collectWitnesses(chapters, glossary) : undefined;

@@ -127,7 +127,7 @@ describe('LXX morphology alignment', () => {
       text: 'ΕΝ ΑΡΧΗ ἐποίησεν ὁ θεὸς.',
       display: 'Ἐν ἀρχῇ ἐποίησεν ὁ θεὸς.',
     });
-    const psalm = { ...LXX_BOOKS[1]!, chapters: 1 };
+    const psalm = { ...LXX_BOOKS.find((b) => b.num === 19)!, chapters: 1 };
     const [psalmChapter] = sweteXmlToChapters(xml.replace('ΕΝ ΑΡΧΗ', 'ΜΑΚAPΙΟΣ ἀνήρ'), psalm);
     expect(psalmChapter!.verses[0]!.editionText?.display).toMatch(/^Μακάριος ἀνήρ/u);
   });

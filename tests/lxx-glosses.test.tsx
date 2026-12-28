@@ -25,7 +25,8 @@ describe('Swete dictionary glosses', () => {
     expect(lxxGlossForToken(token({ lemma: 'ποιέω', pos: 'participle' }))).toBe('to do/make');
     expect(lxxGlossForToken(token({ pos: 'verb' }))).toBeUndefined();
     expect(lxxGlossForToken(token({ lemma: 'αρχη' }))).toBeUndefined();
-    expect(lxxGlossForToken(token({ bookNum: 2 }))).toBeUndefined();
+    expect(lxxGlossForToken(token({ bookNum: 2 }))).toBe('beginning');
+    expect(lxxGlossForToken(token({ bookNum: 999 }))).toBeUndefined();
     expect(lxxGlossForToken(token({ sourceId: 'other' }))).toBeUndefined();
     expect(lxxGlossForToken(token({ lxxAnnotation: { parsing: '', confidence: 'low', verseLabel: '1a' } }))).toBeUndefined();
   });

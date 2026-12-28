@@ -13,14 +13,16 @@ describe('Full-LXX Swete build manifest', () => {
     expect(new Set(ctsWorks).size).toBe(ctsWorks.length);
   });
 
-  it('tracks released, pending, parser-blocked, and source-blocked counts accurately', () => {
+  it('tracks released, staged, parser-blocked, and source-blocked counts accurately', () => {
     const released = LXX_MANIFEST.filter((entry) => entry.state === 'released');
+    const staged = LXX_MANIFEST.filter((entry) => entry.state === 'staged');
     const pending = LXX_MANIFEST.filter((entry) => entry.state === 'pending');
     const parserBlocked = LXX_MANIFEST.filter((entry) => entry.state === 'blocked' && entry.blockReason === 'parser');
     const sourceBlocked = LXX_MANIFEST.filter((entry) => entry.state === 'blocked' && entry.blockReason === 'source');
 
     expect(released).toHaveLength(8);
-    expect(pending).toHaveLength(47);
+    expect(staged).toHaveLength(47);
+    expect(pending).toHaveLength(0);
     expect(parserBlocked).toHaveLength(0);
     expect(sourceBlocked.map((e) => e.id)).toEqual([
       'swete:030', 'swete:judges-b', 'swete:tobit-s', 'swete:enoch',
@@ -48,11 +50,12 @@ describe('Full-LXX Swete build manifest', () => {
     expect(holdbacks).toEqual(['010', '020', '045']);
   });
 
-  it('derives the public LXX_WORKS and LXX_BOOKS lists from released manifest entries', () => {
-    expect(LXX_WORKS).toHaveLength(8);
-    expect(LXX_BOOKS).toHaveLength(8);
-    expect(LXX_WORKS.map((w) => w.work)).toEqual(['001', '027', '041', '042', '043', '044', '049', '050']);
+  it('exposes all 55 available works in LXX_WORKS and LXX_BOOKS with unique book numbers', () => {
+    expect(LXX_WORKS).toHaveLength(55);
+    expect(LXX_BOOKS).toHaveLength(55);
+    expect(new Set(LXX_WORKS.map((w) => w.bookNum)).size).toBe(55);
     expect(lxxBookUrl(1)).toBe(lxxSweteRawUrl('001', 'grc1'));
     expect(lxxBookUrl(1050)).toBe(lxxSweteRawUrl('050', 'grc1'));
+    expect(lxxBookUrl(1034)).toBe(lxxSweteRawUrl('034', 'grc2'));
   });
 });

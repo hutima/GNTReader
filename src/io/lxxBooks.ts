@@ -20,12 +20,15 @@ export interface LxxWork extends LxxReaderConfig {
   filename: string;
   /** Path inside OpenGreekAndLatin/First1KGreek. */
   swetePath: string;
+  /** Whether this work is fully reviewed ('released') or accessible in partial form ('staged'). */
+  state: 'released' | 'staged';
   annotations?: string;
   brentonCode?: string;
 }
 
 export const LXX_WORKS: readonly LxxWork[] = LXX_MANIFEST.flatMap((item): LxxWork[] => {
-  if (item.state !== 'released' || !item.reader || !item.work || !item.editionSuffix || !item.filename || !item.swetePath) {
+  if ((item.state !== 'released' && item.state !== 'staged') ||
+      !item.reader || !item.work || !item.editionSuffix || !item.filename || !item.swetePath) {
     return [];
   }
   return [{
@@ -35,6 +38,7 @@ export const LXX_WORKS: readonly LxxWork[] = LXX_MANIFEST.flatMap((item): LxxWor
     editionSuffix: item.editionSuffix,
     filename: item.filename,
     swetePath: item.swetePath,
+    state: item.state,
     ...(item.annotations ? { annotations: item.annotations } : {}),
     ...(item.brentonCode ? { brentonCode: item.brentonCode } : {}),
   }];
