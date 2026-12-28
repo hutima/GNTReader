@@ -20,6 +20,10 @@ export interface SearchQuery {
   field?: 'any' | 'surface' | 'lemma' | 'gloss';
   /** Strong's number ("746", "G746", "0871a"). Exact, prefix-normalized. */
   strong?: string;
+  /** Optional list of Strong's numbers (OR-matched, e.g. from a merged lexeme or English gloss). */
+  strongs?: string[];
+  /** Optional list of lemmas (OR-matched, exact accent-folded, e.g. from a merged lexeme or English gloss). */
+  lemmas?: string[];
   /** Restrict matches to tokens carrying a Strong's number (or verified NT crosswalk). */
   strongsOnly?: boolean;
   pos?: string;
@@ -36,6 +40,8 @@ export function isEmptyQuery(q: SearchQuery): boolean {
   return !(
     q.text?.trim() ||
     q.strong?.trim() ||
+    (q.strongs && q.strongs.length > 0) ||
+    (q.lemmas && q.lemmas.length > 0) ||
     q.strongsOnly ||
     q.pos ||
     q.case ||
@@ -143,6 +149,21 @@ export function matchToken(token: ReadingToken, q: SearchQuery): boolean {
   if (q.strong?.trim()) {
     if (!tokenStrong) return false;
     if (normalizeStrong(tokenStrong) !== normalizeStrong(q.strong)) return false;
+  }
+  const hasMultiStrongs = (q.strongs?.length ?? 0) > 0;
+  const hasMultiLemmas = (q.lemmas?.length ?? 0) > 0;
+  if (hasMultiStrongs || hasMultiLemmas) {
+    const normalizedTokenStrong = tokenStrong ? normalizeStrong(tokenStrong) : null;
+    const matchesStrong =
+      hasMultiStrongs &&
+      normalizedTokenStrong !== null &&
+      q.strongs!.some((s) => normalizeStrong(s) === normalizedTokenStrong);
+    const foldedTokenLemma = token.lemma ? foldGreekSearch(token.lemma) : null;
+    const matchesLemma =
+      hasMultiLemmas &&
+      foldedTokenLemma !== null &&
+      q.lemmas!.some((l) => foldGreekSearch(l) === foldedTokenLemma);
+    if (!matchesStrong && !matchesLemma) return false;
   }
   if (q.pos && token.pos !== q.pos) return false;
   const m = token.morphology;
