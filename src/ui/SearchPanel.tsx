@@ -1,9 +1,22 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { foldAccents, foldGreekSearch } from '@/domain/normalize';
 import { bookInfo } from '@/io/books';
-import { loadGreekLexicon, type GreekLexiconEntry } from '@/io/greekLexicon';
+import { loadGreekLexicon } from '@/io/greekLexicon';
 import { LXX_BOOKS, LXX_SOURCE } from '@/io/lxxBooks';
-import { loadStrongs, type StrongsEntry } from '@/io/strongs';
+import { loadStrongs } from '@/io/strongs';
+import {
+  buildRawGreekLexemes,
+  buildRawHebrewLexemes,
+  formatLemmaPreview,
+  formatStrongsPrefix,
+  mergeEnglishGlosses,
+  mergeOriginalLexemes,
+  queryForEnglishGloss,
+  queryForOriginalLexeme,
+  type MergedEnglishGloss,
+  type MergedOriginalLexeme,
+  type RawLexemeItem,
+} from '@/search/lexemes';
 import {
   searchAllGreek,
   searchScope,
@@ -52,73 +65,6 @@ type SearchLang = 'grc' | 'hbo';
 type LexemeOrder = 'original' | 'english';
 type ScopeMode = 'book' | 'testament' | 'all-greek';
 
-interface LexemeRow {
-  id: string;
-  strong?: string;
-  lemma: string;
-  gloss: string;
-  foldedLemma: string;
-  foldedGloss: string;
-  origLetter: string;
-  engLetter: string;
-}
-
-function shortGloss(raw: string | undefined): string {
-  if (!raw) return '';
-  return raw.split(/[;]/u, 1)[0]?.trim() ?? raw.trim();
-}
-
-function initialGreekLetter(lemma: string): string {
-  const folded = foldGreekSearch(lemma);
-  const first = folded.match(/[α-ω]/u)?.[0];
-  return first ? first.toUpperCase() : '#';
-}
-
-function initialHebrewLetter(lemma: string): string {
-  const folded = foldAccents(lemma);
-  const first = folded.match(/[\u05d0-\u05ea]/u)?.[0];
-  return first ?? '#';
-}
-
-function initialEnglishLetter(gloss: string): string {
-  const first = gloss.match(/[a-z]/iu)?.[0];
-  return first ? first.toUpperCase() : '#';
-}
-
-function greekLexemeRows(entries: GreekLexiconEntry[]): LexemeRow[] {
-  return entries.map((entry) => {
-    const firstStrong = entry.nt?.[3]?.[0]?.split(':')[1];
-    const rawGloss = entry.nt?.[2]?.[0] ?? entry.lxx[0]?.[3]?.[0] ?? '';
-    const gloss = shortGloss(rawGloss);
-    return {
-      id: entry.id,
-      strong: firstStrong,
-      lemma: entry.lemma,
-      gloss,
-      foldedLemma: foldGreekSearch(entry.lemma),
-      foldedGloss: gloss.toLowerCase(),
-      origLetter: initialGreekLetter(entry.lemma),
-      engLetter: initialEnglishLetter(gloss),
-    };
-  });
-}
-
-function hebrewLexemeRows(entries: StrongsEntry[]): LexemeRow[] {
-  return entries.map((e) => {
-    const gloss = shortGloss(e.gloss);
-    return {
-      id: `H${e.strong}`,
-      strong: `H${e.strong}`,
-      lemma: e.lemma,
-      gloss,
-      foldedLemma: foldAccents(e.lemma),
-      foldedGloss: gloss.toLowerCase(),
-      origLetter: initialHebrewLetter(e.lemma),
-      engLetter: initialEnglishLetter(gloss),
-    };
-  });
-}
-
 function Select({
   label,
   value,
@@ -163,10 +109,11 @@ export function SearchPanel() {
   const [strongsOnly, setStrongsOnly] = useState(false);
   const [lexemeOrder, setLexemeOrder] = useState<LexemeOrder>('original');
   const [lexemeFilter, setLexemeFilter] = useState('');
-  const [lexemeRows, setLexemeRows] = useState<LexemeRow[] | null>(null);
+  const [rawLexemes, setRawLexemes] = useState<RawLexemeItem[] | null>(null);
   const [lexemeError, setLexemeError] = useState(false);
 
   const [q, setQ] = useState<SearchQuery>({ field: 'any' });
+  const [activeGroupLabel, setActiveGroupLabel] = useState<string | null>(null);
   const [scope, setScope] = useState<ScopeMode>('book');
   const [result, setResult] = useState<SearchResult | null>(null);
   const [progress, setProgress] = useState<SearchProgress | null>(null);
@@ -189,6 +136,7 @@ export function SearchPanel() {
       setMode('word');
       setSearchLang(currentGreek ? 'grc' : 'hbo');
       setQ({ field: 'any', ...prefill });
+      setActiveGroupLabel(null);
       setScope('book');
       consumeSearchPrefill();
     }
@@ -198,13 +146,15 @@ export function SearchPanel() {
     if (mode !== 'lexeme') return;
     let cancelled = false;
     setLexemeError(false);
-    setLexemeRows(null);
+    setRawLexemes(null);
     const loader = greek
-      ? loadGreekLexicon().then(greekLexemeRows)
-      : loadStrongs('hbo').then(hebrewLexemeRows);
+      ? Promise.all([loadGreekLexicon(), loadStrongs('grc').catch(() => undefined)]).then(
+          ([entries, strongsEntries]) => buildRawGreekLexemes(entries, strongsEntries),
+        )
+      : loadStrongs('hbo').then(buildRawHebrewLexemes);
     loader
       .then((rows) => {
-        if (!cancelled) setLexemeRows(rows);
+        if (!cancelled) setRawLexemes(rows);
       })
       .catch(() => {
         if (!cancelled) setLexemeError(true);
@@ -216,45 +166,57 @@ export function SearchPanel() {
 
   useEffect(() => () => abortRef.current?.abort(), []);
 
-  const filteredLexemes = useMemo(() => {
-    if (!lexemeRows) return [];
+  const scopedRawLexemes = useMemo(() => {
+    if (!rawLexemes) return null;
+    if (greek && strongsOnly) return rawLexemes.filter((item) => !!item.strong);
+    return rawLexemes;
+  }, [rawLexemes, greek, strongsOnly]);
+
+  const filteredOriginalLexemes = useMemo(() => {
+    if (!scopedRawLexemes || lexemeOrder !== 'original') return [];
+    const merged = mergeOriginalLexemes(scopedRawLexemes, searchLang);
     const raw = lexemeFilter.trim();
+    if (!raw) return merged;
     const folded = greek ? foldGreekSearch(raw) : foldAccents(raw);
     const lower = raw.toLowerCase();
-    const items = lexemeRows.filter((row) => {
-      if (greek && strongsOnly && !row.strong) return false;
-      if (lexemeOrder === 'english' && !row.gloss) return false;
-      if (!raw) return true;
-      if (lexemeOrder === 'english') return row.foldedGloss.includes(lower);
-      return (
+    return merged.filter(
+      (row) =>
         row.foldedLemma.includes(folded) ||
         row.foldedGloss.includes(lower) ||
-        (row.strong?.toLowerCase().includes(lower) ?? false)
-      );
-    });
-    const locale = greek ? 'el' : 'he';
-    return [...items].sort((a, b) =>
-      lexemeOrder === 'english'
-        ? a.gloss.localeCompare(b.gloss, 'en') || a.lemma.localeCompare(b.lemma, locale)
-        : a.lemma.localeCompare(b.lemma, locale) || a.id.localeCompare(b.id),
+        row.strongs.some((s) => s.toLowerCase().includes(lower)),
     );
-  }, [lexemeRows, lexemeFilter, lexemeOrder, greek, strongsOnly]);
+  }, [scopedRawLexemes, lexemeOrder, searchLang, lexemeFilter, greek]);
+
+  const filteredEnglishGlosses = useMemo(() => {
+    if (!scopedRawLexemes || lexemeOrder !== 'english') return [];
+    const merged = mergeEnglishGlosses(scopedRawLexemes, searchLang);
+    const lower = lexemeFilter.trim().toLowerCase();
+    if (!lower) return merged;
+    return merged.filter((row) => row.foldedGloss.includes(lower));
+  }, [scopedRawLexemes, lexemeOrder, searchLang, lexemeFilter]);
 
   const { letters, firstIndexByLetter } = useMemo(() => {
     const first = new Map<string, number>();
-    filteredLexemes.forEach((row, index) => {
-      const letter = lexemeOrder === 'english' ? row.engLetter : row.origLetter;
-      if (!first.has(letter)) first.set(letter, index);
+    const list = lexemeOrder === 'english' ? filteredEnglishGlosses : filteredOriginalLexemes;
+    list.forEach((row, index) => {
+      if (!first.has(row.letter)) first.set(row.letter, index);
     });
     return { letters: [...first.keys()], firstIndexByLetter: first };
-  }, [filteredLexemes, lexemeOrder]);
+  }, [filteredOriginalLexemes, filteredEnglishGlosses, lexemeOrder]);
 
   function jumpToLetter(letter: string) {
     const el = lexemeScrollRef.current?.querySelector<HTMLElement>(`[data-letter="${CSS.escape(letter)}"]`);
     el?.scrollIntoView({ block: 'start' });
   }
 
-  const patch = (p: Partial<SearchQuery>) => setQ((prev) => ({ ...prev, ...p }));
+  const patch = (p: Partial<SearchQuery>) => {
+    if ('text' in p || 'strong' in p) {
+      setActiveGroupLabel(null);
+      setQ((prev) => ({ ...prev, strongs: undefined, lemmas: undefined, ...p }));
+    } else {
+      setQ((prev) => ({ ...prev, ...p }));
+    }
+  };
 
   async function runQuery(targetQuery: SearchQuery, targetScope: ScopeMode) {
     if (running) return;
@@ -316,10 +278,25 @@ export function SearchPanel() {
     }
   }
 
-  function selectLexeme(row: LexemeRow) {
-    const nextQuery: SearchQuery = row.strong
-      ? { field: 'lemma', strong: row.strong }
-      : { field: 'lemma', text: row.lemma };
+  function selectOriginalLexeme(row: MergedOriginalLexeme) {
+    const nextQuery = queryForOriginalLexeme(row);
+    const isMulti = Boolean(nextQuery.strongs || nextQuery.lemmas);
+    setActiveGroupLabel(
+      isMulti
+        ? `${row.lemma}${row.strongs.length > 0 ? ` (${formatStrongsPrefix(row.strongs)})` : ''}`
+        : null,
+    );
+    setMode('word');
+    setQ(nextQuery);
+    void runQuery(nextQuery, scope);
+  }
+
+  function selectEnglishGloss(row: MergedEnglishGloss) {
+    const nextQuery = queryForEnglishGloss(row);
+    const isMulti = Boolean(nextQuery.strongs || nextQuery.lemmas);
+    setActiveGroupLabel(
+      isMulti ? `“${row.gloss}” (${row.lemmas.length} lexemes)` : null,
+    );
     setMode('word');
     setQ(nextQuery);
     void runQuery(nextQuery, scope);
@@ -579,6 +556,22 @@ export function SearchPanel() {
                 </div>
               </form>
 
+              {activeGroupLabel && (
+                <div className="notice" role="status">
+                  Searching merged entry: <strong>{activeGroupLabel}</strong>{' '}
+                  <button
+                    type="button"
+                    className="link-btn"
+                    onClick={() => {
+                      setActiveGroupLabel(null);
+                      setQ((prev) => ({ ...prev, strongs: undefined, lemmas: undefined }));
+                    }}
+                  >
+                    Clear
+                  </button>
+                </div>
+              )}
+
               {running && progress && (
                 <div className="progress" role="status">
                   <progress value={progress.chaptersDone} max={progress.chaptersTotal} />{' '}
@@ -642,33 +635,44 @@ export function SearchPanel() {
                     Lexeme list is unavailable offline.
                   </p>
                 )}
-                {!lexemeRows && !lexemeError && <p className="notice">Loading lexemes…</p>}
-                {lexemeRows && (
+                {!rawLexemes && !lexemeError && <p className="notice">Loading lexemes…</p>}
+                {rawLexemes && (
                   <div className="results">
                     <p className="results-count" role="status">
-                      {filteredLexemes.length.toLocaleString()} lexeme
-                      {filteredLexemes.length === 1 ? '' : 's'}
+                      {lexemeOrder === 'english'
+                        ? `${filteredEnglishGlosses.length.toLocaleString()} gloss${filteredEnglishGlosses.length === 1 ? '' : 'es'}`
+                        : `${filteredOriginalLexemes.length.toLocaleString()} lexeme${filteredOriginalLexemes.length === 1 ? '' : 's'}`}
                     </p>
                     <ul className="hit-list lexeme-list">
-                      {filteredLexemes.map((row, idx) => {
-                        const letter = lexemeOrder === 'english' ? row.engLetter : row.origLetter;
-                        const isFirst = firstIndexByLetter.get(letter) === idx;
-                        return (
-                          <li key={row.id} data-letter={isFirst ? letter : undefined}>
-                            <button type="button" className="hit" onClick={() => selectLexeme(row)}>
-                              {lexemeOrder === 'english' ? (
-                                <span>{row.gloss}</span>
-                              ) : (
-                                <span>
-                                  {row.strong ? `${row.strong} - ` : ''}
-                                  <span className={greek ? 'grc' : 'hbo'}>{row.lemma}</span>
-                                  {row.gloss ? ` - ${row.gloss}` : ''}
-                                </span>
-                              )}
-                            </button>
-                          </li>
-                        );
-                      })}
+                      {lexemeOrder === 'english'
+                        ? filteredEnglishGlosses.map((row, idx) => {
+                            const isFirst = firstIndexByLetter.get(row.letter) === idx;
+                            return (
+                              <li key={row.id} data-letter={isFirst ? row.letter : undefined}>
+                                <button type="button" className="hit" onClick={() => selectEnglishGloss(row)}>
+                                  <span>{row.gloss}</span>
+                                  <span className={`hit-meta ${greek ? 'grc' : 'hbo'}`}>
+                                    {formatLemmaPreview(row.lemmas)}
+                                  </span>
+                                </button>
+                              </li>
+                            );
+                          })
+                        : filteredOriginalLexemes.map((row, idx) => {
+                            const isFirst = firstIndexByLetter.get(row.letter) === idx;
+                            const strongPrefix = formatStrongsPrefix(row.strongs);
+                            return (
+                              <li key={row.id} data-letter={isFirst ? row.letter : undefined}>
+                                <button type="button" className="hit" onClick={() => selectOriginalLexeme(row)}>
+                                  <span>
+                                    {strongPrefix ? `${strongPrefix} - ` : ''}
+                                    <span className={greek ? 'grc' : 'hbo'}>{row.lemma}</span>
+                                    {row.gloss ? ` - ${row.gloss}` : ''}
+                                  </span>
+                                </button>
+                              </li>
+                            );
+                          })}
                     </ul>
                   </div>
                 )}

@@ -19,10 +19,17 @@ const LXX_SHARD = {
     null,
     [['lxx:adjective|ἀκατασκεύαστοσ', 'ἀκατασκεύαστος', 'unmatched', ['unformed'], { '001': [2, [[1, '1', '2']]] }]],
   ],
+  'lxx:noun|ἀρχή': [
+    'ἀρχή',
+    null,
+    [['lxx:noun|ἀρχή', 'ἀρχή', 'unmatched', ['beginning'], { '001': [2, [[1, '1', '1']]] }]],
+  ],
 };
 const HEBREW_STRONGS = {
   '430': { l: 'אֱלֹהִים', t: 'elohim', g: 'God' },
   '1254': { l: 'בָּרָא', t: 'bara', g: 'to create' },
+  '7791': { l: 'שׁוּר', t: 'shur', g: 'a wall' },
+  '7792': { l: 'שׁוּר', t: 'shur', g: 'a wall' },
 };
 
 beforeEach(() => {
@@ -83,17 +90,17 @@ describe('SearchPanel modes and scopes', () => {
 
     await user.click(screen.getByRole('tab', { name: 'English gloss' }));
     const buttons = within(list).getAllByRole('button');
-    expect(buttons.map((b) => b.textContent)).toEqual(['beginning', 'unformed']);
+    expect(buttons.map((b) => b.querySelector('span')?.textContent)).toEqual(['beginning', 'unformed']);
     expect(within(scroller).getByRole('button', { name: 'B' })).toBeInTheDocument();
     expect(within(scroller).getByRole('button', { name: 'U' })).toBeInTheDocument();
 
     // Can toggle directly to Hebrew (OT only) from Greek mode
     await user.click(screen.getByRole('tab', { name: 'Hebrew (OT only)' }));
-    await screen.findByText(/2 lexemes/);
+    await screen.findByText(/3 glosses/);
     expect(screen.queryByLabelText('Strong’s words only')).not.toBeInTheDocument();
   });
 
-  it('hides All OT/NT in Hebrew mode and formats Hebrew lexemes as Strongs - root - gloss', async () => {
+  it('hides All OT/NT in Hebrew mode and formats merged Hebrew lexemes as Strongs - root - gloss', async () => {
     useAppStore.setState({ testament: 'ot', edition: 'hebrew', bookNum: 1, chapter: 1 });
     const user = userEvent.setup();
     render(<SearchPanel />);
@@ -104,14 +111,15 @@ describe('SearchPanel modes and scopes', () => {
     expect(within(scopeBar).queryByRole('tab', { name: 'All OT/NT' })).not.toBeInTheDocument();
 
     await user.click(screen.getByRole('tab', { name: 'By lexeme' }));
-    await screen.findByText(/2 lexemes/);
+    await screen.findByText(/3 lexemes/);
 
     const list = screen.getByRole('list');
     expect(list).toHaveTextContent('H430 - אֱלֹהִים - God');
-    expect(list).toHaveTextContent('H1254 - בָּרָא - to create');
+    expect(list).toHaveTextContent('H1254 - בָּרָא - create');
+    expect(list).toHaveTextContent('H7791, H7792 - שׁוּר - wall');
 
     await user.click(screen.getByRole('tab', { name: 'English gloss' }));
     const buttons = within(list).getAllByRole('button');
-    expect(buttons.map((b) => b.textContent)).toEqual(['God', 'to create']);
+    expect(buttons.map((b) => b.querySelector('span')?.textContent)).toEqual(['create', 'God', 'wall']);
   });
 });
