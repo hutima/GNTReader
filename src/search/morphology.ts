@@ -311,3 +311,61 @@ export async function searchTestament(
   }
   return { hits, capped, failedChapters };
 }
+
+/**
+ * Stream every chapter across both the Greek NT (SBLGNT) and the accessible
+ * Greek OT (Swete LXX), respecting cap, cancellation, and progress reporting.
+ */
+export async function searchAllGreek(
+  query: SearchQuery,
+  opts?: {
+    signal?: AbortSignal;
+    onProgress?: (p: TestamentProgress) => void;
+    cap?: number;
+  },
+): Promise<SearchResult> {
+  const hits: SearchHit[] = [];
+  const failedChapters: number[] = [];
+  let capped = false;
+
+  if (isEmptyQuery(query)) return { hits, capped, failedChapters };
+
+  const cap = opts?.cap ?? SEARCH_RESULT_CAP;
+  const gntBooks = booksOf('gnt');
+  const lxxBooks = LXX_BOOKS;
+  const chaptersTotal =
+    gntBooks.reduce((sum, b) => sum + b.chapters, 0) +
+    lxxBooks.reduce((sum, b) => sum + b.chapters, 0);
+  let done = 0;
+
+  const corpora: Array<{ testament: Testament; edition?: OtEdition; books: typeof gntBooks }> = [
+    { testament: 'gnt', books: gntBooks },
+    { testament: 'ot', edition: 'lxx', books: lxxBooks },
+  ];
+
+  outer: for (const corpus of corpora) {
+    for (const book of corpus.books) {
+      for (let c = 1; c <= book.chapters; c++) {
+        if (opts?.signal?.aborted) break outer;
+        try {
+          const chapter = await loadChapter(corpus.testament, book.num, c, corpus.edition);
+          for (const verse of chapter.verses) {
+            for (const token of verse.tokens) {
+              if (!matchToken(token, query)) continue;
+              if (hits.length >= cap) {
+                capped = true;
+                break outer;
+              }
+              hits.push({ token, ref: verse.ref, context: contextLine(verse, token) });
+            }
+          }
+        } catch {
+          failedChapters.push(c);
+        }
+        done++;
+        opts?.onProgress?.({ chaptersDone: done, chaptersTotal, currentBook: book.name });
+      }
+    }
+  }
+  return { hits, capped, failedChapters };
+}
