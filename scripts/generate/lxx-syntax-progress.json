@@ -4,6 +4,28 @@
     "wave1_tokens": 6966547,
     "wave1_batches_completed": 62,
     "tokens_per_batch_avg": 112364,
+    "selected_model": "flash",
+    "benchmark_005_b0007": {
+      "flash": {
+        "total_tokens": 131862,
+        "input_tokens": 79793,
+        "output_tokens": 52069,
+        "initial_errors": 1,
+        "retries": 1,
+        "fallbacks": 0,
+        "roled_pct": 89.75,
+        "median_clause": 5.0
+      },
+      "flash_lite": {
+        "ok": false,
+        "error": "budget of 500000 token(s) spent (degenerate repetition observed in S711 preview)"
+      }
+    },
+    "waves_1_2_tokens": 1874992,
+    "waves_1_2_input_tokens": 1034337,
+    "waves_1_2_output_tokens": 840655,
+    "waves_1_2_batches_completed": 17,
+    "waves_1_2_tokens_per_batch_avg": 110294,
     "future_wave_max_tokens": 2100000,
     "future_wave_ratio_of_wave1": 0.3,
     "recommended_batch_words": 2200,
@@ -36,6 +58,24 @@
       "batches": 13
     },
     {
+      "work": "005",
+      "name": "Deuteronomy",
+      "words": 22303,
+      "batches": 11
+    },
+    {
+      "work": "006",
+      "name": "Joshua",
+      "words": 14601,
+      "batches": 7
+    },
+    {
+      "work": "008",
+      "name": "Judges (Alexandrinus)",
+      "words": 15547,
+      "batches": 9
+    },
+    {
       "work": "010",
       "name": "Ruth",
       "words": 2027,
@@ -48,38 +88,9 @@
       "batches": 2
     }
   ],
-  "partial_works": {
-    "005": {
-      "name": "Deuteronomy",
-      "words": 22303,
-      "completed_batches": 10,
-      "total_batches": 11,
-      "missing_batches": [
-        "005_b0007"
-      ],
-      "checkpointed_sentences": 1048,
-      "total_sentences": 1161,
-      "status": "restart_needed",
-      "note": "Hit HTTP 429 quota on Retry1; remaining batch(es) resume automatically from .generate-cache/lxx-syntax/chunks/."
-    }
-  },
-  "pending_works_count": 50,
+  "partial_works": {},
+  "pending_works_count": 48,
   "restart_waves": [
-    {
-      "works": [
-        "005",
-        "006"
-      ],
-      "est_batches": 8,
-      "est_words": 16629
-    },
-    {
-      "works": [
-        "008"
-      ],
-      "est_batches": 9,
-      "est_words": 15547
-    },
     {
       "works": [
         "011"

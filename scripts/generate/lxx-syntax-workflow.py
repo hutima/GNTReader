@@ -6,6 +6,7 @@ Args:
   batch_words: int      — target Greek words per batch (default 2200)
   max_tokens: int       — workflow token budget cap (default 2_100_000, ~30% of Wave 1's 6.97M)
   max_batches: int|None — max batches to run in one invocation (default 16)
+  model: str            — agent model tier ("flash" or "flash_lite", default "flash")
   repo_root: str        — path to GNTReader repo
 """
 import json
@@ -19,6 +20,7 @@ CONCURRENCY = int(args.get("concurrency", 8))
 BATCH_WORDS = int(args.get("batch_words", 2200))
 MAX_TOKENS = int(args.get("max_tokens", 2_100_000))
 MAX_BATCHES = args.get("max_batches", 16)
+MODEL = str(args.get("model", "flash"))
 MAX_PARA_WORDS = int(BATCH_WORDS * 1.25)
 
 EXTRACTED_DIR = REPO_ROOT / ".generate-cache" / "lxx-syntax" / "extracted"
@@ -281,7 +283,7 @@ async def run_batch(batch: dict) -> dict:
 
     try:
         prompt = build_prompt(batch["paragraphs"], f"{batch['name']} ({work}) {batch_id}")
-        res = await agent(prompt, schema=SCHEMA, role=f"Tag {batch_id}", model="flash")
+        res = await agent(prompt, schema=SCHEMA, role=f"Tag {batch_id}", model=MODEL)
         valid, errs = validate_sentences(expected_sents, res.get("sentences", []))
         resolved.update(valid)
 
@@ -303,7 +305,7 @@ async def run_batch(batch: dict) -> dict:
                     })
             note = "Previous attempt had errors on these sentences ONLY — fix them and match EXACT word counts: " + "; ".join(msg for _, msg in errs[:12])
             r_prompt = build_prompt(retry_paras, f"{batch['name']} ({work}) {batch_id} retry {attempt}", retry_note=note)
-            r_res = await agent(r_prompt, schema=SCHEMA, role=f"Retry{attempt} {batch_id}", model="flash")
+            r_res = await agent(r_prompt, schema=SCHEMA, role=f"Retry{attempt} {batch_id}", model=MODEL)
             subset = {sid: expected_sents[sid] for sid in err_ids}
             valid2, errs = validate_sentences(subset, r_res.get("sentences", []))
             resolved.update(valid2)
@@ -397,6 +399,7 @@ except BudgetExceeded as exc:
 
 print(json.dumps({
     "works": WORKS,
+    "model": MODEL,
     "ok_batches": total_ok,
     "failed_batches": failed_batches,
     "skipped_batches": skipped,
