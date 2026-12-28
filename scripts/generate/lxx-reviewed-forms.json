@@ -1268,5 +1268,70 @@
     "Χεβρών",
     "indeclinable",
     "propernoun"
+  ],
+  "τῆ": [
+    "ὁ",
+    "fem dat sg",
+    "article"
+  ],
+  "τῶ": [
+    "ὁ",
+    "masc/neut dat sg",
+    "article"
+  ],
+  "οὗν": [
+    "οὖν",
+    "",
+    "conjunction"
+  ],
+  "σαβαώθ": [
+    "σαβαώθ",
+    "indecl",
+    "propernoun"
+  ],
+  "Ἰουδαίας": [
+    "Ἰουδαία",
+    "fem gen sg",
+    "propernoun"
+  ],
+  "αὐτῶ": [
+    "αὐτός",
+    "masc/neut dat sg",
+    "pronoun"
+  ],
+  "Ἰουδά": [
+    "Ἰούδας",
+    "indecl",
+    "propernoun"
+  ],
+  "εἵκοσι": [
+    "εἴκοσι",
+    "indecl",
+    "numeral"
+  ],
+  "Ἀσά": [
+    "Ἀσά",
+    "indecl",
+    "propernoun"
+  ],
+  "Ἀμὰν": [
+    "Ἀμάν",
+    "indecl",
+    "propernoun"
+  ],
+  "Ἐλεαζὰρ": [
+    "Ἐλεάζαρ",
+    "indecl",
+    "propernoun"
+  ],
+  "Ἰεροσόλυμα": [
+    "Ἱεροσόλυμα",
+    "neut nom/acc pl",
+    "propernoun"
+  ],
+  "τελευτᾷν": [
+    "τελευτάω",
+    "pres act inf",
+    "infinitive"
   ]
 }
