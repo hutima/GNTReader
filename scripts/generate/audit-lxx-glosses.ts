@@ -80,11 +80,9 @@ async function main() {
     '\tform group\tgroup occurrences\traw fingerprint\texact Swete witnesses\tBrenton cue\tspelling-only candidates\tpossible joined form' : '';
   console.log('book\tverse\tposition\tword\tlemma\tpart of speech\treason\tcontext' + comparisonColumns + reviewColumns);
   const reviewRows: { form: string; fields: (string | number | undefined)[]; hints: string[] }[] = [];
-  for (const { bookNum, work } of works) {
+  for (const { bookNum, work, swetePath, brentonCode } of works) {
     const book = LXX_BOOKS.find(({ num }) => num === bookNum)!;
-    const brentonCode = ({ '001': 'GEN', '027': 'PSA', '041': 'JON', '042': 'NAM', '043': 'HAB',
-      '044': 'ZEP', '049': 'JER', '050': 'BAR' } as Record<string, string>)[work];
-    const xml = await fetchPinned('swete', `data/tlg0527/tlg${work}/tlg0527.tlg${work}.1st1K-grc1.xml`);
+    const xml = await fetchPinned('swete', swetePath);
     const document = new DOMParser().parseFromString(readFileSync(xml, 'utf8'), 'application/xml');
     const morph = LxxMorphologySchema.parse(JSON.parse(
       readFileSync(join(REPO_ROOT, 'public/lxx-morph', `${work}.json`), 'utf8')));
