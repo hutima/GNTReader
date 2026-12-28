@@ -20,7 +20,7 @@ export function BookPicker({ initialEdition }: { initialEdition?: 'hebrew' | 'lx
   const openPanel = useAppStore((s) => s.openPanel);
 
   const [edition, setEdition] = useState<'gnt' | 'hebrew' | 'lxx'>(
-    initialEdition ?? (currentTestament === 'gnt' ? 'gnt' : currentEdition),
+    initialEdition ?? (currentTestament === 'gnt' ? 'gnt' : currentEdition === 'lxx' ? 'lxx' : 'hebrew'),
   );
   const testament: Testament = edition === 'gnt' ? 'gnt' : 'ot';
   const books = edition === 'lxx' ? LXX_BOOKS : booksOf(testament);

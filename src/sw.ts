@@ -55,6 +55,7 @@ function isCorpusRequest(url: URL): boolean {
     (p.includes('/progress/') && p.endsWith('.json')) ||
     (p.includes('/wordstudy/') && p.endsWith('.json')) ||
     (url.origin === self.location.origin && p.includes('/lxx-morph/') && p.endsWith('.json')) ||
+    (url.hostname === 'bible.helloao.org' && p.startsWith('/api/BSB/') && p.endsWith('.json')) ||
     isSupplementalLexiconRequest(url)
   );
 }

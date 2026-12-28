@@ -66,7 +66,7 @@ export function buildBackup(): BackupFile {
       // not snap back to the chapter it happened to have last tapped (FL-008).
       lastRef: {
         testament: s.testament, bookNum: s.bookNum, chapter: s.visibleChapter,
-        ...(s.edition === 'lxx' ? { edition: s.edition } : {}),
+        ...(s.edition === 'lxx' || s.edition === 'bsb' ? { edition: s.edition } : {}),
       },
       knownLexemes: [...s.knownLexemes],
       knownParses: [...s.knownParses],

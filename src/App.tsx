@@ -24,16 +24,26 @@ export default function App() {
   const openSearch = useAppStore((s) => s.openSearch);
   const openSettings = useAppStore((s) => s.openSettings);
   const pwa = usePwa();
-  const [pickerEdition, setPickerEdition] = useState<OtEdition>();
+  const [pickerEdition, setPickerEdition] = useState<'hebrew' | 'lxx'>();
   const lxx = testament === 'ot' && edition === 'lxx';
+  const bsb = edition === 'bsb';
 
   function switchEdition(next: OtEdition) {
     if (next === edition) return;
-    const target = counterpartStart(bookNum, useAppStore.getState().visibleChapter, edition);
+    const ch = useAppStore.getState().visibleChapter;
+    if (testament === 'gnt') {
+      navigate('gnt', bookNum, ch, undefined, next);
+      return;
+    }
+    if ((edition === 'hebrew' && next === 'bsb') || (edition === 'bsb' && next === 'hebrew')) {
+      navigate('ot', bookNum, ch, undefined, next);
+      return;
+    }
+    const target = counterpartStart(bookNum, ch, edition);
     if (target) {
       navigate('ot', target.bookNum ?? bookNum, target.chapter, target.verse, next);
     } else {
-      setPickerEdition(next);
+      setPickerEdition(next === 'lxx' ? 'lxx' : 'hebrew');
       openPanel('picker');
     }
   }
@@ -59,22 +69,6 @@ export default function App() {
             : 'GNT Reader'} <span className="chev">▾</span>
         </button>
         <div className="header-spacer" />
-        {testament !== 'ot' && (
-          <div className="segmented compact" role="tablist" aria-label="Display mode">
-            {MODES.map((m) => (
-              <button
-                key={m.id}
-                type="button"
-                role="tab"
-                aria-selected={displayMode === m.id}
-                className={displayMode === m.id ? 'on' : ''}
-                onClick={() => setDisplayMode(m.id)}
-              >
-                {m.label}
-              </button>
-            ))}
-          </div>
-        )}
         <button
           type="button"
           className="icon-button"
@@ -94,10 +88,10 @@ export default function App() {
         {pwa.offline && <span className="badge">offline</span>}
       </header>
 
-      {testament === 'ot' && (
-        <div className="ot-edition-bar">
+      <div className="ot-edition-bar">
+        {testament === 'ot' ? (
           <div className="segmented compact" role="group" aria-label="Old Testament edition">
-            {([['hebrew', 'Hebrew'], ['lxx', 'Greek (LXX)']] as const).map(([id, label]) => (
+            {([['hebrew', 'Hebrew'], ['lxx', 'Greek (LXX)'], ['bsb', 'English']] as const).map(([id, label]) => (
               <button
                 key={id}
                 type="button"
@@ -109,8 +103,25 @@ export default function App() {
               </button>
             ))}
           </div>
-          {lxx && <span className="ot-edition-label">Swete</span>}
-          <div className="header-spacer" />
+        ) : (
+          <div className="segmented compact" role="group" aria-label="New Testament edition">
+            {([['hebrew', 'Greek'], ['bsb', 'English']] as const).map(([id, label]) => (
+              <button
+                key={id}
+                type="button"
+                aria-pressed={edition === id}
+                className={edition === id ? 'on' : ''}
+                onClick={() => switchEdition(id)}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        )}
+        {lxx && <span className="ot-edition-label">Swete</span>}
+        {bsb && <span className="ot-edition-label">BSB</span>}
+        <div className="header-spacer" />
+        {!bsb && (
           <div className="segmented compact" role="tablist" aria-label="Display mode">
             {MODES.map((m) => (
               <button
@@ -125,8 +136,8 @@ export default function App() {
               </button>
             ))}
           </div>
-        </div>
-      )}
+        )}
+      </div>
 
       <div className="content">
         <Reader key={edition} />

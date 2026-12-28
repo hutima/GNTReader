@@ -135,6 +135,15 @@ button {
   display: block;
   margin-block: 0.5em;
 }
+.bsb-heading {
+  display: block;
+  font-weight: 600;
+  margin-block: 0.75em 0.25em;
+  color: var(--fg);
+}
+.bsb-text {
+  font-family: inherit;
+}
 .title-button {
   font-weight: 600;
   min-height: var(--touch);

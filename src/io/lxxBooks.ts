@@ -7,7 +7,7 @@ import {
 export { LXX_MANIFEST, LXX_REVISION, lxxSweteFilename, lxxSweteRawUrl, lxxSweteRepoPath };
 export type { LxxEditionSuffix };
 
-export type OtEdition = 'hebrew' | 'lxx';
+export type OtEdition = 'hebrew' | 'lxx' | 'bsb';
 
 export interface LxxWork extends LxxReaderConfig {
   /** Stable manifest ID (e.g. `swete:001`). */
@@ -85,7 +85,7 @@ export function counterpartStart(
   chapter: number,
   from: OtEdition,
 ): ChapterStart | undefined {
-  const towardGreek = from === 'hebrew';
+  const towardGreek = from !== 'lxx';
   if (bookNum === 36) {
     if (chapter === 1 || chapter === 2) return { chapter };
     // The Greek chapter starts with Nineveh (WLC 2:15); the WLC chapter

@@ -16,7 +16,7 @@ export const PositionSchema = z.object({
   testament: z.enum(['gnt', 'ot']),
   bookNum: z.number().int().positive(),
   chapter: z.number().int().positive(),
-  edition: z.enum(['hebrew', 'lxx']).optional(),
+  edition: z.enum(['hebrew', 'lxx', 'bsb']).optional(),
 }).refine(
   (ref) => ref.edition !== 'lxx' || (ref.testament === 'ot' &&
     LXX_BOOKS.some((book) => book.num === ref.bookNum && ref.chapter <= book.chapters)),
@@ -350,7 +350,7 @@ export const useAppStore = create<AppState>((set) => ({
   navigate(testament, bookNum, chapter, verse, edition = 'hebrew') {
     cancelPendingLastRefWrite();
     safeSet(POSITION_KEY, JSON.stringify({
-      testament, bookNum, chapter, ...(edition === 'lxx' ? { edition } : {}),
+      testament, bookNum, chapter, ...(edition === 'lxx' || edition === 'bsb' ? { edition } : {}),
     }));
     set((state) => ({
       testament,
@@ -368,7 +368,7 @@ export const useAppStore = create<AppState>((set) => ({
   restorePosition(testament, bookNum, chapter, edition = 'hebrew') {
     cancelPendingLastRefWrite();
     safeSet(POSITION_KEY, JSON.stringify({
-      testament, bookNum, chapter, ...(edition === 'lxx' ? { edition } : {}),
+      testament, bookNum, chapter, ...(edition === 'lxx' || edition === 'bsb' ? { edition } : {}),
     }));
     set({ testament, edition, bookNum, chapter, visibleChapter: chapter, targetVerse: null, selectedToken: null });
   },
@@ -377,7 +377,7 @@ export const useAppStore = create<AppState>((set) => ({
       if (s.visibleChapter === chapter) return {};
       scheduleLastRefWrite({
         testament: s.testament, bookNum: s.bookNum, chapter,
-        ...(s.edition === 'lxx' ? { edition: s.edition } : {}),
+        ...(s.edition === 'lxx' || s.edition === 'bsb' ? { edition: s.edition } : {}),
       });
       return { visibleChapter: chapter };
     });
