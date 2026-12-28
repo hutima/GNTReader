@@ -249,6 +249,61 @@ export interface OpenLxxFallback {
   works: Record<string, Record<string, [string, Record<string, number>]>>;
 }
 
+const DISPUTED_FOLDED_FORMS = new Set([
+  'ην', 'εωσ', 'τισ', 'η', 'ωσ', 'ων', 'οσ', 'το', 'ει', 'εν', 'ου', 'εισ', 'αι',
+  'α', 'κα', 'ευ', 'ε', 'π',
+]);
+
+export function indexFoldedForms(
+  pooledForms: ReadonlyMap<string, PooledFormEvidence>,
+): Map<string, LxxAnnotation> {
+  const byFolded = new Map<string, Map<string, number>>();
+  for (const [formKey, record] of pooledForms) {
+    const folded = comparison(formKey);
+    if (folded.length < 2 || DISPUTED_FOLDED_FORMS.has(folded)) continue;
+    let counts = byFolded.get(folded);
+    if (!counts) {
+      counts = new Map();
+      byFolded.set(folded, counts);
+    }
+    for (const [cand, count] of record.candidates) {
+      counts.set(cand, (counts.get(cand) ?? 0) + count);
+    }
+  }
+  const result = new Map<string, LxxAnnotation>();
+  for (const [folded, counts] of byFolded) {
+    let total = 0;
+    let bestCand = '';
+    let bestCount = 0;
+    for (const [cand, count] of counts) {
+      total += count;
+      if (count > bestCount || (count === bestCount && cand < bestCand)) {
+        bestCand = cand;
+        bestCount = count;
+      }
+    }
+    if (!bestCand) continue;
+    if (counts.size > 1 && (bestCount < 2 || bestCount / total < 0.95)) continue;
+    const sep = bestCand.lastIndexOf('|');
+    const lemma = bestCand.slice(0, sep);
+    const pos = bestCand.slice(sep + 1);
+    const parsed = LxxAnnotationSchema.safeParse([lemma, '', pos, 'low']);
+    if (parsed.success) result.set(folded, parsed.data);
+  }
+  return result;
+}
+
+function loadContextPositions(): Set<string> {
+  const file = join(REPO_ROOT, 'src/io/lxxContextGlosses.json');
+  const set = new Set<string>();
+  if (!existsSync(file)) return set;
+  const raw = JSON.parse(readFileSync(file, 'utf8')) as Record<string, [string, Array<[number, ...unknown[]]>]>;
+  for (const [verseRef, [, items]] of Object.entries(raw)) {
+    for (const item of items) set.add(`${verseRef}!${item[0]}`);
+  }
+  return set;
+}
+
 export function loadOpenLxxFallback(): OpenLxxFallback | undefined {
   const file = join(REPO_ROOT, 'scripts/generate/lxx-openlxx-fallback.json');
   if (!existsSync(file)) return undefined;
@@ -264,6 +319,8 @@ export function alignLxxMorphology(
   reviewedForms: ReadonlyMap<string, LxxAnnotation> = new Map(),
   pooledForms?: ReadonlyMap<string, PooledFormEvidence>,
   openLxxFallback?: OpenLxxFallback,
+  foldedForms?: ReadonlyMap<string, LxxAnnotation>,
+  contextPositions?: ReadonlySet<string>,
 ): { data: LxxMorphology; tagged: number; words: number } {
   const data: LxxMorphology = {
     textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work, entries: [], verses: {},
@@ -368,6 +425,19 @@ export function alignLxxMorphology(
                 if (fallbackId) entry = openLxxFallback.entries[fallbackId - 1];
               }
             }
+            if (!entry && !contextPositions?.has(`${verse.ref}!${index + 1}`)) {
+              const pooled = pooledForms?.get(exact)?.attestation;
+              if (pooled && !pooled.disputed && pooled.references >= 1 && pooled.entry[2] !== 'unknown') {
+                entry = [
+                  pooled.entry[0],
+                  pooled.parses.size === 1 ? pooled.entry[1] : '',
+                  pooled.entry[2],
+                  'low',
+                ];
+              } else if (foldedForms) {
+                entry = foldedForms.get(keys[index]!);
+              }
+            }
           }
         }
         if (!entry) return 0;
@@ -417,6 +487,8 @@ async function main(): Promise<void> {
       .filter((entry) => !entry.holdback && entry.annotations && seeds.has(entry.annotations))
       .map((entry) => ({ workId: entry.id, upstream: seeds.get(entry.annotations!)! })),
   );
+  const foldedForms = indexFoldedForms(pooledForms);
+  const contextPositions = loadContextPositions();
 
   let workIdx = 0;
   const logs = new Array<string>(works.length);
@@ -437,6 +509,8 @@ async function main(): Promise<void> {
         reviewedForms,
         pooledForms,
         openLxxFallback,
+        foldedForms,
+        contextPositions,
       );
       writeFileSync(join(destination, `${work}.json`), JSON.stringify(data) + '\n');
       logs[i] = `${book.name}: ${tagged}/${words} words annotated (${(100 * tagged / words).toFixed(1)}%)`;

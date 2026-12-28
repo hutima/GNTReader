@@ -30,6 +30,12 @@ export function lxxGlossForToken(token: ReadingToken): string | undefined {
   return glossary[greekLexicalKey(token.lemma, token.pos)];
 }
 
+export function lxxProvisionalGlossForToken(token: ReadingToken): string | undefined {
+  if (token.sourceId !== LXX_SOURCE || token.lxxAnnotation?.confidence !== 'low' || !token.lemma || !token.pos) return undefined;
+  if (!lxxBookNums.has(token.bookNum)) return undefined;
+  return glossary[greekLexicalKey(token.lemma, token.pos)];
+}
+
 export function lxxGlossSource(key: string): LxxGlossSource | undefined {
   if (Object.prototype.hasOwnProperty.call(editorialGlosses, key)) return 'editorial';
   return sourceMap.get(key);
@@ -50,6 +56,12 @@ const representative: Readonly<Partial<Record<string, string>>> = {
 
 export function inlineLxxGlossForToken(token: ReadingToken): string | undefined {
   const gloss = lxxGlossForToken(token);
+  if (!gloss || !token.lemma || !token.pos) return;
+  return representative[greekLexicalKey(token.lemma, token.pos)] ?? gloss.split(/[/;]/u, 1)[0]?.trim();
+}
+
+export function inlineLxxProvisionalGlossForToken(token: ReadingToken): string | undefined {
+  const gloss = lxxProvisionalGlossForToken(token);
   if (!gloss || !token.lemma || !token.pos) return;
   return representative[greekLexicalKey(token.lemma, token.pos)] ?? gloss.split(/[/;]/u, 1)[0]?.trim();
 }

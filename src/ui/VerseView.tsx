@@ -90,7 +90,7 @@ export const VerseView = memo(function VerseView({
             const chunk = index === 0 ? sourceChunk.slice(markerLength) : sourceChunk;
             const token = tokens.get(index + 1);
             const parts = token && lxxWordParts(chunk);
-            const markable = Boolean(token?.lxxAnnotation);
+            const markable = Boolean(token?.lxxAnnotation && token.lxxAnnotation.confidence !== 'low');
             return (
               <Fragment key={index}>
                 {index > 0 && ' '}

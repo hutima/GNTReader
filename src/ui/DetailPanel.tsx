@@ -7,7 +7,8 @@ import {
 import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
 import { greekLexicalKey } from '@/io/greekLexicalKey';
 import {
-  lxxGlossForToken, lxxGlossSource, LXX_GLOSS_SOURCE_URL, OPEN_LXX_GLOSS_SOURCE_URL,
+  lxxGlossForToken, lxxGlossSource, lxxProvisionalGlossForToken,
+  LXX_GLOSS_SOURCE_URL, OPEN_LXX_GLOSS_SOURCE_URL,
 } from '@/io/lxxGlosses';
 import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
@@ -93,6 +94,7 @@ export function DetailPanel() {
   const isLxx = Boolean(lxx || contextual);
   const ntMatch = ntLexemeForLxxToken(token);
   const lxxGloss = lxxGlossForToken(token);
+  const provisionalGloss = lxxProvisionalGlossForToken(token);
   const lxxKey = token.lemma && token.pos ? greekLexicalKey(token.lemma, token.pos) : undefined;
   const glossSource = lxxKey ? lxxGlossSource(lxxKey) : undefined;
 
@@ -152,6 +154,12 @@ export function DetailPanel() {
             </dd>
           </div>
         )}
+        {lxx && !lxxGloss && provisionalGloss && (
+          <div className="row">
+            <dt>Best-guess gloss</dt>
+            <dd>{provisionalGloss} <span className="definition-source">— provisional (unverified)</span></dd>
+          </div>
+        )}
         {definition && (
           <div className="row">
             <dt>Definition</dt>
@@ -161,7 +169,7 @@ export function DetailPanel() {
             </dd>
           </div>
         )}
-        {vocabMode && (!isLxx || Boolean(lxx)) && (
+        {vocabMode && (!isLxx || (lxx !== undefined && lxx.confidence !== 'low')) && (
           <div className="row">
             <dt>Vocabulary</dt>
             <dd>
@@ -260,7 +268,9 @@ export function DetailPanel() {
             <dd>
               {lxx.confidence === 'reviewed'
                 ? 'Reviewed for Swete'
-                : `OpenScriptorium (Rahlfs) · ${lxx.confidence} source confidence`}
+                : lxx.confidence === 'low'
+                  ? 'Provisional best guess (unverified)'
+                  : `OpenScriptorium (Rahlfs) · ${lxx.confidence} source confidence`}
             </dd>
           </div>
         )}

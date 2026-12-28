@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from 'react';
 import type { ReadingToken } from '@/domain/schema';
 import type { DisplayMode } from '@/state/store';
-import { inlineLxxGlossForToken } from '@/io/lxxGlosses';
+import { inlineLxxGlossForToken, inlineLxxProvisionalGlossForToken } from '@/io/lxxGlosses';
 import { displayGloss } from './morph';
 
 interface Props {
@@ -58,9 +58,22 @@ export function TokenSpan({
   const { mark, space } = afterParts(token.after);
   const surface = <span className={token.language}>{printedSurface}</span>;
   const contextual = token.lxxContextGloss;
-  const gloss = contextual?.gloss ?? (token.lxxAnnotation ? inlineLxxGlossForToken(token) : displayGloss(token));
-  const glossLabel = contextual ? `Contextual gloss: ${contextual.gloss}` : undefined;
-  const glossClass = contextual ? 'token-gloss contextual' : 'token-gloss';
+  const provisionalGloss = !contextual && token.lxxAnnotation?.confidence === 'low'
+    ? inlineLxxProvisionalGlossForToken(token)
+    : undefined;
+  const gloss = contextual?.gloss ?? provisionalGloss ??
+    (token.lxxAnnotation ? inlineLxxGlossForToken(token) : displayGloss(token));
+  const glossLabel = contextual
+    ? `Contextual gloss: ${contextual.gloss}`
+    : provisionalGloss
+      ? `Provisional best-guess gloss: ${provisionalGloss}`
+      : undefined;
+  const glossTitle = provisionalGloss ? 'Provisional best-guess gloss (unverified)' : undefined;
+  const glossClass = contextual
+    ? 'token-gloss contextual'
+    : provisionalGloss
+      ? 'token-gloss provisional'
+      : 'token-gloss';
 
   const [showGloss, setShowGloss] = useState(false);
   const timer = useRef<number | null>(null);
@@ -206,13 +219,13 @@ export function TokenSpan({
         }}
       >
         {mode === 'original' && surface}
-        {mode === 'gloss' && (gloss ? <span className={glossClass} aria-label={glossLabel}>{gloss}</span> : surface)}
+        {mode === 'gloss' && (gloss ? <span className={glossClass} aria-label={glossLabel} title={glossTitle}>{gloss}</span> : surface)}
         {/* Both mode: known words keep the stack slot but drop the gloss, so
             their surface stays aligned with the glossed words on the same row. */}
         {mode === 'both' && (
           <span className="token-stack">
             {surface}
-            {!known && gloss && <span className={`${glossClass} under`} aria-label={glossLabel}>{gloss}</span>}
+            {!known && gloss && <span className={`${glossClass} under`} aria-label={glossLabel} title={glossTitle}>{gloss}</span>}
           </span>
         )}
         {showGloss && (
