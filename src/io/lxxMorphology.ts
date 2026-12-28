@@ -21,16 +21,32 @@ export const LxxMorphologySchema = z.object({
 });
 export type LxxMorphology = z.infer<typeof LxxMorphologySchema>;
 
+const LATIN_HOMOGLYPHS: Record<string, string> = {
+  A: 'Α', B: 'Β', E: 'Ε', H: 'Η', I: 'Ι', K: 'Κ', M: 'Μ',
+  N: 'Ν', O: 'Ο', P: 'Ρ', T: 'Τ', X: 'Χ', Y: 'Υ', Z: 'Ζ',
+  o: 'ο', l: 'Ι',
+};
+
+export function normalizeLxxHomoglyphs(text: string): string {
+  return text.replace(/[ABEHIKMNOPTXYZol]/gu, (ch) => LATIN_HOMOGLYPHS[ch] ?? ch);
+}
+
 export function lxxWordParts(chunk: string) {
   // Annotations are restricted to single Greek words. Keep punctuation,
-  // superscript verse markers and any unrecognized chunks exactly as printed.
+  // superscript/parenthetical verse markers, Roman chapter markers, and any
+  // unrecognized chunks verbatim in before/printed/after while normalizing
+  // mixed-script OCR homoglyphs and restoration brackets in `word` for lookup.
   // A leading modifier-letter apostrophe (ʼ) is punctuation in the TEI.
-  // These square brackets delimit restored running text. Match the printed
-  // chunk first so brackets inside a word remain at their exact positions.
-  const match = /^((?:[^\p{L}]|ʼ)*)([\p{Script=Greek}\p{M}]+(?:[[\]]+[\p{Script=Greek}\p{M}]+)*(?:[[\]]*['’ʼ᾿])?)([^\p{L}]*)$/u.exec(chunk);
+  const match = /^((?:\([0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+[a-zªᵇ]?\)|[IVXLCDM]{2,}(?=[\p{Script=Greek}])|[^\p{L}]|ʼ)*)([\p{Script=Greek}\p{M}ABEHIKMNOPTXYZol]+(?:[[\]]+[\p{Script=Greek}\p{M}ABEHIKMNOPTXYZol]+)*(?:[[\]]*['’ʼ᾿])?)([^\p{L}]*)$/u.exec(chunk);
   if (!match) return undefined;
   const [, before, printed, after] = match;
-  return { before: before!, word: printed!.replace(/[[\]]/gu, ''), printed: printed!, after: after! };
+  if (!/\p{Script=Greek}/u.test(printed!)) return undefined;
+  return {
+    before: before!,
+    word: normalizeLxxHomoglyphs(printed!.replace(/[[\]]/gu, '')),
+    printed: printed!,
+    after: after!,
+  };
 }
 
 const encoder = new TextEncoder();
