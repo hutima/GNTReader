@@ -388,11 +388,44 @@ patterns from `queues.unrecognizedChunks`.
 - **Source-blocked (2 of 59):** `swete:judges-b` (Judges Vaticanus) and
   `swete:enoch` (Enoch Greek fragments) still lack licensed Swete transcriptions.
   Full-LXX coverage therefore remains labeled `unknown` until both are acquired.
-- **Unresolved forms & OCR chunks:** ~18.6k untagged forms and 478 mixed-script
-  or fused Greek chunks across the 57 accessible works (tracked in
-  [lxx-corpus-report.json](lxx-corpus-report.json)).
-- **Remaining reader parity items:** Native LXX word-study tabs/distributions
-  and LXX vocabulary progress shards.
+- **Unresolved forms & OCR chunks:** 18,112 untagged occurrences (11,124 forms)
+  and 311 mixed-script/fused Greek chunks (323 occurrences) across the 57
+  accessible works (tracked in [lxx-corpus-report.json](lxx-corpus-report.json)).
+
+#### Batches 10–13 progress (2026-12-28)
+
+1. **OCR homoglyph & leading-marker normalization (PR #59):** Extended
+   `lxxWordParts` in `src/io/lxxMorphology.ts` and `lxxOpeningText` in
+   `src/io/lxx.ts` to normalize Latin OCR homoglyphs (`A/B/E/H/I/K/M/N/O/P/T/X/Y/Z/o/l`)
+   and preserve glued parenthetical verse markers and Roman chapter numerals in
+   `before` without altering raw Swete text, fingerprints, or printed spans.
+   Reduced unrecognized Greek-containing chunks from 481 types (536 occ) to 311
+   types (323 occ).
+2. **Word details attribution & bidirectional word study (PR #60):** Generated
+   `src/io/lxx-glosses/sources.json` for exact per-gloss source attribution
+   (`GNT Reader`, `STEPBible.org / Tyndale House`, `Open LXX (CC0)`), added
+   native LXX word study (`src/ui/LxxWordStudySection.tsx`) with per-work bars
+   and clickable LXX passages, and added reverse GNT -> Septuagint links
+   (`src/ui/GntLxxSection.tsx`).
+3. **LXX vocabulary marking parity (PR #61):** Connected `src/ui/vocab.ts`,
+   `VerseView.tsx`, `DetailPanel.tsx`, and `KnownWordsModal.tsx` to known-word
+   controls for annotated LXX tokens—sharing known lexemes with GNT only for
+   verified unique crosswalk matches (`grc|<ntLemma>`) while keeping LXX-only
+   lexemes (`lxx|<pos>|<lemma>`) and all LXX parses edition-specific.
+4. **Cache revision bump & corpus coverage (Batch 13):** Bumped
+   `LXX_TOKENIZATION_REVISION` to `'lxx-corpus-1'` (retaining `'gloss-review-3'`
+   as an offline fallback in `src/io/sources.ts`) and `CORPUS_CACHE` to
+   `'corpus-v8'` in `src/sw.ts` so browsers refresh stale cached chapters and
+   morphology files; added 13 high-frequency unambiguous reviewed forms and 28
+   editorial glosses (bringing Genesis, Psalms, Obadiah, Jonah, Nahum, Habakkuk,
+   Zephaniah, Malachi, Jeremiah, and Baruch to 100.0% glossed among annotated
+   words, and all 57 accessible works to **579,614 / 598,265 = 96.88%** glossed).
+
+| Measured subset (Batch 13) | Works | Recognized words | Glossed |
+| --- | ---: | ---: | ---: |
+| Released baseline | 8 | 102,143 | 100,834 (98.72%) |
+| Validation holdback (Ruth, Judith, Haggai) | 3 | 12,053 | 11,689 (96.98%) |
+| **All accessible Swete works** | **57** | **598,265** | **579,614 (96.88%)** |
 ### Measuring completion
 
 Publish per-work counts and corpus totals for each run. Keep partial
