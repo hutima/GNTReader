@@ -72,14 +72,20 @@ export async function fetchPinned(sourceKey: string, path: string): Promise<stri
   if (existsSync(dest)) return dest;
 
   const url = `https://raw.githubusercontent.com/${source.repo}/${source.rev}/${path}`;
-  const res = await fetch(url);
-  if (!res.ok) {
-    throw new Error(`fetchPinned: GET ${url} -> HTTP ${res.status}`);
+  let lastStatus = 0;
+  for (let attempt = 0; attempt < 4; attempt++) {
+    const res = await fetch(url);
+    if (res.ok) {
+      const body = Buffer.from(await res.arrayBuffer());
+      mkdirSync(dirname(dest), { recursive: true });
+      writeFileSync(dest, body);
+      return dest;
+    }
+    lastStatus = res.status;
+    if (res.status !== 429 && res.status < 500) break;
+    await new Promise((resolve) => setTimeout(resolve, 500 * (attempt + 1)));
   }
-  const body = Buffer.from(await res.arrayBuffer());
-  mkdirSync(dirname(dest), { recursive: true });
-  writeFileSync(dest, body);
-  return dest;
+  throw new Error(`fetchPinned: GET ${url} -> HTTP ${lastStatus}`);
 }
 
 /**
