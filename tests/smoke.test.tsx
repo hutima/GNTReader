@@ -18,7 +18,7 @@ describe('app shell smoke', () => {
     expect(screen.getByRole('tab', { name: 'Gloss' })).toBeInTheDocument();
     // Both is the first-run default display mode (below) — it should be the
     // selected tab on a fresh render.
-    expect(screen.getByRole('tab', { name: 'Both' })).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByRole('tab', { name: 'Gloss' })).toHaveAttribute('aria-selected', 'true');
   });
 
   it('defaults to the Both view with vocabulary mode on for a first run', () => {

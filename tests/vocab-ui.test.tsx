@@ -53,8 +53,8 @@ describe('vocabulary display', () => {
     render(<App />);
     await screen.findByRole('heading', { name: 'John 1' });
 
-    // Both mode shows the gloss "beginning" under ἀρχῇ (lemma ἀρχή, twice in ch1).
-    await user.click(screen.getByRole('tab', { name: 'Both' }));
+    // Gloss mode stacks the gloss "beginning" under ἀρχῇ (lemma ἀρχή, twice in ch1).
+    await user.click(screen.getByRole('tab', { name: 'Gloss' }));
     expect(screen.getAllByText('beginning').length).toBeGreaterThan(0);
 
     // Enable vocab mode and mark the lexeme known → its glosses vanish.

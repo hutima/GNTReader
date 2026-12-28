@@ -127,13 +127,13 @@ describe('Swete dictionary glosses', () => {
       holdToSelect: false, knownLexemes: new Set<string>(), knownParses: new Set<string>(),
       onMark: vi.fn(), onSelect: vi.fn(),
     };
-    const { container, rerender } = render(<VerseView {...props} mode="original" />);
+    const { container, rerender } = render(<VerseView {...props} lxxBrackets mode="original" />);
     expect(container.querySelector('.verse > .grc')?.textContent).toBe('θ[εὸς],');
     expect(screen.getByRole('button')).toHaveTextContent('θ[εὸς');
-    rerender(<VerseView {...props} mode="both" />);
+    rerender(<VerseView {...props} lxxBrackets mode="both" />);
     expect(screen.getByRole('button').querySelectorAll('.under')).toHaveLength(1);
     expect(screen.getByRole('button')).toHaveTextContent('θ[εὸς');
-    rerender(<VerseView {...props} mode="gloss" />);
+    rerender(<VerseView {...props} lxxBrackets mode="gloss" />);
     const target = screen.getByRole('button');
     expect(target.querySelectorAll('.token-gloss')).toHaveLength(1);
     fireEvent.click(target);
@@ -197,5 +197,33 @@ describe('Swete dictionary glosses', () => {
     );
     expect(container.querySelector('.lxx-heading')?.textContent).toBe('Heading');
     expect(container.querySelector('.verse > .grc:not(.lxx-heading)')?.textContent).toBe('ἀρχῇ λόγος.');
+  });
+
+  it('renders Swete brackets as italics by default (including unclosed/cross-verse spans) and transliterates untagged mid-sentence proper nouns', () => {
+    const first = token({ id: 'w1', wordIndex: 1, surface: 'καὶ', lemma: 'καί', pos: 'conjunction' });
+    const verse: ReadingVerse = {
+      id: 'italics', ref: '1 Kingdoms 1:3', testament: 'ot', language: 'grc',
+      book: '1 Kingdoms', bookNum: 9, chapter: 1, verse: 3, tokens: [first],
+      editionText: { label: '3', text: 'καὶ Ἤλει ῾Οφνεὶ θ[εὸς', heading: '' },
+    };
+    const { container } = render(
+      <VerseView
+        verse={verse}
+        mode="both"
+        selectedId={null}
+        selectedClauseId={null}
+        syntaxOn={false}
+        vocabOn={false}
+        holdToSelect={true}
+        knownLexemes={new Set()}
+        knownParses={new Set()}
+        onMark={vi.fn()}
+        onSelect={vi.fn()}
+      />,
+    );
+    expect(container.querySelector('em.lxx-restored')?.textContent).toBe('εὸς');
+    expect(container.textContent).not.toContain('[');
+    expect(screen.getByText('Elei')).toBeInTheDocument();
+    expect(screen.getByText('Hophnei')).toBeInTheDocument();
   });
 });

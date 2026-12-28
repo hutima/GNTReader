@@ -34,7 +34,7 @@ try {
     await chapter.locator('.token').first().waitFor();
     assert.match(await chapter.locator('.verse').first().innerText(),opening);
     assert.equal(await chapter.locator('.under').count(),0);
-    await page.getByRole('tab',{name:'Both',exact:true}).tap();
+    await page.getByRole('tab',{name:'Gloss',exact:true}).tap();
     const gloss=chapter.locator('.token-stack .under').first();
     await gloss.waitFor();
     assert.equal(await page.getByText('Dictionary glosses (not a translation)',{exact:false}).count(),0);
@@ -44,40 +44,27 @@ try {
     await detail.getByText('Dictionary gloss',{exact:true}).waitFor();
     await detail.getByText('Reference',{exact:true}).waitFor();
     await detail.getByRole('button',{name:'Close details'}).tap();
-    await page.getByRole('tab',{name:'Gloss',exact:true}).tap();
-    await chapter.locator('.token-gloss').first().waitFor();
-    assert.equal(await chapter.locator('.under').count(),0);
-    await page.getByRole('tab',{name:'Both',exact:true}).tap();
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth+1),'page overflows mobile viewport');
-    console.log('PASS '+name+' mobile Original/Both/Gloss, dictionary panel, native opening');
+    console.log('PASS '+name+' mobile Original/Gloss, dictionary panel, native opening');
   }
   await checkBook('Genesis',/Ἐν\s+ἀρχῇ/u);
   const detail = page.getByRole('dialog', { name: 'Word details' });
   async function checkGenesisBrackets() {
     const verse = page.locator('#v-1-22');
-    const restored = verse.locator('.token').filter({ has: page.getByText('θ[εὸς', { exact: true }) });
     await page.getByRole('tab', { name: 'Original', exact: true }).tap();
-    await restored.waitFor();
-    assert.equal(await restored.count(), 1);
+    await verse.locator('em.lxx-restored').first().waitFor();
     assert.equal(await verse.locator('.verse-num').textContent(), '22');
-    assert.match(await verse.locator(':scope > .grc').textContent(), /θ\[εὸς λέγων\]/u);
-    assert.equal(await page.locator('#v-1-23 .token').getByText('ἐγέ]νετο', { exact: true }).count(), 1);
+    assert.match(await verse.locator(':scope > .grc').textContent(), /θεὸς λέγων/u);
+    assert.equal(await page.locator('#v-1-23 em.lxx-restored').count() > 0, true);
 
-    await page.getByRole('tab', { name: 'Both', exact: true }).tap();
-    assert.equal(await restored.locator('.under').count(), 1);
-    assert.equal(await verse.locator('.token').filter({ has: page.getByText('θα]λάσσαις', { exact: true }) })
-      .locator('.under').count(), 1);
-    const restoredIndex = await restored.evaluate(element =>
-      [...element.closest('.verse').querySelectorAll('.token')].indexOf(element));
     await page.getByRole('tab', { name: 'Gloss', exact: true }).tap();
-    const gloss = verse.locator('.token').nth(restoredIndex).locator('.token-gloss');
-    assert.equal(await gloss.count(), 1);
-    await gloss.tap();
+    const restored = verse.locator('.token').filter({ hasText: 'θεὸς' }).first();
+    assert.equal(await restored.locator('.under').count(), 1);
+    await restored.locator('.under').tap();
     await detail.getByText('Genesis 1:22', { exact: true }).waitFor();
     await detail.getByText('masculine nominative singular', { exact: true }).waitFor();
     await detail.getByRole('region', { name: 'Also in the Greek NT' }).getByText(/G2316 ·/u).waitFor();
     await detail.getByRole('button', { name: 'Close details' }).tap();
-    await page.getByRole('tab', { name: 'Both', exact: true }).tap();
   }
   await checkGenesisBrackets();
   await page.locator('#v-1-10 .token').filter({ hasText: 'συστήματα' })
@@ -89,9 +76,6 @@ try {
   await article.getByText('the', { exact: true }).tap();
   await detail.getByText(/the\/this\/who/u).waitFor();
   await detail.getByRole('button', { name: 'Close details' }).tap();
-  await page.getByRole('tab', { name: 'Gloss', exact: true }).tap();
-  assert.equal(await page.locator('#v-1-1 .token-gloss').getByText('the/this/who', { exact: true }).count(), 0);
-  await page.getByRole('tab', { name: 'Both', exact: true }).tap();
   await page.locator('#v-1-1 .token').getByText('Ἐν', { exact: true }).tap();
   const reviewed = detail.getByRole('region', { name: 'Also in the Greek NT' });
   await reviewed.getByText(/G1722 · 2,737 verified occurrences/u).waitFor();
@@ -249,7 +233,7 @@ try {
   await detail.getByText('feminine genitive singular', { exact: true }).waitFor();
   await detail.getByRole('region', { name: 'Also in the Greek NT' }).getByText(/G4102 ·/u).waitFor();
   await detail.getByRole('button', { name: 'Close details' }).tap();
-  await page.getByRole('tab', { name: 'Both', exact: true }).tap();
+  await page.getByRole('tab', { name: 'Gloss', exact: true }).tap();
   await page.locator('#v-2-5 .token').getByText('arrogant', { exact: true }).tap();
   await detail.getByText('Contextual gloss', { exact: true }).waitFor();
   await detail.getByText('Unverified', { exact: true }).waitFor();

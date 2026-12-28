@@ -32,10 +32,16 @@ const GREEK_TRANSLIT: Record<string, string> = {
 
 /** Scholarly Latin transliteration for unglossed Greek proper nouns. */
 export function transliterateGreekProperNoun(lemma: string): string {
-  const nfd = lemma.trim().normalize('NFD');
-  const roughAtStart = /^[\p{Script=Greek}][\p{M}]*\u0314/u.test(nfd) ||
+  const trimmed = lemma.trim();
+  const nfd = trimmed.normalize('NFD');
+  const roughAtStart = /^[῾ʽ‘]/u.test(trimmed) ||
+    /^[\p{Script=Greek}][\p{M}]*\u0314/u.test(nfd) ||
     /^[\p{Script=Greek}][\p{M}]*[\p{Script=Greek}][\p{M}]*\u0314/u.test(nfd);
-  const base = nfd.replace(/\p{M}/gu, '').toLowerCase().replace(/ς/gu, 's');
+  const base = nfd
+    .replace(/^[῾ʽ‘᾿’ʼ]+/gu, '')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/ς/gu, 's');
   let out = roughAtStart ? 'h' : '';
   for (let i = 0; i < base.length; i++) {
     const pair = base.slice(i, i + 2);
