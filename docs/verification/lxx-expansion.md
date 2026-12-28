@@ -1,5 +1,316 @@
 # Swete expansion
 
+## Roadmap for the full Swete reader
+
+**Goal for a Koine learner.** Read a passage without repeatedly leaving
+the reader. Tap for a short gloss, lemma and useful parsing, then explore
+the same word in either corpus. A learner can use a well-supported gloss
+while the precise parse or historical derivation remains unknown. Put
+sources and alternate readings behind details. Reserve manual effort for
+decisions that change what someone learns.
+
+**Review dated 2026-12-28.** Build one inventory of Greek words, forms and
+sources across the corpus. Resolve each reusable decision once. Keep book
+boundaries for checking the edition, releasing content and downloading it.
+The next implementation should measure reuse on unreleased works before
+another manual book pass. This plan supersedes the sequencing suggestions
+in the historical import notes below. No implementation is included here.
+
+**Working sequence.** Stage every available work in parallel → normalize
+the Greek → index forms and lexemes → attach supported roots → link LXX
+and GNT occurrences → review unresolved groups. Run dictionary lookup as
+soon as a lemma is known. Neither a root nor a New Testament counterpart
+is a prerequisite for a gloss.
+
+For a short handoff, start with the [first checkpoint](#first-implementation-checkpoint).
+See the [implementation order](#recommended-implementation-order) for
+data work and the [parity table](#reader-parity-after-the-shared-data-is-available)
+for reader changes.
+
+### What is available
+
+These are repository snapshots. Recheck the base and open changes before
+starting work. [PR 46](https://github.com/hutima/GNTReader/pull/46) adds
+Zephaniah. [PR 47](https://github.com/hutima/GNTReader/pull/47) builds on
+46. Both were open at review time. Their figures overlap.
+
+| Snapshot | Works | Recognized words | Tagged | Dictionary gloss | Context only | Any gloss | Verified NT link |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| [main, 6ddbc03](https://github.com/hutima/GNTReader/tree/6ddbc03dc0ff3bb8f8a4a48dc0ed6c331224687a) | 7 | 100,884 | 87,355 | 86,732 | 0 | 86,732 (86.0%) | 73,143 |
+| [PR 46, e9a3d34](https://github.com/hutima/GNTReader/tree/e9a3d346a9e93063c8f16285babfb54f66dde754) | 8 | 102,107 | 88,578 | 87,959 | 0 | 87,959 (86.1%) | 74,148 |
+| [PR 47, ed4bd6a](https://github.com/hutima/GNTReader/tree/ed4bd6a64eabd4eb0e7ad78a7ffce5bf740a622a) | 8 | 102,121 | 97,308 | 97,308 | 2,414 | 99,722 (97.7%) | 79,993 |
+
+Sum each work’s `counts` in [the crosswalk report](lxx-crosswalk-coverage.json)
+at the corresponding revision. `glossed` counts dictionary hits. For the
+last row add the [contextual records](https://github.com/hutima/GNTReader/blob/ed4bd6a64eabd4eb0e7ad78a7ffce5bf740a622a/src/io/lxxContextGlosses.json)
+that pass the reader checks and have no tag at the same position. Baruch’s
+boundary corrections explain the change from 102,123 to 102,121 within
+PR 47. The older 97,306 figure predates those corrections.
+
+- **Missing display glosses in PR 47** total 2,399 recognized words across
+  Genesis (1,139), Psalms (688) and Jeremiah (572). Review another 38
+  unrecognized Greek-containing chunks separately. Splits and joins can
+  change the denominator. Headings are outside these running-text totals.
+- **Missing analyses** total 4,813, including the 2,414 context-only words.
+  All tagged words have dictionary glosses, though some parses retain
+  alternatives. Habakkuk 2:5 and 129 places in Baruch illustrate why a
+  complete gloss display can still leave gaps in word study.
+- **Cross-corpus identity** is separate. Of 97,308 tagged occurrences,
+  79,993 link to the NT, 12,273 are ambiguous and 5,042 have no match
+  under current rules. The three combined lexicon files contain 1,782
+  shared, 3,822 NT-only and 1,857 LXX-only rows. These are groupings under
+  present evidence. Some will change with review.
+
+### Why start with a corpus inventory
+
+The current generator already loads TBESG and the shared editorial overrides
+once per run. Per-book glossaries are generated outputs. Rewriting them as
+a single hand-authored dictionary would miss the main bottleneck. For the
+eight works every remaining recognized gloss gap lacks a tag. For a new
+work we need to know which printed form belongs to which lexeme before
+we can apply its dictionary gloss.
+
+Two checks on PR 47 show where reuse is worthwhile.
+
+- Union the keys in `src/io/lxx-glosses/*.json`. The 7,483 per-work
+  entries reduce to 3,640 distinct accented lemma/POS keys. Of these, 588 use project overrides.
+  No repeated key has conflicting dictionary text. This measures duplicated
+  output. The editorial time saved still needs to be measured.
+- Pool Genesis, Psalms, Jeremiah and Baruch. Map each positive entry ID in
+  `public/lxx-morph/{041,042,043,044}.json` through `greekLexicalKey`.
+  The pool already contains 775 of 959 distinct keys and covers 4,079 of
+  4,324 tagged occurrences (94.3%) in the four prophets. This retrospective
+  overlap uses the same final editorial decisions on both sides. It cannot
+  predict automatic tagging accuracy or future labor savings.
+
+**Recommended approach.** Build the entire attested vocabulary list and
+inflected-form index early. Apply inherited glosses immediately where
+identity is supported. Prioritize missing senses by how many occurrences
+they unlock. Do not wait to write definitions for every rare form before
+releasing useful books. Review individual passages for homographs,
+divergent readings and context-dependent meanings.
+
+### Evidence to reuse before writing new glosses
+
+Keep the [source register](../data-sources-and-licenses.md) and
+`scripts/generate/revisions.json` authoritative. Pin each input, verify its
+checksum and record the edition, witness, reuse terms and attribution.
+Separate the right to consult a source from the right to ship its data.
+
+| Resource | Use in the next comparison | Limits |
+| --- | --- | --- |
+| First1KGreek Swete and printed facsimiles | Retain native text, labels, raw fingerprints and reviewed display corrections as the reference. | Compare alternate transcriptions before changing a reading. Keep independent witnesses separate. |
+| [Open LXX data](https://openlxx.org/data/) and [method](https://openlxx.org/) | Test its Swete transcription, tagged forms, sense glosses, English alignments and transcription decisions in bulk. Start with the [PR 47 snapshot and digest](https://github.com/hutima/GNTReader/blob/ed4bd6a64eabd4eb0e7ad78a7ffce5bf740a622a/docs/verification/lxx-expansion.md#translation-assisted-contextual-glosses). | Different transcription and numbering. Coverage varies, translation includes drafts and Daniel is Old Greek. Check actual work and verse availability. A translation choice alone cannot certify a parse. |
+| [OpenScriptorium](https://openscriptorium.org/posts/free-lxx-morphology) | Index all applicable Rahlfs seeds for forms, lexical POS, features, nearby words and confidence. Preserve the current verse aligner. | Rahlfs can differ from Swete. Source tags can be wrong. Record disagreements and shared upstream dependencies. |
+| STEPBible TBESG, project overrides, MACULA and the current combined lexicon | Reuse reviewed senses, aliases, verified NT subsets, source IDs and corpus counts. | Keep NT usage distinct from LXX senses. Retain source credits and transformed subsets. |
+| Brenton, [Hatch–Redpath I](https://archive.org/details/HatchRedpath1) and [II](https://archive.org/details/HatchRedpath2), [LSJ](https://github.com/helmadik/LSJLogeion) | Check difficult clauses, parallel attestations and rare senses respectively. Cite the page or entry for a decision. | A concordance gives attestations. A general Greek dictionary can include senses absent here. Check the specific digital edition before importing any text. |
+
+### Recommended implementation order
+
+#### 1. Process all works in parallel
+
+Turn the [pinned inventory](#pinned-work-inventory) into a build manifest
+separate from the public picker. Its 59 rows cover 56 numbered works and
+three additional source gaps. These include parallel witnesses and
+fragments, so report progress by work and witness. At the PR 47 snapshot
+eight rows are in the reader, 44 others have preliminary probes and seven
+are blocked in this inventory. Recheck these statuses against new sources.
+
+- Store a stable work/witness ID, edition URI, exact filename, seed, source
+  mappings, native labels and state (pending, blocked, staged or released).
+  Keep the existing reader numbers. Generate `LXX_WORKS` for released works
+  from this manifest. Share filename logic across `src/io/lxxBooks.ts`,
+  the morphology, audit and crosswalk scripts, and the CI mirror list.
+  Sirach needs `grc2`. Extend the hardcoded Brenton and Open LXX book maps
+  in PR 47 only for verified correspondences.
+- Fetch each pinned input once. Run independent per-work jobs with bounded
+  concurrency and isolated outputs. Cache by input digest, rules and
+  generator revision. A failure records its reason and lets other jobs
+  finish. Never let workers write the shared lexicon. Reduce their results
+  once in stable order and refuse to publish an unexplained missing work.
+- Track parser issues (Odes, Isaiah’s heading and chapterless Letter of
+  Jeremiah) separately from missing texts (Ecclesiastes, Vaticanus Judges,
+  Sinaiticus Tobit and Enoch fragments). Keep both Daniel traditions
+  distinct, including Susanna and Bel. Test Esther’s additions, Psalm 151
+  and reordered Jeremiah against native labels. Hebrew switching can fall
+  back to the picker when correspondence is unclear.
+
+#### 2. Normalize transcription once, preserving the visible Greek
+
+Use `src/io/lxx.ts` and `lxxMorphology.ts` for a shared tokenizer.
+Retain raw verse text and fingerprint, printed display, lookup form and
+a mapping between raw spans and displayed positions. Normalize Unicode,
+apostrophes, duplicate verse markers and restoration brackets for lookup
+only as justified. Preserve meaningful brackets across words and verses.
+Regression cases include Genesis 1:22–23, καθ’ in 1:11, Jonah 2:5 and
+the Baruch joins in PR 47.
+
+Group malformed script, split/fused words and suspicious labels by pattern
+across works. Fix recurring rules once. Check print only for unresolved
+readings that affect a word or reference. Store exceptions with the expected
+source and reason. Reject stale corrections and invalidate affected
+alignments and contextual positions after a boundary change. Report both
+recovered words and changes to the total.
+
+#### 3. Build the full form list and lexeme inventory
+
+Extend `scripts/generate/lxx-morphology.ts` and `lxx-glosses.mjs`.
+Index all attested forms, including failures, before selecting review
+items. Key each occurrence by edition, work/witness, native chapter and
+verse labels, position and subposition. Keep the source revision and
+fingerprint for validation. Use MACULA token IDs on the NT side.
+
+1. Align by mapped passage, exact accented form and neighboring Greek.
+   Compare the current Rahlfs transfer with a direct Swete alignment from
+   Open LXX. Handle insertions, omissions and split verses explicitly.
+   Reuse reviewed corrections first. Agreement on a lemma with several
+   possible parses can support a gloss while keeping the parses distinct.
+2. Pool form evidence across works. Record all possible lemma, POS and
+   parse combinations with counts and examples. A form unique inside
+   one book may be ambiguous across the corpus. Keep competing identities
+   as candidates, never pick the most frequent one by default.
+3. Group accepted analyses with `src/io/greekLexicalKey.ts`. Preserve
+   accents and breathings, distinguish homographs and normalize lexical
+   POS for participles and infinitives. Keep a disambiguator for distinct
+   identities sharing a key. Emit the vocabulary list, counts by work,
+   unmatched forms and a compact index from form to candidate lexemes.
+   Missing lemmas must remain visible in the totals.
+4. Generate one short learner gloss per supported lexeme or sense from
+   existing overrides and TBESG. Use additional evidence for gaps.
+   Preserve the full dictionary entry in details. Store contextual
+   exceptions by occurrence and source. A context-only word remains
+   readable without acquiring a speculative lemma, parse or NT link.
+   Never apply one English gloss globally to the spelling ἢν (Genesis
+   12:1 and 13:2 need different readings).
+
+#### 4. Add roots as optional relationships
+
+Separate inflection from derivation. A form such as εἶπον can belong to
+λέγω through a reviewed form family. A compound such as ἐκβάλλω can point
+to βάλλω as a related base while keeping its own meaning, counts and
+learning state. If “root” means the dictionary headword, step 3 already
+provides it.
+
+Reuse the Greek derivation references in `scripts/generate/wordstudy.ts`
+and `src/io/wordstudy.ts` where the source mapping is clear. Store each
+relationship with type, target, source and confidence. Allow several
+components and unknown origins. Reject self-links and cycles in derivation
+chains. Resolve provisional source references to stable IDs in step 5.
+Missing etymology never blocks a gloss, a verified match or release.
+
+#### 5. Extend the existing shared Greek lexicon
+
+Keep `lxx-crosswalk.mjs` and `combined-greek-lexicon.mjs` as one source
+of decisions. Generate both lookup directions from the same membership
+records. Do not build a second matcher in the UI.
+
+| Record | Identity and behavior |
+| --- | --- |
+| Source member | Preserve IDs such as `lxx:noun\|ἀρχή` and `nt:G746:noun\|ἀρχή`. Record explicit token membership for mixed Strong’s buckets. |
+| Lexeme | Retain existing shared IDs such as `nt:G746`. Give new identities stable IDs independent of book order or frequency. Keep old IDs as aliases on merges. Require disambiguation on splits. |
+| Gloss or sense | Store lexeme, corpus, source, short gloss and optional sense or occurrence. Show GNT usage and LXX aids separately. Searching English can return several lexemes. English similarity cannot join them. |
+| Occurrence | Store the edition-specific locator, lexical decision and analysis provenance. Count each occurrence once. Provide both per-work occurrence lists and small example lists. |
+
+Require compatible lemma, POS and source evidence. Use reviewed families
+or exact token subsets for exceptions. Accent folding is for discovery.
+Keep τίς and τις distinct. A shared Strong’s number, related root or
+translation is insufficient. For example, some G1519 tokens belong to ἐν.
+Reversing the Strong’s lookup alone would send them to εἰς. Check the
+reader’s MACULA revision against the generator pin since `src/io/sources.ts`
+can fetch from upstream `main`. On a mismatch retain reading and suppress
+unverified token links.
+
+**First user-visible test.** From Genesis 1:1 tap ἀρχῇ, open ἀρχή, compare
+LXX and NT glosses, reach John 1:1, and return to the original location.
+Support the reverse journey. The current example lists are capped at
+three, so use the occurrence index for a complete list. An LXX-only
+word should get the same useful detail without an empty NT panel.
+
+#### 6. Review exceptions, then regenerate affected outputs
+
+Rank decisions by affected occurrences and spread across books. Group
+by the reason a decision failed. Show a few diverse examples, competing
+readings, candidate IDs and counts. Expand to individual passages only
+where context changes the answer. Persist accepted, rejected and deferred
+decisions with evidence and input revisions. Reopen them only if relevant
+evidence changes. Keep large source files and repeated comparisons in
+scripts. Send only compact exceptions for human or optional model review.
+
+1. Fix missing or misleading glosses and broken token boundaries first.
+2. Resolve frequent ambiguous identities using
+   [the ranked report](lxx-unlinked-lemmas.json). PR 47 starts with πᾶς
+   (1,108), οὗτος (762), ἀπό (733) and ὅς (704). These are potential
+   improvements to links, not missing glosses. Reuse
+   `lxx-reviewed-families.json` and `lxx-reviewed-occurrences.json`.
+3. Accept genuinely LXX-only vocabulary as a valid result. Defer rare
+   root questions or finer distinctions that do not affect reading.
+   Keep unresolved spellings separate from unmatched identified lexemes.
+
+### Reader parity after the shared data is available
+
+| Priority | Current behavior through PR 47 | Implementation and acceptance test |
+| --- | --- | --- |
+| 1. Reading and word details | Original, Both and Gloss work. Tagged tokens have parsing text. Contextual entries are added in `VerseView.tsx`. LXX bypasses several detail controls. | Share one occurrence resolver across rendering, audit and search. In `DetailPanel.tsx` show gloss, lemma, readable features and sourced transliteration or definition when available. Distinguish contextual help and unknown grammar. Verify taps, keyboard selection and narrow screens. |
+| 2. Study in either direction | `LxxNtSection.tsx` provides verified NT links. `GreekLexicon.tsx` can browse both corpora. Native LXX study and reverse token links are missing. | Extend `WordStudySection.tsx` with corpus tabs, per-book counts, related words, examples and all occurrences. Use actual contextual data for usage distributions. Repeating a default dictionary gloss is not sense-frequency evidence. Test whole families, mixed buckets and LXX-only entries. |
+| 3. Search | `App.tsx` hides morphology search in LXX. Search currently distinguishes testaments. | Carry edition through `SearchPanel.tsx`, `src/search/morphology.ts`, loading and navigation. Map source parses to structured features, retaining alternatives. Test chapter, work and corpus searches by surface, lemma, gloss, morphology and verified ID. Return to the exact native verse suffix in Greek. |
+| 4. Vocabulary and progress | LXX rendering omits known-word controls. `vocab.ts` uses language and lemma. Progress indexes cover GNT and Hebrew. | Connect `Reader.tsx`, `VerseView.tsx`, details and touch gestures to verified IDs. Add LXX progress shards via `scripts/generate/progress.ts` and `src/io/progress.ts`. Share known words only for unique mappings. Keep known forms edition-specific. Version `store.ts` and `backup.ts`, preserve unresolved legacy marks and test old backup import, export, restore and undo. Count eligible and unresolved words separately. |
+| 5. Offline and scale | Opened books can be cached. `src/io/download.ts` omits LXX. Glossaries load eagerly and the lexicon browser loads all three files together. | Measure startup and cache sizes. Load shared summaries and per-work details on demand. Offer LXX downloads including analysis and lookup data. Test cold, cached, cancelled, offline and upgraded installs. Update `src/sw.ts` cache version for URL or shape changes and retain the previous-chapter fallback. |
+| Later. Layout and syntax | Swete preserves headings and continuous verse text. The GNT has additional poetry and syntax data. | Use edition-specific line breaks and supported syntax only. Keep unsupported controls hidden. Neither should delay everyday reading. |
+
+### First implementation checkpoint
+
+Start with an **offline comparison report** for all available inputs.
+Resolve the status of PRs 46 and 47 first. If absent, account for their
+work before duplicating it. No new picker entries are needed for this
+checkpoint.
+
+- Compare the existing method, pooled form evidence, and direct Open LXX
+  alignment plus pooled evidence on the same frozen words. Keep the eight
+  worked examples for regression. Hold back Haggai, Ruth and Judith from
+  rule tuning to test short prophetic, narrative and Greek-only material.
+  Sample proposed matches as well as failures, including homographs.
+- Record words recognized, usable analyses, dictionary and context-only
+  glosses, unresolved chunks, false links in the checked sample, distinct
+  decisions needing review, review minutes and model tokens if used per
+  1,000 running words. Report missing inputs separately. Choose the
+  simplest approach that reduces review without degrading checked accuracy.
+  Keep any unreliable rule as a suggestion only.
+- For each release publish totals by work and globally. Full **text**
+  coverage requires accounting for every chosen work, witness and native
+  division. Full **gloss** coverage requires a usable gloss for every
+  in-scope word and no unexplained Greek chunks. Report previews and
+  excluded material explicitly. Track parsing, verified links and reader
+  features independently. Never target a 100% NT match rate.
+
+**Existing commands for a future implementation session** (Node 22, from
+the repository root). These operate on registered works. The proposed
+corpus-wide staging and comparison do not exist yet.
+
+```sh
+npm ci
+npm run generate:lxx
+npm run generate:lxx-glosses
+npm run generate:lxx-crosswalk
+# Requires the audit script introduced in PR 47
+node --import tsx scripts/generate/audit-lxx-glosses.ts --review
+node --import tsx --test scripts/generate/lxx-glosses.test.mjs scripts/generate/lxx-crosswalk.test.mjs
+npm run typecheck && npm run lint && npm test && npm run build
+```
+
+Repeat generation from the same inputs and require byte-identical outputs
+regardless of worker order. Compare released IDs, counts and aliases before
+and after. Use `.github/workflows/lxx-glosses-check.yml` for pinned mirrors
+and the Chromium smoke test. Include Greek–Hebrew switching, offline
+reopening, vocabulary backup and both directions of the lexeme journey.
+Record source revisions, remaining exceptions and the next reproducible
+step here. Keep decisions in versioned files so the next session can
+resume from the repository alone.
+
+## Historical import notes
+
+The following audits describe individual stages. Use the snapshot table
+above for comparisons across branches and the inventory for source details.
+
 Baruch is the first additional work in the reader. The pinned [Swete TEI
 work 050](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527/tlg050)
 and [OpenScriptorium morphology](https://github.com/OpenScriptorium/lxx-morph/tree/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2/db/seeds/lxx_morph)
