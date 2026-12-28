@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { LXX_SOURCE } from '@/io/lxxBooks';
 import { lxxContextTokens } from '@/io/lxxContextGlosses';
-import { inlineLxxGlossForToken, lxxGlossForToken } from '@/io/lxxGlosses';
+import { inlineLxxGlossForToken, lxxGlossForToken, lxxGlossSource } from '@/io/lxxGlosses';
 import { VerseView } from '@/ui/VerseView';
 
 function token(overrides: Partial<ReadingToken> = {}): ReadingToken {
@@ -29,6 +29,9 @@ describe('Swete dictionary glosses', () => {
     expect(lxxGlossForToken(token({ bookNum: 999 }))).toBeUndefined();
     expect(lxxGlossForToken(token({ sourceId: 'other' }))).toBeUndefined();
     expect(lxxGlossForToken(token({ lxxAnnotation: { parsing: '', confidence: 'low', verseLabel: '1a' } }))).toBeUndefined();
+    expect(lxxGlossSource('noun|ἀρχή')).toBe('tbesg');
+    expect(lxxGlossSource('verb|πορεύομαι')).toBe('editorial');
+    expect(lxxGlossSource('noun|ἄγνωστον-missing-key')).toBeUndefined();
   });
 
   it('shows one inline gloss while keeping the dictionary senses', () => {

@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { foldGreekSearch } from '@/domain/normalize';
 import { accentedGreekLemma } from './greekLexicalKey';
+import { LXX_BOOKS, LXX_WORKS } from './lxxBooks';
 import revisions from './greekLexiconRevision.json';
 
 const ntRef = z.tuple([z.number(), z.number(), z.number()]);
@@ -42,6 +43,87 @@ export function loadGreekLexicon(): Promise<GreekLexiconEntry[]> {
     throw error;
   });
   return cache;
+}
+
+export function clearGreekLexiconCache(): void {
+  cache = undefined;
+}
+
+export interface LxxWorkStudyCount {
+  work: string;
+  bookNum: number;
+  bookName: string;
+  count: number;
+  refs: Array<[chapter: number, chapterLabel: string, verseLabel: string]>;
+}
+
+export interface LxxWordStudyMatch {
+  entryId: string;
+  lemma: string;
+  status: 'matched' | 'unmatched' | 'ambiguous';
+  totalCount: number;
+  works: LxxWorkStudyCount[];
+}
+
+function summarizeLxxBooks(
+  books: Record<string, [number, Array<[number, string, string]>]>,
+): { totalCount: number; works: LxxWorkStudyCount[] } {
+  const works: LxxWorkStudyCount[] = [];
+  let totalCount = 0;
+  for (const [work, [count, refs]] of Object.entries(books)) {
+    const meta = LXX_WORKS.find((item) => item.work === work);
+    const book = meta ? LXX_BOOKS.find((item) => item.num === meta.bookNum) : undefined;
+    if (!book) continue;
+    totalCount += count;
+    works.push({ work, bookNum: book.num, bookName: book.name, count, refs });
+  }
+  works.sort((a, b) => b.count - a.count || a.bookNum - b.bookNum);
+  return { totalCount, works };
+}
+
+export function findLxxWordStudy(entries: GreekLexiconEntry[], lexicalKey: string): LxxWordStudyMatch | null {
+  const targetId = `lxx:${lexicalKey}`;
+  for (const entry of entries) {
+    for (const [id, lemma, status, , books] of entry.lxx) {
+      if (id !== targetId) continue;
+      const { totalCount, works } = summarizeLxxBooks(books);
+      if (!totalCount) return null;
+      return { entryId: entry.id, lemma, status, totalCount, works };
+    }
+  }
+  return null;
+}
+
+export function findGntLxxMatches(entries: GreekLexiconEntry[], strong: string): LxxWordStudyMatch | null {
+  const normalized = strong.replace(/^G/iu, '');
+  const prefix = `nt:G${normalized}:`;
+  const exactId = `nt:G${normalized}`;
+  const entry = entries.find(
+    (item) =>
+      item.kind === 'shared' &&
+      item.lxx.length > 0 &&
+      (item.id === exactId || item.nt?.[3].some((src) => src.startsWith(prefix))),
+  );
+  if (!entry) return null;
+  const merged = new Map<string, [number, Array<[number, string, string]>]>();
+  for (const [, , , , books] of entry.lxx) {
+    for (const [work, [count, refs]] of Object.entries(books)) {
+      const existing = merged.get(work);
+      if (existing) {
+        existing[0] += count;
+        for (const ref of refs) {
+          if (!existing[1].some((r) => r[0] === ref[0] && r[1] === ref[1] && r[2] === ref[2])) {
+            existing[1].push(ref);
+          }
+        }
+      } else {
+        merged.set(work, [count, [...refs]]);
+      }
+    }
+  }
+  const { totalCount, works } = summarizeLxxBooks(Object.fromEntries(merged));
+  if (!totalCount) return null;
+  return { entryId: entry.id, lemma: entry.lemma, status: 'matched', totalCount, works };
 }
 
 export function searchGreekLexicon(entries: GreekLexiconEntry[], query: string, kind: GreekLexiconKind | 'all') {

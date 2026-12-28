@@ -6,7 +6,9 @@ import {
 } from '@/io/lexiconDefinitions';
 import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
 import { greekLexicalKey } from '@/io/greekLexicalKey';
-import { isEditorialLxxGloss, lxxGlossForToken, LXX_GLOSS_SOURCE_URL } from '@/io/lxxGlosses';
+import {
+  lxxGlossForToken, lxxGlossSource, LXX_GLOSS_SOURCE_URL, OPEN_LXX_GLOSS_SOURCE_URL,
+} from '@/io/lxxGlosses';
 import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { useIsMobile } from './useViewport';
@@ -15,7 +17,9 @@ import { HelpTerm } from './HelpTerm';
 import { useSheetDrag } from './useSheetDrag';
 import { humanizeClauseRule, roleClass, roleLabel } from './syntax';
 import { lexemeKey, parseKey } from './vocab';
+import { GntLxxSection } from './GntLxxSection';
 import { LxxNtSection } from './LxxNtSection';
+import { LxxWordStudySection } from './LxxWordStudySection';
 import { WordStudySection } from './WordStudySection';
 
 /**
@@ -89,7 +93,8 @@ export function DetailPanel() {
   const isLxx = Boolean(lxx || contextual);
   const ntMatch = ntLexemeForLxxToken(token);
   const lxxGloss = lxxGlossForToken(token);
-  const editorialGloss = token.lemma && token.pos && isEditorialLxxGloss(greekLexicalKey(token.lemma, token.pos));
+  const lxxKey = token.lemma && token.pos ? greekLexicalKey(token.lemma, token.pos) : undefined;
+  const glossSource = lxxKey ? lxxGlossSource(lxxKey) : undefined;
 
   const lexKey = lexemeKey(token);
   const pKey = parseKey(token);
@@ -139,9 +144,11 @@ export function DetailPanel() {
         {lxx && lxxGloss && (
           <div className="row">
             <dt>Dictionary gloss</dt>
-            <dd>{lxxGloss} {editorialGloss
+            <dd>{lxxGloss} {glossSource === 'editorial'
               ? <span className="definition-source">— GNT Reader</span>
-              : <a className="definition-source" href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">— STEPBible.org / Tyndale House</a>}
+              : glossSource === 'openlxx'
+                ? <a className="definition-source" href={OPEN_LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">— Open LXX (CC0)</a>
+                : <a className="definition-source" href={LXX_GLOSS_SOURCE_URL} target="_blank" rel="noopener noreferrer">— STEPBible.org / Tyndale House</a>}
             </dd>
           </div>
         )}
@@ -267,7 +274,11 @@ export function DetailPanel() {
         </div>
       </dl>
       {ntMatch && <LxxNtSection key={ntMatch.strong} match={ntMatch} />}
+      {lxx && lxxKey && <LxxWordStudySection key={lxxKey} lexicalKey={lxxKey} />}
       {!isLxx && <WordStudySection token={token} openStrongs={openStrongs} />}
+      {!isLxx && token.language === 'grc' && token.strong && (
+        <GntLxxSection key={token.strong} strong={token.strong} />
+      )}
     </>
   );
 
