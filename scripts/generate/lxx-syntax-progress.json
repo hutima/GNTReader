@@ -26,6 +26,47 @@
     "waves_1_2_output_tokens": 840655,
     "waves_1_2_batches_completed": 17,
     "waves_1_2_tokens_per_batch_avg": 110294,
+    "benchmark_011_small_batches": {
+      "fl_600": {
+        "ok": false,
+        "words": 461,
+        "sents": 34,
+        "error": "budget of 200000 token(s) spent"
+      },
+      "fl_1000": {
+        "ok": true,
+        "words": 940,
+        "sents": 70,
+        "total_tokens": 148931,
+        "input_tokens": 89120,
+        "output_tokens": 4889,
+        "cache_read_tokens": 54922,
+        "tokens_per_word": 158.44,
+        "initial_errors": 18,
+        "initial_error_pct": 25.71,
+        "retries": 2,
+        "fallbacks": 1,
+        "role_only_agreement_vs_flash_pct": 68.94
+      },
+      "flash_1000": {
+        "ok": true,
+        "words": 940,
+        "sents": 70,
+        "total_tokens": 88199,
+        "input_tokens": 57573,
+        "output_tokens": 30626,
+        "tokens_per_word": 93.83,
+        "initial_errors": 1,
+        "initial_error_pct": 1.43,
+        "retries": 1,
+        "fallbacks": 0
+      }
+    },
+    "wave3_011_tokens": 1088911,
+    "wave3_011_input_tokens": 592061,
+    "wave3_011_output_tokens": 496850,
+    "wave3_011_batches_completed": 10,
+    "wave3_011_tokens_per_word": 55.28,
     "future_wave_max_tokens": 2100000,
     "future_wave_ratio_of_wave1": 0.3,
     "recommended_batch_words": 2200,
@@ -82,6 +123,12 @@
       "batches": 4
     },
     {
+      "work": "011",
+      "name": "1 Kingdoms",
+      "words": 19697,
+      "batches": 10
+    },
+    {
       "work": "041",
       "name": "Jonah",
       "words": 1080,
@@ -89,15 +136,8 @@
     }
   ],
   "partial_works": {},
-  "pending_works_count": 48,
+  "pending_works_count": 47,
   "restart_waves": [
-    {
-      "works": [
-        "011"
-      ],
-      "est_batches": 10,
-      "est_words": 19697
-    },
     {
       "works": [
         "012"

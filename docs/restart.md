@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-28 (LXX syntax plumbing + 9/57 books merged; remaining 48 books queued across 19 budget-capped restart waves)
+Last updated: 2026-12-28 (LXX syntax plumbing + 10/57 books merged; remaining 47 books queued across 18 budget-capped restart waves)
 
 ## What this project is
 
@@ -80,7 +80,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `src/io/lxx.ts`, `src/io/sources.ts`, `src/domain/schema.ts` — parallel lazy loading of `public/lxx-syntax/<work>.json` (`LXX_TOKENIZATION_REVISION = 'lxx-syntax-1'`, `lxx-corpus-2` retained for offline upgrades) + `lxxExtraSyntax` so even un-lemmatized Swete words participate in clause highlighting.
   - `src/sw.ts` (`CORPUS_CACHE = 'corpus-v9'`), `vite.config.ts` (`lxx-syntax/**` in `globIgnores`) — runtime-cached on demand, never precached.
   - `src/ui/VerseView.tsx` & `src/ui/DetailPanel.tsx` & `src/ui/syntax.ts` — colored tap-to-highlight clause tinting (`.syn-*`, identical to GNT / Hebrew OT) and `Automated · provisional` provenance label in `DetailPanel`.
-- **Completed & compiled books (`public/lxx-syntax/*.json` — 9 of 57 works, 155,786 words, ~89.8% roled, 0 fallbacks):**
+- **Completed & compiled books (`public/lxx-syntax/*.json` — 10 of 57 works, 175,483 words, ~89.4% roled, 0 fallbacks):**
   - `001` Genesis (`32,211` words, 17 batches, `258.8 KB`)
   - `002` Exodus (`24,390` words, 12 batches, `195.0 KB`)
   - `003` Leviticus (`18,906` words, 10 batches, `147.8 KB`)
@@ -89,25 +89,32 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `006` Joshua (`14,601` words, 7 batches, `113.6 KB`, `91.1%` roled)
   - `008` Judges (Alexandrinus) (`15,547` words, 9 batches, `118.7 KB`, `87.2%` roled)
   - `010` Ruth (`2,027` words, 4 batches, `14.8 KB`)
+  - `011` 1 Kingdoms (`19,697` words, 10 batches, `153.0 KB`, `86.6%` roled)
   - `041` Jonah (`1,080` words, 2 batches, `7.8 KB`)
 
 ### Token usage & hard budget limit for future waves
 - **Observed spend:**
   - Pilot (`041`, `010` — 6 batches / 3,107 words): `280,406` total tokens (`176,038` in / `104,368` out).
   - Earlier Wave 1 (`001`–`005` — 62 of 63 batches / ~120k words): **`6,966,547` total tokens** (`3,746,428` in / `3,165,771` out / `54,348` cache read; ~`112k` tokens/batch). Batch `005_b0007` hit individual HTTP 429 quota on `Retry1`.
-  - Model benchmark on `005_b0007` (113 sentences, 2,175 words): **`flash`** passed in **`131,862` tokens** (`79,793` in / `52,069` out; 1 initial error, 1 retry, 0 fallbacks, `89.75%` roled, median clause `5.0`). **`flash_lite`** exceeded the `500,000`-token budget on the single batch (with degenerate repeated `1s` tags observed in S711 preview). Keep `model="flash"`.
+  - Model benchmark on `005_b0007` (113 sentences, 2,175 words): **`flash`** passed in **`131,862` tokens** (`79,793` in / `52,069` out; 1 initial error, 1 retry, 0 fallbacks, `89.75%` roled, median clause `5.0`). **`flash_lite`** exceeded the `500,000`-token budget on the single batch (with degenerate repeated `1s` tags observed in S711 preview).
+  - Small-batch `flash_lite` benchmark on `011` (`011_b0000`):
+    - `fl_600` (`461`w / `34` sents): exceeded the `200,000`-token budget.
+    - `fl_1000` (`940`w / `70` sents): `148,931` tokens (`158.44`/w; `89,120` in / `4,889` out / `54,922` cache read), `18` initial errors (`25.71%`), `2` retries, `1` fallback, `68.94%` role-only agreement vs `flash` (split PPs, mis-tagged adjectives as `vc`).
+    - `flash_1000` (`940`w / `70` sents): `88,199` tokens (`93.83`/w; `57,573` in / `30,626` out), `1` initial error (`1.43%`), `1` retry, `0` fallbacks.
+    - **Conclusion:** Do **not** re-benchmark `flash_lite`. `model="flash"` at `batch_words=2200` is both far cleaner and ~2.9× more token-efficient per word than `flash_lite` at `bw=1000`.
   - Restart Waves 1–2 (`005_b0007` + `006` Joshua + `008` Judges — 17 batches / 32,323 words): **`1,874,992` total tokens** (`1,034,337` in / `840,655` out; ~`110k` tokens/batch, 6 targeted retries, 0 fallbacks):
     - `005_b0007` (`flash`): `131,862` (`79,793` in / `52,069` out, 1 retry, 0 fallbacks)
     - `006` Joshua (7 batches): `856,273` (`460,283` in / `395,990` out, 3 retries, 0 fallbacks)
     - `008` Judges (Alexandrinus) (9 batches): `886,857` (`494,261` in / `392,596` out, 2 retries, 0 fallbacks)
+  - Restart Wave 3 (`011` 1 Kingdoms — 10 batches / 19,697 words): **`1,088,911` total tokens** (`592,061` in / `496,850` out; **`55.28` tokens/word**, 2 targeted retries, 0 fallbacks).
 - **Enforced limit (~30% of earlier Wave 1):**
   - `scripts/generate/lxx-syntax-workflow.py` defaults to `model="flash"`, `max_tokens=2_100_000` (enforced via `with_budget`), `max_batches=16`, `batch_words=2200`, `concurrency=8`.
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
 ### Remaining work & exact restart steps
 - **Partial:** none.
-- **Pending (48 books):** `442,479` words across works `011`–`040`, `042`–`059`.
-- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **19 budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["011"]` 1 Kingdoms).
+- **Pending (47 books):** `422,782` words across works `012`–`040`, `042`–`059`.
+- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **18 budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["012"]` 2 Kingdoms).
 - **How to resume one wave in a future session:**
   1. Ensure extracted Swete files exist (if `.generate-cache/lxx-syntax/extracted/` was cleared, regenerate deterministically with `npm run generate:lxx-syntax:extract`).
   2. Pick the next wave from `scripts/generate/lxx-syntax-progress.json` (`restart_waves[i].works`) and run `run_workflow` with `ScriptPath=".../scripts/generate/lxx-syntax-workflow.py"` and `Args={"works": [...], "batch_words": 2200, "concurrency": 8, "max_batches": 16, "max_tokens": 2100000, "model": "flash"}`. Existing chunks in `.generate-cache/lxx-syntax/chunks/<work>/` are skipped automatically.
