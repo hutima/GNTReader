@@ -315,10 +315,9 @@ async function main(): Promise<void> {
   const reviewedForms = loadReviewedForms();
   const works = LXX_WORKS.filter(({ annotations, work }) => annotations && (!requested.size || requested.has(work)));
   if (requested.size && requested.size !== works.length) throw new Error('Unknown LXX work code');
-  for (const { bookNum, annotations, work } of works) {
-    const title = `tlg0527.tlg${work}.1st1K-grc1.xml`;
+  for (const { bookNum, annotations, work, swetePath } of works) {
     const [swete, rahlfs] = await Promise.all([
-      fetchPinned('swete', `data/tlg0527/tlg${work}/${title}`),
+      fetchPinned('swete', swetePath),
       fetchPinned('lxxMorph', `db/seeds/lxx_morph/${annotations}.json`),
     ]);
     const corrections = join(REPO_ROOT, 'scripts/generate/lxx-corrections', `${work}.json`);

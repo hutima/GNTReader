@@ -375,14 +375,13 @@ async function main() {
   const books = {};
   const unlinked = new Map();
   const lxx = new Map();
-  for (const { work, annotations, bookNum } of LXX_WORKS) {
+  for (const { work, annotations, bookNum, swetePath } of LXX_WORKS) {
     if (!annotations) continue;
     const book = LXX_BOOKS.find(item => item.num === bookNum);
     const morph = LxxMorphologySchema.parse(JSON.parse(fromRepo('public/lxx-morph/' + work + '.json')));
     if (morph.work !== work) throw new Error('Wrong morphology work for ' + work);
     const glossary = JSON.parse(fromRepo('src/io/lxx-glosses/' + work + '.json'));
-    const filename = 'tlg0527.tlg' + work + '.1st1K-grc1.xml';
-    const xml = read(await fetchPinned('swete', 'data/tlg0527/tlg' + work + '/' + filename));
+    const xml = read(await fetchPinned('swete', swetePath));
     const chapters = sweteDocumentToChapters(new DOMParser().parseFromString(xml, 'application/xml'), book, morph);
     const types = new Map();
     const lemmas = new Set();
