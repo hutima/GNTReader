@@ -18,4 +18,5 @@ export function generateBook(
   index: TbesgIndex,
   morph: LxxMorphology,
   editorial?: Readonly<Record<string, string>>,
+  openLxx?: Readonly<Record<string, string>>,
 ): { glossary: Record<string, string>; aligned: number; glossed: number };

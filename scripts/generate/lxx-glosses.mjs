@@ -1,7 +1,7 @@
 /** Build compact per-book dictionary glosses from the pinned TBESG source and
  * existing, fingerprint-aligned Swete morphology. Never copy full TBESG rows.
  * Run with the same work codes as generate:lxx. */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { greekLexicalKey } from '../../src/io/greekLexicalKey.ts';
@@ -60,13 +60,13 @@ function chooseGloss(index,lemma,pos) {
   return undefined;
 }
 
-function generateBook(index,morph,editorial = {}) {
+function generateBook(index,morph,editorial = {},openLxx = {}) {
   const glossary={};
   let aligned=0,glossed=0;
   const ids=morph.entries.map(([lemma,,pos,confidence])=>{
     if(confidence==='low' || pos === 'unknown')return false;
     const key=greekLexicalKey(lemma,pos);
-    const gloss=editorial[key] ?? chooseGloss(index,lemma,pos);
+    const gloss=editorial[key] ?? chooseGloss(index,lemma,pos) ?? openLxx[key];
     if(!gloss)return false;
     glossary[key]=gloss;
     return true;
@@ -81,6 +81,8 @@ async function main() {
   const source = await fetchPinned('step-tbesg', "Lexicons/TBESG - Translators Brief lexicon of Extended Strongs for Greek - STEPBible.org CC BY.txt");
   const index = buildLexicon(readFileSync(source, 'utf8'));
   const editorial = JSON.parse(readFileSync(join(REPO_ROOT, 'src/io/lxxEditorialGlosses.json'), 'utf8'));
+  const openLxxFile = join(REPO_ROOT, 'src/io/lxxOpenLxxGlosses.json');
+  const openLxx = existsSync(openLxxFile) ? JSON.parse(readFileSync(openLxxFile, 'utf8')) : {};
   const requested = new Set(process.argv.slice(2));
   const works = LXX_WORKS.filter(({ annotations, work }) => annotations && (!requested.size || requested.has(work)));
   if (requested.size && requested.size !== works.length) throw new Error('Unknown LXX work code');
@@ -92,7 +94,7 @@ async function main() {
   for (const { work } of works) {
     const morph = LxxMorphologySchema.parse(JSON.parse(readFileSync(join(REPO_ROOT, 'public/lxx-morph', work + '.json'), 'utf8')));
     if (morph.work !== work || morph.textRevision !== LXX_REVISION || morph.annotationRevision !== LXX_MORPH_REVISION) throw new Error('Wrong morphology revision/work');
-    const { glossary, aligned, glossed } = generateBook(index, morph, editorial);
+    const { glossary, aligned, glossed } = generateBook(index, morph, editorial, openLxx);
     for (const [key, value] of Object.entries(glossary)) {
       if (combined[key] && combined[key] !== value) throw new Error('Conflicting dictionary gloss for ' + key);
       combined[key] = value;
