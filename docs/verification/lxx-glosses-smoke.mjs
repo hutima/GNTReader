@@ -263,6 +263,46 @@ try {
   await page.getByRole('button', { name: 'Greek (LXX)', exact: true }).tap();
   await prayer.waitFor();
   console.log('PASS Habakkuk Hebrew/Greek prayer opening, single verse label, marker, parse and NT link');
+  await chooseBook('Zephaniah');
+  await checkBook('Zephaniah', /Λόγος\s+Κυρίου/u);
+  await page.locator('#v-1-1 .token-stack').filter({ hasText: 'Σοφονίαν' })
+    .getByText('Zephaniah', { exact: true }).tap();
+  await detail.getByText('Zephaniah 1:1', { exact: true }).waitFor();
+  await detail.getByText('masculine accusative singular', { exact: true }).waitFor();
+  await detail.getByText('— GNT Reader', { exact: true }).waitFor();
+  await detail.getByRole('button', { name: 'Close details' }).tap();
+  await page.getByRole('tab', { name: 'Original', exact: true }).tap();
+  await page.locator('#v-1-1 .token').getByText('Λόγος', { exact: true }).tap();
+  const zephaniahLinks = detail.getByRole('region', { name: 'Also in the Greek NT' });
+  await zephaniahLinks.getByText(/G3056 ·/u).waitFor();
+  await zephaniahLinks.getByRole('button', { name: 'Matthew 5:32', exact: true }).tap();
+  await detail.waitFor({ state: 'hidden' });
+  await page.locator('#v-5-32 .token').getByText('λόγου', { exact: true }).waitFor();
+
+  await chooseBook('Zephaniah', 3);
+  const zephaniahGreek = page.locator('#ch-3 .verse-num');
+  await zephaniahGreek.last().waitFor();
+  assert.deepEqual(await zephaniahGreek.allTextContents(),
+    Array.from({ length: 20 }, (_, i) => String(i + 1)).filter(label => label !== '13'));
+  assert.doesNotMatch(await page.locator('#v-3-12 > .grc').textContent(), /¹³/u);
+  await page.locator('#v-3-12 .token').getByText('κατάλοιποι', { exact: true }).waitFor();
+  await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
+  const nineveh = page.locator('#v-2-15 .hbo').first();
+  await nineveh.waitFor();
+  assert.equal((await nineveh.textContent()).normalize('NFD').replace(/\p{M}/gu, ''), 'זאת');
+  await page.locator('.title-button').tap();
+  const zephaniahHebrewPicker = page.getByRole('dialog', { name: 'Choose book and chapter' });
+  await zephaniahHebrewPicker.getByRole('tab', { name: 'Hebrew OT', selected: true }).waitFor();
+  await zephaniahHebrewPicker.getByRole('button', { name: 'Zephaniah', exact: true }).tap();
+  await zephaniahHebrewPicker.getByRole('button', { name: '3', exact: true }).tap();
+  await page.locator('#v-3-1 .hbo').first().waitFor();
+  await page.getByRole('button', { name: 'Greek (LXX)', exact: true }).tap();
+  await page.locator('#v-3-2 .token').getByText('περιστερά', { exact: true }).waitFor();
+  await page.waitForFunction(() => {
+    const verse = document.querySelector('#v-3-2')?.getBoundingClientRect();
+    return verse && verse.top >= 0 && verse.top < innerHeight / 2;
+  });
+  console.log('PASS Zephaniah native labels, parsing, NT occurrence, and Hebrew/Greek anchors');
   await chooseBook('Baruch');
   await checkBook('Baruch', /Καὶ\s+οὗτοι/u);
   await page.locator('#v-1-1 .token').getByText('λόγοι', { exact: true }).tap();
@@ -286,8 +326,8 @@ try {
   await page.waitForFunction(()=>Boolean(navigator.serviceWorker.controller));
   await page.locator('#ch-1 .token-stack .under').first().waitFor();
   async function openLexicon() {
-    await page.getByRole('button', { name: 'Settings', exact: true }).tap();
-    await page.getByRole('button', { name: 'Browse Strong’s lexicon' }).tap();
+    await page.getByRole('button', { name: 'Settings', exact: true }).press('Enter');
+    await page.getByRole('button', { name: 'Browse Strong’s lexicon' }).press('Enter');
     const lexicon = page.getByRole('dialog', { name: 'Strong’s lexicon' });
     const combined = lexicon.getByRole('button', { name: 'LXX + NT', exact: true });
     // Activate the native button without depending on the sheet's changing
@@ -302,7 +342,8 @@ try {
   await lexicon.getByRole('heading', { name: 'Greek NT · 55 occurrences' }).waitFor();
   await lexicon.getByRole('heading', { name: 'Swete LXX · 37 annotated occurrences' }).waitFor();
   await lexicon.getByRole('button', { name: 'Baruch 3:26', exact: true }).waitFor();
-  await lexicon.getByRole('button', { name: 'Genesis 1:1', exact: true }).tap();
+  await lexicon.getByRole('button', { name: 'Genesis 1:1', exact: true }).press('Enter');
+  await lexicon.waitFor({ state: 'hidden' });
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
   const separate = await openLexicon();
   await separate.getByRole('searchbox', { name: 'Greek lemma' }).fill('πᾶς');
@@ -319,6 +360,11 @@ try {
   await page.reload();
   await checkBook('Habakkuk', /Τὸ\s+λῆμμα/u);
   console.log('PASS cached Habakkuk text and glosses reopen offline');
+  await chooseBook('Zephaniah');
+  await page.getByRole('heading', { name: 'Zephaniah 1', exact: true }).waitFor();
+  await page.reload();
+  await checkBook('Zephaniah', /Λόγος\s+Κυρίου/u);
+  console.log('PASS cached Zephaniah text and glosses reopen offline');
   await chooseBook('Nahum');
   await page.getByRole('heading', { name: 'Nahum 1', exact: true }).waitFor();
   await page.reload();
