@@ -364,7 +364,7 @@ try {
   const separate = await openLexicon();
   await separate.getByRole('searchbox', { name: 'Greek lemma' }).fill('πᾶς');
   await separate.getByText('πᾶς · LXX only', { exact: true }).first().tap();
-  await separate.getByText(/NT identity unresolved/u).waitFor();
+  await separate.getByText(/NT identity unresolved/u).first().waitFor();
   await separate.getByLabel('Corpus').selectOption('nt');
   await separate.getByText('πᾶς · NT only', { exact: true }).first().waitFor();
   await page.locator('.sheet-backdrop').tap({ position: { x: 5, y: 5 } });
