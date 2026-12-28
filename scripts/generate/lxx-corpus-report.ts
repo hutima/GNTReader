@@ -607,7 +607,9 @@ async function main() {
   const evaluations = await runWithConcurrency(LXX_MANIFEST, concurrency, async (entry) => {
     if (!entry.swetePath) return { row: blockedWorkRow(entry) };
     try {
-      const xmlFile = await fetchPinned('swete', entry.swetePath);
+      const xmlFile = entry.swetePath.startsWith('public/')
+        ? join(REPO_ROOT, entry.swetePath)
+        : await fetchPinned('swete', entry.swetePath);
       const xml = readFileSync(xmlFile, 'utf8');
       const upstream = entry.annotations ? (seeds.get(entry.annotations) ?? []) : [];
       const corrFile = entry.work ? join(REPO_ROOT, 'scripts/generate/lxx-corrections', `${entry.work}.json`) : '';

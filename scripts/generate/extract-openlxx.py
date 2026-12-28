@@ -31,9 +31,9 @@ WORK_TO_OPENLXX = {
     '001': 'gen', '002': 'exod', '003': 'lev', '004': 'num', '005': 'deut',
     '006': 'josh', '008': 'judg', '010': 'ruth', '011': '1kgdms', '012': '2kgdms',
     '013': '3kgdms', '014': '4kgdms', '015': '1chr', '016': '2chr', '017': '1esd',
-    '018': '2esd', '019': 'esth', '020': 'jdt', '021': 'tob', '023': '1macc',
+    '018': '2esd', '019': 'esth', '020': 'jdt', '021': 'tob', '022': 'tob-s', '023': '1macc',
     '024': '2macc', '025': '3macc', '026': '4macc', '027': 'ps', '028': 'odes',
-    '029': 'prov', '031': 'song', '032': 'job', '033': 'wis', '034': 'sir',
+    '029': 'prov', '030': 'eccl', '031': 'song', '032': 'job', '033': 'wis', '034': 'sir',
     '035': 'pssol', '036': 'hos', '037': 'amos', '038': 'mic', '039': 'joel',
     '040': 'obad', '041': 'jonah', '042': 'nah', '043': 'hab', '044': 'zeph',
     '045': 'hag', '046': 'zech', '047': 'mal', '048': 'isa', '049': 'jer',
@@ -131,7 +131,12 @@ def parse_robinson(morph: str, lemma: str):
 
 def parse_swete_verses(work: str, suffix: str):
     """Return {verse_key: (raw_text, chunks)} matching src/io/lxx.ts."""
-    xml_path = REPO_ROOT / '.generate-cache/swete' / SWETE_REV / f'data/tlg0527/tlg{work}/tlg0527.tlg{work}.1st1K-{suffix}.xml'
+    if work == '030':
+        xml_path = REPO_ROOT / 'public/lxx/tlg0527.tlg030.openlxx-grc1.xml'
+    elif work == '022':
+        xml_path = REPO_ROOT / 'public/lxx/tlg0527.tobit-s.openlxx-grc1.xml'
+    else:
+        xml_path = REPO_ROOT / '.generate-cache/swete' / SWETE_REV / f'data/tlg0527/tlg{work}/tlg0527.tlg{work}.1st1K-{suffix}.xml'
     tree = ET.parse(xml_path)
     root = tree.getroot()
     ns = '{http://www.tei-c.org/ns/1.0}'

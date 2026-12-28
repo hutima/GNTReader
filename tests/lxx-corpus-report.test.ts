@@ -64,10 +64,10 @@ describe('LXX corpus-wide comparison pipeline', () => {
   });
 
   it('keeps source-blocked works explicit with null word counts and fullLxxCoverage=unknown', () => {
-    const blocked = LXX_MANIFEST.find((e) => e.id === 'swete:030')!;
+    const blocked = LXX_MANIFEST.find((e) => e.id === 'swete:judges-b')!;
     const row = blockedWorkRow(blocked);
     expect(row).toMatchObject({
-      id: 'swete:030',
+      id: 'swete:judges-b',
       status: 'blocked',
       blockReason: 'source',
       recognizedWords: null,
@@ -77,7 +77,7 @@ describe('LXX corpus-wide comparison pipeline', () => {
     const report = buildCorpusReport([{ row }], new Map(), [blocked]);
     expect(report.fullLxxCoverage).toBe('unknown');
     expect(report.counts.blockedSource).toBe(1);
-    expect(report.counts.blockedSourceIds).toEqual(['swete:030']);
+    expect(report.counts.blockedSourceIds).toEqual(['swete:judges-b']);
   });
 
   it('reduces parallel workers in deterministic input order regardless of completion timing', async () => {

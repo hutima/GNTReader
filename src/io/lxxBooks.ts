@@ -14,11 +14,11 @@ export interface LxxWork extends LxxReaderConfig {
   id: string;
   /** First1KGreek CTS work number, independent of the reader's book number. */
   work: string;
-  /** Pinned Swete TEI edition suffix (`grc1` or `grc2`). */
-  editionSuffix: LxxEditionSuffix;
-  /** Exact TEI XML filename in First1KGreek. */
+  /** Pinned Swete TEI edition suffix (`grc1` or `grc2`), or null for bundled CC0 Open LXX XML. */
+  editionSuffix: LxxEditionSuffix | null;
+  /** Exact TEI XML filename. */
   filename: string;
-  /** Path inside OpenGreekAndLatin/First1KGreek. */
+  /** Path inside OpenGreekAndLatin/First1KGreek or local `public/lxx/...`. */
   swetePath: string;
   /** Whether this work is fully reviewed ('released') or accessible in partial form ('staged'). */
   state: 'released' | 'staged';
@@ -28,7 +28,7 @@ export interface LxxWork extends LxxReaderConfig {
 
 export const LXX_WORKS: readonly LxxWork[] = LXX_MANIFEST.flatMap((item): LxxWork[] => {
   if ((item.state !== 'released' && item.state !== 'staged') ||
-      !item.reader || !item.work || !item.editionSuffix || !item.filename || !item.swetePath) {
+      !item.reader || !item.work || !item.filename || !item.swetePath) {
     return [];
   }
   return [{
@@ -62,7 +62,8 @@ export const LXX_CACHE_SOURCE = `${LXX_SOURCE}-v2`;
 export function lxxBookUrl(bookNum: number): string {
   const entry = LXX_WORKS.find((item) => item.bookNum === bookNum);
   if (!entry) throw new Error('This book is not yet available in Greek.');
-  return lxxSweteRawUrl(entry.work, entry.editionSuffix, LXX_REVISION);
+  if (entry.swetePath.startsWith('public/')) return `/${entry.swetePath.slice('public/'.length)}`;
+  return lxxSweteRawUrl(entry.work, entry.editionSuffix ?? 'grc1', LXX_REVISION);
 }
 
 // Greek Jeremiah 25–52, in Swete order. Entries are the Hebrew chapters

@@ -395,7 +395,7 @@ async function main(): Promise<void> {
   mkdirSync(destination, { recursive: true });
   const requested = new Set(process.argv.slice(2));
   const reviewedForms = loadReviewedForms();
-  const openLxxFallback = loadOpenLxxFallback();
+  const openLxxFallback = process.env.NO_OPENLXX_FALLBACK ? undefined : loadOpenLxxFallback();
   const works = LXX_WORKS.filter(({ annotations, work }) => annotations && (!requested.size || requested.has(work)));
   if (requested.size && requested.size !== works.length) throw new Error('Unknown LXX work code');
 
@@ -424,7 +424,7 @@ async function main(): Promise<void> {
     while (workIdx < works.length) {
       const i = workIdx++;
       const { bookNum, annotations, work, swetePath } = works[i]!;
-      const swete = await fetchPinned('swete', swetePath);
+      const swete = swetePath.startsWith('public/') ? join(REPO_ROOT, swetePath) : await fetchPinned('swete', swetePath);
       const upstream = seeds.get(annotations!) ??
         JSON.parse(readFileSync(await fetchPinned('lxxMorph', `db/seeds/lxx_morph/${annotations}.json`), 'utf8')) as UpstreamVerse[];
       const corrections = join(REPO_ROOT, 'scripts/generate/lxx-corrections', `${work}.json`);
