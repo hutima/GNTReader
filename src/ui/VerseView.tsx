@@ -1,5 +1,6 @@
 import { Fragment, memo, type ReactNode } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
+import { isBsbSource } from '@/io/bsb';
 import { lxxOpeningText } from '@/io/lxx';
 import { LXX_SOURCE } from '@/io/lxxBooks';
 import { lxxContextTokens } from '@/io/lxxContextGlosses';
@@ -117,6 +118,15 @@ export const VerseView = memo(function VerseView({
 }: Props) {
   if (verse.editionText) {
     const { label, heading, text } = verse.editionText;
+    if (isBsbSource(verse.id)) {
+      return (
+        <span className="verse" id={`v-${verse.chapter}-${label}`} dir="ltr" lang="en">
+          {heading && <span className="bsb-heading">{heading}</span>}
+          <sup className="verse-num">{label}</sup>
+          <span className="bsb-text">{text}</span>{' '}
+        </span>
+      );
+    }
     const display = verse.editionText.display ??
       (atChapterStart && verse.chapter === 1 ? lxxOpeningText(text, verse.bookNum) : text);
     // Some TEI verses repeat their structural label as printed digits in the text.

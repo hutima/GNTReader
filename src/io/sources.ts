@@ -1,6 +1,7 @@
 import type { ReadingChapter, Testament } from '@/domain/schema';
 import { chapterCacheKey, getCachedChapter, putCachedChapters } from '@/persistence/db';
 import { bookInfo, otChapterFile, type BookInfo } from './books';
+import { bsbChapterUrl, bsbJsonToChapter, bsbSourceId, type BsbSourceId } from './bsb';
 import { LXX_BOOKS, LXX_CACHE_SOURCE, LXX_SOURCE, LXX_TOKENIZATION_REVISION, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
 import { LxxMorphologySchema, type LxxMorphology } from './lxxMorphology';
 import { sweteXmlToChapters } from './lxx';
@@ -16,7 +17,7 @@ import { greekXmlToChapters, hebrewXmlToChapters } from './lowfat';
  * response cache-first (src/sw.ts), so anything opened once works offline.
  */
 
-export type SourceId = 'macula-greek-sblgnt-lowfat' | 'macula-hebrew-wlc-lowfat' | typeof LXX_SOURCE;
+export type SourceId = 'macula-greek-sblgnt-lowfat' | 'macula-hebrew-wlc-lowfat' | typeof LXX_SOURCE | BsbSourceId;
 
 export interface SourceInfo {
   id: SourceId;
@@ -41,6 +42,9 @@ export const SOURCES: SourceInfo[] = [
 ];
 
 export function sourceFor(testament: Testament, edition: OtEdition = 'hebrew'): SourceInfo {
+  if (edition === 'bsb') {
+    return { id: bsbSourceId(testament), label: 'Berean Standard Bible (BSB)', testament, edition: 'bsb' };
+  }
   if (testament === 'ot' && edition === 'lxx') {
     return { id: LXX_SOURCE, label: 'Septuagint (Swete)', testament, edition: 'swete' };
   }
@@ -120,6 +124,14 @@ async function loadOtChapterFile(book: BookInfo, chapter: number): Promise<void>
   remember(hebrewXmlToChapters(xml, { sourceId: 'macula-hebrew-wlc-lowfat', book }));
 }
 
+async function loadBsbChapterFile(book: BookInfo, chapter: number): Promise<void> {
+  const url = bsbChapterUrl(book.testament, book.num, chapter);
+  const res = await fetch(url, { headers: { Accept: 'application/json' } });
+  if (!res.ok) throw new Error(`Could not load BSB ${book.name} ${chapter} (HTTP ${res.status}).`);
+  const parsed = bsbJsonToChapter(await res.json(), book, chapter);
+  remember([parsed]);
+}
+
 async function loadLxxMorphology(work: string, revision?: number): Promise<LxxMorphology | undefined> {
   try {
     const version = `?v=${LXX_TOKENIZATION_REVISION}${revision ? `-${revision}` : ''}`;
@@ -178,6 +190,7 @@ export async function loadChapter(
   chapter: number,
   edition: OtEdition = 'hebrew',
 ): Promise<ReadingChapter> {
+  const bsb = edition === 'bsb';
   const lxx = testament === 'ot' && edition === 'lxx';
   const key = chapterKey(testament, bookNum, chapter, edition);
   const hit = memory.get(key);
@@ -198,7 +211,7 @@ export async function loadChapter(
 
   // Deduplicate concurrent loads of the same file (a GNT book load serves
   // many chapter requests at once).
-  const loadKey = lxx ? `lxx/${bookNum}` : testament === 'gnt' ? `gnt/${bookNum}` : key;
+  const loadKey = bsb ? key : lxx ? `lxx/${bookNum}` : testament === 'gnt' ? `gnt/${bookNum}` : key;
   const track = (p: Promise<void>): Promise<void> => {
     inflight.set(loadKey, p);
     // Cleanup must not spawn a floating rejected promise — swallow first.
@@ -209,7 +222,15 @@ export async function loadChapter(
   };
   try {
     await (inflight.get(loadKey) ??
-      track(lxx ? loadLxxBook(book) : testament === 'gnt' ? loadGntBook(book) : loadOtChapterFile(book, chapter)));
+      track(
+        bsb
+          ? loadBsbChapterFile(book, chapter)
+          : lxx
+            ? loadLxxBook(book)
+            : testament === 'gnt'
+              ? loadGntBook(book)
+              : loadOtChapterFile(book, chapter),
+      ));
   } catch (error) {
     // An offline upgrade can use either the previous annotated or reading-only chapter.
     const previous = lxx
@@ -220,7 +241,7 @@ export async function loadChapter(
   }
 
   let loaded = memory.get(key);
-  if (!loaded && testament === 'gnt') {
+  if (!loaded && testament === 'gnt' && !bsb) {
     // Book was served by the partial fixture; fetch the real book file.
     await track(loadGntBook(book, { skipFixture: true }));
     loaded = memory.get(key);
