@@ -118,13 +118,18 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.45rem;
   padding: 0.25rem 0.75rem;
   border-bottom: 1px solid var(--line);
 }
 .ot-edition-label {
   color: var(--muted);
   font-size: 0.8rem;
+}
+@media (max-width: 480px) {
+  .ot-edition-label {
+    display: none;
+  }
 }
 .lxx-heading {
   display: block;

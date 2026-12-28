@@ -24,16 +24,54 @@ for (let i = 0; i < corpusKeys.length; i++) {
 export const LXX_GLOSS_SOURCE_URL = 'https://stepbible.github.io/STEPBible-Data/';
 export const OPEN_LXX_GLOSS_SOURCE_URL = 'https://openlxx.org/data/';
 
+const GREEK_TRANSLIT: Record<string, string> = {
+  α: 'a', β: 'b', γ: 'g', δ: 'd', ε: 'e', ζ: 'z', η: 'e', θ: 'th',
+  ι: 'i', κ: 'k', λ: 'l', μ: 'm', ν: 'n', ξ: 'x', ο: 'o', π: 'p',
+  ρ: 'r', σ: 's', ς: 's', τ: 't', υ: 'y', φ: 'ph', χ: 'ch', ψ: 'ps', ω: 'o',
+};
+
+/** Scholarly Latin transliteration for unglossed Greek proper nouns. */
+export function transliterateGreekProperNoun(lemma: string): string {
+  const nfd = lemma.trim().normalize('NFD');
+  const roughAtStart = /^[\p{Script=Greek}][\p{M}]*\u0314/u.test(nfd) ||
+    /^[\p{Script=Greek}][\p{M}]*[\p{Script=Greek}][\p{M}]*\u0314/u.test(nfd);
+  const base = nfd.replace(/\p{M}/gu, '').toLowerCase().replace(/ς/gu, 's');
+  let out = roughAtStart ? 'h' : '';
+  for (let i = 0; i < base.length; i++) {
+    const pair = base.slice(i, i + 2);
+    if (pair === 'αι') { out += 'ai'; i++; continue; }
+    if (pair === 'ει') { out += 'ei'; i++; continue; }
+    if (pair === 'οι') { out += 'oi'; i++; continue; }
+    if (pair === 'υι') { out += 'ui'; i++; continue; }
+    if (pair === 'αυ') { out += 'au'; i++; continue; }
+    if (pair === 'ευ' || pair === 'ηυ') { out += 'eu'; i++; continue; }
+    if (pair === 'ου') { out += 'ou'; i++; continue; }
+    if (pair === 'γγ') { out += 'ng'; i++; continue; }
+    if (pair === 'γκ') { out += 'nk'; i++; continue; }
+    if (pair === 'γξ') { out += 'nx'; i++; continue; }
+    if (pair === 'γχ') { out += 'nch'; i++; continue; }
+    const ch = base[i]!;
+    out += GREEK_TRANSLIT[ch] ?? ch;
+  }
+  return out ? out[0]!.toUpperCase() + out.slice(1) : lemma;
+}
+
 export function lxxGlossForToken(token: ReadingToken): string | undefined {
   if (token.sourceId !== LXX_SOURCE || !token.lxxAnnotation || token.lxxAnnotation.confidence === 'low' || !token.lemma || !token.pos) return undefined;
   if (!lxxBookNums.has(token.bookNum)) return undefined;
-  return glossary[greekLexicalKey(token.lemma, token.pos)];
+  const gloss = glossary[greekLexicalKey(token.lemma, token.pos)];
+  if (gloss) return gloss;
+  if (token.pos === 'propernoun') return transliterateGreekProperNoun(token.lemma);
+  return undefined;
 }
 
 export function lxxProvisionalGlossForToken(token: ReadingToken): string | undefined {
   if (token.sourceId !== LXX_SOURCE || token.lxxAnnotation?.confidence !== 'low' || !token.lemma || !token.pos) return undefined;
   if (!lxxBookNums.has(token.bookNum)) return undefined;
-  return glossary[greekLexicalKey(token.lemma, token.pos)];
+  const gloss = glossary[greekLexicalKey(token.lemma, token.pos)];
+  if (gloss) return gloss;
+  if (token.pos === 'propernoun') return transliterateGreekProperNoun(token.lemma);
+  return undefined;
 }
 
 export function lxxGlossSource(key: string): LxxGlossSource | undefined {

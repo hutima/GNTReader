@@ -181,7 +181,8 @@ describe('Swete reading edition', () => {
     expect(counterpartStart(24, 31, 'hebrew')).toEqual({ chapter: 38 });
     expect(counterpartStart(24, 38, 'lxx')).toEqual({ chapter: 31 });
     expect(counterpartStart(24, 46, 'hebrew')).toEqual({ chapter: 26, verse: 2 });
-    expect(counterpartStart(2, 1, 'hebrew')).toBeUndefined();
+    expect(counterpartStart(2, 1, 'hebrew')).toEqual({ chapter: 1 });
+    expect(counterpartStart(1023, 1, 'lxx')).toBeUndefined();
   });
 
   it('handles Isaiah 32:head verse divisions as headings on the following verse', () => {
@@ -266,5 +267,25 @@ describe('Swete reading edition', () => {
     expect(lxxWordParts('o')).toBeUndefined();
     expect(lxxOpeningText('ΚAI ἐγένετο', 33)).toBe('Και ἐγένετο');
     expect(lxxOpeningText('AΣΩΜΕΝ τῷ κυρίῳ', 1028)).toBe('Ασωμεν τῷ κυρίῳ');
+  });
+
+  it('aligns canonical Hebrew and LXX books including Kingdoms/Samuel-Kings, Judges, Ezra-Nehemiah, Daniel, Joel, and Malachi', () => {
+    // 1-2 Samuel <-> 1-2 Kingdoms, 1-2 Kings <-> 3-4 Kingdoms
+    expect(counterpartStart(9, 17, 'hebrew')).toEqual({ chapter: 17 });
+    expect(counterpartStart(11, 18, 'lxx')).toEqual({ chapter: 18 });
+    // Judges <-> Judges (Alexandrinus)
+    expect(counterpartStart(7, 5, 'hebrew')).toEqual({ bookNum: 1008, chapter: 5 });
+    expect(counterpartStart(1008, 5, 'lxx')).toEqual({ bookNum: 7, chapter: 5 });
+    // Ezra + Nehemiah <-> 2 Esdras
+    expect(counterpartStart(15, 3, 'hebrew')).toEqual({ bookNum: 1018, chapter: 3 });
+    expect(counterpartStart(16, 2, 'hebrew')).toEqual({ bookNum: 1018, chapter: 12 });
+    expect(counterpartStart(1018, 12, 'lxx')).toEqual({ bookNum: 16, chapter: 2 });
+    // Daniel <-> Daniel (Theodotion / Old Greek)
+    expect(counterpartStart(27, 7, 'hebrew')).toEqual({ bookNum: 1057, chapter: 7 });
+    expect(counterpartStart(1056, 7, 'lxx')).toEqual({ bookNum: 27, chapter: 7 });
+    // Joel & Malachi chapter differences
+    expect(counterpartStart(29, 3, 'hebrew')).toEqual({ chapter: 2, verse: 28 });
+    expect(counterpartStart(29, 3, 'lxx')).toEqual({ chapter: 4 });
+    expect(counterpartStart(39, 4, 'lxx')).toEqual({ chapter: 3, verse: 19 });
   });
 });
