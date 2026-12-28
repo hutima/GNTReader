@@ -23,8 +23,8 @@ import { lxxWordParts, type LxxAnnotation, type LxxMorphology } from '@/io/lxxMo
 import { fetchPinned, REPO_ROOT, REVISIONS } from './harness';
 import { buildLexicon, chooseGloss } from './lxx-glosses.mjs';
 import {
-  alignLxxMorphology, indexPooledForms, loadReviewedForms, spelling,
-  type Correction, type PooledFormEvidence, type UpstreamVerse,
+  alignLxxMorphology, indexPooledForms, loadOpenLxxFallback, loadReviewedForms, spelling,
+  type Correction, type OpenLxxFallback, type PooledFormEvidence, type UpstreamVerse,
 } from './lxx-morphology';
 
 export interface MethodMetrics {
@@ -111,11 +111,12 @@ function roundRate(numerator: number, denominator: number): number {
 function resolveGloss(
   tbesg: TbesgIndex,
   editorial: EditorialGlosses,
+  openLxx: EditorialGlosses,
   lemma: string,
   pos: string,
 ): string | undefined {
   const key = greekLexicalKey(lemma, pos);
-  return editorial[key] ?? chooseGloss(tbesg, lemma, pos);
+  return editorial[key] ?? chooseGloss(tbesg, lemma, pos) ?? openLxx[key];
 }
 
 function measureMethod(
@@ -123,6 +124,7 @@ function measureMethod(
   morph: LxxMorphology,
   tbesg: TbesgIndex,
   editorial: EditorialGlosses,
+  openLxx: EditorialGlosses,
   useContextGlosses: boolean,
   collectQueues: boolean,
   workCode: string,
@@ -148,7 +150,7 @@ function measureMethod(
 
   const entryGloss = morph.entries.map(([lemma, , pos, confidence]) => {
     if (confidence === 'low' || pos === 'unknown') return undefined;
-    const gloss = resolveGloss(tbesg, editorial, lemma, pos);
+    const gloss = resolveGloss(tbesg, editorial, openLxx, lemma, pos);
     return gloss ? { key: greekLexicalKey(lemma, pos), gloss } : null;
   });
 
@@ -277,6 +279,8 @@ export function evaluateWorkData(
   pooledForms: ReadonlyMap<string, PooledFormEvidence>,
   tbesg: TbesgIndex,
   editorial: EditorialGlosses,
+  openLxxGlosses: EditorialGlosses = {},
+  openLxxFallback?: OpenLxxFallback,
 ): WorkEvaluation {
   const missingGlosses = new Map<string, MissingGlossAccum>();
   const unresolvedForms = new Map<string, UnresolvedFormAccum>();
@@ -300,14 +304,14 @@ export function evaluateWorkData(
   const useContext = entry.state === 'released';
 
   const baselineMorph = alignLxxMorphology(workCode, chapters, upstream, corrections, reviewedForms).data;
-  const pooledMorph = alignLxxMorphology(workCode, chapters, upstream, corrections, reviewedForms, pooledForms).data;
+  const pooledMorph = alignLxxMorphology(workCode, chapters, upstream, corrections, reviewedForms, pooledForms, openLxxFallback).data;
 
   const baseResult = measureMethod(
-    chapters, baselineMorph, tbesg, editorial, useContext, false, workCode,
+    chapters, baselineMorph, tbesg, editorial, {}, useContext, false, workCode,
     missingGlosses, unresolvedForms, unrecognizedChunks,
   );
   const pooledResult = measureMethod(
-    chapters, pooledMorph, tbesg, editorial, useContext, true, workCode,
+    chapters, pooledMorph, tbesg, editorial, openLxxGlosses, useContext, true, workCode,
     missingGlosses, unresolvedForms, unrecognizedChunks,
   );
 
@@ -577,7 +581,12 @@ async function main() {
   );
   const tbesg = buildLexicon(readFileSync(tbesgPath, 'utf8'));
   const editorial = JSON.parse(readFileSync(join(REPO_ROOT, 'src/io/lxxEditorialGlosses.json'), 'utf8')) as EditorialGlosses;
+  const openLxxGlossPath = join(REPO_ROOT, 'src/io/lxxOpenLxxGlosses.json');
+  const openLxxGlosses = existsSync(openLxxGlossPath)
+    ? JSON.parse(readFileSync(openLxxGlossPath, 'utf8')) as EditorialGlosses
+    : {};
   const reviewedForms = loadReviewedForms();
+  const openLxxFallback = loadOpenLxxFallback();
 
   // Fetch all unique Rahlfs seeds in parallel once.
   const seedNames = [...new Set(LXX_MANIFEST.map((e) => e.annotations).filter(Boolean) as string[])].sort();
@@ -605,7 +614,10 @@ async function main() {
       const corrections: Correction[] = corrFile && existsSync(corrFile)
         ? JSON.parse(readFileSync(corrFile, 'utf8')) as Correction[]
         : [];
-      return evaluateWorkData(entry, xml, upstream, corrections, reviewedForms, pooledForms, tbesg, editorial);
+      return evaluateWorkData(
+        entry, xml, upstream, corrections, reviewedForms, pooledForms, tbesg, editorial,
+        openLxxGlosses, openLxxFallback,
+      );
     } catch (error) {
       return { row: blockedWorkRow(entry, error instanceof Error ? error.message : String(error)) };
     }

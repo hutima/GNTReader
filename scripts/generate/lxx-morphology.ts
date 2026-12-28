@@ -244,10 +244,26 @@ export function loadReviewedForms(): ReadonlyMap<string, LxxAnnotation> {
   return forms;
 }
 
+export interface OpenLxxFallback {
+  entries: LxxAnnotation[];
+  works: Record<string, Record<string, [string, Record<string, number>]>>;
+}
+
+export function loadOpenLxxFallback(): OpenLxxFallback | undefined {
+  const file = join(REPO_ROOT, 'scripts/generate/lxx-openlxx-fallback.json');
+  if (!existsSync(file)) return undefined;
+  const raw = JSON.parse(readFileSync(file, 'utf8')) as OpenLxxFallback;
+  return {
+    entries: raw.entries.map((entry) => LxxAnnotationSchema.parse(entry)),
+    works: raw.works,
+  };
+}
+
 export function alignLxxMorphology(
   work: string, chapters: ReadingChapter[], upstream: UpstreamVerse[], corrections: Correction[] = [],
   reviewedForms: ReadonlyMap<string, LxxAnnotation> = new Map(),
   pooledForms?: ReadonlyMap<string, PooledFormEvidence>,
+  openLxxFallback?: OpenLxxFallback,
 ): { data: LxxMorphology; tagged: number; words: number } {
   const data: LxxMorphology = {
     textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work, entries: [], verses: {},
@@ -345,6 +361,13 @@ export function alignLxxMorphology(
               const pooled = pooledForms.get(exact)?.attestation;
               entry = recoverAttestation(pooled, 5) ?? recoverAttestation(pooled, 5, true);
             }
+            if (!entry && openLxxFallback) {
+              const verseFallback = openLxxFallback.works[work]?.[ref];
+              if (verseFallback && verseFallback[0] === lxxVerseFingerprint(text)) {
+                const fallbackId = verseFallback[1][String(index + 1)];
+                if (fallbackId) entry = openLxxFallback.entries[fallbackId - 1];
+              }
+            }
           }
         }
         if (!entry) return 0;
@@ -372,6 +395,7 @@ async function main(): Promise<void> {
   mkdirSync(destination, { recursive: true });
   const requested = new Set(process.argv.slice(2));
   const reviewedForms = loadReviewedForms();
+  const openLxxFallback = loadOpenLxxFallback();
   const works = LXX_WORKS.filter(({ annotations, work }) => annotations && (!requested.size || requested.has(work)));
   if (requested.size && requested.size !== works.length) throw new Error('Unknown LXX work code');
 
@@ -412,6 +436,7 @@ async function main(): Promise<void> {
         existsSync(corrections) ? JSON.parse(readFileSync(corrections, 'utf8')) : [],
         reviewedForms,
         pooledForms,
+        openLxxFallback,
       );
       writeFileSync(join(destination, `${work}.json`), JSON.stringify(data) + '\n');
       logs[i] = `${book.name}: ${tagged}/${words} words annotated (${(100 * tagged / words).toFixed(1)}%)`;
