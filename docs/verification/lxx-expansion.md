@@ -2,6 +2,13 @@
 
 ## Roadmap for the full Swete reader
 
+**Scope and completion target.** Cover the entire Septuagint in the
+reader’s chosen Swete edition. Aim for a useful English gloss on **100% of
+running Greek words across the full LXX**. Apply the same scope to
+the form index, shared Greek lexicon, word study, search, vocabulary
+progress and offline reading. The eight imported works provide a baseline
+for regression tests. The whole-LXX gloss percentage is unknown.
+
 **Goal for a Koine learner.** Read a passage without repeatedly leaving
 the reader. Tap for a short gloss, lemma and useful parsing, then explore
 the same word in either corpus. A learner can use a well-supported gloss
@@ -16,7 +23,7 @@ The next implementation should measure reuse on unreleased works before
 another manual book pass. This plan supersedes the sequencing suggestions
 in the historical import notes below. No implementation is included here.
 
-**Working sequence.** Stage every available work in parallel → normalize
+**Working sequence.** Stage all works in parallel → normalize
 the Greek → index forms and lexemes → attach supported roots → link LXX
 and GNT occurrences → review unresolved groups. Run dictionary lookup as
 soon as a lemma is known. Neither a root nor a New Testament counterpart
@@ -27,16 +34,42 @@ See the [implementation order](#recommended-implementation-order) for
 data work and the [parity table](#reader-parity-after-the-shared-data-is-available)
 for reader changes.
 
-### What is available
+### What counts as the full LXX
 
-These are repository snapshots. Recheck the base and open changes before
-starting work. [PR 46](https://github.com/hutima/GNTReader/pull/46) adds
-Zephaniah. [PR 47](https://github.com/hutima/GNTReader/pull/47) builds on
-46. Both were open at review time. Their figures overlap.
+Start with **all 59 entries** in the [pinned inventory](#pinned-work-inventory).
+These include alternate witnesses and fragments. They are not 59 separate
+biblical books. Reconcile the manifest with the contents of all three
+Swete volumes before declaring it complete. Add any omitted material to
+the manifest with a stable ID. Include the deuterocanonical works, Greek
+additions, Psalm 151, Odes, parallel versions and surviving fragments.
+An absent Hebrew counterpart, morphology seed or NT match never removes
+a work from scope.
+
+| Status at the December 2026 baseline | Entries | Required work |
+| --- | ---: | --- |
+| In the reader | 8 | Preserve existing decisions and include these works in every full run. |
+| Preliminary alignment only | 44 | Stage all together. Measure actual gloss coverage and surface exceptions across the entire set. |
+| Structure blocks import | 3 | Handle Odes subdivisions, Isaiah’s heading and the chapterless Letter of Jeremiah. |
+| Source text missing from the pin | 4 | Locate or transcribe and verify Ecclesiastes, Vaticanus Judges, Sinaiticus Tobit and the Enoch fragments. Record provenance and reuse terms. |
+
+The first run must produce a row for every entry, including failures.
+Use the full manifest as the starting point for reports. A missing work
+must appear as blocked with unknown word counts. Never substitute zero
+words, silently drop the work or count a successful probe as a release.
+Continue processing the other works while a blocker is resolved.
+
+### Coverage of the imported works
+
+[PR 46](https://github.com/hutima/GNTReader/pull/46) and
+[PR 47](https://github.com/hutima/GNTReader/pull/47) both merged into
+[main at 6848fc4](https://github.com/hutima/GNTReader/commit/6848fc4502418c9a3b07fe5faa0d3d04f442ba0a).
+The rows below are successive snapshots. The 97.7% figure describes
+recognized words in the eight imported works only. Do not extrapolate
+it to the rest of the LXX.
 
 | Snapshot | Works | Recognized words | Tagged | Dictionary gloss | Context only | Any gloss | Verified NT link |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [main, 6ddbc03](https://github.com/hutima/GNTReader/tree/6ddbc03dc0ff3bb8f8a4a48dc0ed6c331224687a) | 7 | 100,884 | 87,355 | 86,732 | 0 | 86,732 (86.0%) | 73,143 |
+| [Earlier main, 6ddbc03](https://github.com/hutima/GNTReader/tree/6ddbc03dc0ff3bb8f8a4a48dc0ed6c331224687a) | 7 | 100,884 | 87,355 | 86,732 | 0 | 86,732 (86.0%) | 73,143 |
 | [PR 46, e9a3d34](https://github.com/hutima/GNTReader/tree/e9a3d346a9e93063c8f16285babfb54f66dde754) | 8 | 102,107 | 88,578 | 87,959 | 0 | 87,959 (86.1%) | 74,148 |
 | [PR 47, ed4bd6a](https://github.com/hutima/GNTReader/tree/ed4bd6a64eabd4eb0e7ad78a7ffce5bf740a622a) | 8 | 102,121 | 97,308 | 97,308 | 2,414 | 99,722 (97.7%) | 79,993 |
 
@@ -110,11 +143,12 @@ Separate the right to consult a source from the right to ship its data.
 #### 1. Process all works in parallel
 
 Turn the [pinned inventory](#pinned-work-inventory) into a build manifest
-separate from the public picker. Its 59 rows cover 56 numbered works and
-three additional source gaps. These include parallel witnesses and
-fragments, so report progress by work and witness. At the PR 47 snapshot
-eight rows are in the reader, 44 others have preliminary probes and seven
-are blocked in this inventory. Recheck these statuses against new sources.
+separate from the public picker. Register every work and witness before
+filtering for available inputs. Run acquisition, normalization and alignment
+in parallel across works. Build the global vocabulary from all usable
+inputs, including unreleased works. Recompute affected forms and identities
+as blocked inputs become available. Keep provisional evidence identifiable
+so unreviewed matches cannot overwrite released decisions.
 
 - Store a stable work/witness ID, edition URI, exact filename, seed, source
   mappings, native labels and state (pending, blocked, staged or released).
@@ -259,10 +293,11 @@ scripts. Send only compact exceptions for human or optional model review.
 
 ### First implementation checkpoint
 
-Start with an **offline comparison report** for all available inputs.
-Resolve the status of PRs 46 and 47 first. If absent, account for their
-work before duplicating it. No new picker entries are needed for this
-checkpoint.
+Start with an **offline comparison report covering the entire manifest**.
+Build it independently of the reader’s book picker. Include a work-by-work
+status and one corpus-wide queue of unresolved forms and lexemes. Keep the
+eight imported works in the run. Do not spend the first pass finishing
+their remaining 2,399 gloss gaps in isolation.
 
 - Compare the existing method, pooled form evidence, and direct Open LXX
   alignment plus pooled evidence on the same frozen words. Keep the eight
@@ -275,12 +310,31 @@ checkpoint.
   1,000 running words. Report missing inputs separately. Choose the
   simplest approach that reduces review without degrading checked accuracy.
   Keep any unreliable rule as a suggestion only.
-- For each release publish totals by work and globally. Full **text**
-  coverage requires accounting for every chosen work, witness and native
-  division. Full **gloss** coverage requires a usable gloss for every
-  in-scope word and no unexplained Greek chunks. Report previews and
-  excluded material explicitly. Track parsing, verified links and reader
-  features independently. Never target a 100% NT match rate.
+### Measuring completion
+
+Publish per-work counts and corpus totals for each run. Keep partial
+releases available to learners while labeling the scope of each result.
+
+1. **Text.** Check every expected work, witness and native division
+   against the edition. Report missing or malformed divisions and
+   unresolved Greek chunks. Separate headings and editorial apparatus
+   from running text. Preserve headings that contain biblical text and
+   account for their words explicitly. Missing source material blocks
+   full coverage even if all imported words have glosses.
+2. **Glosses.** Count each running word once. Divide the sum of words
+   with a usable dictionary or contextual gloss by the sum of all
+   running words. Include unparsed words in the denominator. Never
+   average book percentages. A conventional name rendering can count,
+   but a blank, placeholder or repetition of the Greek cannot. Until
+   all texts and boundaries are accounted for, label this percentage
+   with its measured subset and report full-LXX coverage as unknown.
+   Claim 100% only when every work passes and no words are missing.
+3. **Learning features.** Report usable lemmas, parses, distinct lexemes,
+   verified shared identities and feature availability separately for
+   each work. Test the reader against every work, including Greek-only
+   material. A contextual gloss may help a learner without proving a
+   parse. An LXX-only lexeme is a valid dictionary entry. Neither an
+   etymology nor an NT link is required for gloss completion.
 
 **Existing commands for a future implementation session** (Node 22, from
 the repository root). These operate on registered works. The proposed
@@ -876,7 +930,7 @@ own reviewed corrections, which were outside the preliminary probe.
 | `042` | Nahum | `grc1` | `nahum` | 48/48 · 100% | Released with reviewed morphology, glosses, and anchored WLC switching. |
 | `043` | Habakkuk | `grc1` | `habakkuk` | 56/56 · 99.9% | Released with reviewed morphology, glosses, and WLC chapter switching. |
 | `044` | Zephaniah | `grc1` | `zephaniah` | 51/51 · 100% | Released with complete morphology and glosses and anchored WLC switching. |
-| `045` | Haggai | `grc1` | `haggai` | 35/37 · 87.0% | Recommended next. Check the two unaligned verses and chapter boundaries against WLC. |
+| `045` | Haggai | `grc1` | `haggai` | 35/37 · 87.0% | Include in the corpus run. Check the two unaligned verses and chapter boundaries against WLC. |
 | `046` | Zechariah | `grc1` | `zechariah` | 200/210 · 85.6% | Review before release. |
 | `047` | Malachi | `grc1` | `malachi` | 52/55 · 83.2% | Review before release. |
 | `048` | Isaiah | `grc1` | `isaiah` | Blocked | At 32:1 the TEI has a preceding verse division labeled head. Handle it as a heading. The grc2 file is Ottley’s edition. |
@@ -1004,7 +1058,6 @@ elsewhere in Genesis, Psalms, Jeremiah, and Baruch.
    Chromium workflow. Exercise Original/Both/Gloss, parsing, source labels,
    a verified NT link, Hebrew fallback and a cached offline reopen.
 
-Import Haggai next. The probe transferred morphology to 35 of 37
-verses and 87.0% of words. Review the two unaligned verses and verify
-the WLC chapter openings. For an LXX-only book, 3 Maccabees and Judith
-are strong candidates in the inventory.
+Use this checklist for each work within the [full-corpus run](#first-implementation-checkpoint).
+Haggai, Ruth and Judith are validation examples. Process the rest of
+the inventory in the same run.
