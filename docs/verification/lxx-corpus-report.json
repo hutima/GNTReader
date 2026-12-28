@@ -1,0 +1,7755 @@
+{
+  "schemaVersion": 1,
+  "revisions": {
+    "swete": "eb81494731fd632f582c4b94634127bdbd596b43",
+    "lxxMorph": "c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2",
+    "stepTbesg": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c"
+  },
+  "fullLxxCoverage": "unknown",
+  "counts": {
+    "totalManifestWorks": 59,
+    "released": 8,
+    "pending": 47,
+    "blockedParser": 0,
+    "blockedSource": 4,
+    "errors": 0,
+    "holdbacks": 3,
+    "blockedSourceIds": [
+      "swete:030",
+      "swete:judges-b",
+      "swete:tobit-s",
+      "swete:enoch"
+    ]
+  },
+  "subsets": {
+    "released8": {
+      "works": 8,
+      "recognizedWords": 102121,
+      "unrecognizedGreekChunks": 38,
+      "headingWords": 273,
+      "baseline": {
+        "tagged": 97308,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 97308,
+        "contextOnlyGlosses": 2414,
+        "anyGloss": 99722,
+        "missingMorphology": 4813,
+        "missingDictionaryGloss": 0,
+        "tagRate": 95.29,
+        "glossRate": 97.65
+      },
+      "pooled": {
+        "tagged": 97987,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 97951,
+        "contextOnlyGlosses": 1989,
+        "anyGloss": 99940,
+        "missingMorphology": 4134,
+        "missingDictionaryGloss": 36,
+        "tagRate": 95.95,
+        "glossRate": 97.86
+      },
+      "pooledGain": {
+        "tagged": 679,
+        "dictionaryGlosses": 643,
+        "anyGloss": 218,
+        "glossRateDelta": 0.21
+      }
+    },
+    "holdback3": {
+      "works": 3,
+      "recognizedWords": 12047,
+      "unrecognizedGreekChunks": 7,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 11240,
+        "lowConfidence": 24,
+        "dictionaryGlosses": 11118,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 11118,
+        "missingMorphology": 783,
+        "missingDictionaryGloss": 122,
+        "tagRate": 93.3,
+        "glossRate": 92.29
+      },
+      "pooled": {
+        "tagged": 11333,
+        "lowConfidence": 24,
+        "dictionaryGlosses": 11209,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 11209,
+        "missingMorphology": 690,
+        "missingDictionaryGloss": 124,
+        "tagRate": 94.07,
+        "glossRate": 93.04
+      },
+      "pooledGain": {
+        "tagged": 93,
+        "dictionaryGlosses": 91,
+        "anyGloss": 91,
+        "glossRateDelta": 0.75
+      }
+    },
+    "availableAll": {
+      "works": 55,
+      "recognizedWords": 586305,
+      "unrecognizedGreekChunks": 533,
+      "headingWords": 343,
+      "baseline": {
+        "tagged": 538851,
+        "lowConfidence": 908,
+        "dictionaryGlosses": 532464,
+        "contextOnlyGlosses": 2414,
+        "anyGloss": 534878,
+        "missingMorphology": 46546,
+        "missingDictionaryGloss": 6387,
+        "tagRate": 91.91,
+        "glossRate": 91.23
+      },
+      "pooled": {
+        "tagged": 546232,
+        "lowConfidence": 908,
+        "dictionaryGlosses": 539629,
+        "contextOnlyGlosses": 1989,
+        "anyGloss": 541618,
+        "missingMorphology": 39165,
+        "missingDictionaryGloss": 6603,
+        "tagRate": 93.17,
+        "glossRate": 92.38
+      },
+      "pooledGain": {
+        "tagged": 7381,
+        "dictionaryGlosses": 7165,
+        "anyGloss": 6740,
+        "glossRateDelta": 1.15
+      }
+    }
+  },
+  "works": [
+    {
+      "id": "swete:001",
+      "work": "001",
+      "name": "Genesis",
+      "abbr": "Gen",
+      "editionSuffix": "grc1",
+      "annotations": "genesis",
+      "state": "released",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 50,
+      "verses": 1523,
+      "recognizedWords": 32200,
+      "unrecognizedGreekChunks": 24,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 30055,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 30055,
+        "contextOnlyGlosses": 1006,
+        "anyGloss": 31061,
+        "missingMorphology": 2145,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 1693
+      },
+      "pooled": {
+        "tagged": 30297,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 30275,
+        "contextOnlyGlosses": 870,
+        "anyGloss": 31145,
+        "missingMorphology": 1903,
+        "missingDictionaryGloss": 22,
+        "distinctLexemes": 1706
+      },
+      "pooledGain": {
+        "tagged": 242,
+        "dictionaryGlosses": 220,
+        "anyGloss": 84
+      },
+      "note": "Released pilot with reviewed corrections."
+    },
+    {
+      "id": "swete:002",
+      "work": "002",
+      "name": "Exodus",
+      "abbr": "Exod",
+      "editionSuffix": "grc1",
+      "annotations": "exodus",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 40,
+      "verses": 1160,
+      "recognizedWords": 24374,
+      "unrecognizedGreekChunks": 34,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 22846,
+        "lowConfidence": 44,
+        "dictionaryGlosses": 22684,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 22684,
+        "missingMorphology": 1484,
+        "missingDictionaryGloss": 162,
+        "distinctLexemes": 1674
+      },
+      "pooled": {
+        "tagged": 23042,
+        "lowConfidence": 44,
+        "dictionaryGlosses": 22867,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 22867,
+        "missingMorphology": 1288,
+        "missingDictionaryGloss": 175,
+        "distinctLexemes": 1698
+      },
+      "pooledGain": {
+        "tagged": 196,
+        "dictionaryGlosses": 183,
+        "anyGloss": 183
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:003",
+      "work": "003",
+      "name": "Leviticus",
+      "abbr": "Lev",
+      "editionSuffix": "grc1",
+      "annotations": "leviticus",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 27,
+      "verses": 858,
+      "recognizedWords": 18904,
+      "unrecognizedGreekChunks": 6,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 18236,
+        "lowConfidence": 28,
+        "dictionaryGlosses": 18030,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 18030,
+        "missingMorphology": 640,
+        "missingDictionaryGloss": 206,
+        "distinctLexemes": 1181
+      },
+      "pooled": {
+        "tagged": 18291,
+        "lowConfidence": 28,
+        "dictionaryGlosses": 18083,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 18083,
+        "missingMorphology": 585,
+        "missingDictionaryGloss": 208,
+        "distinctLexemes": 1186
+      },
+      "pooledGain": {
+        "tagged": 55,
+        "dictionaryGlosses": 53,
+        "anyGloss": 53
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:004",
+      "work": "004",
+      "name": "Numbers",
+      "abbr": "Num",
+      "editionSuffix": "grc1",
+      "annotations": "numbers",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 36,
+      "verses": 1285,
+      "recognizedWords": 24715,
+      "unrecognizedGreekChunks": 16,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 22618,
+        "lowConfidence": 39,
+        "dictionaryGlosses": 22471,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 22471,
+        "missingMorphology": 2058,
+        "missingDictionaryGloss": 147,
+        "distinctLexemes": 1338
+      },
+      "pooled": {
+        "tagged": 22750,
+        "lowConfidence": 39,
+        "dictionaryGlosses": 22594,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 22594,
+        "missingMorphology": 1926,
+        "missingDictionaryGloss": 156,
+        "distinctLexemes": 1358
+      },
+      "pooledGain": {
+        "tagged": 132,
+        "dictionaryGlosses": 123,
+        "anyGloss": 123
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:005",
+      "work": "005",
+      "name": "Deuteronomy",
+      "abbr": "Deut",
+      "editionSuffix": "grc1",
+      "annotations": "deuteronomy",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 34,
+      "verses": 948,
+      "recognizedWords": 22298,
+      "unrecognizedGreekChunks": 11,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 20894,
+        "lowConfidence": 45,
+        "dictionaryGlosses": 20783,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 20783,
+        "missingMorphology": 1359,
+        "missingDictionaryGloss": 111,
+        "distinctLexemes": 1464
+      },
+      "pooled": {
+        "tagged": 21096,
+        "lowConfidence": 45,
+        "dictionaryGlosses": 20979,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 20979,
+        "missingMorphology": 1157,
+        "missingDictionaryGloss": 117,
+        "distinctLexemes": 1487
+      },
+      "pooledGain": {
+        "tagged": 202,
+        "dictionaryGlosses": 196,
+        "anyGloss": 196
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:006",
+      "work": "006",
+      "name": "Joshua",
+      "abbr": "Josh",
+      "editionSuffix": "grc1",
+      "annotations": "joshua-vaticanus-b",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 24,
+      "verses": 661,
+      "recognizedWords": 14595,
+      "unrecognizedGreekChunks": 8,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 12991,
+        "lowConfidence": 16,
+        "dictionaryGlosses": 12739,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 12739,
+        "missingMorphology": 1588,
+        "missingDictionaryGloss": 252,
+        "distinctLexemes": 956
+      },
+      "pooled": {
+        "tagged": 13127,
+        "lowConfidence": 16,
+        "dictionaryGlosses": 12872,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 12872,
+        "missingMorphology": 1452,
+        "missingDictionaryGloss": 255,
+        "distinctLexemes": 973
+      },
+      "pooledGain": {
+        "tagged": 136,
+        "dictionaryGlosses": 133,
+        "anyGloss": 133
+      },
+      "note": "CTS metadata names Vaticanus and Alexandrinus. Audit manuscript-specific alignment before release."
+    },
+    {
+      "id": "swete:008",
+      "work": "008",
+      "name": "Judges (Alexandrinus)",
+      "abbr": "Jdg-A",
+      "editionSuffix": "grc1",
+      "annotations": "judges",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 21,
+      "verses": 618,
+      "recognizedWords": 15532,
+      "unrecognizedGreekChunks": 25,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 12052,
+        "lowConfidence": 5,
+        "dictionaryGlosses": 12028,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 12028,
+        "missingMorphology": 3475,
+        "missingDictionaryGloss": 24,
+        "distinctLexemes": 618
+      },
+      "pooled": {
+        "tagged": 13428,
+        "lowConfidence": 5,
+        "dictionaryGlosses": 13382,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 13382,
+        "missingMorphology": 2099,
+        "missingDictionaryGloss": 46,
+        "distinctLexemes": 851
+      },
+      "pooledGain": {
+        "tagged": 1376,
+        "dictionaryGlosses": 1354,
+        "anyGloss": 1354
+      },
+      "note": "Alexandrinus only in this pin. Compare witness-specific morphology and acquire the Vaticanus text separately."
+    },
+    {
+      "id": "swete:010",
+      "work": "010",
+      "name": "Ruth",
+      "abbr": "Ruth",
+      "editionSuffix": "grc1",
+      "annotations": "ruth",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": true,
+      "status": "ok",
+      "chapters": 4,
+      "verses": 85,
+      "recognizedWords": 2027,
+      "unrecognizedGreekChunks": 0,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 1801,
+        "lowConfidence": 4,
+        "dictionaryGlosses": 1793,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1793,
+        "missingMorphology": 222,
+        "missingDictionaryGloss": 8,
+        "distinctLexemes": 320
+      },
+      "pooled": {
+        "tagged": 1831,
+        "lowConfidence": 4,
+        "dictionaryGlosses": 1822,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1822,
+        "missingMorphology": 192,
+        "missingDictionaryGloss": 9,
+        "distinctLexemes": 322
+      },
+      "pooledGain": {
+        "tagged": 30,
+        "dictionaryGlosses": 29,
+        "anyGloss": 29
+      },
+      "note": "Validation holdback (narrative). Review before release."
+    },
+    {
+      "id": "swete:011",
+      "work": "011",
+      "name": "1 Kingdoms",
+      "abbr": "1Kgd",
+      "editionSuffix": "grc1",
+      "annotations": "1-samuel",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 31,
+      "verses": 769,
+      "recognizedWords": 19680,
+      "unrecognizedGreekChunks": 21,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 17919,
+        "lowConfidence": 37,
+        "dictionaryGlosses": 17862,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 17862,
+        "missingMorphology": 1724,
+        "missingDictionaryGloss": 57,
+        "distinctLexemes": 1156
+      },
+      "pooled": {
+        "tagged": 18096,
+        "lowConfidence": 37,
+        "dictionaryGlosses": 18033,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 18033,
+        "missingMorphology": 1547,
+        "missingDictionaryGloss": 63,
+        "distinctLexemes": 1177
+      },
+      "pooledGain": {
+        "tagged": 177,
+        "dictionaryGlosses": 171,
+        "anyGloss": 171
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:012",
+      "work": "012",
+      "name": "2 Kingdoms",
+      "abbr": "2Kgd",
+      "editionSuffix": "grc1",
+      "annotations": "2-samuel",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 24,
+      "verses": 695,
+      "recognizedWords": 17653,
+      "unrecognizedGreekChunks": 28,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 15600,
+        "lowConfidence": 20,
+        "dictionaryGlosses": 15525,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 15525,
+        "missingMorphology": 2033,
+        "missingDictionaryGloss": 75,
+        "distinctLexemes": 1227
+      },
+      "pooled": {
+        "tagged": 15795,
+        "lowConfidence": 20,
+        "dictionaryGlosses": 15713,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 15713,
+        "missingMorphology": 1838,
+        "missingDictionaryGloss": 82,
+        "distinctLexemes": 1256
+      },
+      "pooledGain": {
+        "tagged": 195,
+        "dictionaryGlosses": 188,
+        "anyGloss": 188
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:013",
+      "work": "013",
+      "name": "3 Kingdoms",
+      "abbr": "3Kgd",
+      "editionSuffix": "grc1",
+      "annotations": "1-kings",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 22,
+      "verses": 830,
+      "recognizedWords": 20236,
+      "unrecognizedGreekChunks": 27,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 17820,
+        "lowConfidence": 19,
+        "dictionaryGlosses": 17709,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 17709,
+        "missingMorphology": 2397,
+        "missingDictionaryGloss": 111,
+        "distinctLexemes": 1224
+      },
+      "pooled": {
+        "tagged": 18057,
+        "lowConfidence": 19,
+        "dictionaryGlosses": 17941,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 17941,
+        "missingMorphology": 2160,
+        "missingDictionaryGloss": 116,
+        "distinctLexemes": 1254
+      },
+      "pooledGain": {
+        "tagged": 237,
+        "dictionaryGlosses": 232,
+        "anyGloss": 232
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:014",
+      "work": "014",
+      "name": "4 Kingdoms",
+      "abbr": "4Kgd",
+      "editionSuffix": "grc1",
+      "annotations": "2-kings",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 25,
+      "verses": 721,
+      "recognizedWords": 18281,
+      "unrecognizedGreekChunks": 32,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 16379,
+        "lowConfidence": 31,
+        "dictionaryGlosses": 16296,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 16296,
+        "missingMorphology": 1871,
+        "missingDictionaryGloss": 83,
+        "distinctLexemes": 1108
+      },
+      "pooled": {
+        "tagged": 16550,
+        "lowConfidence": 31,
+        "dictionaryGlosses": 16464,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 16464,
+        "missingMorphology": 1700,
+        "missingDictionaryGloss": 86,
+        "distinctLexemes": 1128
+      },
+      "pooledGain": {
+        "tagged": 171,
+        "dictionaryGlosses": 168,
+        "anyGloss": 168
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:015",
+      "work": "015",
+      "name": "1 Chronicles",
+      "abbr": "1Chr",
+      "editionSuffix": "grc1",
+      "annotations": "1-chronicles",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 29,
+      "verses": 922,
+      "recognizedWords": 15930,
+      "unrecognizedGreekChunks": 25,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 12932,
+        "lowConfidence": 10,
+        "dictionaryGlosses": 12826,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 12826,
+        "missingMorphology": 2988,
+        "missingDictionaryGloss": 106,
+        "distinctLexemes": 968
+      },
+      "pooled": {
+        "tagged": 13101,
+        "lowConfidence": 10,
+        "dictionaryGlosses": 12989,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 12989,
+        "missingMorphology": 2819,
+        "missingDictionaryGloss": 112,
+        "distinctLexemes": 990
+      },
+      "pooledGain": {
+        "tagged": 169,
+        "dictionaryGlosses": 163,
+        "anyGloss": 163
+      },
+      "note": "Low automatic coverage. Review divergence and versification before release."
+    },
+    {
+      "id": "swete:016",
+      "work": "016",
+      "name": "2 Chronicles",
+      "abbr": "2Chr",
+      "editionSuffix": "grc1",
+      "annotations": "2-chronicles",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 36,
+      "verses": 827,
+      "recognizedWords": 21043,
+      "unrecognizedGreekChunks": 10,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 19194,
+        "lowConfidence": 38,
+        "dictionaryGlosses": 19100,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 19100,
+        "missingMorphology": 1811,
+        "missingDictionaryGloss": 94,
+        "distinctLexemes": 1285
+      },
+      "pooled": {
+        "tagged": 19345,
+        "lowConfidence": 38,
+        "dictionaryGlosses": 19247,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 19247,
+        "missingMorphology": 1660,
+        "missingDictionaryGloss": 98,
+        "distinctLexemes": 1305
+      },
+      "pooledGain": {
+        "tagged": 151,
+        "dictionaryGlosses": 147,
+        "anyGloss": 147
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:017",
+      "work": "017",
+      "name": "1 Esdras",
+      "abbr": "1Esd",
+      "editionSuffix": "grc1",
+      "annotations": "1-esdras",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 9,
+      "verses": 430,
+      "recognizedWords": 8806,
+      "unrecognizedGreekChunks": 3,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 7763,
+        "lowConfidence": 7,
+        "dictionaryGlosses": 7535,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 7535,
+        "missingMorphology": 1036,
+        "missingDictionaryGloss": 228,
+        "distinctLexemes": 1009
+      },
+      "pooled": {
+        "tagged": 7932,
+        "lowConfidence": 7,
+        "dictionaryGlosses": 7698,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 7698,
+        "missingMorphology": 867,
+        "missingDictionaryGloss": 234,
+        "distinctLexemes": 1029
+      },
+      "pooledGain": {
+        "tagged": 169,
+        "dictionaryGlosses": 163,
+        "anyGloss": 163
+      },
+      "note": "Separate work from 2 Esdras. No WLC counterpart."
+    },
+    {
+      "id": "swete:018",
+      "work": "018",
+      "name": "2 Esdras",
+      "abbr": "2Esd",
+      "editionSuffix": "grc1",
+      "annotations": "2-esdras",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 23,
+      "verses": 649,
+      "recognizedWords": 12664,
+      "unrecognizedGreekChunks": 3,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 11161,
+        "lowConfidence": 21,
+        "dictionaryGlosses": 11026,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 11026,
+        "missingMorphology": 1482,
+        "missingDictionaryGloss": 135,
+        "distinctLexemes": 959
+      },
+      "pooled": {
+        "tagged": 11296,
+        "lowConfidence": 21,
+        "dictionaryGlosses": 11153,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 11153,
+        "missingMorphology": 1347,
+        "missingDictionaryGloss": 143,
+        "distinctLexemes": 972
+      },
+      "pooledGain": {
+        "tagged": 135,
+        "dictionaryGlosses": 127,
+        "anyGloss": 127
+      },
+      "note": "Single Swete work. Map openings separately to Ezra and Nehemiah if offering Hebrew switching."
+    },
+    {
+      "id": "swete:019",
+      "work": "019",
+      "name": "Esther",
+      "abbr": "Esth",
+      "editionSuffix": "grc1",
+      "annotations": "esther-greek",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 11,
+      "verses": 266,
+      "recognizedWords": 5831,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 5410,
+        "lowConfidence": 6,
+        "dictionaryGlosses": 5196,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 5196,
+        "missingMorphology": 415,
+        "missingDictionaryGloss": 214,
+        "distinctLexemes": 899
+      },
+      "pooled": {
+        "tagged": 5465,
+        "lowConfidence": 6,
+        "dictionaryGlosses": 5251,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 5251,
+        "missingMorphology": 360,
+        "missingDictionaryGloss": 214,
+        "distinctLexemes": 909
+      },
+      "pooledGain": {
+        "tagged": 55,
+        "dictionaryGlosses": 55,
+        "anyGloss": 55
+      },
+      "note": "Keep the prologue and Greek additions in their native order. Chapter numbers differ from reader indices."
+    },
+    {
+      "id": "swete:020",
+      "work": "020",
+      "name": "Judith",
+      "abbr": "Jdt",
+      "editionSuffix": "grc1",
+      "annotations": "judith",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": true,
+      "status": "ok",
+      "chapters": 16,
+      "verses": 339,
+      "recognizedWords": 9072,
+      "unrecognizedGreekChunks": 6,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 8554,
+        "lowConfidence": 20,
+        "dictionaryGlosses": 8451,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 8451,
+        "missingMorphology": 498,
+        "missingDictionaryGloss": 103,
+        "distinctLexemes": 1183
+      },
+      "pooled": {
+        "tagged": 8604,
+        "lowConfidence": 20,
+        "dictionaryGlosses": 8500,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 8500,
+        "missingMorphology": 448,
+        "missingDictionaryGloss": 104,
+        "distinctLexemes": 1190
+      },
+      "pooledGain": {
+        "tagged": 50,
+        "dictionaryGlosses": 49,
+        "anyGloss": 49
+      },
+      "note": "Validation holdback (Greek-only). Review before release."
+    },
+    {
+      "id": "swete:021",
+      "work": "021",
+      "name": "Tobit",
+      "abbr": "Tob",
+      "editionSuffix": "grc1",
+      "annotations": "tobit",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 14,
+      "verses": 243,
+      "recognizedWords": 5445,
+      "unrecognizedGreekChunks": 3,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 4943,
+        "lowConfidence": 10,
+        "dictionaryGlosses": 4877,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 4877,
+        "missingMorphology": 492,
+        "missingDictionaryGloss": 66,
+        "distinctLexemes": 706
+      },
+      "pooled": {
+        "tagged": 5089,
+        "lowConfidence": 10,
+        "dictionaryGlosses": 5018,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 5018,
+        "missingMorphology": 346,
+        "missingDictionaryGloss": 71,
+        "distinctLexemes": 722
+      },
+      "pooledGain": {
+        "tagged": 146,
+        "dictionaryGlosses": 141,
+        "anyGloss": 141
+      },
+      "note": "Check the Vaticanus/Alexandrinus rendition against the separate Sinaiticus text and analyses."
+    },
+    {
+      "id": "swete:023",
+      "work": "023",
+      "name": "1 Maccabees",
+      "abbr": "1Macc",
+      "editionSuffix": "grc1",
+      "annotations": "1-maccabees",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 16,
+      "verses": 921,
+      "recognizedWords": 18293,
+      "unrecognizedGreekChunks": 5,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 16904,
+        "lowConfidence": 36,
+        "dictionaryGlosses": 16420,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 16420,
+        "missingMorphology": 1353,
+        "missingDictionaryGloss": 484,
+        "distinctLexemes": 1486
+      },
+      "pooled": {
+        "tagged": 17168,
+        "lowConfidence": 36,
+        "dictionaryGlosses": 16674,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 16674,
+        "missingMorphology": 1089,
+        "missingDictionaryGloss": 494,
+        "distinctLexemes": 1514
+      },
+      "pooledGain": {
+        "tagged": 264,
+        "dictionaryGlosses": 254,
+        "anyGloss": 254
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:024",
+      "work": "024",
+      "name": "2 Maccabees",
+      "abbr": "2Macc",
+      "editionSuffix": "grc1",
+      "annotations": "2-maccabees",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 15,
+      "verses": 553,
+      "recognizedWords": 11849,
+      "unrecognizedGreekChunks": 3,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 10964,
+        "lowConfidence": 17,
+        "dictionaryGlosses": 10046,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 10046,
+        "missingMorphology": 868,
+        "missingDictionaryGloss": 918,
+        "distinctLexemes": 2146
+      },
+      "pooled": {
+        "tagged": 11061,
+        "lowConfidence": 17,
+        "dictionaryGlosses": 10139,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 10139,
+        "missingMorphology": 771,
+        "missingDictionaryGloss": 922,
+        "distinctLexemes": 2153
+      },
+      "pooledGain": {
+        "tagged": 97,
+        "dictionaryGlosses": 93,
+        "anyGloss": 93
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:025",
+      "work": "025",
+      "name": "3 Maccabees",
+      "abbr": "3Macc",
+      "editionSuffix": "grc1",
+      "annotations": "3-maccabees",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 7,
+      "verses": 227,
+      "recognizedWords": 5059,
+      "unrecognizedGreekChunks": 3,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 4751,
+        "lowConfidence": 11,
+        "dictionaryGlosses": 4328,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 4328,
+        "missingMorphology": 297,
+        "missingDictionaryGloss": 423,
+        "distinctLexemes": 1341
+      },
+      "pooled": {
+        "tagged": 4801,
+        "lowConfidence": 11,
+        "dictionaryGlosses": 4377,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 4377,
+        "missingMorphology": 247,
+        "missingDictionaryGloss": 424,
+        "distinctLexemes": 1349
+      },
+      "pooledGain": {
+        "tagged": 50,
+        "dictionaryGlosses": 49,
+        "anyGloss": 49
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:026",
+      "work": "026",
+      "name": "4 Maccabees",
+      "abbr": "4Macc",
+      "editionSuffix": "grc1",
+      "annotations": "4-maccabees",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 18,
+      "verses": 481,
+      "recognizedWords": 7889,
+      "unrecognizedGreekChunks": 20,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 6759,
+        "lowConfidence": 12,
+        "dictionaryGlosses": 6191,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 6191,
+        "missingMorphology": 1118,
+        "missingDictionaryGloss": 568,
+        "distinctLexemes": 1329
+      },
+      "pooled": {
+        "tagged": 6950,
+        "lowConfidence": 12,
+        "dictionaryGlosses": 6380,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 6380,
+        "missingMorphology": 927,
+        "missingDictionaryGloss": 570,
+        "distinctLexemes": 1358
+      },
+      "pooledGain": {
+        "tagged": 191,
+        "dictionaryGlosses": 189,
+        "anyGloss": 189
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:027",
+      "work": "027",
+      "name": "Psalms",
+      "abbr": "Ps",
+      "editionSuffix": "grc1",
+      "annotations": "psalms-lxx",
+      "state": "released",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 151,
+      "verses": 2509,
+      "recognizedWords": 34231,
+      "unrecognizedGreekChunks": 9,
+      "headingWords": 273,
+      "baseline": {
+        "tagged": 32900,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 32900,
+        "contextOnlyGlosses": 643,
+        "anyGloss": 33543,
+        "missingMorphology": 1331,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 2008
+      },
+      "pooled": {
+        "tagged": 33168,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 33155,
+        "contextOnlyGlosses": 467,
+        "anyGloss": 33622,
+        "missingMorphology": 1063,
+        "missingDictionaryGloss": 13,
+        "distinctLexemes": 2023
+      },
+      "pooledGain": {
+        "tagged": 268,
+        "dictionaryGlosses": 255,
+        "anyGloss": 79
+      },
+      "note": "Released pilot. Direct reader verses exclude five nested TEI verse elements in the Psalm 3 headings. Preserve Psalm 151."
+    },
+    {
+      "id": "swete:028",
+      "work": "028",
+      "name": "Odes",
+      "abbr": "Odes",
+      "editionSuffix": "grc1",
+      "annotations": "odes",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 15,
+      "verses": 276,
+      "recognizedWords": 4159,
+      "unrecognizedGreekChunks": 2,
+      "headingWords": 34,
+      "baseline": {
+        "tagged": 3905,
+        "lowConfidence": 11,
+        "dictionaryGlosses": 3881,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 3881,
+        "missingMorphology": 243,
+        "missingDictionaryGloss": 24,
+        "distinctLexemes": 787
+      },
+      "pooled": {
+        "tagged": 3971,
+        "lowConfidence": 11,
+        "dictionaryGlosses": 3945,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 3945,
+        "missingMorphology": 177,
+        "missingDictionaryGloss": 26,
+        "distinctLexemes": 800
+      },
+      "pooledGain": {
+        "tagged": 66,
+        "dictionaryGlosses": 64,
+        "anyGloss": 64
+      },
+      "note": "Parser supports Odes IVa/IVb labels and verseless Ode XIV lines. Review before release."
+    },
+    {
+      "id": "swete:029",
+      "work": "029",
+      "name": "Proverbs",
+      "abbr": "Prov",
+      "editionSuffix": "grc1",
+      "annotations": "proverbs",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 29,
+      "verses": 928,
+      "recognizedWords": 11056,
+      "unrecognizedGreekChunks": 29,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 10613,
+        "lowConfidence": 24,
+        "dictionaryGlosses": 10455,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 10455,
+        "missingMorphology": 419,
+        "missingDictionaryGloss": 158,
+        "distinctLexemes": 1685
+      },
+      "pooled": {
+        "tagged": 10716,
+        "lowConfidence": 24,
+        "dictionaryGlosses": 10553,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 10553,
+        "missingMorphology": 316,
+        "missingDictionaryGloss": 163,
+        "distinctLexemes": 1697
+      },
+      "pooledGain": {
+        "tagged": 103,
+        "dictionaryGlosses": 98,
+        "anyGloss": 98
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:030",
+      "work": "030",
+      "name": "Ecclesiastes",
+      "abbr": "Eccl",
+      "editionSuffix": null,
+      "annotations": "ecclesiastes",
+      "state": "blocked",
+      "blockReason": "source",
+      "holdback": false,
+      "status": "blocked",
+      "chapters": null,
+      "verses": null,
+      "recognizedWords": null,
+      "unrecognizedGreekChunks": null,
+      "headingWords": null,
+      "baseline": null,
+      "pooled": null,
+      "pooledGain": null,
+      "note": "CTS metadata only. A pinned Swete transcription must be acquired."
+    },
+    {
+      "id": "swete:031",
+      "work": "031",
+      "name": "Song of Songs",
+      "abbr": "Song",
+      "editionSuffix": "grc1",
+      "annotations": "song-of-solomon",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 8,
+      "verses": 116,
+      "recognizedWords": 1987,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 1826,
+        "lowConfidence": 7,
+        "dictionaryGlosses": 1810,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1810,
+        "missingMorphology": 154,
+        "missingDictionaryGloss": 16,
+        "distinctLexemes": 453
+      },
+      "pooled": {
+        "tagged": 1864,
+        "lowConfidence": 7,
+        "dictionaryGlosses": 1847,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1847,
+        "missingMorphology": 116,
+        "missingDictionaryGloss": 17,
+        "distinctLexemes": 462
+      },
+      "pooledGain": {
+        "tagged": 38,
+        "dictionaryGlosses": 37,
+        "anyGloss": 37
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:032",
+      "work": "032",
+      "name": "Job",
+      "abbr": "Job",
+      "editionSuffix": "grc1",
+      "annotations": "job-lxx",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 42,
+      "verses": 1077,
+      "recognizedWords": 13491,
+      "unrecognizedGreekChunks": 11,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 12433,
+        "lowConfidence": 47,
+        "dictionaryGlosses": 12252,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 12252,
+        "missingMorphology": 1011,
+        "missingDictionaryGloss": 181,
+        "distinctLexemes": 1772
+      },
+      "pooled": {
+        "tagged": 12615,
+        "lowConfidence": 47,
+        "dictionaryGlosses": 12433,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 12433,
+        "missingMorphology": 829,
+        "missingDictionaryGloss": 182,
+        "distinctLexemes": 1787
+      },
+      "pooledGain": {
+        "tagged": 182,
+        "dictionaryGlosses": 181,
+        "anyGloss": 181
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:033",
+      "work": "033",
+      "name": "Wisdom of Solomon",
+      "abbr": "Wis",
+      "editionSuffix": "grc1",
+      "annotations": "wisdom",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 19,
+      "verses": 424,
+      "recognizedWords": 6727,
+      "unrecognizedGreekChunks": 2,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 6252,
+        "lowConfidence": 14,
+        "dictionaryGlosses": 5896,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 5896,
+        "missingMorphology": 461,
+        "missingDictionaryGloss": 356,
+        "distinctLexemes": 1604
+      },
+      "pooled": {
+        "tagged": 6333,
+        "lowConfidence": 14,
+        "dictionaryGlosses": 5976,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 5976,
+        "missingMorphology": 380,
+        "missingDictionaryGloss": 357,
+        "distinctLexemes": 1614
+      },
+      "pooledGain": {
+        "tagged": 81,
+        "dictionaryGlosses": 80,
+        "anyGloss": 80
+      },
+      "note": "Pinned TEI chapter labels jump from 14 to 16 and end at 20. Verify against the print edition before mapping."
+    },
+    {
+      "id": "swete:034",
+      "work": "034",
+      "name": "Sirach",
+      "abbr": "Sir",
+      "editionSuffix": "grc2",
+      "annotations": "sirach",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 51,
+      "verses": 1369,
+      "recognizedWords": 18414,
+      "unrecognizedGreekChunks": 16,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 17018,
+        "lowConfidence": 67,
+        "dictionaryGlosses": 16644,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 16644,
+        "missingMorphology": 1329,
+        "missingDictionaryGloss": 374,
+        "distinctLexemes": 2150
+      },
+      "pooled": {
+        "tagged": 17336,
+        "lowConfidence": 67,
+        "dictionaryGlosses": 16935,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 16935,
+        "missingMorphology": 1011,
+        "missingDictionaryGloss": 401,
+        "distinctLexemes": 2181
+      },
+      "pooledGain": {
+        "tagged": 318,
+        "dictionaryGlosses": 291,
+        "anyGloss": 291
+      },
+      "note": "Swete is grc2. The grc1 file is Hart’s Codex 248 transcription."
+    },
+    {
+      "id": "swete:035",
+      "work": "035",
+      "name": "Psalms of Solomon",
+      "abbr": "PsSol",
+      "editionSuffix": "grc1",
+      "annotations": "psalms-of-solomon",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 18,
+      "verses": 332,
+      "recognizedWords": 4823,
+      "unrecognizedGreekChunks": 5,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 4157,
+        "lowConfidence": 15,
+        "dictionaryGlosses": 4141,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 4141,
+        "missingMorphology": 651,
+        "missingDictionaryGloss": 16,
+        "distinctLexemes": 658
+      },
+      "pooled": {
+        "tagged": 4417,
+        "lowConfidence": 15,
+        "dictionaryGlosses": 4399,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 4399,
+        "missingMorphology": 391,
+        "missingDictionaryGloss": 18,
+        "distinctLexemes": 709
+      },
+      "pooledGain": {
+        "tagged": 260,
+        "dictionaryGlosses": 258,
+        "anyGloss": 258
+      },
+      "note": "Low automatic coverage. Review verse segmentation and source differences."
+    },
+    {
+      "id": "swete:036",
+      "work": "036",
+      "name": "Hosea",
+      "abbr": "Hos",
+      "editionSuffix": "grc1",
+      "annotations": "hosea",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 14,
+      "verses": 197,
+      "recognizedWords": 3915,
+      "unrecognizedGreekChunks": 0,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 3730,
+        "lowConfidence": 12,
+        "dictionaryGlosses": 3716,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 3716,
+        "missingMorphology": 173,
+        "missingDictionaryGloss": 14,
+        "distinctLexemes": 738
+      },
+      "pooled": {
+        "tagged": 3779,
+        "lowConfidence": 12,
+        "dictionaryGlosses": 3765,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 3765,
+        "missingMorphology": 124,
+        "missingDictionaryGloss": 14,
+        "distinctLexemes": 745
+      },
+      "pooledGain": {
+        "tagged": 49,
+        "dictionaryGlosses": 49,
+        "anyGloss": 49
+      },
+      "note": "Native chapter identity before adding any Hebrew counterpart map."
+    },
+    {
+      "id": "swete:037",
+      "work": "037",
+      "name": "Amos",
+      "abbr": "Amos",
+      "editionSuffix": "grc1",
+      "annotations": "amos",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 9,
+      "verses": 146,
+      "recognizedWords": 3198,
+      "unrecognizedGreekChunks": 2,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 2976,
+        "lowConfidence": 7,
+        "dictionaryGlosses": 2964,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 2964,
+        "missingMorphology": 215,
+        "missingDictionaryGloss": 12,
+        "distinctLexemes": 621
+      },
+      "pooled": {
+        "tagged": 3027,
+        "lowConfidence": 7,
+        "dictionaryGlosses": 3015,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 3015,
+        "missingMorphology": 164,
+        "missingDictionaryGloss": 12,
+        "distinctLexemes": 636
+      },
+      "pooledGain": {
+        "tagged": 51,
+        "dictionaryGlosses": 51,
+        "anyGloss": 51
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:038",
+      "work": "038",
+      "name": "Micah",
+      "abbr": "Mic",
+      "editionSuffix": "grc1",
+      "annotations": "micah",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 7,
+      "verses": 105,
+      "recognizedWords": 2341,
+      "unrecognizedGreekChunks": 2,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 2150,
+        "lowConfidence": 4,
+        "dictionaryGlosses": 2141,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 2141,
+        "missingMorphology": 187,
+        "missingDictionaryGloss": 9,
+        "distinctLexemes": 538
+      },
+      "pooled": {
+        "tagged": 2199,
+        "lowConfidence": 4,
+        "dictionaryGlosses": 2190,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 2190,
+        "missingMorphology": 138,
+        "missingDictionaryGloss": 9,
+        "distinctLexemes": 546
+      },
+      "pooledGain": {
+        "tagged": 49,
+        "dictionaryGlosses": 49,
+        "anyGloss": 49
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:039",
+      "work": "039",
+      "name": "Joel",
+      "abbr": "Joel",
+      "editionSuffix": "grc1",
+      "annotations": "joel",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 3,
+      "verses": 73,
+      "recognizedWords": 1573,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 1462,
+        "lowConfidence": 2,
+        "dictionaryGlosses": 1455,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1455,
+        "missingMorphology": 109,
+        "missingDictionaryGloss": 7,
+        "distinctLexemes": 393
+      },
+      "pooled": {
+        "tagged": 1487,
+        "lowConfidence": 2,
+        "dictionaryGlosses": 1480,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1480,
+        "missingMorphology": 84,
+        "missingDictionaryGloss": 7,
+        "distinctLexemes": 399
+      },
+      "pooledGain": {
+        "tagged": 25,
+        "dictionaryGlosses": 25,
+        "anyGloss": 25
+      },
+      "note": "Preserve the three Swete chapter labels. Review the Hebrew chapter boundaries separately."
+    },
+    {
+      "id": "swete:040",
+      "work": "040",
+      "name": "Obadiah",
+      "abbr": "Obad",
+      "editionSuffix": "grc1",
+      "annotations": "obadiah",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 1,
+      "verses": 21,
+      "recognizedWords": 454,
+      "unrecognizedGreekChunks": 0,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 416,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 414,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 414,
+        "missingMorphology": 38,
+        "missingDictionaryGloss": 2,
+        "distinctLexemes": 159
+      },
+      "pooled": {
+        "tagged": 426,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 424,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 424,
+        "missingMorphology": 28,
+        "missingDictionaryGloss": 2,
+        "distinctLexemes": 162
+      },
+      "pooledGain": {
+        "tagged": 10,
+        "dictionaryGlosses": 10,
+        "anyGloss": 10
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:041",
+      "work": "041",
+      "name": "Jonah",
+      "abbr": "Jon",
+      "editionSuffix": "grc1",
+      "annotations": "jonah",
+      "state": "released",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 4,
+      "verses": 48,
+      "recognizedWords": 1080,
+      "unrecognizedGreekChunks": 0,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 1080,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1080,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1080,
+        "missingMorphology": 0,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 281
+      },
+      "pooled": {
+        "tagged": 1080,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1080,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1080,
+        "missingMorphology": 0,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 281
+      },
+      "pooledGain": {
+        "tagged": 0,
+        "dictionaryGlosses": 0,
+        "anyGloss": 0
+      },
+      "note": "Released with reviewed morphology, glosses, and WLC chapter switching."
+    },
+    {
+      "id": "swete:042",
+      "work": "042",
+      "name": "Nahum",
+      "abbr": "Nah",
+      "editionSuffix": "grc1",
+      "annotations": "nahum",
+      "state": "released",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 3,
+      "verses": 48,
+      "recognizedWords": 931,
+      "unrecognizedGreekChunks": 0,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 931,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 931,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 931,
+        "missingMorphology": 0,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 365
+      },
+      "pooled": {
+        "tagged": 931,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 931,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 931,
+        "missingMorphology": 0,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 365
+      },
+      "pooledGain": {
+        "tagged": 0,
+        "dictionaryGlosses": 0,
+        "anyGloss": 0
+      },
+      "note": "Released with reviewed morphology, glosses, and anchored WLC switching."
+    },
+    {
+      "id": "swete:043",
+      "work": "043",
+      "name": "Habakkuk",
+      "abbr": "Hab",
+      "editionSuffix": "grc1",
+      "annotations": "habakkuk",
+      "state": "released",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 3,
+      "verses": 56,
+      "recognizedWords": 1091,
+      "unrecognizedGreekChunks": 0,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 1090,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1090,
+        "contextOnlyGlosses": 1,
+        "anyGloss": 1091,
+        "missingMorphology": 1,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 407
+      },
+      "pooled": {
+        "tagged": 1090,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1090,
+        "contextOnlyGlosses": 1,
+        "anyGloss": 1091,
+        "missingMorphology": 1,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 407
+      },
+      "pooledGain": {
+        "tagged": 0,
+        "dictionaryGlosses": 0,
+        "anyGloss": 0
+      },
+      "note": "Released with reviewed morphology, glosses, and WLC chapter switching."
+    },
+    {
+      "id": "swete:044",
+      "work": "044",
+      "name": "Zephaniah",
+      "abbr": "Zeph",
+      "editionSuffix": "grc1",
+      "annotations": "zephaniah",
+      "state": "released",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 3,
+      "verses": 51,
+      "recognizedWords": 1223,
+      "unrecognizedGreekChunks": 0,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 1223,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1223,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1223,
+        "missingMorphology": 0,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 376
+      },
+      "pooled": {
+        "tagged": 1223,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1223,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1223,
+        "missingMorphology": 0,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 376
+      },
+      "pooledGain": {
+        "tagged": 0,
+        "dictionaryGlosses": 0,
+        "anyGloss": 0
+      },
+      "note": "Released with complete morphology and glosses and anchored WLC switching."
+    },
+    {
+      "id": "swete:045",
+      "work": "045",
+      "name": "Haggai",
+      "abbr": "Hag",
+      "editionSuffix": "grc1",
+      "annotations": "haggai",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": true,
+      "status": "ok",
+      "chapters": 2,
+      "verses": 37,
+      "recognizedWords": 948,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 885,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 874,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 874,
+        "missingMorphology": 63,
+        "missingDictionaryGloss": 11,
+        "distinctLexemes": 218
+      },
+      "pooled": {
+        "tagged": 898,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 887,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 887,
+        "missingMorphology": 50,
+        "missingDictionaryGloss": 11,
+        "distinctLexemes": 221
+      },
+      "pooledGain": {
+        "tagged": 13,
+        "dictionaryGlosses": 13,
+        "anyGloss": 13
+      },
+      "note": "Validation holdback (short prophetic). Check the two unaligned verses and chapter boundaries against WLC."
+    },
+    {
+      "id": "swete:046",
+      "work": "046",
+      "name": "Zechariah",
+      "abbr": "Zech",
+      "editionSuffix": "grc1",
+      "annotations": "zechariah",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 14,
+      "verses": 210,
+      "recognizedWords": 4951,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 4621,
+        "lowConfidence": 8,
+        "dictionaryGlosses": 4608,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 4608,
+        "missingMorphology": 322,
+        "missingDictionaryGloss": 13,
+        "distinctLexemes": 739
+      },
+      "pooled": {
+        "tagged": 4686,
+        "lowConfidence": 8,
+        "dictionaryGlosses": 4672,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 4672,
+        "missingMorphology": 257,
+        "missingDictionaryGloss": 14,
+        "distinctLexemes": 748
+      },
+      "pooledGain": {
+        "tagged": 65,
+        "dictionaryGlosses": 64,
+        "anyGloss": 64
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:047",
+      "work": "047",
+      "name": "Malachi",
+      "abbr": "Mal",
+      "editionSuffix": "grc1",
+      "annotations": "malachi",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 4,
+      "verses": 55,
+      "recognizedWords": 1404,
+      "unrecognizedGreekChunks": 6,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 1288,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1282,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1282,
+        "missingMorphology": 116,
+        "missingDictionaryGloss": 6,
+        "distinctLexemes": 296
+      },
+      "pooled": {
+        "tagged": 1312,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1306,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1306,
+        "missingMorphology": 92,
+        "missingDictionaryGloss": 6,
+        "distinctLexemes": 305
+      },
+      "pooledGain": {
+        "tagged": 24,
+        "dictionaryGlosses": 24,
+        "anyGloss": 24
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:048",
+      "work": "048",
+      "name": "Isaiah",
+      "abbr": "Isa",
+      "editionSuffix": "grc1",
+      "annotations": "isaiah",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 66,
+      "verses": 1276,
+      "recognizedWords": 26917,
+      "unrecognizedGreekChunks": 15,
+      "headingWords": 13,
+      "baseline": {
+        "tagged": 25142,
+        "lowConfidence": 78,
+        "dictionaryGlosses": 24983,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 24983,
+        "missingMorphology": 1697,
+        "missingDictionaryGloss": 159,
+        "distinctLexemes": 2058
+      },
+      "pooled": {
+        "tagged": 25548,
+        "lowConfidence": 78,
+        "dictionaryGlosses": 25383,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 25383,
+        "missingMorphology": 1291,
+        "missingDictionaryGloss": 165,
+        "distinctLexemes": 2076
+      },
+      "pooledGain": {
+        "tagged": 406,
+        "dictionaryGlosses": 400,
+        "anyGloss": 400
+      },
+      "note": "Parser handles 32:head as a heading on 32:1. The grc2 file is Ottley’s edition. Review before release."
+    },
+    {
+      "id": "swete:049",
+      "work": "049",
+      "name": "Jeremiah",
+      "abbr": "Jer",
+      "editionSuffix": "grc1",
+      "annotations": "jeremiah-lxx",
+      "state": "released",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 52,
+      "verses": 1293,
+      "recognizedWords": 28777,
+      "unrecognizedGreekChunks": 5,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 27570,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 27570,
+        "contextOnlyGlosses": 635,
+        "anyGloss": 28205,
+        "missingMorphology": 1207,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 1875
+      },
+      "pooled": {
+        "tagged": 27720,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 27719,
+        "contextOnlyGlosses": 541,
+        "anyGloss": 28260,
+        "missingMorphology": 1057,
+        "missingDictionaryGloss": 1,
+        "distinctLexemes": 1890
+      },
+      "pooledGain": {
+        "tagged": 150,
+        "dictionaryGlosses": 149,
+        "anyGloss": 55
+      },
+      "note": "Released pilot. Retain its displaced oracles and chapter-opening Hebrew mapping."
+    },
+    {
+      "id": "swete:050",
+      "work": "050",
+      "name": "Baruch",
+      "abbr": "Bar",
+      "editionSuffix": "grc1",
+      "annotations": "baruch",
+      "state": "released",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 5,
+      "verses": 141,
+      "recognizedWords": 2588,
+      "unrecognizedGreekChunks": 0,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 2459,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 2459,
+        "contextOnlyGlosses": 129,
+        "anyGloss": 2588,
+        "missingMorphology": 129,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 478
+      },
+      "pooled": {
+        "tagged": 2478,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 2478,
+        "contextOnlyGlosses": 110,
+        "anyGloss": 2588,
+        "missingMorphology": 110,
+        "missingDictionaryGloss": 0,
+        "distinctLexemes": 483
+      },
+      "pooledGain": {
+        "tagged": 19,
+        "dictionaryGlosses": 19,
+        "anyGloss": 0
+      },
+      "note": "Released LXX-only work with native chapter and verse labels."
+    },
+    {
+      "id": "swete:051",
+      "work": "051",
+      "name": "Lamentations",
+      "abbr": "Lam",
+      "editionSuffix": "grc1",
+      "annotations": "lamentations",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 5,
+      "verses": 150,
+      "recognizedWords": 2279,
+      "unrecognizedGreekChunks": 80,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 2067,
+        "lowConfidence": 9,
+        "dictionaryGlosses": 2065,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 2065,
+        "missingMorphology": 203,
+        "missingDictionaryGloss": 2,
+        "distinctLexemes": 519
+      },
+      "pooled": {
+        "tagged": 2116,
+        "lowConfidence": 9,
+        "dictionaryGlosses": 2114,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 2114,
+        "missingMorphology": 154,
+        "missingDictionaryGloss": 2,
+        "distinctLexemes": 531
+      },
+      "pooledGain": {
+        "tagged": 49,
+        "dictionaryGlosses": 49,
+        "anyGloss": 49
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:052",
+      "work": "052",
+      "name": "Letter of Jeremiah",
+      "abbr": "EpJer",
+      "editionSuffix": "grc1",
+      "annotations": "letter-of-jeremiah",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 1,
+      "verses": 72,
+      "recognizedWords": 1260,
+      "unrecognizedGreekChunks": 2,
+      "headingWords": 23,
+      "baseline": {
+        "tagged": 1068,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1031,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1031,
+        "missingMorphology": 192,
+        "missingDictionaryGloss": 37,
+        "distinctLexemes": 322
+      },
+      "pooled": {
+        "tagged": 1110,
+        "lowConfidence": 0,
+        "dictionaryGlosses": 1072,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1072,
+        "missingMorphology": 150,
+        "missingDictionaryGloss": 38,
+        "distinctLexemes": 331
+      },
+      "pooledGain": {
+        "tagged": 42,
+        "dictionaryGlosses": 41,
+        "anyGloss": 41
+      },
+      "note": "Parser supports chapterless native references (72 verses + superscription). Review before release."
+    },
+    {
+      "id": "swete:053",
+      "work": "053",
+      "name": "Ezekiel",
+      "abbr": "Ezek",
+      "editionSuffix": "grc1",
+      "annotations": "ezekiel",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 48,
+      "verses": 1262,
+      "recognizedWords": 29361,
+      "unrecognizedGreekChunks": 17,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 27932,
+        "lowConfidence": 62,
+        "dictionaryGlosses": 27749,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 27749,
+        "missingMorphology": 1367,
+        "missingDictionaryGloss": 183,
+        "distinctLexemes": 1791
+      },
+      "pooled": {
+        "tagged": 28086,
+        "lowConfidence": 62,
+        "dictionaryGlosses": 27901,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 27901,
+        "missingMorphology": 1213,
+        "missingDictionaryGloss": 185,
+        "distinctLexemes": 1797
+      },
+      "pooledGain": {
+        "tagged": 154,
+        "dictionaryGlosses": 152,
+        "anyGloss": 152
+      },
+      "note": "Review before release."
+    },
+    {
+      "id": "swete:054",
+      "work": "054",
+      "name": "Susanna (Old Greek)",
+      "abbr": "Sus-OG",
+      "editionSuffix": "grc1",
+      "annotations": "susanna",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 1,
+      "verses": 46,
+      "recognizedWords": 890,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 781,
+        "lowConfidence": 3,
+        "dictionaryGlosses": 769,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 769,
+        "missingMorphology": 106,
+        "missingDictionaryGloss": 12,
+        "distinctLexemes": 253
+      },
+      "pooled": {
+        "tagged": 826,
+        "lowConfidence": 3,
+        "dictionaryGlosses": 814,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 814,
+        "missingMorphology": 61,
+        "missingDictionaryGloss": 12,
+        "distinctLexemes": 264
+      },
+      "pooledGain": {
+        "tagged": 45,
+        "dictionaryGlosses": 45,
+        "anyGloss": 45
+      },
+      "note": "Separate Old Greek work."
+    },
+    {
+      "id": "swete:055",
+      "work": "055",
+      "name": "Susanna (Theodotion)",
+      "abbr": "Sus-Th",
+      "editionSuffix": "grc1",
+      "annotations": "susanna-theodotion",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 1,
+      "verses": 64,
+      "recognizedWords": 1138,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 1054,
+        "lowConfidence": 2,
+        "dictionaryGlosses": 1044,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1044,
+        "missingMorphology": 82,
+        "missingDictionaryGloss": 10,
+        "distinctLexemes": 301
+      },
+      "pooled": {
+        "tagged": 1072,
+        "lowConfidence": 2,
+        "dictionaryGlosses": 1061,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 1061,
+        "missingMorphology": 64,
+        "missingDictionaryGloss": 11,
+        "distinctLexemes": 303
+      },
+      "pooledGain": {
+        "tagged": 18,
+        "dictionaryGlosses": 17,
+        "anyGloss": 17
+      },
+      "note": "Separate Theodotion work."
+    },
+    {
+      "id": "swete:056",
+      "work": "056",
+      "name": "Daniel (Old Greek)",
+      "abbr": "Dan-OG",
+      "editionSuffix": "grc1",
+      "annotations": "daniel",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 12,
+      "verses": 416,
+      "recognizedWords": 10957,
+      "unrecognizedGreekChunks": 2,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 10332,
+        "lowConfidence": 39,
+        "dictionaryGlosses": 10211,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 10211,
+        "missingMorphology": 586,
+        "missingDictionaryGloss": 121,
+        "distinctLexemes": 1184
+      },
+      "pooled": {
+        "tagged": 10478,
+        "lowConfidence": 39,
+        "dictionaryGlosses": 10353,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 10353,
+        "missingMorphology": 440,
+        "missingDictionaryGloss": 125,
+        "distinctLexemes": 1201
+      },
+      "pooledGain": {
+        "tagged": 146,
+        "dictionaryGlosses": 142,
+        "anyGloss": 142
+      },
+      "note": "Separate Old Greek work."
+    },
+    {
+      "id": "swete:057",
+      "work": "057",
+      "name": "Daniel (Theodotion)",
+      "abbr": "Dan-Th",
+      "editionSuffix": "grc1",
+      "annotations": "daniel-theodotion",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 12,
+      "verses": 412,
+      "recognizedWords": 10104,
+      "unrecognizedGreekChunks": 6,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 9482,
+        "lowConfidence": 17,
+        "dictionaryGlosses": 9421,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 9421,
+        "missingMorphology": 605,
+        "missingDictionaryGloss": 61,
+        "distinctLexemes": 997
+      },
+      "pooled": {
+        "tagged": 9562,
+        "lowConfidence": 17,
+        "dictionaryGlosses": 9500,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 9500,
+        "missingMorphology": 525,
+        "missingDictionaryGloss": 62,
+        "distinctLexemes": 1013
+      },
+      "pooledGain": {
+        "tagged": 80,
+        "dictionaryGlosses": 79,
+        "anyGloss": 79
+      },
+      "note": "Separate Theodotion work."
+    },
+    {
+      "id": "swete:058",
+      "work": "058",
+      "name": "Bel and the Dragon (Old Greek)",
+      "abbr": "Bel-OG",
+      "editionSuffix": "grc1",
+      "annotations": "bel-and-the-dragon",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 1,
+      "verses": 35,
+      "recognizedWords": 900,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 797,
+        "lowConfidence": 2,
+        "dictionaryGlosses": 782,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 782,
+        "missingMorphology": 101,
+        "missingDictionaryGloss": 15,
+        "distinctLexemes": 226
+      },
+      "pooled": {
+        "tagged": 815,
+        "lowConfidence": 2,
+        "dictionaryGlosses": 799,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 799,
+        "missingMorphology": 83,
+        "missingDictionaryGloss": 16,
+        "distinctLexemes": 236
+      },
+      "pooledGain": {
+        "tagged": 18,
+        "dictionaryGlosses": 17,
+        "anyGloss": 17
+      },
+      "note": "Separate Old Greek work."
+    },
+    {
+      "id": "swete:059",
+      "work": "059",
+      "name": "Bel and the Dragon (Theodotion)",
+      "abbr": "Bel-Th",
+      "editionSuffix": "grc1",
+      "annotations": "bel-and-the-dragon-theodotion",
+      "state": "pending",
+      "blockReason": null,
+      "holdback": false,
+      "status": "ok",
+      "chapters": 1,
+      "verses": 36,
+      "recognizedWords": 761,
+      "unrecognizedGreekChunks": 1,
+      "headingWords": 0,
+      "baseline": {
+        "tagged": 665,
+        "lowConfidence": 2,
+        "dictionaryGlosses": 652,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 652,
+        "missingMorphology": 94,
+        "missingDictionaryGloss": 13,
+        "distinctLexemes": 198
+      },
+      "pooled": {
+        "tagged": 691,
+        "lowConfidence": 2,
+        "dictionaryGlosses": 678,
+        "contextOnlyGlosses": 0,
+        "anyGloss": 678,
+        "missingMorphology": 68,
+        "missingDictionaryGloss": 13,
+        "distinctLexemes": 205
+      },
+      "pooledGain": {
+        "tagged": 26,
+        "dictionaryGlosses": 26,
+        "anyGloss": 26
+      },
+      "note": "Separate Theodotion work."
+    },
+    {
+      "id": "swete:judges-b",
+      "work": null,
+      "name": "Judges (Vaticanus)",
+      "abbr": "Jdg-B",
+      "editionSuffix": null,
+      "annotations": "judges-vaticanus-b",
+      "state": "blocked",
+      "blockReason": "source",
+      "holdback": false,
+      "status": "blocked",
+      "chapters": null,
+      "verses": null,
+      "recognizedWords": null,
+      "unrecognizedGreekChunks": null,
+      "headingWords": null,
+      "baseline": null,
+      "pooled": null,
+      "pooledGain": null,
+      "note": "Acquire a pinned transcription of the separate witness."
+    },
+    {
+      "id": "swete:tobit-s",
+      "work": null,
+      "name": "Tobit (Sinaiticus)",
+      "abbr": "Tob-S",
+      "editionSuffix": null,
+      "annotations": "tobit-sinaiticus",
+      "state": "blocked",
+      "blockReason": "source",
+      "holdback": false,
+      "status": "blocked",
+      "chapters": null,
+      "verses": null,
+      "recognizedWords": null,
+      "unrecognizedGreekChunks": null,
+      "headingWords": null,
+      "baseline": null,
+      "pooled": null,
+      "pooledGain": null,
+      "note": "Acquire a pinned transcription of the separate witness."
+    },
+    {
+      "id": "swete:enoch",
+      "work": null,
+      "name": "Enoch (Greek fragments)",
+      "abbr": "1En-Gr",
+      "editionSuffix": null,
+      "annotations": null,
+      "state": "blocked",
+      "blockReason": "source",
+      "holdback": false,
+      "status": "blocked",
+      "chapters": null,
+      "verses": null,
+      "recognizedWords": null,
+      "unrecognizedGreekChunks": null,
+      "headingWords": null,
+      "baseline": null,
+      "pooled": null,
+      "pooledGain": null,
+      "note": "Volume III includes Greek fragments. Pin a licensed edition-faithful transcription and preserve the fragment references."
+    }
+  ],
+  "queues": {
+    "missingDictionaryGlosses": {
+      "totalTypes": 2671,
+      "totalOccurrences": 6603,
+      "top": [
+        {
+          "key": "propernoun|ἰησοῦσ",
+          "lemma": "Ἰησοῦς",
+          "pos": "propernoun",
+          "occurrences": 263,
+          "works": 19,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "008"
+          ],
+          "sampleSurface": "Ἰησοῦ"
+        },
+        {
+          "key": "adverb|ποτέ",
+          "lemma": "ποτέ",
+          "pos": "adverb",
+          "occurrences": 116,
+          "works": 28,
+          "sampleWorks": [
+            "001",
+            "002",
+            "004",
+            "006",
+            "008"
+          ],
+          "sampleSurface": "ποτε"
+        },
+        {
+          "key": "propernoun|ἀντίοχοσ",
+          "lemma": "Ἀντίοχος",
+          "pos": "propernoun",
+          "occurrences": 62,
+          "works": 4,
+          "sampleWorks": [
+            "023",
+            "024",
+            "025",
+            "026"
+          ],
+          "sampleSurface": "Ἀντίοχος"
+        },
+        {
+          "key": "propernoun|κῦροσ",
+          "lemma": "Κῦρος",
+          "pos": "propernoun",
+          "occurrences": 57,
+          "works": 14,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "006"
+          ],
+          "sampleSurface": "Κύρου"
+        },
+        {
+          "key": "propernoun|δαρεῖοσ",
+          "lemma": "Δαρεῖος",
+          "pos": "propernoun",
+          "occurrences": 55,
+          "works": 6,
+          "sampleWorks": [
+            "017",
+            "018",
+            "023",
+            "046",
+            "056"
+          ],
+          "sampleSurface": "Δαρείου"
+        },
+        {
+          "key": "propernoun|μαρδοχαῖοσ",
+          "lemma": "Μαρδοχαῖος",
+          "pos": "propernoun",
+          "occurrences": 55,
+          "works": 2,
+          "sampleWorks": [
+            "017",
+            "019"
+          ],
+          "sampleSurface": "Μαρδοχαίου"
+        },
+        {
+          "key": "noun|περισπόριον",
+          "lemma": "περισπόριον",
+          "pos": "noun",
+          "occurrences": 54,
+          "works": 3,
+          "sampleWorks": [
+            "006",
+            "008",
+            "015"
+          ],
+          "sampleSurface": "περισπόρια"
+        },
+        {
+          "key": "propernoun|πέρσησ",
+          "lemma": "Πέρσης",
+          "pos": "propernoun",
+          "occurrences": 49,
+          "works": 12,
+          "sampleWorks": [
+            "016",
+            "017",
+            "018",
+            "019",
+            "020"
+          ],
+          "sampleSurface": "Περσῶν"
+        },
+        {
+          "key": "numeral|δισχίλιοι",
+          "lemma": "δισχίλιοι",
+          "pos": "numeral",
+          "occurrences": 44,
+          "works": 16,
+          "sampleWorks": [
+            "004",
+            "006",
+            "008",
+            "011",
+            "014"
+          ],
+          "sampleSurface": "δισχίλιοι"
+        },
+        {
+          "key": "adjective|πλείων",
+          "lemma": "πλείων",
+          "pos": "adjective",
+          "occurrences": 39,
+          "works": 14,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "011"
+          ],
+          "sampleSurface": "πλείους"
+        },
+        {
+          "key": "noun|ἄκρα",
+          "lemma": "ἄκρα",
+          "pos": "noun",
+          "occurrences": 37,
+          "works": 8,
+          "sampleWorks": [
+            "005",
+            "012",
+            "013",
+            "023",
+            "024"
+          ],
+          "sampleSurface": "ἄκρᾳ"
+        },
+        {
+          "key": "numeral|τρισχίλιοι",
+          "lemma": "τρισχίλιοι",
+          "pos": "numeral",
+          "occurrences": 35,
+          "works": 14,
+          "sampleWorks": [
+            "002",
+            "004",
+            "006",
+            "008",
+            "011"
+          ],
+          "sampleSurface": "τρισχιλίους"
+        },
+        {
+          "key": "adjective|εἴσοδοσ",
+          "lemma": "εἴσοδος",
+          "pos": "adjective",
+          "occurrences": 34,
+          "works": 17,
+          "sampleWorks": [
+            "006",
+            "011",
+            "012",
+            "013",
+            "014"
+          ],
+          "sampleSurface": "εἰσόδου"
+        },
+        {
+          "key": "propernoun|ἀρταξέρξησ",
+          "lemma": "Ἀρταξέρξης",
+          "pos": "propernoun",
+          "occurrences": 34,
+          "works": 3,
+          "sampleWorks": [
+            "017",
+            "019",
+            "056"
+          ],
+          "sampleSurface": "Ἀρταξέρξου"
+        },
+        {
+          "key": "adjective|ἐσώτεροσ",
+          "lemma": "ἐσώτερος",
+          "pos": "adjective",
+          "occurrences": 29,
+          "works": 7,
+          "sampleWorks": [
+            "003",
+            "013",
+            "015",
+            "016",
+            "019"
+          ],
+          "sampleSurface": "ἐσώτερον"
+        },
+        {
+          "key": "propernoun|πτολεμαῖοσ",
+          "lemma": "Πτολεμαῖος",
+          "pos": "propernoun",
+          "occurrences": 29,
+          "works": 5,
+          "sampleWorks": [
+            "019",
+            "023",
+            "024",
+            "025",
+            "026"
+          ],
+          "sampleSurface": "Πτολεμαίου"
+        },
+        {
+          "key": "propernoun|μακκαβαῖοσ",
+          "lemma": "Μακκαβαῖος",
+          "pos": "propernoun",
+          "occurrences": 29,
+          "works": 2,
+          "sampleWorks": [
+            "023",
+            "024"
+          ],
+          "sampleSurface": "Μακκαβαῖος"
+        },
+        {
+          "key": "adverb|ἐπάνωθεν",
+          "lemma": "ἐπάνωθεν",
+          "pos": "adverb",
+          "occurrences": 28,
+          "works": 11,
+          "sampleWorks": [
+            "002",
+            "008",
+            "012",
+            "013",
+            "014"
+          ],
+          "sampleSurface": "ἐπάνωθεν"
+        },
+        {
+          "key": "noun|πολέμιοσ",
+          "lemma": "πολέμιος",
+          "pos": "noun",
+          "occurrences": 28,
+          "works": 9,
+          "sampleWorks": [
+            "017",
+            "018",
+            "019",
+            "021",
+            "023"
+          ],
+          "sampleSurface": "πολεμίους"
+        },
+        {
+          "key": "noun|ἱλαστήριον",
+          "lemma": "ἱλαστήριον",
+          "pos": "noun",
+          "occurrences": 27,
+          "works": 5,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "037",
+            "053"
+          ],
+          "sampleSurface": "ἱλαστήριον"
+        },
+        {
+          "key": "propernoun|ἀλέξανδροσ",
+          "lemma": "Ἀλέξανδρος",
+          "pos": "propernoun",
+          "occurrences": 26,
+          "works": 1,
+          "sampleWorks": [
+            "023"
+          ],
+          "sampleSurface": "Ἀλέξανδρον"
+        },
+        {
+          "key": "pronoun|τοσοῦτοσ",
+          "lemma": "τοσοῦτος",
+          "pos": "pronoun",
+          "occurrences": 24,
+          "works": 9,
+          "sampleWorks": [
+            "002",
+            "004",
+            "019",
+            "023",
+            "024"
+          ],
+          "sampleSurface": "τοσούτῳ"
+        },
+        {
+          "key": "adverb|ὅπου",
+          "lemma": "ὅπου",
+          "pos": "adverb",
+          "occurrences": 23,
+          "works": 12,
+          "sampleWorks": [
+            "008",
+            "010",
+            "017",
+            "018",
+            "019"
+          ],
+          "sampleSurface": "ὅπου"
+        },
+        {
+          "key": "adjective|λοιμόσ",
+          "lemma": "λοιμός",
+          "pos": "adjective",
+          "occurrences": 23,
+          "works": 8,
+          "sampleWorks": [
+            "011",
+            "016",
+            "023",
+            "029",
+            "036"
+          ],
+          "sampleSurface": "λοιμοί"
+        },
+        {
+          "key": "noun|ἀρσενικόσ",
+          "lemma": "ἀρσενικός",
+          "pos": "noun",
+          "occurrences": 23,
+          "works": 7,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "013"
+          ],
+          "sampleSurface": "ἀρσενικά"
+        },
+        {
+          "key": "noun|ζῶον",
+          "lemma": "ζῶον",
+          "pos": "noun",
+          "occurrences": 23,
+          "works": 6,
+          "sampleWorks": [
+            "026",
+            "028",
+            "033",
+            "034",
+            "053"
+          ],
+          "sampleSurface": "ζῴου"
+        },
+        {
+          "key": "noun|λοβόσ",
+          "lemma": "λοβός",
+          "pos": "noun",
+          "occurrences": 22,
+          "works": 4,
+          "sampleWorks": [
+            "002",
+            "003",
+            "005",
+            "037"
+          ],
+          "sampleSurface": "λοβὸν"
+        },
+        {
+          "key": "numeral|πεντακισχίλιοι",
+          "lemma": "πεντακισχίλιοι",
+          "pos": "numeral",
+          "occurrences": 20,
+          "works": 9,
+          "sampleWorks": [
+            "008",
+            "013",
+            "015",
+            "016",
+            "017"
+          ],
+          "sampleSurface": "πεντακισχιλίους"
+        },
+        {
+          "key": "noun|ἀντίγραφον",
+          "lemma": "ἀντίγραφον",
+          "pos": "noun",
+          "occurrences": 20,
+          "works": 3,
+          "sampleWorks": [
+            "017",
+            "019",
+            "023"
+          ],
+          "sampleSurface": "Ἀντίγραφον"
+        },
+        {
+          "key": "preposition|πλησίον",
+          "lemma": "πλησίον",
+          "pos": "preposition",
+          "occurrences": 19,
+          "works": 11,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "012"
+          ],
+          "sampleSurface": "πλησίον"
+        },
+        {
+          "key": "noun|τυφλόσ",
+          "lemma": "τυφλός",
+          "pos": "noun",
+          "occurrences": 19,
+          "works": 7,
+          "sampleWorks": [
+            "002",
+            "003",
+            "005",
+            "012",
+            "032"
+          ],
+          "sampleSurface": "τυφλόν"
+        },
+        {
+          "key": "particle|τοίνυν",
+          "lemma": "τοίνυν",
+          "pos": "particle",
+          "occurrences": 19,
+          "works": 5,
+          "sampleWorks": [
+            "016",
+            "026",
+            "032",
+            "033",
+            "048"
+          ],
+          "sampleSurface": "τοίνυν"
+        },
+        {
+          "key": "adjective|πάτριοσ",
+          "lemma": "πάτριος",
+          "pos": "adjective",
+          "occurrences": 19,
+          "works": 4,
+          "sampleWorks": [
+            "004",
+            "024",
+            "025",
+            "026"
+          ],
+          "sampleSurface": "πατρίων"
+        },
+        {
+          "key": "propernoun|ἀπολλώνιοσ",
+          "lemma": "Ἀπολλώνιος",
+          "pos": "propernoun",
+          "occurrences": 19,
+          "works": 3,
+          "sampleWorks": [
+            "023",
+            "024",
+            "026"
+          ],
+          "sampleSurface": "Ἀπολλώνιος"
+        },
+        {
+          "key": "noun|ἀκάθαρτοσ",
+          "lemma": "ἀκάθαρτος",
+          "pos": "noun",
+          "occurrences": 18,
+          "works": 7,
+          "sampleWorks": [
+            "003",
+            "004",
+            "005",
+            "034",
+            "036"
+          ],
+          "sampleSurface": "ἀκαθάρτου"
+        },
+        {
+          "key": "noun|τετράπουσ",
+          "lemma": "τετράπους",
+          "pos": "noun",
+          "occurrences": 18,
+          "works": 5,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "032",
+            "048"
+          ],
+          "sampleSurface": "τετράποσιν"
+        },
+        {
+          "key": "propernoun|βαβυλωνία",
+          "lemma": "Βαβυλωνία",
+          "pos": "propernoun",
+          "occurrences": 18,
+          "works": 5,
+          "sampleWorks": [
+            "017",
+            "024",
+            "025",
+            "048",
+            "056"
+          ],
+          "sampleSurface": "Βαβυλωνίας"
+        },
+        {
+          "key": "noun|θνησιμαῖοσ",
+          "lemma": "θνησιμαῖος",
+          "pos": "noun",
+          "occurrences": 18,
+          "works": 3,
+          "sampleWorks": [
+            "003",
+            "005",
+            "013"
+          ],
+          "sampleSurface": "θνησιμαίου"
+        },
+        {
+          "key": "adjective|πέτρα",
+          "lemma": "πέτρα",
+          "pos": "adjective",
+          "occurrences": 17,
+          "works": 10,
+          "sampleWorks": [
+            "004",
+            "005",
+            "011",
+            "020",
+            "024"
+          ],
+          "sampleSurface": "πέτραν"
+        },
+        {
+          "key": "noun|πρότεροσ",
+          "lemma": "πρότερος",
+          "pos": "noun",
+          "occurrences": 17,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "004",
+            "020",
+            "021",
+            "023"
+          ],
+          "sampleSurface": "προτέρα"
+        },
+        {
+          "key": "propernoun|μενέλαοσ",
+          "lemma": "Μενέλαος",
+          "pos": "propernoun",
+          "occurrences": 17,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "Μενέλαον"
+        },
+        {
+          "key": "propernoun|τρύφων",
+          "lemma": "Τρύφων",
+          "pos": "propernoun",
+          "occurrences": 17,
+          "works": 1,
+          "sampleWorks": [
+            "023"
+          ],
+          "sampleSurface": "Τρύφων"
+        },
+        {
+          "key": "noun|ἀρσενικόν",
+          "lemma": "ἀρσενικόν",
+          "pos": "noun",
+          "occurrences": 16,
+          "works": 2,
+          "sampleWorks": [
+            "004",
+            "016"
+          ],
+          "sampleSurface": "ἀρσενικὰ"
+        },
+        {
+          "key": "noun|ἔμπροσθεν",
+          "lemma": "ἔμπροσθεν",
+          "pos": "noun",
+          "occurrences": 15,
+          "works": 12,
+          "sampleWorks": [
+            "008",
+            "014",
+            "016",
+            "024",
+            "025"
+          ],
+          "sampleSurface": "ἔμπροσθεν"
+        },
+        {
+          "key": "noun|πρωτογένημα",
+          "lemma": "πρωτογένημα",
+          "pos": "noun",
+          "occurrences": 15,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "014",
+            "018"
+          ],
+          "sampleSurface": "πρωτογενημάτων"
+        },
+        {
+          "key": "noun|ὀρεινόσ",
+          "lemma": "ὀρεινός",
+          "pos": "noun",
+          "occurrences": 15,
+          "works": 4,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "008"
+          ],
+          "sampleSurface": "ὀρεινῇ"
+        },
+        {
+          "key": "adjective|αἰχμάλωτοσ",
+          "lemma": "αἰχμάλωτος",
+          "pos": "adjective",
+          "occurrences": 14,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "004",
+            "019",
+            "023",
+            "032"
+          ],
+          "sampleSurface": "αἰχμάλωτον"
+        },
+        {
+          "key": "adjective|σωτήριοσ",
+          "lemma": "σωτήριος",
+          "pos": "adjective",
+          "occurrences": 14,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "003",
+            "015",
+            "016",
+            "017"
+          ],
+          "sampleSurface": "σωτηρίου"
+        },
+        {
+          "key": "noun|θράσοσ",
+          "lemma": "θράσος",
+          "pos": "noun",
+          "occurrences": 14,
+          "works": 7,
+          "sampleWorks": [
+            "019",
+            "020",
+            "023",
+            "024",
+            "025"
+          ],
+          "sampleSurface": "θράσει"
+        },
+        {
+          "key": "noun|καθαρόσ",
+          "lemma": "καθαρός",
+          "pos": "noun",
+          "occurrences": 14,
+          "works": 7,
+          "sampleWorks": [
+            "003",
+            "004",
+            "005",
+            "029",
+            "032"
+          ],
+          "sampleSurface": "καθαρὸς"
+        },
+        {
+          "key": "noun|νάβλα",
+          "lemma": "νάβλα",
+          "pos": "noun",
+          "occurrences": 14,
+          "works": 5,
+          "sampleWorks": [
+            "012",
+            "013",
+            "015",
+            "016",
+            "023"
+          ],
+          "sampleSurface": "νάβλαις"
+        },
+        {
+          "key": "adjective|χρυσίον",
+          "lemma": "χρυσίον",
+          "pos": "adjective",
+          "occurrences": 14,
+          "works": 4,
+          "sampleWorks": [
+            "002",
+            "012",
+            "013",
+            "015"
+          ],
+          "sampleSurface": "χρυσίου"
+        },
+        {
+          "key": "propernoun|ἄλκιμοσ",
+          "lemma": "Ἄλκιμος",
+          "pos": "propernoun",
+          "occurrences": 14,
+          "works": 2,
+          "sampleWorks": [
+            "023",
+            "024"
+          ],
+          "sampleSurface": "Ἄλκιμος"
+        },
+        {
+          "key": "adjective|ἑκατοστόσ",
+          "lemma": "ἑκατοστός",
+          "pos": "adjective",
+          "occurrences": 14,
+          "works": 1,
+          "sampleWorks": [
+            "023"
+          ],
+          "sampleSurface": "ἑκατοστῷ"
+        },
+        {
+          "key": "noun|χαλκοῦσ",
+          "lemma": "χαλκοῦς",
+          "pos": "noun",
+          "occurrences": 13,
+          "works": 8,
+          "sampleWorks": [
+            "013",
+            "014",
+            "016",
+            "023",
+            "048"
+          ],
+          "sampleSurface": "χαλκῶν"
+        },
+        {
+          "key": "adverb|ἐνδελεχῶσ",
+          "lemma": "ἐνδελεχῶς",
+          "pos": "adverb",
+          "occurrences": 13,
+          "works": 7,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "017",
+            "034"
+          ],
+          "sampleSurface": "ἐνδελεχῶς"
+        },
+        {
+          "key": "adverb|ἀκουσίωσ",
+          "lemma": "ἀκουσίως",
+          "pos": "adverb",
+          "occurrences": 13,
+          "works": 4,
+          "sampleWorks": [
+            "003",
+            "004",
+            "006",
+            "032"
+          ],
+          "sampleSurface": "ἀκουσίως"
+        },
+        {
+          "key": "noun|ἀρχιερωσύνη",
+          "lemma": "ἀρχιερωσύνη",
+          "pos": "noun",
+          "occurrences": 13,
+          "works": 3,
+          "sampleWorks": [
+            "023",
+            "024",
+            "026"
+          ],
+          "sampleSurface": "ἀρχιερωσύνης"
+        },
+        {
+          "key": "propernoun|σουσα",
+          "lemma": "Σουσα",
+          "pos": "propernoun",
+          "occurrences": 13,
+          "works": 2,
+          "sampleWorks": [
+            "019",
+            "056"
+          ],
+          "sampleSurface": "Σούσοις"
+        },
+        {
+          "key": "adverb|ἐπέκεινα",
+          "lemma": "ἐπέκεινα",
+          "pos": "adverb",
+          "occurrences": 12,
+          "works": 9,
+          "sampleWorks": [
+            "003",
+            "004",
+            "011",
+            "023",
+            "038"
+          ],
+          "sampleSurface": "ἐπέκεινα"
+        },
+        {
+          "key": "noun|δορκάσ",
+          "lemma": "δορκάς",
+          "pos": "noun",
+          "occurrences": 12,
+          "works": 7,
+          "sampleWorks": [
+            "005",
+            "012",
+            "013",
+            "015",
+            "029"
+          ],
+          "sampleSurface": "δορκάδα"
+        },
+        {
+          "key": "numeral|ἑπτακισχίλιοι",
+          "lemma": "ἑπτακισχίλιοι",
+          "pos": "numeral",
+          "occurrences": 12,
+          "works": 7,
+          "sampleWorks": [
+            "004",
+            "014",
+            "015",
+            "016",
+            "017"
+          ],
+          "sampleSurface": "ἑπτακισχίλιοι"
+        },
+        {
+          "key": "noun|διακοπή",
+          "lemma": "διακοπή",
+          "pos": "noun",
+          "occurrences": 12,
+          "works": 6,
+          "sampleWorks": [
+            "008",
+            "012",
+            "015",
+            "029",
+            "032"
+          ],
+          "sampleSurface": "διακοπὴν"
+        },
+        {
+          "key": "noun|παλαιόσ",
+          "lemma": "παλαιός",
+          "pos": "noun",
+          "occurrences": 12,
+          "works": 5,
+          "sampleWorks": [
+            "003",
+            "011",
+            "032",
+            "056",
+            "057"
+          ],
+          "sampleSurface": "παλαιὰ"
+        },
+        {
+          "key": "noun|ἐπίλοιποσ",
+          "lemma": "ἐπίλοιπος",
+          "pos": "noun",
+          "occurrences": 12,
+          "works": 5,
+          "sampleWorks": [
+            "005",
+            "017",
+            "023",
+            "038",
+            "057"
+          ],
+          "sampleSurface": "ἐπίλοιποι"
+        },
+        {
+          "key": "particle|καίπερ",
+          "lemma": "καίπερ",
+          "pos": "particle",
+          "occurrences": 12,
+          "works": 5,
+          "sampleWorks": [
+            "024",
+            "025",
+            "026",
+            "029",
+            "033"
+          ],
+          "sampleSurface": "καίπερ"
+        },
+        {
+          "key": "adjective|γενναῖοσ",
+          "lemma": "γενναῖος",
+          "pos": "adjective",
+          "occurrences": 12,
+          "works": 3,
+          "sampleWorks": [
+            "024",
+            "025",
+            "026"
+          ],
+          "sampleSurface": "γενναῖον"
+        },
+        {
+          "key": "adverb|γενναίωσ",
+          "lemma": "γενναίως",
+          "pos": "adverb",
+          "occurrences": 12,
+          "works": 3,
+          "sampleWorks": [
+            "023",
+            "024",
+            "026"
+          ],
+          "sampleSurface": "γενναίως"
+        },
+        {
+          "key": "noun|σύμμαχοσ",
+          "lemma": "σύμμαχος",
+          "pos": "noun",
+          "occurrences": 12,
+          "works": 2,
+          "sampleWorks": [
+            "023",
+            "024"
+          ],
+          "sampleSurface": "συμμάχους"
+        },
+        {
+          "key": "adverb|μάλα",
+          "lemma": "μάλα",
+          "pos": "adverb",
+          "occurrences": 11,
+          "works": 7,
+          "sampleWorks": [
+            "004",
+            "012",
+            "013",
+            "014",
+            "024"
+          ],
+          "sampleSurface": "Μάλα"
+        },
+        {
+          "key": "particle|τοι",
+          "lemma": "τοι",
+          "pos": "particle",
+          "occurrences": 11,
+          "works": 5,
+          "sampleWorks": [
+            "003",
+            "005",
+            "008",
+            "026",
+            "055"
+          ],
+          "sampleSurface": "τοι"
+        },
+        {
+          "key": "noun|μουσικόσ",
+          "lemma": "μουσικός",
+          "pos": "noun",
+          "occurrences": 11,
+          "works": 4,
+          "sampleWorks": [
+            "017",
+            "023",
+            "034",
+            "053"
+          ],
+          "sampleSurface": "μουσικῶν"
+        },
+        {
+          "key": "noun|σιδώνιοσ",
+          "lemma": "Σιδώνιος",
+          "pos": "noun",
+          "occurrences": 11,
+          "works": 4,
+          "sampleWorks": [
+            "006",
+            "008",
+            "013",
+            "014"
+          ],
+          "sampleSurface": "Σιδώνιοι"
+        },
+        {
+          "key": "noun|ψαλτωδόσ",
+          "lemma": "ψαλτωδός",
+          "pos": "noun",
+          "occurrences": 11,
+          "works": 4,
+          "sampleWorks": [
+            "015",
+            "016",
+            "017",
+            "034"
+          ],
+          "sampleSurface": "ψαλτῳδοί"
+        },
+        {
+          "key": "adverb|ἔνδον",
+          "lemma": "ἔνδον",
+          "pos": "adverb",
+          "occurrences": 11,
+          "works": 3,
+          "sampleWorks": [
+            "003",
+            "005",
+            "024"
+          ],
+          "sampleSurface": "ἔνδον"
+        },
+        {
+          "key": "noun|γονορρυήσ",
+          "lemma": "γονορρυής",
+          "pos": "noun",
+          "occurrences": 11,
+          "works": 3,
+          "sampleWorks": [
+            "003",
+            "004",
+            "012"
+          ],
+          "sampleSurface": "γονορρυὴς"
+        },
+        {
+          "key": "verb|ἐκφαίνω",
+          "lemma": "ἐκφαίνω",
+          "pos": "participle",
+          "occurrences": 11,
+          "works": 3,
+          "sampleWorks": [
+            "025",
+            "034",
+            "056"
+          ],
+          "sampleSurface": "ἐκφαινομένης"
+        },
+        {
+          "key": "verb|ἡττάω",
+          "lemma": "ἡττάω",
+          "pos": "participle",
+          "occurrences": 11,
+          "works": 3,
+          "sampleWorks": [
+            "034",
+            "048",
+            "056"
+          ],
+          "sampleSurface": "ἡττώμενος"
+        },
+        {
+          "key": "propernoun|βακχίδησ",
+          "lemma": "Βακχίδης",
+          "pos": "propernoun",
+          "occurrences": 11,
+          "works": 2,
+          "sampleWorks": [
+            "023",
+            "024"
+          ],
+          "sampleSurface": "Βακχίδην"
+        },
+        {
+          "key": "propernoun|γοργίασ",
+          "lemma": "Γοργίας",
+          "pos": "propernoun",
+          "occurrences": 11,
+          "works": 2,
+          "sampleWorks": [
+            "023",
+            "024"
+          ],
+          "sampleSurface": "Γοργίαν"
+        },
+        {
+          "key": "adverb|ἴσοσ",
+          "lemma": "ἴσος",
+          "pos": "adverb",
+          "occurrences": 11,
+          "works": 1,
+          "sampleWorks": [
+            "032"
+          ],
+          "sampleSurface": "ἴσα"
+        },
+        {
+          "key": "propernoun|ἡλιόδωροσ",
+          "lemma": "Ἡλιόδωρος",
+          "pos": "propernoun",
+          "occurrences": 11,
+          "works": 1,
+          "sampleWorks": [
+            "024"
+          ],
+          "sampleSurface": "Ἡλιόδωρον"
+        },
+        {
+          "key": "verb|ἔπειμι",
+          "lemma": "ἔπειμι",
+          "pos": "verb",
+          "occurrences": 10,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "005",
+            "013",
+            "015",
+            "016"
+          ],
+          "sampleSurface": "ἔπεστιν"
+        },
+        {
+          "key": "adjective|φερεζαῖοσ",
+          "lemma": "Φερεζαῖος",
+          "pos": "adjective",
+          "occurrences": 10,
+          "works": 6,
+          "sampleWorks": [
+            "002",
+            "005",
+            "006",
+            "011",
+            "017"
+          ],
+          "sampleSurface": "Φερεζαίων"
+        },
+        {
+          "key": "noun|συγγενήσ",
+          "lemma": "συγγενής",
+          "pos": "noun",
+          "occurrences": 10,
+          "works": 6,
+          "sampleWorks": [
+            "003",
+            "023",
+            "024",
+            "025",
+            "053"
+          ],
+          "sampleSurface": "συγγενοῦς"
+        },
+        {
+          "key": "noun|τήγανον",
+          "lemma": "τήγανον",
+          "pos": "noun",
+          "occurrences": 10,
+          "works": 6,
+          "sampleWorks": [
+            "003",
+            "012",
+            "015",
+            "024",
+            "026"
+          ],
+          "sampleSurface": "τηγάνου"
+        },
+        {
+          "key": "propernoun|σιν",
+          "lemma": "Σιν",
+          "pos": "propernoun",
+          "occurrences": 10,
+          "works": 6,
+          "sampleWorks": [
+            "001",
+            "002",
+            "004",
+            "005",
+            "011"
+          ],
+          "sampleSurface": "σιν"
+        },
+        {
+          "key": "adverb|κατέναντι",
+          "lemma": "κατέναντι",
+          "pos": "adverb",
+          "occurrences": 10,
+          "works": 5,
+          "sampleWorks": [
+            "016",
+            "023",
+            "034",
+            "053",
+            "057"
+          ],
+          "sampleSurface": "κατέναντι"
+        },
+        {
+          "key": "noun|σωτήριοσ",
+          "lemma": "σωτήριος",
+          "pos": "noun",
+          "occurrences": 10,
+          "works": 5,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "025"
+          ],
+          "sampleSurface": "σωτήρια"
+        },
+        {
+          "key": "adverb|ἔνθα",
+          "lemma": "ἔνθα",
+          "pos": "adverb",
+          "occurrences": 10,
+          "works": 4,
+          "sampleWorks": [
+            "014",
+            "023",
+            "024",
+            "026"
+          ],
+          "sampleSurface": "ἔνθα"
+        },
+        {
+          "key": "propernoun|γεθθαῖοσ",
+          "lemma": "Γεθθαῖος",
+          "pos": "propernoun",
+          "occurrences": 10,
+          "works": 4,
+          "sampleWorks": [
+            "006",
+            "011",
+            "012",
+            "015"
+          ],
+          "sampleSurface": "Γεθθαίῳ"
+        },
+        {
+          "key": "propernoun|ἐκβάτανα",
+          "lemma": "Ἐκβάτανα",
+          "pos": "propernoun",
+          "occurrences": 10,
+          "works": 4,
+          "sampleWorks": [
+            "017",
+            "020",
+            "021",
+            "024"
+          ],
+          "sampleSurface": "Ἐκβατάνοις"
+        },
+        {
+          "key": "propernoun|σέλευκοσ",
+          "lemma": "Σέλευκος",
+          "pos": "propernoun",
+          "occurrences": 10,
+          "works": 3,
+          "sampleWorks": [
+            "023",
+            "024",
+            "026"
+          ],
+          "sampleSurface": "Σελεύκου"
+        },
+        {
+          "key": "noun|δορυφόροσ",
+          "lemma": "δορυφόρος",
+          "pos": "noun",
+          "occurrences": 10,
+          "works": 2,
+          "sampleWorks": [
+            "024",
+            "026"
+          ],
+          "sampleSurface": "δορυφόροις"
+        },
+        {
+          "key": "noun|ἀδύνατοσ",
+          "lemma": "ἀδύνατος",
+          "pos": "noun",
+          "occurrences": 10,
+          "works": 2,
+          "sampleWorks": [
+            "032",
+            "039"
+          ],
+          "sampleSurface": "ἀδυνάτους"
+        },
+        {
+          "key": "propernoun|φίλιπποσ",
+          "lemma": "Φίλιππος",
+          "pos": "propernoun",
+          "occurrences": 10,
+          "works": 2,
+          "sampleWorks": [
+            "023",
+            "024"
+          ],
+          "sampleSurface": "Φιλίππου"
+        },
+        {
+          "key": "propernoun|γαλιλαία",
+          "lemma": "Γαλιλαία",
+          "pos": "propernoun",
+          "occurrences": 10,
+          "works": 1,
+          "sampleWorks": [
+            "023"
+          ],
+          "sampleSurface": "Γαλιλαίας"
+        },
+        {
+          "key": "adverb|πρωίθεν",
+          "lemma": "πρωίθεν",
+          "pos": "adverb",
+          "occurrences": 9,
+          "works": 7,
+          "sampleWorks": [
+            "002",
+            "010",
+            "012",
+            "013",
+            "023"
+          ],
+          "sampleSurface": "πρωίθεν"
+        },
+        {
+          "key": "pronoun|οὐθείσ",
+          "lemma": "οὐθείς",
+          "pos": "pronoun",
+          "occurrences": 9,
+          "works": 7,
+          "sampleWorks": [
+            "020",
+            "023",
+            "024",
+            "025",
+            "052"
+          ],
+          "sampleSurface": "οὐθὲν"
+        },
+        {
+          "key": "adverb|περικύκλω",
+          "lemma": "περικύκλω",
+          "pos": "adverb",
+          "occurrences": 9,
+          "works": 5,
+          "sampleWorks": [
+            "005",
+            "008",
+            "014",
+            "048",
+            "053"
+          ],
+          "sampleSurface": "περικύκλῳ"
+        },
+        {
+          "key": "adverb|ἀπέναντι",
+          "lemma": "ἀπέναντι",
+          "pos": "adverb",
+          "occurrences": 9,
+          "works": 5,
+          "sampleWorks": [
+            "005",
+            "006",
+            "014",
+            "034",
+            "053"
+          ],
+          "sampleSurface": "ἀπέναντι"
+        },
+        {
+          "key": "verb|χαρίζομαι",
+          "lemma": "χαρίζομαι",
+          "pos": "verb",
+          "occurrences": 9,
+          "works": 5,
+          "sampleWorks": [
+            "019",
+            "024",
+            "025",
+            "026",
+            "034"
+          ],
+          "sampleSurface": "ἐχαρισάμην"
+        },
+        {
+          "key": "verb|ἐπαναπαύομαι",
+          "lemma": "ἐπαναπαύομαι",
+          "pos": "verb",
+          "occurrences": 9,
+          "works": 5,
+          "sampleWorks": [
+            "004",
+            "014",
+            "023",
+            "038",
+            "053"
+          ],
+          "sampleSurface": "ἐπανεπαύσατο"
+        },
+        {
+          "key": "noun|δάκρυον",
+          "lemma": "δάκρυον",
+          "pos": "noun",
+          "occurrences": 9,
+          "works": 4,
+          "sampleWorks": [
+            "014",
+            "024",
+            "025",
+            "026"
+          ],
+          "sampleSurface": "δάκρυά"
+        },
+        {
+          "key": "noun|εὐσεβήσ",
+          "lemma": "εὐσεβής",
+          "pos": "noun",
+          "occurrences": 9,
+          "works": 4,
+          "sampleWorks": [
+            "026",
+            "029",
+            "034",
+            "048"
+          ],
+          "sampleSurface": "εὐσεβῶν"
+        },
+        {
+          "key": "numeral|τετρακισχίλιοι",
+          "lemma": "τετρακισχίλιοι",
+          "pos": "numeral",
+          "occurrences": 9,
+          "works": 4,
+          "sampleWorks": [
+            "015",
+            "024",
+            "032",
+            "053"
+          ],
+          "sampleSurface": "τετρακισχίλιοι"
+        },
+        {
+          "key": "numeral|ὀκτακισχίλιοι",
+          "lemma": "ὀκτακισχίλιοι",
+          "pos": "numeral",
+          "occurrences": 9,
+          "works": 4,
+          "sampleWorks": [
+            "004",
+            "015",
+            "023",
+            "024"
+          ],
+          "sampleSurface": "ὀκτακισχίλιοι"
+        },
+        {
+          "key": "noun|παραλία",
+          "lemma": "παραλία",
+          "pos": "noun",
+          "occurrences": 9,
+          "works": 3,
+          "sampleWorks": [
+            "020",
+            "023",
+            "053"
+          ],
+          "sampleSurface": "παραλίας"
+        },
+        {
+          "key": "noun|περίστυλον",
+          "lemma": "περίστυλον",
+          "pos": "noun",
+          "occurrences": 9,
+          "works": 3,
+          "sampleWorks": [
+            "024",
+            "025",
+            "053"
+          ],
+          "sampleSurface": "περίστυλον"
+        },
+        {
+          "key": "noun|ἕλοσ",
+          "lemma": "ἕλος",
+          "pos": "noun",
+          "occurrences": 9,
+          "works": 3,
+          "sampleWorks": [
+            "002",
+            "023",
+            "048"
+          ],
+          "sampleSurface": "ἕλος"
+        },
+        {
+          "key": "propernoun|ἕρμων",
+          "lemma": "Ἕρμων",
+          "pos": "propernoun",
+          "occurrences": 9,
+          "works": 2,
+          "sampleWorks": [
+            "008",
+            "025"
+          ],
+          "sampleSurface": "Ἕρμων"
+        },
+        {
+          "key": "verb|διίστημι",
+          "lemma": "διίστημι",
+          "pos": "verb",
+          "occurrences": 8,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "024",
+            "025",
+            "028",
+            "029"
+          ],
+          "sampleSurface": "διέστη"
+        },
+        {
+          "key": "noun|χωνευτόσ",
+          "lemma": "χωνευτός",
+          "pos": "noun",
+          "occurrences": 8,
+          "works": 6,
+          "sampleWorks": [
+            "005",
+            "008",
+            "016",
+            "048",
+            "056"
+          ],
+          "sampleSurface": "χωνευτόν"
+        },
+        {
+          "key": "noun|δράξ",
+          "lemma": "δράξ",
+          "pos": "noun",
+          "occurrences": 8,
+          "works": 5,
+          "sampleWorks": [
+            "003",
+            "013",
+            "025",
+            "048",
+            "053"
+          ],
+          "sampleSurface": "δράκα"
+        },
+        {
+          "key": "adverb|κάτωθεν",
+          "lemma": "κάτωθεν",
+          "pos": "adverb",
+          "occurrences": 8,
+          "works": 4,
+          "sampleWorks": [
+            "002",
+            "005",
+            "048",
+            "053"
+          ],
+          "sampleSurface": "κάτωθεν"
+        },
+        {
+          "key": "noun|σωρόσ",
+          "lemma": "σωρός",
+          "pos": "noun",
+          "occurrences": 8,
+          "works": 4,
+          "sampleWorks": [
+            "006",
+            "012",
+            "016",
+            "026"
+          ],
+          "sampleSurface": "σωρὸν"
+        },
+        {
+          "key": "noun|ῥώμη",
+          "lemma": "ῥώμη",
+          "pos": "noun",
+          "occurrences": 8,
+          "works": 4,
+          "sampleWorks": [
+            "023",
+            "024",
+            "025",
+            "029"
+          ],
+          "sampleSurface": "Ῥώμης"
+        },
+        {
+          "key": "numeral|ἑκκαίδεκα",
+          "lemma": "ἑκκαίδεκα",
+          "pos": "numeral",
+          "occurrences": 8,
+          "works": 4,
+          "sampleWorks": [
+            "004",
+            "013",
+            "014",
+            "015"
+          ],
+          "sampleSurface": "ἑκκαίδεκα"
+        },
+        {
+          "key": "propernoun|βορρᾶσ",
+          "lemma": "βορρᾶς",
+          "pos": "propernoun",
+          "occurrences": 8,
+          "works": 4,
+          "sampleWorks": [
+            "004",
+            "016",
+            "053",
+            "056"
+          ],
+          "sampleSurface": "βορρᾶν"
+        },
+        {
+          "key": "propernoun|ἰνδική",
+          "lemma": "Ἰνδική",
+          "pos": "propernoun",
+          "occurrences": 8,
+          "works": 4,
+          "sampleWorks": [
+            "017",
+            "019",
+            "023",
+            "056"
+          ],
+          "sampleSurface": "Ἰνδικῆς"
+        },
+        {
+          "key": "verb|πολιτεύομαι",
+          "lemma": "πολιτεύομαι",
+          "pos": "participle",
+          "occurrences": 8,
+          "works": 4,
+          "sampleWorks": [
+            "019",
+            "024",
+            "025",
+            "026"
+          ],
+          "sampleSurface": "πολιτευομένους"
+        },
+        {
+          "key": "verb|ὑπογράφω",
+          "lemma": "ὑπογράφω",
+          "pos": "participle",
+          "occurrences": 8,
+          "works": 4,
+          "sampleWorks": [
+            "017",
+            "023",
+            "024",
+            "025"
+          ],
+          "sampleSurface": "ὑπογεγραμμένην"
+        },
+        {
+          "key": "adjective|ἀκριβήσ",
+          "lemma": "ἀκριβής",
+          "pos": "adjective",
+          "occurrences": 8,
+          "works": 3,
+          "sampleWorks": [
+            "019",
+            "034",
+            "056"
+          ],
+          "sampleSurface": "ἀκριβές"
+        },
+        {
+          "key": "noun|εὐωχία",
+          "lemma": "εὐωχία",
+          "pos": "noun",
+          "occurrences": 8,
+          "works": 3,
+          "sampleWorks": [
+            "017",
+            "019",
+            "025"
+          ],
+          "sampleSurface": "εὐωχίαν"
+        },
+        {
+          "key": "noun|συμφορά",
+          "lemma": "συμφορά",
+          "pos": "noun",
+          "occurrences": 8,
+          "works": 3,
+          "sampleWorks": [
+            "019",
+            "024",
+            "033"
+          ],
+          "sampleSurface": "συμφοραῖς"
+        },
+        {
+          "key": "noun|φρόνιμοσ",
+          "lemma": "φρόνιμος",
+          "pos": "noun",
+          "occurrences": 8,
+          "works": 3,
+          "sampleWorks": [
+            "013",
+            "029",
+            "034"
+          ],
+          "sampleSurface": "φρονίμους"
+        },
+        {
+          "key": "adjective|νοήμων",
+          "lemma": "νοήμων",
+          "pos": "adjective",
+          "occurrences": 8,
+          "works": 2,
+          "sampleWorks": [
+            "029",
+            "034"
+          ],
+          "sampleSurface": "νοήμων"
+        },
+        {
+          "key": "noun|ἑκατοστόσ",
+          "lemma": "ἑκατοστός",
+          "pos": "noun",
+          "occurrences": 8,
+          "works": 2,
+          "sampleWorks": [
+            "023",
+            "024"
+          ],
+          "sampleSurface": "ἑκατοστοῦ"
+        },
+        {
+          "key": "noun|βύσσινοσ",
+          "lemma": "βύσσινος",
+          "pos": "noun",
+          "occurrences": 7,
+          "works": 6,
+          "sampleWorks": [
+            "002",
+            "017",
+            "019",
+            "048",
+            "053"
+          ],
+          "sampleSurface": "βυσσίνην"
+        },
+        {
+          "key": "noun|ἴσοσ",
+          "lemma": "ἴσος",
+          "pos": "noun",
+          "occurrences": 7,
+          "works": 6,
+          "sampleWorks": [
+            "003",
+            "005",
+            "029",
+            "032",
+            "033"
+          ],
+          "sampleSurface": "ἴσον"
+        },
+        {
+          "key": "particle|τοιγαροῦν",
+          "lemma": "τοιγαροῦν",
+          "pos": "particle",
+          "occurrences": 7,
+          "works": 6,
+          "sampleWorks": [
+            "024",
+            "026",
+            "029",
+            "032",
+            "034"
+          ],
+          "sampleSurface": "τοιγαροῦν"
+        },
+        {
+          "key": "propernoun|ἕλλην",
+          "lemma": "Ἕλλην",
+          "pos": "propernoun",
+          "occurrences": 7,
+          "works": 6,
+          "sampleWorks": [
+            "023",
+            "024",
+            "025",
+            "048",
+            "056"
+          ],
+          "sampleSurface": "Ἑλλήνων"
+        },
+        {
+          "key": "adverb|πέραν",
+          "lemma": "πέραν",
+          "pos": "adverb",
+          "occurrences": 7,
+          "works": 5,
+          "sampleWorks": [
+            "004",
+            "011",
+            "013",
+            "018",
+            "023"
+          ],
+          "sampleSurface": "πέραν"
+        },
+        {
+          "key": "numeral|μύριοι",
+          "lemma": "μύριοι",
+          "pos": "numeral",
+          "occurrences": 7,
+          "works": 5,
+          "sampleWorks": [
+            "019",
+            "020",
+            "024",
+            "056",
+            "057"
+          ],
+          "sampleSurface": "μυρίους"
+        },
+        {
+          "key": "noun|εὐοδία",
+          "lemma": "εὐοδία",
+          "pos": "noun",
+          "occurrences": 7,
+          "works": 4,
+          "sampleWorks": [
+            "017",
+            "021",
+            "029",
+            "034"
+          ],
+          "sampleSurface": "εὐοδίαν"
+        },
+        {
+          "key": "noun|μοιχαλίσ",
+          "lemma": "μοιχαλίς",
+          "pos": "noun",
+          "occurrences": 7,
+          "works": 4,
+          "sampleWorks": [
+            "029",
+            "036",
+            "047",
+            "053"
+          ],
+          "sampleSurface": "μοιχαλίδα"
+        },
+        {
+          "key": "adjective|ὑπερύμνητοσ",
+          "lemma": "ὑπερύμνητος",
+          "pos": "adjective",
+          "occurrences": 7,
+          "works": 3,
+          "sampleWorks": [
+            "028",
+            "056",
+            "057"
+          ],
+          "sampleSurface": "ὑπερυμνητὸς"
+        },
+        {
+          "key": "adverb|αὐτόθι",
+          "lemma": "αὐτόθι",
+          "pos": "adverb",
+          "occurrences": 7,
+          "works": 3,
+          "sampleWorks": [
+            "006",
+            "017",
+            "024"
+          ],
+          "sampleSurface": "αὐτόθι"
+        },
+        {
+          "key": "noun|βάτοσ",
+          "lemma": "βάτος",
+          "pos": "noun",
+          "occurrences": 7,
+          "works": 3,
+          "sampleWorks": [
+            "002",
+            "005",
+            "032"
+          ],
+          "sampleSurface": "βάτου"
+        },
+        {
+          "key": "noun|κεφάλαιον",
+          "lemma": "κεφάλαιον",
+          "pos": "noun",
+          "occurrences": 7,
+          "works": 3,
+          "sampleWorks": [
+            "003",
+            "004",
+            "056"
+          ],
+          "sampleSurface": "κεφάλαιον"
+        },
+        {
+          "key": "noun|περιστόμιον",
+          "lemma": "περιστόμιον",
+          "pos": "noun",
+          "occurrences": 7,
+          "works": 3,
+          "sampleWorks": [
+            "002",
+            "032",
+            "053"
+          ],
+          "sampleSurface": "περιστόμιον"
+        },
+        {
+          "key": "verb|ὑποκρίνομαι",
+          "lemma": "ὑποκρίνομαι",
+          "pos": "participle",
+          "occurrences": 7,
+          "works": 3,
+          "sampleWorks": [
+            "024",
+            "026",
+            "034"
+          ],
+          "sampleSurface": "ὑποκριθείς"
+        },
+        {
+          "key": "adjective|δυσσεβήσ",
+          "lemma": "δυσσεβής",
+          "pos": "adjective",
+          "occurrences": 7,
+          "works": 2,
+          "sampleWorks": [
+            "024",
+            "025"
+          ],
+          "sampleSurface": "δυσσεβὴς"
+        },
+        {
+          "key": "adjective|ὁμοεθνήσ",
+          "lemma": "ὁμοεθνής",
+          "pos": "adjective",
+          "occurrences": 7,
+          "works": 2,
+          "sampleWorks": [
+            "024",
+            "025"
+          ],
+          "sampleSurface": "ὁμοεθνῶν"
+        },
+        {
+          "key": "adverb|ἔναντι",
+          "lemma": "ἔναντι",
+          "pos": "adverb",
+          "occurrences": 7,
+          "works": 2,
+          "sampleWorks": [
+            "032",
+            "034"
+          ],
+          "sampleSurface": "ἔναντι"
+        },
+        {
+          "key": "noun|νεώσ",
+          "lemma": "νεώς",
+          "pos": "noun",
+          "occurrences": 7,
+          "works": 2,
+          "sampleWorks": [
+            "001",
+            "024"
+          ],
+          "sampleSurface": "νεώ"
+        },
+        {
+          "key": "noun|ἔφοδοσ",
+          "lemma": "ἔφοδος",
+          "pos": "noun",
+          "occurrences": 7,
+          "works": 2,
+          "sampleWorks": [
+            "023",
+            "024"
+          ],
+          "sampleSurface": "ἔφοδος"
+        },
+        {
+          "key": "propernoun|λυσίμαχοσ",
+          "lemma": "Λυσίμαχος",
+          "pos": "propernoun",
+          "occurrences": 7,
+          "works": 2,
+          "sampleWorks": [
+            "019",
+            "024"
+          ],
+          "sampleSurface": "Λυσίμαχον"
+        },
+        {
+          "key": "propernoun|μηδία",
+          "lemma": "Μηδία",
+          "pos": "propernoun",
+          "occurrences": 7,
+          "works": 2,
+          "sampleWorks": [
+            "021",
+            "023"
+          ],
+          "sampleSurface": "Μηδίαν"
+        },
+        {
+          "key": "verb|σοφίζομαι",
+          "lemma": "σοφίζομαι",
+          "pos": "verb",
+          "occurrences": 7,
+          "works": 2,
+          "sampleWorks": [
+            "011",
+            "034"
+          ],
+          "sampleSurface": "ἐσοφίσατο"
+        }
+      ]
+    },
+    "unresolvedForms": {
+      "totalTypes": 19311,
+      "totalOccurrences": 38084,
+      "top": [
+        {
+          "form": "Σαοὺλ",
+          "occurrences": 352,
+          "works": 7,
+          "sampleWorks": [
+            "002",
+            "004",
+            "011",
+            "012",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "μέ",
+          "occurrences": 299,
+          "works": 31,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 2,
+          "candidates": [
+            {
+              "key": "ἐγώ|pronoun",
+              "count": 2
+            }
+          ]
+        },
+        {
+          "form": "Σαλωμών",
+          "occurrences": 299,
+          "works": 12,
+          "sampleWorks": [
+            "012",
+            "013",
+            "014",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "κα",
+          "occurrences": 250,
+          "works": 11,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Δανιὴλ",
+          "occurrences": 221,
+          "works": 11,
+          "sampleWorks": [
+            "018",
+            "023",
+            "025",
+            "026",
+            "053"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "τῆ",
+          "occurrences": 211,
+          "works": 30,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰωναθὰν",
+          "occurrences": 183,
+          "works": 9,
+          "sampleWorks": [
+            "011",
+            "012",
+            "013",
+            "014",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰωὰβ",
+          "occurrences": 146,
+          "works": 7,
+          "sampleWorks": [
+            "011",
+            "012",
+            "013",
+            "015",
+            "017"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἕως",
+          "occurrences": 140,
+          "works": 26,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "006"
+          ],
+          "disputed": true,
+          "pooledReferences": 1350,
+          "candidates": [
+            {
+              "key": "ἕως|preposition",
+              "count": 1039
+            },
+            {
+              "key": "ἕως|conjunction",
+              "count": 477
+            }
+          ]
+        },
+        {
+          "form": "ἢν",
+          "occurrences": 135,
+          "works": 17,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Λευεῖται",
+          "occurrences": 117,
+          "works": 10,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "011",
+            "012"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀβεσσαλὼμ",
+          "occurrences": 106,
+          "works": 5,
+          "sampleWorks": [
+            "012",
+            "013",
+            "015",
+            "016",
+            "024"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ισραήλ",
+          "occurrences": 103,
+          "works": 11,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "008"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰεροβοὰμ",
+          "occurrences": 103,
+          "works": 9,
+          "sampleWorks": [
+            "011",
+            "012",
+            "013",
+            "014",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "τῶ",
+          "occurrences": 100,
+          "works": 15,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "εἶδον",
+          "occurrences": 90,
+          "works": 25,
+          "sampleWorks": [
+            "002",
+            "004",
+            "006",
+            "008",
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": [
+            {
+              "key": "ὁράω|verb",
+              "count": 223
+            }
+          ]
+        },
+        {
+          "form": "Ἀχαὰβ",
+          "occurrences": 85,
+          "works": 4,
+          "sampleWorks": [
+            "013",
+            "014",
+            "016",
+            "038"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἐλεισαῖε",
+          "occurrences": 82,
+          "works": 3,
+          "sampleWorks": [
+            "013",
+            "014",
+            "034"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἠλειοὺ",
+          "occurrences": 79,
+          "works": 4,
+          "sampleWorks": [
+            "013",
+            "014",
+            "016",
+            "020"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰουδαίων",
+          "occurrences": 76,
+          "works": 9,
+          "sampleWorks": [
+            "017",
+            "018",
+            "019",
+            "023",
+            "024"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Γὰδ",
+          "occurrences": 71,
+          "works": 10,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Χεβρών",
+          "occurrences": 70,
+          "works": 11,
+          "sampleWorks": [
+            "001",
+            "002",
+            "004",
+            "006",
+            "008"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Α",
+          "occurrences": 70,
+          "works": 8,
+          "sampleWorks": [
+            "001",
+            "006",
+            "008",
+            "011",
+            "014"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Λευειτῶν",
+          "occurrences": 68,
+          "works": 10,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "006"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "οὗν",
+          "occurrences": 64,
+          "works": 15,
+          "sampleWorks": [
+            "017",
+            "018",
+            "019",
+            "023",
+            "024"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰούδαν",
+          "occurrences": 64,
+          "works": 14,
+          "sampleWorks": [
+            "001",
+            "008",
+            "011",
+            "012",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰορδάνην",
+          "occurrences": 64,
+          "works": 11,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "008",
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Λευεί",
+          "occurrences": 63,
+          "works": 14,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Βαλαὰμ",
+          "occurrences": 62,
+          "works": 6,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "015",
+            "018"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰωσαφὰτ",
+          "occurrences": 61,
+          "works": 6,
+          "sampleWorks": [
+            "012",
+            "013",
+            "014",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἐυ",
+          "occurrences": 60,
+          "works": 19,
+          "sampleWorks": [
+            "015",
+            "016",
+            "019",
+            "020",
+            "027"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰωὰς",
+          "occurrences": 60,
+          "works": 6,
+          "sampleWorks": [
+            "008",
+            "014",
+            "015",
+            "016",
+            "036"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "σαβαώθ",
+          "occurrences": 60,
+          "works": 5,
+          "sampleWorks": [
+            "006",
+            "011",
+            "028",
+            "046",
+            "048"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἴδον",
+          "occurrences": 59,
+          "works": 12,
+          "sampleWorks": [
+            "002",
+            "004",
+            "006",
+            "008",
+            "014"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰὼβ",
+          "occurrences": 58,
+          "works": 2,
+          "sampleWorks": [
+            "032",
+            "053"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ὦν",
+          "occurrences": 56,
+          "works": 25,
+          "sampleWorks": [
+            "001",
+            "003",
+            "005",
+            "008",
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰουδαίας",
+          "occurrences": 56,
+          "works": 14,
+          "sampleWorks": [
+            "006",
+            "011",
+            "012",
+            "016",
+            "017"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ῥοβοὰμ",
+          "occurrences": 56,
+          "works": 4,
+          "sampleWorks": [
+            "013",
+            "015",
+            "016",
+            "034"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "χερουβείν",
+          "occurrences": 52,
+          "works": 10,
+          "sampleWorks": [
+            "002",
+            "012",
+            "013",
+            "014",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀβεννὴρ",
+          "occurrences": 52,
+          "works": 5,
+          "sampleWorks": [
+            "011",
+            "012",
+            "013",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Μωσῆς",
+          "occurrences": 50,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "003",
+            "005",
+            "008",
+            "014"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "αὐτῶ",
+          "occurrences": 49,
+          "works": 13,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰερειχώ",
+          "occurrences": 49,
+          "works": 12,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "012",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Μαδιάμ",
+          "occurrences": 49,
+          "works": 10,
+          "sampleWorks": [
+            "002",
+            "004",
+            "006",
+            "008",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἱστᾶι",
+          "occurrences": 49,
+          "works": 10,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Λευείταις",
+          "occurrences": 49,
+          "works": 9,
+          "sampleWorks": [
+            "003",
+            "004",
+            "005",
+            "006",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰουδαίους",
+          "occurrences": 48,
+          "works": 9,
+          "sampleWorks": [
+            "014",
+            "017",
+            "018",
+            "019",
+            "023"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰωδᾶε",
+          "occurrences": 48,
+          "works": 7,
+          "sampleWorks": [
+            "012",
+            "013",
+            "014",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Εἰοὺ",
+          "occurrences": 47,
+          "works": 2,
+          "sampleWorks": [
+            "013",
+            "014"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰούδᾳ",
+          "occurrences": 46,
+          "works": 14,
+          "sampleWorks": [
+            "001",
+            "004",
+            "006",
+            "008",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Βαλὰκ",
+          "occurrences": 46,
+          "works": 6,
+          "sampleWorks": [
+            "004",
+            "006",
+            "008",
+            "015",
+            "032"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "καὰθ",
+          "occurrences": 46,
+          "works": 6,
+          "sampleWorks": [
+            "001",
+            "002",
+            "004",
+            "006",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰουδά",
+          "occurrences": 45,
+          "works": 8,
+          "sampleWorks": [
+            "005",
+            "012",
+            "013",
+            "014",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Γεδεὼν",
+          "occurrences": 45,
+          "works": 1,
+          "sampleWorks": [
+            "008"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "εἵκοσι",
+          "occurrences": 44,
+          "works": 8,
+          "sampleWorks": [
+            "014",
+            "015",
+            "016",
+            "017",
+            "018"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰωρὰμ",
+          "occurrences": 44,
+          "works": 5,
+          "sampleWorks": [
+            "013",
+            "014",
+            "015",
+            "016",
+            "017"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "δῆμος",
+          "occurrences": 44,
+          "works": 3,
+          "sampleWorks": [
+            "004",
+            "006",
+            "023"
+          ],
+          "disputed": true,
+          "pooledReferences": 36,
+          "candidates": [
+            {
+              "key": "δῆμος|noun",
+              "count": 75
+            },
+            {
+              "key": "δῆμος|propernoun",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "form": "Τυρίου",
+          "occurrences": 43,
+          "works": 9,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Σεμεεί",
+          "occurrences": 43,
+          "works": 7,
+          "sampleWorks": [
+            "004",
+            "012",
+            "013",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀσά",
+          "occurrences": 43,
+          "works": 5,
+          "sampleWorks": [
+            "006",
+            "012",
+            "013",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀμαλὴκ",
+          "occurrences": 41,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "008",
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "χαλὲβ",
+          "occurrences": 41,
+          "works": 7,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "008",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀμὰν",
+          "occurrences": 41,
+          "works": 1,
+          "sampleWorks": [
+            "019"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἐλεαζὰρ",
+          "occurrences": 40,
+          "works": 12,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "006"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἑ",
+          "occurrences": 40,
+          "works": 10,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰουδαῖοι",
+          "occurrences": 40,
+          "works": 10,
+          "sampleWorks": [
+            "017",
+            "018",
+            "019",
+            "023",
+            "024"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Σίμων",
+          "occurrences": 40,
+          "works": 5,
+          "sampleWorks": [
+            "017",
+            "023",
+            "024",
+            "026",
+            "034"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἑζεκίας",
+          "occurrences": 40,
+          "works": 4,
+          "sampleWorks": [
+            "014",
+            "016",
+            "034",
+            "048"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀβειμέλεχ",
+          "occurrences": 40,
+          "works": 3,
+          "sampleWorks": [
+            "008",
+            "011",
+            "012"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Οὖ",
+          "occurrences": 39,
+          "works": 20,
+          "sampleWorks": [
+            "001",
+            "002",
+            "005",
+            "012",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "πάσχα",
+          "occurrences": 39,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "014"
+          ],
+          "disputed": false,
+          "pooledReferences": 1,
+          "candidates": [
+            {
+              "key": "πάσχα|noun",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "form": "Ζαβουλὼν",
+          "occurrences": 38,
+          "works": 9,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "008"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ναθὰν",
+          "occurrences": 38,
+          "works": 8,
+          "sampleWorks": [
+            "012",
+            "013",
+            "014",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "και",
+          "occurrences": 36,
+          "works": 18,
+          "sampleWorks": [
+            "002",
+            "004",
+            "006",
+            "008",
+            "010"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "π",
+          "occurrences": 36,
+          "works": 9,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Σαδὼκ",
+          "occurrences": 36,
+          "works": 5,
+          "sampleWorks": [
+            "012",
+            "013",
+            "015",
+            "016",
+            "018"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Σαμψών",
+          "occurrences": 36,
+          "works": 1,
+          "sampleWorks": [
+            "008"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰσσαχὰρ",
+          "occurrences": 35,
+          "works": 10,
+          "sampleWorks": [
+            "001",
+            "002",
+            "004",
+            "005",
+            "006"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Λευείτας",
+          "occurrences": 35,
+          "works": 8,
+          "sampleWorks": [
+            "004",
+            "006",
+            "015",
+            "016",
+            "017"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Γαβαὼν",
+          "occurrences": 35,
+          "works": 7,
+          "sampleWorks": [
+            "006",
+            "012",
+            "013",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ποιήσῃ",
+          "occurrences": 34,
+          "works": 14,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "019"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": [
+            {
+              "key": "ποιέω|verb",
+              "count": 43
+            }
+          ]
+        },
+        {
+          "form": "Σηὼν",
+          "occurrences": 34,
+          "works": 6,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "008",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀμορραίων",
+          "occurrences": 34,
+          "works": 6,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "018"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀσήρ",
+          "occurrences": 33,
+          "works": 9,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "008"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰεσσαὶ",
+          "occurrences": 33,
+          "works": 8,
+          "sampleWorks": [
+            "001",
+            "011",
+            "012",
+            "013",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἐσθήρ",
+          "occurrences": 33,
+          "works": 1,
+          "sampleWorks": [
+            "019"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ῥαγουήλ",
+          "occurrences": 32,
+          "works": 5,
+          "sampleWorks": [
+            "001",
+            "002",
+            "004",
+            "015",
+            "021"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰουδεὶθ",
+          "occurrences": 32,
+          "works": 1,
+          "sampleWorks": [
+            "020"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἄμα",
+          "occurrences": 31,
+          "works": 15,
+          "sampleWorks": [
+            "016",
+            "017",
+            "018",
+            "020",
+            "023"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἦ",
+          "occurrences": 31,
+          "works": 14,
+          "sampleWorks": [
+            "003",
+            "005",
+            "008",
+            "014",
+            "015"
+          ],
+          "disputed": true,
+          "pooledReferences": 54,
+          "candidates": [
+            {
+              "key": "ἦ|adverb",
+              "count": 47
+            },
+            {
+              "key": "ἦ|particle",
+              "count": 7
+            }
+          ]
+        },
+        {
+          "form": "Νεφθαλεί",
+          "occurrences": 31,
+          "works": 11,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "008"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Μεραρεί",
+          "occurrences": 31,
+          "works": 8,
+          "sampleWorks": [
+            "001",
+            "002",
+            "004",
+            "006",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἄμμων",
+          "occurrences": 31,
+          "works": 6,
+          "sampleWorks": [
+            "005",
+            "006",
+            "008",
+            "011",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀσὰφ",
+          "occurrences": 31,
+          "works": 5,
+          "sampleWorks": [
+            "015",
+            "016",
+            "017",
+            "018",
+            "048"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἐζεκίας",
+          "occurrences": 31,
+          "works": 4,
+          "sampleWorks": [
+            "014",
+            "015",
+            "016",
+            "017"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀμνὼν",
+          "occurrences": 31,
+          "works": 2,
+          "sampleWorks": [
+            "012",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἔως",
+          "occurrences": 30,
+          "works": 13,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "012",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ὀπίσω",
+          "occurrences": 30,
+          "works": 11,
+          "sampleWorks": [
+            "002",
+            "005",
+            "006",
+            "011",
+            "012"
+          ],
+          "disputed": true,
+          "pooledReferences": 348,
+          "candidates": [
+            {
+              "key": "ὀπίσω|preposition",
+              "count": 317
+            },
+            {
+              "key": "ὀπίσω|noun",
+              "count": 32
+            },
+            {
+              "key": "ὀπίσω|adverb",
+              "count": 27
+            }
+          ]
+        },
+        {
+          "form": "εἶς",
+          "occurrences": 29,
+          "works": 14,
+          "sampleWorks": [
+            "006",
+            "012",
+            "013",
+            "014",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Γὲθ",
+          "occurrences": 29,
+          "works": 9,
+          "sampleWorks": [
+            "011",
+            "012",
+            "013",
+            "014",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Βηρσάβεε",
+          "occurrences": 29,
+          "works": 8,
+          "sampleWorks": [
+            "006",
+            "008",
+            "011",
+            "012",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Σεινά",
+          "occurrences": 29,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "003",
+            "004",
+            "005",
+            "008"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ναυὴ",
+          "occurrences": 29,
+          "works": 7,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "006",
+            "008"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Σηεὶρ",
+          "occurrences": 29,
+          "works": 7,
+          "sampleWorks": [
+            "005",
+            "006",
+            "008",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἁδὲρ",
+          "occurrences": 29,
+          "works": 5,
+          "sampleWorks": [
+            "013",
+            "014",
+            "016",
+            "037",
+            "049"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "αἰ",
+          "occurrences": 28,
+          "works": 17,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰουδαίοις",
+          "occurrences": 28,
+          "works": 6,
+          "sampleWorks": [
+            "017",
+            "018",
+            "019",
+            "023",
+            "024"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀμώς",
+          "occurrences": 28,
+          "works": 5,
+          "sampleWorks": [
+            "014",
+            "016",
+            "021",
+            "037",
+            "048"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Γεδσὼν",
+          "occurrences": 28,
+          "works": 4,
+          "sampleWorks": [
+            "002",
+            "004",
+            "006",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Βήλ",
+          "occurrences": 28,
+          "works": 3,
+          "sampleWorks": [
+            "048",
+            "058",
+            "059"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἤσαν",
+          "occurrences": 27,
+          "works": 13,
+          "sampleWorks": [
+            "006",
+            "008",
+            "015",
+            "016",
+            "017"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "οὕτε",
+          "occurrences": 27,
+          "works": 6,
+          "sampleWorks": [
+            "020",
+            "023",
+            "026",
+            "033",
+            "052"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἑσεβὼν",
+          "occurrences": 27,
+          "works": 6,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "008",
+            "013"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Σεδράχ",
+          "occurrences": 27,
+          "works": 3,
+          "sampleWorks": [
+            "046",
+            "056",
+            "057"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἄ",
+          "occurrences": 26,
+          "works": 16,
+          "sampleWorks": [
+            "001",
+            "013",
+            "014",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἧ",
+          "occurrences": 26,
+          "works": 15,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἁ",
+          "occurrences": 26,
+          "works": 11,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "καδής",
+          "occurrences": 26,
+          "works": 8,
+          "sampleWorks": [
+            "004",
+            "005",
+            "006",
+            "008",
+            "018"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "κόρε",
+          "occurrences": 26,
+          "works": 6,
+          "sampleWorks": [
+            "001",
+            "002",
+            "004",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Γαβαὰ",
+          "occurrences": 26,
+          "works": 3,
+          "sampleWorks": [
+            "006",
+            "008",
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰωσαφὰθ",
+          "occurrences": 26,
+          "works": 3,
+          "sampleWorks": [
+            "012",
+            "013",
+            "014"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἤλει",
+          "occurrences": 26,
+          "works": 1,
+          "sampleWorks": [
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰουδαίᾳ",
+          "occurrences": 25,
+          "works": 10,
+          "sampleWorks": [
+            "011",
+            "015",
+            "016",
+            "017",
+            "020"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ζαμβρεί",
+          "occurrences": 25,
+          "works": 8,
+          "sampleWorks": [
+            "004",
+            "006",
+            "013",
+            "014",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰουδαίαν",
+          "occurrences": 25,
+          "works": 8,
+          "sampleWorks": [
+            "017",
+            "018",
+            "020",
+            "023",
+            "024"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "τέσσερα",
+          "occurrences": 25,
+          "works": 7,
+          "sampleWorks": [
+            "001",
+            "002",
+            "003",
+            "013",
+            "034"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Βαλτασάρ",
+          "occurrences": 25,
+          "works": 2,
+          "sampleWorks": [
+            "056",
+            "057"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰεφθάε",
+          "occurrences": 25,
+          "works": 2,
+          "sampleWorks": [
+            "008",
+            "011"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "τίς",
+          "occurrences": 24,
+          "works": 9,
+          "sampleWorks": [
+            "002",
+            "017",
+            "020",
+            "026",
+            "027"
+          ],
+          "disputed": true,
+          "pooledReferences": 394,
+          "candidates": [
+            {
+              "key": "τίς|pronoun",
+              "count": 473
+            },
+            {
+              "key": "τις|pronoun",
+              "count": 12
+            }
+          ]
+        },
+        {
+          "form": "Ζαχαρίας",
+          "occurrences": 24,
+          "works": 6,
+          "sampleWorks": [
+            "014",
+            "015",
+            "016",
+            "017",
+            "018"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰωήλ",
+          "occurrences": 24,
+          "works": 5,
+          "sampleWorks": [
+            "011",
+            "015",
+            "016",
+            "018",
+            "039"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "᾿",
+          "occurrences": 24,
+          "works": 3,
+          "sampleWorks": [
+            "008",
+            "011",
+            "032"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Βόος",
+          "occurrences": 24,
+          "works": 2,
+          "sampleWorks": [
+            "010",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἔσρας",
+          "occurrences": 24,
+          "works": 2,
+          "sampleWorks": [
+            "017",
+            "018"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Μεμφιβόσθε",
+          "occurrences": 24,
+          "works": 1,
+          "sampleWorks": [
+            "012"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἐόν",
+          "occurrences": 23,
+          "works": 12,
+          "sampleWorks": [
+            "003",
+            "005",
+            "016",
+            "020",
+            "027"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "αἶμα",
+          "occurrences": 23,
+          "works": 10,
+          "sampleWorks": [
+            "002",
+            "003",
+            "016",
+            "028",
+            "034"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἐλιὰβ",
+          "occurrences": 23,
+          "works": 8,
+          "sampleWorks": [
+            "002",
+            "004",
+            "005",
+            "011",
+            "012"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀμειναδὰβ",
+          "occurrences": 23,
+          "works": 7,
+          "sampleWorks": [
+            "002",
+            "004",
+            "011",
+            "012",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἰαβεὶς",
+          "occurrences": 23,
+          "works": 6,
+          "sampleWorks": [
+            "006",
+            "008",
+            "011",
+            "012",
+            "014"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Δαβείρ",
+          "occurrences": 23,
+          "works": 5,
+          "sampleWorks": [
+            "006",
+            "008",
+            "013",
+            "015",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀβιὰ",
+          "occurrences": 23,
+          "works": 5,
+          "sampleWorks": [
+            "013",
+            "014",
+            "015",
+            "016",
+            "018"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Μειχαίας",
+          "occurrences": 23,
+          "works": 4,
+          "sampleWorks": [
+            "008",
+            "013",
+            "016",
+            "049"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀβεισά",
+          "occurrences": 23,
+          "works": 4,
+          "sampleWorks": [
+            "011",
+            "012",
+            "013",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀβιαθάρ",
+          "occurrences": 23,
+          "works": 4,
+          "sampleWorks": [
+            "011",
+            "012",
+            "013",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Βααςὰ",
+          "occurrences": 23,
+          "works": 3,
+          "sampleWorks": [
+            "013",
+            "014",
+            "016"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀβδεναγώ",
+          "occurrences": 23,
+          "works": 2,
+          "sampleWorks": [
+            "056",
+            "057"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἀλλ",
+          "occurrences": 22,
+          "works": 11,
+          "sampleWorks": [
+            "015",
+            "016",
+            "020",
+            "026",
+            "032"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "Ἀζαρίας",
+          "occurrences": 22,
+          "works": 9,
+          "sampleWorks": [
+            "014",
+            "015",
+            "016",
+            "017",
+            "021"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        },
+        {
+          "form": "ἔξ",
+          "occurrences": 22,
+          "works": 9,
+          "sampleWorks": [
+            "001",
+            "002",
+            "013",
+            "014",
+            "015"
+          ],
+          "disputed": false,
+          "pooledReferences": 0,
+          "candidates": []
+        }
+      ]
+    },
+    "unrecognizedChunks": {
+      "totalTypes": 478,
+      "totalOccurrences": 533,
+      "top": [
+        {
+          "chunk": "Aἴγυπτον",
+          "occurrences": 11,
+          "works": 5,
+          "sampleRefs": [
+            "3 Maccabees 7:1",
+            "4 Maccabees 4:22",
+            "Isaiah 19:4"
+          ]
+        },
+        {
+          "chunk": "Aἴγυπτον,",
+          "occurrences": 8,
+          "works": 5,
+          "sampleRefs": [
+            "2 Chronicles 36:3",
+            "2 Chronicles 36:4",
+            "Psalms 104:23"
+          ]
+        },
+        {
+          "chunk": "’lσραὴλ",
+          "occurrences": 5,
+          "works": 4,
+          "sampleRefs": [
+            "Exodus 1:7",
+            "Joshua 7:8",
+            "1 Kingdoms 14:22"
+          ]
+        },
+        {
+          "chunk": "μετ’αὐτοῦ",
+          "occurrences": 5,
+          "works": 2,
+          "sampleRefs": [
+            "2 Kingdoms 9:1",
+            "2 Kingdoms 10:13",
+            "2 Kingdoms 15:30"
+          ]
+        },
+        {
+          "chunk": "ΚAI",
+          "occurrences": 3,
+          "works": 3,
+          "sampleRefs": [
+            "1 Maccabees 1:1",
+            "Micah 1:1",
+            "Bel and the Dragon (Theodotion) 1:1"
+          ]
+        },
+        {
+          "chunk": "‘Yμεῖς",
+          "occurrences": 3,
+          "works": 3,
+          "sampleRefs": [
+            "Exodus 20:22",
+            "Numbers 16:41",
+            "1 Kingdoms 14:40"
+          ]
+        },
+        {
+          "chunk": "Nεφθαλεὶ",
+          "occurrences": 3,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 6:76",
+            "1 Chronicles 12:34",
+            "1 Chronicles 12:40"
+          ]
+        },
+        {
+          "chunk": "(10b)καὶ",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Leviticus 8:11",
+            "Judith 4:12"
+          ]
+        },
+        {
+          "chunk": "Aἰλὰμ",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "1 Chronicles 1:17",
+            "Jeremiah 32:11"
+          ]
+        },
+        {
+          "chunk": "Aἴγυπτον·",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Isaiah 36:6",
+            "Daniel (Old Greek) 11:8"
+          ]
+        },
+        {
+          "chunk": "Aἶγυπτος",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Joel 3:19",
+            "Lamentations 5:6"
+          ]
+        },
+        {
+          "chunk": "Nεφθαλεί,",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "1 Chronicles 6:62",
+            "Ezekiel 48:4"
+          ]
+        },
+        {
+          "chunk": "Oὐ",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Exodus 16:23",
+            "Esther 1:16"
+          ]
+        },
+        {
+          "chunk": "Tὰ",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "1 Maccabees 12:23",
+            "Ezekiel 37:4"
+          ]
+        },
+        {
+          "chunk": "XXXIIκαὶ",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Numbers 32:1",
+            "Deuteronomy 32:1"
+          ]
+        },
+        {
+          "chunk": "oἱ",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Exodus 12:35",
+            "Job 7:8"
+          ]
+        },
+        {
+          "chunk": "Τhῦτα",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Malachi 3:16",
+            "Daniel (Theodotion) 4:25"
+          ]
+        },
+        {
+          "chunk": "μετ’αὐτοῦ,",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "3 Kingdoms 21:1",
+            "4 Kingdoms 18:7"
+          ]
+        },
+        {
+          "chunk": "μετ’αὐτὸν",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "2 Kingdoms 23:9",
+            "4 Kingdoms 18:5"
+          ]
+        },
+        {
+          "chunk": "τ‘ῆ",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Numbers 9:5",
+            "Judges (Alexandrinus) 19:8"
+          ]
+        },
+        {
+          "chunk": "ἐπ’αὐτήν.",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "3 Kingdoms 21:1",
+            "4 Kingdoms 18:9"
+          ]
+        },
+        {
+          "chunk": "’Hσαὺ",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Genesis 27:23",
+            "Deuteronomy 2:29"
+          ]
+        },
+        {
+          "chunk": "’lσραήλ,",
+          "occurrences": 2,
+          "works": 2,
+          "sampleRefs": [
+            "Joshua 9:32",
+            "1 Kingdoms 24:3"
+          ]
+        },
+        {
+          "chunk": "Oὑαὶ",
+          "occurrences": 2,
+          "works": 1,
+          "sampleRefs": [
+            "Isaiah 5:8",
+            "Isaiah 5:20"
+          ]
+        },
+        {
+          "chunk": "Οὐαό.Καὶ",
+          "occurrences": 2,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 2:6",
+            "Lamentations 4:6"
+          ]
+        },
+        {
+          "chunk": "ἀλλ’ὅπως",
+          "occurrences": 2,
+          "works": 1,
+          "sampleRefs": [
+            "2 Kingdoms 10:3",
+            "2 Kingdoms 10:3"
+          ]
+        },
+        {
+          "chunk": "Ἄλεφ.Πῶς",
+          "occurrences": 2,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 1:1",
+            "Lamentations 2:1"
+          ]
+        },
+        {
+          "chunk": "’Eλιὰβ",
+          "occurrences": 2,
+          "works": 1,
+          "sampleRefs": [
+            "Exodus 35:34",
+            "Exodus 36:2"
+          ]
+        },
+        {
+          "chunk": "’Iεροβοὰμ",
+          "occurrences": 2,
+          "works": 1,
+          "sampleRefs": [
+            "4 Kingdoms 17:22",
+            "4 Kingdoms 23:15"
+          ]
+        },
+        {
+          "chunk": "’Iωναθὰν",
+          "occurrences": 2,
+          "works": 1,
+          "sampleRefs": [
+            "1 Kingdoms 20:30",
+            "1 Kingdoms 20:35"
+          ]
+        },
+        {
+          "chunk": "’lωσήφ",
+          "occurrences": 2,
+          "works": 1,
+          "sampleRefs": [
+            "Genesis 37:13",
+            "Genesis 40:12"
+          ]
+        },
+        {
+          "chunk": "'Ρήχς.Πνεῦμα",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 4:20"
+          ]
+        },
+        {
+          "chunk": "'Ρήχς.Ἐδίκασας,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:58"
+          ]
+        },
+        {
+          "chunk": "'Ρήχς.Ἴδε,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 2:20"
+          ]
+        },
+        {
+          "chunk": "(2)Ἰᵇάνδρὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Sirach 41:1"
+          ]
+        },
+        {
+          "chunk": "(2a)τείχη",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judith 1:2"
+          ]
+        },
+        {
+          "chunk": "(38)ἐs",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Sirach 38:33"
+          ]
+        },
+        {
+          "chunk": "(¹¹ª)καὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judith 5:12"
+          ]
+        },
+        {
+          "chunk": "(⁴)Zήτησον",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Tobit 5:3"
+          ]
+        },
+        {
+          "chunk": "(⁴ª)Ναβουχοδονοσόρ,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judith 6:4"
+          ]
+        },
+        {
+          "chunk": "(⁵a)καὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judith 2:4"
+          ]
+        },
+        {
+          "chunk": "20oὐ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Isaiah 13:19"
+          ]
+        },
+        {
+          "chunk": "AΣΩΜΕΝ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Odes 1:1"
+          ]
+        },
+        {
+          "chunk": "Aβεισοὺ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 6:5"
+          ]
+        },
+        {
+          "chunk": "Aἱ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Psalms 118:73"
+          ]
+        },
+        {
+          "chunk": "Aἴγυπτον.",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Isaiah 10:26"
+          ]
+        },
+        {
+          "chunk": "Aἴγυπτος",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Psalms 104:38"
+          ]
+        },
+        {
+          "chunk": "Aἴνει,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Psalms 145:1"
+          ]
+        },
+        {
+          "chunk": "Aἴτησαι",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Isaiah 7:11"
+          ]
+        },
+        {
+          "chunk": "Aἵγυπτον",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judith 1:10"
+          ]
+        },
+        {
+          "chunk": "Aἵγυπτον,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Jeremiah 50:7"
+          ]
+        },
+        {
+          "chunk": "Aἶμα",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 22:8"
+          ]
+        },
+        {
+          "chunk": "Aἶτησαι",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "2 Chronicles 1:7"
+          ]
+        },
+        {
+          "chunk": "Aὑταίας,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Esdras 9:48"
+          ]
+        },
+        {
+          "chunk": "Aὔας",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 2:3"
+          ]
+        },
+        {
+          "chunk": "Aὗται",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Proverbs 25:1"
+          ]
+        },
+        {
+          "chunk": "BΙBΛΟΣ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Tobit 1:1"
+          ]
+        },
+        {
+          "chunk": "Bαιθήλ,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judges (Alexandrinus) 21:2"
+          ]
+        },
+        {
+          "chunk": "Bαλτασὰρ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Daniel (Theodotion) 5:1"
+          ]
+        },
+        {
+          "chunk": "Bασανεῖτιν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Micah 7:14"
+          ]
+        },
+        {
+          "chunk": "Bενιομεὶν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judges (Alexandrinus) 20:46"
+          ]
+        },
+        {
+          "chunk": "Bλλʼ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "4 Maccabees 15:11"
+          ]
+        },
+        {
+          "chunk": "Bλλ᾿",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Daniel (Theodotion) 2:28"
+          ]
+        },
+        {
+          "chunk": "Bουκείας",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 25:4"
+          ]
+        },
+        {
+          "chunk": "Bἰς",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Psalms 63:1"
+          ]
+        },
+        {
+          "chunk": "Bή.υἱοὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 4:2"
+          ]
+        },
+        {
+          "chunk": "Eἰς",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Psalms 61:1"
+          ]
+        },
+        {
+          "chunk": "Fεοὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "2 Chronicles 28:23"
+          ]
+        },
+        {
+          "chunk": "HʼἘγενήθη",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 2:5"
+          ]
+        },
+        {
+          "chunk": "IIIἀνὰ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "2 Kingdoms 3:1"
+          ]
+        },
+        {
+          "chunk": "IIτὸ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Leviticus 2:1"
+          ]
+        },
+        {
+          "chunk": "IIἡ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Kingdoms 2:1"
+          ]
+        },
+        {
+          "chunk": "IVσυνετέλεσεν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Joshua 4:1"
+          ]
+        },
+        {
+          "chunk": "IVἤκουσεν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "2 Kingdoms 4:1"
+          ]
+        },
+        {
+          "chunk": "IXκαὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Genesis 9:1"
+          ]
+        },
+        {
+          "chunk": "IXἈρὲδ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Kingdoms 9:1"
+          ]
+        },
+        {
+          "chunk": "IΙαντοκράτορι.",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Malachi 2:12"
+          ]
+        },
+        {
+          "chunk": "IΙαντοκράτωρ,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Malachi 3:17"
+          ]
+        },
+        {
+          "chunk": "Kένεζ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "4 Kingdoms 15:29"
+          ]
+        },
+        {
+          "chunk": "Kκαὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "3 Kingdoms 2:46a"
+          ]
+        },
+        {
+          "chunk": "Kύριος",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judges (Alexandrinus) 3:28"
+          ]
+        },
+        {
+          "chunk": "Kύριος,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Ezekiel 20:3"
+          ]
+        },
+        {
+          "chunk": "Moλχὸν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "4 Kingdoms 23:13"
+          ]
+        },
+        {
+          "chunk": "Mεθλὰ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Judges (Alexandrinus) 20:48"
+          ]
+        },
+        {
+          "chunk": "Mωσῆ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Exodus 33:8"
+          ]
+        },
+        {
+          "chunk": "Nαβάτ,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "3 Kingdoms 16:31"
+          ]
+        },
+        {
+          "chunk": "Nεεμία·",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "2 Esdras 17:7"
+          ]
+        },
+        {
+          "chunk": "Nεκωδά,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "2 Esdras 2:60"
+          ]
+        },
+        {
+          "chunk": "Nετωφατεὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 27:15"
+          ]
+        },
+        {
+          "chunk": "Nεφθαλεί",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 7:13"
+          ]
+        },
+        {
+          "chunk": "Nεφιθαλείμ,",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Isaiah 9:1"
+          ]
+        },
+        {
+          "chunk": "Nοόν.ΓΙροφῆταί",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 2:14"
+          ]
+        },
+        {
+          "chunk": "Nούν.Ἐγρηγορήθη",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 1:14"
+          ]
+        },
+        {
+          "chunk": "Nούν.Ἐξηρευνήθη",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 3:40"
+          ]
+        },
+        {
+          "chunk": "Nούν.Ἐσαλεύθησαν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Lamentations 4:14"
+          ]
+        },
+        {
+          "chunk": "Nόομ.",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 4:15"
+          ]
+        },
+        {
+          "chunk": "Nῦν",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Ezekiel 39:25"
+          ]
+        },
+        {
+          "chunk": "OPAΣΙΣ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Isaiah 1:1"
+          ]
+        },
+        {
+          "chunk": "Oὐκ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "Exodus 20:17"
+          ]
+        },
+        {
+          "chunk": "Oὑρεὶ",
+          "occurrences": 1,
+          "works": 1,
+          "sampleRefs": [
+            "1 Chronicles 5:14"
+          ]
+        }
+      ]
+    }
+  }
+}

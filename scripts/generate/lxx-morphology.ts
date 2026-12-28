@@ -12,18 +12,18 @@ import {
 } from '@/io/lxxMorphology';
 import { fetchPinned, REPO_ROOT, REVISIONS } from './harness';
 
-interface UpstreamWord {
+export interface UpstreamWord {
   surface: string;
   lemma: string;
   parsing: string;
   pos: string;
   confidence: string;
 }
-interface UpstreamVerse {
+export interface UpstreamVerse {
   ref: string;
   words: UpstreamWord[];
 }
-interface Correction {
+export interface Correction {
   ref: string;
   index: number; // 1-based whitespace chunk in the displayed Swete verse
   word: string; // exact Greek spelling, checked before the correction is applied
@@ -31,7 +31,7 @@ interface Correction {
   note: string;
 }
 
-function spelling(word: string): string {
+export function spelling(word: string): string {
   // Grave can substitute for acute before another word. Preserve breathings,
   // iota subscripts, and accent placement when transferring an analysis.
   // The two sources use different glyphs for the same final elision mark.
@@ -122,12 +122,65 @@ function indexExactContexts(upstream: readonly UpstreamVerse[]): Map<string, Ups
   return index;
 }
 
-interface Attestation {
+export interface Attestation {
   entry: LxxAnnotation;
   references: number;
   lastVerse: number;
   disputed: boolean;
   parses: Set<string>;
+}
+
+export interface PooledFormEvidence {
+  attestation: Attestation;
+  works: Set<string>;
+  candidates: Map<string, number>;
+}
+
+export function indexPooledForms(
+  sources: Iterable<{ workId: string; upstream: readonly UpstreamVerse[] }>,
+): Map<string, PooledFormEvidence> {
+  const index = new Map<string, PooledFormEvidence>();
+  let globalVerse = 0;
+  for (const { workId, upstream } of sources) {
+    for (const { words } of upstream) {
+      globalVerse++;
+      for (const word of words) {
+        const surface = lxxWordParts(word.surface)?.word;
+        if (!surface) continue;
+        const entry = annotation(word, surface);
+        if (!entry || entry[2] === 'unknown') continue;
+        const formKey = spelling(surface);
+        const candidateKey = `${entry[0]}|${entry[2]}`;
+        let record = index.get(formKey);
+        if (!record) {
+          const accepted = entry[3] !== 'low';
+          record = {
+            attestation: {
+              entry,
+              references: accepted ? 1 : 0,
+              lastVerse: accepted ? globalVerse : -1,
+              disputed: false,
+              parses: new Set(accepted ? [entry[1]] : []),
+            },
+            works: new Set(accepted ? [workId] : []),
+            candidates: new Map([[candidateKey, 1]]),
+          };
+          index.set(formKey, record);
+          continue;
+        }
+        record.candidates.set(candidateKey, (record.candidates.get(candidateKey) ?? 0) + 1);
+        record.attestation.disputed ||= spelling(record.attestation.entry[0]) !== spelling(entry[0]) ||
+          record.attestation.entry[2] !== entry[2];
+        if (entry[3] === 'low') continue;
+        record.attestation.parses.add(entry[1]);
+        record.works.add(workId);
+        if (record.attestation.lastVerse !== globalVerse) record.attestation.references++;
+        record.attestation.lastVerse = globalVerse;
+        if (record.attestation.entry[3] === 'low') record.attestation.entry = entry;
+      }
+    }
+  }
+  return index;
 }
 
 function attest(index: Map<string, Attestation>, key: string, word: UpstreamWord, surface: string, verse: number) {
@@ -180,7 +233,7 @@ function indexAttestations(upstream: readonly UpstreamVerse[]) {
 
 // Only explicit, accented forms with context-independent lexical identity
 // are eligible. These supply missing tags without replacing source analyses.
-function loadReviewedForms(): ReadonlyMap<string, LxxAnnotation> {
+export function loadReviewedForms(): ReadonlyMap<string, LxxAnnotation> {
   const file = join(REPO_ROOT, 'scripts/generate/lxx-reviewed-forms.json');
   const forms = new Map<string, LxxAnnotation>();
   for (const [word, parts] of Object.entries(JSON.parse(readFileSync(file, 'utf8')) as Record<string, unknown[]>)) {
@@ -194,6 +247,7 @@ function loadReviewedForms(): ReadonlyMap<string, LxxAnnotation> {
 export function alignLxxMorphology(
   work: string, chapters: ReadingChapter[], upstream: UpstreamVerse[], corrections: Correction[] = [],
   reviewedForms: ReadonlyMap<string, LxxAnnotation> = new Map(),
+  pooledForms?: ReadonlyMap<string, PooledFormEvidence>,
 ): { data: LxxMorphology; tagged: number; words: number } {
   const data: LxxMorphology = {
     textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work, entries: [], verses: {},
@@ -287,6 +341,10 @@ export function alignLxxMorphology(
               source[selected]!.words.some(({ surface }) => spelling(lxxWordParts(surface)?.word ?? '') === exact);
             entry = recoverAttestation(attestations.forms.get(exact), sameVerse ? 3 : 5) ??
               recoverAttestation(attestations.forms.get(exact), 5, true);
+            if (!entry && pooledForms) {
+              const pooled = pooledForms.get(exact)?.attestation;
+              entry = recoverAttestation(pooled, 5) ?? recoverAttestation(pooled, 5, true);
+            }
           }
         }
         if (!entry) return 0;
