@@ -374,20 +374,50 @@ async function main(): Promise<void> {
   const reviewedForms = loadReviewedForms();
   const works = LXX_WORKS.filter(({ annotations, work }) => annotations && (!requested.size || requested.has(work)));
   if (requested.size && requested.size !== works.length) throw new Error('Unknown LXX work code');
-  for (const { bookNum, annotations, work, swetePath } of works) {
-    const [swete, rahlfs] = await Promise.all([
-      fetchPinned('swete', swetePath),
-      fetchPinned('lxxMorph', `db/seeds/lxx_morph/${annotations}.json`),
-    ]);
-    const corrections = join(REPO_ROOT, 'scripts/generate/lxx-corrections', `${work}.json`);
-    const book = LXX_BOOKS.find((item) => item.num === bookNum)!;
-    const document = new DOMParser().parseFromString(readFileSync(swete, 'utf8'), 'application/xml');
-    const chapters = sweteDocumentToChapters(document as unknown as Document, book);
-    const { data, tagged, words } = alignLxxMorphology(work, chapters, JSON.parse(readFileSync(rahlfs, 'utf8')),
-      existsSync(corrections) ? JSON.parse(readFileSync(corrections, 'utf8')) : [], reviewedForms);
-    writeFileSync(join(destination, `${work}.json`), JSON.stringify(data) + '\n');
-    console.log(`${book.name}: ${tagged}/${words} words annotated (${(100 * tagged / words).toFixed(1)}%)`);
-  }
+
+  // Load all non-holdback Rahlfs seeds in parallel once to build the corpus-wide pooled form index.
+  const { LXX_MANIFEST } = await import('@/io/lxxManifest');
+  const seedNames = [...new Set(LXX_MANIFEST.map((e) => e.annotations).filter(Boolean) as string[])].sort();
+  const seeds = new Map<string, UpstreamVerse[]>();
+  const concurrency = 6;
+  let seedIdx = 0;
+  await Promise.all(Array.from({ length: Math.min(concurrency, seedNames.length) }, async () => {
+    while (seedIdx < seedNames.length) {
+      const seed = seedNames[seedIdx++]!;
+      const file = await fetchPinned('lxxMorph', `db/seeds/lxx_morph/${seed}.json`);
+      seeds.set(seed, JSON.parse(readFileSync(file, 'utf8')) as UpstreamVerse[]);
+    }
+  }));
+  const pooledForms = indexPooledForms(
+    LXX_MANIFEST
+      .filter((entry) => !entry.holdback && entry.annotations && seeds.has(entry.annotations))
+      .map((entry) => ({ workId: entry.id, upstream: seeds.get(entry.annotations!)! })),
+  );
+
+  let workIdx = 0;
+  const logs = new Array<string>(works.length);
+  await Promise.all(Array.from({ length: Math.min(concurrency, works.length) }, async () => {
+    while (workIdx < works.length) {
+      const i = workIdx++;
+      const { bookNum, annotations, work, swetePath } = works[i]!;
+      const swete = await fetchPinned('swete', swetePath);
+      const upstream = seeds.get(annotations!) ??
+        JSON.parse(readFileSync(await fetchPinned('lxxMorph', `db/seeds/lxx_morph/${annotations}.json`), 'utf8')) as UpstreamVerse[];
+      const corrections = join(REPO_ROOT, 'scripts/generate/lxx-corrections', `${work}.json`);
+      const book = LXX_BOOKS.find((item) => item.num === bookNum)!;
+      const document = new DOMParser().parseFromString(readFileSync(swete, 'utf8'), 'application/xml');
+      const chapters = sweteDocumentToChapters(document as unknown as Document, book);
+      const { data, tagged, words } = alignLxxMorphology(
+        work, chapters, upstream,
+        existsSync(corrections) ? JSON.parse(readFileSync(corrections, 'utf8')) : [],
+        reviewedForms,
+        pooledForms,
+      );
+      writeFileSync(join(destination, `${work}.json`), JSON.stringify(data) + '\n');
+      logs[i] = `${book.name}: ${tagged}/${words} words annotated (${(100 * tagged / words).toFixed(1)}%)`;
+    }
+  }));
+  for (const line of logs) console.log(line);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

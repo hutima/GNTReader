@@ -55,7 +55,7 @@ function EntryDetails({ entry }: { entry: GreekLexiconEntry }) {
                           <li key={`${chapterLabel}:${verseLabel}`}>
                             <button className="link" type="button"
                               onClick={() => navigate('ot', book.num, chapter, verseLabel, 'lxx')}>
-                              {book.name} {chapterLabel}:{verseLabel}
+                              {chapterLabel ? `${book.name} ${chapterLabel}:${verseLabel}` : `${book.name} ${verseLabel}`}
                             </button>
                           </li>
                         ))}

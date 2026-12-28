@@ -260,7 +260,9 @@ export function DetailPanel() {
         <div className="row">
           <dt>Reference</dt>
           <dd>
-            {contextual?.reference ?? `${token.book} ${lxx?.chapterLabel ?? token.chapter}:${lxx?.verseLabel ?? token.verse}`}
+            {contextual?.reference ?? (lxx?.chapterLabel === ''
+              ? `${token.book} ${lxx.verseLabel}`
+              : `${token.book} ${lxx?.chapterLabel ?? token.chapter}:${lxx?.verseLabel ?? token.verse}`)}
           </dd>
         </div>
       </dl>

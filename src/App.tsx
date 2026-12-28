@@ -53,7 +53,11 @@ export default function App() {
           }}
           aria-haspopup="dialog"
         >
-          {book ? `${book.name} ${book.chapterLabels?.[visibleChapter - 1] ?? visibleChapter}` : 'GNT Reader'} <span className="chev">▾</span>
+          {book
+            ? (book.chapterLabels?.[visibleChapter - 1] === ''
+              ? book.name
+              : `${book.name} ${book.chapterLabels?.[visibleChapter - 1] ?? visibleChapter}`)
+            : 'GNT Reader'} <span className="chev">▾</span>
         </button>
         <div className="header-spacer" />
         <div className="segmented compact" role="tablist" aria-label="Display mode">

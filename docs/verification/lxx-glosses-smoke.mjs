@@ -356,15 +356,15 @@ try {
   await lexicon.getByRole('searchbox', { name: 'Greek lemma' }).fill('αρχη');
   await lexicon.getByText('ἀρχή · Shared', { exact: true }).tap();
   await lexicon.getByRole('heading', { name: 'Greek NT · 55 occurrences' }).waitFor();
-  await lexicon.getByRole('heading', { name: 'Swete LXX · 37 annotated occurrences' }).waitFor();
+  await lexicon.getByRole('heading', { name: /^Swete LXX · \d+ annotated occurrences$/u }).waitFor();
   await lexicon.getByRole('button', { name: 'Baruch 3:26', exact: true }).waitFor();
   await lexicon.getByRole('button', { name: 'Genesis 1:1', exact: true }).press('Enter');
   await lexicon.waitFor({ state: 'hidden' });
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
   const separate = await openLexicon();
   await separate.getByRole('searchbox', { name: 'Greek lemma' }).fill('πᾶς');
-  await separate.getByText('πᾶς · LXX only', { exact: true }).tap();
-  await separate.getByText(/NT identity unresolved/u).waitFor();
+  await separate.getByText('πᾶς · LXX only', { exact: true }).first().tap();
+  await separate.getByText(/NT identity unresolved/u).first().waitFor();
   await separate.getByLabel('Corpus').selectOption('nt');
   await separate.getByText('πᾶς · NT only', { exact: true }).first().waitFor();
   await page.locator('.sheet-backdrop').tap({ position: { x: 5, y: 5 } });

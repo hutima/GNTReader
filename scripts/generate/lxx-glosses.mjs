@@ -86,13 +86,24 @@ async function main() {
   if (requested.size && requested.size !== works.length) throw new Error('Unknown LXX work code');
   const destination = join(REPO_ROOT, 'src/io/lxx-glosses');
   mkdirSync(destination, { recursive: true });
+  const combined = {};
+  let totalAligned = 0;
+  let totalGlossed = 0;
   for (const { work } of works) {
     const morph = LxxMorphologySchema.parse(JSON.parse(readFileSync(join(REPO_ROOT, 'public/lxx-morph', work + '.json'), 'utf8')));
     if (morph.work !== work || morph.textRevision !== LXX_REVISION || morph.annotationRevision !== LXX_MORPH_REVISION) throw new Error('Wrong morphology revision/work');
     const { glossary, aligned, glossed } = generateBook(index, morph, editorial);
-    writeFileSync(join(destination, work + '.json'), JSON.stringify(glossary) + '\n');
+    for (const [key, value] of Object.entries(glossary)) {
+      if (combined[key] && combined[key] !== value) throw new Error('Conflicting dictionary gloss for ' + key);
+      combined[key] = value;
+    }
+    totalAligned += aligned;
+    totalGlossed += glossed;
     console.log(work + ': ' + glossed + '/' + aligned + ' annotated words glossed (' + (100 * glossed / aligned).toFixed(1) + '%)');
   }
+  const sorted = Object.fromEntries(Object.entries(combined).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0));
+  writeFileSync(join(destination, 'corpus.json'), JSON.stringify(sorted) + '\n');
+  console.log('corpus: ' + Object.keys(sorted).length + ' distinct lexemes, ' + totalGlossed + '/' + totalAligned + ' annotated words glossed (' + (100 * totalGlossed / totalAligned).toFixed(1) + '%)');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
