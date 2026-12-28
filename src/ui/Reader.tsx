@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { ReadingChapter, ReadingToken } from '@/domain/schema';
 import { bookInfo } from '@/io/books';
+import { isBsbSource } from '@/io/bsb';
 import { LXX_BOOKS } from '@/io/lxxBooks';
 import { loadChapter, prefetchAdjacent } from '@/io/sources';
 import { useAppStore } from '@/state/store';
@@ -486,14 +487,15 @@ export function Reader() {
                 if (el) m.set(data.chapter, el);
                 else m.delete(data.chapter);
               }}
-              className={`chapter ${data.language}-chapter`}
+              className={`chapter ${isBsbSource(data.sourceId) ? 'bsb-chapter' : `${data.language}-chapter`}`}
             >
               <h2 className="chapter-heading">
                 {data.chapterLabel === '' ? data.book : `${data.book} ${data.chapterLabel ?? data.chapter}`}
               </h2>
               <p
                 className={`verses mode-${mode}`}
-                lang={data.language === 'hbo' ? 'he' : 'el'}
+                lang={isBsbSource(data.sourceId) ? 'en' : data.language === 'hbo' ? 'he' : 'el'}
+                dir={isBsbSource(data.sourceId) ? 'ltr' : undefined}
               >
                 {(() => {
                   let inBracket = false;
