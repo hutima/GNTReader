@@ -57,7 +57,10 @@ export function TokenSpan({
 }: Props) {
   const { mark, space } = afterParts(token.after);
   const surface = <span className={token.language}>{printedSurface}</span>;
-  const gloss = token.lxxAnnotation ? inlineLxxGlossForToken(token) : displayGloss(token);
+  const contextual = token.lxxContextGloss;
+  const gloss = contextual?.gloss ?? (token.lxxAnnotation ? inlineLxxGlossForToken(token) : displayGloss(token));
+  const glossLabel = contextual ? `Contextual gloss: ${contextual.gloss}` : undefined;
+  const glossClass = contextual ? 'token-gloss contextual' : 'token-gloss';
 
   const [showGloss, setShowGloss] = useState(false);
   const timer = useRef<number | null>(null);
@@ -203,13 +206,13 @@ export function TokenSpan({
         }}
       >
         {mode === 'original' && surface}
-        {mode === 'gloss' && (gloss ? <span className="token-gloss">{gloss}</span> : surface)}
+        {mode === 'gloss' && (gloss ? <span className={glossClass} aria-label={glossLabel}>{gloss}</span> : surface)}
         {/* Both mode: known words keep the stack slot but drop the gloss, so
             their surface stays aligned with the glossed words on the same row. */}
         {mode === 'both' && (
           <span className="token-stack">
             {surface}
-            {!known && gloss && <span className="token-gloss under">{gloss}</span>}
+            {!known && gloss && <span className={`${glossClass} under`} aria-label={glossLabel}>{gloss}</span>}
           </span>
         )}
         {showGloss && (

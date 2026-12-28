@@ -1,6 +1,7 @@
 import { Fragment, memo } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { lxxOpeningText } from '@/io/lxx';
+import { lxxContextTokens } from '@/io/lxxContextGlosses';
 import { lxxWordParts } from '@/io/lxxMorphology';
 import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
@@ -76,7 +77,8 @@ export const VerseView = memo(function VerseView({
     // Some TEI verses repeat their structural label as printed digits in the text.
     const marker = /^[0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+(?=\s|\p{Script=Greek})/u.exec(display)?.[0];
     const markerLength = marker?.normalize('NFKC') === label ? marker.length : 0;
-    const tokens = new Map(verse.tokens.map((token) => [token.wordIndex, token]));
+    const tokens = new Map([...lxxContextTokens(verse, display), ...verse.tokens]
+      .map((token) => [token.wordIndex, token]));
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
         {heading && <span className="lxx-heading grc">{heading}</span>}

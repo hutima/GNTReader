@@ -241,7 +241,11 @@ button {
 .verses.mode-both {
   line-height: 1.4;
 }
-.verses.mode-both .token-stack {
+.verses.mode-both .token-gloss.contextual {
+  text-decoration: underline dotted;
+  text-underline-offset: 0.15em;
+}
+.token-stack {
   padding-bottom: 0.3em;
 }
 .poetry-line {
