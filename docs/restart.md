@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-29 (LXX syntax plumbing + 11/57 books compiled; `013` partial 6/11 batches / 54.4%; `260,606 / 1,122,357` tokens)
+Last updated: 2026-12-29 (LXX syntax plumbing + 11/57 books compiled; `013` partial 8/11 batches / 75.0%; `535,084 / 1,122,357` tokens)
 
 ## What this project is
 
@@ -116,8 +116,8 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Session in progress (2026-12-29)
 - **Session token cap:** `1,122,357` tokens (`80%` of prior session's `1,402,946`).
-- **Target:** finish `013` (3 Kingdoms — `5` batches left: `b0006`–`b0010`, `9,231` words) in 2-batch sequential slices at `concurrency: 2`; do not start `014` (`9` batches would exceed cap).
-- **Current status:** `tokens_spent: 260,606 / 1,122,357` (`23.2%`); `013` at `6/11` batches (`b0000`–`b0005`, `11,010 / 20,241` words = `54.4%`, corpus tagged = `34.1%`); slice 1 (`b0004`–`b0005`): `260,606` tokens, `1` retry, `0` fallbacks, `234` OCR flags. Launching `b0006`–`b0007`.
+- **Target:** finish `013` (3 Kingdoms — `3` batches left: `b0008`–`b0010`, `5,058` words) in 2-batch sequential slices at `concurrency: 2`; do not start `014` (`9` batches would exceed cap).
+- **Current status:** `tokens_spent: 535,084 / 1,122,357` (`47.7%`); `013` at `8/11` batches (`b0000`–`b0007`, `15,183 / 20,241` words = `75.0%`, corpus tagged = `34.8%`); slice 2 (`b0006`–`b0007`): `274,478` tokens, `2` retries, `0` fallbacks, `217` OCR flags. Launching `b0008`–`b0009`.
 
 ### Previous session ended (2026-12-28 / 2026-12-29)
 - **Session spend:** `1,402,946` total tokens (`012`: `989,315` + `013` partial 4/11: `413,631`) vs `6,000,000` cap.
@@ -129,9 +129,9 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **Partial:** `013` (3 Kingdoms) — `6/11` batches (`013_b0000`–`013_b0005`), `11,010 / 20,241` words (`54.4%`), `554` OCR flags (`scripts/generate/lxx-ocr-flags/013.json`). Rerun `["013"]` to resume at `013_b0006`.
-- **Pending (46 books):** `405,123` words uncompiled across works `013`–`040`, `042`–`059` (`394,113` words untagged).
-- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **17 remaining budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["013"]` 3 Kingdoms — `5` batches left).
+- **Partial:** `013` (3 Kingdoms) — `8/11` batches (`013_b0000`–`013_b0007`), `15,183 / 20,241` words (`75.0%`), `771` OCR flags (`scripts/generate/lxx-ocr-flags/013.json`). Rerun `["013"]` to resume at `013_b0008`.
+- **Pending (46 books):** `405,123` words uncompiled across works `013`–`040`, `042`–`059` (`389,940` words untagged).
+- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **17 remaining budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["013"]` 3 Kingdoms — `3` batches left).
 - **How to resume one wave in a future session:**
   1. Ensure extracted Swete files exist (if `.generate-cache/lxx-syntax/extracted/` was cleared, regenerate deterministically with `npm run generate:lxx-syntax:extract`).
   2. Pick the next wave from `scripts/generate/lxx-syntax-progress.json` (`restart_waves[i].works`) and run `run_workflow` with `ScriptPath=".../scripts/generate/lxx-syntax-workflow.py"` and `Args={"works": [...], "batch_words": 2200, "concurrency": 2, "max_batches": 16, "max_tokens": 2100000, "model": "flash"}`. Existing chunks in `.generate-cache/lxx-syntax/chunks/<work>/` are skipped automatically.
