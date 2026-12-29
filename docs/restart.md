@@ -128,7 +128,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-29T22:59:31+00:00 by codex-25946-a41518. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
+Updated 2026-12-29T23:03:40+00:00 by codex-25946-a41518. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
 
 | Orchestrator | Worker | Task | Batch | Started (UTC) | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -170,7 +170,7 @@ Updated 2026-12-29T22:59:31+00:00 by codex-25946-a41518. Check local claims in `
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3. Prepared 024 (91 applied). Older scans 001 17/17, 002 1/12. Unscanned older works 003, 004, 005, 006, 008, 010, 011, 012, 041. Check active claims before assigning the next missing batch.
+- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3. Prepared 024 (91 applied), 025 (25 applied). Older scans 001 17/17, 002 1/12. Unscanned older works 003, 004, 005, 006, 008, 010, 011, 012, 041. Check active claims before assigning the next missing batch.
 - **Partial** 024 4/6. Resume 024_b0004, 024_b0005. A fresh clone starts partial books at b0000.
 - **Pending** 35 books including 34 unstarted, 262,234 words in total. Local cache leaves 142 batches / 253,714 words to tag.
 - **OCR backlog** 76 unreviewed flags across 024 (19), 002 (57). Partial books have raw flag counts. Retag queue has 106 sentences for 013 and 187 for 014.

@@ -1,0 +1,542 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Missing rough breathing.",
+    "w": 1,
+    "surface": "Ο",
+    "suggest": "Ὁ"
+  },
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Unexpected capitalization and missing accent.",
+    "w": 2,
+    "surface": "ΔΕ",
+    "suggest": "δὲ"
+  },
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Assimilation before π.",
+    "w": 29,
+    "surface": "συνπαραλαβών",
+    "suggest": "συμπαραλαβών"
+  },
+  {
+    "sentenceId": 2,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 1,
+    "surface": "Θεόδοτος",
+    "suggest": "Θεόδοτος"
+  },
+  {
+    "sentenceId": 18,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 23,
+    "surface": "τέκνων",
+    "suggest": "τέκνων"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 21,
+    "surface": "τραχύτητα",
+    "suggest": "τραχύτητα"
+  },
+  {
+    "sentenceId": 26,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Likely nasal assimilation error.",
+    "w": 7,
+    "surface": "ἐνπόνου",
+    "suggest": "ἐμπόνου"
+  },
+  {
+    "sentenceId": 27,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 21,
+    "surface": "τότε",
+    "suggest": "τότε"
+  },
+  {
+    "sentenceId": 32,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Missing ει in παράδειγμα; nonstandard oxia encoding.",
+    "w": 14,
+    "surface": "παράδιγμα",
+    "suggest": "παράδειγμα"
+  },
+  {
+    "sentenceId": 33,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 5,
+    "surface": "καταδουλωσάμενον",
+    "suggest": "καταδουλωσάμενον"
+  },
+  {
+    "sentenceId": 34,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Likely nasal assimilation error.",
+    "w": 14,
+    "surface": "ἐνπιστεύσαντας",
+    "suggest": "ἐμπιστεύσαντας"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Initial grave accent should be a smooth breathing.",
+    "w": 1,
+    "surface": "ὰλλὰ",
+    "suggest": "ἀλλὰ"
+  },
+  {
+    "sentenceId": 47,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 12,
+    "surface": "ψυχάς",
+    "suggest": "ψυχάς"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Likely OCR substitution in Ἐνταῦθα.",
+    "w": 1,
+    "surface": "Ἐυταῦθα",
+    "suggest": "Ἐνταῦθα"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Likely υ for ν.",
+    "w": 23,
+    "surface": "ἔυθεν",
+    "suggest": "ἔνθεν"
+  },
+  {
+    "sentenceId": 51,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nasal assimilation before π.",
+    "w": 15,
+    "surface": "συνποτῶν",
+    "suggest": "συμποτῶν"
+  },
+  {
+    "sentenceId": 53,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 10,
+    "surface": "γραφήν",
+    "suggest": "γραφήν"
+  },
+  {
+    "sentenceId": 54,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 1,
+    "surface": "τούς",
+    "suggest": "τούς"
+  },
+  {
+    "sentenceId": 73,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Likely ε for η.",
+    "w": 6,
+    "surface": "σύστεμα",
+    "suggest": "σύστημα"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Nasal assimilation before π.",
+    "w": 10,
+    "surface": "συνπραγματευόμενοι",
+    "suggest": "συμπραγματευόμενοι"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 22,
+    "surface": "ἀντίλημψίν",
+    "suggest": "ἀντίλημψίν"
+  },
+  {
+    "sentenceId": 77,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 22,
+    "surface": "ἡγησάμεθα",
+    "suggest": "ἡγησάμεθα"
+  },
+  {
+    "sentenceId": 81,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Nasal assimilation before π.",
+    "w": 6,
+    "surface": "συνπεριενεχθέντες",
+    "suggest": "συμπεριενεχθέντες"
+  },
+  {
+    "sentenceId": 98,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Expected assimilated spelling.",
+    "w": 4,
+    "surface": "συνζυγεῖς",
+    "suggest": "συζυγεῖς"
+  },
+  {
+    "sentenceId": 100,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 30,
+    "surface": "ἐπιβούλων",
+    "suggest": "ἐπιβούλων"
+  },
+  {
+    "sentenceId": 101,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Missing epsilon in παραδειγματισμός.",
+    "w": 31,
+    "surface": "παραδιγματισμὸν",
+    "suggest": "παραδειγματισμὸν"
+  },
+  {
+    "sentenceId": 103,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Adverb meaning secretly is normally κρυφῇ.",
+    "w": 11,
+    "surface": "κρυβῇ",
+    "suggest": "κρυφῇ"
+  },
+  {
+    "sentenceId": 107,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 24,
+    "surface": "πληθύν",
+    "suggest": "πληθύν"
+  },
+  {
+    "sentenceId": 108,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 8,
+    "surface": "πλειόνων",
+    "suggest": "πλειόνων"
+  },
+  {
+    "sentenceId": 108,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 21,
+    "surface": "τόπον",
+    "suggest": "τόπον"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Likely corruption of καρτερίαν; verify edition.",
+    "w": 22,
+    "surface": "χαρτηρίαν",
+    "suggest": "καρτερίαν"
+  },
+  {
+    "sentenceId": 117,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Supplied lemma indicates λιτανεία; verify edition spelling.",
+    "w": 5,
+    "surface": "λιτανία",
+    "suggest": "λιτανεία"
+  },
+  {
+    "sentenceId": 124,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 15,
+    "surface": "ποιούμενος",
+    "suggest": "ποιούμενος"
+  },
+  {
+    "sentenceId": 128,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Likely perfect infinitive of ἄγω; verify vowel sequence against edition.",
+    "w": 10,
+    "surface": "ἠγιοχέναι",
+    "suggest": "ἠγηοχέναι"
+  },
+  {
+    "sentenceId": 136,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Missing accent and incorrect breathing for the name elsewhere written Ἕρμων.",
+    "w": 13,
+    "surface": "Ἑρμων",
+    "suggest": "Ἕρμων"
+  },
+  {
+    "sentenceId": 140,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Missing epsilon in perfect participle of ἀποδείκνυμι.",
+    "w": 42,
+    "surface": "ἀποδεδιγμένων",
+    "suggest": "ἀποδεδειγμένων"
+  },
+  {
+    "sentenceId": 141,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 1,
+    "surface": "καίπερ",
+    "suggest": "καίπερ"
+  },
+  {
+    "sentenceId": 142,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 7,
+    "surface": "ἀπειλήν",
+    "suggest": "ἀπειλήν"
+  },
+  {
+    "sentenceId": 148,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Expected smooth breathing in αὔριον.",
+    "w": 9,
+    "surface": "αὕριον",
+    "suggest": "αὔριον"
+  },
+  {
+    "sentenceId": 152,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Final ν appears misread as υ.",
+    "w": 1,
+    "surface": "Ὅθευ",
+    "suggest": "Ὅθεν"
+  },
+  {
+    "sentenceId": 152,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Expected assimilation of ἐν- before π.",
+    "w": 7,
+    "surface": "ἐνπληθυνθεὶς",
+    "suggest": "ἐμπληθυνθεὶς"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Expected noun κατάστημα.",
+    "w": 10,
+    "surface": "κατάστεμα",
+    "suggest": "κατάστημα"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Likely perfect participle of ἄγω; verify edition.",
+    "w": 12,
+    "surface": "ἀγιοχὼς",
+    "suggest": "ἀγηοχὼς"
+  },
+  {
+    "sentenceId": 155,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 28,
+    "surface": "καταστροφήν",
+    "suggest": "καταστροφήν"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Accusative plural of ἀντίληψις normally lacks μ before ψ.",
+    "w": 10,
+    "surface": "ἀντιλήμψεις",
+    "suggest": "ἀντιλήψεις"
+  },
+  {
+    "sentenceId": 159,
+    "chapterLabel": "6",
+    "batchId": "025_b0001",
+    "note": "Incorrect vowel in perfect passive participle of κοσμέω.",
+    "w": 24,
+    "surface": "κεκοσμημίνος",
+    "suggest": "κεκοσμημένος"
+  },
+  {
+    "sentenceId": 162,
+    "chapterLabel": "6",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 23,
+    "surface": "μέχρι",
+    "suggest": "μέχρι"
+  },
+  {
+    "sentenceId": 183,
+    "chapterLabel": "6",
+    "batchId": "025_b0002",
+    "note": "Perfect participle of ἐπιδείκνυμι requires ει.",
+    "w": 18,
+    "surface": "ἐπιδεδιγμένους",
+    "suggest": "ἐπιδεδειγμένους"
+  },
+  {
+    "sentenceId": 187,
+    "chapterLabel": "6",
+    "batchId": "025_b0002",
+    "note": "Incorrect breathing and accent on μέν.",
+    "w": 2,
+    "surface": "μἐν",
+    "suggest": "μὲν"
+  },
+  {
+    "sentenceId": 195,
+    "chapterLabel": "6",
+    "batchId": "025_b0002",
+    "note": "Article οἱ requires rough breathing; accented form may occur before τε.",
+    "w": 1,
+    "surface": "οἴ",
+    "suggest": "οἵ"
+  },
+  {
+    "sentenceId": 201,
+    "chapterLabel": "6",
+    "batchId": "025_b0002",
+    "note": "Relative dative ᾗ requires iota subscript.",
+    "w": 12,
+    "surface": "ἧ",
+    "suggest": "ᾗ"
+  },
+  {
+    "sentenceId": 205,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "OCR ν for υ.",
+    "w": 20,
+    "surface": "σνστήματα",
+    "suggest": "συστήματα"
+  },
+  {
+    "sentenceId": 207,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Article requires rough breathing and grave accent before καί.",
+    "w": 1,
+    "surface": "οἴ",
+    "suggest": "οἱ"
+  },
+  {
+    "sentenceId": 207,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Expected assimilation of ν to μ before π.",
+    "w": 24,
+    "surface": "ἐνπεπηρμένοι",
+    "suggest": "ἐμπεπηρμένοι"
+  },
+  {
+    "sentenceId": 210,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "OCR ρ for μ in genitive of δύναμις.",
+    "w": 21,
+    "surface": "δυνάρεως",
+    "suggest": "δυνάμεως"
+  },
+  {
+    "sentenceId": 212,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "OCR Δ for Λ in aorist participle of λαμβάνω.",
+    "w": 1,
+    "surface": "Δαβόντες",
+    "suggest": "Λαβόντες"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "ὁδός requires rough breathing.",
+    "w": 10,
+    "surface": "ὀδὸν",
+    "suggest": "ὁδὸν"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Likely OCR νν for ιν in imperfect of ἀποκτείνω.",
+    "w": 11,
+    "surface": "ἀπέκτεννον",
+    "suggest": "ἀπέκτεινον"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Missing ε in παραδειγματισμός.",
+    "w": 14,
+    "surface": "παραδιγματισμῶν",
+    "suggest": "παραδειγματισμῶν"
+  },
+  {
+    "sentenceId": 219,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Locative relative after ἐν requires rough breathing.",
+    "w": 14,
+    "surface": "ᾖ",
+    "suggest": "ᾗ"
+  }
+]
