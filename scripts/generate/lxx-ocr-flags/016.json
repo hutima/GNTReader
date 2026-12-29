@@ -2248,5 +2248,356 @@
     "suggest": "διὰ",
     "note": "Incorrect accent.",
     "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 625,
+    "chapterLabel": "24",
+    "w": 7,
+    "surface": "δι",
+    "suggest": "διʼ",
+    "note": "Missing elision mark.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 630,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "ἐυ",
+    "suggest": "ἐν",
+    "note": "Likely misread preposition before dative.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 632,
+    "chapterLabel": "24",
+    "w": 10,
+    "surface": "ἐνκαταλιπεῖν",
+    "suggest": "ἐγκαταλιπεῖν",
+    "note": "Assimilation of ν before κ.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 643,
+    "chapterLabel": "25",
+    "w": 17,
+    "surface": "ρατοῦντας",
+    "suggest": "κρατοῦντας",
+    "note": "Initial κ appears lost.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 645,
+    "chapterLabel": "25",
+    "w": 24,
+    "surface": "ἱῶν",
+    "suggest": "υἱῶν",
+    "note": "Missing initial υ in genitive plural of υἱός.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 647,
+    "chapterLabel": "25",
+    "w": 10,
+    "surface": "δοῦναίσοι",
+    "suggest": "δοῦναί σοι",
+    "note": "Merged infinitive and pronoun.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 649,
+    "chapterLabel": "25",
+    "w": 13,
+    "surface": "ἀργῇ",
+    "suggest": "ὀργῇ",
+    "note": "Likely misread noun in phrase ἐν ὀργῇ θυμοῦ.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 652,
+    "chapterLabel": "25",
+    "w": 10,
+    "surface": "εὺρεθῆναι",
+    "suggest": "εὑρεθῆναι",
+    "note": "Incorrect breathing in passive infinitive.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 654,
+    "chapterLabel": "25",
+    "w": 3,
+    "surface": "ἀργὴ",
+    "suggest": "ὀργὴ",
+    "note": "Context requires anger, ὀργή.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 659,
+    "chapterLabel": "25",
+    "w": 11,
+    "surface": "χοζεὶ",
+    "suggest": "χοεὶ",
+    "note": "Uncertain proper-name reading; retained.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 668,
+    "chapterLabel": "25",
+    "w": 15,
+    "surface": "οἵκῳ",
+    "suggest": "οἴκῳ",
+    "note": "Incorrect breathing on οἶκος.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 700,
+    "chapterLabel": "26",
+    "w": 20,
+    "surface": "οἵκου",
+    "suggest": "οἴκου",
+    "note": "Incorrect breathing on οἶκος.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 707,
+    "chapterLabel": "27",
+    "w": 5,
+    "surface": "οἵκου",
+    "suggest": "οἴκου",
+    "note": "Incorrect breathing on οἶκος.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 707,
+    "chapterLabel": "27",
+    "w": 13,
+    "surface": "Ὄπ",
+    "suggest": "ὅπλα",
+    "note": "Split word ὅπλα; preserve supplied token positions.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 712,
+    "chapterLabel": "27",
+    "w": 11,
+    "surface": "εοῦ",
+    "suggest": "θεοῦ",
+    "note": "Missing initial θ.",
+    "batchId": "016_b0006"
+  },
+  {
+    "sentenceId": 734,
+    "chapterLabel": "28",
+    "w": 37,
+    "surface": "ἀργὴ",
+    "suggest": "ὀργὴ",
+    "note": "Context requires wrath.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 737,
+    "chapterLabel": "28",
+    "w": 21,
+    "surface": "Ἰούδη",
+    "suggest": "Ἰούδᾳ",
+    "note": "Dative after ἐν.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 740,
+    "chapterLabel": "28",
+    "w": 5,
+    "surface": "ἐταπεί",
+    "suggest": "ἐταπείνωσεν",
+    "note": "Split verb.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 740,
+    "chapterLabel": "28",
+    "w": 10,
+    "surface": "δι",
+    "suggest": "διʼ",
+    "note": "Elided διά.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 741,
+    "chapterLabel": "28",
+    "w": 5,
+    "surface": "αλγαφελλάδαρ",
+    "suggest": "Θαλγαφελλασάρ",
+    "note": "Corrupt royal name.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 746,
+    "chapterLabel": "28",
+    "w": 12,
+    "surface": "ἀντιλήμψονπαί",
+    "suggest": "ἀντιλήμψονταί",
+    "note": "Corrupt ending.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 753,
+    "chapterLabel": "29",
+    "w": 2,
+    "surface": "Ἑζεκίας",
+    "suggest": "Ἐζεκίας",
+    "note": "Incorrect breathing.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 753,
+    "chapterLabel": "29",
+    "w": 3,
+    "surface": "ἐβασίλενσεν",
+    "suggest": "ἐβασίλευσεν",
+    "note": "OCR substitution.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 753,
+    "chapterLabel": "29",
+    "w": 4,
+    "surface": "εἵκασι",
+    "suggest": "εἴκοσι",
+    "note": "Numeral corrupted.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 753,
+    "chapterLabel": "29",
+    "w": 9,
+    "surface": "εἵκοσι",
+    "suggest": "εἴκοσι",
+    "note": "Incorrect breathing.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 764,
+    "chapterLabel": "29",
+    "w": 8,
+    "surface": "ἡρέτικεν",
+    "suggest": "ᾑρέτικεν",
+    "note": "Likely corrupted perfect of αἱρέω.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 764,
+    "chapterLabel": "29",
+    "w": 16,
+    "surface": "λειτουροῦντας",
+    "suggest": "λειτουργοῦντας",
+    "note": "Missing γ.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 767,
+    "chapterLabel": "29",
+    "w": 20,
+    "surface": "οἵκῳ",
+    "suggest": "οἴκῳ",
+    "note": "Incorrect breathing.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 770,
+    "chapterLabel": "29",
+    "w": 14,
+    "surface": "οἵκῳ",
+    "suggest": "οἴκῳ",
+    "note": "Incorrect breathing.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 771,
+    "chapterLabel": "29",
+    "w": 3,
+    "surface": "ἐναντίου",
+    "suggest": "ἐναντίον",
+    "note": "Likely preposition.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 771,
+    "chapterLabel": "29",
+    "w": 5,
+    "surface": "θυσία",
+    "suggest": "θυσια",
+    "note": "Part of split θυσιαστηρίου.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 774,
+    "chapterLabel": "29",
+    "w": 8,
+    "surface": "ἀυαβαίνειν",
+    "suggest": "ἀναβαίνειν",
+    "note": "OCR substitution.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 776,
+    "chapterLabel": "29",
+    "w": 8,
+    "surface": "αἵμα",
+    "suggest": "αἷμα",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 779,
+    "chapterLabel": "29",
+    "w": 2,
+    "surface": "Ιερὶ",
+    "suggest": "περὶ",
+    "note": "OCR corruption of περί.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 780,
+    "chapterLabel": "29",
+    "w": 31,
+    "surface": "ὄι",
+    "suggest": "ἐξ",
+    "note": "Likely ἐξ ἐντολῆς.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "29",
+    "w": 7,
+    "surface": "ἦς",
+    "suggest": "ἧς",
+    "note": "Relative genitive.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "29",
+    "w": 8,
+    "surface": "ἀνήεἰς",
+    "suggest": "ἀνήνεγκεν",
+    "note": "Split and corrupted verb.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "29",
+    "w": 11,
+    "surface": "σαοτηρίου",
+    "suggest": "σωτηρίου",
+    "note": "OCR vowel corruption.",
+    "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "29",
+    "w": 16,
+    "surface": "ὁλοκαυτώσεαος",
+    "suggest": "ὁλοκαυτώσεως",
+    "note": "Corrupt genitive ending.",
+    "batchId": "016_b0007"
   }
 ]
