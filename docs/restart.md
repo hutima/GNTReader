@@ -118,8 +118,8 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
 ### Last session (2026-12-29, in progress)
-- **Session spend:** `1,143,677 / 3,000,000` tokens (`38.1%` of cap; `014` slices 1–5 `b0000`–`b0008`: `251,833 + 264,369 + 238,324 + 275,756 + 113,395`; `570,256` in / `573,421` out, `3` retries, `0` fallbacks, `733` OCR flags).
-- **Status:** `014` (4 Kingdoms) **complete & compiled** (`18,303` words, `88.5%` roled, `3,123` clauses, `0` fallbacks, `141.4 KB`) with **`733` OCR flags** in `scripts/generate/lxx-ocr-flags/014.json`. Continuing to `015` (`1,856,323` tokens remaining).
+- **Session spend:** `1,398,781 / 2,000,000` tokens (`69.9%` of cap; `014` complete `1,143,677` + `015` slice 1 `b0000`–`b0001`: `255,104` [`152,948` in / `102,156` out], `2` retries, `0` fallbacks, `82` OCR flags).
+- **Status:** `014` (4 Kingdoms) **complete & compiled** (`18,303` words, `88.5%` roled, `3,123` clauses, `0` fallbacks, `141.4 KB`, `733` OCR flags). `015` (1 Chronicles) partial `2/8` batches checkpointed (`82` OCR flags in `scripts/generate/lxx-ocr-flags/015.json`). Next slice: `015` `b0002`–`b0003` (`601,219` tokens remaining).
 
 ### Previous session (2026-12-29)
 - **Session spend:** `909,979 / 1,122,357` tokens (`81.1%` of dynamic 80% cap; `b0004`–`b0010` completed in 4 slices: `260,606 + 274,478 + 269,692 + 105,203`).
@@ -163,7 +163,7 @@ Read only these three files before taking action:
 
 ## 2. Session Target Budget & Model Rules (do NOT re-test `flash_lite`)
 1. **Dynamic session token cap:**
-   - Session cap is dynamic: ask the user. The default is 80% of the previous session's `tokens_spent` (see `token_budget.session_*` / `current_session` in `scripts/generate/lxx-syntax-progress.json`). Last session spent `1,143,677`, so the default is `~915k` (`914,942`).
+   - Session cap is dynamic: ask the user. The default is 80% of the previous session's `tokens_spent` (see `token_budget.session_*` / `current_session` in `scripts/generate/lxx-syntax-progress.json`). Last session spent `1,398,781`, so the default is `~1,119k` (`1,119,025`).
    - **Sliced execution:** Run in 2-batch slices (`max_batches: 2`, `max_tokens` = `cap - spent`) and update `scripts/generate/lxx-syntax-progress.json` (`current_session.tokens_spent`, `partial_works`, `status`) + `docs/restart.md` after **every** slice, then commit and push them (`npm run generate:lxx-syntax:ocr-flags -- <work>` too).
    - **Hard stop rule:** Track cumulative `tokens_used["total_tokens"]` across sequential runs; do not start another slice/wave if adding its estimated spend (`~110k–135k` tokens/batch) would exceed the session cap.
 2. **Gemini Batch API (50% cheaper, no 429s) if available:** Check whether `GEMINI_API_KEY` is configured. Only if it is set (or I choose to provide it), generate JSONL requests using the exact `INSTRUCTIONS`, `SCHEMA`, and `pack_batches` logic from `scripts/generate/lxx-syntax-workflow.py`, submit multiple `restart_waves` as a single async Batch API job (`gemini-2.5-flash`), and write validated outputs to `.generate-cache/lxx-syntax/chunks/<work>/<batchId>.json`.

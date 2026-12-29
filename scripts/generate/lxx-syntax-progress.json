@@ -117,9 +117,9 @@
         "015"
       ]
     ],
-    "token_cap": 3000000,
-    "tokens_spent": 1143677,
-    "status": "in progress: 014 complete (733 OCR flags); continuing to 015 (1,856,323 tokens remaining)"
+    "token_cap": 2000000,
+    "tokens_spent": 1398781,
+    "status": "in progress: 014 complete; 015 slice 1 (2/8 batches, 82 OCR flags; 601,219 tokens remaining)"
   },
   "completed_works": [
     {
@@ -201,7 +201,19 @@
       "batches": 2
     }
   ],
-  "partial_works": {},
+  "partial_works": {
+    "015": {
+      "name": "1 Chronicles",
+      "batches_completed": 2,
+      "est_batches": 8,
+      "total_tokens": 255104,
+      "input_tokens": 152948,
+      "output_tokens": 102156,
+      "retries": 2,
+      "fallbacks": 0,
+      "ocr_flags": 82
+    }
+  },
   "pending_works_count": 44,
   "restart_waves": [
     {
