@@ -72,16 +72,18 @@
     "wave4_012_output_tokens": 459409,
     "wave4_012_batches_completed": 10,
     "wave4_012_tokens_per_word": 56.02,
-    "wave5_013_partial": {
-      "batches_completed": 4,
-      "batches_total": 11,
-      "words_done": 6756,
-      "words_total": 20241,
-      "total_tokens": 413631,
-      "tokens_per_batch_avg": 103408,
-      "retries": 0,
+    "wave5_013": {
+      "batches_completed": 11,
+      "words": 20241,
+      "total_tokens": 1323610,
+      "session_2026_12_28_tokens": 413631,
+      "session_2026_12_29_tokens": 909979,
+      "session_2026_12_29_input_tokens": 492241,
+      "session_2026_12_29_output_tokens": 417738,
+      "tokens_per_word": 65.39,
+      "retries": 6,
       "fallbacks": 0,
-      "ocr_flags": 320
+      "ocr_flags": 1025
     },
     "session_2026_12_28": {
       "token_cap": 6000000,
@@ -102,8 +104,8 @@
       ]
     ],
     "token_cap": 1122357,
-    "tokens_spent": 804776,
-    "status": "013 10/11 batches (b0000-b0009, 19,086/20,241w = 94.3%); launching final batch b0010"
+    "tokens_spent": 909979,
+    "status": "completed 013 (909,979 / 1,122,357 tokens); stopped before 014"
   },
   "completed_works": [
     {
@@ -167,41 +169,21 @@
       "batches": 10
     },
     {
+      "work": "013",
+      "name": "3 Kingdoms",
+      "words": 20241,
+      "batches": 11
+    },
+    {
       "work": "041",
       "name": "Jonah",
       "words": 1080,
       "batches": 2
     }
   ],
-  "partial_works": {
-    "013": {
-      "name": "3 Kingdoms",
-      "batches_done": [
-        "013_b0000",
-        "013_b0001",
-        "013_b0002",
-        "013_b0003",
-        "013_b0004",
-        "013_b0005",
-        "013_b0006",
-        "013_b0007",
-        "013_b0008",
-        "013_b0009"
-      ],
-      "batches_total": 11,
-      "words_done": 19086,
-      "words_total": 20241
-    }
-  },
-  "pending_works_count": 46,
+  "partial_works": {},
+  "pending_works_count": 45,
   "restart_waves": [
-    {
-      "works": [
-        "013"
-      ],
-      "est_batches": 11,
-      "est_words": 20241
-    },
     {
       "works": [
         "014"

@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-29 (LXX syntax plumbing + 11/57 books compiled; `013` partial 10/11 batches / 94.3%; `804,776 / 1,122,357` tokens)
+Last updated: 2026-12-29 (LXX syntax plumbing + 12/57 books compiled / 35.7% corpus; next wave `014`)
 
 ## What this project is
 
@@ -80,7 +80,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `src/io/lxx.ts`, `src/io/sources.ts`, `src/domain/schema.ts` — parallel lazy loading of `public/lxx-syntax/<work>.json` (`LXX_TOKENIZATION_REVISION = 'lxx-syntax-1'`, `lxx-corpus-2` retained for offline upgrades) + `lxxExtraSyntax` so even un-lemmatized Swete words participate in clause highlighting.
   - `src/sw.ts` (`CORPUS_CACHE = 'corpus-v9'`), `vite.config.ts` (`lxx-syntax/**` in `globIgnores`) — runtime-cached on demand, never precached.
   - `src/ui/VerseView.tsx` & `src/ui/DetailPanel.tsx` & `src/ui/syntax.ts` — colored tap-to-highlight clause tinting (`.syn-*`, identical to GNT / Hebrew OT) and `Automated · provisional` provenance label in `DetailPanel`.
-- **Completed & compiled books (`public/lxx-syntax/*.json` — 11 of 57 works, 193,142 words, ~89.3% roled, 0 fallbacks):**
+- **Completed & compiled books (`public/lxx-syntax/*.json` — 12 of 57 works, 213,383 words, ~89.3% roled, 0 fallbacks):**
   - `001` Genesis (`32,211` words, 17 batches, `258.8 KB`)
   - `002` Exodus (`24,390` words, 12 batches, `195.0 KB`)
   - `003` Leviticus (`18,906` words, 10 batches, `147.8 KB`)
@@ -91,6 +91,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `010` Ruth (`2,027` words, 4 batches, `14.8 KB`)
   - `011` 1 Kingdoms (`19,697` words, 10 batches, `153.0 KB`, `86.6%` roled)
   - `012` 2 Kingdoms (`17,659` words, 10 batches, `135.5 KB`, `88.0%` roled)
+  - `013` 3 Kingdoms (`20,241` words, 11 batches, `156.2 KB`, `88.9%` roled, `1,025` OCR flags)
   - `041` Jonah (`1,080` words, 2 batches, `7.8 KB`)
 
 ### Token usage & hard budget limit for future waves
@@ -109,15 +110,16 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
     - `008` Judges (Alexandrinus) (9 batches): `886,857` (`494,261` in / `392,596` out, 2 retries, 0 fallbacks)
   - Restart Wave 3 (`011` 1 Kingdoms — 10 batches / 19,697 words): **`1,088,911` total tokens** (`592,061` in / `496,850` out; **`55.28` tokens/word**, 2 targeted retries, 0 fallbacks).
   - Restart Wave 4 (`012` 2 Kingdoms — 10 batches / 17,659 words, `concurrency: 2`): **`989,315` total tokens** (`529,906` in / `459,409` out; **`56.02` tokens/word**, 1 targeted retry, 0 fallbacks).
-  - Restart Wave 5 partial (`013` 3 Kingdoms — 4/11 batches `b0000`–`b0003` / 6,756 words, `concurrency: 2`, OCR flags on): **`413,631` total tokens** (`~103.4k`/batch, `0` retries, `0` fallbacks, **`320` OCR flags**). Cancelled right after Wave 2/6 completed per user request (wave 3 agents just starting were aborted).
+  - Restart Wave 5 (`013` 3 Kingdoms — 11 batches / 20,241 words, `concurrency: 2`, OCR flags on): **`1,323,610` total tokens** across two sessions (`413,631` for `b0000`–`b0003` on 2026-12-28 + `909,979` [`492,241` in / `417,738` out] for `b0004`–`b0010` on 2026-12-29; **`65.39` tokens/word**, 6 targeted retries, 0 fallbacks, **`1,025` OCR flags**).
 - **Enforced limit (~30% of earlier Wave 1):**
   - `scripts/generate/lxx-syntax-workflow.py` defaults to `model="flash"`, `max_tokens=2_100_000` (enforced via `with_budget`), `max_batches=16`, `batch_words=2200`, `concurrency=8` — **always pass `concurrency: 2`** in `Args` (user-mandated max 2 parallel agents; the earlier `concurrency=8` attempt on 2026-12-28 was cancelled with all 8 agents ending "without calling finish", `0` checkpoints).
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
-### Session in progress (2026-12-29)
-- **Session token cap:** `1,122,357` tokens (`80%` of prior session's `1,402,946`).
-- **Target:** finish `013` (3 Kingdoms — `1` batch left: `b0010`, `1,155` words) at `concurrency: 2`; do not start `014` (`9` batches would exceed cap).
-- **Current status:** `tokens_spent: 804,776 / 1,122,357` (`71.7%`); `013` at `10/11` batches (`b0000`–`b0009`, `19,086 / 20,241` words = `94.3%`, corpus tagged = `35.5%`); slice 3 (`b0008`–`b0009`): `269,692` tokens, `2` retries, `0` fallbacks, `180` OCR flags. Launching `b0010`.
+### Session ended (2026-12-29)
+- **Session spend:** `909,979 / 1,122,357` tokens (`81.1%` of dynamic 80% cap; `b0004`–`b0010` completed in 4 slices: `260,606 + 274,478 + 269,692 + 105,203`).
+- **Status:** `013` (3 Kingdoms) **complete & compiled** (`20,241` words, `88.9%` roled, `3,420` clauses, `0` fallbacks, `156.2 KB`) with **`1,025` OCR flags** in `scripts/generate/lxx-ocr-flags/013.json`. Stopped before `014` (`9` batches would exceed remaining `212,378` headroom).
+- **Completion rate:** `213,383 / 598,265` words compiled = **`35.7%`** (`12/57` books).
+- **Next session:** starts at `restart_waves[0] = ["014"]` (4 Kingdoms, est. 9 batches / `18,303` words) at `concurrency: 2`.
 
 ### Previous session ended (2026-12-28 / 2026-12-29)
 - **Session spend:** `1,402,946` total tokens (`012`: `989,315` + `013` partial 4/11: `413,631`) vs `6,000,000` cap.
@@ -129,9 +131,9 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **Partial:** `013` (3 Kingdoms) — `10/11` batches (`013_b0000`–`013_b0009`), `19,086 / 20,241` words (`94.3%`), `951` OCR flags (`scripts/generate/lxx-ocr-flags/013.json`). Rerun `["013"]` to resume at `013_b0010`.
-- **Pending (46 books):** `405,123` words uncompiled across works `013`–`040`, `042`–`059` (`386,037` words untagged).
-- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **17 remaining budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["013"]` 3 Kingdoms — `1` batch left).
+- **Partial:** none (check `.generate-cache/lxx-syntax/chunks/` after any interrupted run).
+- **Pending (45 books):** `384,882` words across works `014`–`040`, `042`–`059`.
+- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **16 remaining budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["014"]` 4 Kingdoms).
 - **How to resume one wave in a future session:**
   1. Ensure extracted Swete files exist (if `.generate-cache/lxx-syntax/extracted/` was cleared, regenerate deterministically with `npm run generate:lxx-syntax:extract`).
   2. Pick the next wave from `scripts/generate/lxx-syntax-progress.json` (`restart_waves[i].works`) and run `run_workflow` with `ScriptPath=".../scripts/generate/lxx-syntax-workflow.py"` and `Args={"works": [...], "batch_words": 2200, "concurrency": 2, "max_batches": 16, "max_tokens": 2100000, "model": "flash"}`. Existing chunks in `.generate-cache/lxx-syntax/chunks/<work>/` are skipped automatically.
