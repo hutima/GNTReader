@@ -122,9 +122,9 @@
     },
     "session_2026_12_29_luna": {
       "words": 98483,
-      "total_tokens": 7269325,
-      "input_tokens": 6549990,
-      "output_tokens": 624806,
+      "total_tokens": 7289877,
+      "input_tokens": 6568331,
+      "output_tokens": 627017,
       "unclassified": 94529,
       "retries": 100,
       "fallbacks": 49,
@@ -2268,12 +2268,33 @@
             "reasoning_output_tokens": 103,
             "total_tokens": 162400
           }
+        ],
+        [
+          {
+            "batchId": "001_ocr_b0009",
+            "work": "001",
+            "ok": true,
+            "total": 65,
+            "retries": 0,
+            "fix": 57,
+            "keep": 7,
+            "uncertain": 1,
+            "input_tokens": 18341,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2211,
+            "reasoning_output_tokens": 27,
+            "total_tokens": 20552,
+            "words": 0,
+            "fallbacks": 0,
+            "ocr_flags": 0
+          }
         ]
       ],
       "model": "gpt-6-luna",
       "tokens_per_word": 49.65,
-      "ocr_tokens": 2379613,
-      "ocr_flags_reviewed": 3552,
+      "ocr_tokens": 2400165,
+      "ocr_flags_reviewed": 3617,
       "scan_words": 49120
     },
     "wave_016": {
@@ -2438,20 +2459,20 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 7269325,
-    "status": "Uncapped session, slice 44 (3 worker results recorded). Partial: 024 3/6. Unstarted: 34. Next: 024_b0003, 024_b0004. Next-session default cap = 5,815,460.",
-    "next_session_default_cap": 5815460,
+    "tokens_spent": 7289877,
+    "status": "Uncapped session, slice 45 (1 worker results recorded). Partial: 024 3/6. Unstarted: 34. Next: 024_b0003, 024_b0004. Next-session default cap = 5,831,901.",
+    "next_session_default_cap": 5831901,
     "workers": {
       "tagging": 1,
       "ocr": 2
     },
     "active_workers": [],
     "orchestrator": "codex-23304-ab71c3",
-    "updated_utc": "2026-12-29T22:26:03+00:00",
+    "updated_utc": "2026-12-29T22:31:20+00:00",
     "stage": "finish 023, OCR before syntax from 024"
   },
   "ocr_review": {
-    "tokens_spent": 2868711,
+    "tokens_spent": 2889263,
     "books_reviewed": [
       "013",
       "014",
@@ -2467,7 +2488,7 @@
       "024",
       "023"
     ],
-    "flags_reviewed": 4052,
+    "flags_reviewed": 4117,
     "corrections_applied": 549,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -2480,7 +2501,7 @@
       "018": 0,
       "019": 0,
       "020": 0,
-      "001": 65,
+      "001": 0,
       "021": 0,
       "022": 0,
       "023": 0,
@@ -2541,10 +2562,9 @@
         "keep": 1
       },
       "001": {
-        "fix": 812,
-        "uncertain": 31,
-        "keep": 57,
-        "unreviewed": 65
+        "fix": 869,
+        "uncertain": 32,
+        "keep": 64
       },
       "023": {
         "fix": 123,
@@ -2615,10 +2635,8 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 2379613,
-    "next_review": [
-      "001_ocr_b0009"
-    ],
+    "current_session_tokens": 2400165,
+    "next_review": [],
     "local_candidates": {
       "015": {
         "verses": 249,
@@ -2661,7 +2679,7 @@
         "rejected": 0
       },
       "001": {
-        "verses": 556,
+        "verses": 585,
         "rejected": 18
       },
       "023": {
@@ -2710,7 +2728,7 @@
       "name": "Genesis",
       "words": 32211,
       "batches": 17,
-      "ocr_review": "partial"
+      "ocr_review": "reviewed"
     },
     {
       "work": "002",
