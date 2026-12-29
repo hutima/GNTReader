@@ -1276,5 +1276,95 @@
     "suggest": "ἀνθρώπων",
     "note": "Incorrect accent.",
     "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 926,
+    "chapterLabel": "13",
+    "w": 32,
+    "surface": "στενοχαωρίας",
+    "suggest": "στενοχωρίας",
+    "note": "Transposed vowels in στενοχωρία.",
+    "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 942,
+    "chapterLabel": "13",
+    "w": 34,
+    "surface": "παι",
+    "suggest": "παιδάρια",
+    "note": "First part of split word παιδάρια.",
+    "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 949,
+    "chapterLabel": "13",
+    "w": 6,
+    "surface": "ἤν",
+    "suggest": "ἦν",
+    "note": "Incorrect accent on imperfect εἰμί.",
+    "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 956,
+    "chapterLabel": "13",
+    "w": 19,
+    "surface": "ὁ",
+    "suggest": "τοῖς",
+    "note": "Parallel παρὰ ταῖς πανοπλίαις suggests a stray article.",
+    "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 962,
+    "chapterLabel": "13",
+    "w": 16,
+    "surface": "ὑυῖν",
+    "suggest": "ὑμῖν",
+    "note": "OCR confusion of μ with υ.",
+    "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 976,
+    "chapterLabel": "13",
+    "w": 2,
+    "surface": "προσοχύρώσεν",
+    "suggest": "προσωχύρωσεν",
+    "note": "Misplaced accents and augment in προσοχυρόω.",
+    "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 995,
+    "chapterLabel": "14",
+    "w": 13,
+    "surface": "ὀνομάσθη",
+    "suggest": "ὠνομάσθη",
+    "note": "Expected augmented passive of ὀνομάζω.",
+    "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 998,
+    "chapterLabel": "14",
+    "w": 12,
+    "surface": "συνε",
+    "suggest": "συνετρίβησαν",
+    "note": "First part of split word.",
+    "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 1008,
+    "chapterLabel": "14",
+    "w": 20,
+    "surface": "ἤλθοσαν",
+    "suggest": "ἦλθον",
+    "note": "Nonstandard aorist spelling of ἔρχομαι.",
+    "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "14",
+    "w": 19,
+    "surface": "ἀποδεδιγμένοις",
+    "suggest": "ἀποδεδειγμένοις",
+    "note": "Perfect participle spelling.",
+    "batchId": "023_b0007"
   }
 ]
