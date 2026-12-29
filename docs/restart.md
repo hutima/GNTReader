@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-29 (LXX syntax 14/57 books compiled / 41.4% corpus; next 016_b0008, 016_b0009)
+Last updated: 2026-12-29 (LXX syntax 14/57 books compiled / 41.4% corpus; next 016_b0010, 017_b0000)
 
 ## What this project is
 
@@ -119,8 +119,8 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
 ### Last session (2026-12-29, Codex)
-- `gpt-6-luna` via Codex CLI. Slice spends 177,630 + 220,011 + 171,112 + 195,650 + 177,576 = **941,979 / 1,542,902** tokens. 19 retries, 16 fallbacks, 352 new OCR flags.
-- Checkpoint after slice 5 Partial: 016 8/11. Unstarted: 42. Next: 016_b0008, 016_b0009. Next-session default cap = 753,583.
+- `gpt-6-luna` via Codex CLI. Slice spends 177,630 + 220,011 + 171,112 + 195,650 + 177,576 + 188,191 = **1,130,170 / 1,542,902** tokens. 23 retries, 18 fallbacks, 404 new OCR flags.
+- Checkpoint after slice 6 Partial: 016 10/11. Unstarted: 42. Next: 016_b0010, 017_b0000. Next-session default cap = 904,136.
 - Completion rate 247,609 / 598,245 words (41.4%), 14/57 books.
 
 ### Previous session (2026-12-29, Flash)
@@ -151,9 +151,9 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **Partial** 016 8/11. Resume 016_b0008, 016_b0009. A fresh clone starts partial books at b0000.
-- **Pending** 43 books including 42 unstarted, 350,636 words in total. Local cache leaves 185 batches / 334,963 words to tag.
-- **OCR backlog** 1,898 unreviewed flags across 013 (825), 014 (433), 015 (351), 016 (289). Retag queue has 106 sentences for 013 and 187 for 014.
+- **Partial** 016 10/11. Resume 016_b0010, 017_b0000. A fresh clone starts partial books at b0000.
+- **Pending** 43 books including 42 unstarted, 350,636 words in total. Local cache leaves 183 batches / 331,258 words to tag.
+- **OCR backlog** 1,950 unreviewed flags across 013 (825), 014 (433), 015 (351), 016 (341). Retag queue has 106 sentences for 013 and 187 for 014.
 - **Pre-packed restart schedule** 14 waves in `scripts/generate/lxx-syntax-progress.json`, starting with ['016', '017'].
 
 ### Cold-session restart prompt (agent-agnostic)
@@ -173,7 +173,7 @@ Read only these three files before taking action:
 
 ## 2. Session Target Budget & Model Rules (do NOT re-test `flash_lite`)
 1. **Dynamic session token cap:**
-   - Session cap is dynamic: ask the user. The default is 80% of the previous session's `tokens_spent` (see `token_budget.session_*` / `current_session` in `scripts/generate/lxx-syntax-progress.json`). Last session spent 941,979, so the default is 753,583.
+   - Session cap is dynamic: ask the user. The default is 80% of the previous session's `tokens_spent` (see `token_budget.session_*` / `current_session` in `scripts/generate/lxx-syntax-progress.json`). Last session spent 1,130,170, so the default is 904,136.
    - **Sliced execution:** Run in 2-batch slices (`max_batches: 2`, `max_tokens` = `cap - spent`) and update `scripts/generate/lxx-syntax-progress.json` (`current_session.tokens_spent`, `partial_works`, `status`) + `docs/restart.md` after **every** slice, then commit and push them (`npm run generate:lxx-syntax:ocr-flags -- <work>` too).
    - **Hard stop rule:** Track cumulative `tokens_used["total_tokens"]` across sequential runs; do not start another slice/wave if adding its estimated spend (`~110k–135k` tokens/batch) would exceed the session cap.
 2. **Gemini Batch API (50% cheaper, no 429s) if available:** Check whether `GEMINI_API_KEY` is configured. Only if it is set (or I choose to provide it), generate JSONL requests using the exact `INSTRUCTIONS`, `SCHEMA`, and `pack_batches` logic from `scripts/generate/lxx-syntax-workflow.py`, submit one two-batch slice per async Batch API job (`gemini-2.5-flash`), and write validated outputs to `.generate-cache/lxx-syntax/chunks/<work>/<batchId>.json`.

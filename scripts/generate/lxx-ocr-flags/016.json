@@ -2599,5 +2599,473 @@
     "suggest": "ὁλοκαυτώσεως",
     "note": "Corrupt genitive ending.",
     "batchId": "016_b0007"
+  },
+  {
+    "sentenceId": 797,
+    "chapterLabel": "30",
+    "w": 25,
+    "surface": "φάσεκ",
+    "suggest": "πάσχα",
+    "note": "Passover name appears corrupted.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 798,
+    "chapterLabel": "30",
+    "w": 17,
+    "surface": "φάσεκ",
+    "suggest": "πάσχα",
+    "note": "Passover name appears corrupted.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 801,
+    "chapterLabel": "30",
+    "w": 16,
+    "surface": "φάσεκ",
+    "suggest": "πάσχα",
+    "note": "Passover name appears corrupted.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 801,
+    "chapterLabel": "30",
+    "w": 16,
+    "surface": "φάσεκ",
+    "suggest": "φάσέκ",
+    "note": "The transliteration of Passover is usually accented φάσεκ or φάσσεκ.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 802,
+    "chapterLabel": "30",
+    "w": 39,
+    "surface": "ἀνασεσαοσμένους",
+    "suggest": "ἀνασεσωσμένους",
+    "note": "Corrupted perfect participle.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 805,
+    "chapterLabel": "30",
+    "w": 24,
+    "surface": "ἀποστρέμμκι",
+    "suggest": "ἀποστρέψατε",
+    "note": "Corrupted imperative.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 809,
+    "chapterLabel": "30",
+    "w": 7,
+    "surface": "καταμαοκάάμενοι",
+    "suggest": "καταμωκώμενοι",
+    "note": "Corrupted participle.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 813,
+    "chapterLabel": "30",
+    "w": 14,
+    "surface": "ἐθυ",
+    "suggest": "ἐθυσίαζον",
+    "note": "Truncated verb continued in next sentence.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "30",
+    "w": 1,
+    "surface": "μιῶσαν",
+    "suggest": "μίαν",
+    "note": "Likely continuation of preceding truncated verb, yielding ἐθυσίασαν.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 815,
+    "chapterLabel": "30",
+    "w": 4,
+    "surface": "φάσεκ",
+    "suggest": "πάσχα",
+    "note": "Passover name appears corrupted.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 818,
+    "chapterLabel": "30",
+    "w": 13,
+    "surface": "φάσεκ",
+    "suggest": "πάσχα",
+    "note": "Passover name appears corrupted.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 819,
+    "chapterLabel": "30",
+    "w": 1,
+    "surface": "ἰτι",
+    "suggest": "ὅτι",
+    "note": "Corrupted conjunction.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 819,
+    "chapterLabel": "30",
+    "w": 17,
+    "surface": "φάσεκ",
+    "suggest": "πάσχα",
+    "note": "Passover name appears corrupted.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 822,
+    "chapterLabel": "30",
+    "w": 31,
+    "surface": "Αευεῖται",
+    "suggest": "Λευεῖται",
+    "note": "Initial letter misread.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 822,
+    "chapterLabel": "30",
+    "w": 33,
+    "surface": "ὄρηάργάνοις",
+    "suggest": "ἐν ὀργάνοις",
+    "note": "Merged or corrupted instrumental phrase.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 827,
+    "chapterLabel": "30",
+    "w": 8,
+    "surface": "μόσ",
+    "suggest": "μόσχους",
+    "note": "Word split across tokens 8–9.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 827,
+    "chapterLabel": "30",
+    "w": 9,
+    "surface": "χους",
+    "suggest": "μόσχους",
+    "note": "Continuation of split word.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 849,
+    "chapterLabel": "31",
+    "w": 30,
+    "surface": "καὶἈσαὴλ",
+    "suggest": "καὶ Ἀσαὴλ",
+    "note": "Merged conjunction and name.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 852,
+    "chapterLabel": "31",
+    "w": 18,
+    "surface": "και",
+    "suggest": "καὶ",
+    "note": "Missing accent.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 852,
+    "chapterLabel": "31",
+    "w": 22,
+    "surface": "ἐνκαταλοχίσαι",
+    "suggest": "ἐγκαταλοχίσαι",
+    "note": "Assimilated prefix misspelled.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 862,
+    "chapterLabel": "32",
+    "w": 26,
+    "surface": "Ισχύσατε",
+    "suggest": "Ἰσχύσατε",
+    "note": "Missing breathing and accent.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 885,
+    "chapterLabel": "32",
+    "w": 9,
+    "surface": "ἀπέδαωκεν",
+    "suggest": "ἀπέδωκεν",
+    "note": "Corrupted aorist form.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 891,
+    "chapterLabel": "32",
+    "w": 10,
+    "surface": "ἄναω",
+    "suggest": "ἄνω",
+    "note": "Corrupted adverb.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 893,
+    "chapterLabel": "32",
+    "w": 14,
+    "surface": "παρ",
+    "suggest": "παρʼ",
+    "note": "Missing elision mark.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 897,
+    "chapterLabel": "32",
+    "w": 1,
+    "surface": "και",
+    "suggest": "καὶ",
+    "note": "Missing accent.",
+    "batchId": "016_b0008"
+  },
+  {
+    "sentenceId": 898,
+    "chapterLabel": "33",
+    "w": 1,
+    "surface": "Ων",
+    "suggest": "ὢν",
+    "note": "Missing breathing and accent.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 898,
+    "chapterLabel": "33",
+    "w": 11,
+    "surface": "πεντή",
+    "suggest": "πεντήκοντα",
+    "note": "Split numeral with following word.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 898,
+    "chapterLabel": "33",
+    "w": 12,
+    "surface": "κοντα",
+    "suggest": "πεντήκοντα",
+    "note": "Second part of split numeral.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 906,
+    "chapterLabel": "33",
+    "w": 3,
+    "surface": "προσθήσαω",
+    "suggest": "προσθήσω",
+    "note": "Corrupt future form.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 916,
+    "chapterLabel": "33",
+    "w": 17,
+    "surface": "ἂ",
+    "suggest": "ἃ",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 920,
+    "chapterLabel": "33",
+    "w": 18,
+    "surface": "λαλοῦντῶν",
+    "suggest": "λαλούντων",
+    "note": "Incorrect accentuation.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 920,
+    "chapterLabel": "33",
+    "w": 28,
+    "surface": "προσ",
+    "suggest": "πρός",
+    "note": "Missing accent.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 920,
+    "chapterLabel": "33",
+    "w": 29,
+    "surface": "ευχῆς",
+    "suggest": "εὐχῆς",
+    "note": "Missing breathing.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 924,
+    "chapterLabel": "33",
+    "w": 1,
+    "surface": "Ὥν",
+    "suggest": "ὢν",
+    "note": "Participle of εἰμί requires smooth breathing.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 931,
+    "chapterLabel": "34",
+    "w": 1,
+    "surface": "Ὢυ",
+    "suggest": "ὢν",
+    "note": "Corrupt participle of εἰμί.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 934,
+    "chapterLabel": "34",
+    "w": 21,
+    "surface": "τῶυ",
+    "suggest": "τῶν",
+    "note": "Corrupt genitive article.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 934,
+    "chapterLabel": "34",
+    "w": 26,
+    "surface": "χαονευτῶν",
+    "suggest": "χωνευτῶν",
+    "note": "Corrupt vowel sequence.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 939,
+    "chapterLabel": "34",
+    "w": 36,
+    "surface": "καταλοιπου",
+    "suggest": "καταλοίπου",
+    "note": "Missing accent.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 941,
+    "chapterLabel": "34",
+    "w": 11,
+    "surface": "τετρα",
+    "suggest": "τετραπέδους",
+    "note": "Split adjective with following word.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 941,
+    "chapterLabel": "34",
+    "w": 12,
+    "surface": "πέδους",
+    "suggest": "τετραπέδους",
+    "note": "Second part of split adjective.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 943,
+    "chapterLabel": "34",
+    "w": 4,
+    "surface": "νωτοφόραων",
+    "suggest": "νωτοφόρων",
+    "note": "Corrupt genitive plural.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 944,
+    "chapterLabel": "34",
+    "w": 2,
+    "surface": "ἐυ",
+    "suggest": "ἐν",
+    "note": "Corrupt preposition.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 944,
+    "chapterLabel": "34",
+    "w": 13,
+    "surface": "εδρευ",
+    "suggest": "εὗρεν",
+    "note": "Corrupt verb form in context.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 947,
+    "chapterLabel": "34",
+    "w": 15,
+    "surface": "Ιᾶν",
+    "suggest": "ὅτι",
+    "note": "Corrupt conjunction in reported speech.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 947,
+    "chapterLabel": "34",
+    "w": 22,
+    "surface": "παίδαον",
+    "suggest": "παίδων",
+    "note": "Corrupt genitive plural.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 947,
+    "chapterLabel": "34",
+    "w": 25,
+    "surface": "ποιούνταων",
+    "suggest": "ποιούντων",
+    "note": "Corrupt genitive plural participle.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 951,
+    "chapterLabel": "34",
+    "w": 2,
+    "surface": "ἀνέγναω",
+    "suggest": "ἀνέγνω",
+    "note": "Corrupt aorist form.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "34",
+    "w": 13,
+    "surface": "οὐτοῦ",
+    "suggest": "αὐτοῦ",
+    "note": "Corrupt possessive pronoun.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 954,
+    "chapterLabel": "34",
+    "w": 26,
+    "surface": "ββλίῳ",
+    "suggest": "βιβλίῳ",
+    "note": "Missing vowel in noun.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 955,
+    "chapterLabel": "34",
+    "w": 15,
+    "surface": "υἱρῦ",
+    "suggest": "υἱοῦ",
+    "note": "Corrupt genitive form.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 956,
+    "chapterLabel": "34",
+    "w": 43,
+    "surface": "τὸυ",
+    "suggest": "τὸν",
+    "note": "Corrupt accusative article.",
+    "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 956,
+    "chapterLabel": "34",
+    "w": 45,
+    "surface": "ἐνκατέλιπόν",
+    "suggest": "ἐγκατέλιπόν",
+    "note": "Incorrect consonant before κ.",
+    "batchId": "016_b0009"
   }
 ]
