@@ -1162,7 +1162,7 @@
     "category": "diacritic_only",
     "surface": "ἐμακροτόνησαν",
     "suggest": "ἐμακροτόνησαν",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "024_S312_w6",
@@ -1172,7 +1172,9 @@
     "category": "diacritic_only",
     "surface": "Τιμοθεον",
     "suggest": "Τιμόθεον",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Τιμοθεον",
+    "printed": "Τιμόθεον"
   },
   {
     "flagId": "024_S328_w10",
@@ -1182,7 +1184,9 @@
     "category": "diacritic_only",
     "surface": "ῥοιζῳ",
     "suggest": "ῥοίζῳ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ῥοιζῳ",
+    "printed": "ῥοίζῳ"
   },
   {
     "flagId": "024_S337_w1",
@@ -1192,7 +1196,9 @@
     "category": "diacritic_only",
     "surface": "οὺδαμῶς",
     "suggest": "οὐδαμῶς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "οὺδαμῶς",
+    "printed": "οὐδαμῶς"
   },
   {
     "flagId": "024_S347_w11",
@@ -1202,7 +1208,7 @@
     "category": "diacritic_only",
     "surface": "ἑτέρους",
     "suggest": "ἑτέρους",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "024_S354_w6",
@@ -1212,7 +1218,9 @@
     "category": "diacritic_only",
     "surface": "ὁκτὼ",
     "suggest": "ὀκτὼ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὁκτὼ",
+    "printed": "ὀκτὼ"
   },
   {
     "flagId": "024_S354_w27",
@@ -1222,7 +1230,9 @@
     "category": "diacritic_only",
     "surface": "ἧσαν",
     "suggest": "ἦσαν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἧσαν",
+    "printed": "ἦσαν"
   },
   {
     "flagId": "024_S355_w7",
@@ -1232,7 +1242,9 @@
     "category": "diacritic_only",
     "surface": "δε",
     "suggest": "δὲ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "δε",
+    "printed": "δὲ"
   },
   {
     "flagId": "024_S381_w9",
@@ -1242,7 +1254,9 @@
     "category": "diacritic_only",
     "surface": "ὁχύρωμα",
     "suggest": "ὀχύρωμα",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὁχύρωμα",
+    "printed": "ὀχύρωμα"
   },
   {
     "flagId": "024_S383_w7",
@@ -1252,7 +1266,9 @@
     "category": "diacritic_only",
     "surface": "τοπου",
     "suggest": "τόπου",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τοπου",
+    "printed": "τόπου"
   },
   {
     "flagId": "024_S434_w20",
@@ -1262,7 +1278,9 @@
     "category": "diacritic_only",
     "surface": "αὐτους",
     "suggest": "αὐτοὺς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "αὐτους",
+    "printed": "αὐτοὺς"
   },
   {
     "flagId": "024_S447_w18",
@@ -1272,7 +1290,9 @@
     "category": "diacritic_only",
     "surface": "ἔν",
     "suggest": "ἐν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἔν",
+    "printed": "ἐν"
   },
   {
     "flagId": "024_S474_w3",
@@ -1282,7 +1302,9 @@
     "category": "diacritic_only",
     "surface": "εὐλογησαντες",
     "suggest": "εὐλογήσαντες",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εὐλογησαντες",
+    "printed": "εὐλογήσαντες"
   },
   {
     "flagId": "024_S531_w8",
@@ -1292,7 +1314,9 @@
     "category": "diacritic_only",
     "surface": "προσωπῳ",
     "suggest": "προσώπῳ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "προσωπῳ·",
+    "printed": "προσώπῳ·"
   },
   {
     "flagId": "024_S535_w1",
@@ -1302,7 +1326,9 @@
     "category": "diacritic_only",
     "surface": "Ο",
     "suggest": "Ὁ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Ο δὲ",
+    "printed": "Ὁ δὲ"
   },
   {
     "flagId": "024_S546_w11",
@@ -1312,7 +1338,9 @@
     "category": "diacritic_only",
     "surface": "Ἰουδαισμοῦ",
     "suggest": "Ἰουδαϊσμοῦ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Ἰουδαισμοῦ,",
+    "printed": "Ἰουδαϊσμοῦ,"
   },
   {
     "flagId": "024_S546_w18",
@@ -1322,7 +1350,9 @@
     "category": "diacritic_only",
     "surface": "Ἰουδαισμοῦ",
     "suggest": "Ἰουδαϊσμοῦ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Ἰουδαισμοῦ",
+    "printed": "Ἰουδαϊσμοῦ"
   },
   {
     "flagId": "024_S592_w18",
@@ -1332,6 +1362,7 @@
     "category": "diacritic_only",
     "surface": "Μαρδοχαικῆς",
     "suggest": "Μαρδοχαϊκῆς",
-    "verdict": "unreviewed"
+    "verdict": "uncertain",
+    "note": "Proper-name derivative; diaeresis depends on the edition's spelling conventions."
   }
 ]

@@ -1366,5 +1366,95 @@
     "suggest": "ἀποδεδειγμένοις",
     "note": "Perfect participle spelling.",
     "batchId": "023_b0007"
+  },
+  {
+    "sentenceId": 1038,
+    "chapterLabel": "15",
+    "w": 15,
+    "surface": "ὅπαως",
+    "suggest": "ὅπως",
+    "note": "Corrupted conjunction.",
+    "batchId": "023_b0008"
+  },
+  {
+    "sentenceId": 1043,
+    "chapterLabel": "15",
+    "w": 12,
+    "surface": "ὅν",
+    "suggest": "ὧν",
+    "note": "Relative pronoun likely refers to the plural fortifications.",
+    "batchId": "023_b0008"
+  },
+  {
+    "sentenceId": 1045,
+    "chapterLabel": "15",
+    "w": 28,
+    "surface": "ῆ",
+    "suggest": "γῇ",
+    "note": "Truncated word in ἐν πάσῃ τῇ γῇ.",
+    "batchId": "023_b0008"
+  },
+  {
+    "sentenceId": 1053,
+    "chapterLabel": "15",
+    "w": 17,
+    "surface": "ακὶ",
+    "suggest": "καὶ",
+    "note": "Transposed letters in conjunction.",
+    "batchId": "023_b0008"
+  },
+  {
+    "sentenceId": 1060,
+    "chapterLabel": "15",
+    "w": 7,
+    "surface": "Δωρὰ",
+    "suggest": "Δῶρα",
+    "note": "Proper name Dor, accusative plural form.",
+    "batchId": "023_b0008"
+  },
+  {
+    "sentenceId": 1060,
+    "chapterLabel": "15",
+    "w": 23,
+    "surface": "Τρὺφωνα",
+    "suggest": "Τρύφωνα",
+    "note": "Incorrect accent on proper name.",
+    "batchId": "023_b0008"
+  },
+  {
+    "sentenceId": 1069,
+    "chapterLabel": "15",
+    "w": 10,
+    "surface": "οὕτε",
+    "suggest": "οὔτε",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "023_b0008"
+  },
+  {
+    "sentenceId": 1075,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "υὐκ",
+    "suggest": "οὐκ",
+    "note": "Latin-like OCR substitution.",
+    "batchId": "023_b0008"
+  },
+  {
+    "sentenceId": 1092,
+    "chapterLabel": "16",
+    "w": 12,
+    "surface": "χειμάρρους",
+    "suggest": "χείμαρρος",
+    "note": "Nominative singular required with ἦν.",
+    "batchId": "023_b0008"
+  },
+  {
+    "sentenceId": 1103,
+    "chapterLabel": "16",
+    "w": 1,
+    "surface": "ᾖν",
+    "suggest": "ἦν",
+    "note": "Incorrect accent and breathing for imperfect indicative.",
+    "batchId": "023_b0008"
   }
 ]
