@@ -43,5 +43,32 @@
     "suggest": "ἐμφάσει",
     "note": "Assimilated spelling of ἔμφασις.",
     "batchId": "024_b0000"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "ἐνπίπτοντας",
+    "suggest": "ἐμπίπτοντας",
+    "note": "Assimilation of ν before π.",
+    "batchId": "024_b0001"
+  },
+  {
+    "sentenceId": 203,
+    "chapterLabel": "6",
+    "w": 7,
+    "surface": "νεὼ",
+    "suggest": "νεὼν",
+    "note": "Accusative singular of νεώς requires νεών.",
+    "batchId": "024_b0001"
+  },
+  {
+    "sentenceId": 205,
+    "chapterLabel": "6",
+    "w": 7,
+    "surface": "κώμαον",
+    "suggest": "κώμων",
+    "note": "Likely corruption of the genitive plural coordinated with ἀσωτίας.",
+    "batchId": "024_b0001"
   }
 ]

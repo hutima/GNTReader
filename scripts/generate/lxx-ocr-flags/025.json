@@ -205,5 +205,221 @@
     "w": 6,
     "surface": "συνπεριενεχθέντες",
     "suggest": "συμπεριενεχθέντες"
+  },
+  {
+    "sentenceId": 98,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Expected assimilated spelling.",
+    "w": 4,
+    "surface": "συνζυγεῖς",
+    "suggest": "συζυγεῖς"
+  },
+  {
+    "sentenceId": 100,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 30,
+    "surface": "ἐπιβούλων",
+    "suggest": "ἐπιβούλων"
+  },
+  {
+    "sentenceId": 101,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Missing epsilon in παραδειγματισμός.",
+    "w": 31,
+    "surface": "παραδιγματισμὸν",
+    "suggest": "παραδειγματισμὸν"
+  },
+  {
+    "sentenceId": 103,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Adverb meaning secretly is normally κρυφῇ.",
+    "w": 11,
+    "surface": "κρυβῇ",
+    "suggest": "κρυφῇ"
+  },
+  {
+    "sentenceId": 107,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 24,
+    "surface": "πληθύν",
+    "suggest": "πληθύν"
+  },
+  {
+    "sentenceId": 108,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 8,
+    "surface": "πλειόνων",
+    "suggest": "πλειόνων"
+  },
+  {
+    "sentenceId": 108,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 21,
+    "surface": "τόπον",
+    "suggest": "τόπον"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "4",
+    "batchId": "025_b0001",
+    "note": "Likely corruption of καρτερίαν; verify edition.",
+    "w": 22,
+    "surface": "χαρτηρίαν",
+    "suggest": "καρτερίαν"
+  },
+  {
+    "sentenceId": 117,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Supplied lemma indicates λιτανεία; verify edition spelling.",
+    "w": 5,
+    "surface": "λιτανία",
+    "suggest": "λιτανεία"
+  },
+  {
+    "sentenceId": 124,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 15,
+    "surface": "ποιούμενος",
+    "suggest": "ποιούμενος"
+  },
+  {
+    "sentenceId": 128,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Likely perfect infinitive of ἄγω; verify vowel sequence against edition.",
+    "w": 10,
+    "surface": "ἠγιοχέναι",
+    "suggest": "ἠγηοχέναι"
+  },
+  {
+    "sentenceId": 136,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Missing accent and incorrect breathing for the name elsewhere written Ἕρμων.",
+    "w": 13,
+    "surface": "Ἑρμων",
+    "suggest": "Ἕρμων"
+  },
+  {
+    "sentenceId": 140,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Missing epsilon in perfect participle of ἀποδείκνυμι.",
+    "w": 42,
+    "surface": "ἀποδεδιγμένων",
+    "suggest": "ἀποδεδειγμένων"
+  },
+  {
+    "sentenceId": 141,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 1,
+    "surface": "καίπερ",
+    "suggest": "καίπερ"
+  },
+  {
+    "sentenceId": 142,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 7,
+    "surface": "ἀπειλήν",
+    "suggest": "ἀπειλήν"
+  },
+  {
+    "sentenceId": 148,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Expected smooth breathing in αὔριον.",
+    "w": 9,
+    "surface": "αὕριον",
+    "suggest": "αὔριον"
+  },
+  {
+    "sentenceId": 152,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Final ν appears misread as υ.",
+    "w": 1,
+    "surface": "Ὅθευ",
+    "suggest": "Ὅθεν"
+  },
+  {
+    "sentenceId": 152,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Expected assimilation of ἐν- before π.",
+    "w": 7,
+    "surface": "ἐνπληθυνθεὶς",
+    "suggest": "ἐμπληθυνθεὶς"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Expected noun κατάστημα.",
+    "w": 10,
+    "surface": "κατάστεμα",
+    "suggest": "κατάστημα"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Likely perfect participle of ἄγω; verify edition.",
+    "w": 12,
+    "surface": "ἀγιοχὼς",
+    "suggest": "ἀγηοχὼς"
+  },
+  {
+    "sentenceId": 155,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 28,
+    "surface": "καταστροφήν",
+    "suggest": "καταστροφήν"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "5",
+    "batchId": "025_b0001",
+    "note": "Accusative plural of ἀντίληψις normally lacks μ before ψ.",
+    "w": 10,
+    "surface": "ἀντιλήμψεις",
+    "suggest": "ἀντιλήψεις"
+  },
+  {
+    "sentenceId": 159,
+    "chapterLabel": "6",
+    "batchId": "025_b0001",
+    "note": "Incorrect vowel in perfect passive participle of κοσμέω.",
+    "w": 24,
+    "surface": "κεκοσμημίνος",
+    "suggest": "κεκοσμημένος"
+  },
+  {
+    "sentenceId": 162,
+    "chapterLabel": "6",
+    "batchId": "025_b0001",
+    "note": "Normalize combining accent encoding.",
+    "w": 23,
+    "surface": "μέχρι",
+    "suggest": "μέχρι"
   }
 ]
