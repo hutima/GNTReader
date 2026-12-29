@@ -655,5 +655,239 @@
     "suggest": "περὶ",
     "note": "Missing final vowel and accent.",
     "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 227,
+    "chapterLabel": "8",
+    "w": 2,
+    "surface": "εἰπεν",
+    "suggest": "εἶπεν",
+    "note": "Missing circumflex.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 227,
+    "chapterLabel": "8",
+    "w": 3,
+    "surface": "Μωσῆς",
+    "suggest": "Μωυσῆς",
+    "note": "Missing υ in the name.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 227,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 229,
+    "chapterLabel": "8",
+    "w": 9,
+    "surface": "τὴν",
+    "suggest": "τῇ",
+    "note": "Likely dative article in the girding expression.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 236,
+    "chapterLabel": "8",
+    "w": 2,
+    "surface": "π",
+    "suggest": "προσήγαγεν",
+    "note": "Verb split across words 2–3.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 236,
+    "chapterLabel": "8",
+    "w": 3,
+    "surface": "ροσήγαγεν",
+    "suggest": "προσήγαγεν",
+    "note": "Continuation of split verb.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 242,
+    "chapterLabel": "8",
+    "w": 19,
+    "surface": "ἵξω",
+    "suggest": "ἔξω",
+    "note": "Expected ἔξω τῆς παρεμβολῆς.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 254,
+    "chapterLabel": "8",
+    "w": 2,
+    "surface": "π",
+    "suggest": "προσέχεεν",
+    "note": "Verb split across words 2–3.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 254,
+    "chapterLabel": "8",
+    "w": 3,
+    "surface": "ροσέχεεν",
+    "suggest": "προσέχεεν",
+    "note": "Continuation of split verb.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 256,
+    "chapterLabel": "8",
+    "w": 11,
+    "surface": "λάβεν",
+    "suggest": "ἔλαβεν",
+    "note": "Missing initial augment and incorrect accent.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 259,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "κάρπωμά",
+    "suggest": "κάρπωμα",
+    "note": "Erroneous final accent.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 264,
+    "chapterLabel": "8",
+    "w": 9,
+    "surface": "ἐν",
+    "suggest": "ἔξω",
+    "note": "Context suggests ἔξω καὶ ἀπὸ τῆς θύρας.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "9",
+    "w": 20,
+    "surface": "ὁλοκάρ",
+    "suggest": "ὁλοκάρπωσιν",
+    "note": "Word split across 20–21.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "9",
+    "w": 21,
+    "surface": "πωσιν",
+    "suggest": "ὁλοκάρπωσιν",
+    "note": "Continuation of split noun.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "9",
+    "w": 31,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Likely Κ misread as Τ in ἔναντι Κυρίου.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 293,
+    "chapterLabel": "9",
+    "w": 21,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 304,
+    "chapterLabel": "10",
+    "w": 2,
+    "surface": "κατενύχ",
+    "suggest": "κατενύχθη",
+    "note": "Truncated verb; expected a passive finite form.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 304,
+    "chapterLabel": "10",
+    "w": 21,
+    "surface": "Ηροσέλθατε",
+    "suggest": "Προσέλθατε",
+    "note": "Initial Π misread as Η.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 306,
+    "chapterLabel": "10",
+    "w": 43,
+    "surface": "ἐνπυρικαι",
+    "suggest": "ἐμπυρικαϊσμὸν",
+    "note": "Likely corrupted and split form of ἐμπυρικαϊσμόν.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 306,
+    "chapterLabel": "10",
+    "w": 44,
+    "surface": "σμὸν",
+    "suggest": "ἐμπυρικαϊσμόν",
+    "note": "Continuation of split noun.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 310,
+    "chapterLabel": "10",
+    "w": 3,
+    "surface": "Κὐριος",
+    "suggest": "Κύριος",
+    "note": "Breathing misplaced on initial consonant.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 310,
+    "chapterLabel": "10",
+    "w": 12,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 318,
+    "chapterLabel": "10",
+    "w": 3,
+    "surface": "ἐντέταλταί",
+    "suggest": "ἐντέταλταί",
+    "note": "Expected secondary accent before μοι; check accentuation.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 323,
+    "chapterLabel": "10",
+    "w": 13,
+    "surface": "ἐνπεπύριστο",
+    "suggest": "ἐνεπεπύριστο",
+    "note": "Likely missing ε in the pluperfect form.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 328,
+    "chapterLabel": "10",
+    "w": 9,
+    "surface": "προσαγιόχασιν",
+    "suggest": "προσηνόχασιν",
+    "note": "Likely corruption of perfect προσφέρω, προσηνόχασιν.",
+    "batchId": "003_b0002"
+  },
+  {
+    "sentenceId": 334,
+    "chapterLabel": "11",
+    "w": 4,
+    "surface": "ὅτο",
+    "suggest": "ὅτι",
+    "note": "Expected causal conjunction ὅτι.",
+    "batchId": "003_b0002"
   }
 ]

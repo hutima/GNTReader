@@ -2518,5 +2518,239 @@
     "w": 1,
     "surface": "ὄτι",
     "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 2419,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "Missing breathing and accent.",
+    "w": 28,
+    "surface": "εν",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 2424,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "Gender agreement with θαλάσσῃ.",
+    "w": 4,
+    "surface": "ἐρυθρῷ",
+    "suggest": "ἐρυθρᾷ"
+  },
+  {
+    "sentenceId": 2450,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "",
+    "w": 4,
+    "surface": "Χανάαν",
+    "suggest": "Χανάαν"
+  },
+  {
+    "sentenceId": 2453,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "Missing initial vowel and breathing.",
+    "w": 2,
+    "surface": "ργίσθη",
+    "suggest": "ὠργίσθη"
+  },
+  {
+    "sentenceId": 2461,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "Incorrect nasal spelling.",
+    "w": 2,
+    "surface": "ἐνκαυχᾶσθαι",
+    "suggest": "ἐγκαυχᾶσθαι"
+  },
+  {
+    "sentenceId": 2476,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Final ν misread for υ in genitive.",
+    "w": 9,
+    "surface": "θανάτον",
+    "suggest": "θανάτου"
+  },
+  {
+    "sentenceId": 2482,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Accent placement.",
+    "w": 14,
+    "surface": "εἶδοσαν",
+    "suggest": "εἴδοσαν"
+  },
+  {
+    "sentenceId": 2486,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Corrupt consonants in infinitive.",
+    "w": 7,
+    "surface": "θλίκδεσθαι",
+    "suggest": "θλίβεσθαι"
+  },
+  {
+    "sentenceId": 2490,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Extraneous accent.",
+    "w": 1,
+    "surface": "ἔθέτο",
+    "suggest": "ἔθετο"
+  },
+  {
+    "sentenceId": 2492,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Extraneous accent.",
+    "w": 1,
+    "surface": "ἔθέτο",
+    "suggest": "ἔθετο"
+  },
+  {
+    "sentenceId": 2499,
+    "chapterLabel": "107",
+    "batchId": "027_b0012",
+    "note": "Likely vowel spelling error.",
+    "w": 4,
+    "surface": "Δαυείδ",
+    "suggest": "Δαυίδ"
+  },
+  {
+    "sentenceId": 2520,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Normalize accent character.",
+    "w": 12,
+    "surface": "ἀγαπήσεώς",
+    "suggest": "ἀγαπήσεώς"
+  },
+  {
+    "sentenceId": 2523,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Incorrect accent on preposition.",
+    "w": 6,
+    "surface": "εἶς",
+    "suggest": "εἰς"
+  },
+  {
+    "sentenceId": 2531,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Final vowel misread; genitive required after ἔναντι.",
+    "w": 8,
+    "surface": "Κυρίοι",
+    "suggest": "Κυρίου"
+  },
+  {
+    "sentenceId": 2533,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "ν misread as υ.",
+    "w": 1,
+    "surface": "ἀυθʼ",
+    "suggest": "ἀνθʼ"
+  },
+  {
+    "sentenceId": 2536,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Missing ι in noun.",
+    "w": 5,
+    "surface": "ἱμάτον",
+    "suggest": "ἱμάτιον"
+  },
+  {
+    "sentenceId": 2540,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Split word with following token.",
+    "w": 11,
+    "surface": "ὀνό",
+    "suggest": "ὀνόματος"
+  },
+  {
+    "sentenceId": 2540,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Continuation of split word.",
+    "w": 12,
+    "surface": "μάτος",
+    "suggest": "ὀνόματος"
+  },
+  {
+    "sentenceId": 2543,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Likely π misread for τ.",
+    "w": 1,
+    "surface": "πὰ",
+    "suggest": "τὰ"
+  },
+  {
+    "sentenceId": 2543,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Missing ε and accent.",
+    "w": 6,
+    "surface": "νηστιας",
+    "suggest": "νηστείας"
+  },
+  {
+    "sentenceId": 2555,
+    "chapterLabel": "109",
+    "batchId": "027_b0012",
+    "note": "Normalize accent character.",
+    "w": 7,
+    "surface": "δυνάμεώς",
+    "suggest": "δυνάμεώς"
+  },
+  {
+    "sentenceId": 2557,
+    "chapterLabel": "109",
+    "batchId": "027_b0012",
+    "note": "Incorrect iota subscript.",
+    "w": 5,
+    "surface": "ἐξεγέννῃσά",
+    "suggest": "ἐξεγέννησά"
+  },
+  {
+    "sentenceId": 2559,
+    "chapterLabel": "109",
+    "batchId": "027_b0012",
+    "note": "Apparently truncated word.",
+    "w": 10,
+    "surface": "βασι",
+    "suggest": "βασιλεῖς"
+  },
+  {
+    "sentenceId": 2563,
+    "chapterLabel": "110",
+    "batchId": "027_b0012",
+    "note": "Invalid dative pronoun spelling.",
+    "w": 2,
+    "surface": "συι",
+    "suggest": "σοι"
+  },
+  {
+    "sentenceId": 2564,
+    "chapterLabel": "110",
+    "batchId": "027_b0012",
+    "note": "Normalize accent character.",
+    "w": 3,
+    "surface": "εὐθείων",
+    "suggest": "εὐθείων"
+  },
+  {
+    "sentenceId": 2580,
+    "chapterLabel": "111",
+    "batchId": "027_b0012",
+    "note": "Normalize accent character.",
+    "w": 10,
+    "surface": "εὐθείων",
+    "suggest": "εὐθείων"
   }
 ]
