@@ -241,5 +241,347 @@
     "suggest": "ὀρεινῇ",
     "note": "Malformed spelling and accent of ὀρεινῇ.",
     "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 70,
+    "chapterLabel": "5",
+    "w": 33,
+    "surface": "ὀρινὴν",
+    "suggest": "ὀρεινὴν",
+    "note": "Missing ε in ὀρεινή.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 78,
+    "chapterLabel": "5",
+    "w": 9,
+    "surface": "ἣν",
+    "suggest": "ἦν",
+    "note": "Copula required in οὐκ ἦν ἀριθμός.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 83,
+    "chapterLabel": "5",
+    "w": 10,
+    "surface": "ιᾤκησαν",
+    "suggest": "ᾤκησαν",
+    "note": "Stray iota character before the verb.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 84,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "ὀρινήν",
+    "suggest": "ὀρεινήν",
+    "note": "Missing ε in ὀρεινή.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 88,
+    "chapterLabel": "5",
+    "w": 26,
+    "surface": "ὀρίνῇ",
+    "suggest": "ὀρεινῇ",
+    "note": "Corrupt spelling and accent of ὀρεινῇ.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 94,
+    "chapterLabel": "5",
+    "w": 13,
+    "surface": "Ὀλὸφέρνη",
+    "suggest": "Ὀλοφέρνη",
+    "note": "Misplaced accent in the proper name.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "6",
+    "w": 19,
+    "surface": "ἐνανπίον",
+    "suggest": "ἐναντίον",
+    "note": "OCR substitution π for τ.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 98,
+    "chapterLabel": "6",
+    "w": 2,
+    "surface": "ἡμεῖςοἱ",
+    "suggest": "ἡμεῖς οἱ",
+    "note": "Merged pronoun and article.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 107,
+    "chapterLabel": "6",
+    "w": 2,
+    "surface": "προσἐταξεν",
+    "suggest": "προσέταξεν",
+    "note": "Incorrect accent.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 107,
+    "chapterLabel": "6",
+    "w": 14,
+    "surface": "συλλαβεῖυ",
+    "suggest": "συλλαβεῖν",
+    "note": "Final υ misread for ν.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 107,
+    "chapterLabel": "6",
+    "w": 19,
+    "surface": "οὐτὸν",
+    "suggest": "αὐτὸν",
+    "note": "Corrupt accusative pronoun.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 108,
+    "chapterLabel": "6",
+    "w": 24,
+    "surface": "ὀρινήν",
+    "suggest": "ὀρεινήν",
+    "note": "Expected spelling of the adjective for mountainous terrain.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "6",
+    "w": 3,
+    "surface": "ἴδαν",
+    "suggest": "εἶδαν",
+    "note": "Likely corrupt aorist of ὁράω.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 110,
+    "chapterLabel": "6",
+    "w": 4,
+    "surface": "σφεν",
+    "suggest": "σφενδονήτης",
+    "note": "First part of split word.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 110,
+    "chapterLabel": "6",
+    "w": 5,
+    "surface": "δονήτης",
+    "suggest": "σφενδονήτης",
+    "note": "Second part of split word.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 113,
+    "chapterLabel": "6",
+    "w": 20,
+    "surface": "κατέσπησαν",
+    "suggest": "κατέστησαν",
+    "note": "Likely OCR substitution in the aorist of καθίστημι.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 114,
+    "chapterLabel": "6",
+    "w": 15,
+    "surface": "γυυαῖκες",
+    "suggest": "γυναῖκες",
+    "note": "OCR υυ for ν.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 115,
+    "chapterLabel": "6",
+    "w": 6,
+    "surface": "ἀήματα",
+    "suggest": "ῥήματα",
+    "note": "Initial ῥ misread.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 115,
+    "chapterLabel": "6",
+    "w": 17,
+    "surface": "μἐσῳ",
+    "suggest": "μέσῳ",
+    "note": "Misplaced breathing and accent.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 115,
+    "chapterLabel": "6",
+    "w": 25,
+    "surface": "λοφέρνης",
+    "suggest": "Ὀλοφέρνης",
+    "note": "Missing initial Ὀ.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 120,
+    "chapterLabel": "7",
+    "w": 28,
+    "surface": "ἀρινῆς",
+    "suggest": "ὀρεινῆς",
+    "note": "Corrupt spelling of the adjective.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 123,
+    "chapterLabel": "7",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 124,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "note": "Missing ει in aorist of ὁράω.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 124,
+    "chapterLabel": "7",
+    "w": 36,
+    "surface": "οὕτε",
+    "suggest": "οὔτε",
+    "note": "Incorrect breathing.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 126,
+    "chapterLabel": "7",
+    "w": 7,
+    "surface": "λοφέρνης",
+    "suggest": "Ὀλοφέρνης",
+    "note": "Missing initial Ὀ.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 135,
+    "chapterLabel": "7",
+    "w": 12,
+    "surface": "θεραπόνταων",
+    "suggest": "θεραπόντων",
+    "note": "Corrupt genitive plural.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 137,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "καἱ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 137,
+    "chapterLabel": "7",
+    "w": 14,
+    "surface": "ὀρινῃ",
+    "suggest": "ὀρεινῇ",
+    "note": "Missing ε and dative accent.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 139,
+    "chapterLabel": "7",
+    "w": 14,
+    "surface": "οὐτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Corrupt genitive pronoun.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 140,
+    "chapterLabel": "7",
+    "w": 9,
+    "surface": "πεζυὶ",
+    "suggest": "πεζοὶ",
+    "note": "Corrupt nominative plural.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 143,
+    "chapterLabel": "7",
+    "w": 12,
+    "surface": "πόλεαως",
+    "suggest": "πόλεως",
+    "note": "Corrupt genitive of πόλις.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 143,
+    "chapterLabel": "7",
+    "w": 23,
+    "surface": "φαωνῇ",
+    "suggest": "φωνῇ",
+    "note": "Extra α in φωνῇ.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 143,
+    "chapterLabel": "7",
+    "w": 37,
+    "surface": "ἡμών",
+    "suggest": "ἡμῶν",
+    "note": "Incorrect accent.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 144,
+    "chapterLabel": "7",
+    "w": 19,
+    "surface": "ἐυαντίον",
+    "suggest": "ἐναντίον",
+    "note": "Corrupt preposition.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 150,
+    "chapterLabel": "7",
+    "w": 26,
+    "surface": "ἔγκαταλείψει",
+    "suggest": "ἐγκαταλείψει",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 151,
+    "chapterLabel": "7",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν",
+    "note": "Corrupt conditional conjunction.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "8",
+    "w": 6,
+    "surface": "οἵκῳ",
+    "suggest": "οἴκῳ",
+    "note": "Incorrect breathing.",
+    "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 159,
+    "chapterLabel": "8",
+    "w": 25,
+    "surface": "χηρεύσεαως",
+    "suggest": "χηρεύσεως",
+    "note": "Corrupt genitive spelling.",
+    "batchId": "020_b0001"
   }
 ]
