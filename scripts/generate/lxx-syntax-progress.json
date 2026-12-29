@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 70664,
-      "total_tokens": 4674217,
-      "input_tokens": 4156159,
-      "output_tokens": 423529,
+      "words": 72727,
+      "total_tokens": 4881417,
+      "input_tokens": 4347467,
+      "output_tokens": 439421,
       "unclassified": 94529,
-      "retries": 73,
+      "retries": 75,
       "fallbacks": 37,
-      "ocr_flags": 1334,
+      "ocr_flags": 1480,
       "slices": [
         [
           {
@@ -1485,13 +1485,63 @@
             "reasoning_output_tokens": 362,
             "total_tokens": 89781
           }
+        ],
+        [
+          {
+            "work": "001",
+            "batchId": "001_b0010",
+            "scan": true,
+            "words": 0,
+            "retries": 0,
+            "fallbacks": 0,
+            "ocr_flags": 47,
+            "scan_words": 2144,
+            "input_tokens": 53383,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3088,
+            "reasoning_output_tokens": 56,
+            "total_tokens": 56471
+          },
+          {
+            "work": "001",
+            "batchId": "001_b0011",
+            "scan": true,
+            "words": 0,
+            "retries": 0,
+            "fallbacks": 0,
+            "ocr_flags": 99,
+            "scan_words": 2196,
+            "input_tokens": 54687,
+            "cached_input_tokens": 11008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 5001,
+            "reasoning_output_tokens": 37,
+            "total_tokens": 59688
+          },
+          {
+            "batchId": "022_b0002",
+            "work": "022",
+            "ok": true,
+            "sents": 137,
+            "words": 2063,
+            "fallbacks": 0,
+            "retries": 2,
+            "ocr_flags": 0,
+            "input_tokens": 83238,
+            "cached_input_tokens": 22016,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 7803,
+            "reasoning_output_tokens": 206,
+            "total_tokens": 91041
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 48.68,
-      "ocr_tokens": 1234272,
+      "tokens_per_word": 48.55,
+      "ocr_tokens": 1350431,
       "ocr_flags_reviewed": 2369,
-      "scan_words": 20128
+      "scan_words": 24468
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -1580,16 +1630,16 @@
     "wave_022": {
       "name": "Tobit (Sinaiticus)",
       "est_batches": 4,
-      "batches_completed": 2,
-      "total_tokens": 180857,
-      "input_tokens": 165122,
-      "output_tokens": 15735,
+      "batches_completed": 3,
+      "total_tokens": 271898,
+      "input_tokens": 248360,
+      "output_tokens": 23538,
       "unclassified": 0,
-      "retries": 4,
+      "retries": 6,
       "fallbacks": 0,
       "ocr_flags": 2,
-      "words": 4055,
-      "tokens_per_word": 44.6
+      "words": 6118,
+      "tokens_per_word": 44.44
     }
   },
   "current_session": {
@@ -1621,16 +1671,16 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 4674217,
-    "status": "Uncapped session, slice 30 (3 worker results recorded). Partial: 022 2/4. Unstarted: 36. Next: 022_b0002, 022_b0003. Next-session default cap = 3,739,373.",
-    "next_session_default_cap": 3739373,
+    "tokens_spent": 4881417,
+    "status": "Uncapped session, slice 31 (3 worker results recorded). Partial: 022 3/4. Unstarted: 36. Next: 022_b0003, 023_b0000. Next-session default cap = 3,905,133.",
+    "next_session_default_cap": 3905133,
     "workers": {
       "tagging": 1,
       "ocr": 2
     }
   },
   "ocr_review": {
-    "tokens_spent": 1723370,
+    "tokens_spent": 1839529,
     "books_reviewed": [
       "013",
       "014",
@@ -1655,7 +1705,7 @@
       "018": 0,
       "019": 0,
       "020": 0,
-      "001": 493,
+      "001": 639,
       "021": 0,
       "022": 2
     },
@@ -1771,7 +1821,7 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 1234272,
+    "current_session_tokens": 1350431,
     "next_review": [],
     "local_candidates": {
       "015": {
@@ -1813,9 +1863,9 @@
     },
     "older_scans": {
       "001": {
-        "batches_completed": 10,
+        "batches_completed": 12,
         "est_batches": 17,
-        "flags": 493
+        "flags": 639
       }
     }
   },
@@ -1965,16 +2015,16 @@
     "022": {
       "name": "Tobit (Sinaiticus)",
       "est_batches": 4,
-      "batches_completed": 2,
-      "total_tokens": 180857,
-      "input_tokens": 165122,
-      "output_tokens": 15735,
+      "batches_completed": 3,
+      "total_tokens": 271898,
+      "input_tokens": 248360,
+      "output_tokens": 23538,
       "unclassified": 0,
-      "retries": 4,
+      "retries": 6,
       "fallbacks": 0,
       "ocr_flags": 2,
-      "words": 4055,
-      "tokens_per_word": 44.6
+      "words": 6118,
+      "tokens_per_word": 44.44
     }
   },
   "pending_works_count": 37,
