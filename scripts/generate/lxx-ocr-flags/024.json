@@ -106,5 +106,68 @@
     "suggest": "συγκλειόμενοι",
     "note": "Assimilation before κ.",
     "batchId": "024_b0002"
+  },
+  {
+    "sentenceId": 324,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "Πολυάνδροιν",
+    "suggest": "πολυάνδρου",
+    "note": "Likely corrupt form of the predicate adjective describing Jerusalem.",
+    "batchId": "024_b0003"
+  },
+  {
+    "sentenceId": 346,
+    "chapterLabel": "9",
+    "w": 7,
+    "surface": "συωσταθένται",
+    "suggest": "συσταθέντα",
+    "note": "Likely corrupt participial form.",
+    "batchId": "024_b0003"
+  },
+  {
+    "sentenceId": 353,
+    "chapterLabel": "10",
+    "w": 53,
+    "surface": "οὐτοῦ",
+    "suggest": "αὐτοῦ",
+    "note": "Likely misread initial breathing/vowel in the demonstrative phrase.",
+    "batchId": "024_b0003"
+  },
+  {
+    "sentenceId": 361,
+    "chapterLabel": "10",
+    "w": 33,
+    "surface": "εὐγενναίσας",
+    "suggest": "εὐγεννίσας",
+    "note": "Unusual spelling of the participial form.",
+    "batchId": "024_b0003"
+  },
+  {
+    "sentenceId": 361,
+    "chapterLabel": "10",
+    "w": 33,
+    "surface": "εὐγενναίσας",
+    "suggest": "εὐγενίσας",
+    "note": "Unusual form and accentuation; possible OCR corruption.",
+    "batchId": "024_b0003"
+  },
+  {
+    "sentenceId": 365,
+    "chapterLabel": "10",
+    "w": 5,
+    "surface": "ἐνκρατεῖς",
+    "suggest": "ἐγκρατεῖς",
+    "note": "Expected assimilated spelling.",
+    "batchId": "024_b0003"
+  },
+  {
+    "sentenceId": 372,
+    "chapterLabel": "10",
+    "w": 12,
+    "surface": "πανπληθεῖς",
+    "suggest": "παμπληθεῖς",
+    "note": "Expected assimilated spelling.",
+    "batchId": "024_b0003"
   }
 ]
