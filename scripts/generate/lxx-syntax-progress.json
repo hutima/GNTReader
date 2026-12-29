@@ -123,12 +123,25 @@
   },
   "ocr_review": {
     "budget_cap": 500000,
-    "tokens_spent": 0,
-    "books_reviewed": [],
-    "flags_reviewed": 0,
-    "corrections_applied": 0,
-    "syntax_sentences_updated": 0,
-    "status": "pending review of 013 (1025 flags) and 014 (733 flags)"
+    "tokens_spent": 489098,
+    "books_reviewed": [
+      "013",
+      "014"
+    ],
+    "flags_reviewed": 500,
+    "corrections_applied": 458,
+    "morph_words_gained": 408,
+    "syntax_sentences_updated": 92,
+    "remaining_unreviewed_flags": {
+      "013": 825,
+      "014": 433,
+      "015": 288
+    },
+    "remaining_post_ocr_bucketB_sentences": {
+      "013": 106,
+      "014": 187
+    },
+    "status": "partial under 500k cap (489,098 spent): 013 (200/1025 flags, 180 fixes, +149 morph words, 50 Bucket A sents) + 014 (300/733 flags, 278 fixes, +259 morph words, 42 Bucket A sents); recompiled 0 fallbacks"
   },
   "completed_works": [
     {
@@ -204,16 +217,16 @@
     {
       "work": "013",
       "name": "3 Kingdoms",
-      "words": 20241,
+      "words": 20230,
       "batches": 11,
-      "ocr_review": "flagged"
+      "ocr_review": "partial"
     },
     {
       "work": "014",
       "name": "4 Kingdoms",
-      "words": 18303,
+      "words": 18294,
       "batches": 9,
-      "ocr_review": "flagged"
+      "ocr_review": "partial"
     },
     {
       "work": "041",

@@ -63,6 +63,8 @@ export function TokenSpan({
     : undefined;
   const gloss = contextual?.gloss ?? provisionalGloss ??
     (token.lxxAnnotation ? inlineLxxGlossForToken(token) : displayGloss(token));
+  const suppressMark = mode === 'gloss' && token.language === 'hbo' && mark === '־';
+  const needSpace = space || (mode === 'gloss' && token.language === 'hbo' && Boolean(gloss));
   const glossLabel = contextual
     ? `Contextual gloss: ${contextual.gloss}`
     : provisionalGloss
@@ -234,8 +236,8 @@ export function TokenSpan({
           </span>
         )}
       </span>
-      {mark && <span className={`after ${token.language}`}>{mark}</span>}
-      {space && ' '}
+      {!suppressMark && mark && <span className={`after ${token.language}`}>{mark}</span>}
+      {needSpace && ' '}
     </>
   );
 }

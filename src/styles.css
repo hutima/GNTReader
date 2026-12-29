@@ -251,6 +251,15 @@ button {
 .hbo-chapter .verses.mode-gloss {
   direction: ltr;
 }
+.hbo-chapter .verses.mode-both .token {
+  margin-inline: 0.08em;
+}
+.hbo-chapter .verses.mode-both .token-stack .under {
+  padding-inline: 0.26em;
+}
+.hbo-chapter .verses.mode-both .after {
+  margin-inline: 0.04em;
+}
 /* Both mode: the stacked gloss defines each row's height, so a row of only
    known words (no glosses) snaps up while glossed rows stay tall. */
 .verses.mode-both {
@@ -396,6 +405,8 @@ button {
   color: var(--muted);
   line-height: 1.2;
   direction: ltr;
+  unicode-bidi: isolate;
+  padding-inline: 0.2em;
 }
 .sentinel {
   height: 1px;

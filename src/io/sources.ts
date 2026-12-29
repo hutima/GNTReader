@@ -164,7 +164,8 @@ async function loadLxxSyntax(work: string): Promise<LxxSyntax | undefined> {
 }
 
 async function previousLxxChapter(bookNum: number, chapter: number): Promise<ReadingChapter | undefined> {
-  return await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-2')) ??
+  return await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-syntax-1')) ??
+    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-2')) ??
     await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-1')) ??
     await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-3')) ??
     await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-2')) ??

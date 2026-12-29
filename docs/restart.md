@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-29 (LXX syntax plumbing + 13/57 books compiled / 38.7% corpus; next wave `015`)
+Last updated: 2026-12-29 (LXX syntax plumbing `lxx-syntax-2` + 13/57 books compiled / 38.7% corpus + partial 013/014 OCR review + Hebrew gloss spacing fix; next `015` b0006–b0007)
 
 ## What this project is
 
@@ -77,10 +77,10 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### What is shipped and live on `main`
 - **Plumbing & UI (complete):**
   - `src/io/lxxSyntax.ts` — compact verse-fingerprinted schema (`LxxSyntaxSchema`, 9 MACULA roles: `s`, `v`, `o`, `o2`, `io`, `p`, `vc`, `adv`, `aux`, `clauseId`, derived `clauseRule`).
-  - `src/io/lxx.ts`, `src/io/sources.ts`, `src/domain/schema.ts` — parallel lazy loading of `public/lxx-syntax/<work>.json` (`LXX_TOKENIZATION_REVISION = 'lxx-syntax-1'`, `lxx-corpus-2` retained for offline upgrades) + `lxxExtraSyntax` so even un-lemmatized Swete words participate in clause highlighting.
-  - `src/sw.ts` (`CORPUS_CACHE = 'corpus-v9'`), `vite.config.ts` (`lxx-syntax/**` in `globIgnores`) — runtime-cached on demand, never precached.
+  - `src/io/lxx.ts`, `src/io/sources.ts`, `src/domain/schema.ts` — parallel lazy loading of `public/lxx-syntax/<work>.json` (`LXX_TOKENIZATION_REVISION = 'lxx-syntax-2'`, `'lxx-syntax-1'` and `'lxx-corpus-2'` retained for offline upgrades) + `lxxExtraSyntax` so even un-lemmatized Swete words participate in clause highlighting.
+  - `src/sw.ts` (`CORPUS_CACHE = 'corpus-v11'`), `vite.config.ts` (`lxx-syntax/**` in `globIgnores`) — runtime-cached on demand, never precached.
   - `src/ui/VerseView.tsx` & `src/ui/DetailPanel.tsx` & `src/ui/syntax.ts` — colored tap-to-highlight clause tinting (`.syn-*`, identical to GNT / Hebrew OT) and `Automated · provisional` provenance label in `DetailPanel`.
-- **Completed & compiled books (`public/lxx-syntax/*.json` — 13 of 57 works, 231,686 words, ~89.2% roled, 0 fallbacks):**
+- **Completed & compiled books (`public/lxx-syntax/*.json` — 13 of 57 works, 231,666 words, ~89.2% roled, 0 fallbacks):**
   - `001` Genesis (`32,211` words, 17 batches, `258.8 KB`)
   - `002` Exodus (`24,390` words, 12 batches, `195.0 KB`)
   - `003` Leviticus (`18,906` words, 10 batches, `147.8 KB`)
@@ -91,8 +91,8 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `010` Ruth (`2,027` words, 4 batches, `14.8 KB`)
   - `011` 1 Kingdoms (`19,697` words, 10 batches, `153.0 KB`, `86.6%` roled)
   - `012` 2 Kingdoms (`17,659` words, 10 batches, `135.5 KB`, `88.0%` roled)
-  - `013` 3 Kingdoms (`20,241` words, 11 batches, `156.2 KB`, `88.9%` roled, `1,025` OCR flags)
-  - `014` 4 Kingdoms (`18,303` words, 9 batches, `141.4 KB`, `88.5%` roled, `733` OCR flags)
+  - `013` 3 Kingdoms (`20,230` words post-OCR, 11 batches, `156.1 KB`, `88.9%` roled, `1,025` OCR flags, `200` reviewed)
+  - `014` 4 Kingdoms (`18,294` words post-OCR, 9 batches, `141.3 KB`, `88.5%` roled, `733` OCR flags, `300` reviewed)
   - `041` Jonah (`1,080` words, 2 batches, `7.8 KB`)
 
 ### Token usage & hard budget limit for future waves
@@ -118,9 +118,16 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
 ### Last session (2026-12-29)
-- **Session spend:** `1,928,627 / 2,000,000` tokens (`96.4%` of cap; `014` complete `1,143,677` + `015` slices 1–3 `b0000`–`b0005`: `255,104 + 257,370 + 272,476` = `784,950` [`418,659` in / `366,291` out], `4` retries, `0` fallbacks, `288` OCR flags). Stopped cleanly before `015` `b0006`–`b0007` (`71,373` remaining < `135k` per-batch estimate).
-- **Status:** `014` (4 Kingdoms) **complete & compiled** (`18,303` words, `88.5%` roled, `3,123` clauses, `0` fallbacks, `141.4 KB`, `733` OCR flags). `015` (1 Chronicles) partial `6/8` batches checkpointed (`288` OCR flags in `scripts/generate/lxx-ocr-flags/015.json`). Do **not** compile `015` yet; next syntax session resumes `015` at `b0006`–`b0007` (`2` batches remaining).
-- **Completion rate:** `231,686 / 598,265` words compiled = **`38.7%`** (`13/57` books).
+- **Syntax session spend:** `1,928,627 / 2,000,000` tokens (`96.4%` of cap; `014` complete `1,143,677` + `015` slices 1–3 `b0000`–`b0005`: `255,104 + 257,370 + 272,476` = `784,950` [`418,659` in / `366,291` out], `4` retries, `0` fallbacks, `288` OCR flags). Stopped cleanly before `015` `b0006`–`b0007` (`71,373` remaining < `135k` per-batch estimate).
+- **OCR + post-OCR review pass (`489,098 / 500,000` tokens):**
+  - Pre-triaged `013` (`1,025` flags) and `014` (`733` flags) via `scripts/generate/lxx-ocr-triage.ts`.
+  - Reviewed top `500` priority flags via `scripts/generate/lxx-ocr-review-workflow.py`: `014` (`300/733`, `229,770` tokens: `293` fix, `3` keep, `4` uncertain) and `013` (`200/1025`, `103,397` tokens: `198` fix, `1` keep, `1` uncertain).
+  - Applied `458` validated `textCorrections` (`180` pairs / `142` verses in `013`; `278` pairs / `208` verses in `014`) in `src/io/lxxManifest.ts` and regenerated `public/lxx-morph/{013,014}.json` + `src/io/lxx-glosses/` (`+149` annotated words in `013` -> `97.7%`; `+259` in `014` -> `98.5%`).
+  - Re-tagged all `92` Bucket A sentences (`50` in `013`, `42` in `014`) whose word counts/boundaries changed (`155,931` tokens via `scripts/generate/lxx-ocr-retag-workflow.py`) and recompiled `013` (`20,230w`, `88.9%` roled, `3,420` clauses, `0` fallbacks) and `014` (`18,294w`, `88.5%` roled, `3,121` clauses, `0` fallbacks).
+  - Bumped `LXX_TOKENIZATION_REVISION = 'lxx-syntax-2'` (`src/io/lxxBooks.ts`, with `'lxx-syntax-1'` fallback in `src/io/sources.ts`) and `CORPUS_CACHE = 'corpus-v11'` (`src/sw.ts`) so updated syntax loads cleanly on tap.
+  - Fixed Hebrew gloss rendering (`src/ui/TokenSpan.tsx`, `src/styles.css`) so English glosses are space-separated without maqqef in `gloss` mode and properly isolated/padded in `both` mode.
+- **Status:** `014` (4 Kingdoms) **complete & compiled**; `015` (1 Chronicles) partial `6/8` batches checkpointed (`288` OCR flags in `scripts/generate/lxx-ocr-flags/015.json`). Do **not** compile `015` yet; next syntax session resumes `015` at `b0006`–`b0007` (`2` batches remaining).
+- **Completion rate:** `231,666 / 598,265` words compiled = **`38.7%`** (`13/57` books).
 
 ### Previous session (2026-12-29)
 - **Session spend:** `909,979 / 1,122,357` tokens (`81.1%` of dynamic 80% cap; `b0004`–`b0010` completed in 4 slices: `260,606 + 274,478 + 269,692 + 105,203`).
@@ -139,6 +146,11 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Remaining work & exact restart steps
 - **Partial:** `015` (1 Chronicles, `6/8` batches checkpointed locally in `.generate-cache/lxx-syntax/chunks/015/`).
+- **OCR review backlog (separate from syntax tagging):**
+  - `013` (3 Kingdoms): `825` lower-priority OCR flags left (`p2`/`p3` + remaining `p1`), plus `106` `bucketB` post-OCR sentences in `.generate-cache/lxx-syntax/ocr-retag/013.json`.
+  - `014` (4 Kingdoms): `433` lower-priority OCR flags left (`p2`/`p3`), plus `187` `bucketB` post-OCR sentences in `.generate-cache/lxx-syntax/ocr-retag/014.json`.
+  - `015` (1 Chronicles): `288` OCR flags collected so far (review after `015` completes).
+  - `001`–`006`, `008`, `010`–`012`, `041`: `ocr_review: "pending"` (no OCR flag pass run during initial syntax tagging).
 - **Pending (44 books):** `366,579` words across works `015`–`040`, `042`–`059`.
 - **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **15 remaining budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["015"]`).
 - **How to resume one wave in a future session:**

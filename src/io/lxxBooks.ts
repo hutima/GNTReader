@@ -56,7 +56,7 @@ export const LXX_BOOKS: BookInfo[] = LXX_WORKS.map(({ bookNum, chapters, chapter
 export const LXX_SOURCE = 'first1kgreek-swete-tei';
 // Invalidate normalized chapters and morphology responses produced before
 // the current alignment rules. Keep the old keys for offline readers.
-export const LXX_TOKENIZATION_REVISION = 'lxx-syntax-1';
+export const LXX_TOKENIZATION_REVISION = 'lxx-syntax-2';
 export const LXX_CACHE_SOURCE = `${LXX_SOURCE}-v2`;
 
 export function lxxBookUrl(bookNum: number): string {

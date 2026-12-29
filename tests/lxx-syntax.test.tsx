@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { act, render, screen } from '@testing-library/react';
+import { act, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { sweteXmlToChapters } from '@/io/lxx';
@@ -210,5 +210,64 @@ describe('generated LXX syntax assets', () => {
       checked.push(w.work);
     }
     expect(checked.length).toBeGreaterThan(0);
+  });
+
+  it('attaches real 014 syntax (post-OCR) to Swete verses and highlights on tap in UI', () => {
+    const morphPath = join(__dirname, '..', 'public', 'lxx-morph', '014.json');
+    const synPath = join(__dirname, '..', 'public', 'lxx-syntax', '014.json');
+    if (!existsSync(morphPath) || !existsSync(synPath)) return;
+
+    const morph = JSON.parse(readFileSync(morphPath, 'utf8')) as LxxMorphology;
+    const syn = LxxSyntaxSchema.parse(JSON.parse(readFileSync(synPath, 'utf8')));
+    const book = LXX_BOOKS.find((b) => b.num === 12)!;
+    const singleChapterBook = { ...book, chapters: 1 };
+    const v1 = 'ΚΑΙ ἠθέτησεν Μωὰβ ἐν Ἰσραὴλ μετὰ τὸ ἀποθανεῖν Ἀχαάβ. Β';
+    const v6 = 'καὶ εἶπαν πρὸς αὐτόν Ἀνὴρ ἀνέβη εἰς συνάντησιν ἡμῶν καὶ εἶπεν πρὸς ἡμᾶς Δεῦτε ἐπι- στράφητε πρὸς τὸν βασιλέα τὸν ἀποστείλαντα ὑμᾶς καὶ λαλήσατε πρὸς αὐτόν Τόδε λέηει Κύριος Εἰ παρὰ τὸ μὴ εἶναι θεὸν ἐν Ἰσραὴλ σὺ πορεύῃ ζητῆσαι ἐν τῇ Βάαλ μυῖαν θεὸν Ἀκκαρών ; οὐχ οὕτως· ἡ κλίνη ἐφ’ ἦς ἀνέβης ὅτι οὐ καταβήσῃ ἀπ’ αὐτῆς, ὅτι θανάτῳ ἀποθανῇ.';
+    const xml = `<root><div subtype="chapter" n="1"><div subtype="verse" n="1"><p>${v1}</p></div><div subtype="verse" n="6"><p>${v6}</p></div></div></root>`;
+    const chapters = sweteXmlToChapters(xml, singleChapterBook, morph, syn);
+    const verse6 = chapters[0]!.verses[1]!;
+    expect(verse6.tokens.some((t) => t.surface === 'ἐπιστράφητε' && Boolean(t.syntax?.clauseId))).toBe(true);
+    expect(verse6.tokens.some((t) => t.surface === 'λέγει' && t.lemma === 'λέγω' && Boolean(t.syntax?.clauseId))).toBe(true);
+
+    const target = verse6.tokens.find((t) => t.surface === 'λέγει' && Boolean(t.syntax?.clauseId))!;
+    const { container, rerender } = render(
+      <VerseView
+        verse={verse6}
+        mode="original"
+        selectedId={null}
+        selectedClauseId={null}
+        syntaxOn={true}
+        vocabOn={false}
+        holdToSelect={true}
+        knownLexemes={new Set()}
+        knownParses={new Set()}
+        onMark={() => {}}
+        onSelect={(tok) => act(() => useAppStore.getState().selectToken(tok))}
+      />,
+    );
+    fireEvent.click(screen.getByText('λέγει'));
+    const selected = useAppStore.getState().selectedToken;
+    expect(selected?.id).toBe(target.id);
+    expect(selected?.syntax?.role).toBeTruthy();
+
+    rerender(
+      <VerseView
+        verse={verse6}
+        mode="original"
+        selectedId={selected!.id}
+        selectedClauseId={selected!.syntax!.clauseId!}
+        syntaxOn={true}
+        vocabOn={false}
+        holdToSelect={true}
+        knownLexemes={new Set()}
+        knownParses={new Set()}
+        onMark={() => {}}
+        onSelect={() => {}}
+      />,
+    );
+    expect(container.querySelectorAll('[class*="syn-"]').length).toBeGreaterThan(0);
+
+    render(<DetailPanel />);
+    expect(screen.getByText(/Automated · provisional/)).toBeInTheDocument();
   });
 });
