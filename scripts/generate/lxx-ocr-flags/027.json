@@ -2131,5 +2131,239 @@
     "w": 5,
     "surface": "πλήραωμα",
     "suggest": "πλήρωμα"
+  },
+  {
+    "sentenceId": 2045,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "Initial Π misrecognized as ΙΙ.",
+    "w": 4,
+    "surface": "ΙΙατὴρ",
+    "suggest": "Πατὴρ"
+  },
+  {
+    "sentenceId": 2052,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "Incorrect breathing on οὐδέ.",
+    "w": 17,
+    "surface": "οὑδὲ",
+    "suggest": "οὐδὲ"
+  },
+  {
+    "sentenceId": 2069,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "ν misrecognized as υ.",
+    "w": 9,
+    "surface": "ἀυθρώπων",
+    "suggest": "ἀνθρώπων"
+  },
+  {
+    "sentenceId": 2070,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "Corrupted genitive of ᾅδης.",
+    "w": 7,
+    "surface": "ἅδαυ",
+    "suggest": "ᾅδου"
+  },
+  {
+    "sentenceId": 2071,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "ψ misrecognized as φ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 2084,
+    "chapterLabel": "89",
+    "batchId": "027_b0010",
+    "note": "Incorrect circumflex on final diphthong.",
+    "w": 1,
+    "surface": "ἔθοῦ",
+    "suggest": "ἔθου"
+  },
+  {
+    "sentenceId": 2087,
+    "chapterLabel": "89",
+    "batchId": "027_b0010",
+    "note": "Vowel misrecognition in conditional conjunction.",
+    "w": 10,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 2089,
+    "chapterLabel": "89",
+    "batchId": "027_b0010",
+    "note": "Initial vowel misrecognized in genitive of ὀργή.",
+    "w": 6,
+    "surface": "ἀργῆς",
+    "suggest": "ὀργῆς"
+  },
+  {
+    "sentenceId": 2102,
+    "chapterLabel": "90",
+    "batchId": "027_b0010",
+    "note": "ν misrecognized as υ.",
+    "w": 1,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 2120,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Incorrect accent on preposition.",
+    "w": 3,
+    "surface": "εὶς",
+    "suggest": "εἰς"
+  },
+  {
+    "sentenceId": 2120,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Accusative article required before ἡμέραν; final ν misrecognized.",
+    "w": 4,
+    "surface": "τὴς",
+    "suggest": "τὴν"
+  },
+  {
+    "sentenceId": 2120,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Incorrect breathing on ἡμέραν.",
+    "w": 5,
+    "surface": "ἠμέραν",
+    "suggest": "ἡμέραν"
+  },
+  {
+    "sentenceId": 2120,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Corrupted spelling and ending of genitive σαββάτου.",
+    "w": 7,
+    "surface": "ασββάτον",
+    "suggest": "σαββάτου"
+  },
+  {
+    "sentenceId": 2128,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Extraneous accent on final vowel.",
+    "w": 1,
+    "surface": "ὅτὶ",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 2128,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Truncated noun split across words 13–14.",
+    "w": 13,
+    "surface": "ἀνο",
+    "suggest": "ἀνομίαν"
+  },
+  {
+    "sentenceId": 2128,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Continuation of split noun ἀνομίαν.",
+    "w": 14,
+    "surface": "μίαν",
+    "suggest": "ἀνομίαν"
+  },
+  {
+    "sentenceId": 2135,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Corrupted adverb before πληθυνθήσονται.",
+    "w": 1,
+    "surface": "γότε",
+    "suggest": "ἔτι"
+  },
+  {
+    "sentenceId": 2139,
+    "chapterLabel": "92",
+    "batchId": "027_b0010",
+    "note": "ν misrecognized as υ.",
+    "w": 1,
+    "surface": "ἐυεδύσατο",
+    "suggest": "ἐνεδύσατο"
+  },
+  {
+    "sentenceId": 2141,
+    "chapterLabel": "92",
+    "batchId": "027_b0010",
+    "note": "Final ν misrecognized as υ.",
+    "w": 4,
+    "surface": "πολλῶυ",
+    "suggest": "πολλῶν"
+  },
+  {
+    "sentenceId": 2147,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "Corrupted third-person plural future ending.",
+    "w": 8,
+    "surface": "καυχήσοσται",
+    "suggest": "καυχήσονται"
+  },
+  {
+    "sentenceId": 2149,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "σ misrecognized for ν in κληρονομίαν.",
+    "w": 8,
+    "surface": "κληροσομίαν",
+    "suggest": "κληρονομίαν"
+  },
+  {
+    "sentenceId": 2150,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "ν misrecognized as ο.",
+    "w": 7,
+    "surface": "ἐφόοευσαν",
+    "suggest": "ἐφόνευσαν"
+  },
+  {
+    "sentenceId": 2160,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "Likely initial ὅ lost from conjunction ὅτι.",
+    "w": 1,
+    "surface": "τι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 2163,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "Corrupted conditional conjunction before ἔλεγον.",
+    "w": 1,
+    "surface": "τ",
+    "suggest": "εἰ"
+  },
+  {
+    "sentenceId": 2195,
+    "chapterLabel": "95",
+    "batchId": "027_b0010",
+    "note": "Extraneous α in πλήρωμα.",
+    "w": 13,
+    "surface": "πλήραωμα",
+    "suggest": "πλήρωμα"
+  },
+  {
+    "sentenceId": 2200,
+    "chapterLabel": "96",
+    "batchId": "027_b0010",
+    "note": "ο misrecognized as υ in genitive θρόνου.",
+    "w": 11,
+    "surface": "θρόνυυ",
+    "suggest": "θρόνου"
   }
 ]

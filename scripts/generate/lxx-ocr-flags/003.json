@@ -1,0 +1,479 @@
+[
+  {
+    "sentenceId": 5,
+    "chapterLabel": "1",
+    "w": 5,
+    "surface": "ἔνατι",
+    "suggest": "ἔναντι",
+    "note": "Missing ν.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 6,
+    "chapterLabel": "1",
+    "w": 3,
+    "surface": "οίσουσιν",
+    "suggest": "προσοίσουσιν",
+    "note": "Split verb with word 2.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 6,
+    "chapterLabel": "1",
+    "w": 26,
+    "surface": "μὰ",
+    "suggest": "μαρτυρίου",
+    "note": "Split word with 27.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 6,
+    "chapterLabel": "1",
+    "w": 27,
+    "surface": "τυρίου",
+    "suggest": "μαρτυρίου",
+    "note": "Second part of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 7,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "ἐκδείραντες",
+    "suggest": "ἐκδείραντες",
+    "note": "Duplicated word at 2.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 8,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "ἱεραῖς",
+    "suggest": "ἱερεῖς",
+    "note": "Nominative plural required.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 9,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "ἱεραῖς",
+    "suggest": "ἱερεῖς",
+    "note": "Nominative plural required.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 9,
+    "chapterLabel": "1",
+    "w": 30,
+    "surface": "ία",
+    "suggest": "ἴα",
+    "note": "Likely fragment of δι’ in context τὰ δὲ δι’ αὐτοῦ.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 16,
+    "chapterLabel": "1",
+    "w": 5,
+    "surface": "ἱεραῖς",
+    "suggest": "ἱερεῖς",
+    "note": "Nominative plural required.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 18,
+    "chapterLabel": "1",
+    "w": 3,
+    "surface": "θυσίας",
+    "suggest": "θυσία",
+    "note": "Nominative singular expected in repeated formula.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 33,
+    "chapterLabel": "2",
+    "w": 10,
+    "surface": "Τυρίῳ",
+    "suggest": "θυρίῳ",
+    "note": "Likely corruption of θυρίῳ / τῳρίῳ; context requires the term τηγάνῳ.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 36,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "Τυρίῳ",
+    "suggest": "τηγάνου",
+    "note": "Contextual formula θυσία ἐστὶν τηγάνου; uncertain OCR.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 39,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "π",
+    "suggest": "προσεγγίσας",
+    "note": "Split word with 3.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 39,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "ροσεγγίσας",
+    "suggest": "προσεγγίσας",
+    "note": "Continuation of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 42,
+    "chapterLabel": "2",
+    "w": 6,
+    "surface": "Τυρίῳ",
+    "suggest": "θυμίαμα",
+    "note": "Context suggests a sacrificial substance; exact reading uncertain.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "π",
+    "suggest": "προσοίσετε",
+    "note": "Split word with 9.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "2",
+    "w": 9,
+    "surface": "ροσοίσετε",
+    "suggest": "προσοίσετε",
+    "note": "Continuation of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "2",
+    "w": 10,
+    "surface": "ὄπ",
+    "suggest": "ὅπ",
+    "note": "Likely fragment of ὅπερ; reading uncertain.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 44,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "π",
+    "suggest": "προσοίσετε",
+    "note": "Split word with 4.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 44,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "ροσοίσετε",
+    "suggest": "προσοίσετε",
+    "note": "Continuation of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 45,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "ἑ",
+    "suggest": "ἑα",
+    "note": "Likely split or truncated prepositional form; context suggests ὃ δ’ ἂν.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 46,
+    "chapterLabel": "2",
+    "w": 7,
+    "surface": "ὀλισθήσεται",
+    "suggest": "ἁλισθήσεται",
+    "note": "Salt-related verb ἁλίζω expected.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 47,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "διαπαύσετε",
+    "suggest": "διαπαύσετε",
+    "note": "Valid form; null.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 49,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "π",
+    "suggest": "προσοίσεις",
+    "note": "Split word with 3.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 49,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "ροσοίσεις",
+    "suggest": "προσοίσεις",
+    "note": "Continuation of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 52,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "ἀπὸ",
+    "suggest": "ἀπ’",
+    "note": "Possible incomplete phrase before σὺν; exact reading uncertain.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 54,
+    "chapterLabel": "3",
+    "w": 23,
+    "surface": "ἆ",
+    "suggest": "ἂν",
+    "note": "Likely misread particle in conditional expression.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 56,
+    "chapterLabel": "3",
+    "w": 2,
+    "surface": "π",
+    "suggest": "προσχεοῦσιν",
+    "note": "Split word with 3.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 56,
+    "chapterLabel": "3",
+    "w": 3,
+    "surface": "ροσχεοῦσιν",
+    "suggest": "προσχεοῦσιν",
+    "note": "Continuation of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 56,
+    "chapterLabel": "3",
+    "w": 8,
+    "surface": "ἱεραῖς",
+    "suggest": "ἱερεῖς",
+    "note": "Nominative plural required.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 57,
+    "chapterLabel": "3",
+    "w": 2,
+    "surface": "προσ",
+    "suggest": "προσάξουσιν",
+    "note": "Split word with 3.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 57,
+    "chapterLabel": "3",
+    "w": 3,
+    "surface": "ἄξουσιν",
+    "suggest": "προσάξουσιν",
+    "note": "Continuation of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 58,
+    "chapterLabel": "3",
+    "w": 8,
+    "surface": "ἱεραῖς",
+    "suggest": "ἱερεῖς",
+    "note": "Nominative plural required.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "3",
+    "w": 2,
+    "surface": "π",
+    "suggest": "προσχεοῦσιν",
+    "note": "Split word with 3.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "3",
+    "w": 13,
+    "surface": "στήριον",
+    "suggest": "θυσιαστήριον",
+    "note": "Truncated noun.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 64,
+    "chapterLabel": "3",
+    "w": 2,
+    "surface": "π",
+    "suggest": "προσοίσει",
+    "note": "Split word with 3.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 64,
+    "chapterLabel": "3",
+    "w": 3,
+    "surface": "ροσοίσει",
+    "suggest": "προσοίσει",
+    "note": "Continuation of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 64,
+    "chapterLabel": "3",
+    "w": 8,
+    "surface": "σὼ",
+    "suggest": "σωτηρίου",
+    "note": "Truncated word in sacrificial formula; uncertain expansion.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 70,
+    "chapterLabel": "3",
+    "w": 7,
+    "surface": "ἱεραῖς",
+    "suggest": "ἱερεῖς",
+    "note": "Nominative plural required.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 75,
+    "chapterLabel": "3",
+    "w": 10,
+    "surface": "ία",
+    "suggest": "αὐτῶν",
+    "note": "Corrupt text in ἐν αὐτῶν/ὑμῶν phrase; likely ἱερείᾳ or similar, uncertain.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 79,
+    "chapterLabel": "4",
+    "w": 12,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Expected ἔναντι Κυρίου.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 79,
+    "chapterLabel": "4",
+    "w": 20,
+    "surface": "κὴρ",
+    "suggest": "κεφαλὴν",
+    "note": "Truncated or corrupt κεφαλήν.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 82,
+    "chapterLabel": "4",
+    "w": 16,
+    "surface": "θυ",
+    "suggest": "θυμιάματος",
+    "note": "Split word with 17.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 82,
+    "chapterLabel": "4",
+    "w": 17,
+    "surface": "μιάματος",
+    "suggest": "θυμιάματος",
+    "note": "Continuation of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "4",
+    "w": 28,
+    "surface": "ἵξω",
+    "suggest": "ἔξω",
+    "note": "Expected locative adverb ἔξω.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 89,
+    "chapterLabel": "4",
+    "w": 8,
+    "surface": "χεἰρας",
+    "suggest": "χεῖρας",
+    "note": "Misplaced breathing and accent.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 91,
+    "chapterLabel": "4",
+    "w": 19,
+    "surface": "κατα",
+    "suggest": "καταπετάσματος",
+    "note": "Split word with 20.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 91,
+    "chapterLabel": "4",
+    "w": 20,
+    "surface": "πετάσματος",
+    "suggest": "καταπετάσματος",
+    "note": "Continuation of split word.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 99,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "ἀμάρῃ",
+    "suggest": "ἄρχων",
+    "note": "Corrupt wording; expected a subject for the conditional, likely ἄρχων. Exact reading uncertain.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 107,
+    "chapterLabel": "4",
+    "w": 2,
+    "surface": "λἠμψεται",
+    "suggest": "λήμψεται",
+    "note": "Misplaced breathing and accent.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 111,
+    "chapterLabel": "4",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 113,
+    "chapterLabel": "4",
+    "w": 28,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Expected τὸ ὁλοκαύτωμα Κυρίου.",
+    "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 114,
+    "chapterLabel": "4",
+    "w": 14,
+    "surface": "αυτω",
+    "suggest": "αὐτῷ",
+    "note": "Missing breathing and accent.",
+    "batchId": "003_b0000"
+  }
+]
