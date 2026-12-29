@@ -4075,5 +4075,446 @@
     "suggest": "ἂν",
     "note": "Likely corrupted relative-clause particle before ποιήσῃ.",
     "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1287,
+    "chapterLabel": "30",
+    "w": 3,
+    "surface": "ἠίων",
+    "suggest": "ἁγίων",
+    "note": "Likely truncated ἁγίων.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1289,
+    "chapterLabel": "30",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Incorrect iota subscript spelling.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1290,
+    "chapterLabel": "30",
+    "w": 2,
+    "surface": "ἅν",
+    "suggest": "ἄν",
+    "note": "Incorrect rough breathing.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1290,
+    "chapterLabel": "30",
+    "w": 3,
+    "surface": "ποιήση",
+    "suggest": "ποιήσῃ",
+    "note": "Subjunctive requires iota subscript.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1291,
+    "chapterLabel": "31",
+    "w": 7,
+    "surface": "Ιδοὺ",
+    "suggest": "ἰδοὺ",
+    "note": "Missing breathing on initial iota.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1291,
+    "chapterLabel": "31",
+    "w": 15,
+    "surface": "οὐρείου",
+    "suggest": "Οὐρίου",
+    "note": "Proper name Uri, with capitalization.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1291,
+    "chapterLabel": "31",
+    "w": 30,
+    "surface": "ἐπίστη",
+    "suggest": "ἐπιστήμης",
+    "note": "Likely truncated genitive in list of skills.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1292,
+    "chapterLabel": "31",
+    "w": 1,
+    "surface": "μὴς",
+    "suggest": "μου",
+    "note": "Likely corruption of μου in preceding phrase.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1292,
+    "chapterLabel": "31",
+    "w": 27,
+    "surface": "νηστόν",
+    "suggest": "νηστόν",
+    "note": "Uncertain reading; possibly νηστόν is itself corrupt.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1295,
+    "chapterLabel": "31",
+    "w": 47,
+    "surface": "βόσιν",
+    "suggest": "βάσιν",
+    "note": "Likely βάσιν, the basin's base.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1296,
+    "chapterLabel": "31",
+    "w": 4,
+    "surface": "ἐνετειλάμην",
+    "suggest": "ἐνετειλάμην",
+    "note": "Accent correction.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1297,
+    "chapterLabel": "31",
+    "w": 22,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel substitution.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1299,
+    "chapterLabel": "31",
+    "w": 5,
+    "surface": "θανατωθή",
+    "suggest": "θανατωθή",
+    "note": "Combine accent on final vowel.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1306,
+    "chapterLabel": "31",
+    "w": 3,
+    "surface": "Μωσεῖ",
+    "suggest": "Μωυσεῖ",
+    "note": "Likely missing upsilon in Moses' name.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1306,
+    "chapterLabel": "31",
+    "w": 8,
+    "surface": "ἱέν",
+    "suggest": "ἐν",
+    "note": "Likely stray initial letters before ἐν.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1316,
+    "chapterLabel": "32",
+    "w": 1,
+    "surface": "ἐκάλησεν",
+    "suggest": "ἐλάλησεν",
+    "note": "Likely duplicate OCR fragment of following word.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1322,
+    "chapterLabel": "32",
+    "w": 19,
+    "surface": "οὑς",
+    "suggest": "οὓς",
+    "note": "Relative pronoun requires grave accent.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1323,
+    "chapterLabel": "32",
+    "w": 1,
+    "surface": "μή",
+    "suggest": "μή",
+    "note": "In μήποτε the accent belongs to the combined conjunction.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1324,
+    "chapterLabel": "32",
+    "w": 10,
+    "surface": "ἔπι",
+    "suggest": "ἐπὶ",
+    "note": "Incorrect accentuation of preposition.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1324,
+    "chapterLabel": "32",
+    "w": 11,
+    "surface": "τἠ̣",
+    "suggest": "τῇ",
+    "note": "Corrupted dative article.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1328,
+    "chapterLabel": "32",
+    "w": 12,
+    "surface": "κε",
+    "suggest": "κεκολαμμένη",
+    "note": "Likely duplicated fragment before complete participle.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1331,
+    "chapterLabel": "32",
+    "w": 3,
+    "surface": "ἐξαρχόντωνοἴνου",
+    "suggest": "ἐξαρχόντων οἴνου",
+    "note": "Two merged words.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1331,
+    "chapterLabel": "32",
+    "w": 5,
+    "surface": "ἀκουςω",
+    "suggest": "ἀκούω",
+    "note": "Stray sigma in verb.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1334,
+    "chapterLabel": "32",
+    "w": 20,
+    "surface": "ὔδωρ",
+    "suggest": "ὕδωρ",
+    "note": "Missing rough breathing.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1334,
+    "chapterLabel": "32",
+    "w": 22,
+    "surface": "ἐποτισεν",
+    "suggest": "ἐπότισεν",
+    "note": "Missing accent.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1334,
+    "chapterLabel": "32",
+    "w": 25,
+    "surface": "νἱοὺς",
+    "suggest": "υἱοὺς",
+    "note": "Nu misread for upsilon.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1335,
+    "chapterLabel": "32",
+    "w": 2,
+    "surface": "εἰπεν",
+    "suggest": "εἶπεν",
+    "note": "Missing circumflex.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1335,
+    "chapterLabel": "32",
+    "w": 3,
+    "surface": "Μεωυσῆς",
+    "suggest": "Μωυσῆς",
+    "note": "Extra epsilon in proper name.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1343,
+    "chapterLabel": "32",
+    "w": 15,
+    "surface": "αὐτοῶν",
+    "suggest": "αὐτῶν",
+    "note": "Extra omicron.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1347,
+    "chapterLabel": "32",
+    "w": 12,
+    "surface": "τῆν",
+    "suggest": "τὴν",
+    "note": "Accusative article has grave accent.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1348,
+    "chapterLabel": "32",
+    "w": 8,
+    "surface": "αὐτοὶς",
+    "suggest": "αὐτοῖς",
+    "note": "Incorrect accentuation.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1348,
+    "chapterLabel": "32",
+    "w": 9,
+    "surface": "μωυσῆς",
+    "suggest": "Μωυσῆς",
+    "note": "Proper name capitalization.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1354,
+    "chapterLabel": "32",
+    "w": 11,
+    "surface": "Χρυσοῦς",
+    "suggest": "χρυσοῦς",
+    "note": "Unwarranted capitalization of adjective.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1355,
+    "chapterLabel": "32",
+    "w": 5,
+    "surface": "ἀΦεὶς",
+    "suggest": "ἀφεὶς",
+    "note": "Capital phi within word.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1356,
+    "chapterLabel": "32",
+    "w": 4,
+    "surface": "ἐξάλειψόυ",
+    "suggest": "ἐξάλειψόν",
+    "note": "Final letters corrupted in imperative.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1361,
+    "chapterLabel": "32",
+    "w": 2,
+    "surface": "ἐπά",
+    "suggest": "ἐπάταξεν",
+    "note": "First portion of split verb.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1361,
+    "chapterLabel": "32",
+    "w": 14,
+    "surface": "Ααρών",
+    "suggest": "Ἀαρών",
+    "note": "Missing initial breathing.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1363,
+    "chapterLabel": "33",
+    "w": 16,
+    "surface": "Φερεζαἱον",
+    "suggest": "Φερεζαῖον",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1363,
+    "chapterLabel": "33",
+    "w": 22,
+    "surface": "Ιεβουσαῖον",
+    "suggest": "Ἰεβουσαῖον",
+    "note": "Missing breathing.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1372,
+    "chapterLabel": "33",
+    "w": 3,
+    "surface": "πδς",
+    "suggest": "πᾶς",
+    "note": "Delta misread for alpha.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1372,
+    "chapterLabel": "33",
+    "w": 6,
+    "surface": "Κῦρον",
+    "suggest": "Κύριον",
+    "note": "Likely corrupted Κύριον, object of seeking.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1372,
+    "chapterLabel": "33",
+    "w": 12,
+    "surface": "ἵξω",
+    "suggest": "ἔξω",
+    "note": "Likely ἔξω in phrase describing tent outside camp.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1374,
+    "chapterLabel": "33",
+    "w": 2,
+    "surface": "κατε",
+    "suggest": "κατενοοῦσαν",
+    "note": "First portion of split verb.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1375,
+    "chapterLabel": "33",
+    "w": 23,
+    "surface": "Μωσῇ",
+    "suggest": "Μωυσῇ",
+    "note": "Missing upsilon in name.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1378,
+    "chapterLabel": "33",
+    "w": 6,
+    "surface": "ἐνώπιος",
+    "suggest": "ἐνώπιος",
+    "note": "Normalize accent encoding.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1378,
+    "chapterLabel": "33",
+    "w": 7,
+    "surface": "ἐνωπίῳ",
+    "suggest": "ἐνωπίῳ",
+    "note": "Possible repeated or corrupted form in expression ἐνώπιος ἐνωπίῳ.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1394,
+    "chapterLabel": "33",
+    "w": 8,
+    "surface": "ἀν’",
+    "suggest": "ἂν",
+    "note": "Particle lacks elision before consonant.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1395,
+    "chapterLabel": "33",
+    "w": 8,
+    "surface": "πρόσ",
+    "suggest": "πρός",
+    "note": "Final sigma and accent normalization.",
+    "batchId": "002_b0009"
+  },
+  {
+    "sentenceId": 1396,
+    "chapterLabel": "33",
+    "w": 3,
+    "surface": "ιδοὺ",
+    "suggest": "ἰδοὺ",
+    "note": "Missing initial breathing.",
+    "batchId": "002_b0009"
   }
 ]

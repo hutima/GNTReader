@@ -1,0 +1,209 @@
+[
+  {
+    "sentenceId": 3,
+    "chapterLabel": "1",
+    "batchId": "027_b0000",
+    "note": "Malformed accent and breathing.",
+    "w": 9,
+    "surface": "τἀς",
+    "suggest": "τὰς"
+  },
+  {
+    "sentenceId": 15,
+    "chapterLabel": "2",
+    "batchId": "027_b0000",
+    "note": "Context requires son.",
+    "w": 5,
+    "surface": "ἰός",
+    "suggest": "υἱός"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "2",
+    "batchId": "027_b0000",
+    "note": "Normalize accent encoding.",
+    "w": 10,
+    "surface": "τρόμῳ",
+    "suggest": "τρόμῳ"
+  },
+  {
+    "sentenceId": 24,
+    "chapterLabel": "3",
+    "batchId": "027_b0000",
+    "note": "Incorrect breathing and accent.",
+    "w": 5,
+    "surface": "θλἰβοντές",
+    "suggest": "θλίβοντές"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "4",
+    "batchId": "027_b0000",
+    "note": "Malformed breathing and accent.",
+    "w": 1,
+    "surface": "διἁψαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 54,
+    "chapterLabel": "4",
+    "batchId": "027_b0000",
+    "note": "Corrupted form of κατοικίζω.",
+    "w": 8,
+    "surface": "κσυῴκισάς",
+    "suggest": "κατῴκισάς"
+  },
+  {
+    "sentenceId": 55,
+    "chapterLabel": "5",
+    "batchId": "027_b0000",
+    "note": "Missing rough breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "5",
+    "batchId": "027_b0000",
+    "note": "Likely ν for υ.",
+    "w": 11,
+    "surface": "μον",
+    "suggest": "μου"
+  },
+  {
+    "sentenceId": 75,
+    "chapterLabel": "5",
+    "batchId": "027_b0000",
+    "note": "Incorrect accent placement.",
+    "w": 7,
+    "surface": "αὺτοῖς",
+    "suggest": "αὐτοῖς"
+  },
+  {
+    "sentenceId": 79,
+    "chapterLabel": "6",
+    "batchId": "027_b0000",
+    "note": "Incorrect breathing in name.",
+    "w": 3,
+    "surface": "Δαυεἰδ",
+    "suggest": "Δαυείδ"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "7",
+    "batchId": "027_b0000",
+    "note": "Missing rough breathing.",
+    "w": 8,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "7",
+    "batchId": "027_b0000",
+    "note": "Incorrect breathing and accent.",
+    "w": 12,
+    "surface": "υίοῦ",
+    "suggest": "υἱοῦ"
+  },
+  {
+    "sentenceId": 115,
+    "chapterLabel": "7",
+    "batchId": "027_b0000",
+    "note": "Likely ν for μ in compound.",
+    "w": 7,
+    "surface": "ἐνπεσεῖται",
+    "suggest": "ἐμπεσεῖται"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "8",
+    "batchId": "027_b0000",
+    "note": "Missing accent.",
+    "w": 4,
+    "surface": "ὑπερ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 143,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Incorrect nasal in compound.",
+    "w": 12,
+    "surface": "ἐνκατέλιπες",
+    "suggest": "ἐγκατέλιπες"
+  },
+  {
+    "sentenceId": 151,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Likely φ for ψ.",
+    "w": 2,
+    "surface": "διαφάλματος",
+    "suggest": "διαψάλματος"
+  },
+  {
+    "sentenceId": 159,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Likely ν for μ in compound.",
+    "w": 6,
+    "surface": "ἐνπυρίζεται",
+    "suggest": "ἐμπυρίζεται"
+  },
+  {
+    "sentenceId": 160,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Assimilation in compound.",
+    "w": 1,
+    "surface": "συνλαμβάνονται",
+    "suggest": "συλλαμβάνονται"
+  },
+  {
+    "sentenceId": 165,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Corrupted initial letter.",
+    "w": 1,
+    "surface": "κἶπεν",
+    "suggest": "εἶπεν"
+  },
+  {
+    "sentenceId": 167,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Likely ν for γ before κ.",
+    "w": 1,
+    "surface": "ἐνκάθηται",
+    "suggest": "ἐγκάθηται"
+  },
+  {
+    "sentenceId": 179,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Incorrect nasal in compound.",
+    "w": 3,
+    "surface": "ἐνκαταλέλειπται",
+    "suggest": "ἐγκαταλέλειπται"
+  },
+  {
+    "sentenceId": 179,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Corrupted imperfect of εἰμί.",
+    "w": 8,
+    "surface": "ὖσθα",
+    "suggest": "ἦσθα"
+  },
+  {
+    "sentenceId": 227,
+    "chapterLabel": "13",
+    "batchId": "027_b0000",
+    "note": "Likely φ for ψ.",
+    "w": 1,
+    "surface": "φαλμὸς",
+    "suggest": "ψαλμὸς"
+  }
+]
