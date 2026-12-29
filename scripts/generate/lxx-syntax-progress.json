@@ -118,100 +118,122 @@
       ]
     ],
     "token_cap": 2000000,
-    "tokens_spent": 1656151,
-    "status": "in progress: 014 complete; 015 slice 2 (4/8 batches, 173 OCR flags; 343,849 tokens remaining)"
+    "tokens_spent": 1928627,
+    "status": "ended at 2M cap: 014 complete; 015 partial 6/8 batches (288 OCR flags); next-session default cap = 80% of 1,928,627 = 1,542,902"
+  },
+  "ocr_review": {
+    "budget_cap": 500000,
+    "tokens_spent": 0,
+    "books_reviewed": [],
+    "flags_reviewed": 0,
+    "corrections_applied": 0,
+    "syntax_sentences_updated": 0,
+    "status": "pending review of 013 (1025 flags) and 014 (733 flags)"
   },
   "completed_works": [
     {
       "work": "001",
       "name": "Genesis",
       "words": 32211,
-      "batches": 17
+      "batches": 17,
+      "ocr_review": "pending"
     },
     {
       "work": "002",
       "name": "Exodus",
       "words": 24390,
-      "batches": 12
+      "batches": 12,
+      "ocr_review": "pending"
     },
     {
       "work": "003",
       "name": "Leviticus",
       "words": 18906,
-      "batches": 10
+      "batches": 10,
+      "ocr_review": "pending"
     },
     {
       "work": "004",
       "name": "Numbers",
       "words": 24721,
-      "batches": 13
+      "batches": 13,
+      "ocr_review": "pending"
     },
     {
       "work": "005",
       "name": "Deuteronomy",
       "words": 22303,
-      "batches": 11
+      "batches": 11,
+      "ocr_review": "pending"
     },
     {
       "work": "006",
       "name": "Joshua",
       "words": 14601,
-      "batches": 7
+      "batches": 7,
+      "ocr_review": "pending"
     },
     {
       "work": "008",
       "name": "Judges (Alexandrinus)",
       "words": 15547,
-      "batches": 9
+      "batches": 9,
+      "ocr_review": "pending"
     },
     {
       "work": "010",
       "name": "Ruth",
       "words": 2027,
-      "batches": 4
+      "batches": 4,
+      "ocr_review": "pending"
     },
     {
       "work": "011",
       "name": "1 Kingdoms",
       "words": 19697,
-      "batches": 10
+      "batches": 10,
+      "ocr_review": "pending"
     },
     {
       "work": "012",
       "name": "2 Kingdoms",
       "words": 17659,
-      "batches": 10
+      "batches": 10,
+      "ocr_review": "pending"
     },
     {
       "work": "013",
       "name": "3 Kingdoms",
       "words": 20241,
-      "batches": 11
+      "batches": 11,
+      "ocr_review": "flagged"
     },
     {
       "work": "014",
       "name": "4 Kingdoms",
       "words": 18303,
-      "batches": 9
+      "batches": 9,
+      "ocr_review": "flagged"
     },
     {
       "work": "041",
       "name": "Jonah",
       "words": 1080,
-      "batches": 2
+      "batches": 2,
+      "ocr_review": "pending"
     }
   ],
   "partial_works": {
     "015": {
       "name": "1 Chronicles",
-      "batches_completed": 4,
+      "batches_completed": 6,
       "est_batches": 8,
-      "total_tokens": 512474,
-      "input_tokens": 285010,
-      "output_tokens": 227464,
-      "retries": 3,
+      "total_tokens": 784950,
+      "input_tokens": 418659,
+      "output_tokens": 366291,
+      "retries": 4,
       "fallbacks": 0,
-      "ocr_flags": 173
+      "ocr_flags": 288
     }
   },
   "pending_works_count": 44,
