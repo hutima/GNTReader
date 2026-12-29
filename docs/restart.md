@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-29 (LXX syntax 17/57 books compiled / 48.5% corpus; next 019_b0002, 020_b0000)
+Last updated: 2026-12-29 (LXX syntax 18/57 books compiled / 49.5% corpus; next 020_b0000, 020_b0001)
 
 ## What this project is
 
@@ -80,7 +80,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `src/io/lxx.ts`, `src/io/sources.ts`, `src/domain/schema.ts` — parallel lazy loading of `public/lxx-syntax/<work>.json` (`LXX_TOKENIZATION_REVISION = 'lxx-syntax-2'`, `'lxx-syntax-1'` and `'lxx-corpus-2'` retained for offline upgrades) + `lxxExtraSyntax` so even un-lemmatized Swete words participate in clause highlighting.
   - `src/sw.ts` (`CORPUS_CACHE = 'corpus-v11'`), `vite.config.ts` (`lxx-syntax/**` in `globIgnores`) — runtime-cached on demand, never precached.
   - `src/ui/VerseView.tsx` & `src/ui/DetailPanel.tsx` & `src/ui/syntax.ts` — colored tap-to-highlight clause tinting (`.syn-*`, identical to GNT / Hebrew OT) and `Automated · provisional` provenance label in `DetailPanel`.
-- **Completed & compiled books (`public/lxx-syntax/*.json` — 17 of 57 works, 290,129 words, 156 batches, 89.6% roled):**
+- **Completed & compiled books (`public/lxx-syntax/*.json` — 18 of 57 works, 295,961 words, 159 batches, 89.6% roled):**
   - `001` Genesis (32,211 words, 17 batches, 265,033 bytes, 88.5% roled, 0 OCR flags)
   - `002` Exodus (24,390 words, 12 batches, 199,677 bytes, 89.7% roled, 0 OCR flags)
   - `003` Leviticus (18,906 words, 10 batches, 151,356 bytes, 90.2% roled, 0 OCR flags)
@@ -91,13 +91,14 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `010` Ruth (2,027 words, 4 batches, 15,161 bytes, 86.3% roled, 0 OCR flags)
   - `011` 1 Kingdoms (19,697 words, 10 batches, 156,638 bytes, 86.6% roled, 0 OCR flags)
   - `012` 2 Kingdoms (17,659 words, 10 batches, 138,779 bytes, 88.0% roled, 0 OCR flags)
-  - `013` 3 Kingdoms (20,230 words, 11 batches, 159,881 bytes, 88.9% roled, 1,025 OCR flags, 900 reviewed)
+  - `013` 3 Kingdoms (20,230 words, 11 batches, 159,881 bytes, 88.9% roled, 1,025 OCR flags, 1025 reviewed)
   - `014` 4 Kingdoms (18,294 words, 9 batches, 144,697 bytes, 88.5% roled, 733 OCR flags, 300 reviewed)
   - `041` Jonah (1,080 words, 2 batches, 8,007 bytes, 87.0% roled, 0 OCR flags)
   - `015` 1 Chronicles (15,943 words, 8 batches, 131,308 bytes, 91.8% roled, 351 OCR flags, 349 reviewed)
   - `016` 2 Chronicles (21,047 words, 11 batches, 166,970 bytes, 90.2% roled, 371 OCR flags, 363 reviewed)
   - `017` 1 Esdras (8,807 words, 5 batches, 68,788 bytes, 91.3% roled, 93 OCR flags, 89 reviewed)
   - `018` 2 Esdras (12,666 words, 7 batches, 101,347 bytes, 91.2% roled, 84 OCR flags, 84 reviewed)
+  - `019` Esther (5,832 words, 3 batches, 44,394 bytes, 89.3% roled, 78 OCR flags)
 
 ### Token usage & hard budget limit for future waves
 - **Observed spend:**
@@ -122,10 +123,10 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
 ### Last session (2026-12-29, Codex)
-- `gpt-6-luna` via Codex CLI. Slice spends 177,630 + 220,011 + 171,112 + 195,650 + 177,576 + 188,191 + 189,517 + 191,553 + 124,872 + 83,600 + 108,991 + 116,151 + 114,157 + 145,244 + 137,882 + 147,968 + 105,882 + 151,782 + 142,906 = **2,890,675 / 3,000,000** tokens. 53 retries, 26 fallbacks, 658 new OCR flags.
-- OCR review used 413,016 tokens for 1,585 flags. Review decisions are in the tracked reviewed JSON. New correction candidates are local pending application and retagging.
-- Stopped before next slice: 205,000 estimated tokens exceed remaining headroom. Partial: 019 2/3. Unstarted: 39. Next: 019_b0002, 020_b0000. Next-session default cap = 2,312,540.
-- Completion rate 290,129 / 598,245 words (48.5%), 17/57 books.
+- `gpt-6-luna` via Codex CLI. Slice spends 177,630 + 220,011 + 171,112 + 195,650 + 177,576 + 188,191 + 189,517 + 191,553 + 124,872 + 83,600 + 108,991 + 116,151 + 114,157 + 145,244 + 137,882 + 147,968 + 105,882 + 151,782 + 142,906 + 133,201 = **3,023,876 / 6,000,000** tokens. 55 retries, 28 fallbacks, 689 new OCR flags.
+- OCR review used 452,872 tokens for 1,710 flags. Review decisions are in the tracked reviewed JSON. New correction candidates are local pending application and retagging.
+- Checkpoint after slice 20 Partial: none. Unstarted: 39. Next: 020_b0000, 020_b0001. Next-session default cap = 2,419,100.
+- Completion rate 295,961 / 598,245 words (49.5%), 18/57 books.
 
 ### Previous session (2026-12-29, Flash)
 - **Syntax session spend:** `1,928,627 / 2,000,000` tokens (`96.4%` of cap; `014` complete `1,143,677` + `015` slices 1–3 `b0000`–`b0005`: `255,104 + 257,370 + 272,476` = `784,950` [`418,659` in / `366,291` out], `4` retries, `0` fallbacks, `288` OCR flags). Stopped cleanly before `015` `b0006`–`b0007` (`71,373` remaining < `135k` per-batch estimate).
@@ -150,15 +151,15 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 - **Status:** session ended early after `013` Wave 2/6 (`013_b0000`–`013_b0003` checkpointed, `320` OCR flags aggregated in `scripts/generate/lxx-ocr-flags/013.json`). Do **not** compile `013` yet.
 - **Next session:** rerun `restart_waves[0] = ["013"]` at `concurrency: 2` — cached chunks `b0000`–`b0003` are skipped automatically, resuming at `b0004` (`7` batches / `13,485` words left).
 - **Completion rates:** `013` = `6,756 / 20,241` words (`33.4%`); LXX corpus tagged (compiled + partial) = `199,898 / 598,265` words (`33.4%`); LXX corpus compiled = `193,142 / 598,265` words (`32.3%`, `11/57` books).
-- **Detecting progress after a cutoff:** compare `ls .generate-cache/lxx-syntax/chunks/<work>/ | wc -l` against `est_batches` in `scripts/generate/lxx-syntax-progress.json` (next 019_b0002, 020_b0000). A book is complete only when all its batches are checkpointed; rerunning the same wave automatically skips cached chunks.
+- **Detecting progress after a cutoff:** compare `ls .generate-cache/lxx-syntax/chunks/<work>/ | wc -l` against `est_batches` in `scripts/generate/lxx-syntax-progress.json` (next 020_b0000, 020_b0001). A book is complete only when all its batches are checkpointed; rerunning the same wave automatically skips cached chunks.
 - **OCR flags & separate review track (`ocr_review`):** from wave `013` on, the syntax tagger emits optional `ocr` replacement candidates per sentence (`012` and earlier books have none). After each wave run `npm run generate:lxx-syntax:ocr-flags -- <works>` and commit `scripts/generate/lxx-ocr-flags/*.json`. Each book in `completed_works` in `scripts/generate/lxx-syntax-progress.json` also carries an `"ocr_review"` status (`"pending" | "flagged" | "reviewed"`), plus a top-level `"ocr_review"` summary, so OCR verification, `textCorrections`, and post-correction gloss/syntax review can be performed on a separate pass from syntax tagging.
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **Partial** 019 2/3. Resume 019_b0002, 020_b0000. A fresh clone starts partial books at b0000.
-- **Pending** 40 books including 39 unstarted, 308,116 words in total. Local cache leaves 168 batches / 304,051 words to tag.
-- **OCR backlog** 605 unreviewed flags across 013 (125), 014 (433), 015 (0), 016 (0), 017 (0), 018 (0), 019 (47). Counts use unique flags after triage where available. Retag queue has 106 sentences for 013 and 187 for 014.
-- **Pre-packed restart schedule** 13 waves in `scripts/generate/lxx-syntax-progress.json`, starting with ['019', '020'].
+- **Partial** none. Resume 020_b0000, 020_b0001. A fresh clone starts partial books at b0000.
+- **Pending** 39 books including 39 unstarted, 302,284 words in total. Local cache leaves 167 batches / 302,284 words to tag.
+- **OCR backlog** 511 unreviewed flags across 013 (0), 014 (433), 015 (0), 016 (0), 017 (0), 018 (0), 019 (78). Counts use unique flags after triage where available. Retag queue has 106 sentences for 013 and 187 for 014.
+- **Pre-packed restart schedule** 13 waves in `scripts/generate/lxx-syntax-progress.json`, starting with ['020'].
 
 ### Cold-session restart prompt (agent-agnostic)
 
@@ -178,9 +179,9 @@ Read only these four files before taking action:
 
 ## 2. Session Target Budget & Model Rules (do NOT re-test `flash_lite`)
 1. **Dynamic session token cap:**
-   - Session cap is dynamic: ask the user. The default is 80% of the previous session's `tokens_spent` (see `token_budget.session_*` / `current_session` in `scripts/generate/lxx-syntax-progress.json`). Last session spent 2,890,675, so the default is 2,312,540.
+   - Session cap is dynamic: ask the user. The default is 80% of the previous session's `tokens_spent` (see `token_budget.session_*` / `current_session` in `scripts/generate/lxx-syntax-progress.json`). Last session spent 3,023,876, so the default is 2,419,100.
    - **Sliced execution:** Run in 2-batch slices (`max_batches: 2`, `max_tokens` = `cap - spent`) and update `scripts/generate/lxx-syntax-progress.json` (`current_session.tokens_spent`, `partial_works`, `status`) + `docs/restart.md` after **every** slice, then commit and push them (`npm run generate:lxx-syntax:ocr-flags -- <work>` too).
-   - **Hard stop rule:** Track cumulative `tokens_used["total_tokens"]` across sequential runs; do not start another slice/wave if adding its estimated spend (135k for tagging plus 35k per OCR batch) would exceed the session cap.
+   - **Hard stop rule:** Track cumulative `tokens_used["total_tokens"]` across sequential runs; do not start another slice/wave if adding its estimated spend (135k for tagging plus 55k per OCR batch) would exceed the session cap.
 2. **Gemini Batch API (50% cheaper, no 429s) if available:** Check whether `GEMINI_API_KEY` is configured. Only if it is set (or I choose to provide it), generate JSONL requests using the exact `INSTRUCTIONS`, `SCHEMA`, and `pack_batches` logic from `scripts/generate/lxx-syntax-workflow.py`, submit one tagging batch per async Batch API job (`gemini-2.5-flash`), and write validated outputs to `.generate-cache/lxx-syntax/chunks/<work>/<batchId>.json`.
 3. **Workflow / sub-agent runner (default when `GEMINI_API_KEY` is unset):**
    - **Skip re-benchmarking `flash_lite`.** Use the available reliable low-cost worker. The Codex session used gpt-6-luna via codex exec with structured JSON, empty OCR arrays and nullable notes. For the workflow runner use a flash-tier model (`model="flash"`), `batch_words=2200`, `concurrency=1`, `max_batches=1` for tagging and two distinct OCR batches, `max_tokens=<cap - spent>`.
@@ -190,11 +191,11 @@ Read only these four files before taking action:
 
 ## 3. Execution Steps
 1. Verify `.generate-cache/lxx-syntax/extracted/` exists (all 57 files); if missing, regenerate with `npm run generate:lxx-syntax:extract`.
-2. **First inspect `.generate-cache/lxx-syntax/chunks/`** for partially done books (next 019_b0002, 020_b0000):
+2. **First inspect `.generate-cache/lxx-syntax/chunks/`** for partially done books (next 020_b0000, 020_b0001):
    - Compare `ls .generate-cache/lxx-syntax/chunks/<work>/ | wc -l` against `est_batches` in `scripts/generate/lxx-syntax-progress.json`.
    - Any book whose chunk count matches `est_batches` but lacks `public/lxx-syntax/<work>.json` should be compiled right away before tagging more waves.
    - Resume the first incomplete `restart_wave` (cached batches in `.generate-cache/lxx-syntax/chunks/<work>/` are skipped automatically).
-3. Run `scripts/generate/lxx-syntax-workflow.py` for one tagging batch per slice with `Args={"works": [...], "batch_words": 2200, "concurrency": 1, "max_batches": 1, "max_tokens": <cap - spent>, "model": "flash"}` via your agent runtime's workflow/sub-agent runner (Antigravity: `run_workflow` with `ScriptPath="/Users/hutima/.gemini/antigravity/scratch/GNTReader/scripts/generate/lxx-syntax-workflow.py"`). Runtimes without that runner must reproduce the same `INSTRUCTIONS`, `SCHEMA`, `pack_batches`, and validation logic and write chunks to `.generate-cache/lxx-syntax/chunks/<work>/<batchId>.json`. Use the OCR review workflow on distinct unreviewed batches, with triage first and the apply script to save verdicts and stage candidates. Use the OCR review workflow on distinct unreviewed batches, with triage first and the apply script to save verdicts and stage candidates. Use the OCR review workflow on distinct unreviewed batches, with triage first and the apply script to save verdicts and stage candidates. Use the OCR review workflow on distinct unreviewed batches, with triage first and the apply script to save verdicts and stage candidates. Use the OCR review workflow on distinct unreviewed batches, with triage first and the apply script to save verdicts and stage candidates. Use the OCR review workflow on distinct unreviewed batches, with triage first and the apply script to save verdicts and stage candidates. Use the OCR review workflow on distinct unreviewed batches, with triage first and the apply script to save verdicts and stage candidates. Run slices sequentially, updating/committing progress + OCR flags after each slice, and stop before starting the next slice if cumulative spend would exceed the cap.
+3. Run `scripts/generate/lxx-syntax-workflow.py` for one tagging batch per slice with `Args={"works": [...], "batch_words": 2200, "concurrency": 1, "max_batches": 1, "max_tokens": <cap - spent>, "model": "flash"}` via your agent runtime's workflow/sub-agent runner (Antigravity: `run_workflow` with `ScriptPath="/Users/hutima/.gemini/antigravity/scratch/GNTReader/scripts/generate/lxx-syntax-workflow.py"`). Runtimes without that runner must reproduce the same `INSTRUCTIONS`, `SCHEMA`, `pack_batches`, and validation logic and write chunks to `.generate-cache/lxx-syntax/chunks/<work>/<batchId>.json`. Use the OCR review workflow on distinct unreviewed batches, with triage first and the apply script to save verdicts and stage candidates. Run slices sequentially, updating/committing progress + OCR flags after each slice, and stop before starting the next slice if cumulative spend would exceed the cap.
 4. Compile all newly completed books:
    `npm run generate:lxx-syntax:compile -- <work1> <work2> ...`
    And aggregate optional OCR flags (emitted from wave `013` on; `012` and earlier have none):
