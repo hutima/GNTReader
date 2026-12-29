@@ -709,5 +709,50 @@
     "suggest": "υἱὸς",
     "note": "Incorrect breathing and accent.",
     "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 699,
+    "chapterLabel": "22",
+    "w": 19,
+    "surface": "ἐνκαίνια",
+    "suggest": "ἐγκαίνια",
+    "note": "Expected nasal assimilation.",
+    "batchId": "018_b0006"
+  },
+  {
+    "sentenceId": 722,
+    "chapterLabel": "23",
+    "w": 11,
+    "surface": "οἴκον",
+    "suggest": "οἴκου",
+    "note": "Genitive expected after vessels of the house.",
+    "batchId": "018_b0006"
+  },
+  {
+    "sentenceId": 733,
+    "chapterLabel": "23",
+    "w": 20,
+    "surface": "σαλήμ",
+    "suggest": "Σαλήμ",
+    "note": "Second part of the place name Ἰερουσαλήμ.",
+    "batchId": "018_b0006"
+  },
+  {
+    "sentenceId": 747,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "ἄνδυας",
+    "suggest": "ἄνδρας",
+    "note": "Likely corruption of ἄνδρας, men.",
+    "batchId": "018_b0006"
+  },
+  {
+    "sentenceId": 753,
+    "chapterLabel": "23",
+    "w": 24,
+    "surface": "ξυλοφόραων",
+    "suggest": "ξυλοφόρων",
+    "note": "Expected genitive plural.",
+    "batchId": "018_b0006"
   }
 ]

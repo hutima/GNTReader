@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 45193,
-      "total_tokens": 2490105,
-      "input_tokens": 2158829,
-      "output_tokens": 236747,
+      "words": 46251,
+      "total_tokens": 2595987,
+      "input_tokens": 2253120,
+      "output_tokens": 248338,
       "unclassified": 94529,
-      "retries": 48,
+      "retries": 49,
       "fallbacks": 25,
-      "ocr_flags": 606,
+      "ocr_flags": 611,
       "slices": [
         [
           {
@@ -750,12 +750,68 @@
             "fallbacks": 0,
             "ocr_flags": 0
           }
+        ],
+        [
+          {
+            "batchId": "018_b0006",
+            "work": "018",
+            "ok": true,
+            "sents": 56,
+            "words": 1058,
+            "fallbacks": 0,
+            "retries": 1,
+            "ocr_flags": 5,
+            "input_tokens": 53226,
+            "cached_input_tokens": 24576,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 4636,
+            "reasoning_output_tokens": 35,
+            "total_tokens": 57862
+          },
+          {
+            "batchId": "013_ocr_b0004",
+            "work": "013",
+            "ok": true,
+            "total": 100,
+            "retries": 0,
+            "fix": 97,
+            "keep": 0,
+            "uncertain": 3,
+            "input_tokens": 20680,
+            "cached_input_tokens": 11008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3591,
+            "reasoning_output_tokens": 20,
+            "total_tokens": 24271,
+            "words": 0,
+            "fallbacks": 0,
+            "ocr_flags": 0
+          },
+          {
+            "batchId": "013_ocr_b0005",
+            "work": "013",
+            "ok": true,
+            "total": 100,
+            "retries": 0,
+            "fix": 98,
+            "keep": 2,
+            "uncertain": 0,
+            "input_tokens": 20385,
+            "cached_input_tokens": 11008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3364,
+            "reasoning_output_tokens": 27,
+            "total_tokens": 23749,
+            "words": 0,
+            "fallbacks": 0,
+            "ocr_flags": 0
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 49.2,
-      "ocr_tokens": 266390,
-      "ocr_flags_reviewed": 1001
+      "tokens_per_word": 49.33,
+      "ocr_tokens": 314410,
+      "ocr_flags_reviewed": 1201
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -788,16 +844,16 @@
     "wave_018": {
       "name": "2 Esdras",
       "est_batches": 7,
-      "batches_completed": 6,
-      "total_tokens": 551472,
-      "input_tokens": 500878,
-      "output_tokens": 50594,
+      "batches_completed": 7,
+      "total_tokens": 609334,
+      "input_tokens": 554104,
+      "output_tokens": 55230,
       "unclassified": 0,
-      "retries": 12,
+      "retries": 13,
       "fallbacks": 1,
-      "ocr_flags": 79,
-      "words": 11608,
-      "tokens_per_word": 47.51
+      "ocr_flags": 84,
+      "words": 12666,
+      "tokens_per_word": 48.11
     }
   },
   "current_session": {
@@ -817,16 +873,16 @@
       ]
     ],
     "token_cap": 3000000,
-    "tokens_spent": 2490105,
-    "status": "Checkpoint after slice 16 Partial: 018 6/7. Unstarted: 40. Next: 018_b0006, 019_b0000. Next-session default cap = 1,992,084.",
-    "next_session_default_cap": 1992084,
+    "tokens_spent": 2595987,
+    "status": "Checkpoint after slice 17 Partial: none. Unstarted: 40. Next: 019_b0000, 019_b0001. Next-session default cap = 2,076,789.",
+    "next_session_default_cap": 2076789,
     "workers": {
       "tagging": 1,
       "ocr": 2
     }
   },
   "ocr_review": {
-    "tokens_spent": 755488,
+    "tokens_spent": 803508,
     "books_reviewed": [
       "013",
       "014",
@@ -834,17 +890,17 @@
       "016",
       "017"
     ],
-    "flags_reviewed": 1501,
+    "flags_reviewed": 1701,
     "corrections_applied": 458,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
     "remaining_unreviewed_flags": {
-      "013": 625,
+      "013": 425,
       "014": 433,
       "015": 0,
       "016": 0,
       "017": 0,
-      "018": 79
+      "018": 84
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -868,10 +924,10 @@
         "keep": 10
       },
       "013": {
-        "fix": 388,
-        "uncertain": 7,
-        "keep": 5,
-        "unreviewed": 625
+        "fix": 583,
+        "uncertain": 10,
+        "keep": 7,
+        "unreviewed": 425
       }
     },
     "prior_review_budget_cap": 500000,
@@ -1009,34 +1065,25 @@
       "words": 8807,
       "batches": 5,
       "ocr_review": "reviewed"
+    },
+    {
+      "work": "018",
+      "name": "2 Esdras",
+      "words": 12666,
+      "batches": 7,
+      "ocr_review": "pending"
     }
   ],
-  "partial_works": {
-    "018": {
-      "name": "2 Esdras",
-      "est_batches": 7,
-      "batches_completed": 6,
-      "total_tokens": 551472,
-      "input_tokens": 500878,
-      "output_tokens": 50594,
-      "unclassified": 0,
-      "retries": 12,
-      "fallbacks": 1,
-      "ocr_flags": 79,
-      "words": 11608,
-      "tokens_per_word": 47.51
-    }
-  },
-  "pending_works_count": 41,
+  "partial_works": {},
+  "pending_works_count": 40,
   "restart_waves": [
     {
       "works": [
-        "018",
         "019",
         "020"
       ],
-      "est_batches": 15,
-      "est_words": 27576
+      "est_batches": 8,
+      "est_words": 14910
     },
     {
       "works": [
