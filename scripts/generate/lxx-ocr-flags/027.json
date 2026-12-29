@@ -322,5 +322,86 @@
     "w": 14,
     "surface": "αὐτον",
     "suggest": "αὐτόν"
+  },
+  {
+    "sentenceId": 403,
+    "chapterLabel": "21",
+    "batchId": "027_b0002",
+    "note": "Incorrect breathing and accent.",
+    "w": 1,
+    "surface": "ἳνα",
+    "suggest": "ἵνα"
+  },
+  {
+    "sentenceId": 411,
+    "chapterLabel": "21",
+    "batchId": "027_b0002",
+    "note": "Missing θ in passive form.",
+    "w": 3,
+    "surface": "ἐπερίφην",
+    "suggest": "ἐπερίφθην"
+  },
+  {
+    "sentenceId": 438,
+    "chapterLabel": "21",
+    "batchId": "027_b0002",
+    "note": "Missing θ in future passive form.",
+    "w": 1,
+    "surface": "ἀναγγελήσεται",
+    "suggest": "ἀναγγελθήσεται"
+  },
+  {
+    "sentenceId": 466,
+    "chapterLabel": "24",
+    "batchId": "027_b0002",
+    "note": "Accusative plural modifier required by ὁδούς.",
+    "w": 1,
+    "surface": "πὰς",
+    "suggest": "πάσας"
+  },
+  {
+    "sentenceId": 469,
+    "chapterLabel": "24",
+    "batchId": "027_b0002",
+    "note": "Missing breathing on εἰσιν.",
+    "w": 13,
+    "surface": "είσιν",
+    "suggest": "εἰσιν"
+  },
+  {
+    "sentenceId": 498,
+    "chapterLabel": "25",
+    "batchId": "027_b0002",
+    "note": "Accusative τόπον in parallel with εὐπρεπίαν.",
+    "w": 7,
+    "surface": "τόπαν",
+    "suggest": "τόπον"
+  },
+  {
+    "sentenceId": 562,
+    "chapterLabel": "29",
+    "batchId": "027_b0002",
+    "note": "Nasal assimilation before κ.",
+    "w": 4,
+    "surface": "ἐνκαινισμοῦ",
+    "suggest": "ἐγκαινισμοῦ"
+  },
+  {
+    "sentenceId": 583,
+    "chapterLabel": "30",
+    "batchId": "027_b0002",
+    "note": "Corrupt spelling of ear.",
+    "w": 5,
+    "surface": "οδς",
+    "suggest": "οὖς"
+  },
+  {
+    "sentenceId": 595,
+    "chapterLabel": "30",
+    "batchId": "027_b0002",
+    "note": "Misplaced breathing and accent.",
+    "w": 3,
+    "surface": "θλἰβομαι",
+    "suggest": "θλίβομαι"
   }
 ]

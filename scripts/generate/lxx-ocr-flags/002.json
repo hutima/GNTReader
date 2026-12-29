@@ -5389,5 +5389,581 @@
     "suggest": "Μωυσῇ",
     "note": "Corrupted proper name.",
     "batchId": "002_b0010"
+  },
+  {
+    "sentenceId": 1526,
+    "chapterLabel": "37",
+    "w": 2,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1527,
+    "chapterLabel": "37",
+    "w": 3,
+    "surface": "ἠσαν",
+    "suggest": "ἦσαν",
+    "note": "Missing circumflex.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1528,
+    "chapterLabel": "37",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1529,
+    "chapterLabel": "37",
+    "w": 11,
+    "surface": "νενη",
+    "suggest": "νενησμένου",
+    "note": "First fragment of split participle.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1529,
+    "chapterLabel": "37",
+    "w": 12,
+    "surface": "σμένου",
+    "suggest": "νενησμένου",
+    "note": "Second fragment of split participle.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1532,
+    "chapterLabel": "37",
+    "w": 24,
+    "surface": "χερου",
+    "suggest": "χερουβίμ",
+    "note": "Truncated cherubim designation.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1545,
+    "chapterLabel": "37",
+    "w": 11,
+    "surface": "αἰ",
+    "suggest": "ὑακίνθου",
+    "note": "Apparently truncated material designation in the list of textiles.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1548,
+    "chapterLabel": "37",
+    "w": 15,
+    "surface": "Λευειτῶν",
+    "suggest": "Λευιτῶν",
+    "note": "Nonstandard spelling of the genitive plural of Λευίτης.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1549,
+    "chapterLabel": "37",
+    "w": 5,
+    "surface": "οὐρείου",
+    "suggest": "Οὐρίου",
+    "note": "Patronymic of Βεσελεήλ, commonly Οὐρίου.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1549,
+    "chapterLabel": "37",
+    "w": 32,
+    "surface": "ποι",
+    "suggest": "ποικιλτά",
+    "note": "Truncated word at sentence boundary.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1550,
+    "chapterLabel": "37",
+    "w": 1,
+    "surface": "κιλτικά",
+    "suggest": "ποικιλτά",
+    "note": "Truncated continuation of the preceding sentence's ποι.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1551,
+    "chapterLabel": "38",
+    "w": 8,
+    "surface": "ἴῳ",
+    "suggest": "χρυσίῳ",
+    "note": "Apparently truncated reference to gold, expected with καθαρῷ.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1552,
+    "chapterLabel": "38",
+    "w": 4,
+    "surface": "τέσσαρες",
+    "suggest": "τέσσαρας",
+    "note": "Accusative agreement with δακτυλίους.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1552,
+    "chapterLabel": "38",
+    "w": 12,
+    "surface": "ἱν",
+    "suggest": "ἕν",
+    "note": "Likely corrupted numeral agreeing with neuter κλίτος.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1556,
+    "chapterLabel": "38",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1556,
+    "chapterLabel": "38",
+    "w": 11,
+    "surface": "κατε",
+    "suggest": "κατεχρύσωσεν",
+    "note": "First fragment of split verb.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1556,
+    "chapterLabel": "38",
+    "w": 12,
+    "surface": "χρύσωσεν",
+    "suggest": "κατεχρύσωσεν",
+    "note": "Second fragment of split verb.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1558,
+    "chapterLabel": "38",
+    "w": 5,
+    "surface": "ἢ",
+    "suggest": "ἣ",
+    "note": "Relative pronoun introducing the description of the lampstand.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1558,
+    "chapterLabel": "38",
+    "w": 18,
+    "surface": "αὐτῇς",
+    "suggest": "αὐτῆς",
+    "note": "Incorrect accent and iota subscript.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1563,
+    "chapterLabel": "38",
+    "w": 7,
+    "surface": "εὗσεν",
+    "suggest": "ἔχυσεν",
+    "note": "Likely corrupted casting verb.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1563,
+    "chapterLabel": "38",
+    "w": 9,
+    "surface": "στύλῳ",
+    "suggest": "στύλῳ",
+    "note": "Accent normalization.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1563,
+    "chapterLabel": "38",
+    "w": 15,
+    "surface": "μο",
+    "suggest": "μοχλούς",
+    "note": "First fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1563,
+    "chapterLabel": "38",
+    "w": 16,
+    "surface": "χλοὺς",
+    "suggest": "μοχλούς",
+    "note": "Second fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1563,
+    "chapterLabel": "38",
+    "w": 25,
+    "surface": "ὑσί",
+    "suggest": "ὑακίνθῳ",
+    "note": "Corrupted material designation, likely hyacinth.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1563,
+    "chapterLabel": "38",
+    "w": 26,
+    "surface": "ᾦ",
+    "suggest": "ὑακίνθῳ",
+    "note": "Stray fragment following corrupted material designation.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1563,
+    "chapterLabel": "38",
+    "w": 31,
+    "surface": "Χρυσδς",
+    "suggest": "χρυσᾶς",
+    "note": "Corrupted adjective agreeing with ἀγκύλας.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1565,
+    "chapterLabel": "38",
+    "w": 2,
+    "surface": "ἐχώνευσεν",
+    "suggest": "ἐχώνευσεν",
+    "note": "Accent normalization.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1568,
+    "chapterLabel": "38",
+    "w": 4,
+    "surface": "θυστα",
+    "suggest": "θυσιαστήριον",
+    "note": "Corrupted first fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1568,
+    "chapterLabel": "38",
+    "w": 5,
+    "surface": "στήριον",
+    "suggest": "θυσιαστήριον",
+    "note": "Second fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1568,
+    "chapterLabel": "38",
+    "w": 21,
+    "surface": "Τόρε",
+    "suggest": "τῆς",
+    "note": "Corrupted article before συναγωγῆς.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1569,
+    "chapterLabel": "38",
+    "w": 1,
+    "surface": "οὖ",
+    "suggest": "οὗτος",
+    "note": "First fragment of split demonstrative.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1569,
+    "chapterLabel": "38",
+    "w": 2,
+    "surface": "τος",
+    "suggest": "οὗτος",
+    "note": "Second fragment of split demonstrative.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1572,
+    "chapterLabel": "38",
+    "w": 15,
+    "surface": "ἔργν",
+    "suggest": "ἔργον",
+    "note": "Missing omicron.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1573,
+    "chapterLabel": "38",
+    "w": 8,
+    "surface": "βόσιν",
+    "suggest": "βάσιν",
+    "note": "Incorrect vowel in βάσις accusative.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1574,
+    "chapterLabel": "38",
+    "w": 28,
+    "surface": "μορτυρίου",
+    "suggest": "μαρτυρίου",
+    "note": "Incorrect initial vowel.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1583,
+    "chapterLabel": "39",
+    "w": 28,
+    "surface": "πασ",
+    "suggest": "πασσάλους",
+    "note": "Corrupted first fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1583,
+    "chapterLabel": "39",
+    "w": 29,
+    "surface": "σάλους",
+    "suggest": "πασσάλους",
+    "note": "Second fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1583,
+    "chapterLabel": "39",
+    "w": 52,
+    "surface": "πόντα",
+    "suggest": "πάντα",
+    "note": "Incorrect vowel.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1583,
+    "chapterLabel": "39",
+    "w": 58,
+    "surface": "μαρ",
+    "suggest": "μαρτυρίου",
+    "note": "First fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1583,
+    "chapterLabel": "39",
+    "w": 59,
+    "surface": "τυρίου",
+    "suggest": "μαρτυρίου",
+    "note": "Second fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1584,
+    "chapterLabel": "39",
+    "w": 9,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1586,
+    "chapterLabel": "39",
+    "w": 15,
+    "surface": "λει",
+    "suggest": "λειτουργεῖν",
+    "note": "First fragment of split infinitive.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1586,
+    "chapterLabel": "39",
+    "w": 16,
+    "surface": "τουργεῖν",
+    "suggest": "λειτουργεῖν",
+    "note": "Second fragment of split infinitive.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1587,
+    "chapterLabel": "39",
+    "w": 57,
+    "surface": "τοθς",
+    "suggest": "τοὺς",
+    "note": "Theta misread for upsilon with accent.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1589,
+    "chapterLabel": "39",
+    "w": 35,
+    "surface": "δέρματα",
+    "suggest": "δέρματα",
+    "note": "Accent normalization.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1589,
+    "chapterLabel": "39",
+    "w": 36,
+    "surface": "ἠρυθροδανωμένα",
+    "suggest": "ἐρυθροδανωμένα",
+    "note": "Likely corrupted initial vowel of the participle.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1590,
+    "chapterLabel": "39",
+    "w": 12,
+    "surface": "ἀπο",
+    "suggest": "ἀποσκευήν",
+    "note": "First fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1590,
+    "chapterLabel": "39",
+    "w": 13,
+    "surface": "σκευήν",
+    "suggest": "ἀποσκευήν",
+    "note": "Second fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1591,
+    "chapterLabel": "39",
+    "w": 7,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1591,
+    "chapterLabel": "39",
+    "w": 9,
+    "surface": "πεποιηκ",
+    "suggest": "πεποιηκότες",
+    "note": "First fragment of split participle.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1591,
+    "chapterLabel": "39",
+    "w": 10,
+    "surface": "ότες",
+    "suggest": "πεποιηκότες",
+    "note": "Second fragment of split participle.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1593,
+    "chapterLabel": "40",
+    "w": 7,
+    "surface": "Ἑν",
+    "suggest": "ἐν",
+    "note": "Incorrect rough breathing and capitalization.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1593,
+    "chapterLabel": "40",
+    "w": 12,
+    "surface": "τοὺ",
+    "suggest": "τοῦ",
+    "note": "Incorrect accent on genitive article.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1601,
+    "chapterLabel": "40",
+    "w": 1,
+    "surface": "φ’",
+    "suggest": "αὐτῶν",
+    "note": "Apparently stray or corrupted continuation of the preceding clause.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1603,
+    "chapterLabel": "40",
+    "w": 16,
+    "surface": "ὦσται",
+    "suggest": "ἔσται",
+    "note": "Corrupted future of εἰμί.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1606,
+    "chapterLabel": "40",
+    "w": 8,
+    "surface": "αὖ",
+    "suggest": "αὐτούς",
+    "note": "Apparently truncated object pronoun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1611,
+    "chapterLabel": "40",
+    "w": 15,
+    "surface": "οτύλους",
+    "suggest": "στύλους",
+    "note": "Corrupted initial sigma.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1612,
+    "chapterLabel": "40",
+    "w": 14,
+    "surface": "ωθεν",
+    "suggest": "ἄνωθεν",
+    "note": "Truncated adverb following σκηνῆς.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1617,
+    "chapterLabel": "40",
+    "w": 22,
+    "surface": "θυσιἀ",
+    "suggest": "θυσιαστηρίου",
+    "note": "Corrupted first fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1617,
+    "chapterLabel": "40",
+    "w": 23,
+    "surface": "στηρίου",
+    "suggest": "θυσιαστηρίου",
+    "note": "Second fragment of split noun.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1619,
+    "chapterLabel": "40",
+    "w": 3,
+    "surface": "ἢ",
+    "suggest": "ἡ",
+    "note": "Incorrect accent on article.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1619,
+    "chapterLabel": "40",
+    "w": 10,
+    "surface": "δόξης",
+    "suggest": "δόξα",
+    "note": "Nominative subject of ἐπλήσθη.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1619,
+    "chapterLabel": "40",
+    "w": 13,
+    "surface": "ἢ",
+    "suggest": "ἡ",
+    "note": "Incorrect accent on article.",
+    "batchId": "002_b0011"
+  },
+  {
+    "sentenceId": 1623,
+    "chapterLabel": "40",
+    "w": 7,
+    "surface": "ἡμέ",
+    "suggest": "ἡμέρας",
+    "note": "Truncated temporal genitive paired with νυκτός.",
+    "batchId": "002_b0011"
   }
 ]
