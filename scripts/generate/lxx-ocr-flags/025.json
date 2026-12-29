@@ -1,0 +1,209 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Missing rough breathing.",
+    "w": 1,
+    "surface": "Ο",
+    "suggest": "Ὁ"
+  },
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Unexpected capitalization and missing accent.",
+    "w": 2,
+    "surface": "ΔΕ",
+    "suggest": "δὲ"
+  },
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Assimilation before π.",
+    "w": 29,
+    "surface": "συνπαραλαβών",
+    "suggest": "συμπαραλαβών"
+  },
+  {
+    "sentenceId": 2,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 1,
+    "surface": "Θεόδοτος",
+    "suggest": "Θεόδοτος"
+  },
+  {
+    "sentenceId": 18,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 23,
+    "surface": "τέκνων",
+    "suggest": "τέκνων"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 21,
+    "surface": "τραχύτητα",
+    "suggest": "τραχύτητα"
+  },
+  {
+    "sentenceId": 26,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Likely nasal assimilation error.",
+    "w": 7,
+    "surface": "ἐνπόνου",
+    "suggest": "ἐμπόνου"
+  },
+  {
+    "sentenceId": 27,
+    "chapterLabel": "1",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 21,
+    "surface": "τότε",
+    "suggest": "τότε"
+  },
+  {
+    "sentenceId": 32,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Missing ει in παράδειγμα; nonstandard oxia encoding.",
+    "w": 14,
+    "surface": "παράδιγμα",
+    "suggest": "παράδειγμα"
+  },
+  {
+    "sentenceId": 33,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 5,
+    "surface": "καταδουλωσάμενον",
+    "suggest": "καταδουλωσάμενον"
+  },
+  {
+    "sentenceId": 34,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Likely nasal assimilation error.",
+    "w": 14,
+    "surface": "ἐνπιστεύσαντας",
+    "suggest": "ἐμπιστεύσαντας"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Initial grave accent should be a smooth breathing.",
+    "w": 1,
+    "surface": "ὰλλὰ",
+    "suggest": "ἀλλὰ"
+  },
+  {
+    "sentenceId": 47,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 12,
+    "surface": "ψυχάς",
+    "suggest": "ψυχάς"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Likely OCR substitution in Ἐνταῦθα.",
+    "w": 1,
+    "surface": "Ἐυταῦθα",
+    "suggest": "Ἐνταῦθα"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Likely υ for ν.",
+    "w": 23,
+    "surface": "ἔυθεν",
+    "suggest": "ἔνθεν"
+  },
+  {
+    "sentenceId": 51,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nasal assimilation before π.",
+    "w": 15,
+    "surface": "συνποτῶν",
+    "suggest": "συμποτῶν"
+  },
+  {
+    "sentenceId": 53,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 10,
+    "surface": "γραφήν",
+    "suggest": "γραφήν"
+  },
+  {
+    "sentenceId": 54,
+    "chapterLabel": "2",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 1,
+    "surface": "τούς",
+    "suggest": "τούς"
+  },
+  {
+    "sentenceId": 73,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Likely ε for η.",
+    "w": 6,
+    "surface": "σύστεμα",
+    "suggest": "σύστημα"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Nasal assimilation before π.",
+    "w": 10,
+    "surface": "συνπραγματευόμενοι",
+    "suggest": "συμπραγματευόμενοι"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 22,
+    "surface": "ἀντίλημψίν",
+    "suggest": "ἀντίλημψίν"
+  },
+  {
+    "sentenceId": 77,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Nonstandard oxia encoding.",
+    "w": 22,
+    "surface": "ἡγησάμεθα",
+    "suggest": "ἡγησάμεθα"
+  },
+  {
+    "sentenceId": 81,
+    "chapterLabel": "3",
+    "batchId": "025_b0000",
+    "note": "Nasal assimilation before π.",
+    "w": 6,
+    "surface": "συνπεριενεχθέντες",
+    "suggest": "συμπεριενεχθέντες"
+  }
+]
