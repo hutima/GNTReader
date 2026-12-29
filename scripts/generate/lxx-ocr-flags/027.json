@@ -529,5 +529,131 @@
     "w": 9,
     "surface": "ἐνκαταλίμματα",
     "suggest": "ἐγκαταλίμματα"
+  },
+  {
+    "sentenceId": 803,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Incorrect consonant assimilation.",
+    "w": 6,
+    "surface": "ἐνπαιγμῶν",
+    "suggest": "ἐμπαιγμῶν"
+  },
+  {
+    "sentenceId": 806,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Incorrect consonant assimilation.",
+    "w": 5,
+    "surface": "ἐνκατέλιπέν",
+    "suggest": "ἐγκατέλιπέν"
+  },
+  {
+    "sentenceId": 812,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Corrupted conjunction.",
+    "w": 1,
+    "surface": "ἰτι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Missing accent and doubled rho.",
+    "w": 18,
+    "surface": "ἐμεγαλορημονησαν",
+    "suggest": "ἐμεγαλορρημόνησαν"
+  },
+  {
+    "sentenceId": 819,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Incorrect consonant assimilation.",
+    "w": 2,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς"
+  },
+  {
+    "sentenceId": 823,
+    "chapterLabel": "38",
+    "batchId": "027_b0004",
+    "note": "Misplaced breathing.",
+    "w": 3,
+    "surface": "τἔλος",
+    "suggest": "τέλος"
+  },
+  {
+    "sentenceId": 871,
+    "chapterLabel": "39",
+    "batchId": "027_b0004",
+    "note": "Incorrect consonant assimilation.",
+    "w": 12,
+    "surface": "ἐνκατέλιπέν",
+    "suggest": "ἐγκατέλιπέν"
+  },
+  {
+    "sentenceId": 894,
+    "chapterLabel": "40",
+    "batchId": "027_b0004",
+    "note": "Incorrect accent.",
+    "w": 1,
+    "surface": "σῦ",
+    "suggest": "σὺ"
+  },
+  {
+    "sentenceId": 900,
+    "chapterLabel": "41",
+    "batchId": "027_b0004",
+    "note": "Corrupted relative pronoun in ὃν τρόπον.",
+    "w": 1,
+    "surface": "Ὃυ",
+    "suggest": "Ὃν"
+  },
+  {
+    "sentenceId": 905,
+    "chapterLabel": "41",
+    "batchId": "027_b0004",
+    "note": "Missing accent.",
+    "w": 18,
+    "surface": "ἑορταζοντων",
+    "suggest": "ἑορταζόντων"
+  },
+  {
+    "sentenceId": 908,
+    "chapterLabel": "41",
+    "batchId": "027_b0004",
+    "note": "Extraneous alpha.",
+    "w": 1,
+    "surface": "σαωτήριον",
+    "suggest": "σωτήριον"
+  },
+  {
+    "sentenceId": 922,
+    "chapterLabel": "42",
+    "batchId": "027_b0004",
+    "note": "Missing accent.",
+    "w": 4,
+    "surface": "και",
+    "suggest": "καὶ"
+  },
+  {
+    "sentenceId": 956,
+    "chapterLabel": "43",
+    "batchId": "027_b0004",
+    "note": "Incorrect breathing.",
+    "w": 1,
+    "surface": "ὄτι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 975,
+    "chapterLabel": "44",
+    "batchId": "027_b0004",
+    "note": "Misplaced breathing and missing accent.",
+    "w": 4,
+    "surface": "ἐμἱσησας",
+    "suggest": "ἐμίσησας"
   }
 ]
