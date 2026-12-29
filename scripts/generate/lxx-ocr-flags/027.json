@@ -1546,5 +1546,311 @@
     "w": 10,
     "surface": "ἠλλοιὼθησαν",
     "suggest": "ἠλλοιώθησαν"
+  },
+  {
+    "sentenceId": 1660,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Final ν misread as υ.",
+    "w": 7,
+    "surface": "ἔστιυ",
+    "suggest": "ἔστιν"
+  },
+  {
+    "sentenceId": 1663,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Intrusive χ.",
+    "w": 10,
+    "surface": "μέσχῳ",
+    "suggest": "μέσῳ"
+  },
+  {
+    "sentenceId": 1666,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Incorrect breathing and accent on article.",
+    "w": 13,
+    "surface": "ἧ",
+    "suggest": "ἡ"
+  },
+  {
+    "sentenceId": 1666,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Two words merged.",
+    "w": 14,
+    "surface": "νύξσὺ",
+    "suggest": "νύξ σὺ"
+  },
+  {
+    "sentenceId": 1672,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Corrupted first part of split participle.",
+    "w": 5,
+    "surface": "κατηησ",
+    "suggest": "κατησχυμμένος"
+  },
+  {
+    "sentenceId": 1673,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Intrusive α.",
+    "w": 1,
+    "surface": "πταωχὸς",
+    "suggest": "πτωχὸς"
+  },
+  {
+    "sentenceId": 1683,
+    "chapterLabel": "74",
+    "batchId": "027_b0008",
+    "note": "Article requires rough breathing without accent.",
+    "w": 2,
+    "surface": "ή",
+    "suggest": "ἡ"
+  },
+  {
+    "sentenceId": 1690,
+    "chapterLabel": "74",
+    "batchId": "027_b0008",
+    "note": "ρ misread for ο.",
+    "w": 2,
+    "surface": "ποτήριρν",
+    "suggest": "ποτήριον"
+  },
+  {
+    "sentenceId": 1698,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Missing iota subscript.",
+    "w": 3,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 1698,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Incorrect breathing on ι.",
+    "w": 4,
+    "surface": "Ἰουδαἰᾳ",
+    "suggest": "Ἰουδαίᾳ"
+  },
+  {
+    "sentenceId": 1702,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "φ misread for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1707,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Spurious final σ in possessive pronoun.",
+    "w": 11,
+    "surface": "σους",
+    "suggest": "σου"
+  },
+  {
+    "sentenceId": 1709,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Nasal assimilation requires γ before κ.",
+    "w": 7,
+    "surface": "ἐνκατάλιμμα",
+    "suggest": "ἐγκατάλιμμα"
+  },
+  {
+    "sentenceId": 1710,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Corrupted initial letters and accent.",
+    "w": 1,
+    "surface": "εδξασθε",
+    "suggest": "εὔξασθε"
+  },
+  {
+    "sentenceId": 1712,
+    "chapterLabel": "76",
+    "batchId": "027_b0008",
+    "note": "Missing rough breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1731,
+    "chapterLabel": "76",
+    "batchId": "027_b0008",
+    "note": "Breathing misplaced on medial vowel.",
+    "w": 5,
+    "surface": "ἁγἰῳ",
+    "suggest": "ἁγίῳ"
+  },
+  {
+    "sentenceId": 1731,
+    "chapterLabel": "76",
+    "batchId": "027_b0008",
+    "note": "Two words merged.",
+    "w": 8,
+    "surface": "σουοὐ",
+    "suggest": "σου οὐ"
+  },
+  {
+    "sentenceId": 1734,
+    "chapterLabel": "76",
+    "batchId": "027_b0008",
+    "note": "Word split across tokens 14–15.",
+    "w": 14,
+    "surface": "π",
+    "suggest": "πλῆθος"
+  },
+  {
+    "sentenceId": 1754,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Missing rough breathing and incorrect accent.",
+    "w": 3,
+    "surface": "ὔδωρ",
+    "suggest": "ὕδωρ"
+  },
+  {
+    "sentenceId": 1758,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "ν misread as υ.",
+    "w": 13,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1766,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Extraneous initial article-like character.",
+    "w": 21,
+    "surface": "ὁὡσεὶ",
+    "suggest": "ὡσεὶ"
+  },
+  {
+    "sentenceId": 1773,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Corrupted temporal conjunction.",
+    "w": 1,
+    "surface": "ἄταν",
+    "suggest": "ὅταν"
+  },
+  {
+    "sentenceId": 1775,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Corrupted merged phrase, confirmed by context.",
+    "w": 8,
+    "surface": "καὶσσῃ",
+    "suggest": "καὶ τῇ γλώσσῃ"
+  },
+  {
+    "sentenceId": 1776,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Initial vowel corrupted in possessive pronoun.",
+    "w": 14,
+    "surface": "εὐτοῦ",
+    "suggest": "αὐτοῦ"
+  },
+  {
+    "sentenceId": 1782,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "δ misread for β.",
+    "w": 12,
+    "surface": "θλίδοντος",
+    "suggest": "θλίβοντος"
+  },
+  {
+    "sentenceId": 1799,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Intrusive α.",
+    "w": 6,
+    "surface": "σκήναωμα",
+    "suggest": "σκήνωμα"
+  },
+  {
+    "sentenceId": 1813,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "τ misread as ν.",
+    "w": 5,
+    "surface": "νῇ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 1829,
+    "chapterLabel": "78",
+    "batchId": "027_b0008",
+    "note": "Corrupted medial letters and accent.",
+    "w": 1,
+    "surface": "εἰοηλθάτω",
+    "suggest": "εἰσελθάτω"
+  },
+  {
+    "sentenceId": 1829,
+    "chapterLabel": "78",
+    "batchId": "027_b0008",
+    "note": "Intrusive α.",
+    "w": 7,
+    "surface": "πεπεδημέναων",
+    "suggest": "πεπεδημένων"
+  },
+  {
+    "sentenceId": 1829,
+    "chapterLabel": "78",
+    "batchId": "027_b0008",
+    "note": "Corrupted participial ending.",
+    "w": 18,
+    "surface": "τεθαναταομέναων",
+    "suggest": "τεθανατωμένων"
+  },
+  {
+    "sentenceId": 1833,
+    "chapterLabel": "79",
+    "batchId": "027_b0008",
+    "note": "Missing rough breathing and accent.",
+    "w": 1,
+    "surface": "ὐπερ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1833,
+    "chapterLabel": "79",
+    "batchId": "027_b0008",
+    "note": "Future passive participle σ misread as τ.",
+    "w": 3,
+    "surface": "Ἀλλοιωθητομένων",
+    "suggest": "Ἀλλοιωθησομένων"
+  },
+  {
+    "sentenceId": 1834,
+    "chapterLabel": "79",
+    "batchId": "027_b0008",
+    "note": "Word split across sentences 1834–1835.",
+    "w": 1,
+    "surface": "μαρτύ",
+    "suggest": "μαρτύριον"
+  },
+  {
+    "sentenceId": 1835,
+    "chapterLabel": "79",
+    "batchId": "027_b0008",
+    "note": "Missing rough breathing and accent.",
+    "w": 5,
+    "surface": "ὐπερ",
+    "suggest": "ὑπὲρ"
   }
 ]
