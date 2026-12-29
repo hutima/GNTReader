@@ -2131,5 +2131,311 @@
     "suggest": "βεβηλώσωσιν",
     "note": "Conditional ἐάν normally takes the subjunctive; supplied form is future indicative.",
     "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 829,
+    "chapterLabel": "22",
+    "w": 48,
+    "surface": "αἵρέσιν",
+    "suggest": "αἵρεσιν",
+    "note": "Duplicated accent.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 862,
+    "chapterLabel": "23",
+    "w": 22,
+    "surface": "θεῶ",
+    "suggest": "θεῷ",
+    "note": "Missing iota subscript in dative.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 874,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 874,
+    "chapterLabel": "23",
+    "w": 7,
+    "surface": "ὦσται",
+    "suggest": "ὥσται",
+    "note": "Malformed breathing and accent; likely corrupted form.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 883,
+    "chapterLabel": "23",
+    "w": 9,
+    "surface": "ἄτῃ",
+    "suggest": "δεκάτῃ",
+    "note": "Likely truncated δεκάτῃ in the tenth-day expression.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 885,
+    "chapterLabel": "23",
+    "w": 9,
+    "surface": "ύτῃ",
+    "suggest": "ταύτῃ",
+    "note": "Initial letters missing.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 893,
+    "chapterLabel": "23",
+    "w": 10,
+    "surface": "Ισραὴν",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing breathing and final lambda misread as nu.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 895,
+    "chapterLabel": "23",
+    "w": 3,
+    "surface": "προσ",
+    "suggest": "προσάξετε",
+    "note": "Verb split across words 3–4.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 895,
+    "chapterLabel": "23",
+    "w": 4,
+    "surface": "ἄξετε",
+    "suggest": "προσάξετε",
+    "note": "Continuation of split verb.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 898,
+    "chapterLabel": "23",
+    "w": 15,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 900,
+    "chapterLabel": "23",
+    "w": 17,
+    "surface": "ἑορτά",
+    "suggest": "ἑορτάσατε",
+    "note": "Verb split across sentence boundary.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 901,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "σατε",
+    "suggest": "ἑορτάσατε",
+    "note": "Continuation of verb in preceding sentence.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 901,
+    "chapterLabel": "23",
+    "w": 4,
+    "surface": "ζ΄",
+    "suggest": "ζʹ",
+    "note": "Numeral sign normalization.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 907,
+    "chapterLabel": "23",
+    "w": 12,
+    "surface": "Ἰσραὴν",
+    "suggest": "Ἰσραὴλ",
+    "note": "Final lambda misread as nu.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 909,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Likely initial Κ misread as Τ in formula τὰς ἑορτὰς Κυρίου.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 910,
+    "chapterLabel": "24",
+    "w": 10,
+    "surface": "ήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Truncated proper name.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 910,
+    "chapterLabel": "24",
+    "w": 15,
+    "surface": "ἐλάινον",
+    "suggest": "ἐλάϊνον",
+    "note": "Missing diaeresis.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 915,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "σετε",
+    "suggest": "θήσετε",
+    "note": "Likely truncated future verb θήσετε.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 915,
+    "chapterLabel": "24",
+    "w": 9,
+    "surface": "ἱν",
+    "suggest": "ἕν",
+    "note": "Likely vowel misrecognition in τὸ ἕν.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 918,
+    "chapterLabel": "24",
+    "w": 3,
+    "surface": "λάρων",
+    "suggest": "Ἀαρὼν",
+    "note": "Likely corrupted proper name Aaron.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 919,
+    "chapterLabel": "24",
+    "w": 14,
+    "surface": "αὐώνιον",
+    "suggest": "αἰώνιον",
+    "note": "Vowel sequence misrecognized.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 923,
+    "chapterLabel": "24",
+    "w": 7,
+    "surface": "θ",
+    "suggest": "ἡ",
+    "note": "Likely article misrecognized.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 925,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "ν",
+    "suggest": "ἐλάλησεν",
+    "note": "Truncated verb in introductory formula.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 925,
+    "chapterLabel": "24",
+    "w": 7,
+    "surface": "Εξάγαγε",
+    "suggest": "Ἐξάγαγε",
+    "note": "Missing initial breathing.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 925,
+    "chapterLabel": "24",
+    "w": 9,
+    "surface": "κατάρασά",
+    "suggest": "καταρασάμενον",
+    "note": "Verb participle split across sentence boundary.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 926,
+    "chapterLabel": "24",
+    "w": 1,
+    "surface": "μένον",
+    "suggest": "καταρασάμενον",
+    "note": "Continuation of preceding participle.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 929,
+    "chapterLabel": "24",
+    "w": 1,
+    "surface": "ἐόν",
+    "suggest": "ἐάν",
+    "note": "Likely corruption of conditional conjunction.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 930,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "θρωπος",
+    "suggest": "ἄνθρωπος",
+    "note": "Initial letters missing.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 932,
+    "chapterLabel": "24",
+    "w": 9,
+    "surface": "ἐπὸν",
+    "suggest": "ἐποίησεν",
+    "note": "Likely truncated verb in quoted comparison.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 932,
+    "chapterLabel": "24",
+    "w": 10,
+    "surface": "ησεν",
+    "suggest": "ἐποίησεν",
+    "note": "Continuation of split verb; supplied lemma also conflicts.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 934,
+    "chapterLabel": "24",
+    "w": 1,
+    "surface": "ὃς",
+    "suggest": "ἄνθρωπος",
+    "note": "Possible truncated initial subject; uncertain.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 937,
+    "chapterLabel": "24",
+    "w": 10,
+    "surface": "Μβυσῇ",
+    "suggest": "Μωυσῇ",
+    "note": "Omega misrecognized as beta.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 940,
+    "chapterLabel": "25",
+    "w": 1,
+    "surface": "ἠῶ",
+    "suggest": "τῷ",
+    "note": "Likely corrupted article before ἔτει.",
+    "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 953,
+    "chapterLabel": "25",
+    "w": 6,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Nonstandard subscript representation; likely intended contracted form.",
+    "batchId": "003_b0007"
   }
 ]
