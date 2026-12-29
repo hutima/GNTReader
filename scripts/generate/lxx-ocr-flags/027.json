@@ -403,5 +403,131 @@
     "w": 3,
     "surface": "θλἰβομαι",
     "suggest": "θλίβομαι"
+  },
+  {
+    "sentenceId": 627,
+    "chapterLabel": "31",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 16,
+    "surface": "ἐνπαγῆναι",
+    "suggest": "ἐμπαγῆναι"
+  },
+  {
+    "sentenceId": 637,
+    "chapterLabel": "31",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 4,
+    "surface": "συνβιβῶ",
+    "suggest": "συμβιβῶ"
+  },
+  {
+    "sentenceId": 666,
+    "chapterLabel": "33",
+    "batchId": "027_b0003",
+    "note": "Incorrect initial breathing and accent.",
+    "w": 4,
+    "surface": "ήλλοίωσεν",
+    "suggest": "ἠλλοίωσεν"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "33",
+    "batchId": "027_b0003",
+    "note": "Corrupted form in context: καὶ τοὺς ταπεινοὺς τῷ πνεύματι σώσει.",
+    "w": 12,
+    "surface": "σώκεο",
+    "suggest": "σώσει"
+  },
+  {
+    "sentenceId": 694,
+    "chapterLabel": "34",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 4,
+    "surface": "σύνκλεισον",
+    "suggest": "σύγκλεισον"
+  },
+  {
+    "sentenceId": 707,
+    "chapterLabel": "34",
+    "batchId": "027_b0003",
+    "note": "Dative of νηστεία requires ει and subscript iota.",
+    "w": 13,
+    "surface": "νηστία",
+    "suggest": "νηστείᾳ"
+  },
+  {
+    "sentenceId": 726,
+    "chapterLabel": "34",
+    "batchId": "027_b0003",
+    "note": "Duplicated ending.",
+    "w": 8,
+    "surface": "κακοῖςκοῖς",
+    "suggest": "κακοῖς"
+  },
+  {
+    "sentenceId": 756,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 5,
+    "surface": "ἐνκατάλιπε",
+    "suggest": "ἐγκατάλιπε"
+  },
+  {
+    "sentenceId": 757,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect breathing and accent.",
+    "w": 3,
+    "surface": "ὤστε",
+    "suggest": "ὥστε"
+  },
+  {
+    "sentenceId": 774,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 10,
+    "surface": "ἐνκαταλελιμμένον",
+    "suggest": "ἐγκαταλελιμμένον"
+  },
+  {
+    "sentenceId": 777,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 7,
+    "surface": "ἐνκαταλείψει",
+    "suggest": "ἐγκαταλείψει"
+  },
+  {
+    "sentenceId": 783,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 6,
+    "surface": "ἐνκαταλίπῃ",
+    "suggest": "ἐγκαταλίπῃ"
+  },
+  {
+    "sentenceId": 788,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 8,
+    "surface": "ἐνκατάλιμμα",
+    "suggest": "ἐγκατάλιμμα"
+  },
+  {
+    "sentenceId": 789,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 9,
+    "surface": "ἐνκαταλίμματα",
+    "suggest": "ἐγκαταλίμματα"
   }
 ]

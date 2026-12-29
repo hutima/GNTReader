@@ -214,5 +214,50 @@
     "suggest": "θανάτου",
     "note": "Likely υ misread for ν.",
     "batchId": "026_b0002"
+  },
+  {
+    "sentenceId": 384,
+    "chapterLabel": "15",
+    "w": 10,
+    "surface": "συνπάθειαν",
+    "suggest": "συμπάθειαν",
+    "note": "Expected nasal assimilation.",
+    "batchId": "026_b0003"
+  },
+  {
+    "sentenceId": 402,
+    "chapterLabel": "15",
+    "w": 19,
+    "surface": "ῆὺο",
+    "suggest": "ἡγεμόνας",
+    "note": "OCR is visibly corrupt, possibly a word introducing the votes.",
+    "batchId": "026_b0003"
+  },
+  {
+    "sentenceId": 428,
+    "chapterLabel": "16",
+    "w": 4,
+    "surface": "ὀφίλετε",
+    "suggest": "ὀφείλετε",
+    "note": "Standard spelling of ὀφείλω.",
+    "batchId": "026_b0003"
+  },
+  {
+    "sentenceId": 456,
+    "chapterLabel": "17",
+    "w": 18,
+    "surface": "ὄι",
+    "suggest": "ἣν",
+    "note": "Corrupt article or relative form before ἣν.",
+    "batchId": "026_b0003"
+  },
+  {
+    "sentenceId": 460,
+    "chapterLabel": "17",
+    "w": 24,
+    "surface": "ὑπόδιγμα",
+    "suggest": "ὑπόδειγμα",
+    "note": "Standard spelling of ὑπόδειγμα.",
+    "batchId": "026_b0003"
   }
 ]
