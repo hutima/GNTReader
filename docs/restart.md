@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-28 (LXX syntax plumbing + 11/57 books merged; session in progress targeting `013` → `014` → `015` → `[016,017]` at `concurrency: 2`, cap 6M)
+Last updated: 2026-12-29 (LXX syntax plumbing + 11/57 books compiled; `013` partial 4/11 batches with 320 OCR flags; session ended)
 
 ## What this project is
 
@@ -109,22 +109,24 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
     - `008` Judges (Alexandrinus) (9 batches): `886,857` (`494,261` in / `392,596` out, 2 retries, 0 fallbacks)
   - Restart Wave 3 (`011` 1 Kingdoms — 10 batches / 19,697 words): **`1,088,911` total tokens** (`592,061` in / `496,850` out; **`55.28` tokens/word**, 2 targeted retries, 0 fallbacks).
   - Restart Wave 4 (`012` 2 Kingdoms — 10 batches / 17,659 words, `concurrency: 2`): **`989,315` total tokens** (`529,906` in / `459,409` out; **`56.02` tokens/word**, 1 targeted retry, 0 fallbacks).
+  - Restart Wave 5 partial (`013` 3 Kingdoms — 4/11 batches `b0000`–`b0003` / 6,756 words, `concurrency: 2`, OCR flags on): **`413,631` total tokens** (`~103.4k`/batch, `0` retries, `0` fallbacks, **`320` OCR flags**). Cancelled right after Wave 2/6 completed per user request (wave 3 agents just starting were aborted).
 - **Enforced limit (~30% of earlier Wave 1):**
   - `scripts/generate/lxx-syntax-workflow.py` defaults to `model="flash"`, `max_tokens=2_100_000` (enforced via `with_budget`), `max_batches=16`, `batch_words=2200`, `concurrency=8` — **always pass `concurrency: 2`** in `Args` (user-mandated max 2 parallel agents; the earlier `concurrency=8` attempt on 2026-12-28 was cancelled with all 8 agents ending "without calling finish", `0` checkpoints).
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
-### Session in progress (2026-12-28)
-- **Target waves (sequential):** `012` (done) → `013` (3 Kingdoms, est. 11 batches) → `014` (4 Kingdoms, est. 9 batches) → `015` (est. 8 batches) → `["016", "017"]` (est. 16 batches, if budget allows).
-- **Session token cap:** `~6M` (raised by user mid-session from `~3.3M`; ~110k tokens/batch; stop before starting the next wave if adding its estimated spend would exceed `6M`).
-- **Current status:** `012` compiled (`989,315` tokens, `1` retry, `0` fallbacks, `88.0%` roled, `135.5 KB`); `013` running at `concurrency: 2` with optional OCR flagging enabled.
-- **Detecting progress after a cutoff:** compare `ls .generate-cache/lxx-syntax/chunks/<work>/ | wc -l` against `est_batches` in `scripts/generate/lxx-syntax-progress.json` (`012`=10 done, `013`=11, `014`=9). A book is complete only when all its batches are checkpointed; rerunning the same wave automatically skips cached chunks.
+### Session ended (2026-12-28 / 2026-12-29)
+- **Session spend:** `1,402,946` total tokens (`012`: `989,315` + `013` partial 4/11: `413,631`) vs `6,000,000` cap.
+- **Status:** session ended early after `013` Wave 2/6 (`013_b0000`–`013_b0003` checkpointed, `320` OCR flags aggregated in `scripts/generate/lxx-ocr-flags/013.json`). Do **not** compile `013` yet.
+- **Next session:** rerun `restart_waves[0] = ["013"]` at `concurrency: 2` — cached chunks `b0000`–`b0003` are skipped automatically, resuming at `b0004` (`7` batches / `13,485` words left).
+- **Completion rates:** `013` = `6,756 / 20,241` words (`33.4%`); LXX corpus tagged (compiled + partial) = `199,898 / 598,265` words (`33.4%`); LXX corpus compiled = `193,142 / 598,265` words (`32.3%`, `11/57` books).
+- **Detecting progress after a cutoff:** compare `ls .generate-cache/lxx-syntax/chunks/<work>/ | wc -l` against `est_batches` in `scripts/generate/lxx-syntax-progress.json` (`012`=10 done, `013`=4/11 partial, `014`=9). A book is complete only when all its batches are checkpointed; rerunning the same wave automatically skips cached chunks.
 - **OCR flags (from wave `013` on):** tagger emits optional `ocr` replacement candidates per sentence (`012` and earlier books have none). After each wave run `npm run generate:lxx-syntax:ocr-flags -- <works>` and commit `scripts/generate/lxx-ocr-flags/*.json` (review list only — no automatic text replacement).
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **Partial:** none (check `.generate-cache/lxx-syntax/chunks/` after any interrupted run).
-- **Pending (46 books):** `405,123` words across works `013`–`040`, `042`–`059`.
-- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **17 remaining budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["013"]` 3 Kingdoms).
+- **Partial:** `013` (3 Kingdoms) — `4/11` batches (`013_b0000`–`013_b0003`), `6,756 / 20,241` words (`33.4%`), `320` OCR flags (`scripts/generate/lxx-ocr-flags/013.json`). Rerun `["013"]` to resume at `013_b0004`.
+- **Pending (46 books):** `405,123` words uncompiled across works `013`–`040`, `042`–`059` (`398,367` words untagged).
+- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **17 remaining budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["013"]` 3 Kingdoms — `7` batches left).
 - **How to resume one wave in a future session:**
   1. Ensure extracted Swete files exist (if `.generate-cache/lxx-syntax/extracted/` was cleared, regenerate deterministically with `npm run generate:lxx-syntax:extract`).
   2. Pick the next wave from `scripts/generate/lxx-syntax-progress.json` (`restart_waves[i].works`) and run `run_workflow` with `ScriptPath=".../scripts/generate/lxx-syntax-workflow.py"` and `Args={"works": [...], "batch_words": 2200, "concurrency": 2, "max_batches": 16, "max_tokens": 2100000, "model": "flash"}`. Existing chunks in `.generate-cache/lxx-syntax/chunks/<work>/` are skipped automatically.

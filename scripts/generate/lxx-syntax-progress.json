@@ -72,6 +72,17 @@
     "wave4_012_output_tokens": 459409,
     "wave4_012_batches_completed": 10,
     "wave4_012_tokens_per_word": 56.02,
+    "wave5_013_partial": {
+      "batches_completed": 4,
+      "batches_total": 11,
+      "words_done": 6756,
+      "words_total": 20241,
+      "total_tokens": 413631,
+      "tokens_per_batch_avg": 103408,
+      "retries": 0,
+      "fallbacks": 0,
+      "ocr_flags": 320
+    },
     "future_wave_max_tokens": 2100000,
     "future_wave_ratio_of_wave1": 0.3,
     "recommended_batch_words": 2200,
@@ -86,21 +97,11 @@
       ],
       [
         "013"
-      ],
-      [
-        "014"
-      ],
-      [
-        "015"
-      ],
-      [
-        "016",
-        "017"
       ]
     ],
     "token_cap": 6000000,
-    "tokens_spent": 989315,
-    "status": "012 compiled (989,315 tokens, 1 retry, 0 fallbacks); 013 running with OCR flags (cap raised to 6M)"
+    "tokens_spent": 1402946,
+    "status": "ended early: 013 partial 4/11 (320 OCR flags)"
   },
   "completed_works": [
     {
@@ -170,7 +171,20 @@
       "batches": 2
     }
   ],
-  "partial_works": {},
+  "partial_works": {
+    "013": {
+      "name": "3 Kingdoms",
+      "batches_done": [
+        "013_b0000",
+        "013_b0001",
+        "013_b0002",
+        "013_b0003"
+      ],
+      "batches_total": 11,
+      "words_done": 6756,
+      "words_total": 20241
+    }
+  },
   "pending_works_count": 46,
   "restart_waves": [
     {
