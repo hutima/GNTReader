@@ -997,5 +997,113 @@
     "suggest": "ἰδὼν",
     "note": "Corrupt opening participle, inferred from context.",
     "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 351,
+    "chapterLabel": "14",
+    "w": 23,
+    "surface": "ἐξήλθοσαν",
+    "suggest": "ἐξῆλθον",
+    "note": "Unusual aorist plural form.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 357,
+    "chapterLabel": "14",
+    "w": 16,
+    "surface": "ἐριμμένον",
+    "suggest": "ἐρριμμένον",
+    "note": "Expected reduplicated perfect participle.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 357,
+    "chapterLabel": "14",
+    "w": 22,
+    "surface": "αφῄρητο",
+    "suggest": "ἀφῄρητο",
+    "note": "Missing breathing.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 364,
+    "chapterLabel": "15",
+    "w": 6,
+    "surface": "ὀρίνῇ",
+    "suggest": "ὀρινῇ",
+    "note": "Incorrect accentuation.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 367,
+    "chapterLabel": "15",
+    "w": 7,
+    "surface": "πἀντες",
+    "suggest": "πάντες",
+    "note": "Incorrect breathing in place of accent.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 368,
+    "chapterLabel": "15",
+    "w": 12,
+    "surface": "ὀρίνῆς",
+    "suggest": "ὀρινῆς",
+    "note": "Extra accent.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 374,
+    "chapterLabel": "15",
+    "w": 13,
+    "surface": "εὐδοκήσοι",
+    "suggest": "εὐδοκήσαι",
+    "note": "Likely optative spelling or OCR variation; εὐδοκήσαι is also possible.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 380,
+    "chapterLabel": "15",
+    "w": 16,
+    "surface": "ἐσπεφανώσαντο",
+    "suggest": "ἐστεφανώσαντο",
+    "note": "Likely OCR confusion of τ and π.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 384,
+    "chapterLabel": "16",
+    "w": 13,
+    "surface": "ἐπικαλεῖρθε",
+    "suggest": "ἐπικαλεῖσθε",
+    "note": "Corrupted imperative ending.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 385,
+    "chapterLabel": "16",
+    "w": 6,
+    "surface": "ὕτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect vowel and breathing.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 389,
+    "chapterLabel": "16",
+    "w": 23,
+    "surface": "δώσειυ",
+    "suggest": "δώσειν",
+    "note": "Final ν misread as υ.",
+    "batchId": "020_b0004"
+  },
+  {
+    "sentenceId": 418,
+    "chapterLabel": "16",
+    "w": 3,
+    "surface": "ἤλθοσαν",
+    "suggest": "ἦλθον",
+    "note": "Unusual aorist plural form.",
+    "batchId": "020_b0004"
   }
 ]
