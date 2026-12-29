@@ -2752,5 +2752,203 @@
     "w": 10,
     "surface": "εὐθείων",
     "suggest": "εὐθείων"
+  },
+  {
+    "sentenceId": 2632,
+    "chapterLabel": "114",
+    "batchId": "027_b0013",
+    "note": "Incorrect accent on final syllable.",
+    "w": 9,
+    "surface": "δεήσεὼς",
+    "suggest": "δεήσεως"
+  },
+  {
+    "sentenceId": 2635,
+    "chapterLabel": "114",
+    "batchId": "027_b0013",
+    "note": "Missing ν.",
+    "w": 3,
+    "surface": "ὄομα",
+    "suggest": "ὄνομα"
+  },
+  {
+    "sentenceId": 2647,
+    "chapterLabel": "115",
+    "batchId": "027_b0013",
+    "note": "OCR substitution of υ for ν.",
+    "w": 5,
+    "surface": "θάυατος",
+    "suggest": "θάνατος"
+  },
+  {
+    "sentenceId": 2654,
+    "chapterLabel": "116",
+    "batchId": "027_b0013",
+    "note": "Final ν misread as υ.",
+    "w": 8,
+    "surface": "αὐτὸυ",
+    "suggest": "αὐτὸν"
+  },
+  {
+    "sentenceId": 2690,
+    "chapterLabel": "117",
+    "batchId": "027_b0013",
+    "note": "Extraneous χ.",
+    "w": 3,
+    "surface": "κυρίχῳ",
+    "suggest": "κυρίῳ"
+  },
+  {
+    "sentenceId": 2698,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Expected assimilated prefix ἐγ-.",
+    "w": 7,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς"
+  },
+  {
+    "sentenceId": 2701,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Initial κ misread as ὅ.",
+    "w": 2,
+    "surface": "ὅαρδίᾳ",
+    "suggest": "καρδίᾳ"
+  },
+  {
+    "sentenceId": 2703,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "ν misread for ο.",
+    "w": 1,
+    "surface": "εὐλνγητὸς",
+    "suggest": "εὐλογητὸς"
+  },
+  {
+    "sentenceId": 2718,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "σ misread for ο.",
+    "w": 12,
+    "surface": "μσυ",
+    "suggest": "μου"
+  },
+  {
+    "sentenceId": 2739,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Expected assimilated prefix ἐγ-.",
+    "w": 7,
+    "surface": "ἐνκαταλιμπανόντων",
+    "suggest": "ἐγκαταλιμπανόντων"
+  },
+  {
+    "sentenceId": 2740,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Likely σὰ modifying δικαιώματα, or omission of the copula ἐστιν in OCR.",
+    "w": 2,
+    "surface": "σάν",
+    "suggest": "σὰ"
+  },
+  {
+    "sentenceId": 2759,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Expected παιδείαν, instruction.",
+    "w": 3,
+    "surface": "παιδίαν",
+    "suggest": "παιδείαν"
+  },
+  {
+    "sentenceId": 2769,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Parallel dative with δικαιοσύνῃ.",
+    "w": 6,
+    "surface": "ἀληθεία",
+    "suggest": "ἀληθείᾳ"
+  },
+  {
+    "sentenceId": 2777,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Initial Π misread as ΙΙ; accent normalized.",
+    "w": 10,
+    "surface": "ΙΙαρεκάλεσάν",
+    "suggest": "παρεκάλεσάν"
+  },
+  {
+    "sentenceId": 2780,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Acute normalization.",
+    "w": 1,
+    "surface": "πόσαι",
+    "suggest": "πόσαι"
+  },
+  {
+    "sentenceId": 2780,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Missing rough breathing.",
+    "w": 2,
+    "surface": "όσαι",
+    "suggest": "ὅσαι"
+  },
+  {
+    "sentenceId": 2786,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "ο misread for ρ.",
+    "w": 2,
+    "surface": "βοαχὺ",
+    "suggest": "βραχὺ"
+  },
+  {
+    "sentenceId": 2786,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Missing accented vowel.",
+    "w": 3,
+    "surface": "συνετλεσάν",
+    "suggest": "συνετέλεσάν"
+  },
+  {
+    "sentenceId": 2787,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Expected assimilated prefix ἐγ-.",
+    "w": 4,
+    "surface": "ἐνκατέλειπον",
+    "suggest": "ἐγκατέλειπον"
+  },
+  {
+    "sentenceId": 2794,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Acute normalization.",
+    "w": 15,
+    "surface": "Κύριε",
+    "suggest": "Κύριε"
+  },
+  {
+    "sentenceId": 2822,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Corrupted ending; following σοῦ supplies the possessive.",
+    "w": 7,
+    "surface": "δικαιωμάπαου",
+    "suggest": "δικαιώματά"
+  },
+  {
+    "sentenceId": 2822,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Unemphatic possessive accent.",
+    "w": 8,
+    "surface": "σοῦ",
+    "suggest": "σου"
   }
 ]
