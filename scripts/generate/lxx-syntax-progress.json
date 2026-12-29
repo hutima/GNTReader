@@ -85,6 +85,17 @@
       "fallbacks": 0,
       "ocr_flags": 1025
     },
+    "wave6_014": {
+      "batches_completed": 9,
+      "words": 18303,
+      "total_tokens": 1143677,
+      "input_tokens": 570256,
+      "output_tokens": 573421,
+      "tokens_per_word": 62.49,
+      "retries": 3,
+      "fallbacks": 0,
+      "ocr_flags": 733
+    },
     "session_2026_12_28": {
       "token_cap": 6000000,
       "tokens_spent": 1402946,
@@ -101,11 +112,14 @@
     "target_waves": [
       [
         "014"
+      ],
+      [
+        "015"
       ]
     ],
     "token_cap": 3000000,
-    "tokens_spent": 1030282,
-    "status": "in progress: 014 slice 4 (8/9 batches, 664 OCR flags)"
+    "tokens_spent": 1143677,
+    "status": "in progress: 014 complete (733 OCR flags); continuing to 015 (1,856,323 tokens remaining)"
   },
   "completed_works": [
     {
@@ -175,34 +189,21 @@
       "batches": 11
     },
     {
+      "work": "014",
+      "name": "4 Kingdoms",
+      "words": 18303,
+      "batches": 9
+    },
+    {
       "work": "041",
       "name": "Jonah",
       "words": 1080,
       "batches": 2
     }
   ],
-  "partial_works": {
-    "014": {
-      "name": "4 Kingdoms",
-      "batches_completed": 8,
-      "est_batches": 9,
-      "total_tokens": 1030282,
-      "input_tokens": 516335,
-      "output_tokens": 513947,
-      "retries": 3,
-      "fallbacks": 0,
-      "ocr_flags": 664
-    }
-  },
-  "pending_works_count": 45,
+  "partial_works": {},
+  "pending_works_count": 44,
   "restart_waves": [
-    {
-      "works": [
-        "014"
-      ],
-      "est_batches": 9,
-      "est_words": 18303
-    },
     {
       "works": [
         "015"

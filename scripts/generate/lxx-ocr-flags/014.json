@@ -5974,5 +5974,626 @@
     "suggest": "ταῖς",
     "note": "Acute instead of grave accent",
     "batchId": "014_b0007"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "εἰδεν",
+    "suggest": "εἶδεν",
+    "note": "Wrong accent (acute instead of circumflex)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "23",
+    "w": 21,
+    "surface": "κατεκαυσεν",
+    "suggest": "κατέκαυσεν",
+    "note": "Missing accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "23",
+    "w": 26,
+    "surface": "εμιανεν",
+    "suggest": "ἐμίανεν",
+    "note": "Missing breathing and accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "23",
+    "w": 27,
+    "surface": "αυτο",
+    "suggest": "αὐτό",
+    "note": "Missing breathing and accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "23",
+    "w": 28,
+    "surface": "κοτα",
+    "suggest": "κατὰ",
+    "note": "Corrupted preposition (ο for α, missing accent)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "23",
+    "w": 29,
+    "surface": "το",
+    "suggest": "τὸ",
+    "note": "Missing accent (and noun ῥῆμα dropped)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "23",
+    "w": 40,
+    "surface": "Ἰ",
+    "suggest": "Ἰεροβοάμ",
+    "note": "Truncated proper noun",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1011,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Smooth breathing instead of grave accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1011,
+    "chapterLabel": "23",
+    "w": 21,
+    "surface": "οὑς",
+    "suggest": "οὓς",
+    "note": "Smooth breathing instead of rough breathing and grave accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1011,
+    "chapterLabel": "23",
+    "w": 22,
+    "surface": "ἐτ",
+    "suggest": "ἐτέλεσεν",
+    "note": "Truncated verb starting with ἐτ-",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1013,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "ο instead of α",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1013,
+    "chapterLabel": "23",
+    "w": 2,
+    "surface": "ἐρύσθησαν",
+    "suggest": "ἐρρύσθησαν",
+    "note": "Missing second ρ in aorist passive of ῥύομαι",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "23",
+    "w": 8,
+    "surface": "τοὐς",
+    "suggest": "τοὺς",
+    "note": "Smooth breathing instead of grave accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "23",
+    "w": 28,
+    "surface": "ἄ",
+    "suggest": "ἃ",
+    "note": "Smooth breathing and acute instead of rough breathing and grave accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1015,
+    "chapterLabel": "23",
+    "w": 2,
+    "surface": "ἐθυσάασεν",
+    "suggest": "ἐθυσίασεν",
+    "note": "α instead of ι in aorist of θυσιάζω",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1015,
+    "chapterLabel": "23",
+    "w": 21,
+    "surface": "αὐτα",
+    "suggest": "αὐτά",
+    "note": "Missing accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1020,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "ὄμοιος",
+    "suggest": "ὅμοιος",
+    "note": "Smooth breathing instead of rough breathing",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1020,
+    "chapterLabel": "23",
+    "w": 16,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1020,
+    "chapterLabel": "23",
+    "w": 31,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1021,
+    "chapterLabel": "23",
+    "w": 14,
+    "surface": "ὁργῇ",
+    "suggest": "ὀργῇ",
+    "note": "Rough breathing instead of smooth breathing",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1022,
+    "chapterLabel": "23",
+    "w": 8,
+    "surface": "ἀπὶ",
+    "suggest": "ἀπὸ",
+    "note": "Corrupted preposition ἀπὸ (ι for ο) after dropped verb ἀποστήσω",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1022,
+    "chapterLabel": "23",
+    "w": 19,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Smooth breathing instead of rough breathing",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1022,
+    "chapterLabel": "23",
+    "w": 27,
+    "surface": "εἰπον",
+    "suggest": "εἶπον",
+    "note": "Acute instead of circumflex accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1022,
+    "chapterLabel": "23",
+    "w": 38,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1025,
+    "chapterLabel": "23",
+    "w": 15,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "τους",
+    "suggest": "τοὺς",
+    "note": "Missing accent (bleed-through fragment)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "23",
+    "w": 2,
+    "surface": "γνωριστας",
+    "suggest": "γνωριστὰς",
+    "note": "Missing accent (bleed-through fragment)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "23",
+    "w": 3,
+    "surface": "τους",
+    "suggest": "τοὺς",
+    "note": "Missing accent (bleed-through fragment)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "τα",
+    "suggest": "τὰ",
+    "note": "Missing accent (bleed-through fragment)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "θεραειν",
+    "suggest": "θεραφεὶν",
+    "note": "Missing φ and accent (bleed-through fragment)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "23",
+    "w": 7,
+    "surface": "τα",
+    "suggest": "τὰ",
+    "note": "Missing accent (bleed-through fragment)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "23",
+    "w": 8,
+    "surface": "γη",
+    "suggest": "γῇ",
+    "note": "Missing accent and iota subscript (bleed-through fragment)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "23",
+    "w": 9,
+    "surface": "τη",
+    "suggest": "τῇ",
+    "note": "Missing accent and iota subscript (bleed-through fragment)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1030,
+    "chapterLabel": "23",
+    "w": 18,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Smooth breathing instead of grave accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1035,
+    "chapterLabel": "23",
+    "w": 24,
+    "surface": "Ἔδεὶλ",
+    "suggest": "Ἐδείλ",
+    "note": "Impossible double accentuation on one word",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1038,
+    "chapterLabel": "24",
+    "w": 11,
+    "surface": "ἡθέτησεν",
+    "suggest": "ἠθέτησεν",
+    "note": "Rough breathing instead of smooth breathing",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1039,
+    "chapterLabel": "24",
+    "w": 10,
+    "surface": "μονοζωνους",
+    "suggest": "μονοζώνους",
+    "note": "Missing accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1040,
+    "chapterLabel": "24",
+    "w": 11,
+    "surface": "τοῦ",
+    "suggest": "ἀπὸ",
+    "note": "Corrupted/duplicated τοῦ replacing ἀπὸ after dropped infinitive ἀποστῆσαι",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1041,
+    "chapterLabel": "24",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1043,
+    "chapterLabel": "24",
+    "w": 17,
+    "surface": "λὀγων",
+    "suggest": "λόγων",
+    "note": "Smooth breathing instead of acute accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1044,
+    "chapterLabel": "24",
+    "w": 9,
+    "surface": "ἐβασίεὶμ",
+    "suggest": "ἐβασίλευσεν Ἰωακείμ",
+    "note": "Corrupted/merged verb + proper noun (ἐβασίλευσεν Ἰωακείμ)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1046,
+    "chapterLabel": "24",
+    "w": 12,
+    "surface": "ἐβασἰλευσεν",
+    "suggest": "ἐβασίλευσεν",
+    "note": "Grave accent instead of acute accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1049,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "ε",
+    "suggest": "εἰσῆλθεν",
+    "note": "Truncated verb starting with ε-",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1053,
+    "chapterLabel": "24",
+    "w": 3,
+    "surface": "ὑκελείφθη",
+    "suggest": "ὑπελείφθη",
+    "note": "κ instead of π (and split tail at w:4)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1055,
+    "chapterLabel": "24",
+    "w": 6,
+    "surface": "ἀ",
+    "suggest": "ἀπήγαγεν",
+    "note": "Truncated verb starting with ἀ-",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1056,
+    "chapterLabel": "24",
+    "w": 17,
+    "surface": "πόλεμονν",
+    "suggest": "πόλεμον",
+    "note": "Doubled final ν",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1057,
+    "chapterLabel": "24",
+    "w": 4,
+    "surface": "βασι",
+    "suggest": "βασιλεὺς",
+    "note": "Truncated noun",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1057,
+    "chapterLabel": "24",
+    "w": 5,
+    "surface": "βαβυῶνοςαβυλῶνος",
+    "suggest": "Βαβυλῶνος",
+    "note": "Corrupted/duplicated proper noun",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1058,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "ἐβασίλευλευσεν",
+    "suggest": "ἐβασίλευσεν",
+    "note": "Duplicated syllable λευ",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1059,
+    "chapterLabel": "24",
+    "w": 14,
+    "surface": "ἐβασἱλευσεν",
+    "suggest": "ἐβασίλευσεν",
+    "note": "Grave accent instead of acute accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1060,
+    "chapterLabel": "24",
+    "w": 6,
+    "surface": "Ἰερεμόυ",
+    "suggest": "Ἰερεμίου",
+    "note": "Missing ι and misplaced accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1061,
+    "chapterLabel": "24",
+    "w": 5,
+    "surface": "ἐ",
+    "suggest": "ἐν",
+    "note": "Truncated preposition ἐν (with ὀφθαλμοῖς omitted)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1063,
+    "chapterLabel": "24",
+    "w": 7,
+    "surface": "Βαβυ",
+    "suggest": "Βαβυλῶνος",
+    "note": "Split word (first half of Βαβυλῶνος)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1070,
+    "chapterLabel": "25",
+    "w": 10,
+    "surface": "βασιλέα",
+    "suggest": "Βαβυλῶνος εἰς",
+    "note": "Corrupted dittography of word 9 replacing Βαβυλῶνος εἰς",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1072,
+    "chapterLabel": "25",
+    "w": 4,
+    "surface": "κίου",
+    "suggest": "Σεδεκίου",
+    "note": "Truncated proper noun",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1074,
+    "chapterLabel": "25",
+    "w": 17,
+    "surface": "Να",
+    "suggest": "Ναβουζαρδὰν",
+    "note": "Truncated proper noun",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1075,
+    "chapterLabel": "25",
+    "w": 15,
+    "surface": "Ἴερουσαλήμ",
+    "suggest": "Ἰερουσαλήμ",
+    "note": "Impossible double accentuation on one word",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1076,
+    "chapterLabel": "25",
+    "w": 10,
+    "surface": "πὁλει",
+    "suggest": "πόλει",
+    "note": "Rough breathing instead of acute accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1076,
+    "chapterLabel": "25",
+    "w": 14,
+    "surface": "οἱ",
+    "suggest": "οἳ",
+    "note": "Missing grave accent on relative pronoun (causing article parse)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1078,
+    "chapterLabel": "25",
+    "w": 25,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1082,
+    "chapterLabel": "25",
+    "w": 24,
+    "surface": "σακαχαρθαὶ",
+    "suggest": "σαβαχὰ καὶ",
+    "note": "Corrupted transliteration (for σαβαχὰ καὶ)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1085,
+    "chapterLabel": "25",
+    "w": 53,
+    "surface": "πὁλει",
+    "suggest": "πόλει",
+    "note": "Rough breathing instead of acute accent",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1087,
+    "chapterLabel": "25",
+    "w": 7,
+    "surface": "ἐ",
+    "suggest": "ἐθανάτωσεν",
+    "note": "Truncated verb starting with ἐ-",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1093,
+    "chapterLabel": "25",
+    "w": 9,
+    "surface": "Βασιλεῖ",
+    "suggest": "Βαβυλῶνος",
+    "note": "Corrupted proper noun repeating preceding noun βασιλεῖ",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1095,
+    "chapterLabel": "25",
+    "w": 6,
+    "surface": "ἐπέταξεν",
+    "suggest": "ἐπάταξεν",
+    "note": "Corrupted dittography of ἐπάταξεν (with words 6-8 repeating words 2-4)",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1096,
+    "chapterLabel": "25",
+    "w": 21,
+    "surface": "ἐφόβησαν",
+    "suggest": "ἐφοβήθησαν",
+    "note": "Missing -θη- in aorist passive of φοβέομαι",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1097,
+    "chapterLabel": "25",
+    "w": 28,
+    "surface": "τῷἐνιαυτῷ",
+    "suggest": "τῷ ἐνιαυτῷ",
+    "note": "Merged words missing space",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1097,
+    "chapterLabel": "25",
+    "w": 36,
+    "surface": "Ιουδακαὶ",
+    "suggest": "Ιουδα καὶ",
+    "note": "Merged words missing space",
+    "batchId": "014_b0008"
+  },
+  {
+    "sentenceId": 1100,
+    "chapterLabel": "25",
+    "w": 5,
+    "surface": "ἐστιατορεία",
+    "suggest": "ἑστιατορεία",
+    "note": "Smooth breathing instead of rough breathing",
+    "batchId": "014_b0008"
   }
 ]
