@@ -1,0 +1,317 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "Και",
+    "suggest": "Καὶ",
+    "note": "Missing accent.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 2,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "Λευείταις",
+    "suggest": "Λευίταις",
+    "note": "Incorrect dative spelling.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 3,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "ὤμῶν",
+    "suggest": "ὤμων",
+    "note": "Incorrect accentuation.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 4,
+    "chapterLabel": "1",
+    "w": 22,
+    "surface": "ὑμῶυ",
+    "suggest": "ὑμῶν",
+    "note": "Final nu misread as upsilon.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 6,
+    "chapterLabel": "1",
+    "w": 13,
+    "surface": "μόσχ",
+    "suggest": "μόσχους",
+    "note": "Word split across indices 13–14.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 6,
+    "chapterLabel": "1",
+    "w": 14,
+    "surface": "χους",
+    "suggest": "μόσχους",
+    "note": "Continuation of split word.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 7,
+    "chapterLabel": "1",
+    "w": 14,
+    "surface": "Λευείταις",
+    "suggest": "Λευίταις",
+    "note": "Incorrect dative spelling.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "ἡτοι",
+    "suggest": "ἥτοι",
+    "note": "Missing accent.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "w": 5,
+    "surface": "μασαν",
+    "suggest": "ἥτοιμασαν",
+    "note": "Likely split verb ἡτοίμασαν.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 18,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "πυλῶος",
+    "suggest": "πυλῶνος",
+    "note": "Likely corrupted genitive of πυλών.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "w": 28,
+    "surface": "βασλέως",
+    "suggest": "βασιλέως",
+    "note": "Missing iota.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 34,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "ἐναντιου",
+    "suggest": "ἐναντιοῦ",
+    "note": "Missing accent on imperative.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 45,
+    "chapterLabel": "1",
+    "w": 8,
+    "surface": "ἱστορουμέναων",
+    "suggest": "ἱστορουμένων",
+    "note": "Malformed genitive plural participle.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 45,
+    "chapterLabel": "1",
+    "w": 17,
+    "surface": "ἔν",
+    "suggest": "ἓν",
+    "note": "Incorrect accentuation.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 53,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "τʼ",
+    "suggest": "τὸν",
+    "note": "Likely truncated article in τὸν αὐτόν or τὸν αὐτόν context; surface appears corrupt.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 62,
+    "chapterLabel": "1",
+    "w": 12,
+    "surface": "ὸηθέντων",
+    "suggest": "ῥηθέντων",
+    "note": "Initial rho misread.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 62,
+    "chapterLabel": "1",
+    "w": 15,
+    "surface": "Ἰερεμίωυ",
+    "suggest": "Ἰερεμίου",
+    "note": "Malformed genitive proper name.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 65,
+    "chapterLabel": "1",
+    "w": 20,
+    "surface": "αὐτῦ",
+    "suggest": "αὐτοῦ",
+    "note": "Missing omicron in genitive pronoun.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "1",
+    "w": 8,
+    "surface": "περικυκλῶ",
+    "suggest": "περικύκλῳ",
+    "note": "Adverbial form normally written περικύκλῳ.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "1",
+    "w": 23,
+    "surface": "πάοτας",
+    "suggest": "πάντας",
+    "note": "Nu misread as omicron.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "1",
+    "w": 24,
+    "surface": "παρέδωκασ",
+    "suggest": "παρέδωκας",
+    "note": "Final sigma incorrectly represented.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 70,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "όομφαίας",
+    "suggest": "ῥομφαίας",
+    "note": "Initial rho misread.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 71,
+    "chapterLabel": "1",
+    "w": 38,
+    "surface": "συνπλήρωσιν",
+    "suggest": "συμπλήρωσιν",
+    "note": "Assimilated prefix spelling.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 72,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "Ιερσῶν",
+    "suggest": "Περσῶν",
+    "note": "Initial pi misread.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 72,
+    "chapterLabel": "2",
+    "w": 7,
+    "surface": "ῥήΒασιλεύοντος",
+    "suggest": "ῥήματος",
+    "note": "Merged fragments; word 8 supplies ending of ῥήματος, while Βασιλεύοντος appears intrusive.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 72,
+    "chapterLabel": "2",
+    "w": 7,
+    "surface": "ῥήΒασιλεύοντος",
+    "suggest": "ῥήματος βασιλεύοντος",
+    "note": "Merged words with displaced βασιλεύοντος; following 8 completes ῥήματος.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 72,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "ματος",
+    "suggest": "ῥήματος",
+    "note": "Continuation of split word.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "2",
+    "w": 5,
+    "surface": "κατασκηνώας",
+    "suggest": "κατασκηνῶν",
+    "note": "Malformed participle; expected present nominative singular.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 81,
+    "chapterLabel": "2",
+    "w": 20,
+    "surface": "βυ΄",
+    "suggest": "διακόσιαι",
+    "note": "Numeral appears corrupted; likely numeral notation.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 89,
+    "chapterLabel": "2",
+    "w": 23,
+    "surface": "κοί",
+    "suggest": "κοίλην",
+    "note": "Split adjective spanning words 23–24.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 89,
+    "chapterLabel": "2",
+    "w": 24,
+    "surface": "λην",
+    "suggest": "κοίλην",
+    "note": "Continuation of split adjective.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 100,
+    "chapterLabel": "3",
+    "w": 10,
+    "surface": "ἑτέ",
+    "suggest": "ἑτέρου",
+    "note": "Truncated comparative genitive.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 101,
+    "chapterLabel": "3",
+    "w": 1,
+    "surface": "ρου",
+    "suggest": "ἑτέρου",
+    "note": "Continuation of truncated word at end of S100.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 101,
+    "chapterLabel": "3",
+    "w": 1,
+    "surface": "ρου",
+    "suggest": "[?]",
+    "note": "Unclear truncated word; context insufficient for confident restoration.",
+    "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 101,
+    "chapterLabel": "3",
+    "w": 1,
+    "surface": "ρου",
+    "suggest": "καὶ",
+    "note": "Unaccented ρου is anomalous here; likely a corrupted clause-linking conjunction, though the correction is uncertain.",
+    "batchId": "017_b0000"
+  }
+]

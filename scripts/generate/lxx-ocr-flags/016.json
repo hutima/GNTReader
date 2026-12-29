@@ -3067,5 +3067,275 @@
     "suggest": "ἐγκατέλιπόν",
     "note": "Incorrect consonant before κ.",
     "batchId": "016_b0009"
+  },
+  {
+    "sentenceId": 986,
+    "chapterLabel": "35",
+    "w": 7,
+    "surface": "και",
+    "suggest": "καὶ",
+    "note": "Missing accent.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 986,
+    "chapterLabel": "35",
+    "w": 8,
+    "surface": "Ναθαναὴλἀδελφὸς",
+    "suggest": "Ναθαναὴλ ἀδελφὸς",
+    "note": "Merged words.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 986,
+    "chapterLabel": "35",
+    "w": 18,
+    "surface": "Λευειτῶν",
+    "suggest": "Λευιτῶν",
+    "note": "Likely spelling corruption.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1000,
+    "chapterLabel": "35",
+    "w": 30,
+    "surface": "εὺρεθεὶς",
+    "suggest": "εὑρεθεὶς",
+    "note": "Incorrect breathing.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1001,
+    "chapterLabel": "35",
+    "w": 3,
+    "surface": "ἐνγαστριμύθους",
+    "suggest": "ἐγγαστριμύθους",
+    "note": "Nasal assimilation before γ.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1001,
+    "chapterLabel": "35",
+    "w": 39,
+    "surface": "οὖ",
+    "suggest": "οὗ",
+    "note": "Relative adverb requires rough breathing.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1001,
+    "chapterLabel": "35",
+    "w": 41,
+    "surface": "Κελκείας",
+    "suggest": "Χελκείας",
+    "note": "Expected high priest's name.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1002,
+    "chapterLabel": "35",
+    "w": 36,
+    "surface": "ὅὶ",
+    "suggest": "οἱ",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1002,
+    "chapterLabel": "35",
+    "w": 37,
+    "surface": "ος",
+    "suggest": "ὅμοιος",
+    "note": "Truncated word; context suggests ὅμοιος.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1003,
+    "chapterLabel": "35",
+    "w": 10,
+    "surface": "μ",
+    "suggest": "μίσους",
+    "note": "Truncated word.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1004,
+    "chapterLabel": "35",
+    "w": 1,
+    "surface": "ἱλου",
+    "suggest": "αὐτοῦ",
+    "note": "Corrupt continuation of preceding genitive phrase.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1026,
+    "chapterLabel": "36",
+    "w": 17,
+    "surface": "καὶτὸ",
+    "suggest": "καὶ τὸ",
+    "note": "Merged words.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "36",
+    "w": 12,
+    "surface": "αραώ",
+    "suggest": "Φαραώ",
+    "note": "Missing initial letter.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1029,
+    "chapterLabel": "36",
+    "w": 1,
+    "surface": "Ὼν",
+    "suggest": "ὢν",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1039,
+    "chapterLabel": "36",
+    "w": 5,
+    "surface": "λόγί",
+    "suggest": "λόγοι",
+    "note": "Corrupt plural noun.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1039,
+    "chapterLabel": "36",
+    "w": 16,
+    "surface": "βιβ",
+    "suggest": "βιβλίῳ",
+    "note": "Truncated word.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1043,
+    "chapterLabel": "36",
+    "w": 1,
+    "surface": "Οκτὼ",
+    "suggest": "Ὀκτὼ",
+    "note": "Missing breathing.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1051,
+    "chapterLabel": "36",
+    "w": 7,
+    "surface": "καὶἐξουδενοῦντες",
+    "suggest": "καὶ ἐξουδενοῦντες",
+    "note": "Merged words.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1055,
+    "chapterLabel": "36",
+    "w": 5,
+    "surface": "οἴκοίυ",
+    "suggest": "οἴκου",
+    "note": "Corrupt genitive form.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1055,
+    "chapterLabel": "36",
+    "w": 6,
+    "surface": "θηοῦ",
+    "suggest": "θεοῦ",
+    "note": "Corrupt spelling.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1055,
+    "chapterLabel": "36",
+    "w": 17,
+    "surface": "τοῖς",
+    "suggest": "τοὺς",
+    "note": "Accusative article expected.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1055,
+    "chapterLabel": "36",
+    "w": 21,
+    "surface": "μεγιστάναων",
+    "suggest": "μεγιστάνων",
+    "note": "Extra vowel.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1055,
+    "chapterLabel": "36",
+    "w": 21,
+    "surface": "μεγιστάναναων",
+    "suggest": "μεγιστάνων",
+    "note": "Corrupt genitive plural ending.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1056,
+    "chapterLabel": "36",
+    "w": 21,
+    "surface": "ὡραίον",
+    "suggest": "ὡραῖον",
+    "note": "Incorrect accent.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1057,
+    "chapterLabel": "36",
+    "w": 8,
+    "surface": "ἤσαν",
+    "suggest": "ἦσαν",
+    "note": "Incorrect accent on imperfect of εἰμί.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1057,
+    "chapterLabel": "36",
+    "w": 20,
+    "surface": "πληραοθῆναι",
+    "suggest": "πληρωθῆναι",
+    "note": "Corrupt infinitive.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1057,
+    "chapterLabel": "36",
+    "w": 35,
+    "surface": "εῖς",
+    "suggest": "εἰς",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1057,
+    "chapterLabel": "36",
+    "w": 36,
+    "surface": "συνπλήρωσιν",
+    "suggest": "συμπλήρωσιν",
+    "note": "Likely spelling corruption.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1058,
+    "chapterLabel": "36",
+    "w": 35,
+    "surface": "Χερσῶν",
+    "suggest": "Περσῶν",
+    "note": "Incorrect initial letter.",
+    "batchId": "016_b0010"
+  },
+  {
+    "sentenceId": 1058,
+    "chapterLabel": "36",
+    "w": 41,
+    "surface": "Ἔδαωκέν",
+    "suggest": "Ἔδωκέν",
+    "note": "Extra vowel in verb.",
+    "batchId": "016_b0010"
   }
 ]
