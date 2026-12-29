@@ -3382,5 +3382,104 @@
     "w": 12,
     "surface": "ἀληθεία",
     "suggest": "ἀληθείᾳ"
+  },
+  {
+    "sentenceId": 3232,
+    "chapterLabel": "145",
+    "batchId": "027_b0016",
+    "note": "OCR corruption of future of αἰνέω.",
+    "w": 1,
+    "surface": "αἰὰέσω",
+    "suggest": "αἰνέσω"
+  },
+  {
+    "sentenceId": 3240,
+    "chapterLabel": "145",
+    "batchId": "027_b0016",
+    "note": "Context requires Κύριος, parallel to adjacent verses.",
+    "w": 1,
+    "surface": "Κύρος",
+    "suggest": "Κύριος"
+  },
+  {
+    "sentenceId": 3256,
+    "chapterLabel": "146",
+    "batchId": "027_b0016",
+    "note": "Young ravens; OCR omits letters.",
+    "w": 31,
+    "surface": "νοσοῖς",
+    "suggest": "νεοσσοῖς"
+  },
+  {
+    "sentenceId": 3259,
+    "chapterLabel": "147",
+    "batchId": "027_b0016",
+    "note": "Imperative of αἰνέω in parallel with Ἐπαίνει.",
+    "w": 5,
+    "surface": "αὔει",
+    "suggest": "αἴνει"
+  },
+  {
+    "sentenceId": 3272,
+    "chapterLabel": "148",
+    "batchId": "027_b0016",
+    "note": "Corrupted imperative of αἰνέω.",
+    "w": 1,
+    "surface": "αφωῖτε",
+    "suggest": "αἰνεῖτε"
+  },
+  {
+    "sentenceId": 3274,
+    "chapterLabel": "148",
+    "batchId": "027_b0016",
+    "note": "Corrupted imperative of αἰνέω.",
+    "w": 1,
+    "surface": "αἰοτεῖτε",
+    "suggest": "αἰνεῖτε"
+  },
+  {
+    "sentenceId": 3274,
+    "chapterLabel": "148",
+    "batchId": "027_b0016",
+    "note": "Corrupted third person plural imperative of αἰνέω.",
+    "w": 7,
+    "surface": "αγεσάτωσαν",
+    "suggest": "αἰνεσάτωσαν"
+  },
+  {
+    "sentenceId": 3281,
+    "chapterLabel": "148",
+    "batchId": "027_b0016",
+    "note": "Snow in the sequence of weather phenomena.",
+    "w": 1,
+    "surface": "χάν",
+    "suggest": "χιών"
+  },
+  {
+    "sentenceId": 3302,
+    "chapterLabel": "150",
+    "batchId": "027_b0016",
+    "note": "Feminine nominative of πᾶς.",
+    "w": 1,
+    "surface": "τᾶσα",
+    "suggest": "πᾶσα"
+  },
+  {
+    "sentenceId": 3310,
+    "chapterLabel": "151",
+    "batchId": "027_b0016",
+    "note": "Incorrect breathing in the aorist of αἴρω.",
+    "w": 7,
+    "surface": "ἤρέν",
+    "suggest": "ἦρέν"
+  },
+  {
+    "sentenceId": 3313,
+    "chapterLabel": "151",
+    "batchId": "027_b0016",
+    "note": "Incorrect breathing in the aorist first person of αἴρω.",
+    "w": 11,
+    "surface": "ἤρα",
+    "suggest": "ἦρα"
   }
 ]

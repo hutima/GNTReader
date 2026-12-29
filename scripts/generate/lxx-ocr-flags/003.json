@@ -1807,5 +1807,329 @@
     "suggest": "σου",
     "note": "Unstressed possessive normally unaccented.",
     "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 676,
+    "chapterLabel": "18",
+    "w": 20,
+    "surface": "ὒ",
+    "suggest": "ὑμῶν",
+    "note": "Corrupted pronoun before ἐν αὐτοῖς.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 676,
+    "chapterLabel": "18",
+    "w": 28,
+    "surface": "ὒμῶν",
+    "suggest": "ὑμῶν",
+    "note": "Incorrect initial breathing and accent.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 677,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 680,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "ποιήὑμῖν",
+    "suggest": "ποιήσετε ὑμῖν",
+    "note": "Merged and truncated verb and pronoun.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 686,
+    "chapterLabel": "19",
+    "w": 9,
+    "surface": "ἤια",
+    "suggest": "ἅγια",
+    "note": "Corrupted form of ἅγια.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 690,
+    "chapterLabel": "19",
+    "w": 1,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 700,
+    "chapterLabel": "19",
+    "w": 10,
+    "surface": "δικαιοσύνη",
+    "suggest": "δικαιοσύνῃ",
+    "note": "Dative required after ἐν.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 700,
+    "chapterLabel": "19",
+    "w": 13,
+    "surface": "πλησί",
+    "suggest": "πλησίον",
+    "note": "Word split across indices 13–14.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 704,
+    "chapterLabel": "19",
+    "w": 6,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 711,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "ἀπο",
+    "suggest": "ἀπό",
+    "note": "Incorrect accent; also syntactically suspect before θανοῦνται.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 716,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 716,
+    "chapterLabel": "19",
+    "w": 4,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 722,
+    "chapterLabel": "19",
+    "w": 4,
+    "surface": "θυγαατέρα",
+    "suggest": "θυγατέρα",
+    "note": "Duplicated alpha.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 724,
+    "chapterLabel": "19",
+    "w": 10,
+    "surface": "θοις",
+    "suggest": "θεοῖς",
+    "note": "Corrupted dative plural of θεός.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 730,
+    "chapterLabel": "19",
+    "w": 4,
+    "surface": "προσέλθῃ",
+    "suggest": "προσέλθῃ",
+    "note": "Form is third-person singular subjunctive; supplied parsing incorrectly says second person.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 732,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "προσήλυτοι",
+    "suggest": "προσήλυτοι",
+    "note": "Supplied parsing should be nominative plural.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 737,
+    "chapterLabel": "19",
+    "w": 3,
+    "surface": "πάντα",
+    "suggest": "πάντα",
+    "note": "Supplied parsing is inconsistent with masculine accusative singular agreement with νόμον.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 743,
+    "chapterLabel": "20",
+    "w": 20,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Dative pronoun requires iota subscript.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 744,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "ἐνγαστριμύθοις",
+    "suggest": "ἐγγαστριμύθοις",
+    "note": "Incorrect nasal spelling of ἐγγαστρίμυθος.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 756,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "λάβ",
+    "suggest": "λάβῃ",
+    "note": "Truncated subjunctive after ἐάν.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 762,
+    "chapterLabel": "20",
+    "w": 4,
+    "surface": "ἀπεκάλυ",
+    "suggest": "ἀπεκάλυψεν",
+    "note": "Verb split across indices 4–5.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 763,
+    "chapterLabel": "20",
+    "w": 24,
+    "surface": "αὔης",
+    "suggest": "αὐτῆς",
+    "note": "Corrupted feminine genitive pronoun.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 769,
+    "chapterLabel": "20",
+    "w": 2,
+    "surface": "ἀν’",
+    "suggest": "ἂν",
+    "note": "Conditional particle incorrectly written as elided preposition.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 777,
+    "chapterLabel": "20",
+    "w": 12,
+    "surface": "μέ",
+    "suggest": "μέσον",
+    "note": "Corrupted repetition of ἀνὰ μέσον.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 780,
+    "chapterLabel": "20",
+    "w": 8,
+    "surface": "αὐτῶν",
+    "suggest": "αὐτοῖς",
+    "note": "Context suggests dative, though the supplied form is a valid genitive.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 780,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "ἐνγαστρίμυθος",
+    "suggest": "ἐγγαστρίμυθος",
+    "note": "Incorrect nasal spelling.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 791,
+    "chapterLabel": "21",
+    "w": 12,
+    "surface": "πατμὸς",
+    "suggest": "πατρὸς",
+    "note": "Corrupted genitive of πατήρ.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 801,
+    "chapterLabel": "21",
+    "w": 6,
+    "surface": "κολοβόριν",
+    "suggest": "κολοβόριον",
+    "note": "Unusual form; likely corrupted adjective describing mutilation.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 801,
+    "chapterLabel": "21",
+    "w": 36,
+    "surface": "ὴ",
+    "suggest": "ἢ",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 802,
+    "chapterLabel": "21",
+    "w": 7,
+    "surface": "τᾶι",
+    "suggest": "τῷ",
+    "note": "Corrupted dative neuter article before infinitive.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 804,
+    "chapterLabel": "21",
+    "w": 15,
+    "surface": "ὦι",
+    "suggest": "ᾧ",
+    "note": "Corrupted relative pronoun.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 809,
+    "chapterLabel": "22",
+    "w": 33,
+    "surface": "ἦ",
+    "suggest": "ᾖ",
+    "note": "Subjunctive of εἰμί requires iota subscript.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 812,
+    "chapterLabel": "22",
+    "w": 9,
+    "surface": "ὧ",
+    "suggest": "ᾧ",
+    "note": "Dative relative pronoun requires iota subscript.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 812,
+    "chapterLabel": "22",
+    "w": 38,
+    "surface": "ἀν’",
+    "suggest": "ἂν",
+    "note": "Conditional particle incorrectly written as elided preposition.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 815,
+    "chapterLabel": "22",
+    "w": 1,
+    "surface": "θνγσιμαῖον",
+    "suggest": "θνησιμαῖον",
+    "note": "Corrupted word for an animal that died naturally.",
+    "batchId": "003_b0006"
+  },
+  {
+    "sentenceId": 818,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "βεβηλώσουσιν",
+    "suggest": "βεβηλώσωσιν",
+    "note": "Conditional ἐάν normally takes the subjunctive; supplied form is future indicative.",
+    "batchId": "003_b0006"
   }
 ]
