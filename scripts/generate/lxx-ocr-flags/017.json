@@ -313,5 +313,338 @@
     "suggest": "καὶ",
     "note": "Unaccented ρου is anomalous here; likely a corrupted clause-linking conjunction, though the correction is uncertain.",
     "batchId": "017_b0000"
+  },
+  {
+    "sentenceId": 113,
+    "chapterLabel": "3",
+    "w": 5,
+    "surface": "ῶς",
+    "suggest": "ὡς",
+    "note": "Missing initial breathing.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 117,
+    "chapterLabel": "3",
+    "w": 20,
+    "surface": "σ",
+    "suggest": "σπῶνται",
+    "note": "Apparently split verb.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 117,
+    "chapterLabel": "3",
+    "w": 21,
+    "surface": "πῶνται",
+    "suggest": "σπῶνται",
+    "note": "Continuation of split verb.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 117,
+    "chapterLabel": "3",
+    "w": 22,
+    "surface": "μαχαιρας",
+    "suggest": "μαχαίρας",
+    "note": "Missing accent.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 121,
+    "chapterLabel": "3",
+    "w": 3,
+    "surface": "οὕταως",
+    "suggest": "οὕτως",
+    "note": "Intrusive alpha.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 122,
+    "chapterLabel": "4",
+    "w": 16,
+    "surface": "ὑπερι",
+    "suggest": "ὑπερισχύουσιν",
+    "note": "Verb split across words 16–17.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 122,
+    "chapterLabel": "4",
+    "w": 17,
+    "surface": "σχύουσιν",
+    "suggest": "ὑπερισχύουσιν",
+    "note": "Continuation of split verb.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 122,
+    "chapterLabel": "4",
+    "w": 19,
+    "surface": "ἄνθραωποι",
+    "suggest": "ἄνθρωποι",
+    "note": "Intrusive alpha.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 127,
+    "chapterLabel": "4",
+    "w": 10,
+    "surface": "προνομεύσαωσιν",
+    "suggest": "προνομεύσωσιν",
+    "note": "Malformed subjunctive ending.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 142,
+    "chapterLabel": "4",
+    "w": 29,
+    "surface": "ἰσχύεις",
+    "suggest": "ἰσχύει",
+    "note": "Third-person singular expected.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 147,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "ἐνκαταλείπει",
+    "suggest": "ἐγκαταλείπει",
+    "note": "Assimilated prefix spelling.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "4",
+    "w": 7,
+    "surface": "ἡμάρτοσαν",
+    "suggest": "ἥμαρτον",
+    "note": "Irregular aorist plural form.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 174,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect final breathing.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 183,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "καὶνῦν",
+    "suggest": "καὶ νῦν",
+    "note": "Merged words.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 186,
+    "chapterLabel": "4",
+    "w": 14,
+    "surface": "Λβάνῳ",
+    "suggest": "Λιβάνῳ",
+    "note": "Missing iota in place name.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 203,
+    "chapterLabel": "5",
+    "w": 13,
+    "surface": "αἰ",
+    "suggest": "αἱ",
+    "note": "Incorrect breathing on article.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 213,
+    "chapterLabel": "5",
+    "w": 14,
+    "surface": "δισχλιοι",
+    "suggest": "δισχίλιοι",
+    "note": "Missing accent.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 235,
+    "chapterLabel": "5",
+    "w": 6,
+    "surface": "εἵκοσι",
+    "suggest": "εἴκοσι",
+    "note": "Incorrect breathing.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 237,
+    "chapterLabel": "5",
+    "w": 5,
+    "surface": "δύοΝειφεῖς",
+    "suggest": "δύο Νειφεῖς",
+    "note": "Merged numeral and name.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 238,
+    "chapterLabel": "5",
+    "w": 6,
+    "surface": "εἵκοσι",
+    "suggest": "εἴκοσι",
+    "note": "Incorrect breathing.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 241,
+    "chapterLabel": "5",
+    "w": 4,
+    "surface": "υοὶ",
+    "suggest": "υἱοὶ",
+    "note": "Missing iota and breathing.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "5",
+    "w": 3,
+    "surface": "ἠ",
+    "suggest": "ἠναντο",
+    "note": "Verb split across words 3–4.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "5",
+    "w": 4,
+    "surface": "ναντο",
+    "suggest": "ἠναντο",
+    "note": "Continuation of split verb.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 256,
+    "chapterLabel": "5",
+    "w": 18,
+    "surface": "ἱεραωσύνης",
+    "suggest": "ἱερωσύνης",
+    "note": "Intrusive alpha.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 257,
+    "chapterLabel": "5",
+    "w": 1,
+    "surface": "υρὶ",
+    "suggest": "υἱοὶ",
+    "note": "Likely corrupted genealogical formula.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 260,
+    "chapterLabel": "5",
+    "w": 16,
+    "surface": "ἕξήκοντα",
+    "suggest": "ἑξήκοντα",
+    "note": "Incorrect initial accent and breathing.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 264,
+    "chapterLabel": "5",
+    "w": 20,
+    "surface": "εδξαντο",
+    "suggest": "ἐδέξαντο",
+    "note": "Missing vowel and breathing.",
+    "batchId": "017_b0001"
+  },
+  {
+    "sentenceId": 267,
+    "chapterLabel": "5",
+    "w": 28,
+    "surface": "προσενέγκαι",
+    "suggest": "προσενεγκεῖν",
+    "note": "Unusual infinitive formation.",
+    "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 291,
+    "chapterLabel": "5",
+    "w": 19,
+    "surface": "δημαγογοῦντες",
+    "suggest": "δημαγωγοῦντες",
+    "note": "Likely vowel duplication.",
+    "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 294,
+    "chapterLabel": "6",
+    "w": 3,
+    "surface": "Ζροβαβὲλ",
+    "suggest": "Ζοροβαβὲλ",
+    "note": "Missing vowel in proper name.",
+    "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 307,
+    "chapterLabel": "6",
+    "w": 31,
+    "surface": "οἵκου",
+    "suggest": "οἴκου",
+    "note": "Incorrect breathing.",
+    "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 313,
+    "chapterLabel": "6",
+    "w": 32,
+    "surface": "οὖ",
+    "suggest": "οὗ",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 316,
+    "chapterLabel": "6",
+    "w": 47,
+    "surface": "ὑπαγορεύσαωσιν",
+    "suggest": "ὑπαγορεύσωσιν",
+    "note": "Extra alpha in subjunctive.",
+    "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 317,
+    "chapterLabel": "6",
+    "w": 9,
+    "surface": "γεγραμ",
+    "suggest": "γεγραμμένων",
+    "note": "Word split before following μένων.",
+    "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 321,
+    "chapterLabel": "7",
+    "w": 4,
+    "surface": "πὰ",
+    "suggest": "τὰ",
+    "note": "Likely misread article.",
+    "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 326,
+    "chapterLabel": "7",
+    "w": 8,
+    "surface": "ἐσπολισμένοι",
+    "suggest": "ἐστολισμένοι",
+    "note": "Likely consonant misrecognition.",
+    "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 326,
+    "chapterLabel": "7",
+    "w": 8,
+    "surface": "ἐσπολισμένοι",
+    "suggest": "ἐσπερισμένοι",
+    "note": "Uncertain participial form in OCR.",
+    "batchId": "017_b0002"
   }
 ]
