@@ -2158,5 +2158,347 @@
     "suggest": "γενεάς",
     "note": "",
     "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 716,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "οθὸρ",
+    "suggest": "Ἰοθὸρ",
+    "note": "Initial iota missing.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 719,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "Ηάροικος",
+    "suggest": "Πάροικος",
+    "note": "Initial eta misread for pi.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 724,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "εῖς",
+    "suggest": "εἰς",
+    "note": "Incorrect accent on preposition.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 729,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "οθὸρ",
+    "suggest": "Ἰοθὸρ",
+    "note": "Initial iota missing.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 730,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "συνΦαγεῖν",
+    "suggest": "συμφαγεῖν",
+    "note": "Incorrect internal capitalization and consonant assimilation.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 731,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "μυσῆς",
+    "suggest": "Μωυσῆς",
+    "note": "Corrupted proper name.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 734,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "πρωί",
+    "suggest": "πρωῒ",
+    "note": "Likely corrupted accentuation.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 736,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "συμβι",
+    "suggest": "συμβιβάζω",
+    "note": "First fragment of split verb.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 743,
+    "chapterLabel": "18",
+    "w": 26,
+    "surface": "δεδαδάρχους",
+    "suggest": "δεκαδάρχους",
+    "note": "Corrupted title for leaders of tens.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 749,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "ἐκκρίνοσαν",
+    "suggest": "ἐξέκρινον",
+    "note": "Likely corrupted imperfect of ἐκκρίνω; exact spelling uncertain.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 752,
+    "chapterLabel": "19",
+    "w": 13,
+    "surface": "παρεωέβαλεν",
+    "suggest": "παρεμβέβαλεν",
+    "note": "Corrupted compound verb, likely παρεμβέβαλεν.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 754,
+    "chapterLabel": "19",
+    "w": 14,
+    "surface": "ακὼβ",
+    "suggest": "Ἰακὼβ",
+    "note": "Initial iota missing.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 759,
+    "chapterLabel": "19",
+    "w": 14,
+    "surface": "σομεν",
+    "suggest": "ποιήσομεν",
+    "note": "Initial portion of verb missing.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 761,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "παραγί",
+    "suggest": "παραγίνομαι",
+    "note": "First fragment of split verb.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 769,
+    "chapterLabel": "19",
+    "w": 14,
+    "surface": "σάλ",
+    "suggest": "σάλπιγγες",
+    "note": "First fragment of split noun.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 772,
+    "chapterLabel": "19",
+    "w": 3,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 772,
+    "chapterLabel": "19",
+    "w": 4,
+    "surface": "λαὼ",
+    "suggest": "λαῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 773,
+    "chapterLabel": "19",
+    "w": 1,
+    "surface": "Ἐγέ",
+    "suggest": "Ἐγένετο",
+    "note": "First fragment of split verb.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 782,
+    "chapterLabel": "19",
+    "w": 19,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 793,
+    "chapterLabel": "20",
+    "w": 35,
+    "surface": "προσ",
+    "suggest": "προστάγματά",
+    "note": "First fragment of split noun.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 796,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "σαβ",
+    "suggest": "σαββάτων",
+    "note": "Truncated noun.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 799,
+    "chapterLabel": "20",
+    "w": 18,
+    "surface": "κατέ",
+    "suggest": "κατέπαυσεν",
+    "note": "First fragment of split verb.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 802,
+    "chapterLabel": "20",
+    "w": 2,
+    "surface": "σεῖς",
+    "suggest": "κλέψεις",
+    "note": "Likely truncated κλέψεις; initial κλ missing.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 805,
+    "chapterLabel": "20",
+    "w": 2,
+    "surface": "ψευδο",
+    "suggest": "ψευδομαρτυρήσεις",
+    "note": "First fragment of split verb.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 806,
+    "chapterLabel": "20",
+    "w": 2,
+    "surface": "ἔπι",
+    "suggest": "ἐπιθυμήσεις",
+    "note": "First fragment of verb continued in S807.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 808,
+    "chapterLabel": "20",
+    "w": 16,
+    "surface": "ούτε",
+    "suggest": "οὔτε",
+    "note": "Missing breathing and correct accent.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 813,
+    "chapterLabel": "20",
+    "w": 12,
+    "surface": "οὑ",
+    "suggest": "οὗ",
+    "note": "Incorrect accentuation of relative adverb.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "20",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Omicron misread for alpha.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "20",
+    "w": 16,
+    "surface": "Υμεῖς",
+    "suggest": "Ὑμεῖς",
+    "note": "Missing breathing.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "20",
+    "w": 21,
+    "surface": "οὐρανοῦλελάληκα",
+    "suggest": "οὐρανοῦ λελάληκα",
+    "note": "Two words merged.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 816,
+    "chapterLabel": "20",
+    "w": 1,
+    "surface": "Θυσια",
+    "suggest": "Θυσιαστήριον",
+    "note": "First fragment of split noun.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 827,
+    "chapterLabel": "21",
+    "w": 19,
+    "surface": "ἕλεν",
+    "suggest": "εἰς",
+    "note": "Likely corrupted preposition before θέρος; reading uncertain.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 828,
+    "chapterLabel": "21",
+    "w": 21,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 830,
+    "chapterLabel": "21",
+    "w": 6,
+    "surface": "αὐτῆςἣναὐτῷ",
+    "suggest": "αὐτῆς ἣν αὐτῷ",
+    "note": "Three words merged.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 837,
+    "chapterLabel": "21",
+    "w": 7,
+    "surface": "ἀπο",
+    "suggest": "ἀποκτεῖναι",
+    "note": "First fragment of split verb.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 841,
+    "chapterLabel": "21",
+    "w": 30,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Likely corrupted copula; reading uncertain.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 846,
+    "chapterLabel": "21",
+    "w": 18,
+    "surface": "ἐξεικονισμένον",
+    "suggest": "ἐξεικονισμένον",
+    "note": "Standard accent normalization.",
+    "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 848,
+    "chapterLabel": "21",
+    "w": 23,
+    "surface": "κατα",
+    "suggest": "καταύματος",
+    "note": "First fragment of split noun.",
+    "batchId": "002_b0005"
   }
 ]

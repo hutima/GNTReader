@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 108063,
-      "total_tokens": 8287055,
-      "input_tokens": 7496227,
-      "output_tokens": 696299,
+      "words": 109044,
+      "total_tokens": 8448862,
+      "input_tokens": 7647916,
+      "output_tokens": 706417,
       "unclassified": 94529,
-      "retries": 109,
-      "fallbacks": 57,
-      "ocr_flags": 2733,
+      "retries": 112,
+      "fallbacks": 58,
+      "ocr_flags": 2771,
       "slices": [
         [
           {
@@ -2530,13 +2530,62 @@
             "reasoning_output_tokens": 161,
             "total_tokens": 102934
           }
+        ],
+        [
+          {
+            "work": "002",
+            "batchId": "002_b0005",
+            "scan": true,
+            "pre": false,
+            "scan_words": 2110,
+            "ocr_flags": 38,
+            "retries": 0,
+            "input_tokens": 52808,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2541,
+            "reasoning_output_tokens": 36,
+            "total_tokens": 55349
+          },
+          {
+            "batchId": "026_ocr_b0000",
+            "work": "026",
+            "ok": true,
+            "total": 100,
+            "retries": 1,
+            "fix": 98,
+            "keep": 1,
+            "uncertain": 1,
+            "input_tokens": 37247,
+            "cached_input_tokens": 5376,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3509,
+            "reasoning_output_tokens": 123,
+            "total_tokens": 40756
+          },
+          {
+            "batchId": "025_b0002",
+            "work": "025",
+            "ok": true,
+            "sents": 46,
+            "words": 981,
+            "fallbacks": 1,
+            "retries": 2,
+            "ocr_flags": 0,
+            "input_tokens": 61634,
+            "cached_input_tokens": 14592,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 4068,
+            "reasoning_output_tokens": 468,
+            "total_tokens": 65702
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 49.62,
-      "ocr_tokens": 2924700,
-      "ocr_flags_reviewed": 3677,
-      "scan_words": 67436
+      "tokens_per_word": 49.78,
+      "ocr_tokens": 3020805,
+      "ocr_flags_reviewed": 3777,
+      "scan_words": 69546
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -2667,15 +2716,15 @@
     "wave_025": {
       "name": "3 Maccabees",
       "est_batches": 3,
-      "batches_completed": 2,
-      "words": 4079,
-      "total_tokens": 201520,
-      "input_tokens": 184105,
-      "output_tokens": 17415,
-      "retries": 4,
-      "fallbacks": 4,
+      "batches_completed": 3,
+      "words": 5060,
+      "total_tokens": 267222,
+      "input_tokens": 245739,
+      "output_tokens": 21483,
+      "retries": 6,
+      "fallbacks": 5,
       "ocr_flags": 11,
-      "tokens_per_word": 49.4
+      "tokens_per_word": 52.81
     }
   },
   "current_session": {
@@ -2716,20 +2765,20 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 8287055,
-    "status": "Uncapped session, slice 50 (3 worker results recorded). Partial: 025 2/3. Unstarted: 33. Next: 025_b0002, 026_b0000. Next-session default cap = 6,629,644.",
-    "next_session_default_cap": 6629644,
+    "tokens_spent": 8448862,
+    "status": "Uncapped session, slice 51 (3 worker results recorded). Partial: none. Unstarted: 33. Next: 026_b0000, 026_b0001. Next-session default cap = 6,759,089.",
+    "next_session_default_cap": 6759089,
     "workers": {
       "tagging": 1,
       "ocr": 2
     },
     "active_workers": [],
     "orchestrator": "codex-25946-a41518",
-    "updated_utc": "2026-12-29T23:23:40+00:00",
+    "updated_utc": "2026-12-29T23:25:27+00:00",
     "stage": "OCR before syntax from 024"
   },
   "ocr_review": {
-    "tokens_spent": 3413798,
+    "tokens_spent": 3509903,
     "books_reviewed": [
       "013",
       "014",
@@ -2744,9 +2793,10 @@
       "001",
       "024",
       "023",
-      "025"
+      "025",
+      "026"
     ],
-    "flags_reviewed": 4177,
+    "flags_reviewed": 4277,
     "corrections_applied": 574,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -2765,8 +2815,8 @@
       "023": 0,
       "024": 21,
       "025": 11,
-      "002": 240,
-      "026": 314
+      "002": 278,
+      "026": 214
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -2830,6 +2880,12 @@
         "fix": 123,
         "keep": 34,
         "uncertain": 5
+      },
+      "026": {
+        "fix": 98,
+        "keep": 1,
+        "uncertain": 1,
+        "unreviewed": 214
       }
     },
     "prior_review_budget_cap": 500000,
@@ -2895,7 +2951,7 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 2924700,
+    "current_session_tokens": 3020805,
     "next_review": [],
     "local_candidates": {
       "015": {
@@ -2949,6 +3005,10 @@
       "025": {
         "verses": 23,
         "rejected": 0
+      },
+      "026": {
+        "verses": 66,
+        "rejected": 1
       }
     },
     "older_scans": {
@@ -2958,9 +3018,9 @@
         "flags": 965
       },
       "002": {
-        "batches_completed": 5,
+        "batches_completed": 6,
         "est_batches": 12,
-        "flags": 240
+        "flags": 278
       }
     },
     "pre_syntax_scans": {
@@ -3170,32 +3230,24 @@
       "words": 11850,
       "batches": 6,
       "ocr_review": "pending"
+    },
+    {
+      "work": "025",
+      "name": "3 Maccabees",
+      "words": 5060,
+      "batches": 3,
+      "ocr_review": "pending"
     }
   ],
-  "partial_works": {
-    "025": {
-      "name": "3 Maccabees",
-      "est_batches": 3,
-      "batches_completed": 2,
-      "words": 4079,
-      "total_tokens": 201520,
-      "input_tokens": 184105,
-      "output_tokens": 17415,
-      "retries": 4,
-      "fallbacks": 4,
-      "ocr_flags": 11,
-      "tokens_per_word": 49.4
-    }
-  },
-  "pending_works_count": 34,
+  "partial_works": {},
+  "pending_works_count": 33,
   "restart_waves": [
     {
       "works": [
-        "025",
         "026"
       ],
-      "est_batches": 7,
-      "est_words": 12952
+      "est_batches": 4,
+      "est_words": 7892
     },
     {
       "works": [
