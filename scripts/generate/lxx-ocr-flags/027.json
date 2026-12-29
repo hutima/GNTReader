@@ -1852,5 +1852,284 @@
     "w": 5,
     "surface": "ὐπερ",
     "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1842,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Extra α in future passive form.",
+    "w": 14,
+    "surface": "σαωθησόμεθα",
+    "suggest": "σωθησόμεθα"
+  },
+  {
+    "sentenceId": 1852,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Corrupted noun for wild boar.",
+    "w": 7,
+    "surface": "ὄυος",
+    "suggest": "ὗς"
+  },
+  {
+    "sentenceId": 1853,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Corrupted imperative of ἐπιβλέπω.",
+    "w": 7,
+    "surface": "ἐπίύκβλεψον",
+    "suggest": "ἐπίβλεψον"
+  },
+  {
+    "sentenceId": 1857,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Missing breathing and accent on relative pronoun.",
+    "w": 13,
+    "surface": "ὁν",
+    "suggest": "ὃν"
+  },
+  {
+    "sentenceId": 1857,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Corrupted aorist form.",
+    "w": 14,
+    "surface": "ἐκραταίαοσας",
+    "suggest": "ἐκραταίωσας"
+  },
+  {
+    "sentenceId": 1860,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "OCR corruption of πρόσωπον.",
+    "w": 11,
+    "surface": "πρόσαοπόν",
+    "suggest": "πρόσωπόν"
+  },
+  {
+    "sentenceId": 1861,
+    "chapterLabel": "80",
+    "batchId": "027_b0009",
+    "note": "Missing accent.",
+    "w": 3,
+    "surface": "τελος",
+    "suggest": "τέλος"
+  },
+  {
+    "sentenceId": 1861,
+    "chapterLabel": "80",
+    "batchId": "027_b0009",
+    "note": "Incorrect breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1877,
+    "chapterLabel": "80",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent on genitive plural.",
+    "w": 8,
+    "surface": "καρδιών",
+    "suggest": "καρδιῶν"
+  },
+  {
+    "sentenceId": 1879,
+    "chapterLabel": "80",
+    "batchId": "027_b0009",
+    "note": "Accusative singular required after εἰς τὸν.",
+    "w": 13,
+    "surface": "αἰῶναι",
+    "suggest": "αἰῶνα"
+  },
+  {
+    "sentenceId": 1884,
+    "chapterLabel": "81",
+    "batchId": "027_b0009",
+    "note": "OCR substitution in accusative of πένης.",
+    "w": 7,
+    "surface": "πέυητα",
+    "suggest": "πένητα"
+  },
+  {
+    "sentenceId": 1888,
+    "chapterLabel": "81",
+    "batchId": "027_b0009",
+    "note": "Missing τ in future passive ending.",
+    "w": 1,
+    "surface": "σαλευθήσοναι",
+    "suggest": "σαλευθήσονται"
+  },
+  {
+    "sentenceId": 1889,
+    "chapterLabel": "81",
+    "batchId": "027_b0009",
+    "note": "Misplaced breathing and accent.",
+    "w": 7,
+    "surface": "Υψἰστου",
+    "suggest": "Ὑψίστου"
+  },
+  {
+    "sentenceId": 1904,
+    "chapterLabel": "82",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent on genitive.",
+    "w": 4,
+    "surface": "πρόσωπου",
+    "suggest": "προσώπου"
+  },
+  {
+    "sentenceId": 1910,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Incorrect breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1919,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Standard spelling without μ before ψ.",
+    "w": 6,
+    "surface": "ἀντίλημψις",
+    "suggest": "ἀντίληψις"
+  },
+  {
+    "sentenceId": 1923,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Corrupted genitive plural.",
+    "w": 5,
+    "surface": "δυνάμεαον",
+    "suggest": "δυνάμεων"
+  },
+  {
+    "sentenceId": 1924,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "φ misread for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1925,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Extra α in πρόσωπον.",
+    "w": 10,
+    "surface": "πρόσαωπον",
+    "suggest": "πρόσωπον"
+  },
+  {
+    "sentenceId": 1928,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent and breathing on conjunction.",
+    "w": 1,
+    "surface": "ὄτι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 1960,
+    "chapterLabel": "85",
+    "batchId": "027_b0009",
+    "note": "Incorrect breathing and accent on participle.",
+    "w": 6,
+    "surface": "ποιὥν",
+    "suggest": "ποιῶν"
+  },
+  {
+    "sentenceId": 1971,
+    "chapterLabel": "86",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent on contracted verb.",
+    "w": 1,
+    "surface": "ἀγαπᾄ",
+    "suggest": "ἀγαπᾷ"
+  },
+  {
+    "sentenceId": 1978,
+    "chapterLabel": "86",
+    "batchId": "027_b0009",
+    "note": "Extra α in perfect participle genitive plural.",
+    "w": 10,
+    "surface": "γεγενημέναων",
+    "suggest": "γεγενημένων"
+  },
+  {
+    "sentenceId": 1982,
+    "chapterLabel": "87",
+    "batchId": "027_b0009",
+    "note": "Incorrect breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1993,
+    "chapterLabel": "87",
+    "batchId": "027_b0009",
+    "note": "Corrupted vowel sequence in noun.",
+    "w": 10,
+    "surface": "μετεαορισμοὺς",
+    "suggest": "μετεωρισμοὺς"
+  },
+  {
+    "sentenceId": 2011,
+    "chapterLabel": "87",
+    "batchId": "027_b0009",
+    "note": "Extra α in ταλαιπωρίας.",
+    "w": 10,
+    "surface": "ταλαιπαωρίας",
+    "suggest": "ταλαιπωρίας"
+  },
+  {
+    "sentenceId": 2018,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "φ misread for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 2021,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent on genitive singular.",
+    "w": 8,
+    "surface": "θεοὺ",
+    "suggest": "θεοῦ"
+  },
+  {
+    "sentenceId": 2023,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "Expected adverbial dative meaning around.",
+    "w": 7,
+    "surface": "περικυκλῶ",
+    "suggest": "περικύκλῳ"
+  },
+  {
+    "sentenceId": 2024,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "Dative pronoun expected with ὅμοιος.",
+    "w": 8,
+    "surface": "σος",
+    "suggest": "σοι"
+  },
+  {
+    "sentenceId": 2029,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "Extra α in πλήρωμα.",
+    "w": 5,
+    "surface": "πλήραωμα",
+    "suggest": "πλήρωμα"
   }
 ]

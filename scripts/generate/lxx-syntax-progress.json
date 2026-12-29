@@ -122,13 +122,13 @@
     },
     "session_2026_12_29_luna": {
       "words": 116922,
-      "total_tokens": 9852396,
-      "input_tokens": 8952372,
-      "output_tokens": 805495,
+      "total_tokens": 9937438,
+      "input_tokens": 9032618,
+      "output_tokens": 810291,
       "unclassified": 94529,
-      "retries": 120,
+      "retries": 121,
       "fallbacks": 60,
-      "ocr_flags": 3391,
+      "ocr_flags": 3422,
       "slices": [
         [
           {
@@ -3036,13 +3036,46 @@
             "reasoning_output_tokens": 90,
             "total_tokens": 36542
           }
+        ],
+        [
+          {
+            "batchId": "002_ocr_b0006",
+            "work": "002",
+            "ok": true,
+            "total": 63,
+            "retries": 1,
+            "fix": 51,
+            "keep": 11,
+            "uncertain": 1,
+            "input_tokens": 30411,
+            "cached_input_tokens": 11008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2127,
+            "reasoning_output_tokens": 106,
+            "total_tokens": 32538
+          },
+          {
+            "work": "027",
+            "batchId": "027_b0009",
+            "scan": true,
+            "pre": true,
+            "scan_words": 1927,
+            "ocr_flags": 31,
+            "retries": 0,
+            "input_tokens": 49835,
+            "cached_input_tokens": 11008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2669,
+            "reasoning_output_tokens": 37,
+            "total_tokens": 52504
+          }
         ]
       ],
       "model": "gpt-6-luna",
       "tokens_per_word": 49.39,
-      "ocr_tokens": 4077839,
-      "ocr_flags_reviewed": 4591,
-      "scan_words": 100256
+      "ocr_tokens": 4162881,
+      "ocr_flags_reviewed": 4654,
+      "scan_words": 102183
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -3238,20 +3271,20 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 9852396,
-    "status": "Uncapped session, slice 63 (2 worker results recorded). Partial: none. Unstarted: 32. Next: 027_b0000, 027_b0001. Next-session default cap = 7,881,916.",
-    "next_session_default_cap": 7881916,
+    "tokens_spent": 9937438,
+    "status": "Uncapped session, slice 64 (2 worker results recorded). Partial: none. Unstarted: 32. Next: 027_b0000, 027_b0001. Next-session default cap = 7,949,950.",
+    "next_session_default_cap": 7949950,
     "workers": {
       "tagging": 1,
       "ocr": 2
     },
     "active_workers": [],
     "orchestrator": "codex-25946-a41518",
-    "updated_utc": "2026-12-29T23:48:39+00:00",
+    "updated_utc": "2026-12-29T23:49:50+00:00",
     "stage": "OCR before syntax from 024"
   },
   "ocr_review": {
-    "tokens_spent": 4566937,
+    "tokens_spent": 4651979,
     "books_reviewed": [
       "013",
       "014",
@@ -3270,7 +3303,7 @@
       "026",
       "002"
     ],
-    "flags_reviewed": 5091,
+    "flags_reviewed": 5154,
     "corrections_applied": 833,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -3289,9 +3322,9 @@
       "023": 0,
       "024": 21,
       "025": 11,
-      "002": 63,
+      "002": 0,
       "026": 29,
-      "027": 206
+      "027": 237
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -3357,10 +3390,9 @@
         "uncertain": 5
       },
       "002": {
-        "fix": 527,
-        "uncertain": 26,
-        "keep": 47,
-        "unreviewed": 63
+        "fix": 578,
+        "uncertain": 27,
+        "keep": 58
       }
     },
     "prior_review_budget_cap": 500000,
@@ -3426,7 +3458,7 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 4077839,
+    "current_session_tokens": 4162881,
     "next_review": [],
     "local_candidates": {
       "015": {
@@ -3486,7 +3518,7 @@
         "rejected": 2
       },
       "002": {
-        "verses": 346,
+        "verses": 368,
         "rejected": 49
       }
     },
@@ -3519,9 +3551,9 @@
         "flags": 314
       },
       "027": {
-        "batches_completed": 9,
+        "batches_completed": 10,
         "est_batches": 17,
-        "flags": 206
+        "flags": 237
       }
     },
     "pre_syntax_ready": {
@@ -3579,7 +3611,7 @@
       "name": "Exodus",
       "words": 24390,
       "batches": 12,
-      "ocr_review": "partial"
+      "ocr_review": "reviewed"
     },
     {
       "work": "003",
