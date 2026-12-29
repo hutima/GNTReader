@@ -124,5 +124,284 @@
     "suggest": "ἐκδικήσατε",
     "note": "Missing accent.",
     "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 176,
+    "chapterLabel": "3",
+    "w": 8,
+    "surface": "συνἀντησιν",
+    "suggest": "συνάντησιν",
+    "note": "Misplaced breathing and accent.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 178,
+    "chapterLabel": "3",
+    "w": 6,
+    "surface": "συνκλεισθῆναι",
+    "suggest": "συγκλεισθῆναι",
+    "note": "Expected συγ- before κ.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 191,
+    "chapterLabel": "3",
+    "w": 11,
+    "surface": "θμμῷ",
+    "suggest": "θυμῷ",
+    "note": "Corrupt spelling of θυμῷ.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 197,
+    "chapterLabel": "3",
+    "w": 8,
+    "surface": "ἡνερῶν",
+    "suggest": "ἡμερῶν",
+    "note": "Likely OCR confusion in ἀφ᾿ ἡμερῶν τῶν πρώτων.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "3",
+    "w": 2,
+    "surface": "εὐλαβήθὴ",
+    "suggest": "εὐλαβήθη",
+    "note": "Incorrect final accent.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "3",
+    "w": 19,
+    "surface": "δα",
+    "suggest": "δαψιλεῖ",
+    "note": "Split OCR corruption with following word.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "3",
+    "w": 20,
+    "surface": "ιλῃ",
+    "suggest": "δαψιλεῖ",
+    "note": "Continuation of split adjective.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 201,
+    "chapterLabel": "3",
+    "w": 16,
+    "surface": "ὦν",
+    "suggest": "ὧν",
+    "note": "Relative genitive requires rough breathing and circumflex.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 205,
+    "chapterLabel": "3",
+    "w": 13,
+    "surface": "φίλὼν",
+    "suggest": "φίλων",
+    "note": "Incorrect accent on genitive plural.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 214,
+    "chapterLabel": "3",
+    "w": 2,
+    "surface": "ἐπέγναωσαν",
+    "suggest": "ἐπέγνωσαν",
+    "note": "Corrupt aorist spelling.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "3",
+    "w": 7,
+    "surface": "ἐτοίμους",
+    "suggest": "ἑτοίμους",
+    "note": "Missing rough breathing.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 219,
+    "chapterLabel": "3",
+    "w": 13,
+    "surface": "τοῖε",
+    "suggest": "τοῖς",
+    "note": "Dative plural article.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 221,
+    "chapterLabel": "3",
+    "w": 4,
+    "surface": "ἤλθοσαν",
+    "suggest": "ἦλθον",
+    "note": "Unusual corrupt aorist form.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 223,
+    "chapterLabel": "3",
+    "w": 8,
+    "surface": "ὦν",
+    "suggest": "ὧν",
+    "note": "Relative genitive breathing.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 223,
+    "chapterLabel": "3",
+    "w": 13,
+    "surface": "ὁμοιώματὰ",
+    "suggest": "ὁμοιώματα",
+    "note": "Incorrect final accent.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 226,
+    "chapterLabel": "3",
+    "w": 9,
+    "surface": "ποιήσαρμεν",
+    "suggest": "ποιήσωμεν",
+    "note": "Corrupt deliberative subjunctive.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 234,
+    "chapterLabel": "3",
+    "w": 6,
+    "surface": "παρενεβάλοσαν",
+    "suggest": "παρενέβαλον",
+    "note": "Corrupt aorist plural form.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 235,
+    "chapterLabel": "3",
+    "w": 6,
+    "surface": "γενέσθε",
+    "suggest": "γένεσθε",
+    "note": "Incorrect imperative accent.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 245,
+    "chapterLabel": "4",
+    "w": 8,
+    "surface": "ἠββούλοντο",
+    "suggest": "ἐβούλοντο",
+    "note": "Corrupt augment and doubled consonant.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 252,
+    "chapterLabel": "4",
+    "w": 9,
+    "surface": "ἴδαν",
+    "suggest": "εἶδαν",
+    "note": "Likely corrupt augment of ὁράω.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 257,
+    "chapterLabel": "4",
+    "w": 3,
+    "surface": "Ἰούδου",
+    "suggest": "Ἰούδα",
+    "note": "Genitive of the proper name.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 258,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "ἐνπυρίζουσιν",
+    "suggest": "ἐμπυρίζουσιν",
+    "note": "Expected assimilation before π.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 267,
+    "chapterLabel": "4",
+    "w": 13,
+    "surface": "ἵππονο",
+    "suggest": "ἵππον",
+    "note": "Extra final ο.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 269,
+    "chapterLabel": "4",
+    "w": 26,
+    "surface": "Δαυείδ",
+    "suggest": "Δαυίδ",
+    "note": "Likely vowel transcription error.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "σύνκλεισον",
+    "suggest": "σύγκλεισον",
+    "note": "Expected assimilation before κ.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "ἀγαπώνταων",
+    "suggest": "ἀγαπώντων",
+    "note": "Corrupt participial ending.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "4",
+    "w": 7,
+    "surface": "αἰνεσάτωσάν",
+    "suggest": "αἰνεσάτωσαν",
+    "note": "Incorrect final accent.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 274,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "ἰδῲν",
+    "suggest": "ἰδὼν",
+    "note": "Incorrect accent.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 288,
+    "chapterLabel": "4",
+    "w": 9,
+    "surface": "οἰκου",
+    "suggest": "οἴκου",
+    "note": "Missing accent on genitive singular.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 290,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "ἅγιὰ",
+    "suggest": "ἅγια",
+    "note": "Incorrect accent.",
+    "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 293,
+    "chapterLabel": "4",
+    "w": 2,
+    "surface": "ἐφαίνοσαν",
+    "suggest": "ἐφαίνοντο",
+    "note": "Corrupt imperfect form.",
+    "batchId": "023_b0001"
   }
 ]
