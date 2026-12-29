@@ -1186,5 +1186,365 @@
     "w": 1,
     "surface": "διαψαλμα",
     "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1453,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Spelling of ἀνδρεία.",
+    "w": 10,
+    "surface": "ἀνδρίᾳ",
+    "suggest": "ἀνδρείᾳ"
+  },
+  {
+    "sentenceId": 1461,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "διαψαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1470,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Likely OCR substitution in σωτηρίων.",
+    "w": 7,
+    "surface": "σαντηρίων",
+    "suggest": "σωτηρίων"
+  },
+  {
+    "sentenceId": 1472,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Missing accent.",
+    "w": 14,
+    "surface": "θανατου",
+    "suggest": "θανάτου"
+  },
+  {
+    "sentenceId": 1479,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Final μ appears missing from the proper name.",
+    "w": 13,
+    "surface": "Νεφθαλεί",
+    "suggest": "Νεφθαλείμ"
+  },
+  {
+    "sentenceId": 1480,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Likely υ/ν OCR confusion.",
+    "w": 1,
+    "surface": "ἔυτειλαι",
+    "suggest": "ἔντειλαι"
+  },
+  {
+    "sentenceId": 1480,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Corrupted imperative of δυναμόω.",
+    "w": 6,
+    "surface": "δυνάμαοσον",
+    "suggest": "δυνάμωσον"
+  },
+  {
+    "sentenceId": 1488,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Duplicated α and misplaced accent.",
+    "w": 1,
+    "surface": "διαάψαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1498,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Likely ο/ω confusion in the plural verb form.",
+    "w": 6,
+    "surface": "εἰσήλθοσαν",
+    "suggest": "εἰσήλθωσαν"
+  },
+  {
+    "sentenceId": 1521,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Likely incorrect consonant sequence in the imperative of συνέχω.",
+    "w": 11,
+    "surface": "συνσχέτω",
+    "suggest": "συσχέτω"
+  },
+  {
+    "sentenceId": 1523,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Corrupted conjunction preceding θλίβομαι.",
+    "w": 10,
+    "surface": "ξτὶ",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 1532,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Likely υ/ν confusion in νῶτον.",
+    "w": 3,
+    "surface": "υῶτον",
+    "suggest": "νῶτον"
+  },
+  {
+    "sentenceId": 1532,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Assimilated prefix of συγκάμπτω.",
+    "w": 7,
+    "surface": "σύνκαμψον",
+    "suggest": "σύγκαμψον"
+  },
+  {
+    "sentenceId": 1540,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Extra α in σωτηρία.",
+    "w": 8,
+    "surface": "σαωτηρία",
+    "suggest": "σωτηρία"
+  },
+  {
+    "sentenceId": 1540,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Duplicated α and misplaced accent.",
+    "w": 12,
+    "surface": "ἀντελαάβετό",
+    "suggest": "ἀντελάβετό"
+  },
+  {
+    "sentenceId": 1548,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Incorrect breathing and accent.",
+    "w": 1,
+    "surface": "Είς",
+    "suggest": "Εἰς"
+  },
+  {
+    "sentenceId": 1549,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Likely γ/ν confusion in ἀνάμνησιν.",
+    "w": 4,
+    "surface": "ἀγάμνησιν",
+    "suggest": "ἀνάμνησιν"
+  },
+  {
+    "sentenceId": 1552,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "First part of a split participle.",
+    "w": 8,
+    "surface": "βουλό",
+    "suggest": "βουλόμενοί"
+  },
+  {
+    "sentenceId": 1552,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Second part of split βουλόμενοί; combine with preceding word.",
+    "w": 9,
+    "surface": "μενοί",
+    "suggest": "βουλόμενοί"
+  },
+  {
+    "sentenceId": 1553,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Missing circumflex on the interjection.",
+    "w": 7,
+    "surface": "Εὐγε",
+    "suggest": "Εὖγε"
+  },
+  {
+    "sentenceId": 1554,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "First part of split participle.",
+    "w": 8,
+    "surface": "ζη",
+    "suggest": "ζητοῦντες"
+  },
+  {
+    "sentenceId": 1554,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Second part of split participle; combine with preceding word.",
+    "w": 9,
+    "surface": "τοῦντές",
+    "suggest": "ζητοῦντες"
+  },
+  {
+    "sentenceId": 1554,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "First part of split participle.",
+    "w": 19,
+    "surface": "ἀγα",
+    "suggest": "ἀγαπῶντες"
+  },
+  {
+    "sentenceId": 1554,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Second part of split participle; combine with preceding word.",
+    "w": 20,
+    "surface": "πῶντες",
+    "suggest": "ἀγαπῶντες"
+  },
+  {
+    "sentenceId": 1555,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Corrupted first-person pronoun.",
+    "w": 1,
+    "surface": "ἐγὰ",
+    "suggest": "ἐγὼ"
+  },
+  {
+    "sentenceId": 1574,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Incorrect prefix consonant before κ.",
+    "w": 8,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς"
+  },
+  {
+    "sentenceId": 1576,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Incorrect prefix consonant before κ.",
+    "w": 14,
+    "surface": "ἐνκατέλιπεν",
+    "suggest": "ἐγκατέλιπεν"
+  },
+  {
+    "sentenceId": 1582,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "OCR corruption of σωτηρίαν.",
+    "w": 12,
+    "surface": "σαοτηρίαν",
+    "suggest": "σωτηρίαν"
+  },
+  {
+    "sentenceId": 1584,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Extra initial η.",
+    "w": 1,
+    "surface": "ηἰσελεύσομαι",
+    "suggest": "εἰσελεύσομαι"
+  },
+  {
+    "sentenceId": 1586,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Duplicated α in θαυμάσιά.",
+    "w": 13,
+    "surface": "θαυμαάσιά",
+    "suggest": "θαυμάσιά"
+  },
+  {
+    "sentenceId": 1587,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Incorrect prefix consonant before κ.",
+    "w": 4,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς"
+  },
+  {
+    "sentenceId": 1594,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "OCR corruption of δικαιοσύνην.",
+    "w": 12,
+    "surface": "δικαιοσύυην",
+    "suggest": "δικαιοσύνην"
+  },
+  {
+    "sentenceId": 1595,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Likely ω misread as αο.",
+    "w": 25,
+    "surface": "πταοχούς",
+    "suggest": "πτωχούς"
+  },
+  {
+    "sentenceId": 1597,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Extra α in genitive plural.",
+    "w": 6,
+    "surface": "πενήταων",
+    "suggest": "πενήτων"
+  },
+  {
+    "sentenceId": 1598,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Incorrect nasal assimilation and accent.",
+    "w": 2,
+    "surface": "συνπαραμενεί",
+    "suggest": "συμπαραμενεῖ"
+  },
+  {
+    "sentenceId": 1606,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Two merged words.",
+    "w": 12,
+    "surface": "βοηθόςφείσεται",
+    "suggest": "βοηθός φείσεται"
+  },
+  {
+    "sentenceId": 1618,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Corrupted initial letters of ὕμνοι.",
+    "w": 3,
+    "surface": "δμνοι",
+    "suggest": "ὕμνοι"
+  },
+  {
+    "sentenceId": 1626,
+    "chapterLabel": "72",
+    "batchId": "027_b0007",
+    "note": "Likely missing augment ἐ.",
+    "w": 1,
+    "surface": "δενοήθησαν",
+    "suggest": "ἐδενοήθησαν"
+  },
+  {
+    "sentenceId": 1633,
+    "chapterLabel": "72",
+    "batchId": "027_b0007",
+    "note": "OCR corruption of the dative of γενεά.",
+    "w": 7,
+    "surface": "γεωεᾷ",
+    "suggest": "γενεᾷ"
+  },
+  {
+    "sentenceId": 1639,
+    "chapterLabel": "72",
+    "batchId": "027_b0007",
+    "note": "Incorrect accent within the verb.",
+    "w": 10,
+    "surface": "ἠλλοιὼθησαν",
+    "suggest": "ἠλλοιώθησαν"
   }
 ]
