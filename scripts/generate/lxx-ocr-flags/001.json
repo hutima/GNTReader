@@ -1915,5 +1915,617 @@
     "suggest": "ὃς",
     "note": "Incorrect breathing and accent.",
     "batchId": "001_b0003"
+  },
+  {
+    "sentenceId": 582,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "Εἶρεν",
+    "suggest": "Εἶπεν",
+    "note": "Confusion of π and ρ.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 584,
+    "chapterLabel": "17",
+    "w": 8,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 585,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 586,
+    "chapterLabel": "17",
+    "w": 3,
+    "surface": "Ἁβραἀμ",
+    "suggest": "Ἀβραὰμ",
+    "note": "Corrupted breathing and accent.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 586,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "Ἱσμαὴλ",
+    "suggest": "Ἰσμαὴλ",
+    "note": "Incorrect breathing.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 587,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "εἶρεν",
+    "suggest": "εἶπεν",
+    "note": "Confusion of π and ρ.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 593,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "ἰτὴν",
+    "suggest": "τὴν",
+    "note": "Spurious initial ἰ.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 594,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "συνετέ",
+    "suggest": "Συνετέλει",
+    "note": "Likely truncated form of συντελέω in the expression for finishing speaking.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 594,
+    "chapterLabel": "17",
+    "w": 11,
+    "surface": "Ἁβραάμ",
+    "suggest": "Ἀβραάμ",
+    "note": "Incorrect breathing.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 595,
+    "chapterLabel": "17",
+    "w": 2,
+    "surface": "ν",
+    "suggest": "ἔλαβεν",
+    "note": "Apparently truncated verb before Ἀβραὰμ.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 595,
+    "chapterLabel": "17",
+    "w": 4,
+    "surface": "Ἱσμαὴλ",
+    "suggest": "Ἰσμαὴλ",
+    "note": "Incorrect breathing.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 597,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "Ἱσμαὴλ",
+    "suggest": "Ἰσμαὴλ",
+    "note": "Incorrect breathing.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 597,
+    "chapterLabel": "17",
+    "w": 11,
+    "surface": "περι",
+    "suggest": "περὶ",
+    "note": "Missing accent.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 598,
+    "chapterLabel": "17",
+    "w": 9,
+    "surface": "Ἱσμαὴλ",
+    "suggest": "Ἰσμαὴλ",
+    "note": "Incorrect breathing.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 599,
+    "chapterLabel": "17",
+    "w": 15,
+    "surface": "ἀλλοἐθνῶν",
+    "suggest": "ἀλλοεθνῶν",
+    "note": "Spurious internal breathing.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 600,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "δρυὶ",
+    "suggest": "δρυῒ",
+    "note": "Missing diaeresis in the inflected form of δρῦς.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 601,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "ἀναβλἐψας",
+    "suggest": "ἀναβλέψας",
+    "note": "Misplaced breathing and accent.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 601,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "ἐράνω",
+    "suggest": "ἐπάνω",
+    "note": "Confusion of π and ρ.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 602,
+    "chapterLabel": "18",
+    "w": 11,
+    "surface": "σκη",
+    "suggest": "σκηνῆς",
+    "note": "First portion of split word.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 606,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing on final vowel.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 607,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 607,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "παρε",
+    "suggest": "παρελεύσεσθε",
+    "note": "Truncated verb continued in S608.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 611,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "ἰδραμεν",
+    "suggest": "ἔδραμεν",
+    "note": "Corrupted initial vowel of the aorist of τρέχω.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 611,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 611,
+    "chapterLabel": "18",
+    "w": 15,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript in dative article.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 612,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "ἑλαβεν",
+    "suggest": "ἔλαβεν",
+    "note": "Incorrect breathing and missing accent.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 612,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "βού",
+    "suggest": "βού",
+    "note": "First portion of split βούτυρον.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 612,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 612,
+    "chapterLabel": "18",
+    "w": 16,
+    "surface": "ἐφάγοσαν",
+    "suggest": "ἐφάγοσαν",
+    "note": "",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 614,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "εἶρεν",
+    "suggest": "εἶπεν",
+    "note": "Confusion of π and ρ.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 614,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "Ηοῦ",
+    "suggest": "Ποῦ",
+    "note": "Capital Π misread as Η.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 616,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "εἶρεν",
+    "suggest": "εἶπεν",
+    "note": "Confusion of π and ρ.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 616,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "Ἐπαναστρέφων",
+    "suggest": "Ἐπαναστρέφων",
+    "note": "",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 619,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "γυνοίκια",
+    "suggest": "γυναικεῖα",
+    "note": "Likely corruption of τὰ γυναικεῖα.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 622,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "Ἀρά",
+    "suggest": "Ἆρά",
+    "note": "Interrogative particle with incorrect accent and breathing.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 624,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "μἠ",
+    "suggest": "μὴ",
+    "note": "Breathing attached to consonant instead of accented vowel.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 626,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "λέρυσα",
+    "suggest": "λέγουσα",
+    "note": "Corrupted participle of λέγω.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 627,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "γἀρ",
+    "suggest": "γὰρ",
+    "note": "Breathing and accent corruption.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 630,
+    "chapterLabel": "18",
+    "w": 10,
+    "surface": "μαὶ",
+    "suggest": "καὶ",
+    "note": "Initial consonant misread.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 631,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "συνπροπέμπων",
+    "suggest": "συμπροπέμπων",
+    "note": "Prefix assimilation before π.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 632,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "ὀ",
+    "suggest": "ὁ",
+    "note": "Incorrect breathing on article.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 632,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "Μἠ",
+    "suggest": "Μὴ",
+    "note": "Misplaced breathing.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 632,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "αἰ",
+    "suggest": "τί",
+    "note": "Likely corrupted interrogative τί in indirect question.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 633,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "Ἁβραάμ",
+    "suggest": "Ἀβραάμ",
+    "note": "Incorrect breathing.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 640,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "ἐίσας",
+    "suggest": "ἐγγίσας",
+    "note": "Missing consonants in participle of ἐγγίζω.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 640,
+    "chapterLabel": "18",
+    "w": 11,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Incorrect representation of iota subscript.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 643,
+    "chapterLabel": "18",
+    "w": 14,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Incorrect representation of iota subscript.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 653,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "ἔκει",
+    "suggest": "ἐκεῖ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 655,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "ἰχῶ",
+    "suggest": "ἤρξω",
+    "note": "Corruption of the verb introducing the speech construction; likely ἤρξω.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 657,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing on final vowel.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 658,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "εὑΟεθῶσιν",
+    "suggest": "εὑρεθῶσιν",
+    "note": "Capital Ο misread for ρ.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 665,
+    "chapterLabel": "19",
+    "w": 9,
+    "surface": "καταλύσοαεν",
+    "suggest": "καταλύσομεν",
+    "note": "Corrupted first-person plural future ending.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 668,
+    "chapterLabel": "19",
+    "w": 11,
+    "surface": "ωρὸ",
+    "suggest": "πρὸ",
+    "note": "Initial π misread as ω.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 672,
+    "chapterLabel": "19",
+    "w": 9,
+    "surface": "προσέῳξεν",
+    "suggest": "προσέῳξεν",
+    "note": "",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 673,
+    "chapterLabel": "19",
+    "w": 1,
+    "surface": "εἰπεν",
+    "suggest": "εἶπεν",
+    "note": "Missing circumflex.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 674,
+    "chapterLabel": "19",
+    "w": 6,
+    "surface": "αἰ",
+    "suggest": "αἳ",
+    "note": "Relative pronoun requires rough breathing and grave accent.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 678,
+    "chapterLabel": "19",
+    "w": 6,
+    "surface": "κμῖναι",
+    "suggest": "κρῖναι",
+    "note": "ρ misread as μ.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 679,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "οὑν",
+    "suggest": "οὖν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 679,
+    "chapterLabel": "19",
+    "w": 15,
+    "surface": "ἤισαν",
+    "suggest": "ἤϊσαν",
+    "note": "Missing diaeresis on initial iota sequence; form of εἶμι.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 680,
+    "chapterLabel": "19",
+    "w": 7,
+    "surface": "εἰσεσπάσαντο",
+    "suggest": "εἰσεσπάσαντο",
+    "note": "",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "19",
+    "w": 25,
+    "surface": "ἵν",
+    "suggest": "ἵνα",
+    "note": "Truncated conjunction.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 689,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "ἑ",
+    "suggest": "εἴλη",
+    "note": "First part of split verb εἴλησαν; see following token.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 689,
+    "chapterLabel": "19",
+    "w": 3,
+    "surface": "τησαν",
+    "suggest": "σαν",
+    "note": "Corrupted continuation of εἴλησαν.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 689,
+    "chapterLabel": "19",
+    "w": 34,
+    "surface": "Σώζων",
+    "suggest": "Σῷζε",
+    "note": "Imperative of σῴζω corrupted and split with following ν.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 691,
+    "chapterLabel": "19",
+    "w": 7,
+    "surface": "δυνπαραλημφθῇς",
+    "suggest": "συμπαραλημφθῇς",
+    "note": "Corrupted initial letters of compound verb.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 699,
+    "chapterLabel": "19",
+    "w": 1,
+    "surface": "σπεῦσου",
+    "suggest": "σπεῦσον",
+    "note": "Final ν misread as υ in imperative.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 702,
+    "chapterLabel": "19",
+    "w": 38,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "001_b0004"
+  },
+  {
+    "sentenceId": 704,
+    "chapterLabel": "19",
+    "w": 26,
+    "surface": "περιχείρου",
+    "suggest": "περιχώρου",
+    "note": "Corrupted vowel in περιχώρου.",
+    "batchId": "001_b0004"
   }
 ]

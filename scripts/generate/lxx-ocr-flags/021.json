@@ -61,5 +61,104 @@
     "suggest": "πᾶν",
     "note": "Neuter singular agreement with ὃ.",
     "batchId": "021_b0000"
+  },
+  {
+    "sentenceId": 138,
+    "chapterLabel": "5",
+    "w": 1,
+    "surface": "καῑ",
+    "suggest": "καὶ",
+    "note": "Incorrect accent.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 161,
+    "chapterLabel": "5",
+    "w": 10,
+    "surface": "Γωβείτ",
+    "suggest": "Τωβείτ",
+    "note": "Name of Tobit.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 212,
+    "chapterLabel": "7",
+    "w": 8,
+    "surface": "λάλησου",
+    "suggest": "λάλησον",
+    "note": "Imperative ending.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 212,
+    "chapterLabel": "7",
+    "w": 18,
+    "surface": "πρᾶδγμα",
+    "suggest": "πρᾶγμα",
+    "note": "Intrusive consonant.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 220,
+    "chapterLabel": "7",
+    "w": 1,
+    "surface": "οὺ",
+    "suggest": "οὐ",
+    "note": "Incorrect accent on negation.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 229,
+    "chapterLabel": "7",
+    "w": 2,
+    "surface": "ἀπέδέξατο",
+    "suggest": "ἀπεδέξατο",
+    "note": "Duplicate accent.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 232,
+    "chapterLabel": "8",
+    "w": 3,
+    "surface": "πορευομενος",
+    "suggest": "πορευόμενος",
+    "note": "Missing accent.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 243,
+    "chapterLabel": "8",
+    "w": 3,
+    "surface": "ἀμφότεροιτὴν",
+    "suggest": "ἀμφότεροι τὴν",
+    "note": "Merged words.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 247,
+    "chapterLabel": "8",
+    "w": 5,
+    "surface": "ἀνοἰξασα",
+    "suggest": "ἀνοίξασα",
+    "note": "Misplaced breathing and accent.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "ἐκελευσεν",
+    "suggest": "ἐκέλευσεν",
+    "note": "Missing accent.",
+    "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 265,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "Γωβείας",
+    "suggest": "Τωβείας",
+    "note": "Name of Tobias.",
+    "batchId": "021_b0001"
   }
 ]

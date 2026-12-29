@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 63151,
-      "total_tokens": 3965634,
-      "input_tokens": 3495211,
-      "output_tokens": 375894,
+      "words": 65293,
+      "total_tokens": 4094516,
+      "input_tokens": 3612403,
+      "output_tokens": 387584,
       "unclassified": 94529,
-      "retries": 66,
+      "retries": 67,
       "fallbacks": 37,
-      "ocr_flags": 1032,
+      "ocr_flags": 1111,
       "slices": [
         [
           {
@@ -1298,13 +1298,47 @@
             "reasoning_output_tokens": 229,
             "total_tokens": 72398
           }
+        ],
+        [
+          {
+            "work": "001",
+            "batchId": "001_b0004",
+            "scan": true,
+            "words": 0,
+            "retries": 0,
+            "fallbacks": 0,
+            "ocr_flags": 68,
+            "scan_words": 1825,
+            "input_tokens": 46934,
+            "cached_input_tokens": 11008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3317,
+            "reasoning_output_tokens": 37,
+            "total_tokens": 50251
+          },
+          {
+            "batchId": "021_b0001",
+            "work": "021",
+            "ok": true,
+            "sents": 167,
+            "words": 2142,
+            "fallbacks": 0,
+            "retries": 1,
+            "ocr_flags": 11,
+            "input_tokens": 70258,
+            "cached_input_tokens": 11008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 8373,
+            "reasoning_output_tokens": 46,
+            "total_tokens": 78631
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 49.43,
-      "ocr_tokens": 844197,
+      "tokens_per_word": 49.01,
+      "ocr_tokens": 894448,
       "ocr_flags_reviewed": 2343,
-      "scan_words": 8300
+      "scan_words": 10125
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -1379,16 +1413,16 @@
     "wave_021": {
       "name": "Tobit",
       "est_batches": 3,
-      "batches_completed": 1,
-      "total_tokens": 72398,
-      "input_tokens": 64870,
-      "output_tokens": 7528,
+      "batches_completed": 2,
+      "total_tokens": 151029,
+      "input_tokens": 135128,
+      "output_tokens": 15901,
       "unclassified": 0,
-      "retries": 1,
+      "retries": 2,
       "fallbacks": 0,
-      "ocr_flags": 7,
-      "words": 1990,
-      "tokens_per_word": 36.38
+      "ocr_flags": 18,
+      "words": 4132,
+      "tokens_per_word": 36.55
     }
   },
   "current_session": {
@@ -1417,16 +1451,16 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 3965634,
-    "status": "Uncapped session, slice 26 (3 worker results recorded). Partial: 021 1/3. Unstarted: 37. Next: 021_b0001, 021_b0002. Next-session default cap = 3,172,507.",
-    "next_session_default_cap": 3172507,
+    "tokens_spent": 4094516,
+    "status": "Uncapped session, slice 27 (2 worker results recorded). Partial: 021 2/3. Unstarted: 37. Next: 021_b0002, 022_b0000. Next-session default cap = 3,275,612.",
+    "next_session_default_cap": 3275612,
     "workers": {
       "tagging": 1,
       "ocr": 2
     }
   },
   "ocr_review": {
-    "tokens_spent": 1333295,
+    "tokens_spent": 1383546,
     "books_reviewed": [
       "013",
       "014",
@@ -1450,8 +1484,8 @@
       "018": 0,
       "019": 0,
       "020": 0,
-      "001": 213,
-      "021": 7
+      "001": 281,
+      "021": 18
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -1562,7 +1596,7 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 844197,
+    "current_session_tokens": 894448,
     "next_review": [],
     "local_candidates": {
       "015": {
@@ -1600,9 +1634,9 @@
     },
     "older_scans": {
       "001": {
-        "batches_completed": 4,
+        "batches_completed": 5,
         "est_batches": 17,
-        "flags": 213
+        "flags": 281
       }
     }
   },
@@ -1745,16 +1779,16 @@
     "021": {
       "name": "Tobit",
       "est_batches": 3,
-      "batches_completed": 1,
-      "total_tokens": 72398,
-      "input_tokens": 64870,
-      "output_tokens": 7528,
+      "batches_completed": 2,
+      "total_tokens": 151029,
+      "input_tokens": 135128,
+      "output_tokens": 15901,
       "unclassified": 0,
-      "retries": 1,
+      "retries": 2,
       "fallbacks": 0,
-      "ocr_flags": 7,
-      "words": 1990,
-      "tokens_per_word": 36.38
+      "ocr_flags": 18,
+      "words": 4132,
+      "tokens_per_word": 36.55
     }
   },
   "pending_works_count": 38,
