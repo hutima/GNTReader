@@ -556,5 +556,95 @@
     "suggest": "ἁγίασμα",
     "note": "Truncated word",
     "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 421,
+    "chapterLabel": "6",
+    "w": 7,
+    "surface": "συνκλεισμοῦ",
+    "suggest": "συγκλεισμοῦ",
+    "note": "Assimilation before κ.",
+    "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 433,
+    "chapterLabel": "6",
+    "w": 2,
+    "surface": "ἤλθοσᾳν",
+    "suggest": "ἤλθοσαν",
+    "note": "OCR confusion in aorist plural ending.",
+    "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 434,
+    "chapterLabel": "6",
+    "w": 9,
+    "surface": "ἀνδρωδῶς",
+    "suggest": "ἀνδρειῶς",
+    "note": "Likely corruption of the adverb meaning valiantly.",
+    "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 449,
+    "chapterLabel": "6",
+    "w": 10,
+    "surface": "ὁδοιπσορίας",
+    "suggest": "ὁδοιπορίας",
+    "note": "Intrusive σ in the noun.",
+    "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 457,
+    "chapterLabel": "6",
+    "w": 7,
+    "surface": "ἀνέβεννον",
+    "suggest": "ἀνέβαινον",
+    "note": "Malformed imperfect of ἀναβαίνω.",
+    "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 459,
+    "chapterLabel": "6",
+    "w": 13,
+    "surface": "συνκεκλεῖσθαι",
+    "suggest": "συγκεκλεῖσθαι",
+    "note": "Assimilation before κ.",
+    "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 463,
+    "chapterLabel": "6",
+    "w": 24,
+    "surface": "ὑπόλιμμα",
+    "suggest": "ὑπόλειμμα",
+    "note": "Standard spelling of the noun for remainder.",
+    "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 467,
+    "chapterLabel": "6",
+    "w": 4,
+    "surface": "ἐπενύσσοντο",
+    "suggest": "ἐπινύσσοντο",
+    "note": "Likely vowel corruption in the verbal prefix.",
+    "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 479,
+    "chapterLabel": "7",
+    "w": 12,
+    "surface": "πρόσαωπα",
+    "suggest": "πρόσωπα",
+    "note": "Extra α in the plural of πρόσωπον.",
+    "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 517,
+    "chapterLabel": "7",
+    "w": 25,
+    "surface": "ἐνπυριῶ",
+    "suggest": "ἐμπυριῶ",
+    "note": "Assimilation before π.",
+    "batchId": "023_b0003"
   }
 ]

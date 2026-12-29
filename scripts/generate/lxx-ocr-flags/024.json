@@ -1,0 +1,425 @@
+[
+  {
+    "sentenceId": 7,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "Missing rough breathing.",
+    "w": 4,
+    "surface": "ἐκατοστοῦ",
+    "suggest": "ἑκατοστοῦ"
+  },
+  {
+    "sentenceId": 7,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "Missing iota subscript.",
+    "w": 13,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 7,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "Incorrect breathing and accent.",
+    "w": 27,
+    "surface": "οὖ",
+    "suggest": "οὗ"
+  },
+  {
+    "sentenceId": 8,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "Extraneous initial alpha.",
+    "w": 7,
+    "surface": "ἀἷμα",
+    "suggest": "αἷμα"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "OCR confusion of ω and ν.",
+    "w": 3,
+    "surface": "κιωδύνων",
+    "suggest": "κινδύνων"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "Duplicated final sigma.",
+    "w": 1,
+    "surface": "Μέλλοντεςς",
+    "suggest": "Μέλλοντες"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "Article required before εὐσεβεῖς ἱερεῖς.",
+    "w": 11,
+    "surface": "οἵ",
+    "suggest": "οἱ"
+  },
+  {
+    "sentenceId": 26,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "Article required before τε ἱερεῖς.",
+    "w": 9,
+    "surface": "οἵ",
+    "suggest": "οἱ"
+  },
+  {
+    "sentenceId": 29,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "Likely corruption of ἔπιδε, look upon.",
+    "w": 15,
+    "surface": "ἔφιδε",
+    "suggest": "ἔπιδε"
+  },
+  {
+    "sentenceId": 31,
+    "chapterLabel": "1",
+    "batchId": "024_b0000",
+    "note": "Dative required after ἐν.",
+    "w": 7,
+    "surface": "ὑπερηφανία",
+    "suggest": "ὑπερηφανίᾳ"
+  },
+  {
+    "sentenceId": 42,
+    "chapterLabel": "2",
+    "batchId": "024_b0000",
+    "note": "Likely genitive article before κυρίου.",
+    "w": 17,
+    "surface": "τοῖ",
+    "suggest": "τοῦ"
+  },
+  {
+    "sentenceId": 47,
+    "chapterLabel": "2",
+    "batchId": "024_b0000",
+    "note": "Predicate adjective should agree with singular τόπος.",
+    "w": 11,
+    "surface": "ἄγνωστοι",
+    "suggest": "ἄγνωστος"
+  },
+  {
+    "sentenceId": 50,
+    "chapterLabel": "2",
+    "batchId": "024_b0000",
+    "note": "Likely genitive article before οὐρανοῦ.",
+    "w": 11,
+    "surface": "τοῖ",
+    "suggest": "τοῦ"
+  },
+  {
+    "sentenceId": 52,
+    "chapterLabel": "2",
+    "batchId": "024_b0000",
+    "note": "Corrupt adverb meaning likewise.",
+    "w": 1,
+    "surface": "ὡσαύς",
+    "suggest": "ὡσαύτως"
+  },
+  {
+    "sentenceId": 64,
+    "chapterLabel": "2",
+    "batchId": "024_b0000",
+    "note": "Likely corrupt perfect participle of ἐπιδέχομαι.",
+    "w": 7,
+    "surface": "ἐπιδεδιγμένοις",
+    "suggest": "ἐπιδεδεγμένοις"
+  },
+  {
+    "sentenceId": 71,
+    "chapterLabel": "2",
+    "batchId": "024_b0000",
+    "note": "Missing initial ἀ.",
+    "w": 3,
+    "surface": "ρξώμεθα",
+    "suggest": "ἀρξώμεθα"
+  },
+  {
+    "sentenceId": 80,
+    "chapterLabel": "3",
+    "batchId": "024_b0000",
+    "note": "Likely OCR confusion of ν and μ in ἔμφασις.",
+    "w": 10,
+    "surface": "ἐνφάσει",
+    "suggest": "ἐμφάσει"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "3",
+    "batchId": "024_b0000",
+    "note": "Likely corrupt accusative noun.",
+    "w": 14,
+    "surface": "προσδοκίον",
+    "suggest": "προσδοκίαν"
+  },
+  {
+    "sentenceId": 96,
+    "chapterLabel": "3",
+    "batchId": "024_b0000",
+    "note": "Latin look-alike initial letter and incorrect article.",
+    "w": 1,
+    "surface": "Ιἱ",
+    "suggest": "Οἱ"
+  },
+  {
+    "sentenceId": 99,
+    "chapterLabel": "3",
+    "batchId": "024_b0000",
+    "note": "Likely corrupt adverb describing the horse's movement.",
+    "w": 16,
+    "surface": "Ῥύθην",
+    "suggest": "ῥύδην"
+  },
+  {
+    "sentenceId": 99,
+    "chapterLabel": "3",
+    "batchId": "024_b0000",
+    "note": "Likely corrupt adjective meaning front, modifying ὁπλάς.",
+    "w": 21,
+    "surface": "ἐνπροθεσίους",
+    "suggest": "ἐμπροσθίους"
+  },
+  {
+    "sentenceId": 103,
+    "chapterLabel": "3",
+    "batchId": "024_b0000",
+    "note": "Duplicated ω.",
+    "w": 38,
+    "surface": "ἐπεγνωωκότα",
+    "suggest": "ἐπεγνωκότα"
+  },
+  {
+    "sentenceId": 104,
+    "chapterLabel": "3",
+    "batchId": "024_b0000",
+    "note": "Missing second rho in pluperfect passive of ῥίπτω.",
+    "w": 15,
+    "surface": "ἔριπτο",
+    "suggest": "ἔρριπτο"
+  },
+  {
+    "sentenceId": 108,
+    "chapterLabel": "3",
+    "batchId": "024_b0000",
+    "note": "Genitive singular required after τῆς.",
+    "w": 27,
+    "surface": "σωτηρίς",
+    "suggest": "σωτηρίας"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "3",
+    "batchId": "024_b0000",
+    "note": "Extraneous final alpha.",
+    "w": 23,
+    "surface": "Ὀνίᾳα",
+    "suggest": "Ὀνίᾳ"
+  },
+  {
+    "sentenceId": 114,
+    "chapterLabel": "3",
+    "batchId": "024_b0001",
+    "note": "Accusative masculine ending.",
+    "w": 6,
+    "surface": "Ἡλιόδωραν",
+    "suggest": "Ἡλιόδωρον"
+  },
+  {
+    "sentenceId": 114,
+    "chapterLabel": "3",
+    "batchId": "024_b0001",
+    "note": "Comparative conjunction before πραγμάτων.",
+    "w": 21,
+    "surface": "ἡ",
+    "suggest": "ἢ"
+  },
+  {
+    "sentenceId": 119,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Incorrect breathing and accentuation.",
+    "w": 19,
+    "surface": "Ὄνίας",
+    "suggest": "Ὀνίας"
+  },
+  {
+    "sentenceId": 127,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Corrupted imperfect of εἰμί.",
+    "w": 1,
+    "surface": "ἧυ",
+    "suggest": "ἦν"
+  },
+  {
+    "sentenceId": 129,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Incorrect accent on conjunction.",
+    "w": 1,
+    "surface": "ὦς",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 132,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Vowel corruption in adjective μιαρός.",
+    "w": 14,
+    "surface": "μιερὸς",
+    "suggest": "μιαρὸς"
+  },
+  {
+    "sentenceId": 133,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Corrupted article before Φιλομήτορος.",
+    "w": 11,
+    "surface": "ξοῦ",
+    "suggest": "τοῦ"
+  },
+  {
+    "sentenceId": 139,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Masculine article required by συσταθείς and subsequent predicates.",
+    "w": 1,
+    "surface": "ἡ",
+    "suggest": "ὁ"
+  },
+  {
+    "sentenceId": 148,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Missing ι in participle of κεῖμαι.",
+    "w": 16,
+    "surface": "κεμένων",
+    "suggest": "κειμένων"
+  },
+  {
+    "sentenceId": 156,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Missing rough breathing and accent.",
+    "w": 36,
+    "surface": "ὁλην",
+    "suggest": "ὅλην"
+  },
+  {
+    "sentenceId": 156,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Two words merged.",
+    "w": 47,
+    "surface": "ἐκεῖτὸν",
+    "suggest": "ἐκεῖ τὸν"
+  },
+  {
+    "sentenceId": 161,
+    "chapterLabel": "4",
+    "batchId": "024_b0001",
+    "note": "Likely incorrect breathing in proper name.",
+    "w": 19,
+    "surface": "Αὑρανοῦ",
+    "suggest": "Αὐρανοῦ"
+  },
+  {
+    "sentenceId": 172,
+    "chapterLabel": "5",
+    "batchId": "024_b0001",
+    "note": "Likely vowel corruption in ἔφοδος.",
+    "w": 8,
+    "surface": "ἄφοδον",
+    "suggest": "ἔφοδον"
+  },
+  {
+    "sentenceId": 173,
+    "chapterLabel": "5",
+    "batchId": "024_b0001",
+    "note": "Extraneous α in genitive plural.",
+    "w": 36,
+    "surface": "ἑκατέραων",
+    "suggest": "ἑκατέρων"
+  },
+  {
+    "sentenceId": 175,
+    "chapterLabel": "5",
+    "batchId": "024_b0001",
+    "note": "Context requires genitive singular of λαλιά.",
+    "w": 3,
+    "surface": "λάλας",
+    "suggest": "λαλιᾶς"
+  },
+  {
+    "sentenceId": 175,
+    "chapterLabel": "5",
+    "batchId": "024_b0001",
+    "note": "Likely truncated spelling of the adverb.",
+    "w": 17,
+    "surface": "ἐφνιδίως",
+    "suggest": "ἐξαιφνιδίως"
+  },
+  {
+    "sentenceId": 176,
+    "chapterLabel": "5",
+    "batchId": "024_b0001",
+    "note": "Extra τ in prefix.",
+    "w": 10,
+    "surface": "κταταλαμβανομένης",
+    "suggest": "καταλαμβανομένης"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "5",
+    "batchId": "024_b0001",
+    "note": "Assimilation of ν before π in ἐμπίπτω.",
+    "w": 8,
+    "surface": "ἐνπίπτοντας",
+    "suggest": "ἐμπίπτοντας"
+  },
+  {
+    "sentenceId": 186,
+    "chapterLabel": "5",
+    "batchId": "024_b0001",
+    "note": "Incorrect additional circumflex.",
+    "w": 13,
+    "surface": "χεῖρῶν",
+    "suggest": "χειρῶν"
+  },
+  {
+    "sentenceId": 187,
+    "chapterLabel": "5",
+    "batchId": "024_b0001",
+    "note": "Corrupted vowel and missing accent in adjective.",
+    "w": 29,
+    "surface": "μιεραις",
+    "suggest": "μιαραῖς"
+  },
+  {
+    "sentenceId": 189,
+    "chapterLabel": "5",
+    "batchId": "024_b0001",
+    "note": "Extraneous accent.",
+    "w": 20,
+    "surface": "ἐπίσκέψιν",
+    "suggest": "ἐπίσκεψιν"
+  },
+  {
+    "sentenceId": 203,
+    "chapterLabel": "6",
+    "batchId": "024_b0001",
+    "note": "Mixed capitalization and missing accent in place name.",
+    "w": 15,
+    "surface": "ΓΑριζειν",
+    "suggest": "Γαριζεῖν"
+  }
+]
