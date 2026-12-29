@@ -844,5 +844,158 @@
     "suggest": "ἐὰν",
     "note": "Conditional conjunction corrupted.",
     "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 249,
+    "chapterLabel": "11",
+    "w": 9,
+    "surface": "ὀρινήν",
+    "suggest": "ὀρεινήν",
+    "note": "Misspelled adjective.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 258,
+    "chapterLabel": "11",
+    "w": 30,
+    "surface": "δέστ",
+    "suggest": "δέσποτα",
+    "note": "Corrupt vocative split across words 30–31.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 263,
+    "chapterLabel": "11",
+    "w": 17,
+    "surface": "τοῖςἱερεῦσιυ",
+    "suggest": "τοῖς ἱερεῦσιν",
+    "note": "Merged words and final ν misread.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 263,
+    "chapterLabel": "11",
+    "w": 19,
+    "surface": "παρεστηκόσιυ",
+    "suggest": "παρεστηκόσιν",
+    "note": "Final ν misread as υ.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "11",
+    "w": 1,
+    "surface": "ὅτὶ",
+    "suggest": "ὅτι",
+    "note": "Incorrect accentuation.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 274,
+    "chapterLabel": "11",
+    "w": 7,
+    "surface": "ἐποίησευ",
+    "suggest": "ἐποίησεν",
+    "note": "Final ν misread as υ.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 294,
+    "chapterLabel": "12",
+    "w": 49,
+    "surface": "αἰ",
+    "suggest": "οἳ",
+    "note": "Relative pronoun required before παρεστήκασιν.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 294,
+    "chapterLabel": "12",
+    "w": 49,
+    "surface": "αἰ",
+    "suggest": "αἳ",
+    "note": "Relative pronoun requires rough breathing and accent.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 316,
+    "chapterLabel": "13",
+    "w": 7,
+    "surface": "ὃς",
+    "suggest": "ἣς",
+    "note": "Relative appears to refer to feminine genitive κλίνης; supplied forms suggest OCR corruption.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 320,
+    "chapterLabel": "13",
+    "w": 15,
+    "surface": "ἤλθοσαν",
+    "suggest": "ἦλθον",
+    "note": "Nonstandard form of aorist plural.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 321,
+    "chapterLabel": "13",
+    "w": 4,
+    "surface": "μακρό",
+    "suggest": "μακρόθεν",
+    "note": "Word split before θεν.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 324,
+    "chapterLabel": "13",
+    "w": 11,
+    "surface": "ἣν",
+    "suggest": "ἦν",
+    "note": "Copula required in παράδοξον ἦν.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 326,
+    "chapterLabel": "13",
+    "w": 8,
+    "surface": "Αἰνεῖτπ",
+    "suggest": "Αἰνεῖτε",
+    "note": "Corrupted imperative.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 328,
+    "chapterLabel": "13",
+    "w": 23,
+    "surface": "ἐυ",
+    "suggest": "ἐν",
+    "note": "Preposition misread before ᾧ.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 331,
+    "chapterLabel": "13",
+    "w": 7,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 348,
+    "chapterLabel": "14",
+    "w": 18,
+    "surface": "ο",
+    "suggest": "οὗ",
+    "note": "Temporal phrase ἕως οὗ.",
+    "batchId": "020_b0003"
+  },
+  {
+    "sentenceId": 350,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "δῦ",
+    "suggest": "ἰδὼν",
+    "note": "Corrupt opening participle, inferred from context.",
+    "batchId": "020_b0003"
   }
 ]
