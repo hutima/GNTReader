@@ -646,5 +646,140 @@
     "suggest": "ἐσπερισμένοι",
     "note": "Uncertain participial form in OCR.",
     "batchId": "017_b0002"
+  },
+  {
+    "sentenceId": 374,
+    "chapterLabel": "8",
+    "w": 10,
+    "surface": "ήγούμενοι",
+    "suggest": "ἡγούμενοι",
+    "note": "Missing rough breathing.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 385,
+    "chapterLabel": "8",
+    "w": 29,
+    "surface": "οἵκου",
+    "suggest": "οἴκου",
+    "note": "Incorrect breathing/accent for οἶκος genitive.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 387,
+    "chapterLabel": "8",
+    "w": 13,
+    "surface": "ἤλθοσαν",
+    "suggest": "ἦλθον",
+    "note": "Nonstandard augmented aorist form; ἦλθον is the usual plural.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 393,
+    "chapterLabel": "8",
+    "w": 23,
+    "surface": "δύοἅπαντα",
+    "suggest": "δύο ἅπαντα",
+    "note": "Two words merged in OCR.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 395,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "προσήλθοσάν",
+    "suggest": "προσῆλθον",
+    "note": "Irregular OCR form of the aorist of προσέρχομαι.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 400,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "μὲ",
+    "suggest": "με",
+    "note": "Accusative enclitic pronoun has an inappropriate grave accent.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 401,
+    "chapterLabel": "8",
+    "w": 29,
+    "surface": "πρόσαωπόν",
+    "suggest": "πρόσωπόν",
+    "note": "Intrusive alpha in πρόσωπον.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 405,
+    "chapterLabel": "8",
+    "w": 7,
+    "surface": "ἐνκατελείφθημεν",
+    "suggest": "ἐγκατελείφθημεν",
+    "note": "Assimilation of ἐν- before κ.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 408,
+    "chapterLabel": "8",
+    "w": 28,
+    "surface": "ῆς",
+    "suggest": "τῆς",
+    "note": "Missing initial τ in the genitive article.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 427,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "ὁλῃ",
+    "suggest": "ὅλῃ",
+    "note": "Missing rough breathing and subscript accent.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 428,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 428,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "ἅν",
+    "suggest": "ἂν",
+    "note": "Incorrect breathing and accent on the particle.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 428,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "ἀπαντἠσουσιν",
+    "suggest": "ἀπαντήσουσιν",
+    "note": "OCR substituted a breathing for the accent.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 440,
+    "chapterLabel": "9",
+    "w": 2,
+    "surface": "ἐποί",
+    "suggest": "ἐποίησαν",
+    "note": "Word split across positions 2–3.",
+    "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 440,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "ησαν",
+    "suggest": "ἐποίησαν",
+    "note": "Continuation of ἐποίησαν, whose lemma is ποιέω.",
+    "batchId": "017_b0003"
   }
 ]
