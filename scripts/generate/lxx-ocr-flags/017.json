@@ -781,5 +781,59 @@
     "suggest": "ἐποίησαν",
     "note": "Continuation of ἐποίησαν, whose lemma is ποιέω.",
     "batchId": "017_b0003"
+  },
+  {
+    "sentenceId": 468,
+    "chapterLabel": "9",
+    "w": 12,
+    "surface": "ξυλίνοῦ",
+    "suggest": "ξυλίνου",
+    "note": "Incorrect accentuation.",
+    "batchId": "017_b0004"
+  },
+  {
+    "sentenceId": 468,
+    "chapterLabel": "9",
+    "w": 13,
+    "surface": "νοῦ",
+    "suggest": "βῆ",
+    "note": "Likely corrupted fragment of βήματος; following word also contains the full noun.",
+    "batchId": "017_b0004"
+  },
+  {
+    "sentenceId": 468,
+    "chapterLabel": "9",
+    "w": 16,
+    "surface": "κατασ",
+    "suggest": "κατασκευασθέντος",
+    "note": "Split participle, continued at word 17.",
+    "batchId": "017_b0004"
+  },
+  {
+    "sentenceId": 468,
+    "chapterLabel": "9",
+    "w": 17,
+    "surface": "κευασθέντος",
+    "suggest": "κατασκευασθέντος",
+    "note": "Continuation of split participle.",
+    "batchId": "017_b0004"
+  },
+  {
+    "sentenceId": 475,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "Λευείταις",
+    "suggest": "Λευίταις",
+    "note": "Dative plural spelling.",
+    "batchId": "017_b0004"
+  },
+  {
+    "sentenceId": 478,
+    "chapterLabel": "9",
+    "w": 6,
+    "surface": "κυρίη",
+    "suggest": "κυρίῳ",
+    "note": "Dative required with the holy day belonging to the Lord.",
+    "batchId": "017_b0004"
   }
 ]
