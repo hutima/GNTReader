@@ -3715,5 +3715,365 @@
     "suggest": "κροσωτὰ",
     "note": "Extraneous alpha in κροσωτά.",
     "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1138,
+    "chapterLabel": "28",
+    "w": 5,
+    "surface": "ποιήσεις",
+    "suggest": "ποιήσεις",
+    "note": "Accent normalization.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1138,
+    "chapterLabel": "28",
+    "w": 10,
+    "surface": "ὑακίνἠου",
+    "suggest": "ὑακινθίνου",
+    "note": "Corrupted form of the color adjective.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1139,
+    "chapterLabel": "28",
+    "w": 4,
+    "surface": "ἱστοὶ",
+    "suggest": "ἔσται",
+    "note": "Likely OCR corruption of the copula.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1144,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1150,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "συνπεπλεγμένους",
+    "suggest": "συμπεπλεγμένους",
+    "note": "Expected nasal assimilation.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1155,
+    "chapterLabel": "28",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Context calls for the future copula.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1158,
+    "chapterLabel": "28",
+    "w": 17,
+    "surface": "συνυφα",
+    "suggest": "συνυφασμένην",
+    "note": "Word split across indices 17–18.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1161,
+    "chapterLabel": "28",
+    "w": 14,
+    "surface": "ὅ́γιον",
+    "suggest": "ἅγιον",
+    "note": "Malformed breathing and accent.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1173,
+    "chapterLabel": "28",
+    "w": 6,
+    "surface": "κάλυψα",
+    "suggest": "καλύμματα",
+    "note": "Likely corrupted garment noun.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1173,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "συνῆν",
+    "suggest": "αὐτοῖς",
+    "note": "Context suggests a corrupted pronoun or adjoining garment expression; verify against the edition.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1176,
+    "chapterLabel": "28",
+    "w": 10,
+    "surface": "θάνωσιν",
+    "suggest": "ἀποθάνωσιν",
+    "note": "Rejoin with preceding prefix.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1180,
+    "chapterLabel": "29",
+    "w": 10,
+    "surface": "ἀμώμοὺς",
+    "suggest": "ἀμώμους",
+    "note": "Incorrect accentuation.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1185,
+    "chapterLabel": "29",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1186,
+    "chapterLabel": "29",
+    "w": 7,
+    "surface": "κἠν",
+    "suggest": "κεφαλὴν",
+    "note": "Corrupted noun after ἐπὶ τὴν.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1191,
+    "chapterLabel": "29",
+    "w": 24,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1191,
+    "chapterLabel": "29",
+    "w": 38,
+    "surface": "ἔωαντι",
+    "suggest": "ἔναντι",
+    "note": "Misrecognized letters.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1195,
+    "chapterLabel": "29",
+    "w": 19,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1196,
+    "chapterLabel": "29",
+    "w": 14,
+    "surface": "ἵξω",
+    "suggest": "ἔξω",
+    "note": "Expected adverb meaning outside.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1202,
+    "chapterLabel": "29",
+    "w": 3,
+    "surface": "ἔ",
+    "suggest": "ἐστιν",
+    "note": "Truncated copula.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1210,
+    "chapterLabel": "29",
+    "w": 8,
+    "surface": "ἱν",
+    "suggest": "ἕν",
+    "note": "Corrupted numeral.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1211,
+    "chapterLabel": "29",
+    "w": 7,
+    "surface": "χεῖραι",
+    "suggest": "χεῖρας",
+    "note": "Accusative plural required after ἐπὶ.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1213,
+    "chapterLabel": "29",
+    "w": 1,
+    "surface": "κάρπωμά",
+    "suggest": "κάρπωμα",
+    "note": "Incorrect final accent.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1224,
+    "chapterLabel": "29",
+    "w": 1,
+    "surface": "νέαν",
+    "suggest": "ἐὰν",
+    "note": "Likely corrupted conditional conjunction.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1229,
+    "chapterLabel": "29",
+    "w": 4,
+    "surface": "θυσιαατήριον",
+    "suggest": "θυσιαστήριον",
+    "note": "Corrupted consonants.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1231,
+    "chapterLabel": "29",
+    "w": 5,
+    "surface": "ἁγιασθήεται",
+    "suggest": "ἁγιασθήσεται",
+    "note": "Malformed future passive; continuation appears in S1232.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1236,
+    "chapterLabel": "29",
+    "w": 11,
+    "surface": "εἵν",
+    "suggest": "ἑίν",
+    "note": "Corrupted liquid measure ἵν.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1236,
+    "chapterLabel": "29",
+    "w": 17,
+    "surface": "εἳν",
+    "suggest": "ἵν",
+    "note": "Corrupted liquid measure.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1238,
+    "chapterLabel": "29",
+    "w": 28,
+    "surface": "Τυρίου",
+    "suggest": "σοῦ",
+    "note": "Context suggests a reference to the addressee; verify against the edition.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1242,
+    "chapterLabel": "29",
+    "w": 16,
+    "surface": "ἐπικληθῆαι",
+    "suggest": "ἐπικληθῆναι",
+    "note": "Missing ν in aorist passive infinitive.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1242,
+    "chapterLabel": "29",
+    "w": 18,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1242,
+    "chapterLabel": "29",
+    "w": 19,
+    "surface": "θε",
+    "suggest": "θεόν",
+    "note": "Truncated noun.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1252,
+    "chapterLabel": "30",
+    "w": 2,
+    "surface": "ἐπισκευάσῃ",
+    "suggest": "ἐπισκευάσῃ",
+    "note": "Accent normalization.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1256,
+    "chapterLabel": "30",
+    "w": 1,
+    "surface": "και",
+    "suggest": "καὶ",
+    "note": "Missing accent.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1263,
+    "chapterLabel": "30",
+    "w": 20,
+    "surface": "Τυρίῳ",
+    "suggest": "κυρίῳ",
+    "note": "Likely corrupted reference to the Lord.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1270,
+    "chapterLabel": "30",
+    "w": 8,
+    "surface": "ἀναφέ",
+    "suggest": "ἀναφέρειν",
+    "note": "Split infinitive across indices 8–9.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1270,
+    "chapterLabel": "30",
+    "w": 13,
+    "surface": "ωίψονται",
+    "suggest": "νίψονται",
+    "note": "Corrupted future middle verb.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1272,
+    "chapterLabel": "30",
+    "w": 23,
+    "surface": "σν΄",
+    "suggest": "σνʹ",
+    "note": "Numeral punctuation normalization.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1272,
+    "chapterLabel": "30",
+    "w": 39,
+    "surface": "εἵν",
+    "suggest": "ἵν",
+    "note": "Corrupted liquid measure.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1278,
+    "chapterLabel": "30",
+    "w": 11,
+    "surface": "ἱ",
+    "suggest": "ἱερατεύειν",
+    "note": "Truncated infinitive before μοι.",
+    "batchId": "002_b0008"
+  },
+  {
+    "sentenceId": 1282,
+    "chapterLabel": "30",
+    "w": 2,
+    "surface": "ὄν",
+    "suggest": "ἂν",
+    "note": "Likely corrupted relative-clause particle before ποιήσῃ.",
+    "batchId": "002_b0008"
   }
 ]
