@@ -2371,7 +2371,9 @@
     "category": "letter_change",
     "surface": "μιεροφαγῆσαι",
     "suggest": "μιαροφαγῆσαι",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "μιεροφαγῆσαι",
+    "printed": "μιαροφαγῆσαι"
   },
   {
     "flagId": "026_S195_w4",
@@ -2381,7 +2383,9 @@
     "category": "letter_change",
     "surface": "μιεροφαγήσαιεν",
     "suggest": "μιαροφαγήσαιεν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "μιεροφαγήσαιεν",
+    "printed": "μιαροφαγήσαιεν"
   },
   {
     "flagId": "026_S198_w28",
@@ -2391,7 +2395,9 @@
     "category": "diacritic_only",
     "surface": "Ὠ",
     "suggest": "Ὦ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Ὠ",
+    "printed": "Ὦ"
   },
   {
     "flagId": "026_S207_w9",
@@ -2401,7 +2407,9 @@
     "category": "letter_change",
     "surface": "μιεροφαγῆσαι",
     "suggest": "μιαροφαγῆσαι",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "μιεροφαγῆσαι",
+    "printed": "μιαροφαγῆσαι"
   },
   {
     "flagId": "026_S208_w6",
@@ -2411,7 +2419,9 @@
     "category": "letter_change",
     "surface": "ἀρθρενβόλους",
     "suggest": "ἀρθρέμβολους",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἀρθρενβόλους",
+    "printed": "ἀρθρεμβόλους"
   },
   {
     "flagId": "026_S225_w9",
@@ -2421,7 +2431,9 @@
     "category": "letter_change",
     "surface": "μιεροφαγῆσαι",
     "suggest": "μιαροφαγῆσαι",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "μιεροφαγῆσαι",
+    "printed": "μιαροφαγῆσαι"
   },
   {
     "flagId": "026_S235_w20",
@@ -2431,7 +2443,9 @@
     "category": "letter_change",
     "surface": "μιεροφονίαν",
     "suggest": "μιαροφονίαν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "μιεροφονίαν",
+    "printed": "μιαροφονίαν"
   },
   {
     "flagId": "026_S238_w1",
@@ -2441,7 +2455,9 @@
     "category": "diacritic_only",
     "surface": "ὼς",
     "suggest": "ὡς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὼς",
+    "printed": "ὡς"
   },
   {
     "flagId": "026_S241_w21",
@@ -2451,7 +2467,9 @@
     "category": "diacritic_only",
     "surface": "ὠ",
     "suggest": "ὦ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὠ",
+    "printed": "ὦ"
   },
   {
     "flagId": "026_S249_w9",
@@ -2461,7 +2479,9 @@
     "category": "letter_change",
     "surface": "δί",
     "suggest": "δι᾿",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "δί",
+    "printed": "δι᾿"
   },
   {
     "flagId": "026_S252_w13",
@@ -2471,7 +2491,9 @@
     "category": "letter_change",
     "surface": "ἀπ",
     "suggest": "ἀπʼ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἀπ",
+    "printed": "ἀπʼ"
   },
   {
     "flagId": "026_S260_w3",
@@ -2481,7 +2503,9 @@
     "category": "diacritic_only",
     "surface": "εἵ",
     "suggest": "εἴ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εἵ",
+    "printed": "εἴ"
   },
   {
     "flagId": "026_S285_w11",
@@ -2491,7 +2515,9 @@
     "category": "diacritic_only",
     "surface": "εἰχες",
     "suggest": "εἶχες",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εἰχες",
+    "printed": "εἶχες"
   },
   {
     "flagId": "026_S291_w7",
@@ -2501,7 +2527,9 @@
     "category": "diacritic_only",
     "surface": "πονων",
     "suggest": "πόνων",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "πονων",
+    "printed": "πόνων"
   },
   {
     "flagId": "026_S318_w23",
@@ -2511,7 +2539,9 @@
     "category": "diacritic_only",
     "surface": "ἀγαθα",
     "suggest": "ἀγαθὰ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἀγαθα",
+    "printed": "ἀγαθὰ"
   },
   {
     "flagId": "026_S332_w6",
@@ -2521,7 +2551,9 @@
     "category": "diacritic_only",
     "surface": "πονων",
     "suggest": "πόνων",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "πονων",
+    "printed": "πόνων"
   },
   {
     "flagId": "026_S349_w2",
@@ -2531,7 +2563,9 @@
     "category": "diacritic_only",
     "surface": "ἦ",
     "suggest": "ᾗ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἦ",
+    "printed": "ᾗ"
   },
   {
     "flagId": "026_S350_w11",
@@ -2541,7 +2575,8 @@
     "category": "letter_change",
     "surface": "συνπαθέστερον",
     "suggest": "συμπαθέστερον",
-    "verdict": "unreviewed"
+    "verdict": "uncertain",
+    "note": "συνπαθέστερον may reflect unassimilated spelling; check print."
   },
   {
     "flagId": "026_S353_w27",
@@ -2551,7 +2586,9 @@
     "category": "letter_change",
     "surface": "ὑπολελιμμένοι",
     "suggest": "ὑπολελειμμένοι",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὑπολελιμμένοι",
+    "printed": "ὑπολελειμμένοι"
   },
   {
     "flagId": "026_S373_w14",
@@ -2561,7 +2598,8 @@
     "category": "letter_change",
     "surface": "συνπάθειαν",
     "suggest": "συμπάθειαν",
-    "verdict": "unreviewed"
+    "verdict": "uncertain",
+    "note": "συνπάθειαν may be an unassimilated printed spelling."
   },
   {
     "flagId": "026_S374_w22",
@@ -2571,7 +2609,9 @@
     "category": "diacritic_only",
     "surface": "νοσσιᾶ",
     "suggest": "νοσσιᾷ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "νοσσιᾶ",
+    "printed": "νοσσιᾷ"
   },
   {
     "flagId": "026_S377_w2",
@@ -2581,7 +2621,7 @@
     "category": "letter_change",
     "surface": "δυεῖν",
     "suggest": "δυοῖν",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "026_S379_w28",
@@ -2591,7 +2631,8 @@
     "category": "letter_change",
     "surface": "συνπαθεστέρας",
     "suggest": "συμπαθεστέρας",
-    "verdict": "unreviewed"
+    "verdict": "uncertain",
+    "note": "Unassimilated συν- may be printed orthography."
   },
   {
     "flagId": "026_S385_w10",
@@ -2601,7 +2642,8 @@
     "category": "letter_change",
     "surface": "συνπάθειαν",
     "suggest": "συμπάθειαν",
-    "verdict": "unreviewed"
+    "verdict": "uncertain",
+    "note": "Check whether Swete prints unassimilated συνπάθειαν."
   },
   {
     "flagId": "026_S392_w1",
@@ -2611,7 +2653,9 @@
     "category": "diacritic_only",
     "surface": "ὼ",
     "suggest": "ὦ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὼ",
+    "printed": "ὦ"
   },
   {
     "flagId": "026_S394_w3",
@@ -2621,7 +2665,9 @@
     "category": "diacritic_only",
     "surface": "είς",
     "suggest": "εἷς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "είς",
+    "printed": "εἷς"
   },
   {
     "flagId": "026_S406_w8",
@@ -2631,7 +2677,7 @@
     "category": "letter_change",
     "surface": "ὑπερασπίστεια",
     "suggest": "ὑπερασπίστρια",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "026_S410_w1",
@@ -2641,7 +2687,9 @@
     "category": "diacritic_only",
     "surface": "Εὶ",
     "suggest": "Εἰ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Εὶ",
+    "printed": "Εἰ"
   },
   {
     "flagId": "026_S415_w8",
@@ -2651,7 +2699,9 @@
     "category": "diacritic_only",
     "surface": "ἧν",
     "suggest": "ἦν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἧν",
+    "printed": "ἦν"
   },
   {
     "flagId": "026_S425_w3",
@@ -2661,7 +2711,9 @@
     "category": "letter_change",
     "surface": "δι",
     "suggest": "διʼ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "δι",
+    "printed": "διʼ"
   },
   {
     "flagId": "026_S430_w4",
@@ -2671,7 +2723,8 @@
     "category": "letter_change",
     "surface": "ὀφίλετε",
     "suggest": "ὀφείλετε",
-    "verdict": "unreviewed"
+    "verdict": "uncertain",
+    "note": "ὀφίλετε could reflect itacistic spelling of ὀφείλετε."
   },
   {
     "flagId": "026_S439_w3",
@@ -2681,7 +2734,9 @@
     "category": "letter_change",
     "surface": "σίν",
     "suggest": "σὺ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "σίν",
+    "printed": "σὺν"
   },
   {
     "flagId": "026_S445_w5",
@@ -2691,7 +2746,9 @@
     "category": "diacritic_only",
     "surface": "ἤν",
     "suggest": "ἦν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἤν",
+    "printed": "ἦν"
   },
   {
     "flagId": "026_S446_w27",
@@ -2701,7 +2758,8 @@
     "category": "letter_change",
     "surface": "ἐνκεκήδευνται",
     "suggest": "ἐγκεκήδευνται",
-    "verdict": "unreviewed"
+    "verdict": "uncertain",
+    "note": "ἐνκεκήδευνται may reflect unassimilated spelling. Check print."
   },
   {
     "flagId": "026_S446_w33",
@@ -2711,7 +2769,7 @@
     "category": "letter_change",
     "surface": "πολιτίαν",
     "suggest": "πολιτείαν",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "026_S450_w1",
@@ -2721,7 +2779,9 @@
     "category": "diacritic_only",
     "surface": "τὀ",
     "suggest": "τὸ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τὀ",
+    "printed": "τὸ"
   },
   {
     "flagId": "026_S457_w6",
@@ -2731,7 +2791,9 @@
     "category": "letter_change",
     "surface": "ῆς",
     "suggest": "τῆς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τ ῆς",
+    "printed": "τῆς"
   },
   {
     "flagId": "026_S459_w6",
@@ -2741,7 +2803,9 @@
     "category": "letter_change",
     "surface": "ῆς",
     "suggest": "Μωσῆς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Μωσ ῆς",
+    "printed": "Μωσῆς"
   },
   {
     "flagId": "026_S462_w24",
@@ -2751,7 +2815,8 @@
     "category": "letter_change",
     "surface": "ὑπόδιγμα",
     "suggest": "ὑπόδειγμα",
-    "verdict": "unreviewed"
+    "verdict": "uncertain",
+    "note": "ὑπόδιγμα may be an itacistic spelling of ὑπόδειγμα."
   },
   {
     "flagId": "026_S467_w6",
@@ -2761,7 +2826,9 @@
     "category": "diacritic_only",
     "surface": "προιἐμενοι",
     "suggest": "προϊέμενοι",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "προιἐμενοι",
+    "printed": "προϊέμενοι"
   },
   {
     "flagId": "026_S467_w11",
@@ -2771,7 +2838,9 @@
     "category": "letter_change",
     "surface": "ἐκείνοι",
     "suggest": "ἐκείνοις",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἐκείνοι",
+    "printed": "ἐκείνοις"
   },
   {
     "flagId": "026_S468_w2",
@@ -2781,7 +2850,9 @@
     "category": "letter_change",
     "surface": "δι",
     "suggest": "διʼ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "δι",
+    "printed": "διʼ"
   },
   {
     "flagId": "026_S477_w1",
@@ -2791,7 +2862,9 @@
     "category": "letter_change",
     "surface": "τὸυ",
     "suggest": "τὸν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τὸυ",
+    "printed": "τὸν"
   },
   {
     "flagId": "026_S478_w1",
@@ -2801,7 +2874,9 @@
     "category": "diacritic_only",
     "surface": "ὸς",
     "suggest": "ὃς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὸς",
+    "printed": "ὃς"
   },
   {
     "flagId": "026_S488_w2",
@@ -2811,7 +2886,9 @@
     "category": "letter_change",
     "surface": "ἱὧν",
     "suggest": "ἃ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἱὧν",
+    "printed": "ὧν"
   },
   {
     "flagId": "026_S489_w11",
@@ -2821,7 +2898,7 @@
     "category": "diacritic_only",
     "surface": "χώρον",
     "suggest": "χῶρον",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "026_S52_w25",
@@ -2831,7 +2908,9 @@
     "category": "diacritic_only",
     "surface": "ἐνστασῶν",
     "suggest": "ἐνστᾶσων",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἐνστασῶν",
+    "printed": "ἐνστᾶσων"
   },
   {
     "flagId": "026_S63_w19",
@@ -2841,7 +2920,7 @@
     "category": "diacritic_only",
     "surface": "διήτησεν",
     "suggest": "διῄτησεν",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "026_S67_w8",
@@ -2851,7 +2930,9 @@
     "category": "diacritic_only",
     "surface": "τα",
     "suggest": "τὰ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τα",
+    "printed": "τὰ"
   },
   {
     "flagId": "026_S67_w9",
@@ -2861,7 +2942,9 @@
     "category": "diacritic_only",
     "surface": "παθη",
     "suggest": "πάθη",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "παθη",
+    "printed": "πάθη"
   },
   {
     "flagId": "026_S74_w1",
@@ -2871,7 +2954,9 @@
     "category": "diacritic_only",
     "surface": "θυμον",
     "suggest": "θυμὸν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "θυμον",
+    "printed": "θυμὸν"
   },
   {
     "flagId": "026_S77_w1",
@@ -2881,7 +2966,9 @@
     "category": "diacritic_only",
     "surface": "ἕστιν",
     "suggest": "ἔστιν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἕστιν",
+    "printed": "ἔστιν"
   },
   {
     "flagId": "026_S105_w1",
@@ -2891,7 +2978,9 @@
     "category": "diacritic_only",
     "surface": "ὣστε",
     "suggest": "ὥστε",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὣστε",
+    "printed": "ὥστε"
   },
   {
     "flagId": "026_S114_w14",
@@ -2901,7 +2990,9 @@
     "category": "diacritic_only",
     "surface": "πρεσβῦτα",
     "suggest": "πρέσβυτα",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "πρεσβῦτα",
+    "printed": "πρέσβυτα"
   },
   {
     "flagId": "026_S118_w6",
@@ -2911,7 +3002,9 @@
     "category": "diacritic_only",
     "surface": "ποιήσεῖν",
     "suggest": "ποιήσειν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ποιήσεῖν",
+    "printed": "ποιήσειν"
   },
   {
     "flagId": "026_S125_w29",
@@ -2921,7 +3014,9 @@
     "category": "diacritic_only",
     "surface": "εὐσεβεία",
     "suggest": "εὐσεβείᾳ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εὐσεβεία",
+    "printed": "εὐσεβείᾳ"
   },
   {
     "flagId": "026_S155_w29",
@@ -2931,7 +3026,7 @@
     "category": "diacritic_only",
     "surface": "Τί",
     "suggest": "Τί",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "026_S168_w10",
@@ -2941,7 +3036,9 @@
     "category": "diacritic_only",
     "surface": "ἐναπἐθανεν",
     "suggest": "ἐναπέθανεν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἐναπἐθανεν",
+    "printed": "ἐναπέθανεν"
   },
   {
     "flagId": "026_S176_w11",
@@ -2951,7 +3048,9 @@
     "category": "diacritic_only",
     "surface": "ἐκτεινας",
     "suggest": "ἐκτείνας",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἐκτεινας",
+    "printed": "ἐκτείνας"
   },
   {
     "flagId": "026_S191_w4",
@@ -2961,7 +3060,9 @@
     "category": "diacritic_only",
     "surface": "ὁλον",
     "suggest": "ὅλον",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὁλον",
+    "printed": "ὅλον"
   },
   {
     "flagId": "026_S198_w14",
@@ -2971,7 +3072,9 @@
     "category": "diacritic_only",
     "surface": "αὐτοὶς",
     "suggest": "αὐτοῖς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "αὐτοὶς",
+    "printed": "αὐτοῖς"
   },
   {
     "flagId": "026_S209_w1",
@@ -2981,7 +3084,9 @@
     "category": "diacritic_only",
     "surface": "Οί",
     "suggest": "Οἱ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Οί",
+    "printed": "Οἱ"
   },
   {
     "flagId": "026_S209_w7",
@@ -2991,7 +3096,9 @@
     "category": "diacritic_only",
     "surface": "δεινα",
     "suggest": "δεινὰ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "δεινα",
+    "printed": "δεινὰ"
   },
   {
     "flagId": "026_S214_w6",
@@ -3001,7 +3108,9 @@
     "category": "diacritic_only",
     "surface": "εὺεργεσίᾳ",
     "suggest": "εὐεργεσίᾳ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εὺεργεσίᾳ",
+    "printed": "εὐεργεσίᾳ"
   },
   {
     "flagId": "026_S241_w5",
@@ -3011,7 +3120,9 @@
     "category": "diacritic_only",
     "surface": "Ομολόγησον",
     "suggest": "Ὁμολόγησον",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Ομολόγησον",
+    "printed": "Ὁμολόγησον"
   },
   {
     "flagId": "026_S243_w1",
@@ -3021,7 +3132,9 @@
     "category": "diacritic_only",
     "surface": "διο",
     "suggest": "διό",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "διο",
+    "printed": "διὸ"
   },
   {
     "flagId": "026_S253_w18",
@@ -3031,7 +3144,9 @@
     "category": "diacritic_only",
     "surface": "εὺσέβειαν",
     "suggest": "εὐσέβειαν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εὺσέβειαν",
+    "printed": "εὐσέβειαν"
   },
   {
     "flagId": "026_S257_w9",
@@ -3041,7 +3156,9 @@
     "category": "diacritic_only",
     "surface": "ἡγετο",
     "suggest": "ἤγετο",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἡγετο",
+    "printed": "ἤγετο"
   },
   {
     "flagId": "026_S257_w12",
@@ -3051,7 +3168,9 @@
     "category": "diacritic_only",
     "surface": "υπὸ",
     "suggest": "ὑπὸ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "υπὸ",
+    "printed": "ὑπὸ"
   },
   {
     "flagId": "026_S281_w4",
@@ -3061,7 +3180,9 @@
     "category": "diacritic_only",
     "surface": "οὐτος",
     "suggest": "οὗτος",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "οὐτος",
+    "printed": "οὗτος"
   },
   {
     "flagId": "026_S282_w3",
@@ -3071,7 +3192,9 @@
     "category": "diacritic_only",
     "surface": "και",
     "suggest": "καὶ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "και",
+    "printed": "καὶ"
   },
   {
     "flagId": "026_S283_w11",
@@ -3081,7 +3204,9 @@
     "category": "diacritic_only",
     "surface": "κατἀ",
     "suggest": "κατὰ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "κατἀ",
+    "printed": "κατὰ"
   },
   {
     "flagId": "026_S283_w13",
@@ -3091,7 +3216,9 @@
     "category": "diacritic_only",
     "surface": "ἔνάρετον",
     "suggest": "ἐνάρετον",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἔνάρετον",
+    "printed": "ἐνάρετον"
   },
   {
     "flagId": "026_S284_w1",
@@ -3101,7 +3228,9 @@
     "category": "diacritic_only",
     "surface": "ἁλλὰ",
     "suggest": "ἀλλὰ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἁλλὰ",
+    "printed": "ἀλλὰ"
   },
   {
     "flagId": "026_S335_w10",
@@ -3111,7 +3240,9 @@
     "category": "diacritic_only",
     "surface": "ὀχυρωσασα",
     "suggest": "ὀχυρώσασα",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὀχυρωσασα",
+    "printed": "ὀχυρώσασα"
   },
   {
     "flagId": "026_S349_w30",
@@ -3121,7 +3252,9 @@
     "category": "diacritic_only",
     "surface": "ἀποτεχθεντες",
     "suggest": "ἀποτεχθέντες",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἀποτεχθεντες",
+    "printed": "ἀποτεχθέντες"
   },
   {
     "flagId": "026_S353_w23",
@@ -3131,7 +3264,9 @@
     "category": "diacritic_only",
     "surface": "εὺσέβειαν",
     "suggest": "εὐσέβειαν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εὺσέβειαν",
+    "printed": "εὐσέβειαν"
   },
   {
     "flagId": "026_S357_w11",
@@ -3141,7 +3276,9 @@
     "category": "diacritic_only",
     "surface": "ὡκνησεν",
     "suggest": "ὤκνησεν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὡκνησεν",
+    "printed": "ὤκνησεν"
   },
   {
     "flagId": "026_S367_w8",
@@ -3151,7 +3288,9 @@
     "category": "diacritic_only",
     "surface": "περιεκρατησεν",
     "suggest": "περιεκράτησεν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "περιεκρατησεν",
+    "printed": "περιεκράτησεν"
   },
   {
     "flagId": "026_S372_w29",
@@ -3161,7 +3300,9 @@
     "category": "diacritic_only",
     "surface": "περιιπτάμενα",
     "suggest": "περιϊπτάμενα",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "περιιπτάμενα",
+    "printed": "περιϊπτάμενα"
   },
   {
     "flagId": "026_S372_w36",
@@ -3171,7 +3312,9 @@
     "category": "diacritic_only",
     "surface": "τῆ",
     "suggest": "τῇ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τῆ",
+    "printed": "τῇ"
   },
   {
     "flagId": "026_S372_w40",
@@ -3181,7 +3324,9 @@
     "category": "diacritic_only",
     "surface": "ὁν",
     "suggest": "ὃν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὁν",
+    "printed": "ὃν"
   },
   {
     "flagId": "026_S374_w21",
@@ -3191,7 +3336,9 @@
     "category": "diacritic_only",
     "surface": "τῆ",
     "suggest": "τῇ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τῆ",
+    "printed": "τῇ"
   },
   {
     "flagId": "026_S389_w3",
@@ -3201,7 +3348,9 @@
     "category": "diacritic_only",
     "surface": "στρεβλουμενον",
     "suggest": "στρεβλούμενον",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "στρεβλουμενον",
+    "printed": "στρεβλούμενον"
   },
   {
     "flagId": "026_S389_w5",
@@ -3211,7 +3360,9 @@
     "category": "diacritic_only",
     "surface": "φλεγομενον",
     "suggest": "φλεγόμενον",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "φλεγομενον",
+    "printed": "φλεγόμενον"
   },
   {
     "flagId": "026_S389_w12",
@@ -3221,7 +3372,9 @@
     "category": "diacritic_only",
     "surface": "εὺσέβειαν",
     "suggest": "εὐσέβειαν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εὺσέβειαν",
+    "printed": "εὐσέβειαν"
   },
   {
     "flagId": "026_S392_w5",
@@ -3231,7 +3384,9 @@
     "category": "diacritic_only",
     "surface": "εὺσέβειαν",
     "suggest": "εὐσέβειαν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εὺσέβειαν",
+    "printed": "εὐσέβειαν"
   },
   {
     "flagId": "026_S396_w1",
@@ -3241,7 +3396,9 @@
     "category": "diacritic_only",
     "surface": "οὐδε",
     "suggest": "οὐδὲ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "οὐδε",
+    "printed": "οὐδὲ"
   },
   {
     "flagId": "026_S404_w29",
@@ -3251,7 +3408,9 @@
     "category": "diacritic_only",
     "surface": "οὺκ",
     "suggest": "οὐκ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "οὺκ",
+    "printed": "οὐκ"
   },
   {
     "flagId": "026_S410_w4",
@@ -3261,7 +3420,9 @@
     "category": "diacritic_only",
     "surface": "και",
     "suggest": "καὶ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "και",
+    "printed": "καὶ"
   },
   {
     "flagId": "026_S410_w11",
@@ -3271,7 +3432,9 @@
     "category": "diacritic_only",
     "surface": "μητηρ",
     "suggest": "μήτηρ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "μητηρ",
+    "printed": "μήτηρ"
   },
   {
     "flagId": "026_S410_w12",
@@ -3281,7 +3444,9 @@
     "category": "diacritic_only",
     "surface": "ὐπέμεινεν",
     "suggest": "ὑπέμεινεν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ὐπέμεινεν",
+    "printed": "ὑπέμεινεν"
   },
   {
     "flagId": "026_S412_w9",
@@ -3291,7 +3456,9 @@
     "category": "diacritic_only",
     "surface": "επεκράτησαν",
     "suggest": "ἐπεκράτησαν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "επεκράτησαν",
+    "printed": "ἐπεκράτησαν"
   },
   {
     "flagId": "026_S412_w12",
@@ -3301,7 +3468,9 @@
     "category": "diacritic_only",
     "surface": "γυνη",
     "suggest": "γυνὴ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "γυνη",
+    "printed": "γυνὴ"
   },
   {
     "flagId": "026_S413_w3",
@@ -3311,7 +3480,9 @@
     "category": "diacritic_only",
     "surface": "ουτως",
     "suggest": "οὕτως",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ουτως",
+    "printed": "οὕτως"
   },
   {
     "flagId": "026_S420_w11",
@@ -3321,7 +3492,9 @@
     "category": "diacritic_only",
     "surface": "ἀνονητοι",
     "suggest": "ἀνόνητοι",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἀνονητοι",
+    "printed": "ἀνόνητοι"
   },
   {
     "flagId": "026_S424_w3",
@@ -3331,7 +3504,9 @@
     "category": "diacritic_only",
     "surface": "ἀδαμαντινον",
     "suggest": "ἀδαμάντινον",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἀδαμαντινον",
+    "printed": "ἀδαμάντινον"
   },
   {
     "flagId": "026_S429_w3",
@@ -3341,7 +3516,9 @@
     "category": "diacritic_only",
     "surface": "διο",
     "suggest": "διὸ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "διο",
+    "printed": "διὸ"
   },
   {
     "flagId": "026_S445_w23",
@@ -3351,7 +3528,9 @@
     "category": "diacritic_only",
     "surface": "εὺσέβειαν",
     "suggest": "εὐσέβειαν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "εὺσέβειαν",
+    "printed": "εὐσέβειαν"
   },
   {
     "flagId": "026_S446_w18",
@@ -3361,7 +3540,7 @@
     "category": "diacritic_only",
     "surface": "μνείαν",
     "suggest": "μνείαν",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "026_S446_w19",

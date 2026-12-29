@@ -3058,5 +3058,662 @@
     "suggest": "κεκλωσμένην",
     "note": "Truncated participle modifying βύσσον.",
     "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 989,
+    "chapterLabel": "25",
+    "w": 7,
+    "surface": "ἀσή",
+    "suggest": "ἀσήπτων",
+    "note": "Word split across 7–8.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 989,
+    "chapterLabel": "25",
+    "w": 8,
+    "surface": "πτων",
+    "suggest": "ἀσήπτων",
+    "note": "Continuation of ἀσήπτων.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 992,
+    "chapterLabel": "25",
+    "w": 4,
+    "surface": "τέσσαρες",
+    "suggest": "τέσσαρας",
+    "note": "Accusative masculine agreement with δακτυλίους.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 997,
+    "chapterLabel": "25",
+    "w": 7,
+    "surface": "μαρ",
+    "suggest": "μαρτύρια",
+    "note": "Word split across 7–8.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 997,
+    "chapterLabel": "25",
+    "w": 8,
+    "surface": "τυρία",
+    "suggest": "μαρτύρια",
+    "note": "Continuation of μαρτύρια.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1003,
+    "chapterLabel": "25",
+    "w": 1,
+    "surface": "εῖς",
+    "suggest": "εἰς",
+    "note": "Incorrect accent on the preposition.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1006,
+    "chapterLabel": "25",
+    "w": 17,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1010,
+    "chapterLabel": "25",
+    "w": 3,
+    "surface": "τέσσαρες",
+    "suggest": "τέσσαρας",
+    "note": "Accusative masculine agreement with δακτυλίους.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1010,
+    "chapterLabel": "25",
+    "w": 10,
+    "surface": "δακτυ",
+    "suggest": "δακτυλίους",
+    "note": "Word split across 10–11.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1010,
+    "chapterLabel": "25",
+    "w": 11,
+    "surface": "λίους",
+    "suggest": "δακτυλίους",
+    "note": "Continuation of δακτυλίους.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "25",
+    "w": 2,
+    "surface": "ἐπι",
+    "suggest": "ἐπιθήσεις",
+    "note": "Verb prefix separated from θήσεις.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "25",
+    "w": 3,
+    "surface": "θήσεις",
+    "suggest": "ἐπιθήσεις",
+    "note": "Continuation of the prefixed verb.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "25",
+    "w": 12,
+    "surface": "παν",
+    "suggest": "παντός",
+    "note": "Word split across 12–13.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "25",
+    "w": 13,
+    "surface": "τός",
+    "suggest": "παντός",
+    "note": "Continuation of παντός.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1016,
+    "chapterLabel": "25",
+    "w": 10,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Incorrect vowel in conjunction.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1056,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "σὺν",
+    "suggest": "συγκαλύπτον",
+    "note": "Likely separated prefix of συγκαλύπτον.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1056,
+    "chapterLabel": "26",
+    "w": 3,
+    "surface": "καλύπτον",
+    "suggest": "συγκαλύπτον",
+    "note": "Compound participle with συγ- prefix.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1058,
+    "chapterLabel": "26",
+    "w": 3,
+    "surface": "οτύλους",
+    "suggest": "στύλους",
+    "note": "Initial letters misrecognized.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1059,
+    "chapterLabel": "26",
+    "w": 5,
+    "surface": "οτύλον",
+    "suggest": "στῦλον",
+    "note": "Initial letters misrecognized.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1062,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "ποιή",
+    "suggest": "ποιήσεις",
+    "note": "Word split across 2–3.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1062,
+    "chapterLabel": "26",
+    "w": 3,
+    "surface": "σεῖς",
+    "suggest": "ποιήσεις",
+    "note": "Continuation of ποιήσεις.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1063,
+    "chapterLabel": "26",
+    "w": 4,
+    "surface": "ἀργυρδς",
+    "suggest": "ἀργυρᾶς",
+    "note": "Delta misrecognized for alpha.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1066,
+    "chapterLabel": "26",
+    "w": 12,
+    "surface": "θάλασ",
+    "suggest": "θάλασσαν",
+    "note": "Word split across 12–13.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1066,
+    "chapterLabel": "26",
+    "w": 13,
+    "surface": "σαν",
+    "suggest": "θάλασσαν",
+    "note": "Continuation of θάλασσαν.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1068,
+    "chapterLabel": "26",
+    "w": 6,
+    "surface": "ἑκ",
+    "suggest": "ἐκ",
+    "note": "Incorrect breathing on preposition.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1072,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "ποήσεις",
+    "suggest": "ποιήσεις",
+    "note": "Missing iota in ποιήσεις.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1074,
+    "chapterLabel": "26",
+    "w": 3,
+    "surface": "οτὑλους",
+    "suggest": "στύλους",
+    "note": "Initial letters misrecognized.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1074,
+    "chapterLabel": "26",
+    "w": 8,
+    "surface": "δακτυ",
+    "suggest": "δακτυλίους",
+    "note": "Word split across 8–9.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1074,
+    "chapterLabel": "26",
+    "w": 9,
+    "surface": "λίους",
+    "suggest": "δακτυλίους",
+    "note": "Continuation of δακτυλίους.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1074,
+    "chapterLabel": "26",
+    "w": 18,
+    "surface": "καταχρυσώ",
+    "suggest": "καταχρυσώσεις",
+    "note": "Word split across 18–19.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1074,
+    "chapterLabel": "26",
+    "w": 19,
+    "surface": "σεῖς",
+    "suggest": "καταχρυσώσεις",
+    "note": "Continuation of καταχρυσώσεις.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1079,
+    "chapterLabel": "26",
+    "w": 21,
+    "surface": "καταπέτασμαμα",
+    "suggest": "καταπέτασμα",
+    "note": "Duplicated final syllable.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1083,
+    "chapterLabel": "26",
+    "w": 3,
+    "surface": "ἔπίσπαρτρον",
+    "suggest": "ἐπίσπαστρον",
+    "note": "Rho likely misrecognized for sigma.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1083,
+    "chapterLabel": "26",
+    "w": 5,
+    "surface": "ὑαίνθου",
+    "suggest": "ὑακίνθου",
+    "note": "Missing kappa.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1092,
+    "chapterLabel": "27",
+    "w": 5,
+    "surface": "χαλκῆν",
+    "suggest": "χαλκοῦν",
+    "note": "Neuter agreement with δικτυωτόν.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1093,
+    "chapterLabel": "27",
+    "w": 5,
+    "surface": "τέσσαρες",
+    "suggest": "τέσσαρας",
+    "note": "Accusative masculine agreement with χαλκοῦς (sc. κρίκους).",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1094,
+    "chapterLabel": "27",
+    "w": 6,
+    "surface": "ρᾶν",
+    "suggest": "ῥύακα",
+    "note": "Likely corruption of the word for ledge or hearth edge; compare τὴν ἐσχάραν.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1099,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "κοιλον",
+    "suggest": "κοῖλον",
+    "note": "Missing accent.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1102,
+    "chapterLabel": "27",
+    "w": 8,
+    "surface": "τῇς",
+    "suggest": "τῆς",
+    "note": "Incorrect accent and iota subscript in genitive article.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1112,
+    "chapterLabel": "27",
+    "w": 12,
+    "surface": "ὔψος",
+    "suggest": "ὕψος",
+    "note": "Incorrect breathing.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1114,
+    "chapterLabel": "27",
+    "w": 10,
+    "surface": "ὔψος",
+    "suggest": "ὕψος",
+    "note": "Incorrect breathing.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1116,
+    "chapterLabel": "27",
+    "w": 13,
+    "surface": "ἀργυραἱ",
+    "suggest": "ἀργυραῖ",
+    "note": "Final iota and accent misrecognized.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1117,
+    "chapterLabel": "27",
+    "w": 15,
+    "surface": "ὔψος",
+    "suggest": "ὕψος",
+    "note": "Incorrect breathing.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1117,
+    "chapterLabel": "27",
+    "w": 24,
+    "surface": "χαλκαἱ",
+    "suggest": "χαλκαῖ",
+    "note": "Final iota and accent misrecognized.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1119,
+    "chapterLabel": "27",
+    "w": 8,
+    "surface": "λαβέτωσόν",
+    "suggest": "λαβέτωσάν",
+    "note": "Third plural imperative ending likely misrecognized.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1119,
+    "chapterLabel": "27",
+    "w": 18,
+    "surface": "καῦσοι",
+    "suggest": "καῦσαι",
+    "note": "Infinitive ending likely misrecognized.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1119,
+    "chapterLabel": "27",
+    "w": 25,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1120,
+    "chapterLabel": "27",
+    "w": 2,
+    "surface": "οὐτὸ",
+    "suggest": "αὐτὸ",
+    "note": "Initial vowel likely misrecognized.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1120,
+    "chapterLabel": "27",
+    "w": 8,
+    "surface": "ὄφ’",
+    "suggest": "ἀφ’",
+    "note": "Incorrect vowel and breathing in ἀφ’ ἑσπέρας.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1122,
+    "chapterLabel": "28",
+    "w": 12,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect diacritic on iota.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1122,
+    "chapterLabel": "28",
+    "w": 23,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Incorrect vowel in conjunction.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1122,
+    "chapterLabel": "28",
+    "w": 43,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Incorrect vowel in conjunction.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1123,
+    "chapterLabel": "28",
+    "w": 6,
+    "surface": "σοφᾶς",
+    "suggest": "σοφοῖς",
+    "note": "Dative plural agreement with πᾶσι τοῖς.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1123,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1123,
+    "chapterLabel": "28",
+    "w": 8,
+    "surface": "διανοία̣",
+    "suggest": "διανοίᾳ",
+    "note": "Subscript iota misrecognized as combining dot.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1123,
+    "chapterLabel": "28",
+    "w": 22,
+    "surface": "ἄτον",
+    "suggest": "ἅγιον",
+    "note": "Likely corrupted adjective in εἰς τὸ ἅγιον.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1124,
+    "chapterLabel": "28",
+    "w": 4,
+    "surface": "ατολαὶ",
+    "suggest": "στολαὶ",
+    "note": "Initial sigma misrecognized as alpha.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1125,
+    "chapterLabel": "28",
+    "w": 6,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Incorrect vowel in conjunction.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1125,
+    "chapterLabel": "28",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Incorrect vowel in conjunction.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1125,
+    "chapterLabel": "28",
+    "w": 13,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Incorrect vowel in conjunction.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1126,
+    "chapterLabel": "28",
+    "w": 4,
+    "surface": "ἡ",
+    "suggest": "ἁγίας",
+    "note": "Likely first part of a corrupted adjective.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1126,
+    "chapterLabel": "28",
+    "w": 5,
+    "surface": "ίας",
+    "suggest": "ἁγίας",
+    "note": "Continuation of ἁγίας, with missing medial gamma.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1128,
+    "chapterLabel": "28",
+    "w": 2,
+    "surface": "ποιήσου",
+    "suggest": "ποιήσουσιν",
+    "note": "Word split across 2–3.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1128,
+    "chapterLabel": "28",
+    "w": 3,
+    "surface": "σιν",
+    "suggest": "ποιήσουσιν",
+    "note": "Continuation of ποιήσουσιν.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1130,
+    "chapterLabel": "28",
+    "w": 16,
+    "surface": "χπυσί",
+    "suggest": "χρυσίου",
+    "note": "Rho misrecognized as pi and ending truncated.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1130,
+    "chapterLabel": "28",
+    "w": 21,
+    "surface": "διανενησμ",
+    "suggest": "διανενησμένου",
+    "note": "Truncated participle.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1130,
+    "chapterLabel": "28",
+    "w": 29,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1131,
+    "chapterLabel": "28",
+    "w": 5,
+    "surface": "Μθον",
+    "suggest": "λίθον",
+    "note": "Initial letters corrupted.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1131,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "ἕο",
+    "suggest": "ἕνα",
+    "note": "Likely corrupted numeral agreeing with λίθον.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1132,
+    "chapterLabel": "28",
+    "w": 3,
+    "surface": "διατοὺς",
+    "suggest": "διὰ τοὺς",
+    "note": "Two words merged.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1133,
+    "chapterLabel": "28",
+    "w": 5,
+    "surface": "υἱᾶς",
+    "suggest": "υἱοῖς",
+    "note": "Dative plural required after τοῖς.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1134,
+    "chapterLabel": "28",
+    "w": 2,
+    "surface": "ἀναλἠμψεται",
+    "suggest": "ἀναλήμψεται",
+    "note": "Accent and breathing misrecognized.",
+    "batchId": "002_b0007"
+  },
+  {
+    "sentenceId": 1136,
+    "chapterLabel": "28",
+    "w": 4,
+    "surface": "καροσωτὰ",
+    "suggest": "κροσωτὰ",
+    "note": "Extraneous alpha in κροσωτά.",
+    "batchId": "002_b0007"
   }
 ]
