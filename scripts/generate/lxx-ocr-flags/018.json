@@ -241,5 +241,158 @@
     "suggest": "τὴν",
     "note": "Latin-like final letter in article.",
     "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 234,
+    "chapterLabel": "8",
+    "w": 35,
+    "surface": "ὁλοκαυτωμάτααον",
+    "suggest": "ὁλοκαυτώματα",
+    "note": "Corrupted ending of plural noun.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 246,
+    "chapterLabel": "9",
+    "w": 25,
+    "surface": "αἰχμαλωσία",
+    "suggest": "αἰχμαλωσίᾳ",
+    "note": "Dative required after ἐν.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 248,
+    "chapterLabel": "9",
+    "w": 10,
+    "surface": "ἐνκατέλειπεν",
+    "suggest": "ἐγκατέλειπεν",
+    "note": "Assimilation of nasal before κ.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 250,
+    "chapterLabel": "9",
+    "w": 2,
+    "surface": "ἐνκατελίπομεν",
+    "suggest": "ἐγκατελίπομεν",
+    "note": "Assimilation of nasal before κ.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 250,
+    "chapterLabel": "9",
+    "w": 30,
+    "surface": "μακρύμμασιν",
+    "suggest": "μιάσμασιν",
+    "note": "Context calls for defilements; compare ἀκαθαρσίαις.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "9",
+    "w": 10,
+    "surface": "ἐνκατάλειμμα",
+    "suggest": "ἐγκατάλειμμα",
+    "note": "Assimilation of nasal before κ.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 260,
+    "chapterLabel": "10",
+    "w": 13,
+    "surface": "Ἡεὶς",
+    "suggest": "Ἡμεῖς",
+    "note": "Corrupted first-person plural pronoun.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 266,
+    "chapterLabel": "10",
+    "w": 17,
+    "surface": "ἡῆμα",
+    "suggest": "ῥῆμα",
+    "note": "Corrupted initial rho.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "10",
+    "w": 35,
+    "surface": "ἀποι",
+    "suggest": "ἀποικίας",
+    "note": "Word split across positions 35–36.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "10",
+    "w": 36,
+    "surface": "κίας",
+    "suggest": "ἀποικίας",
+    "note": "Continuation of split word.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 312,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "τὸ",
+    "suggest": "τὰ",
+    "note": "Plural ears requires neuter plural article.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 312,
+    "chapterLabel": "11",
+    "w": 4,
+    "surface": "οὗς",
+    "suggest": "ὦτά",
+    "note": "Context requires plural ears.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 312,
+    "chapterLabel": "11",
+    "w": 9,
+    "surface": "ὀφθαλμοίσου",
+    "suggest": "ὀφθαλμοί σου",
+    "note": "Merged noun and possessive pronoun.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 313,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "διελύ",
+    "suggest": "διελύσαμεν",
+    "note": "Word split at positions 2–3.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 313,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "σαμεν",
+    "suggest": "διελύσαμεν",
+    "note": "Continuation of split verb.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 315,
+    "chapterLabel": "11",
+    "w": 53,
+    "surface": "μεγάλη",
+    "suggest": "μεγάλῃ",
+    "note": "Dative agreement with δυνάμει.",
+    "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 326,
+    "chapterLabel": "12",
+    "w": 10,
+    "surface": "ἔδαωκα",
+    "suggest": "ἔδωκα",
+    "note": "Extra vowel in aorist of δίδωμι.",
+    "batchId": "018_b0002"
   }
 ]
