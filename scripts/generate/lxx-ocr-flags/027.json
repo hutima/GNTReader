@@ -2950,5 +2950,221 @@
     "w": 8,
     "surface": "σοῦ",
     "suggest": "σου"
+  },
+  {
+    "sentenceId": 2845,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "OCR substitution of υ for ν.",
+    "w": 1,
+    "surface": "ἐυετείλω",
+    "suggest": "ἐνετείλω"
+  },
+  {
+    "sentenceId": 2856,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "Incorrect vowel in δικαίωμα.",
+    "w": 2,
+    "surface": "δικαιάματά",
+    "suggest": "δικαιώματά"
+  },
+  {
+    "sentenceId": 2869,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "Corrupt form before κρίσιν; imperative of κρίνω.",
+    "w": 1,
+    "surface": "κρῖὴν",
+    "suggest": "κρῖνον"
+  },
+  {
+    "sentenceId": 2876,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "Merged and corrupted words.",
+    "w": 1,
+    "surface": "εἶυνθετοῦντας",
+    "suggest": "εἶδον ἀσυνετοῦντας"
+  },
+  {
+    "sentenceId": 2887,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "OCR substitution of υ for ν.",
+    "w": 14,
+    "surface": "ἐυαντίον",
+    "suggest": "ἐναντίον"
+  },
+  {
+    "sentenceId": 2893,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "Duplicated final vowel.",
+    "w": 5,
+    "surface": "δικαιώματαά",
+    "suggest": "δικαιώματά"
+  },
+  {
+    "sentenceId": 2903,
+    "chapterLabel": "119",
+    "batchId": "027_b0014",
+    "note": "Article should agree with plural βέλη.",
+    "w": 1,
+    "surface": "τὸ",
+    "suggest": "τὰ"
+  },
+  {
+    "sentenceId": 2904,
+    "chapterLabel": "119",
+    "batchId": "027_b0014",
+    "note": "Transposed letters in the verb.",
+    "w": 7,
+    "surface": "κατεσκήωνσα",
+    "suggest": "κατεσκήνωσα"
+  },
+  {
+    "sentenceId": 2904,
+    "chapterLabel": "119",
+    "batchId": "027_b0014",
+    "note": "Transposed letters.",
+    "w": 10,
+    "surface": "σκηωνμάτων",
+    "suggest": "σκηνωμάτων"
+  },
+  {
+    "sentenceId": 2916,
+    "chapterLabel": "121",
+    "batchId": "027_b0014",
+    "note": "Missing initial vowel.",
+    "w": 1,
+    "surface": "ὐφράνθην",
+    "suggest": "ηὐφράνθην"
+  },
+  {
+    "sentenceId": 2926,
+    "chapterLabel": "122",
+    "batchId": "027_b0014",
+    "note": "Incorrect breathing and accent for comparative conjunction.",
+    "w": 10,
+    "surface": "ὣς",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 2936,
+    "chapterLabel": "123",
+    "batchId": "027_b0014",
+    "note": "OCR corruption in passive verb.",
+    "w": 3,
+    "surface": "συνετερἴβη",
+    "suggest": "συνετρίβη"
+  },
+  {
+    "sentenceId": 2952,
+    "chapterLabel": "125",
+    "batchId": "027_b0014",
+    "note": "Check accentuation of accusative plural.",
+    "w": 6,
+    "surface": "χειμάρρους",
+    "suggest": "χείμαρρους"
+  },
+  {
+    "sentenceId": 2955,
+    "chapterLabel": "125",
+    "batchId": "027_b0014",
+    "note": "OCR substitution of υ for ν.",
+    "w": 4,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 2957,
+    "chapterLabel": "126",
+    "batchId": "027_b0014",
+    "note": "First part of split participle.",
+    "w": 10,
+    "surface": "φυ",
+    "suggest": "φυλάσσων"
+  },
+  {
+    "sentenceId": 2957,
+    "chapterLabel": "126",
+    "batchId": "027_b0014",
+    "note": "Second part of split and corrupted participle.",
+    "w": 11,
+    "surface": "λάσσαων",
+    "suggest": "φυλάσσων"
+  },
+  {
+    "sentenceId": 2959,
+    "chapterLabel": "126",
+    "batchId": "027_b0014",
+    "note": "Truncated introductory particle.",
+    "w": 1,
+    "surface": "δοῦ",
+    "suggest": "ἰδοὺ"
+  },
+  {
+    "sentenceId": 2961,
+    "chapterLabel": "126",
+    "batchId": "027_b0014",
+    "note": "OCR substitution in noun.",
+    "w": 5,
+    "surface": "ἐπιθυρίαν",
+    "suggest": "ἐπιθυμίαν"
+  },
+  {
+    "sentenceId": 2973,
+    "chapterLabel": "128",
+    "batchId": "027_b0014",
+    "note": "Incorrect initial vowel in augmented verb.",
+    "w": 8,
+    "surface": "ἀμάκρυναν",
+    "suggest": "ἐμάκρυναν"
+  },
+  {
+    "sentenceId": 2983,
+    "chapterLabel": "129",
+    "batchId": "027_b0014",
+    "note": "Duplicated final sigma.",
+    "w": 2,
+    "surface": "ἀνομίαςς",
+    "suggest": "ἀνομίας"
+  },
+  {
+    "sentenceId": 3007,
+    "chapterLabel": "131",
+    "batchId": "027_b0014",
+    "note": "Intrusive μ in Κύριος.",
+    "w": 3,
+    "surface": "Κύρμιος",
+    "suggest": "Κύριος"
+  },
+  {
+    "sentenceId": 3014,
+    "chapterLabel": "132",
+    "batchId": "027_b0014",
+    "note": "Disjunctive conjunction required before infinitival phrase.",
+    "w": 8,
+    "surface": "ἡ",
+    "suggest": "ἢ"
+  },
+  {
+    "sentenceId": 3016,
+    "chapterLabel": "132",
+    "batchId": "027_b0014",
+    "note": "Incorrect initial breathing.",
+    "w": 3,
+    "surface": "Ἁερμὼν",
+    "suggest": "Ἁερμών"
+  },
+  {
+    "sentenceId": 3037,
+    "chapterLabel": "134",
+    "batchId": "027_b0014",
+    "note": "Article should agree with plural εἴδωλα.",
+    "w": 1,
+    "surface": "τὸ",
+    "suggest": "τὰ"
   }
 ]

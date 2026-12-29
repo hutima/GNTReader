@@ -1159,5 +1159,365 @@
     "suggest": "ᾧ",
     "note": "Missing iota subscript.",
     "batchId": "003_b0003"
+  },
+  {
+    "sentenceId": 453,
+    "chapterLabel": "13",
+    "w": 72,
+    "surface": "ἱερῖ",
+    "suggest": "ἱερεῖ",
+    "note": "Incorrect dative spelling.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 454,
+    "chapterLabel": "13",
+    "w": 7,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 458,
+    "chapterLabel": "13",
+    "w": 23,
+    "surface": "ᾧτ’",
+    "suggest": "ᾧ",
+    "note": "Extraneous letters after relative pronoun.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 463,
+    "chapterLabel": "13",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 463,
+    "chapterLabel": "13",
+    "w": 3,
+    "surface": "ἴδη",
+    "suggest": "ἴδῃ",
+    "note": "Subjunctive spelling after ἐάν.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 464,
+    "chapterLabel": "13",
+    "w": 14,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript in dative article.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 478,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "εἰσελεύεἰς",
+    "suggest": "εἰσελεύσεται",
+    "note": "Malformed future verb.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 479,
+    "chapterLabel": "14",
+    "w": 9,
+    "surface": "τῆ",
+    "suggest": "τῆς",
+    "note": "Missing final sigma in genitive article.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 481,
+    "chapterLabel": "14",
+    "w": 5,
+    "surface": "ὀγδόη",
+    "suggest": "ὀγδόῃ",
+    "note": "Dative agreement with ἡμέρᾳ.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 482,
+    "chapterLabel": "14",
+    "w": 11,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 483,
+    "chapterLabel": "14",
+    "w": 12,
+    "surface": "τῆς",
+    "suggest": ",",
+    "note": "Stray article interrupts coordinated objects.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 483,
+    "chapterLabel": "14",
+    "w": 23,
+    "surface": "Κύρου",
+    "suggest": "Κυρίου",
+    "note": "Likely corruption of divine title.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 487,
+    "chapterLabel": "14",
+    "w": 12,
+    "surface": "ἑ",
+    "suggest": "ἐπιθήσει",
+    "note": "Fragment where a verb is expected.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 487,
+    "chapterLabel": "14",
+    "w": 23,
+    "surface": "δεξι’",
+    "suggest": "δεξιοῦ",
+    "note": "Truncated adjective.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 491,
+    "chapterLabel": "14",
+    "w": 2,
+    "surface": "ποήσει",
+    "suggest": "ποιήσει",
+    "note": "Missing iota in verb.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 493,
+    "chapterLabel": "14",
+    "w": 6,
+    "surface": "ὁλοιοι",
+    "suggest": "ὁλοκαύτωμα",
+    "note": "Corrupted sacrificial noun.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 493,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "του",
+    "suggest": "τὸ",
+    "note": "Likely stray corrupted article.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 493,
+    "chapterLabel": "14",
+    "w": 9,
+    "surface": "καύτωμα",
+    "suggest": "ὁλοκαύτωμα",
+    "note": "Apparently split or duplicated noun.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 496,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "ὀγδόῃ",
+    "suggest": "ὀγδόῃ",
+    "note": "Incorrect accent placement.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 497,
+    "chapterLabel": "14",
+    "w": 18,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Likely corruption of divine title.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 499,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "ἐλαίου",
+    "suggest": "ἐλαίου",
+    "note": "",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 500,
+    "chapterLabel": "14",
+    "w": 14,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript in dative article.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 506,
+    "chapterLabel": "14",
+    "w": 10,
+    "surface": "ἂμ",
+    "suggest": "ἂν",
+    "note": "Incorrect final consonant before εἰσέλθητε.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 506,
+    "chapterLabel": "14",
+    "w": 17,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Relative pronoun requires grave accent.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 506,
+    "chapterLabel": "14",
+    "w": 33,
+    "surface": "ἑνκτήτου",
+    "suggest": "ἐνκτήτου",
+    "note": "Incorrect initial breathing; likely ἐγκτήτου.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 507,
+    "chapterLabel": "14",
+    "w": 13,
+    "surface": "ἴε",
+    "suggest": "ἴδῃ",
+    "note": "Corrupted subjunctive form.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 515,
+    "chapterLabel": "14",
+    "w": 11,
+    "surface": "κω",
+    "suggest": "ἔξω",
+    "note": "Corrupted adverb before τῆς πόλεως.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 524,
+    "chapterLabel": "14",
+    "w": 6,
+    "surface": "ἕλ’",
+    "suggest": "ἓν",
+    "note": "Corrupted numeral modifying ὀρνίθιον.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 525,
+    "chapterLabel": "14",
+    "w": 29,
+    "surface": "μαὶ",
+    "suggest": "καὶ",
+    "note": "Incorrect initial consonant.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 525,
+    "chapterLabel": "14",
+    "w": 35,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript in dative article.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 533,
+    "chapterLabel": "15",
+    "w": 4,
+    "surface": "ἧ",
+    "suggest": "ᾗ",
+    "note": "Relative dative requires smooth breathing and iota subscript.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 538,
+    "chapterLabel": "15",
+    "w": 14,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted copula in predicate construction.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 539,
+    "chapterLabel": "15",
+    "w": 7,
+    "surface": "ἦ",
+    "suggest": "ᾖ",
+    "note": "Subjunctive required after ἐάν.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 540,
+    "chapterLabel": "15",
+    "w": 9,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 541,
+    "chapterLabel": "15",
+    "w": 15,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 543,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 543,
+    "chapterLabel": "15",
+    "w": 8,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted copula in predicate construction.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 545,
+    "chapterLabel": "15",
+    "w": 5,
+    "surface": "ὀγδόη",
+    "suggest": "ὀγδόῃ",
+    "note": "Dative agreement with ἡμέρᾳ.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 545,
+    "chapterLabel": "15",
+    "w": 14,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 546,
+    "chapterLabel": "15",
+    "w": 9,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0004"
   }
 ]
