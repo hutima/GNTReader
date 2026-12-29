@@ -583,5 +583,131 @@
     "suggest": "ὅπως",
     "note": "Purpose conjunction required by following subjunctive.",
     "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 582,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "εἴποσαν",
+    "suggest": "εἶπον",
+    "note": "Nonstandard aorist form.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 587,
+    "chapterLabel": "19",
+    "w": 3,
+    "surface": "ό",
+    "suggest": "ὁ",
+    "note": "Article requires rough breathing.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 593,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "παρήλθοσαν",
+    "suggest": "παρῆλθον",
+    "note": "Nonstandard aorist form.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 595,
+    "chapterLabel": "19",
+    "w": 13,
+    "surface": "ἔδαωκας",
+    "suggest": "ἔδωκας",
+    "note": "Extra vowel in aorist form.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 605,
+    "chapterLabel": "19",
+    "w": 9,
+    "surface": "ἐνκατέλιπες",
+    "suggest": "ἐγκατέλιπες",
+    "note": "Assimilated prefix before κ.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 621,
+    "chapterLabel": "19",
+    "w": 5,
+    "surface": "ἐυτολαῖς",
+    "suggest": "ἐντολαῖς",
+    "note": "Misread ν as υ.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 621,
+    "chapterLabel": "19",
+    "w": 12,
+    "surface": "ἡμάρτοσαν",
+    "suggest": "ἥμαρτον",
+    "note": "Nonstandard aorist form.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 630,
+    "chapterLabel": "19",
+    "w": 24,
+    "surface": "ἁμαρτίσις",
+    "suggest": "ἁμαρτίαις",
+    "note": "Dative plural requires correction.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 634,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "Σεδεκίκς",
+    "suggest": "Σεδεκίας",
+    "note": "Likely corrupted proper name.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 645,
+    "chapterLabel": "20",
+    "w": 14,
+    "surface": "εἰσήλθοσαν",
+    "suggest": "εἰσῆλθον",
+    "note": "Nonstandard aorist form.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 655,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "ἐνκαταλείψομεν",
+    "suggest": "ἐγκαταλείψομεν",
+    "note": "Assimilated prefix before κ.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 657,
+    "chapterLabel": "21",
+    "w": 6,
+    "surface": "ἐλάβοσαν",
+    "suggest": "ἔλαβον",
+    "note": "Nonstandard aorist form.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 668,
+    "chapterLabel": "21",
+    "w": 3,
+    "surface": "αὐνοῦ",
+    "suggest": "αὐτοῦ",
+    "note": "Likely misread τ as ν.",
+    "batchId": "018_b0005"
+  },
+  {
+    "sentenceId": 674,
+    "chapterLabel": "21",
+    "w": 3,
+    "surface": "υίὸς",
+    "suggest": "υἱὸς",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "018_b0005"
   }
 ]
