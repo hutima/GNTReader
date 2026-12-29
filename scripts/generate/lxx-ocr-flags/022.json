@@ -1,0 +1,20 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "Βιβλος",
+    "suggest": "Βίβλος",
+    "note": "Missing accent.",
+    "batchId": "022_b0000"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "3",
+    "w": 46,
+    "surface": "ἀποδεδιγμένον",
+    "suggest": "ἀποδεδειγμένον",
+    "note": "Missing epsilon in perfect participle stem.",
+    "batchId": "022_b0000"
+  }
+]

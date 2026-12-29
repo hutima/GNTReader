@@ -3373,5 +3373,410 @@
     "suggest": "Ἠσαὺ",
     "note": "Corrupted proper name.",
     "batchId": "001_b0006"
+  },
+  {
+    "sentenceId": 1041,
+    "chapterLabel": "26",
+    "w": 7,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1046,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "ὦν",
+    "suggest": "ὧν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1048,
+    "chapterLabel": "26",
+    "w": 1,
+    "surface": "ἐπηρώ",
+    "suggest": "ἐπηρώτησαν",
+    "note": "Verb split across words.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1049,
+    "chapterLabel": "26",
+    "w": 14,
+    "surface": "τοῦτόπου",
+    "suggest": "τοῦ τόπου",
+    "note": "Article and noun merged.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1051,
+    "chapterLabel": "26",
+    "w": 15,
+    "surface": "ς",
+    "suggest": "τῆς",
+    "note": "Truncated article before γυναικός.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1052,
+    "chapterLabel": "26",
+    "w": 1,
+    "surface": "έκάλεσεν",
+    "suggest": "ἐκάλεσεν",
+    "note": "Incorrect initial breathing.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1052,
+    "chapterLabel": "26",
+    "w": 5,
+    "surface": "Ἰσοὰκ",
+    "suggest": "Ἰσαὰκ",
+    "note": "Likely vowel misread in proper name.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1057,
+    "chapterLabel": "26",
+    "w": 3,
+    "surface": "Ἀριμέλεχ",
+    "suggest": "Ἀβιμέλεχ",
+    "note": "Likely consonant misread in proper name.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1064,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "δ",
+    "suggest": "δὲ",
+    "note": "Truncated particle.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1066,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "ἐπω",
+    "suggest": "ἐπωνόμασεν",
+    "note": "Verb split across words.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1075,
+    "chapterLabel": "26",
+    "w": 6,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript in dative article.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1082,
+    "chapterLabel": "26",
+    "w": 35,
+    "surface": "έβδελυεάεθα",
+    "suggest": "ἐβδελυξάμεθα",
+    "note": "Corrupted verbal form.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1089,
+    "chapterLabel": "26",
+    "w": 6,
+    "surface": "Ορκος",
+    "suggest": "Ὅρκος",
+    "note": "Missing breathing and accent.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1091,
+    "chapterLabel": "26",
+    "w": 11,
+    "surface": "εὴρ",
+    "suggest": "Βεὴρ",
+    "note": "Likely truncated proper name.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1091,
+    "chapterLabel": "26",
+    "w": 20,
+    "surface": "Εἀαίου",
+    "suggest": "Εὐαίου",
+    "note": "Corrupted proper name.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1092,
+    "chapterLabel": "26",
+    "w": 7,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript in dative article.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1092,
+    "chapterLabel": "26",
+    "w": 8,
+    "surface": "Ῥεβέκκα",
+    "suggest": "Ῥεβέκκᾳ",
+    "note": "Dative required after ἐρίζουσαι.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1093,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "Έγένετο",
+    "suggest": "Ἐγένετο",
+    "note": "Incorrect initial breathing.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1094,
+    "chapterLabel": "27",
+    "w": 12,
+    "surface": "Υἱἐ",
+    "suggest": "Υἱέ",
+    "note": "Incorrect final breathing and accent.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1103,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "Ρεβέκκα",
+    "suggest": "Ῥεβέκκα",
+    "note": "Missing initial breathing.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1103,
+    "chapterLabel": "27",
+    "w": 11,
+    "surface": "Ιδε",
+    "suggest": "Ἰδὲ",
+    "note": "Missing breathing and accent.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1103,
+    "chapterLabel": "27",
+    "w": 24,
+    "surface": "Ἔνευκόν",
+    "suggest": "Ἔνεγκόν",
+    "note": "Corrupted imperative of φέρω.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1104,
+    "chapterLabel": "27",
+    "w": 3,
+    "surface": "εὐλογήσω",
+    "suggest": "εὐλογήσω",
+    "note": "",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1104,
+    "chapterLabel": "27",
+    "w": 5,
+    "surface": "ἐναντίον",
+    "suggest": "ἐναντίον",
+    "note": "",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1111,
+    "chapterLabel": "27",
+    "w": 3,
+    "surface": "ψγλαφήσῃ",
+    "suggest": "ψηλαφήσῃ",
+    "note": "Gamma misread for eta.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1115,
+    "chapterLabel": "27",
+    "w": 11,
+    "surface": "πρέσβυ",
+    "suggest": "πρέσβυτέρου",
+    "note": "Word split across sentence boundary.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1128,
+    "chapterLabel": "27",
+    "w": 3,
+    "surface": "Ιακὼβ",
+    "suggest": "Ἰακὼβ",
+    "note": "Missing initial breathing.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1131,
+    "chapterLabel": "27",
+    "w": 9,
+    "surface": "Ησαὺ",
+    "suggest": "Ἠσαὺ",
+    "note": "Missing initial breathing.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1140,
+    "chapterLabel": "27",
+    "w": 23,
+    "surface": "ηύλόγησεν",
+    "suggest": "ηὐλόγησεν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1143,
+    "chapterLabel": "27",
+    "w": 9,
+    "surface": "εὐλουημένος",
+    "suggest": "εὐλογημένος",
+    "note": "Upsilon misread for gamma.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1146,
+    "chapterLabel": "27",
+    "w": 6,
+    "surface": "Ἀωαστήτω",
+    "suggest": "Ἀναστήτω",
+    "note": "Omega misread for nu.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1154,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "ἐπτέρνικεν",
+    "suggest": "ἐπτέρνικεν",
+    "note": "",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1155,
+    "chapterLabel": "27",
+    "w": 8,
+    "surface": "ν",
+    "suggest": "τὴν",
+    "note": "Truncated article before εὐλογίαν.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1157,
+    "chapterLabel": "27",
+    "w": 5,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1157,
+    "chapterLabel": "27",
+    "w": 16,
+    "surface": "αὖ",
+    "suggest": "αὐτοῦ",
+    "note": "Likely truncated genitive pronoun.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1160,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "εὐλάγησον",
+    "suggest": "εὐλόγησον",
+    "note": "Alpha misread for omicron.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1161,
+    "chapterLabel": "27",
+    "w": 15,
+    "surface": "ὦσται",
+    "suggest": "ἔσται",
+    "note": "Corrupted future copula.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1163,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted future copula.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1163,
+    "chapterLabel": "27",
+    "w": 7,
+    "surface": "ἐκλύσειςτὸν",
+    "suggest": "ἐκλύσεις τὸν",
+    "note": "Verb and article merged.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1164,
+    "chapterLabel": "27",
+    "w": 10,
+    "surface": "εὐλάγησεν",
+    "suggest": "εὐλόγησεν",
+    "note": "Alpha misread for omicron.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1165,
+    "chapterLabel": "27",
+    "w": 20,
+    "surface": "ἅδω",
+    "suggest": "ἅμα",
+    "note": "Likely corrupted word; phrase expected to concern killing Jacob.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1165,
+    "chapterLabel": "27",
+    "w": 21,
+    "surface": "φόν",
+    "suggest": "φόνον",
+    "note": "Truncated noun form; reading uncertain.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1174,
+    "chapterLabel": "28",
+    "w": 24,
+    "surface": "λαβὰν",
+    "suggest": "Λαβὰν",
+    "note": "Proper name requires capitalization.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1175,
+    "chapterLabel": "28",
+    "w": 5,
+    "surface": "εὐλο",
+    "suggest": "εὐλογήσαι",
+    "note": "Verb split across words.",
+    "batchId": "001_b0007"
+  },
+  {
+    "sentenceId": 1176,
+    "chapterLabel": "28",
+    "w": 2,
+    "surface": "δῴτ",
+    "suggest": "δῴη",
+    "note": "Corrupted optative form.",
+    "batchId": "001_b0007"
   }
 ]
