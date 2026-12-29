@@ -104,8 +104,8 @@
       ]
     ],
     "token_cap": 3000000,
-    "tokens_spent": 251833,
-    "status": "in progress: 014 slice 1 (2/9 batches, 169 OCR flags)"
+    "tokens_spent": 516202,
+    "status": "in progress: 014 slice 2 (4/9 batches, 377 OCR flags)"
   },
   "completed_works": [
     {
@@ -184,14 +184,14 @@
   "partial_works": {
     "014": {
       "name": "4 Kingdoms",
-      "batches_completed": 2,
+      "batches_completed": 4,
       "est_batches": 9,
-      "total_tokens": 251833,
-      "input_tokens": 128734,
-      "output_tokens": 123099,
-      "retries": 1,
+      "total_tokens": 516202,
+      "input_tokens": 262845,
+      "output_tokens": 253357,
+      "retries": 2,
       "fallbacks": 0,
-      "ocr_flags": 169
+      "ocr_flags": 377
     }
   },
   "pending_works_count": 45,

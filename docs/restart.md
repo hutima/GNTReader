@@ -116,8 +116,8 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
 ### Last session (2026-12-29, in progress)
-- **Session spend:** `251,833 / 3,000,000` tokens (`8.4%` of cap; `014` slice 1 `b0000`–`b0001`: `128,734` in / `123,099` out, `1` retry, `0` fallbacks, `169` OCR flags).
-- **Status:** `014` (4 Kingdoms) partial `2/9` batches checkpointed (`169` OCR flags in `scripts/generate/lxx-ocr-flags/014.json`). Next slice: `b0002`–`b0003`.
+- **Session spend:** `516,202 / 3,000,000` tokens (`17.2%` of cap; `014` slices 1–2 `b0000`–`b0003`: `251,833 + 264,369`; `262,845` in / `253,357` out, `2` retries, `0` fallbacks, `377` OCR flags).
+- **Status:** `014` (4 Kingdoms) partial `4/9` batches checkpointed (`377` OCR flags in `scripts/generate/lxx-ocr-flags/014.json`). Next slice: `b0004`–`b0005`.
 
 ### Previous session (2026-12-29)
 - **Session spend:** `909,979 / 1,122,357` tokens (`81.1%` of dynamic 80% cap; `b0004`–`b0010` completed in 4 slices: `260,606 + 274,478 + 269,692 + 105,203`).
