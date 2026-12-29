@@ -1,0 +1,65 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "Βιβλος",
+    "suggest": "Βίβλος",
+    "note": "Missing accent.",
+    "batchId": "021_b0000"
+  },
+  {
+    "sentenceId": 15,
+    "chapterLabel": "1",
+    "w": 15,
+    "surface": "ἀργυρίρυ",
+    "suggest": "ἀργυρίου",
+    "note": "Corrupt genitive of ἀργύριον.",
+    "batchId": "021_b0000"
+  },
+  {
+    "sentenceId": 18,
+    "chapterLabel": "1",
+    "w": 12,
+    "surface": "εἵ",
+    "suggest": "εἴ",
+    "note": "Conditional conjunction requires smooth breathing.",
+    "batchId": "021_b0000"
+  },
+  {
+    "sentenceId": 19,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "εἵ",
+    "suggest": "εἴ",
+    "note": "Conditional conjunction requires smooth breathing.",
+    "batchId": "021_b0000"
+  },
+  {
+    "sentenceId": 25,
+    "chapterLabel": "1",
+    "w": 9,
+    "surface": "αὐτὸυ",
+    "suggest": "αὐτὸν",
+    "note": "Accusative pronoun requires final ν.",
+    "batchId": "021_b0000"
+  },
+  {
+    "sentenceId": 26,
+    "chapterLabel": "1",
+    "w": 19,
+    "surface": "πᾶσαυ",
+    "suggest": "πᾶσαν",
+    "note": "Accusative feminine agreement.",
+    "batchId": "021_b0000"
+  },
+  {
+    "sentenceId": 119,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "πᾶυ",
+    "suggest": "πᾶν",
+    "note": "Neuter singular agreement with ὃ.",
+    "batchId": "021_b0000"
+  }
+]
