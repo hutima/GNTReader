@@ -1879,5 +1879,374 @@
     "suggest": "Αἰθίοπες",
     "note": "Missing vowel.",
     "batchId": "016_b0003"
+  },
+  {
+    "sentenceId": 408,
+    "chapterLabel": "18",
+    "w": 14,
+    "surface": "δι",
+    "suggest": "διʼ",
+    "note": "Missing elision mark.",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 410,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "Ἰάχος",
+    "suggest": "Ἄγαγε",
+    "note": "Likely corruption of the imperative ἄγαγε, bring.",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 420,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "Πσάκις",
+    "suggest": "Ποσάκις",
+    "note": "Missing ο",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 422,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "ἀναστρεφέτωσαν",
+    "suggest": "ἀναστρεφέτω",
+    "note": "Singular imperative agrees with ἕκαστος.",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 435,
+    "chapterLabel": "18",
+    "w": 25,
+    "surface": "πνεῖμα",
+    "suggest": "πνεῦμα",
+    "note": "Incorrect spelling of πνεῦμα",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 435,
+    "chapterLabel": "18",
+    "w": 27,
+    "surface": "παρ",
+    "suggest": "παρʼ",
+    "note": "Missing elision mark",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 467,
+    "chapterLabel": "19",
+    "w": 14,
+    "surface": "Σαβδείας",
+    "suggest": "Σαβδίας",
+    "note": "Likely spelling variation of the proper name; surface retained.",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 470,
+    "chapterLabel": "20",
+    "w": 23,
+    "surface": "Ἀσὰμ",
+    "suggest": "Ἀσὰν",
+    "note": "Likely place-name corruption",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 470,
+    "chapterLabel": "20",
+    "w": 24,
+    "surface": "Θμόρά",
+    "suggest": "Θμωρὰ",
+    "note": "Unusual accentuation",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 473,
+    "chapterLabel": "20",
+    "w": 42,
+    "surface": "ἐυ",
+    "suggest": "ἐν",
+    "note": "Latin-like OCR substitution",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 475,
+    "chapterLabel": "20",
+    "w": 19,
+    "surface": "όομφαία",
+    "suggest": "ῥομφαία",
+    "note": "Corrupted initial letters",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 479,
+    "chapterLabel": "20",
+    "w": 21,
+    "surface": "τἰ",
+    "suggest": "τί",
+    "note": "Incorrect breathing",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 491,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "εκώε",
+    "suggest": "Θεκωέ",
+    "note": "Corrupted place name Tekoa",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 503,
+    "chapterLabel": "20",
+    "w": 25,
+    "surface": "ἐυ",
+    "suggest": "ἐν",
+    "note": "Likely OCR substitution in ἐν αὐτοῖς",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 507,
+    "chapterLabel": "20",
+    "w": 17,
+    "surface": "οὐτοὺς",
+    "suggest": "αὐτοὺς",
+    "note": "Incorrect pronoun spelling",
+    "batchId": "016_b0004"
+  },
+  {
+    "sentenceId": 511,
+    "chapterLabel": "20",
+    "w": 28,
+    "surface": "Σολει",
+    "suggest": "Σολί",
+    "note": "Likely corrupted proper name.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 513,
+    "chapterLabel": "20",
+    "w": 20,
+    "surface": "βιβλίου",
+    "suggest": "βιβλίῳ",
+    "note": "Locative context suggests dative.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 516,
+    "chapterLabel": "20",
+    "w": 15,
+    "surface": "χοζεία",
+    "suggest": "Ὀχοζείᾳ",
+    "note": "Likely truncated proper name in dative.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 532,
+    "chapterLabel": "21",
+    "w": 12,
+    "surface": "ἐνκατέλιπεν",
+    "suggest": "ἐγκατέλιπεν",
+    "note": "Assimilation before κ.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 533,
+    "chapterLabel": "21",
+    "w": 13,
+    "surface": "ἐυ",
+    "suggest": "ἐν",
+    "note": "Expected preposition before place name.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 539,
+    "chapterLabel": "21",
+    "w": 12,
+    "surface": "ἧ",
+    "suggest": "ᾗ",
+    "note": "Relative dative requires iota subscript.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 541,
+    "chapterLabel": "21",
+    "w": 20,
+    "surface": "πονηρῷ",
+    "suggest": "πονηρᾷ",
+    "note": "Agreement with feminine dative μαλακίᾳ.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 547,
+    "chapterLabel": "22",
+    "w": 9,
+    "surface": "ἐθάσιλευσεν",
+    "suggest": "ἐβασίλευσεν",
+    "note": "Likely OCR corruption of βασιλεύω.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 552,
+    "chapterLabel": "22",
+    "w": 8,
+    "surface": "ἀῃὸ",
+    "suggest": "ἀπὸ",
+    "note": "Corrupted preposition.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 554,
+    "chapterLabel": "22",
+    "w": 7,
+    "surface": "Φχοζείᾳ",
+    "suggest": "Ὀχοζείᾳ",
+    "note": "Initial character corruption in name.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 559,
+    "chapterLabel": "22",
+    "w": 6,
+    "surface": "ζἱὸς",
+    "suggest": "υἱὸς",
+    "note": "Corrupted noun υἱός.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 560,
+    "chapterLabel": "22",
+    "w": 6,
+    "surface": "Φχοζεία",
+    "suggest": "Ὀχοζεία",
+    "note": "Initial character corruption in name.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 562,
+    "chapterLabel": "22",
+    "w": 17,
+    "surface": "θανατουμέναων",
+    "suggest": "θανατουμένων",
+    "note": "Corrupted genitive plural participle.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 564,
+    "chapterLabel": "22",
+    "w": 6,
+    "surface": "Τοθολίας",
+    "suggest": "Γοθολίας",
+    "note": "Initial letter corruption in name.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 581,
+    "chapterLabel": "23",
+    "w": 12,
+    "surface": "βασί",
+    "suggest": "βασίλειον",
+    "note": "Word split across positions 12–13.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 581,
+    "chapterLabel": "23",
+    "w": 13,
+    "surface": "λειον",
+    "suggest": "βασίλειον",
+    "note": "Continuation of split word.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 591,
+    "chapterLabel": "23",
+    "w": 25,
+    "surface": "διέ",
+    "suggest": "διέστειλεν",
+    "note": "Verb split across sentence boundary.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 592,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "στειλεν",
+    "suggest": "διέστειλεν",
+    "note": "Continuation of preceding split verb.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 593,
+    "chapterLabel": "23",
+    "w": 16,
+    "surface": "πραγμα",
+    "suggest": "πρᾶγμα",
+    "note": "Missing accent and breathing.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 594,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "ὺς",
+    "suggest": "υἱοὺς",
+    "note": "Likely continuation or corruption of υἱούς.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 594,
+    "chapterLabel": "23",
+    "w": 25,
+    "surface": "της",
+    "suggest": "τῆς",
+    "note": "Missing accent.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 594,
+    "chapterLabel": "23",
+    "w": 29,
+    "surface": "οἰκον",
+    "suggest": "οἶκον",
+    "note": "Missing circumflex.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 597,
+    "chapterLabel": "24",
+    "w": 12,
+    "surface": "ἐβασίύλευσεν",
+    "suggest": "ἐβασίλευσεν",
+    "note": "Extra vowel in verb.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 604,
+    "chapterLabel": "24",
+    "w": 19,
+    "surface": "οἵκου",
+    "suggest": "οἴκου",
+    "note": "Incorrect breathing.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 613,
+    "chapterLabel": "24",
+    "w": 23,
+    "surface": "ὁλοκαυταομάταων",
+    "suggest": "ὁλοκαυτωμάτων",
+    "note": "Corrupted genitive plural.",
+    "batchId": "016_b0005"
+  },
+  {
+    "sentenceId": 613,
+    "chapterLabel": "24",
+    "w": 35,
+    "surface": "διᾶ",
+    "suggest": "διὰ",
+    "note": "Incorrect accent.",
+    "batchId": "016_b0005"
   }
 ]

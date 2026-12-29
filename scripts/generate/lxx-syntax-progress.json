@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 11855,
-      "total_tokens": 568753,
-      "input_tokens": 422547,
-      "output_tokens": 51677,
+      "words": 16033,
+      "total_tokens": 764403,
+      "input_tokens": 599216,
+      "output_tokens": 70658,
       "unclassified": 94529,
-      "retries": 11,
-      "fallbacks": 12,
-      "ocr_flags": 272,
+      "retries": 15,
+      "fallbacks": 15,
+      "ocr_flags": 313,
       "slices": [
         [
           {
@@ -227,24 +227,58 @@
             "reasoning_output_tokens": 67,
             "total_tokens": 77150
           }
+        ],
+        [
+          {
+            "batchId": "016_b0004",
+            "work": "016",
+            "ok": true,
+            "sents": 135,
+            "words": 2200,
+            "fallbacks": 2,
+            "retries": 2,
+            "ocr_flags": 15,
+            "input_tokens": 90364,
+            "cached_input_tokens": 11008,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 9800,
+            "reasoning_output_tokens": 115,
+            "total_tokens": 100164
+          },
+          {
+            "batchId": "016_b0005",
+            "work": "016",
+            "ok": true,
+            "sents": 103,
+            "words": 1978,
+            "fallbacks": 1,
+            "retries": 2,
+            "ocr_flags": 26,
+            "input_tokens": 86305,
+            "cached_input_tokens": 28672,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 9181,
+            "reasoning_output_tokens": 107,
+            "total_tokens": 95486
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 47.98
+      "tokens_per_word": 47.68
     },
     "wave_016": {
       "name": "2 Chronicles",
       "est_batches": 11,
-      "batches_completed": 4,
-      "total_tokens": 391123,
-      "input_tokens": 347837,
-      "output_tokens": 43286,
+      "batches_completed": 6,
+      "total_tokens": 586773,
+      "input_tokens": 524506,
+      "output_tokens": 62267,
       "unclassified": 0,
-      "retries": 7,
-      "fallbacks": 11,
-      "ocr_flags": 209,
-      "words": 8124,
-      "tokens_per_word": 48.14
+      "retries": 11,
+      "fallbacks": 14,
+      "ocr_flags": 250,
+      "words": 12302,
+      "tokens_per_word": 47.7
     }
   },
   "current_session": {
@@ -258,9 +292,9 @@
       ]
     ],
     "token_cap": 1542902,
-    "tokens_spent": 568753,
-    "status": "Checkpoint after slice 3 Partial: 016 4/11. Unstarted: 42. Next: 016_b0004, 016_b0005. Next-session default cap = 455,002.",
-    "next_session_default_cap": 455002
+    "tokens_spent": 764403,
+    "status": "Checkpoint after slice 4 Partial: 016 6/11. Unstarted: 42. Next: 016_b0006, 016_b0007. Next-session default cap = 611,522.",
+    "next_session_default_cap": 611522
   },
   "ocr_review": {
     "budget_cap": 500000,
@@ -277,7 +311,7 @@
       "013": 825,
       "014": 433,
       "015": 351,
-      "016": 209
+      "016": 250
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -389,16 +423,16 @@
     "016": {
       "name": "2 Chronicles",
       "est_batches": 11,
-      "batches_completed": 4,
-      "total_tokens": 391123,
-      "input_tokens": 347837,
-      "output_tokens": 43286,
+      "batches_completed": 6,
+      "total_tokens": 586773,
+      "input_tokens": 524506,
+      "output_tokens": 62267,
       "unclassified": 0,
-      "retries": 7,
-      "fallbacks": 11,
-      "ocr_flags": 209,
-      "words": 8124,
-      "tokens_per_word": 48.14
+      "retries": 11,
+      "fallbacks": 14,
+      "ocr_flags": 250,
+      "words": 12302,
+      "tokens_per_word": 47.7
     }
   },
   "pending_works_count": 43,
