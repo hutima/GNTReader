@@ -1,0 +1,36 @@
+[
+  {
+    "flagId": "022_S74_w46",
+    "verseKey": "3:8",
+    "sentenceId": 74,
+    "w": 46,
+    "category": "letter_change",
+    "surface": "ἀποδεδιγμένον",
+    "suggest": "ἀποδεδειγμένον",
+    "verdict": "fix",
+    "source": "ἀποδεδιγμένον",
+    "printed": "ἀποδεδειγμένον"
+  },
+  {
+    "flagId": "022_S1_w1",
+    "verseKey": "1:1",
+    "sentenceId": 1,
+    "w": 1,
+    "category": "diacritic_only",
+    "surface": "Βιβλος",
+    "suggest": "Βίβλος",
+    "verdict": "fix",
+    "source": "Βιβλος",
+    "printed": "Βίβλος"
+  },
+  {
+    "flagId": "022_S433_w6",
+    "verseKey": "14:14",
+    "sentenceId": 433,
+    "w": 6,
+    "category": "diacritic_only",
+    "surface": "ἑπτὰ",
+    "suggest": "ἑπτά",
+    "verdict": "keep"
+  }
+]

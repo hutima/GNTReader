@@ -7693,5 +7693,482 @@
     "suggest": "Μὴ",
     "note": "Incorrect breathing and accent.",
     "batchId": "001_b0013"
+  },
+  {
+    "sentenceId": 2097,
+    "chapterLabel": "44",
+    "w": 11,
+    "surface": "νεώτερον",
+    "suggest": "νεώτερον",
+    "note": "Surface is valid neuter; adjective parsing should be neuter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2103,
+    "chapterLabel": "44",
+    "w": 11,
+    "surface": "μικρὰβρώματα",
+    "suggest": "μικρὰ βρώματα",
+    "note": "Merged words.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2110,
+    "chapterLabel": "44",
+    "w": 26,
+    "surface": "τούτου",
+    "suggest": "τούτου",
+    "note": "Accent encoding normalized; genitive agrees with ψυχῆς only if feminine τούτου is corrected to ταύτης.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2115,
+    "chapterLabel": "44",
+    "w": 1,
+    "surface": "πῶν",
+    "suggest": "πῶς",
+    "note": "Interrogative adverb expected.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2117,
+    "chapterLabel": "45",
+    "w": 4,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2118,
+    "chapterLabel": "45",
+    "w": 10,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2118,
+    "chapterLabel": "45",
+    "w": 12,
+    "surface": "ἀδελΦοῖς",
+    "suggest": "ἀδελφοῖς",
+    "note": "Unexpected internal uppercase letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2121,
+    "chapterLabel": "45",
+    "w": 3,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2121,
+    "chapterLabel": "45",
+    "w": 10,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2123,
+    "chapterLabel": "45",
+    "w": 6,
+    "surface": "ἀποαὐτῷ",
+    "suggest": "ἀποκριθῆναι αὐτῷ",
+    "note": "Apparently truncated and merged phrase; continuation κριθῆναι follows in S2124.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2124,
+    "chapterLabel": "45",
+    "w": 1,
+    "surface": "κριθῆναι",
+    "suggest": "ἀποκριθῆναι",
+    "note": "Apparent continuation of split verb in S2123.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2126,
+    "chapterLabel": "45",
+    "w": 5,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2128,
+    "chapterLabel": "45",
+    "w": 4,
+    "surface": "ἀπέὁ",
+    "suggest": "ἀπέστειλέ με ὁ",
+    "note": "Corrupted or truncated verb phrase; verify against edition.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2129,
+    "chapterLabel": "45",
+    "w": 9,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel substitution.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2129,
+    "chapterLabel": "45",
+    "w": 17,
+    "surface": "ὦσται",
+    "suggest": "ἔσται",
+    "note": "Corrupt verb form; verify against edition.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2130,
+    "chapterLabel": "45",
+    "w": 9,
+    "surface": "ὑμὠν",
+    "suggest": "ὑμῶν",
+    "note": "Incorrect breathing/accent on omega.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2133,
+    "chapterLabel": "45",
+    "w": 2,
+    "surface": "ὄν",
+    "suggest": "οὖν",
+    "note": "Context requires inferential particle after σπεύσαντες.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2133,
+    "chapterLabel": "45",
+    "w": 16,
+    "surface": "ἸωσήΦ",
+    "suggest": "Ἰωσήφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2136,
+    "chapterLabel": "45",
+    "w": 4,
+    "surface": "ἐκσι",
+    "suggest": "ἐκεῖ",
+    "note": "Likely corrupted adverb; verify against edition.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2139,
+    "chapterLabel": "45",
+    "w": 2,
+    "surface": "οὑν",
+    "suggest": "οὖν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2140,
+    "chapterLabel": "45",
+    "w": 1,
+    "surface": "ναντες",
+    "suggest": "σπεύσαντες",
+    "note": "Truncated participle, likely continuation of preceding sentence; verify original.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2141,
+    "chapterLabel": "45",
+    "w": 12,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Dative requires iota subscript.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2143,
+    "chapterLabel": "45",
+    "w": 13,
+    "surface": "ἸωσήΦ",
+    "suggest": "Ἰωσήφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2145,
+    "chapterLabel": "45",
+    "w": 5,
+    "surface": "ἸωσήΦ",
+    "suggest": "Ἰωσήφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2149,
+    "chapterLabel": "45",
+    "w": 4,
+    "surface": "τοις",
+    "suggest": "τοῖς",
+    "note": "Missing circumflex.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2151,
+    "chapterLabel": "45",
+    "w": 3,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2156,
+    "chapterLabel": "45",
+    "w": 23,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2158,
+    "chapterLabel": "45",
+    "w": 8,
+    "surface": "ἸωσήΦ",
+    "suggest": "Ἰωσήφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2159,
+    "chapterLabel": "45",
+    "w": 6,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2159,
+    "chapterLabel": "45",
+    "w": 12,
+    "surface": "μὰ",
+    "suggest": "πνεῦμα",
+    "note": "Apparent severe corruption in τὸ πνεῦμα Ἰακώβ; verify edition.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2160,
+    "chapterLabel": "45",
+    "w": 12,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2161,
+    "chapterLabel": "45",
+    "w": 6,
+    "surface": "ἀποθανεῖν",
+    "suggest": "ἀποθανεῖν",
+    "note": "Combining breathing normalized.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2163,
+    "chapterLabel": "46",
+    "w": 11,
+    "surface": "Ιακὼβ",
+    "suggest": "Ἰακὼβ",
+    "note": "Missing breathing.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2163,
+    "chapterLabel": "46",
+    "w": 12,
+    "surface": "Ἰακώβ",
+    "suggest": "Ἰακώβ",
+    "note": "Accent encoding normalized.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2168,
+    "chapterLabel": "46",
+    "w": 2,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2169,
+    "chapterLabel": "46",
+    "w": 29,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected uppercase final letter.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2169,
+    "chapterLabel": "46",
+    "w": 30,
+    "surface": "δρᾶι",
+    "suggest": "ἄρειν",
+    "note": "Likely corrupted infinitive in phrase concerning transporting Jacob; verify edition.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2170,
+    "chapterLabel": "46",
+    "w": 10,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Relative pronoun has incorrect accent.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2180,
+    "chapterLabel": "46",
+    "w": 2,
+    "surface": "καὰθ",
+    "suggest": "Καὰθ",
+    "note": "Proper name requires initial capital.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2202,
+    "chapterLabel": "46",
+    "w": 5,
+    "surface": "Μαννασσλη",
+    "suggest": "Μαννασσή",
+    "note": "Corrupted proper name.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2207,
+    "chapterLabel": "46",
+    "w": 14,
+    "surface": "οφιμίν",
+    "suggest": "Οφιμίν",
+    "note": "Proper name requires initial capital.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2213,
+    "chapterLabel": "46",
+    "w": 11,
+    "surface": "ἢ",
+    "suggest": "ἣ",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2223,
+    "chapterLabel": "46",
+    "w": 13,
+    "surface": "ἐμ",
+    "suggest": "ἐρεῖς",
+    "note": "Corrupt form preceding αὐτῷ; likely speech introduction, verify edition.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2226,
+    "chapterLabel": "46",
+    "w": 10,
+    "surface": "ἀγιόχασιν",
+    "suggest": "ἠχόχασιν",
+    "note": "Corrupt verb form; verify against edition for the perfect of ἄγω.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2227,
+    "chapterLabel": "46",
+    "w": 2,
+    "surface": "οὑν",
+    "suggest": "οὖν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2231,
+    "chapterLabel": "47",
+    "w": 8,
+    "surface": "Ο",
+    "suggest": "Ὁ",
+    "note": "Missing rough breathing.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2233,
+    "chapterLabel": "47",
+    "w": 3,
+    "surface": "ἲς",
+    "suggest": "πρὸς",
+    "note": "Corrupt preposition before ἀδελφοῖς.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2234,
+    "chapterLabel": "47",
+    "w": 5,
+    "surface": "προβάτων",
+    "suggest": "προβάτων",
+    "note": "Surface is valid genitive plural; surrounding clause appears truncated before this word.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2234,
+    "chapterLabel": "47",
+    "w": 14,
+    "surface": "ἡ",
+    "suggest": "οἱ",
+    "note": "Article apparently corrupt in speech introduction; verify surrounding text.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2236,
+    "chapterLabel": "47",
+    "w": 2,
+    "surface": "οὑν",
+    "suggest": "οὖν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2250,
+    "chapterLabel": "47",
+    "w": 2,
+    "surface": "ἀφἰκοντο",
+    "suggest": "ἀφίκοντο",
+    "note": "Incorrect breathing and missing accent.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2250,
+    "chapterLabel": "47",
+    "w": 5,
+    "surface": "ἥμερος",
+    "suggest": "ἡμέρας",
+    "note": "Corrupted accusative plural of ἡμέρα.",
+    "batchId": "001_b0014"
+  },
+  {
+    "sentenceId": 2251,
+    "chapterLabel": "47",
+    "w": 2,
+    "surface": "εὐλογήσος",
+    "suggest": "εὐλογήσας",
+    "note": "Corrupt aorist participle.",
+    "batchId": "001_b0014"
   }
 ]

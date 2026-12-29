@@ -1,0 +1,128 @@
+[
+  {
+    "sentenceId": 5,
+    "chapterLabel": "1",
+    "w": 3,
+    "surface": "δυνάμιν",
+    "suggest": "δύναμιν",
+    "note": "Incorrect accent.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 13,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "ἐθασίλευσεν",
+    "suggest": "ἐβασίλευσεν",
+    "note": "OCR substitution of θ for β.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "w": 8,
+    "surface": "πονῃρόν",
+    "suggest": "πονηρόν",
+    "note": "Incorrect iota subscript.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 64,
+    "chapterLabel": "1",
+    "w": 11,
+    "surface": "ἐνκαταλείπων",
+    "suggest": "ἐγκαταλείπων",
+    "note": "Incorrect nasal assimilation in prefix.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "ὀχυρὠθησαν",
+    "suggest": "ὀχυρώθησαν",
+    "note": "Incorrect breathing on internal vowel.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 77,
+    "chapterLabel": "1",
+    "w": 3,
+    "surface": "ἀργὴ",
+    "suggest": "ὀργὴ",
+    "note": "Context requires ὀργή, wrath.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 81,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "δεν",
+    "suggest": "εἶδεν",
+    "note": "Context requires saw; likely lost initial letters.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 103,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "ὄιν",
+    "suggest": "ἰδὼν",
+    "note": "Context requires seeing; apparent OCR corruption.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 106,
+    "chapterLabel": "2",
+    "w": 12,
+    "surface": "ἐνκατέλειπον",
+    "suggest": "ἐγκατέλειπον",
+    "note": "Incorrect nasal assimilation.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 110,
+    "chapterLabel": "2",
+    "w": 11,
+    "surface": "αὐτηύς",
+    "suggest": "αὐτούς",
+    "note": "Invalid pronoun spelling.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 112,
+    "chapterLabel": "2",
+    "w": 9,
+    "surface": "ζήσεοθε",
+    "suggest": "ζήσεσθε",
+    "note": "OCR corruption of future middle ending.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "2",
+    "w": 19,
+    "surface": "ἀνθράπων",
+    "suggest": "ἀνθρώπων",
+    "note": "Incorrect vowel in genitive plural.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 142,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "ἐνυοήθητε",
+    "suggest": "ἐννοήθητε",
+    "note": "OCR corruption of imperative understand.",
+    "batchId": "023_b0000"
+  },
+  {
+    "sentenceId": 150,
+    "chapterLabel": "2",
+    "w": 12,
+    "surface": "ἐκδικησατε",
+    "suggest": "ἐκδικήσατε",
+    "note": "Missing accent.",
+    "batchId": "023_b0000"
+  }
+]
