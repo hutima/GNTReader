@@ -3166,5 +3166,221 @@
     "w": 1,
     "surface": "τὸ",
     "suggest": "τὰ"
+  },
+  {
+    "sentenceId": 3067,
+    "chapterLabel": "136",
+    "batchId": "027_b0015",
+    "note": "Article requires rough breathing.",
+    "w": 11,
+    "surface": "οἰ",
+    "suggest": "οἱ"
+  },
+  {
+    "sentenceId": 3069,
+    "chapterLabel": "136",
+    "batchId": "027_b0015",
+    "note": "Missing iota in the expected form of ἐπιλανθάνομαι.",
+    "w": 2,
+    "surface": "ἐπλάθωμαί",
+    "suggest": "ἐπιλάθωμαί"
+  },
+  {
+    "sentenceId": 3090,
+    "chapterLabel": "138",
+    "batchId": "027_b0015",
+    "note": "Duplicated final upsilon.",
+    "w": 22,
+    "surface": "μουυ",
+    "suggest": "μου"
+  },
+  {
+    "sentenceId": 3112,
+    "chapterLabel": "138",
+    "batchId": "027_b0015",
+    "note": "Expected conditional conjunction before the subjunctive.",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 3117,
+    "chapterLabel": "138",
+    "batchId": "027_b0015",
+    "note": "Initial chi appears to be a misreading of tau.",
+    "w": 1,
+    "surface": "χέλειον",
+    "suggest": "τέλειον"
+  },
+  {
+    "sentenceId": 3124,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Corrupted relative pronoun.",
+    "w": 1,
+    "surface": "οἵταες",
+    "suggest": "οἵτινες"
+  },
+  {
+    "sentenceId": 3125,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Missing rough breathing and misplaced accent.",
+    "w": 4,
+    "surface": "ῶσεὶ",
+    "suggest": "ὡσεὶ"
+  },
+  {
+    "sentenceId": 3133,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Phi misread for theta.",
+    "w": 4,
+    "surface": "Φεός",
+    "suggest": "θεός"
+  },
+  {
+    "sentenceId": 3133,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Initial sigma appears omitted; the expression is θεός μου εἶ σύ.",
+    "w": 7,
+    "surface": "ού",
+    "suggest": "σὺ"
+  },
+  {
+    "sentenceId": 3137,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Malformed verb; likely corruption of διηργίσαντο.",
+    "w": 1,
+    "surface": "διελργίσαντο",
+    "suggest": "διηργίσαντο"
+  },
+  {
+    "sentenceId": 3143,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Upsilon appears to be a misread nu.",
+    "w": 1,
+    "surface": "ἄυδρα",
+    "suggest": "ἄνδρα"
+  },
+  {
+    "sentenceId": 3151,
+    "chapterLabel": "140",
+    "batchId": "027_b0015",
+    "note": "Preposition ἐν requires smooth breathing.",
+    "w": 4,
+    "surface": "ἑν",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 3160,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Grave incorrectly placed on initial diphthong.",
+    "w": 7,
+    "surface": "αὺτὸν",
+    "suggest": "αὐτὸν"
+  },
+  {
+    "sentenceId": 3160,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Corrupted word in the phrase ἐν τῷ θλίβεσθαί/θλίψει μου; compare the psalm's distress phrase.",
+    "w": 10,
+    "surface": "Φμνῇ",
+    "suggest": "θλίψει"
+  },
+  {
+    "sentenceId": 3161,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Expected accusative θλῖψιν, agreeing with τὴν.",
+    "w": 8,
+    "surface": "θλίψια",
+    "suggest": "θλῖψιν"
+  },
+  {
+    "sentenceId": 3165,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Corrupted possessive genitive.",
+    "w": 12,
+    "surface": "μοσ",
+    "suggest": "μου"
+  },
+  {
+    "sentenceId": 3166,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Corrupted accusative of Κύριος after πρός.",
+    "w": 3,
+    "surface": "Κύρω",
+    "suggest": "Κύριον"
+  },
+  {
+    "sentenceId": 3169,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Final tau misread for nu.",
+    "w": 5,
+    "surface": "ψυχήτ",
+    "suggest": "ψυχήν"
+  },
+  {
+    "sentenceId": 3171,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Corrupted verb; expected ὑμνοῦσιν.",
+    "w": 2,
+    "surface": "ὑτνομενοῦσιν",
+    "suggest": "ὑμνοῦσιν"
+  },
+  {
+    "sentenceId": 3172,
+    "chapterLabel": "142",
+    "batchId": "027_b0015",
+    "note": "Grave accent incorrectly used within the word.",
+    "w": 6,
+    "surface": "ἐνὼτισαι",
+    "suggest": "ἐνώτισαι"
+  },
+  {
+    "sentenceId": 3211,
+    "chapterLabel": "144",
+    "batchId": "027_b0015",
+    "note": "Extraneous alpha in the expected third-person plural verb.",
+    "w": 12,
+    "surface": "ἀπαγγελοῦσιαν",
+    "suggest": "ἀπαγγελοῦσιν"
+  },
+  {
+    "sentenceId": 3219,
+    "chapterLabel": "144",
+    "batchId": "027_b0015",
+    "note": "Final iota incorrectly bears a breathing.",
+    "w": 10,
+    "surface": "ὅσιοἰ",
+    "suggest": "ὅσιοι"
+  },
+  {
+    "sentenceId": 3227,
+    "chapterLabel": "144",
+    "batchId": "027_b0015",
+    "note": "Final nu appears misread as upsilon.",
+    "w": 10,
+    "surface": "αὐτὸυ",
+    "suggest": "αὐτὸν"
+  },
+  {
+    "sentenceId": 3227,
+    "chapterLabel": "144",
+    "batchId": "027_b0015",
+    "note": "Dative after ἐν requires iota subscript.",
+    "w": 12,
+    "surface": "ἀληθεία",
+    "suggest": "ἀληθείᾳ"
   }
 ]

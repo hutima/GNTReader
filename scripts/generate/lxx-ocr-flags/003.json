@@ -1519,5 +1519,293 @@
     "suggest": "καὶ",
     "note": "Truncated conjunction.",
     "batchId": "003_b0004"
+  },
+  {
+    "sentenceId": 547,
+    "chapterLabel": "15",
+    "w": 18,
+    "surface": "ακαθαρτος",
+    "suggest": "ἀκάθαρτος",
+    "note": "Missing breathing and accent.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 548,
+    "chapterLabel": "15",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 549,
+    "chapterLabel": "15",
+    "w": 27,
+    "surface": "ἑ",
+    "suggest": "ἐν",
+    "note": "Corrupted preposition before τῷ.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 550,
+    "chapterLabel": "15",
+    "w": 3,
+    "surface": "ἁπτόαὐτῆς",
+    "suggest": "ἁπτόμενος αὐτῆς",
+    "note": "Merged and truncated participial expression.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 550,
+    "chapterLabel": "15",
+    "w": 13,
+    "surface": "κοιἐπ’",
+    "suggest": "κοιμηθῇ ἐπ’",
+    "note": "Truncated verb merged with preposition.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 551,
+    "chapterLabel": "15",
+    "w": 5,
+    "surface": "ς",
+    "suggest": "ἐκ",
+    "note": "Isolated final sigma in place of preposition.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 551,
+    "chapterLabel": "15",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 560,
+    "chapterLabel": "15",
+    "w": 5,
+    "surface": "ὀγδόη",
+    "suggest": "ὀγδόῃ",
+    "note": "Dative required after τῇ ἡμέρᾳ.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 566,
+    "chapterLabel": "16",
+    "w": 3,
+    "surface": "κόριος",
+    "suggest": "κύριος",
+    "note": "Incorrect vowel in κύριος.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 573,
+    "chapterLabel": "16",
+    "w": 8,
+    "surface": "τῆ",
+    "suggest": "τῆς",
+    "note": "Missing final sigma in genitive article.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 589,
+    "chapterLabel": "16",
+    "w": 39,
+    "surface": "ἅκ",
+    "suggest": "ἁγίων",
+    "note": "Truncated word; context refers to impurities or holy things, exact reading uncertain.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 595,
+    "chapterLabel": "16",
+    "w": 11,
+    "surface": "ἐνδύαὐτοῦ",
+    "suggest": "ἐνδύματα αὐτοῦ",
+    "note": "Merged and truncated words referring to his garments.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 598,
+    "chapterLabel": "16",
+    "w": 25,
+    "surface": "ἵξω",
+    "suggest": "ἔξω",
+    "note": "Expected adverb meaning outside.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 600,
+    "chapterLabel": "16",
+    "w": 2,
+    "surface": "ἕαται",
+    "suggest": "ἔσται",
+    "note": "Corrupted future of εἰμί.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 601,
+    "chapterLabel": "16",
+    "w": 5,
+    "surface": "ἑβδόμῳ",
+    "suggest": "ἑβδόμῳ",
+    "note": "Accent misplaced.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 606,
+    "chapterLabel": "16",
+    "w": 10,
+    "surface": "ἃν",
+    "suggest": "ἂν",
+    "note": "Incorrect breathing on conditional particle.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 610,
+    "chapterLabel": "17",
+    "w": 44,
+    "surface": "ὄις",
+    "suggest": "ὃς",
+    "note": "Corrupted relative pronoun before ἂν.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 611,
+    "chapterLabel": "17",
+    "w": 41,
+    "surface": "προσεωέγκαι",
+    "suggest": "προσενέγκαι",
+    "note": "Corrupted infinitive of προσφέρω.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 613,
+    "chapterLabel": "17",
+    "w": 36,
+    "surface": "αὐτά",
+    "suggest": "αὐτά",
+    "note": "",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 614,
+    "chapterLabel": "17",
+    "w": 12,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Context requires the Lord.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 614,
+    "chapterLabel": "17",
+    "w": 27,
+    "surface": "Τυρίῳ",
+    "suggest": "Κυρίῳ",
+    "note": "Context requires the Lord.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 616,
+    "chapterLabel": "17",
+    "w": 3,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted verb in formula for perpetual statute.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 617,
+    "chapterLabel": "17",
+    "w": 5,
+    "surface": "Ἅνθρωπος",
+    "suggest": "Ἄνθρωπος",
+    "note": "Incorrect breathing.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 619,
+    "chapterLabel": "17",
+    "w": 17,
+    "surface": "ἑ",
+    "suggest": "ἑξιλάσασθαι",
+    "note": "Truncated word before περὶ τῶν ψυχῶν.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 620,
+    "chapterLabel": "17",
+    "w": 7,
+    "surface": "λάσεται",
+    "suggest": "ἐξιλάσεται",
+    "note": "Truncated verb of atonement; exact prefix uncertain.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 623,
+    "chapterLabel": "17",
+    "w": 22,
+    "surface": "πόσης",
+    "suggest": "πάσης",
+    "note": "Context repeats πάσης σαρκὸς.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 625,
+    "chapterLabel": "17",
+    "w": 10,
+    "surface": "τοι",
+    "suggest": "τοῖς",
+    "note": "Dative plural article before αὐτόχθοσιν.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 627,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "υἱοῖς’",
+    "suggest": "υἱοῖς",
+    "note": "Stray closing mark.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 629,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 630,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "ὶ",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 633,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "αἰ",
+    "suggest": "ὁ",
+    "note": "Article expected before participle; alternatively εἰ if conditional.",
+    "batchId": "003_b0005"
+  },
+  {
+    "sentenceId": 638,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "σού",
+    "suggest": "σου",
+    "note": "Unstressed possessive normally unaccented.",
+    "batchId": "003_b0005"
   }
 ]
