@@ -1,0 +1,182 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "prologue",
+    "w": 1,
+    "surface": "Ετους",
+    "suggest": "Ἔτους",
+    "note": "",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 1,
+    "chapterLabel": "prologue",
+    "w": 13,
+    "surface": "ἴδεν",
+    "suggest": "εἶδεν",
+    "note": "",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 5,
+    "chapterLabel": "prologue",
+    "w": 5,
+    "surface": "μέγαλοι",
+    "suggest": "μεγάλοι",
+    "note": "",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 6,
+    "chapterLabel": "prologue",
+    "w": 3,
+    "surface": "ὐτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Missing initial vowel.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 7,
+    "chapterLabel": "prologue",
+    "w": 7,
+    "surface": "θλίψις",
+    "suggest": "θλῖψις",
+    "note": "",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 12,
+    "chapterLabel": "prologue",
+    "w": 18,
+    "surface": "καρδία",
+    "suggest": "καρδίᾳ",
+    "note": "Dative after ἐν.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 19,
+    "chapterLabel": "1",
+    "w": 30,
+    "surface": "ΙΙερσῶν",
+    "suggest": "Περσῶν",
+    "note": "OCR confusion of Π with ΙΙ.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 19,
+    "chapterLabel": "1",
+    "w": 32,
+    "surface": "Μήδων",
+    "suggest": "Μήδων",
+    "note": "",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 39,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "βασιλε",
+    "suggest": "βασιλεῖ",
+    "note": "Incomplete dative ending.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 41,
+    "chapterLabel": "2",
+    "w": 15,
+    "surface": "Ἀστίν",
+    "suggest": "Ἀστίν",
+    "note": "",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 46,
+    "chapterLabel": "2",
+    "w": 14,
+    "surface": "Ἐσθήρ",
+    "suggest": "Ἐσθήρ",
+    "note": "",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 52,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "ἑσθὴρ",
+    "suggest": "Ἐσθὴρ",
+    "note": "Proper name requires initial breathing and capitalization.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 65,
+    "chapterLabel": "2",
+    "w": 6,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires circumflex and iota subscript.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 72,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "ἤτασεν",
+    "suggest": "ἐξήτασεν",
+    "note": "Likely loss of prefix in the examination verb.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 73,
+    "chapterLabel": "2",
+    "w": 17,
+    "surface": "ἐγκωμίῳ",
+    "suggest": "ἐγκωμίῳ",
+    "note": "",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 90,
+    "chapterLabel": "3",
+    "w": 24,
+    "surface": "ὑποτεταγμένωυ",
+    "suggest": "ὑποτεταγμένων",
+    "note": "Final υ misread for ν.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 90,
+    "chapterLabel": "3",
+    "w": 30,
+    "surface": "τήν",
+    "suggest": "τήν",
+    "note": "",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 91,
+    "chapterLabel": "3",
+    "w": 24,
+    "surface": "ἀποδεδιγμένος",
+    "suggest": "ἀποδεδειγμένος",
+    "note": "Missing epsilon in perfect participle.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 93,
+    "chapterLabel": "3",
+    "w": 71,
+    "surface": "πρά",
+    "suggest": "πράγματα",
+    "note": "Word split across positions 71–72.",
+    "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 93,
+    "chapterLabel": "3",
+    "w": 72,
+    "surface": "γματα",
+    "suggest": "πράγματα",
+    "note": "Continuation of split word.",
+    "batchId": "019_b0000"
+  }
+]
