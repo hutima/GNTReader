@@ -943,5 +943,248 @@
     "w": 6,
     "surface": "εν",
     "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1227,
+    "chapterLabel": "56",
+    "batchId": "027_b0006",
+    "note": "Dative singular of σκιά.",
+    "w": 11,
+    "surface": "σκιῷ",
+    "suggest": "σκιᾷ"
+  },
+  {
+    "sentenceId": 1236,
+    "chapterLabel": "56",
+    "batchId": "027_b0006",
+    "note": "Corrupt form of ἐμπίπτω in context.",
+    "w": 7,
+    "surface": "ἐυέπεσαν",
+    "suggest": "ἐνέπεσαν"
+  },
+  {
+    "sentenceId": 1237,
+    "chapterLabel": "56",
+    "batchId": "027_b0006",
+    "note": "Incorrect initial breathing and accent.",
+    "w": 1,
+    "surface": "έτοίμη",
+    "suggest": "ἑτοίμη"
+  },
+  {
+    "sentenceId": 1253,
+    "chapterLabel": "57",
+    "batchId": "027_b0006",
+    "note": "Expected assimilation of ν before π.",
+    "w": 14,
+    "surface": "συνπλέκουσιν",
+    "suggest": "συμπλέκουσιν"
+  },
+  {
+    "sentenceId": 1266,
+    "chapterLabel": "58",
+    "batchId": "027_b0006",
+    "note": "First part of incorrectly split word.",
+    "w": 4,
+    "surface": "στηλο",
+    "suggest": "στηλογραφίαν"
+  },
+  {
+    "sentenceId": 1266,
+    "chapterLabel": "58",
+    "batchId": "027_b0006",
+    "note": "Second part of incorrectly split word.",
+    "w": 5,
+    "surface": "γραφίαν",
+    "suggest": "στηλογραφίαν"
+  },
+  {
+    "sentenceId": 1299,
+    "chapterLabel": "59",
+    "batchId": "027_b0006",
+    "note": "Extraneous ξ in verb.",
+    "w": 1,
+    "surface": "ἔδξδωκας",
+    "suggest": "ἔδωκας"
+  },
+  {
+    "sentenceId": 1299,
+    "chapterLabel": "59",
+    "batchId": "027_b0006",
+    "note": "Incorrect vowel in genitive of πρόσωπον.",
+    "w": 9,
+    "surface": "προσάπου",
+    "suggest": "προσώπου"
+  },
+  {
+    "sentenceId": 1312,
+    "chapterLabel": "60",
+    "batchId": "027_b0006",
+    "note": "Incorrect breathing on ὕμνος.",
+    "w": 5,
+    "surface": "ὔμνοις",
+    "suggest": "ὕμνοις"
+  },
+  {
+    "sentenceId": 1324,
+    "chapterLabel": "60",
+    "batchId": "027_b0006",
+    "note": "Expected dative of ὄνομα with article τῷ.",
+    "w": 11,
+    "surface": "ἀνόματί",
+    "suggest": "ὀνόματί"
+  },
+  {
+    "sentenceId": 1325,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Missing rough breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1327,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Merged noun and pronoun with corrupt breathing.",
+    "w": 6,
+    "surface": "ψυχἠμου",
+    "suggest": "ψυχὴ μου"
+  },
+  {
+    "sentenceId": 1335,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Extraneous α in σωτήρ.",
+    "w": 6,
+    "surface": "σαωτήρ",
+    "suggest": "σωτήρ"
+  },
+  {
+    "sentenceId": 1338,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Corrupt liturgical marker.",
+    "w": 1,
+    "surface": "διάγαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1344,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Extraneous α in genitive plural.",
+    "w": 11,
+    "surface": "ἀνθρώπαων",
+    "suggest": "ἀνθρώπων"
+  },
+  {
+    "sentenceId": 1348,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Incorrect vowel sequence in pronoun.",
+    "w": 25,
+    "surface": "αὐτυῦ",
+    "suggest": "αὐτοῦ"
+  },
+  {
+    "sentenceId": 1359,
+    "chapterLabel": "62",
+    "batchId": "027_b0006",
+    "note": "Incorrect initial breathing and accent.",
+    "w": 1,
+    "surface": "ὼσεὶ",
+    "suggest": "ὡσεὶ"
+  },
+  {
+    "sentenceId": 1367,
+    "chapterLabel": "63",
+    "batchId": "027_b0006",
+    "note": "Initial Β misrecognized for Ε.",
+    "w": 1,
+    "surface": "Βἰς",
+    "suggest": "Εἰς"
+  },
+  {
+    "sentenceId": 1373,
+    "chapterLabel": "63",
+    "batchId": "027_b0006",
+    "note": "Incorrect breathing in interrogative pronoun.",
+    "w": 2,
+    "surface": "Τἰς",
+    "suggest": "Τίς"
+  },
+  {
+    "sentenceId": 1385,
+    "chapterLabel": "64",
+    "batchId": "027_b0006",
+    "note": "Expected circumflex in feminine nominative singular.",
+    "w": 6,
+    "surface": "πᾱσα",
+    "suggest": "πᾶσα"
+  },
+  {
+    "sentenceId": 1393,
+    "chapterLabel": "64",
+    "batchId": "027_b0006",
+    "note": "Expected dative after ἐν.",
+    "w": 3,
+    "surface": "δυναστία",
+    "suggest": "δυναστείᾳ"
+  },
+  {
+    "sentenceId": 1412,
+    "chapterLabel": "65",
+    "batchId": "027_b0006",
+    "note": "φ misrecognized for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1414,
+    "chapterLabel": "65",
+    "batchId": "027_b0006",
+    "note": "τς misrecognized for τα in ποταμῷ.",
+    "w": 8,
+    "surface": "ποτσμῷ",
+    "suggest": "ποταμῷ"
+  },
+  {
+    "sentenceId": 1421,
+    "chapterLabel": "65",
+    "batchId": "027_b0006",
+    "note": "Missing ο in future middle form.",
+    "w": 11,
+    "surface": "εἰσελεύσμαι",
+    "suggest": "εἰσελεύσομαι"
+  },
+  {
+    "sentenceId": 1421,
+    "chapterLabel": "65",
+    "batchId": "027_b0006",
+    "note": "θ misrecognized for υ in ὁλοκαύτωμα.",
+    "w": 17,
+    "surface": "ὁλοκαθτώμασιν",
+    "suggest": "ὁλοκαυτώμασιν"
+  },
+  {
+    "sentenceId": 1429,
+    "chapterLabel": "66",
+    "batchId": "027_b0006",
+    "note": "Initial δ misrecognized for ὕ.",
+    "w": 5,
+    "surface": "δμνοις",
+    "suggest": "ὕμνοις"
+  },
+  {
+    "sentenceId": 1433,
+    "chapterLabel": "66",
+    "batchId": "027_b0006",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "διαψαλμα",
+    "suggest": "διάψαλμα"
   }
 ]

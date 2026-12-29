@@ -122,13 +122,13 @@
     },
     "session_2026_12_29_luna": {
       "words": 116922,
-      "total_tokens": 9597865,
-      "input_tokens": 8716621,
-      "output_tokens": 786715,
+      "total_tokens": 9676372,
+      "input_tokens": 8788710,
+      "output_tokens": 793133,
       "unclassified": 94529,
       "retries": 119,
       "fallbacks": 60,
-      "ocr_flags": 3290,
+      "ocr_flags": 3317,
       "slices": [
         [
           {
@@ -2937,13 +2937,46 @@
             "reasoning_output_tokens": 51,
             "total_tokens": 23719
           }
+        ],
+        [
+          {
+            "work": "027",
+            "batchId": "027_b0006",
+            "scan": true,
+            "pre": true,
+            "scan_words": 2021,
+            "ocr_flags": 27,
+            "retries": 0,
+            "input_tokens": 52292,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2851,
+            "reasoning_output_tokens": 34,
+            "total_tokens": 55143
+          },
+          {
+            "batchId": "002_ocr_b0003",
+            "work": "002",
+            "ok": true,
+            "total": 100,
+            "retries": 0,
+            "fix": 89,
+            "keep": 7,
+            "uncertain": 4,
+            "input_tokens": 19797,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3567,
+            "reasoning_output_tokens": 15,
+            "total_tokens": 23364
+          }
         ]
       ],
       "model": "gpt-6-luna",
       "tokens_per_word": 49.39,
-      "ocr_tokens": 3823308,
-      "ocr_flags_reviewed": 4291,
-      "scan_words": 93974
+      "ocr_tokens": 3901815,
+      "ocr_flags_reviewed": 4391,
+      "scan_words": 95995
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -3139,20 +3172,20 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 9597865,
-    "status": "Uncapped session, slice 60 (2 worker results recorded). Partial: none. Unstarted: 32. Next: 027_b0000, 027_b0001. Next-session default cap = 7,678,292.",
-    "next_session_default_cap": 7678292,
+    "tokens_spent": 9676372,
+    "status": "Uncapped session, slice 61 (2 worker results recorded). Partial: none. Unstarted: 32. Next: 027_b0000, 027_b0001. Next-session default cap = 7,741,097.",
+    "next_session_default_cap": 7741097,
     "workers": {
       "tagging": 1,
       "ocr": 2
     },
     "active_workers": [],
     "orchestrator": "codex-25946-a41518",
-    "updated_utc": "2026-12-29T23:44:23+00:00",
+    "updated_utc": "2026-12-29T23:45:50+00:00",
     "stage": "OCR before syntax from 024"
   },
   "ocr_review": {
-    "tokens_spent": 4312406,
+    "tokens_spent": 4390913,
     "books_reviewed": [
       "013",
       "014",
@@ -3171,7 +3204,7 @@
       "026",
       "002"
     ],
-    "flags_reviewed": 4791,
+    "flags_reviewed": 4891,
     "corrections_applied": 833,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -3190,9 +3223,9 @@
       "023": 0,
       "024": 21,
       "025": 11,
-      "002": 363,
+      "002": 263,
       "026": 29,
-      "027": 105
+      "027": 132
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -3258,10 +3291,10 @@
         "uncertain": 5
       },
       "002": {
-        "fix": 284,
-        "uncertain": 14,
-        "keep": 2,
-        "unreviewed": 363
+        "fix": 373,
+        "uncertain": 18,
+        "keep": 9,
+        "unreviewed": 263
       }
     },
     "prior_review_budget_cap": 500000,
@@ -3327,7 +3360,7 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 3823308,
+    "current_session_tokens": 3901815,
     "next_review": [],
     "local_candidates": {
       "015": {
@@ -3387,8 +3420,8 @@
         "rejected": 2
       },
       "002": {
-        "verses": 207,
-        "rejected": 19
+        "verses": 253,
+        "rejected": 37
       }
     },
     "older_scans": {
@@ -3420,9 +3453,9 @@
         "flags": 314
       },
       "027": {
-        "batches_completed": 6,
+        "batches_completed": 7,
         "est_batches": 17,
-        "flags": 105
+        "flags": 132
       }
     },
     "pre_syntax_ready": {
