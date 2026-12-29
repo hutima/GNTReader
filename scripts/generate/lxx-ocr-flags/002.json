@@ -970,5 +970,293 @@
     "suggest": "σκνῖφες",
     "note": "Internal capital phi.",
     "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 298,
+    "chapterLabel": "8",
+    "w": 21,
+    "surface": "σὼς",
+    "suggest": "θυσιάσῃ",
+    "note": "Corrupted form in purpose clause.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 298,
+    "chapterLabel": "8",
+    "w": 22,
+    "surface": "ἱν",
+    "suggest": "μοι",
+    "note": "Corrupted text in purpose clause; exact reading uncertain.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 299,
+    "chapterLabel": "8",
+    "w": 5,
+    "surface": "ἐξαποστἑλͅαι",
+    "suggest": "ἐξαποστεῖλαι",
+    "note": "Corrupt accent and infinitive ending.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 299,
+    "chapterLabel": "8",
+    "w": 11,
+    "surface": "ἑπαποστἑλλω",
+    "suggest": "ἐπαποστέλλω",
+    "note": "Incorrect breathing and accents.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 315,
+    "chapterLabel": "8",
+    "w": 23,
+    "surface": "κατεκαι",
+    "suggest": "κατελείφθη",
+    "note": "Corrupted split verbal form; see following word.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 317,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "Φαῤαὼ",
+    "suggest": "Φαραὼ",
+    "note": "Spurious breathing on rho.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 318,
+    "chapterLabel": "9",
+    "w": 12,
+    "surface": "ἐνκρατεῖς",
+    "suggest": "ἐγκρατεῖς",
+    "note": "Incorrect consonant in ἐγκρατέω.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 318,
+    "chapterLabel": "9",
+    "w": 37,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing vowel and accent.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 327,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "ἠδύπτιντο",
+    "suggest": "ἠδύναντο",
+    "note": "Corrupted imperfect of δύναμαι.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 328,
+    "chapterLabel": "9",
+    "w": 10,
+    "surface": "Τῆ",
+    "suggest": "τῇ",
+    "note": "Incorrect accent and missing iota subscript.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 337,
+    "chapterLabel": "9",
+    "w": 4,
+    "surface": "Τυρίου",
+    "suggest": "κυρίου",
+    "note": "Likely OCR confusion of initial letters in title.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 342,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "χαλἀζῃ",
+    "suggest": "χαλάζῃ",
+    "note": "Incorrect breathing on medial alpha.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 350,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "Ως",
+    "suggest": "Ὡς",
+    "note": "Missing breathing on initial omega.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 362,
+    "chapterLabel": "10",
+    "w": 14,
+    "surface": "ὅσαἑ",
+    "suggest": "ὅσα",
+    "note": "Merged with beginning of following verb.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 362,
+    "chapterLabel": "10",
+    "w": 15,
+    "surface": "μπἑπαιχα",
+    "suggest": "ἐμπέπαιχα",
+    "note": "Corrupted breathing and accent in perfect verb.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 387,
+    "chapterLabel": "10",
+    "w": 6,
+    "surface": "ἅκ",
+    "suggest": "ἀκρὶς",
+    "note": "Corrupted split noun with following word.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 390,
+    "chapterLabel": "10",
+    "w": 2,
+    "surface": "ὑπελείΦ",
+    "suggest": "ὑπελείφθη",
+    "note": "Truncated verb with Latin-lookalike capital phi.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 391,
+    "chapterLabel": "10",
+    "w": 11,
+    "surface": "Τύριον",
+    "suggest": "κύριον",
+    "note": "Likely initial letter confusion in divine title.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 391,
+    "chapterLabel": "10",
+    "w": 14,
+    "surface": "ὐμῶν",
+    "suggest": "ὑμῶν",
+    "note": "Incorrect breathing.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 401,
+    "chapterLabel": "10",
+    "w": 3,
+    "surface": "π",
+    "suggest": "προβάτων",
+    "note": "Truncated noun before καὶ τῶν βοῶν.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 401,
+    "chapterLabel": "10",
+    "w": 12,
+    "surface": "ὑμῶ",
+    "suggest": "ὑμῶν",
+    "note": "Missing final nu.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 402,
+    "chapterLabel": "10",
+    "w": 27,
+    "surface": "ὑπολειΦθησόμεθα",
+    "suggest": "ὑπολειφθησόμεθα",
+    "note": "Spurious capital phi within word.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 403,
+    "chapterLabel": "10",
+    "w": 5,
+    "surface": "λατρεὗσαι",
+    "suggest": "λατρεῦσαι",
+    "note": "Spurious breathing in infinitive.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 408,
+    "chapterLabel": "10",
+    "w": 3,
+    "surface": "Μωσῆς",
+    "suggest": "Μωυσῆς",
+    "note": "Variant or omitted upsilon in name.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 410,
+    "chapterLabel": "11",
+    "w": 9,
+    "surface": "ἑπάξω",
+    "suggest": "ἐπάξω",
+    "note": "Incorrect breathing and augment-like spelling.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 413,
+    "chapterLabel": "11",
+    "w": 10,
+    "surface": "Αἰγυκαὶ",
+    "suggest": "Αἰγυπτίων",
+    "note": "Merged and truncated Αἰγυπτίων καὶ.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 413,
+    "chapterLabel": "11",
+    "w": 15,
+    "surface": "πόντων",
+    "suggest": "πάντων",
+    "note": "Incorrect vowel in genitive plural.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 413,
+    "chapterLabel": "11",
+    "w": 18,
+    "surface": "αὐαπο",
+    "suggest": "αὐτοῦ ἀπὸ",
+    "note": "Merged and corrupted words.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 415,
+    "chapterLabel": "11",
+    "w": 12,
+    "surface": "γέρνεν",
+    "suggest": "γέγονεν",
+    "note": "Corrupted perfect verb.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 421,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "οε",
+    "suggest": "ὁ",
+    "note": "Corrupted article.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 421,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "Μωυσης",
+    "suggest": "Μωυσῆς",
+    "note": "Missing accent.",
+    "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 421,
+    "chapterLabel": "11",
+    "w": 4,
+    "surface": "ἄπο",
+    "suggest": "ἀπὸ",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "002_b0002"
   }
 ]

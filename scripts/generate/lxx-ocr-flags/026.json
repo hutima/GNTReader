@@ -250,5 +250,770 @@
     "w": 1,
     "surface": "συγγνωμονήσειἐν",
     "suggest": "συγγνωμονήσει ἐν"
+  },
+  {
+    "sentenceId": 125,
+    "chapterLabel": "5",
+    "batchId": "026_b0001",
+    "note": "Missing iota subscript in dative.",
+    "w": 29,
+    "surface": "εὐσεβεία",
+    "suggest": "εὐσεβείᾳ"
+  },
+  {
+    "sentenceId": 126,
+    "chapterLabel": "5",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 8,
+    "surface": "μιεροφαγήσαιμεν",
+    "suggest": "μιαροφαγήσαιμεν"
+  },
+  {
+    "sentenceId": 132,
+    "chapterLabel": "5",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 3,
+    "surface": "μιεροφαγοῦμεν",
+    "suggest": "μιαροφαγοῦμεν"
+  },
+  {
+    "sentenceId": 135,
+    "chapterLabel": "5",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 15,
+    "surface": "μιεροφαγίᾳ",
+    "suggest": "μιαροφαγίᾳ"
+  },
+  {
+    "sentenceId": 155,
+    "chapterLabel": "6",
+    "batchId": "026_b0001",
+    "note": "Expected assimilated prefix συμ-.",
+    "w": 12,
+    "surface": "συνπαθείᾳ",
+    "suggest": "συμπαθείᾳ"
+  },
+  {
+    "sentenceId": 155,
+    "chapterLabel": "6",
+    "batchId": "026_b0001",
+    "note": "",
+    "w": 29,
+    "surface": "Τί",
+    "suggest": "Τί"
+  },
+  {
+    "sentenceId": 156,
+    "chapterLabel": "6",
+    "batchId": "026_b0001",
+    "note": "Corrupted genitive plural participle ending.",
+    "w": 4,
+    "surface": "ἡψημέναων",
+    "suggest": "ἡψημένων"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "6",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 58,
+    "surface": "μιεροφαγίας",
+    "suggest": "μιαροφαγίας"
+  },
+  {
+    "sentenceId": 164,
+    "chapterLabel": "6",
+    "batchId": "026_b0001",
+    "note": "Duplicated ν.",
+    "w": 4,
+    "surface": "ὀργάννων",
+    "suggest": "ὀργάνων"
+  },
+  {
+    "sentenceId": 164,
+    "chapterLabel": "6",
+    "batchId": "026_b0001",
+    "note": "Likely corrupted compound of ῥίπτω.",
+    "w": 7,
+    "surface": "ὑπερίπτοσαν",
+    "suggest": "ὑπερρίπτοσαν"
+  },
+  {
+    "sentenceId": 165,
+    "chapterLabel": "6",
+    "batchId": "026_b0001",
+    "note": "Context requires bones.",
+    "w": 4,
+    "surface": "ἀστέων",
+    "suggest": "ὀστέων"
+  },
+  {
+    "sentenceId": 168,
+    "chapterLabel": "6",
+    "batchId": "026_b0001",
+    "note": "Incorrect internal breathing.",
+    "w": 10,
+    "surface": "ἐναπἐθανεν",
+    "suggest": "ἐναπέθανεν"
+  },
+  {
+    "sentenceId": 176,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Missing accent.",
+    "w": 11,
+    "surface": "ἐκτεινας",
+    "suggest": "ἐκτείνας"
+  },
+  {
+    "sentenceId": 177,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 19,
+    "surface": "μιεροφαγίᾳ",
+    "suggest": "μιαροφαγίᾳ"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Word split across tokens 14–15.",
+    "w": 14,
+    "surface": "ἐτελεί",
+    "suggest": "ἐτελείωσεν"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Continuation of preceding split word.",
+    "w": 15,
+    "surface": "ωσεν",
+    "suggest": "ἐτελείωσεν"
+  },
+  {
+    "sentenceId": 187,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Incorrect accentuation.",
+    "w": 2,
+    "surface": "οὺδὴ",
+    "suggest": "οὐδὲ"
+  },
+  {
+    "sentenceId": 187,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Split across tokens 4–5.",
+    "w": 4,
+    "surface": "φρ",
+    "suggest": "φρόνιμον"
+  },
+  {
+    "sentenceId": 187,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Continuation of split word.",
+    "w": 5,
+    "surface": "όνιμον",
+    "suggest": "φρόνιμον"
+  },
+  {
+    "sentenceId": 188,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Missing elision mark.",
+    "w": 1,
+    "surface": "ἀλλ",
+    "suggest": "ἀλλ᾿"
+  },
+  {
+    "sentenceId": 188,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν.",
+    "w": 11,
+    "surface": "δύυανται",
+    "suggest": "δύνανται"
+  },
+  {
+    "sentenceId": 189,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Corrupted article.",
+    "w": 1,
+    "surface": "φἱ",
+    "suggest": "οἱ"
+  },
+  {
+    "sentenceId": 190,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Split across tokens 5–6.",
+    "w": 5,
+    "surface": "φαί",
+    "suggest": "φαίνεσθαί"
+  },
+  {
+    "sentenceId": 190,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Continuation of split word.",
+    "w": 6,
+    "surface": "νεσθαί",
+    "suggest": "φαίνεσθαί"
+  },
+  {
+    "sentenceId": 191,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Missing accent.",
+    "w": 4,
+    "surface": "ὁλον",
+    "suggest": "ὅλον"
+  },
+  {
+    "sentenceId": 193,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Likely omitted word after article; context requires τῆς εὐσεβείας.",
+    "w": 8,
+    "surface": "τῆς",
+    "suggest": "εὐσεβείας"
+  },
+  {
+    "sentenceId": 193,
+    "chapterLabel": "7",
+    "batchId": "026_b0001",
+    "note": "Corrupted genitive plural ending.",
+    "w": 11,
+    "surface": "χαλεπωτέραον",
+    "suggest": "χαλεπωτέρων"
+  },
+  {
+    "sentenceId": 194,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "α substituted for ω.",
+    "w": 5,
+    "surface": "πράτην",
+    "suggest": "πρώτην"
+  },
+  {
+    "sentenceId": 194,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 15,
+    "surface": "μιεροφαγῆσαι",
+    "suggest": "μιαροφαγῆσαι"
+  },
+  {
+    "sentenceId": 195,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 4,
+    "surface": "μιεροφαγήσαιεν",
+    "suggest": "μιαροφαγήσαιεν"
+  },
+  {
+    "sentenceId": 197,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Corrupted accentuation and ending.",
+    "w": 8,
+    "surface": "γεραις",
+    "suggest": "γεραιᾶς"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Corrupted augment.",
+    "w": 12,
+    "surface": "ἴσθετο",
+    "suggest": "ᾔσθετο"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Incorrect accent.",
+    "w": 14,
+    "surface": "αὐτοὶς",
+    "suggest": "αὐτοῖς"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Missing circumflex.",
+    "w": 28,
+    "surface": "Ὠ",
+    "suggest": "Ὦ"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν.",
+    "w": 29,
+    "surface": "υεανίαι",
+    "suggest": "νεανίαι"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Extra α.",
+    "w": 30,
+    "surface": "φιλοφρόναως",
+    "suggest": "φιλοφρόνως"
+  },
+  {
+    "sentenceId": 200,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Missing α.",
+    "w": 9,
+    "surface": "ἐπιτάγμσιν",
+    "suggest": "ἐπιτάγμασιν"
+  },
+  {
+    "sentenceId": 201,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Corrupted genitive plural.",
+    "w": 8,
+    "surface": "πραγμάταων",
+    "suggest": "πραγμάτων"
+  },
+  {
+    "sentenceId": 203,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Uncertain corrupted adverb; likely ἀργῶς.",
+    "w": 3,
+    "surface": "ἀργίλως",
+    "suggest": "ἀργῶς"
+  },
+  {
+    "sentenceId": 206,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Split across sentence boundary.",
+    "w": 10,
+    "surface": "βα",
+    "suggest": "βασανιστήρια"
+  },
+  {
+    "sentenceId": 207,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Continuation of preceding split word.",
+    "w": 1,
+    "surface": "σανιστήρια",
+    "suggest": "βασανιστήρια"
+  },
+  {
+    "sentenceId": 207,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 9,
+    "surface": "μιεροφαγῆσαι",
+    "suggest": "μιαροφαγῆσαι"
+  },
+  {
+    "sentenceId": 208,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Corrupted compound spelling.",
+    "w": 6,
+    "surface": "ἀρθρενβόλους",
+    "suggest": "ἀρθρέμβολους"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Incorrect breathing and accent.",
+    "w": 1,
+    "surface": "Οί",
+    "suggest": "Οἱ"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Extra α.",
+    "w": 4,
+    "surface": "ἐπαγαωγὰ",
+    "suggest": "ἐπαγωγὰ"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Missing accent.",
+    "w": 7,
+    "surface": "δεινα",
+    "suggest": "δεινὰ"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν.",
+    "w": 24,
+    "surface": "κατέλυσαυ",
+    "suggest": "κατέλυσαν"
+  },
+  {
+    "sentenceId": 214,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Incorrect breathing accent.",
+    "w": 6,
+    "surface": "εὺεργεσίᾳ",
+    "suggest": "εὐεργεσίᾳ"
+  },
+  {
+    "sentenceId": 214,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν twice.",
+    "w": 7,
+    "surface": "φωυοῦυτος",
+    "suggest": "φωνοῦντος"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Missing ι and accent.",
+    "w": 26,
+    "surface": "κατοκτειρησωμεν",
+    "suggest": "κατοικτειρήσωμεν"
+  },
+  {
+    "sentenceId": 219,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν.",
+    "w": 8,
+    "surface": "ἀποστεροῦμευ",
+    "suggest": "ἀποστεροῦμεν"
+  },
+  {
+    "sentenceId": 220,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Corrupted subjunctive ending.",
+    "w": 6,
+    "surface": "κενοδοξῇσαωμεν",
+    "suggest": "κενοδοξήσωμεν"
+  },
+  {
+    "sentenceId": 222,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Word split across tokens 1–2; context likely ὅθεν.",
+    "w": 1,
+    "surface": "π",
+    "suggest": "πόθεν"
+  },
+  {
+    "sentenceId": 222,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Corrupted breathing and split word.",
+    "w": 2,
+    "surface": "όθεν",
+    "suggest": "ὅθεν"
+  },
+  {
+    "sentenceId": 222,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν.",
+    "w": 10,
+    "surface": "θαυατηφόρος",
+    "suggest": "θανατηφόρος"
+  },
+  {
+    "sentenceId": 223,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν.",
+    "w": 3,
+    "surface": "οὐδὲυ",
+    "suggest": "οὐδὲν"
+  },
+  {
+    "sentenceId": 225,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Extra η.",
+    "w": 1,
+    "surface": "ὥσητε",
+    "suggest": "ὥστε"
+  },
+  {
+    "sentenceId": 225,
+    "chapterLabel": "8",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 9,
+    "surface": "μιεροφαγῆσαι",
+    "suggest": "μιαροφαγῆσαι"
+  },
+  {
+    "sentenceId": 228,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Split across tokens 16–17.",
+    "w": 16,
+    "surface": "χρησαί",
+    "suggest": "χρησαίμεθα"
+  },
+  {
+    "sentenceId": 228,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Continuation of split word.",
+    "w": 17,
+    "surface": "μέθα",
+    "suggest": "χρησαίμεθα"
+  },
+  {
+    "sentenceId": 230,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν.",
+    "w": 5,
+    "surface": "θαυάτου",
+    "suggest": "θανάτου"
+  },
+  {
+    "sentenceId": 231,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Stray initial letters.",
+    "w": 11,
+    "surface": "ἄὥσπερ",
+    "suggest": "ὥσπερ"
+  },
+  {
+    "sentenceId": 235,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Expected prefix μιαρο-.",
+    "w": 20,
+    "surface": "μιεροφονίαν",
+    "suggest": "μιαροφονίαν"
+  },
+  {
+    "sentenceId": 235,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "ο substituted for ω.",
+    "w": 27,
+    "surface": "αἰόνιον",
+    "suggest": "αἰώνιον"
+  },
+  {
+    "sentenceId": 236,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Merged or duplicated article and conjunction.",
+    "w": 13,
+    "surface": "ὁὡς",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 237,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Corrupted initial letters and missing accent.",
+    "w": 4,
+    "surface": "οὐτων",
+    "suggest": "τούτων"
+  },
+  {
+    "sentenceId": 237,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Heavily corrupted agent noun; likely βασανισταί.",
+    "w": 8,
+    "surface": "μμστισταί",
+    "suggest": "βασανισταί"
+  },
+  {
+    "sentenceId": 237,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Split across tokens 19–20.",
+    "w": 19,
+    "surface": "βραχί",
+    "suggest": "βραχίονας"
+  },
+  {
+    "sentenceId": 237,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Continuation of split word.",
+    "w": 20,
+    "surface": "ὀνᾶς",
+    "suggest": "βραχίονας"
+  },
+  {
+    "sentenceId": 238,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Incorrect breathing accent.",
+    "w": 1,
+    "surface": "ὼς",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 240,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Γ substituted for Τ.",
+    "w": 8,
+    "surface": "Γύραννε",
+    "suggest": "Τύραννε"
+  },
+  {
+    "sentenceId": 240,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν.",
+    "w": 12,
+    "surface": "οὐραυίου",
+    "suggest": "οὐρανίου"
+  },
+  {
+    "sentenceId": 240,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "υ substituted for ν.",
+    "w": 28,
+    "surface": "υόμου",
+    "suggest": "νόμου"
+  },
+  {
+    "sentenceId": 241,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Missing breathing.",
+    "w": 5,
+    "surface": "Ομολόγησον",
+    "suggest": "Ὁμολόγησον"
+  },
+  {
+    "sentenceId": 241,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Incorrect accent.",
+    "w": 21,
+    "surface": "ὠ",
+    "suggest": "ὦ"
+  },
+  {
+    "sentenceId": 241,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Corrupted adjective; likely μιαροὶ.",
+    "w": 22,
+    "surface": "σμιεροὶ",
+    "suggest": "μιαροὶ"
+  },
+  {
+    "sentenceId": 243,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "διο",
+    "suggest": "διό"
+  },
+  {
+    "sentenceId": 244,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Corrupted vowel and accent.",
+    "w": 1,
+    "surface": "πρῦτα",
+    "suggest": "πρῶτα"
+  },
+  {
+    "sentenceId": 244,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Extra α.",
+    "w": 5,
+    "surface": "ἐπέστραωσαν",
+    "suggest": "ἐπέστρωσαν"
+  },
+  {
+    "sentenceId": 245,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Corrupted genitive plural.",
+    "w": 14,
+    "surface": "ἰχώραον",
+    "suggest": "ἰχώρων"
+  },
+  {
+    "sentenceId": 245,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Initial vowel corrupted.",
+    "w": 22,
+    "surface": "ἀργάνου",
+    "suggest": "ὀργάνου"
+  },
+  {
+    "sentenceId": 249,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Incorrect accent and missing elision mark.",
+    "w": 9,
+    "surface": "δί",
+    "suggest": "δι᾿"
+  },
+  {
+    "sentenceId": 249,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Corrupted vowel sequence and missing accent.",
+    "w": 21,
+    "surface": "τιμαορησειεν",
+    "suggest": "τιμωρήσειεν"
+  },
+  {
+    "sentenceId": 250,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Split across tokens 3–4.",
+    "w": 3,
+    "surface": "εἰπ",
+    "suggest": "εἰπὼν"
+  },
+  {
+    "sentenceId": 250,
+    "chapterLabel": "9",
+    "batchId": "026_b0001",
+    "note": "Continuation of split word.",
+    "w": 4,
+    "surface": "ὼν",
+    "suggest": "εἰπὼν"
   }
 ]
