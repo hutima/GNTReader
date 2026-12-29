@@ -475,5 +475,113 @@
     "suggest": "ῥῆμα",
     "note": "Likely misreading of ῥῆμα.",
     "batchId": "018_b0003"
+  },
+  {
+    "sentenceId": 495,
+    "chapterLabel": "17",
+    "w": 2,
+    "surface": "Φὁρος",
+    "suggest": "Φόρος",
+    "note": "Misplaced breathing and accent.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 510,
+    "chapterLabel": "17",
+    "w": 3,
+    "surface": "ὀκτὠ",
+    "suggest": "ὀκτώ",
+    "note": "Misplaced breathing and accent.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 521,
+    "chapterLabel": "17",
+    "w": 4,
+    "surface": "εἴ",
+    "suggest": "εἴκοσι",
+    "note": "Numeral split across words 4–5.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 526,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "υἱρὶ",
+    "suggest": "υἱοὶ",
+    "note": "Corrupt form in repeated genealogical formula.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 531,
+    "chapterLabel": "17",
+    "w": 5,
+    "surface": "υἱρὶ",
+    "suggest": "υἱοὶ",
+    "note": "Corrupt form in repeated genealogical formula.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 549,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "υἱρὶ",
+    "suggest": "υἱοὶ",
+    "note": "Corrupt form in υἱοὶ Ἰσραήλ.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 552,
+    "chapterLabel": "18",
+    "w": 20,
+    "surface": "τῶυ",
+    "suggest": "τῶν",
+    "note": "Incorrect article ending before γυναικῶν.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 554,
+    "chapterLabel": "18",
+    "w": 17,
+    "surface": "Ἀνανίᾳ",
+    "suggest": "Ἀνανίας",
+    "note": "Dative form occurs within a nominative list of names.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 561,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "συνετίζον",
+    "suggest": "συνετίζοντες",
+    "note": "Participial agreement with the plural Levites.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 566,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "κατεσιώπαων",
+    "suggest": "κατεσιώπων",
+    "note": "Malformed imperfect ending.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 570,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "εὕροσαν",
+    "suggest": "εὗρον",
+    "note": "Nonstandard aorist form of εὑρίσκω.",
+    "batchId": "018_b0004"
+  },
+  {
+    "sentenceId": 570,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "ὅπας",
+    "suggest": "ὅπως",
+    "note": "Purpose conjunction required by following subjunctive.",
+    "batchId": "018_b0004"
   }
 ]
