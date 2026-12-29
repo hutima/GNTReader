@@ -511,5 +511,464 @@
     "suggest": "ἔσπευσεν",
     "note": "Likely truncated verb in the expression καὶ προσέπεσεν ἐσὲν; reading uncertain.",
     "batchId": "002_b0000"
+  },
+  {
+    "sentenceId": 147,
+    "chapterLabel": "4",
+    "w": 9,
+    "surface": "Τυρίου",
+    "suggest": "κυρίου",
+    "note": "Initial letter misread in the divine title.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "w": 4,
+    "surface": "Ο",
+    "suggest": "Ὁ",
+    "note": "Missing breathing.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "w": 10,
+    "surface": "οπως",
+    "suggest": "ὅπως",
+    "note": "Missing breathing and accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "w": 11,
+    "surface": "θυσωμεν",
+    "suggest": "θύσωμεν",
+    "note": "Missing accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "w": 12,
+    "surface": "τῳ",
+    "suggest": "τῷ",
+    "note": "Incorrect accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "w": 13,
+    "surface": "ἐῷ",
+    "suggest": "θεῷ",
+    "note": "Initial theta omitted.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "w": 14,
+    "surface": "ἤμων",
+    "suggest": "ἡμῶν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "w": 18,
+    "surface": "ἥμιν",
+    "suggest": "ἡμῖν",
+    "note": "Incorrect accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 155,
+    "chapterLabel": "5",
+    "w": 9,
+    "surface": "ὶ",
+    "suggest": "τί",
+    "note": "Initial tau omitted.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 156,
+    "chapterLabel": "5",
+    "w": 1,
+    "surface": "ἀπέλτην",
+    "suggest": "ἀπέλθητε",
+    "note": "Corrupted imperative form.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 156,
+    "chapterLabel": "5",
+    "w": 2,
+    "surface": "θατε",
+    "suggest": "ἀπέλθητε",
+    "note": "Continuation of split, corrupted imperative at words 1–2.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 157,
+    "chapterLabel": "5",
+    "w": 2,
+    "surface": "εἷπεν",
+    "suggest": "εἶπεν",
+    "note": "Incorrect breathing.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "5",
+    "w": 2,
+    "surface": "οὑν",
+    "suggest": "οὖν",
+    "note": "Incorrect accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 159,
+    "chapterLabel": "5",
+    "w": 18,
+    "surface": "λῆ",
+    "suggest": "λαῷ",
+    "note": "Corrupted dative of λαός.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 162,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "καὶ",
+    "suggest": "ἵνα",
+    "note": "Likely OCR corruption of the purpose conjunction in ἵνα θύσωμεν.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 177,
+    "chapterLabel": "5",
+    "w": 11,
+    "surface": "ἐκπορευομένῶν",
+    "suggest": "ἐκπορευομένων",
+    "note": "Incorrect accent placement.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 181,
+    "chapterLabel": "6",
+    "w": 6,
+    "surface": "ἁ",
+    "suggest": "ἃ",
+    "note": "Missing grave accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 185,
+    "chapterLabel": "6",
+    "w": 17,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Grave accent expected before the following word.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 187,
+    "chapterLabel": "6",
+    "w": 30,
+    "surface": "μεγάλη",
+    "suggest": "μεγάλῃ",
+    "note": "Dative agreement with κρίσει.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 193,
+    "chapterLabel": "6",
+    "w": 1,
+    "surface": "Εῖπεν",
+    "suggest": "Εἶπεν",
+    "note": "Missing breathing.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "6",
+    "w": 3,
+    "surface": "πρώτω",
+    "suggest": "πρωτότοκος",
+    "note": "Apparently truncated description of Reuben as firstborn; exact restoration uncertain.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 200,
+    "chapterLabel": "6",
+    "w": 2,
+    "surface": "ία",
+    "suggest": "φυλὴ",
+    "note": "Corrupted word in the genealogical formula; restoration uncertain.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 202,
+    "chapterLabel": "6",
+    "w": 3,
+    "surface": "αμεὶν",
+    "suggest": "Αμὶν",
+    "note": "Uncapitalized and misaccented proper name.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 203,
+    "chapterLabel": "6",
+    "w": 5,
+    "surface": "νἱῶν",
+    "suggest": "υἱῶν",
+    "note": "Nu misread for upsilon.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 208,
+    "chapterLabel": "6",
+    "w": 2,
+    "surface": "ἴ’",
+    "suggest": "ἰ’",
+    "note": "Spurious accent on abbreviated numeral; numeral value uncertain.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 219,
+    "chapterLabel": "6",
+    "w": 1,
+    "surface": "οζειήλ",
+    "suggest": "Οζειήλ",
+    "note": "Proper name requires capitalization.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 221,
+    "chapterLabel": "6",
+    "w": 23,
+    "surface": "λεαζὰρ",
+    "suggest": "Ἐλεαζὰρ",
+    "note": "Initial vowel omitted from the proper name.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 227,
+    "chapterLabel": "6",
+    "w": 1,
+    "surface": "οὗτοί",
+    "suggest": "οὗτοί",
+    "note": "Mixed accent encoding.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 229,
+    "chapterLabel": "6",
+    "w": 5,
+    "surface": "Μωνσῇ",
+    "suggest": "Μωυσῇ",
+    "note": "Nu misread for upsilon in Moses.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 229,
+    "chapterLabel": "6",
+    "w": 10,
+    "surface": "ελάλησεν",
+    "suggest": "ἐλάλησεν",
+    "note": "Missing breathing.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 251,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "στραΦεῖσαν",
+    "suggest": "στραφεῖσαν",
+    "note": "Internal capital phi.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 254,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript and incorrect accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 258,
+    "chapterLabel": "7",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 261,
+    "chapterLabel": "7",
+    "w": 7,
+    "surface": "ποταμῶ",
+    "suggest": "ποταμῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 262,
+    "chapterLabel": "7",
+    "w": 1,
+    "surface": "ἑποίησαν",
+    "suggest": "ἐποίησαν",
+    "note": "Incorrect breathing.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 264,
+    "chapterLabel": "7",
+    "w": 15,
+    "surface": "ἐπὶτούτῳ",
+    "suggest": "ἐπὶ τούτῳ",
+    "note": "Merged preposition and pronoun.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 265,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "κύκλῳτοῦ",
+    "suggest": "κύκλῳ τοῦ",
+    "note": "Merged adverb and article.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 268,
+    "chapterLabel": "8",
+    "w": 6,
+    "surface": "ἐξαποατεῖλαι",
+    "suggest": "ἐξαποστεῖλαι",
+    "note": "Sigma misread as alpha.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "8",
+    "w": 17,
+    "surface": "ἐπἰ",
+    "suggest": "ἐπὶ",
+    "note": "Incorrect accent placement.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 274,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "βᾶ",
+    "suggest": "βάτραχος",
+    "note": "Word split across sentence boundary with following τραχος.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 275,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "τραχος",
+    "suggest": "βάτραχος",
+    "note": "Continuation of word split after βᾶ in S274.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 276,
+    "chapterLabel": "8",
+    "w": 11,
+    "surface": "γαγον",
+    "suggest": "ἤγαγον",
+    "note": "Missing augmented initial vowel and accent.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 277,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "ἐῖπεν",
+    "suggest": "εἶπεν",
+    "note": "Incorrect breathing placement.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 277,
+    "chapterLabel": "8",
+    "w": 9,
+    "surface": "Εῦξασθε",
+    "suggest": "Εὔξασθε",
+    "note": "Missing breathing.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 278,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "μὲ",
+    "suggest": "με",
+    "note": "Unexpected accent on the enclitic pronoun.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 290,
+    "chapterLabel": "8",
+    "w": 23,
+    "surface": "ἔν",
+    "suggest": "ἐν",
+    "note": "Incorrect accent on preposition.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 290,
+    "chapterLabel": "8",
+    "w": 33,
+    "surface": "ἡ",
+    "suggest": "γῇ",
+    "note": "Likely gamma omitted in ἐν γῇ Αἰγύπτου.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 291,
+    "chapterLabel": "8",
+    "w": 17,
+    "surface": "σκνῖΦες",
+    "suggest": "σκνῖφες",
+    "note": "Internal capital phi.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 292,
+    "chapterLabel": "8",
+    "w": 9,
+    "surface": "σκνῖΦες",
+    "suggest": "σκνῖφες",
+    "note": "Internal capital phi.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 293,
+    "chapterLabel": "8",
+    "w": 12,
+    "surface": "σκνῖΦα",
+    "suggest": "σκνῖφα",
+    "note": "Internal capital phi.",
+    "batchId": "002_b0001"
+  },
+  {
+    "sentenceId": 294,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "σκνῖΦες",
+    "suggest": "σκνῖφες",
+    "note": "Internal capital phi.",
+    "batchId": "002_b0001"
   }
 ]

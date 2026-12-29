@@ -1,0 +1,254 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "026_b0000",
+    "note": "δ for λ and missing accent.",
+    "w": 1,
+    "surface": "Φιδοσοφωτατον",
+    "suggest": "Φιλοσοφώτατον"
+  },
+  {
+    "sentenceId": 4,
+    "chapterLabel": "1",
+    "batchId": "026_b0000",
+    "note": "Incorrect breathing in exemplary οἷον.",
+    "w": 10,
+    "surface": "οἶον",
+    "suggest": "οἷον"
+  },
+  {
+    "sentenceId": 4,
+    "chapterLabel": "1",
+    "batchId": "026_b0000",
+    "note": "Spelling of the genitive of ἀνδρεία.",
+    "w": 15,
+    "surface": "ἀνδρίας",
+    "suggest": "ἀνδρείας"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "batchId": "026_b0000",
+    "note": "Spelling of the dative of ἀνδρεία.",
+    "w": 11,
+    "surface": "ἀνδρίᾳ",
+    "suggest": "ἀνδρείᾳ"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "batchId": "026_b0000",
+    "note": "Spelling of the virtue noun.",
+    "w": 10,
+    "surface": "ἀνδρία",
+    "suggest": "ἀνδρεία"
+  },
+  {
+    "sentenceId": 34,
+    "chapterLabel": "1",
+    "batchId": "026_b0000",
+    "note": "Relative genitive plural requires rough breathing and circumflex.",
+    "w": 1,
+    "surface": "ὦν",
+    "suggest": "ὧν"
+  },
+  {
+    "sentenceId": 34,
+    "chapterLabel": "1",
+    "batchId": "026_b0000",
+    "note": "Expected nasal assimilation before γ.",
+    "w": 4,
+    "surface": "πανγέωργος",
+    "suggest": "παγγέωργος"
+  },
+  {
+    "sentenceId": 52,
+    "chapterLabel": "2",
+    "batchId": "026_b0000",
+    "note": "Standard spelling of the noun for loan.",
+    "w": 22,
+    "surface": "δάνιον",
+    "suggest": "δάνειον"
+  },
+  {
+    "sentenceId": 52,
+    "chapterLabel": "2",
+    "batchId": "026_b0000",
+    "note": "Expected accentuation of the genitive plural participle.",
+    "w": 25,
+    "surface": "ἐνστασῶν",
+    "suggest": "ἐνστᾶσων"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "2",
+    "batchId": "026_b0000",
+    "note": "Missing iota subscript in the augmented verb.",
+    "w": 19,
+    "surface": "διήτησεν",
+    "suggest": "διῄτησεν"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "batchId": "026_b0000",
+    "note": "Missing accent on the article.",
+    "w": 8,
+    "surface": "τα",
+    "suggest": "τὰ"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "batchId": "026_b0000",
+    "note": "Missing accent on the noun.",
+    "w": 9,
+    "surface": "παθη",
+    "suggest": "πάθη"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "3",
+    "batchId": "026_b0000",
+    "note": "Missing accent on the accusative noun.",
+    "w": 1,
+    "surface": "θυμον",
+    "suggest": "θυμὸν"
+  },
+  {
+    "sentenceId": 77,
+    "chapterLabel": "3",
+    "batchId": "026_b0000",
+    "note": "Incorrect rough breathing.",
+    "w": 1,
+    "surface": "ἕστιν",
+    "suggest": "ἔστιν"
+  },
+  {
+    "sentenceId": 89,
+    "chapterLabel": "3",
+    "batchId": "026_b0000",
+    "note": "Standard spelling of πολιτεία.",
+    "w": 33,
+    "surface": "πολιτίαν",
+    "suggest": "πολιτείαν"
+  },
+  {
+    "sentenceId": 91,
+    "chapterLabel": "4",
+    "batchId": "026_b0000",
+    "note": "Grave accent on the participle of εἰμί.",
+    "w": 15,
+    "surface": "ὣν",
+    "suggest": "ὢν"
+  },
+  {
+    "sentenceId": 91,
+    "chapterLabel": "4",
+    "batchId": "026_b0000",
+    "note": "Incorrect breathing on the place name.",
+    "w": 28,
+    "surface": "Ἰεροσολύμων",
+    "suggest": "Ἱεροσολύμων"
+  },
+  {
+    "sentenceId": 91,
+    "chapterLabel": "4",
+    "batchId": "026_b0000",
+    "note": "Corrupt internal breathing and verb ending.",
+    "w": 36,
+    "surface": "προσἠκειν",
+    "suggest": "προσῆκεν"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "4",
+    "batchId": "026_b0000",
+    "note": "Context requires the genitive of τόπος.",
+    "w": 17,
+    "surface": "τύπου",
+    "suggest": "τόπου"
+  },
+  {
+    "sentenceId": 101,
+    "chapterLabel": "4",
+    "batchId": "026_b0000",
+    "note": "Initial Γ misread for Τ.",
+    "w": 1,
+    "surface": "Γελευτήσαντος",
+    "suggest": "Τελευτήσαντος"
+  },
+  {
+    "sentenceId": 105,
+    "chapterLabel": "4",
+    "batchId": "026_b0000",
+    "note": "Incorrect accent on the conjunction.",
+    "w": 1,
+    "surface": "ὣστε",
+    "suggest": "ὥστε"
+  },
+  {
+    "sentenceId": 106,
+    "chapterLabel": "4",
+    "batchId": "026_b0000",
+    "note": "Apparently merged or corrupted explanatory expression.",
+    "w": 8,
+    "surface": "τοιτὸν",
+    "suggest": "τουτέστιν τὸν"
+  },
+  {
+    "sentenceId": 110,
+    "chapterLabel": "4",
+    "batchId": "026_b0000",
+    "note": "Spelling of the genitive plural of μιαρός.",
+    "w": 18,
+    "surface": "μιερῶν",
+    "suggest": "μιαρῶν"
+  },
+  {
+    "sentenceId": 111,
+    "chapterLabel": "5",
+    "batchId": "026_b0000",
+    "note": "Incorrect breathing on the ethnic name.",
+    "w": 27,
+    "surface": "Ἐβραίων",
+    "suggest": "Ἑβραίων"
+  },
+  {
+    "sentenceId": 114,
+    "chapterLabel": "5",
+    "batchId": "026_b0000",
+    "note": "Incorrect accentuation of the vocative.",
+    "w": 14,
+    "surface": "πρεσβῦτα",
+    "suggest": "πρέσβυτα"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "5",
+    "batchId": "026_b0000",
+    "note": "Misplaced circumflex in the future infinitive.",
+    "w": 6,
+    "surface": "ποιήσεῖν",
+    "suggest": "ποιήσειν"
+  },
+  {
+    "sentenceId": 120,
+    "chapterLabel": "5",
+    "batchId": "026_b0000",
+    "note": "Two words merged.",
+    "w": 37,
+    "surface": "τῆσδετῆς",
+    "suggest": "τῆσδε τῆς"
+  },
+  {
+    "sentenceId": 121,
+    "chapterLabel": "5",
+    "batchId": "026_b0000",
+    "note": "Two words merged.",
+    "w": 1,
+    "surface": "συγγνωμονήσειἐν",
+    "suggest": "συγγνωμονήσει ἐν"
+  }
+]

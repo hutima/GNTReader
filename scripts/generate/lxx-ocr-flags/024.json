@@ -169,5 +169,23 @@
     "suggest": "παμπληθεῖς",
     "note": "Expected assimilated spelling.",
     "batchId": "024_b0003"
+  },
+  {
+    "sentenceId": 527,
+    "chapterLabel": "14",
+    "w": 10,
+    "surface": "ποτε",
+    "suggest": "ποτέ",
+    "note": "Expected acute accent.",
+    "batchId": "024_b0004"
+  },
+  {
+    "sentenceId": 527,
+    "chapterLabel": "14",
+    "w": 14,
+    "surface": "ἐφνιδίως",
+    "suggest": "ἐξαπίνης",
+    "note": "Likely corruption of the adverb meaning suddenly.",
+    "batchId": "024_b0004"
   }
 ]
