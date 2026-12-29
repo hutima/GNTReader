@@ -2365,5 +2365,158 @@
     "w": 11,
     "surface": "θρόνυυ",
     "suggest": "θρόνου"
+  },
+  {
+    "sentenceId": 2231,
+    "chapterLabel": "98",
+    "batchId": "027_b0011",
+    "note": "Missing ι in genitive of βασιλεύς.",
+    "w": 3,
+    "surface": "βασλέως",
+    "suggest": "βασιλέως"
+  },
+  {
+    "sentenceId": 2264,
+    "chapterLabel": "101",
+    "batchId": "027_b0011",
+    "note": "Relative dative feminine after ἐν.",
+    "w": 2,
+    "surface": "ἦ",
+    "suggest": "ᾗ"
+  },
+  {
+    "sentenceId": 2264,
+    "chapterLabel": "101",
+    "batchId": "027_b0011",
+    "note": "Relative dative feminine after ἐν.",
+    "w": 13,
+    "surface": "ἦ",
+    "suggest": "ᾗ"
+  },
+  {
+    "sentenceId": 2272,
+    "chapterLabel": "101",
+    "batchId": "027_b0011",
+    "note": "Internal breathing and accent misplaced.",
+    "w": 4,
+    "surface": "ὠνεἰδιζόν",
+    "suggest": "ὠνείδιζόν"
+  },
+  {
+    "sentenceId": 2274,
+    "chapterLabel": "101",
+    "batchId": "027_b0011",
+    "note": "Missing ο in σποδός.",
+    "w": 2,
+    "surface": "σπδὸν",
+    "suggest": "σποδὸν"
+  },
+  {
+    "sentenceId": 2308,
+    "chapterLabel": "102",
+    "batchId": "027_b0011",
+    "note": "Standard adjective has -τίρ-.",
+    "w": 1,
+    "surface": "οἰκτείρμων",
+    "suggest": "οἰκτίρμων"
+  },
+  {
+    "sentenceId": 2311,
+    "chapterLabel": "102",
+    "batchId": "027_b0011",
+    "note": "Height of heaven requires ὕψος.",
+    "w": 4,
+    "surface": "ὄψος",
+    "suggest": "ὕψος"
+  },
+  {
+    "sentenceId": 2331,
+    "chapterLabel": "103",
+    "batchId": "027_b0011",
+    "note": "Accusative of ἀσφάλεια.",
+    "w": 6,
+    "surface": "ἀσφαλίαν",
+    "suggest": "ἀσφάλειαν"
+  },
+  {
+    "sentenceId": 2341,
+    "chapterLabel": "103",
+    "batchId": "027_b0011",
+    "note": "Missing final ι in indicative.",
+    "w": 3,
+    "surface": "εὐφραίνε",
+    "suggest": "εὐφραίνει"
+  },
+  {
+    "sentenceId": 2341,
+    "chapterLabel": "103",
+    "batchId": "027_b0011",
+    "note": "Missing δ in καρδίαν.",
+    "w": 4,
+    "surface": "καρίαν",
+    "suggest": "καρδίαν"
+  },
+  {
+    "sentenceId": 2371,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Genitive of στόμα.",
+    "w": 14,
+    "surface": "στύματος",
+    "suggest": "στόματος"
+  },
+  {
+    "sentenceId": 2393,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Missing accent.",
+    "w": 12,
+    "surface": "ἐχθρους",
+    "suggest": "ἐχθρούς"
+  },
+  {
+    "sentenceId": 2397,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "OCR corruption of ἐξαπέστειλεν.",
+    "w": 1,
+    "surface": "ἐξρπέστειλεν",
+    "suggest": "ἐξαπέστειλεν"
+  },
+  {
+    "sentenceId": 2407,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Extraneous ᾳ in dative χρυσίῳ.",
+    "w": 7,
+    "surface": "χρυσίᾳῳ",
+    "suggest": "χρυσίῳ"
+  },
+  {
+    "sentenceId": 2409,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "διεπετασεν",
+    "suggest": "διεπέτασεν"
+  },
+  {
+    "sentenceId": 2410,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Missing iota subscript in aorist of αἰτέω.",
+    "w": 1,
+    "surface": "ἤτησαν",
+    "suggest": "ᾔτησαν"
+  },
+  {
+    "sentenceId": 2413,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Incorrect smooth breathing on conjunction.",
+    "w": 1,
+    "surface": "ὄτι",
+    "suggest": "ὅτι"
   }
 ]

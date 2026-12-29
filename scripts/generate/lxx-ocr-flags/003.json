@@ -475,5 +475,185 @@
     "suggest": "αὐτῷ",
     "note": "Missing breathing and accent.",
     "batchId": "003_b0000"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "5",
+    "w": 13,
+    "surface": "ὦν",
+    "suggest": "ὧν",
+    "note": "Missing rough breathing.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 127,
+    "chapterLabel": "5",
+    "w": 11,
+    "surface": "ἅτι",
+    "suggest": "ὅτι",
+    "note": "Likely misread conjunction introducing explanation.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 128,
+    "chapterLabel": "5",
+    "w": 6,
+    "surface": "ἴε",
+    "suggest": "ἱερέα",
+    "note": "Word split across indices 6–7.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 152,
+    "chapterLabel": "6",
+    "w": 11,
+    "surface": "Ααρων",
+    "suggest": "Ἀαρών",
+    "note": "Missing breathing and accent.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 174,
+    "chapterLabel": "6",
+    "w": 4,
+    "surface": "ἐπιραωτισθῇ",
+    "suggest": "ἐπιρραντισθῇ",
+    "note": "Likely OCR corruption of the verb for sprinkling.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 180,
+    "chapterLabel": "6",
+    "w": 10,
+    "surface": "π",
+    "suggest": "πλημμελίας",
+    "note": "Word split at indices 10–11.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 188,
+    "chapterLabel": "6",
+    "w": 10,
+    "surface": "πλημ",
+    "suggest": "πλημμελίας",
+    "note": "Word split at indices 10–11.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 194,
+    "chapterLabel": "7",
+    "w": 27,
+    "surface": "πεφυ",
+    "suggest": "πεφυραμένην",
+    "note": "Word split at indices 27–28.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 196,
+    "chapterLabel": "7",
+    "w": 3,
+    "surface": "ἱν",
+    "suggest": "ἕν",
+    "note": "Likely OCR confusion of numeral ἕν.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 200,
+    "chapterLabel": "7",
+    "w": 12,
+    "surface": "π",
+    "suggest": "προσαγάγῃ",
+    "note": "Word split at indices 12–13.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 202,
+    "chapterLabel": "7",
+    "w": 19,
+    "surface": "λογὶς",
+    "suggest": "λογισθήσεται",
+    "note": "Word split and accent corrupted at indices 19–20.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "7",
+    "w": 11,
+    "surface": "Πᾶν’",
+    "suggest": "Πᾶν",
+    "note": "Extraneous apostrophe.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 214,
+    "chapterLabel": "7",
+    "w": 20,
+    "surface": "ν",
+    "suggest": "στέαρ",
+    "note": "Likely truncated στέαρ after τὸ.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 214,
+    "chapterLabel": "7",
+    "w": 22,
+    "surface": "Τυρίῳ",
+    "suggest": "πυρί",
+    "note": "Likely OCR corruption of πυρί in sacrificial context.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 215,
+    "chapterLabel": "7",
+    "w": 3,
+    "surface": "π",
+    "suggest": "προσοίσουσιν",
+    "note": "Word split at indices 3–4.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 215,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "κὰρ",
+    "suggest": "καρπώματα",
+    "note": "Word split at indices 6–8.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "7",
+    "w": 12,
+    "surface": "π",
+    "suggest": "προσοίσει",
+    "note": "Word split at indices 12–13.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 221,
+    "chapterLabel": "7",
+    "w": 18,
+    "surface": "π",
+    "suggest": "προσηγάγετο",
+    "note": "Word split at indices 18–19.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 221,
+    "chapterLabel": "7",
+    "w": 37,
+    "surface": "Ἰσραηλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing accent.",
+    "batchId": "003_b0001"
+  },
+  {
+    "sentenceId": 223,
+    "chapterLabel": "7",
+    "w": 9,
+    "surface": "περ",
+    "suggest": "περὶ",
+    "note": "Missing final vowel and accent.",
+    "batchId": "003_b0001"
   }
 ]
