@@ -2500,5 +2500,563 @@
     "suggest": "καταύματος",
     "note": "First fragment of split noun.",
     "batchId": "002_b0005"
+  },
+  {
+    "sentenceId": 851,
+    "chapterLabel": "21",
+    "w": 7,
+    "surface": "αἰ",
+    "suggest": "ἀποθάνῃ",
+    "note": "Stray fragment; following verb already supplies ἀποθάνῃ.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 853,
+    "chapterLabel": "21",
+    "w": 15,
+    "surface": "ρωνται",
+    "suggest": "ἐκμαρτύρωνται",
+    "note": "Truncated verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 853,
+    "chapterLabel": "21",
+    "w": 35,
+    "surface": "προσαποαι",
+    "suggest": "προσαποθανεῖται",
+    "note": "Truncated verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 856,
+    "chapterLabel": "21",
+    "w": 15,
+    "surface": "σὐτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Extraneous initial sigma.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 860,
+    "chapterLabel": "21",
+    "w": 7,
+    "surface": "κερατισ",
+    "suggest": "κερατιστής",
+    "note": "Truncated predicate noun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 860,
+    "chapterLabel": "21",
+    "w": 19,
+    "surface": "μεμαρτυρη",
+    "suggest": "μεμαρτυρημένοι",
+    "note": "First part of a split participle.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 860,
+    "chapterLabel": "21",
+    "w": 20,
+    "surface": "μένοι",
+    "suggest": "μεμαρτυρημένοι",
+    "note": "Second part of a split participle.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 861,
+    "chapterLabel": "22",
+    "w": 15,
+    "surface": "ἀντὶτοῦ",
+    "suggest": "ἀντὶ τοῦ",
+    "note": "Merged preposition and article.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 865,
+    "chapterLabel": "22",
+    "w": 20,
+    "surface": "ἀπο",
+    "suggest": "ἀπὸ",
+    "note": "Normalize breathing and contextual accent.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 868,
+    "chapterLabel": "22",
+    "w": 8,
+    "surface": "προσεμ",
+    "suggest": "προσεμπρήσῃ",
+    "note": "First part of a split verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 868,
+    "chapterLabel": "22",
+    "w": 19,
+    "surface": "ἐκκαύ",
+    "suggest": "ἐκκαύσας",
+    "note": "Truncated participle.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 868,
+    "chapterLabel": "22",
+    "w": 20,
+    "surface": "σὰς",
+    "suggest": "ἐκκαύσας",
+    "note": "Second part of a split participle.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 872,
+    "chapterLabel": "22",
+    "w": 36,
+    "surface": "πε",
+    "suggest": "πεπονηρεῦσθαι",
+    "note": "First part of a split infinitive.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 872,
+    "chapterLabel": "22",
+    "w": 37,
+    "surface": "πονηρεῦσθαι",
+    "suggest": "πεπονηρεῦσθαι",
+    "note": "Second part of a split infinitive.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 876,
+    "chapterLabel": "22",
+    "w": 14,
+    "surface": "τᾶι",
+    "suggest": "ται",
+    "note": "Ending of preceding γένηται; split and incorrectly accented.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 879,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "ἀπ’",
+    "suggest": "ἀπατήσῃ",
+    "note": "First part of a split verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 879,
+    "chapterLabel": "22",
+    "w": 4,
+    "surface": "ἀπατήαῃ",
+    "suggest": "ἀπατήσῃ",
+    "note": "Corrupt subjunctive form.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 881,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "περιποιήσετε",
+    "suggest": "περιποιήσετε",
+    "note": "",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 882,
+    "chapterLabel": "22",
+    "w": 2,
+    "surface": "κοι",
+    "suggest": "κοιμώμενον",
+    "note": "First part of a split participle.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 882,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "μώμενον",
+    "suggest": "κοιμώμενον",
+    "note": "Second part of a split participle.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 883,
+    "chapterLabel": "22",
+    "w": 2,
+    "surface": "θυσιά",
+    "suggest": "θυσιάζων",
+    "note": "First part of a split participle.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 883,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "ζων",
+    "suggest": "θυσιάζων",
+    "note": "Second part of a split participle.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 885,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "λυτοι",
+    "suggest": "προσήλυτοι",
+    "note": "Truncated predicate noun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 889,
+    "chapterLabel": "22",
+    "w": 16,
+    "surface": "ἐπι",
+    "suggest": "ἐπιθήσεις",
+    "note": "First part of a split verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 889,
+    "chapterLabel": "22",
+    "w": 17,
+    "surface": "θήσεις",
+    "suggest": "ἐπιθήσεις",
+    "note": "Second part of a split verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 908,
+    "chapterLabel": "23",
+    "w": 13,
+    "surface": "αὖ",
+    "suggest": "αὐτοῦ",
+    "note": "Truncated pronoun following γόμον.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 909,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "τοῦ",
+    "suggest": "αὐτοῦ",
+    "note": "Continuation of preceding truncated pronoun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 909,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "ἁλλὰ",
+    "suggest": "ἀλλὰ",
+    "note": "Incorrect rough breathing.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 912,
+    "chapterLabel": "23",
+    "w": 8,
+    "surface": "δι",
+    "suggest": "δικαιώσεις",
+    "note": "First part of a split verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 912,
+    "chapterLabel": "23",
+    "w": 9,
+    "surface": "καιώσεις",
+    "suggest": "δικαιώσεις",
+    "note": "Second part of a split verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 916,
+    "chapterLabel": "23",
+    "w": 7,
+    "surface": "προσ",
+    "suggest": "προσήλυτου",
+    "note": "First part of a split noun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 916,
+    "chapterLabel": "23",
+    "w": 8,
+    "surface": "ηλύτου",
+    "suggest": "προσήλυτου",
+    "note": "Second part of a split noun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 918,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "Ἔξ",
+    "suggest": "Ἕξ",
+    "note": "Numeral six requires rough breathing.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 931,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "υτρῖς",
+    "suggest": "Τρὶς",
+    "note": "Extraneous initial character and incorrect accent.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 935,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "ἄλλελόν",
+    "suggest": "ἄγγελόν",
+    "note": "Corrupt noun for angel.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 938,
+    "chapterLabel": "23",
+    "w": 12,
+    "surface": "ἑ",
+    "suggest": "ἐθέλωμαι",
+    "note": "Corrupt first part of a split verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 938,
+    "chapterLabel": "23",
+    "w": 13,
+    "surface": "λωμαί",
+    "suggest": "ἐθέλωμαι",
+    "note": "Truncated verb ending.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 938,
+    "chapterLabel": "23",
+    "w": 23,
+    "surface": "ούσιος",
+    "suggest": "περιούσιος",
+    "note": "Truncated adjective.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 941,
+    "chapterLabel": "23",
+    "w": 26,
+    "surface": "ἑ",
+    "suggest": "ἑπτὰ",
+    "note": "Truncated numeral.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 944,
+    "chapterLabel": "23",
+    "w": 15,
+    "surface": "σευ",
+    "suggest": "σου",
+    "note": "Vowel substitution in possessive pronoun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 948,
+    "chapterLabel": "23",
+    "w": 4,
+    "surface": "σΦη",
+    "suggest": "σφηκίας",
+    "note": "First part of a split noun; letter case corrupt.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 948,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "κίας",
+    "suggest": "σφηκίας",
+    "note": "Second part of a split noun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 955,
+    "chapterLabel": "23",
+    "w": 11,
+    "surface": "κομμα",
+    "suggest": "πρόσκομμα",
+    "note": "Truncated noun following split πρός.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 963,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "ἐξαπέ",
+    "suggest": "ἐξαπέστειλεν",
+    "note": "First part of a split verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 963,
+    "chapterLabel": "24",
+    "w": 3,
+    "surface": "στειλεν",
+    "suggest": "ἐξαπέστειλεν",
+    "note": "Second part of a split verb.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 963,
+    "chapterLabel": "24",
+    "w": 11,
+    "surface": "ὁλοκαυ",
+    "suggest": "ὁλοκαυτώματα",
+    "note": "First part of a split noun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 963,
+    "chapterLabel": "24",
+    "w": 12,
+    "surface": "τώματα",
+    "suggest": "ὁλοκαυτώματα",
+    "note": "Second part of a split noun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 967,
+    "chapterLabel": "24",
+    "w": 15,
+    "surface": "δια",
+    "suggest": "διαθήκης",
+    "note": "First part of a split noun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 967,
+    "chapterLabel": "24",
+    "w": 16,
+    "surface": "θήκης",
+    "suggest": "διαθήκης",
+    "note": "Second part of a split noun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 968,
+    "chapterLabel": "24",
+    "w": 11,
+    "surface": "ἑβδομή",
+    "suggest": "ἑβδομήκοντα",
+    "note": "First part of a split numeral.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 968,
+    "chapterLabel": "24",
+    "w": 12,
+    "surface": "κοντα",
+    "suggest": "ἑβδομήκοντα",
+    "note": "Second part of a split numeral.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 973,
+    "chapterLabel": "24",
+    "w": 15,
+    "surface": "νομο",
+    "suggest": "νομοθετῆσαι",
+    "note": "First part of a split infinitive.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 973,
+    "chapterLabel": "24",
+    "w": 16,
+    "surface": "θετῆσαι",
+    "suggest": "νομοθετῆσαι",
+    "note": "Second part of a split infinitive.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 974,
+    "chapterLabel": "24",
+    "w": 9,
+    "surface": "όνεβησαν",
+    "suggest": "ἀνέβησαν",
+    "note": "Corrupt augment and initial vowel.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 975,
+    "chapterLabel": "24",
+    "w": 5,
+    "surface": "Ησυχάζετε",
+    "suggest": "Ἡσυχάζετε",
+    "note": "Missing breathing on initial capital.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 977,
+    "chapterLabel": "24",
+    "w": 6,
+    "surface": "αὐ",
+    "suggest": "αὐτοῖς",
+    "note": "Truncated pronoun before repeated article.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 977,
+    "chapterLabel": "24",
+    "w": 7,
+    "surface": "τοῖς",
+    "suggest": "αὐτοῖς",
+    "note": "Continuation of split pronoun.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 978,
+    "chapterLabel": "24",
+    "w": 8,
+    "surface": "ὄροσ",
+    "suggest": "ὄρος",
+    "note": "Medial sigma used word-finally.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 981,
+    "chapterLabel": "24",
+    "w": 15,
+    "surface": "ἐναν",
+    "suggest": "ἐναντίον",
+    "note": "First part of a split preposition.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 981,
+    "chapterLabel": "24",
+    "w": 16,
+    "surface": "τίον",
+    "suggest": "ἐναντίον",
+    "note": "Second part of a split preposition.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 983,
+    "chapterLabel": "25",
+    "w": 10,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "002_b0006"
+  },
+  {
+    "sentenceId": 986,
+    "chapterLabel": "25",
+    "w": 15,
+    "surface": "κεκλω",
+    "suggest": "κεκλωσμένην",
+    "note": "Truncated participle modifying βύσσον.",
+    "batchId": "002_b0006"
   }
 ]
