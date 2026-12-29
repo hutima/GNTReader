@@ -160,5 +160,86 @@
     "suggest": "Τωβείας",
     "note": "Name of Tobias.",
     "batchId": "021_b0001"
+  },
+  {
+    "sentenceId": 303,
+    "chapterLabel": "11",
+    "w": 5,
+    "surface": "συνόντησιν",
+    "suggest": "συνάντησιν",
+    "note": "Likely vowel corruption.",
+    "batchId": "021_b0002"
+  },
+  {
+    "sentenceId": 305,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "ἐξαωμολογεῖτο",
+    "suggest": "ἐξωμολογεῖτο",
+    "note": "Extra vowel in verb.",
+    "batchId": "021_b0002"
+  },
+  {
+    "sentenceId": 306,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "ἤγγσεν",
+    "suggest": "ἤγγισεν",
+    "note": "Missing vowel in verb.",
+    "batchId": "021_b0002"
+  },
+  {
+    "sentenceId": 310,
+    "chapterLabel": "12",
+    "w": 36,
+    "surface": "ἀγίοχέν",
+    "suggest": "ἐνήνοχέν",
+    "note": "Likely corrupted perfect of φέρω.",
+    "batchId": "021_b0002"
+  },
+  {
+    "sentenceId": 310,
+    "chapterLabel": "12",
+    "w": 36,
+    "surface": "ἀγίοχέν",
+    "suggest": "ἀγήοχέν",
+    "note": "Perfect form of ἄγω.",
+    "batchId": "021_b0002"
+  },
+  {
+    "sentenceId": 314,
+    "chapterLabel": "12",
+    "w": 7,
+    "surface": "ὑψοῖν",
+    "suggest": "ὑψοῦν",
+    "note": "Expected present infinitive of ὑψόω.",
+    "batchId": "021_b0002"
+  },
+  {
+    "sentenceId": 336,
+    "chapterLabel": "12",
+    "w": 10,
+    "surface": "ἀποστείλανταά",
+    "suggest": "ἀποστείλαντα",
+    "note": "Extraneous final vowel.",
+    "batchId": "021_b0002"
+  },
+  {
+    "sentenceId": 359,
+    "chapterLabel": "13",
+    "w": 1,
+    "surface": "ὢ",
+    "suggest": "ὦ",
+    "note": "Interjection normally has circumflex.",
+    "batchId": "021_b0002"
+  },
+  {
+    "sentenceId": 392,
+    "chapterLabel": "14",
+    "w": 3,
+    "surface": "ἐντίμαως",
+    "suggest": "ἐντίμως",
+    "note": "Likely corrupted adverb.",
+    "batchId": "021_b0002"
   }
 ]
