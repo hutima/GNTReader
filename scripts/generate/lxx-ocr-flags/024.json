@@ -70,5 +70,41 @@
     "suggest": "κώμων",
     "note": "Likely corruption of the genitive plural coordinated with ἀσωτίας.",
     "batchId": "024_b0001"
+  },
+  {
+    "sentenceId": 215,
+    "chapterLabel": "6",
+    "w": 22,
+    "surface": "παιδίαν",
+    "suggest": "παιδείαν",
+    "note": "Context requires instruction or discipline.",
+    "batchId": "024_b0002"
+  },
+  {
+    "sentenceId": 220,
+    "chapterLabel": "6",
+    "w": 6,
+    "surface": "ἐνκαταλείπει",
+    "suggest": "ἐγκαταλείπει",
+    "note": "Assimilation before κ.",
+    "batchId": "024_b0002"
+  },
+  {
+    "sentenceId": 237,
+    "chapterLabel": "7",
+    "w": 11,
+    "surface": "ἔνπνουν",
+    "suggest": "ἔμπνουν",
+    "note": "Assimilated spelling of ἔμπνους.",
+    "batchId": "024_b0002"
+  },
+  {
+    "sentenceId": 305,
+    "chapterLabel": "8",
+    "w": 20,
+    "surface": "συνκλειόμενοι",
+    "suggest": "συγκλειόμενοι",
+    "note": "Assimilation before κ.",
+    "batchId": "024_b0002"
   }
 ]

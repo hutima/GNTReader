@@ -421,5 +421,122 @@
     "w": 23,
     "surface": "μέχρι",
     "suggest": "μέχρι"
+  },
+  {
+    "sentenceId": 183,
+    "chapterLabel": "6",
+    "batchId": "025_b0002",
+    "note": "Perfect participle of ἐπιδείκνυμι requires ει.",
+    "w": 18,
+    "surface": "ἐπιδεδιγμένους",
+    "suggest": "ἐπιδεδειγμένους"
+  },
+  {
+    "sentenceId": 187,
+    "chapterLabel": "6",
+    "batchId": "025_b0002",
+    "note": "Incorrect breathing and accent on μέν.",
+    "w": 2,
+    "surface": "μἐν",
+    "suggest": "μὲν"
+  },
+  {
+    "sentenceId": 195,
+    "chapterLabel": "6",
+    "batchId": "025_b0002",
+    "note": "Article οἱ requires rough breathing; accented form may occur before τε.",
+    "w": 1,
+    "surface": "οἴ",
+    "suggest": "οἵ"
+  },
+  {
+    "sentenceId": 201,
+    "chapterLabel": "6",
+    "batchId": "025_b0002",
+    "note": "Relative dative ᾗ requires iota subscript.",
+    "w": 12,
+    "surface": "ἧ",
+    "suggest": "ᾗ"
+  },
+  {
+    "sentenceId": 205,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "OCR ν for υ.",
+    "w": 20,
+    "surface": "σνστήματα",
+    "suggest": "συστήματα"
+  },
+  {
+    "sentenceId": 207,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Article requires rough breathing and grave accent before καί.",
+    "w": 1,
+    "surface": "οἴ",
+    "suggest": "οἱ"
+  },
+  {
+    "sentenceId": 207,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Expected assimilation of ν to μ before π.",
+    "w": 24,
+    "surface": "ἐνπεπηρμένοι",
+    "suggest": "ἐμπεπηρμένοι"
+  },
+  {
+    "sentenceId": 210,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "OCR ρ for μ in genitive of δύναμις.",
+    "w": 21,
+    "surface": "δυνάρεως",
+    "suggest": "δυνάμεως"
+  },
+  {
+    "sentenceId": 212,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "OCR Δ for Λ in aorist participle of λαμβάνω.",
+    "w": 1,
+    "surface": "Δαβόντες",
+    "suggest": "Λαβόντες"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "ὁδός requires rough breathing.",
+    "w": 10,
+    "surface": "ὀδὸν",
+    "suggest": "ὁδὸν"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Likely OCR νν for ιν in imperfect of ἀποκτείνω.",
+    "w": 11,
+    "surface": "ἀπέκτεννον",
+    "suggest": "ἀπέκτεινον"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Missing ε in παραδειγματισμός.",
+    "w": 14,
+    "surface": "παραδιγματισμῶν",
+    "suggest": "παραδειγματισμῶν"
+  },
+  {
+    "sentenceId": 219,
+    "chapterLabel": "7",
+    "batchId": "025_b0002",
+    "note": "Locative relative after ἐν requires rough breathing.",
+    "w": 14,
+    "surface": "ᾖ",
+    "suggest": "ᾗ"
   }
 ]
