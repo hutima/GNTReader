@@ -655,5 +655,293 @@
     "w": 4,
     "surface": "ἐμἱσησας",
     "suggest": "ἐμίσησας"
+  },
+  {
+    "sentenceId": 1005,
+    "chapterLabel": "45",
+    "batchId": "027_b0005",
+    "note": "Relative pronoun requires a rough breathing.",
+    "w": 6,
+    "surface": "ἂ",
+    "suggest": "ἃ"
+  },
+  {
+    "sentenceId": 1007,
+    "chapterLabel": "45",
+    "batchId": "027_b0005",
+    "note": "Expected assimilated spelling.",
+    "w": 4,
+    "surface": "συνκλάσει",
+    "suggest": "συγκλάσει"
+  },
+  {
+    "sentenceId": 1012,
+    "chapterLabel": "46",
+    "batchId": "027_b0005",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "ὑπερ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1013,
+    "chapterLabel": "46",
+    "batchId": "027_b0005",
+    "note": "OCR misread initial Π.",
+    "w": 1,
+    "surface": "ΙΙάντα",
+    "suggest": "Πάντα"
+  },
+  {
+    "sentenceId": 1026,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Incorrect breathing.",
+    "w": 2,
+    "surface": "ᾡδῆς",
+    "suggest": "ᾠδῆς"
+  },
+  {
+    "sentenceId": 1026,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Malformed dative plural.",
+    "w": 4,
+    "surface": "υἱοῖα",
+    "suggest": "υἱοῖς"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Likely corrupt reading of the phrase describing Mount Zion; exact restoration uncertain.",
+    "w": 14,
+    "surface": "εὐρίζῳ",
+    "suggest": "εὖ ῥιζῳ"
+  },
+  {
+    "sentenceId": 1040,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Proper name normally has acute accent.",
+    "w": 4,
+    "surface": "Σιῶν",
+    "suggest": "Σιών"
+  },
+  {
+    "sentenceId": 1042,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Corrupt imperative of τίθημι.",
+    "w": 1,
+    "surface": "θέοθε",
+    "suggest": "θέσθε"
+  },
+  {
+    "sentenceId": 1046,
+    "chapterLabel": "48",
+    "batchId": "027_b0005",
+    "note": "OCR substitution in imperative.",
+    "w": 6,
+    "surface": "ἐυωτίσασθε",
+    "suggest": "ἐνωτίσασθε"
+  },
+  {
+    "sentenceId": 1046,
+    "chapterLabel": "48",
+    "batchId": "027_b0005",
+    "note": "Incorrect breathing/accent combination.",
+    "w": 12,
+    "surface": "οἴ",
+    "suggest": "οἵ"
+  },
+  {
+    "sentenceId": 1053,
+    "chapterLabel": "48",
+    "batchId": "027_b0005",
+    "note": "Missing ν in participial accusative plural.",
+    "w": 17,
+    "surface": "ἀποθνήσκουτας",
+    "suggest": "ἀποθνήσκοντας"
+  },
+  {
+    "sentenceId": 1067,
+    "chapterLabel": "48",
+    "batchId": "027_b0005",
+    "note": "Incorrect accent.",
+    "w": 1,
+    "surface": "ὅτὶ",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 1082,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Unemphatic possessive pronoun normally unaccented.",
+    "w": 5,
+    "surface": "σού",
+    "suggest": "σου"
+  },
+  {
+    "sentenceId": 1089,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Incorrect breathing.",
+    "w": 6,
+    "surface": "εἵπω",
+    "suggest": "εἴπω"
+  },
+  {
+    "sentenceId": 1098,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Incorrect accent on pronoun.",
+    "w": 1,
+    "surface": "σῦ",
+    "suggest": "σὺ"
+  },
+  {
+    "sentenceId": 1098,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Expected word for discipline.",
+    "w": 4,
+    "surface": "παιδίαν",
+    "suggest": "παιδείαν"
+  },
+  {
+    "sentenceId": 1100,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Missing accent.",
+    "w": 11,
+    "surface": "δολιοτητα",
+    "suggest": "δολιότητα"
+  },
+  {
+    "sentenceId": 1120,
+    "chapterLabel": "50",
+    "batchId": "027_b0005",
+    "note": "Expected assimilated spelling.",
+    "w": 11,
+    "surface": "ἐνκαίνισον",
+    "suggest": "ἐγκαίνισον"
+  },
+  {
+    "sentenceId": 1129,
+    "chapterLabel": "50",
+    "batchId": "027_b0005",
+    "note": "Missing breathing and accent.",
+    "w": 14,
+    "surface": "ουθενώσει",
+    "suggest": "οὐθενώσει"
+  },
+  {
+    "sentenceId": 1134,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Missing ν.",
+    "w": 1,
+    "surface": "συέσεως",
+    "suggest": "συνέσεως"
+  },
+  {
+    "sentenceId": 1134,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Corrupt infinitive ending.",
+    "w": 15,
+    "surface": "εἰπεῖὰ",
+    "suggest": "εἰπεῖν"
+  },
+  {
+    "sentenceId": 1135,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Expected assimilated spelling.",
+    "w": 2,
+    "surface": "ἐνκαυχᾷ",
+    "suggest": "ἐγκαυχᾷ"
+  },
+  {
+    "sentenceId": 1135,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Extraneous final sigma.",
+    "w": 10,
+    "surface": "ἡμέρανς",
+    "suggest": "ἡμέραν"
+  },
+  {
+    "sentenceId": 1141,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Incorrect breathing on initial rho.",
+    "w": 10,
+    "surface": "ῤίζωμά",
+    "suggest": "ῥίζωμά"
+  },
+  {
+    "sentenceId": 1155,
+    "chapterLabel": "52",
+    "batchId": "027_b0005",
+    "note": "Corrupt plural verbal ending.",
+    "w": 4,
+    "surface": "ἐπεκαλέσαυτο",
+    "suggest": "ἐπεκαλέσαντο"
+  },
+  {
+    "sentenceId": 1167,
+    "chapterLabel": "53",
+    "batchId": "027_b0005",
+    "note": "OCR substitution of φ for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1175,
+    "chapterLabel": "54",
+    "batchId": "027_b0005",
+    "note": "Incorrect diacritic on initial vowel.",
+    "w": 5,
+    "surface": "ϋμνοις",
+    "suggest": "ὕμνοις"
+  },
+  {
+    "sentenceId": 1179,
+    "chapterLabel": "54",
+    "batchId": "027_b0005",
+    "note": "Likely vowel misreading in ἐν ὀργῇ.",
+    "w": 8,
+    "surface": "ἀργῇ",
+    "suggest": "ὀργῇ"
+  },
+  {
+    "sentenceId": 1225,
+    "chapterLabel": "56",
+    "batchId": "027_b0005",
+    "note": "Corrupted or merged word; following word also contains misplaced Σαούλ.",
+    "w": 4,
+    "surface": "στηλοΣαούλ",
+    "suggest": "στηλογραφίαν"
+  },
+  {
+    "sentenceId": 1225,
+    "chapterLabel": "56",
+    "batchId": "027_b0005",
+    "note": "Likely displaced portion of preceding word and name.",
+    "w": 5,
+    "surface": "γραφίαν",
+    "suggest": "Σαούλ"
+  },
+  {
+    "sentenceId": 1225,
+    "chapterLabel": "56",
+    "batchId": "027_b0005",
+    "note": "Missing breathing.",
+    "w": 6,
+    "surface": "εν",
+    "suggest": "ἐν"
   }
 ]
