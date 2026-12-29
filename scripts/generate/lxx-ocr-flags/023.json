@@ -646,5 +646,248 @@
     "suggest": "ἐμπυριῶ",
     "note": "Assimilation before π.",
     "batchId": "023_b0003"
+  },
+  {
+    "sentenceId": 539,
+    "chapterLabel": "8",
+    "w": 5,
+    "surface": "πολέμοις",
+    "suggest": "πολέμους",
+    "note": "Accusative object with τοὺς.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 544,
+    "chapterLabel": "8",
+    "w": 27,
+    "surface": "Εύμενεῖ",
+    "suggest": "Εὐμενεῖ",
+    "note": "Incorrect breathing and accentuation.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 545,
+    "chapterLabel": "8",
+    "w": 43,
+    "surface": "ἐπρονόμενσαν",
+    "suggest": "ἐπρονόμευσαν",
+    "note": "Corrupted aorist spelling.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 546,
+    "chapterLabel": "8",
+    "w": 12,
+    "surface": "κατεφθειραν",
+    "suggest": "κατέφθειραν",
+    "note": "Missing accent.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 551,
+    "chapterLabel": "8",
+    "w": 3,
+    "surface": "ἅποσιν",
+    "suggest": "ἅπασιν",
+    "note": "Dative plural of ἅπας.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 556,
+    "chapterLabel": "8",
+    "w": 21,
+    "surface": "απέστειλαν",
+    "suggest": "ἀπέστειλαν",
+    "note": "Missing initial breathing.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 558,
+    "chapterLabel": "8",
+    "w": 46,
+    "surface": "μακρυχθείη",
+    "suggest": "μακρυνθείη",
+    "note": "Likely corruption of passive optative of μακρύνω.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 572,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "ψυχας",
+    "suggest": "ψυχὰς",
+    "note": "Missing accent.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 576,
+    "chapterLabel": "9",
+    "w": 2,
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "note": "Standard spelling of aorist of ὁράω.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 586,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "ἀνδρίᾳ",
+    "suggest": "ἀνδρείᾳ",
+    "note": "Dative of ἀνδρεία.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 587,
+    "chapterLabel": "9",
+    "w": 34,
+    "surface": "δυντοί",
+    "suggest": "δυνατοί",
+    "note": "Missing vowel in adjective.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 591,
+    "chapterLabel": "9",
+    "w": 15,
+    "surface": "συυῆλθον",
+    "suggest": "συνῆλθον",
+    "note": "Confusion of ν and υ.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 591,
+    "chapterLabel": "9",
+    "w": 16,
+    "surface": "αὐτο",
+    "suggest": "αὐτῷ",
+    "note": "Dative required with συνέρχομαι.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 591,
+    "chapterLabel": "9",
+    "w": 20,
+    "surface": "τῃ",
+    "suggest": "τῇ",
+    "note": "Missing accent.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 592,
+    "chapterLabel": "9",
+    "w": 4,
+    "surface": "δεξιον",
+    "suggest": "δεξιὸν",
+    "note": "Missing accent.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 593,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "ἀριστερον",
+    "suggest": "ἀριστερὸν",
+    "note": "Missing accent.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 597,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing breathing.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 607,
+    "chapterLabel": "9",
+    "w": 10,
+    "surface": "ἡμῖυ",
+    "suggest": "ἡμῖν",
+    "note": "Dative pronoun ending corrupted.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 616,
+    "chapterLabel": "9",
+    "w": 14,
+    "surface": "Υὁοὶ",
+    "suggest": "Υἱοὶ",
+    "note": "Corrupted spelling of υἱοί.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 616,
+    "chapterLabel": "9",
+    "w": 32,
+    "surface": "παραπομτπῆς",
+    "suggest": "παραπομπῆς",
+    "note": "Corrupted consonant sequence.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 618,
+    "chapterLabel": "9",
+    "w": 7,
+    "surface": "ἴδαν",
+    "suggest": "εἶδαν",
+    "note": "Likely corrupted aorist form of ὁράω.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 623,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "σαβββάτων",
+    "suggest": "σαββάτων",
+    "note": "Extra β.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 637,
+    "chapterLabel": "9",
+    "w": 19,
+    "surface": "βραωμάτων",
+    "suggest": "βρωμάτων",
+    "note": "Corrupted genitive plural of βρῶμα.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 641,
+    "chapterLabel": "9",
+    "w": 7,
+    "surface": "ἐκείνῃ",
+    "suggest": "ἐκείνῳ",
+    "note": "Agreement with masculine καιρῷ.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 643,
+    "chapterLabel": "9",
+    "w": 6,
+    "surface": "λύγοντες",
+    "suggest": "λέγοντες",
+    "note": "Corrupted participle of λέγω.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 646,
+    "chapterLabel": "9",
+    "w": 21,
+    "surface": "συλλάββωσιν",
+    "suggest": "συλλάβωσιν",
+    "note": "Extra β.",
+    "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 656,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "ἔθλιββον",
+    "suggest": "ἔθλιβον",
+    "note": "Extra β.",
+    "batchId": "023_b0004"
   }
 ]
