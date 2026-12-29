@@ -943,5 +943,59 @@
     "w": 7,
     "surface": "τοπου",
     "suggest": "τόπου"
+  },
+  {
+    "sentenceId": 434,
+    "chapterLabel": "12",
+    "batchId": "024_b0004",
+    "note": "Missing accent.",
+    "w": 20,
+    "surface": "αὐτους",
+    "suggest": "αὐτοὺς"
+  },
+  {
+    "sentenceId": 447,
+    "chapterLabel": "12",
+    "batchId": "024_b0004",
+    "note": "Preposition incorrectly accented.",
+    "w": 18,
+    "surface": "ἔν",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 474,
+    "chapterLabel": "12",
+    "batchId": "024_b0004",
+    "note": "Missing accent.",
+    "w": 3,
+    "surface": "εὐλογησαντες",
+    "suggest": "εὐλογήσαντες"
+  },
+  {
+    "sentenceId": 489,
+    "chapterLabel": "13",
+    "batchId": "024_b0004",
+    "note": "Final upsilon misread for nu.",
+    "w": 21,
+    "surface": "ἐπιβοηθεῖυ",
+    "suggest": "ἐπιβοηθεῖν"
+  },
+  {
+    "sentenceId": 531,
+    "chapterLabel": "14",
+    "batchId": "024_b0004",
+    "note": "Missing accent and iota subscript.",
+    "w": 8,
+    "surface": "προσωπῳ",
+    "suggest": "προσώπῳ"
+  },
+  {
+    "sentenceId": 535,
+    "chapterLabel": "14",
+    "batchId": "024_b0004",
+    "note": "Missing breathing.",
+    "w": 1,
+    "surface": "Ο",
+    "suggest": "Ὁ"
   }
 ]

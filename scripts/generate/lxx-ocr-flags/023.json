@@ -889,5 +889,167 @@
     "suggest": "ἔθλιβον",
     "note": "Extra β.",
     "batchId": "023_b0004"
+  },
+  {
+    "sentenceId": 677,
+    "chapterLabel": "10",
+    "w": 32,
+    "surface": "ἔσχοσαν",
+    "suggest": "ἔσχον",
+    "note": "Unusual aorist plural form.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 679,
+    "chapterLabel": "10",
+    "w": 3,
+    "surface": "ποιήσαωμεν",
+    "suggest": "ποιήσωμεν",
+    "note": "Subjunctive spelling.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 685,
+    "chapterLabel": "10",
+    "w": 18,
+    "surface": "στήριύμας",
+    "suggest": "στήριγμα",
+    "note": "Corrupted noun after εἰς.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 688,
+    "chapterLabel": "10",
+    "w": 3,
+    "surface": "ἐνμείνατε",
+    "suggest": "ἐμμείνατε",
+    "note": "Assimilation of prefix.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 692,
+    "chapterLabel": "10",
+    "w": 9,
+    "surface": "ὅρία",
+    "suggest": "ὅρια",
+    "note": "Accent misplaced.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 696,
+    "chapterLabel": "10",
+    "w": 12,
+    "surface": "ἀποδεδιγμέναι",
+    "suggest": "ἀποδεδειγμέναι",
+    "note": "Perfect participle spelling.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 701,
+    "chapterLabel": "10",
+    "w": 8,
+    "surface": "Ἰουδαίὰ",
+    "suggest": "Ἰουδαίᾳ",
+    "note": "Dative ending and accent.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 706,
+    "chapterLabel": "10",
+    "w": 17,
+    "surface": "ὀφίλων",
+    "suggest": "ὀφείλων",
+    "note": "Participle spelling.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 707,
+    "chapterLabel": "10",
+    "w": 10,
+    "surface": "ἁγἰων",
+    "suggest": "ἁγίων",
+    "note": "Misplaced breathing.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 707,
+    "chapterLabel": "10",
+    "w": 12,
+    "surface": "ἠ",
+    "suggest": "ἡ",
+    "note": "Article breathing.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 733,
+    "chapterLabel": "10",
+    "w": 6,
+    "surface": "μετ",
+    "suggest": "μετ’",
+    "note": "Elision mark missing.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 740,
+    "chapterLabel": "10",
+    "w": 10,
+    "surface": "ημῶν",
+    "suggest": "ἡμῶν",
+    "note": "Missing breathing.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 743,
+    "chapterLabel": "10",
+    "w": 19,
+    "surface": "αὐτου",
+    "suggest": "αὐτοῦ",
+    "note": "Missing accent.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 744,
+    "chapterLabel": "10",
+    "w": 16,
+    "surface": "Ἰόππης",
+    "suggest": "Ἰόππῃ",
+    "note": "Context requires locative dative after ἐν.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 749,
+    "chapterLabel": "10",
+    "w": 8,
+    "surface": "αὐτῶυ",
+    "suggest": "αὐτοῦ",
+    "note": "Corrupted genitive spelling.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 757,
+    "chapterLabel": "10",
+    "w": 8,
+    "surface": "ἐνπυρισθεῖσιν",
+    "suggest": "ἐμπυρισθεῖσιν",
+    "note": "Assimilation of prefix.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 769,
+    "chapterLabel": "11",
+    "w": 20,
+    "surface": "ἐνπεπυρισμένους",
+    "suggest": "ἐμπεπυρισμένους",
+    "note": "Assimilation of prefix.",
+    "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 781,
+    "chapterLabel": "11",
+    "w": 5,
+    "surface": "ἧν",
+    "suggest": "ἦν",
+    "note": "Copula breathing and accent.",
+    "batchId": "023_b0005"
   }
 ]
