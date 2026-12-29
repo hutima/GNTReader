@@ -38,6 +38,19 @@ SCHEMA = {
                 "properties": {
                     "id": {"type": "integer"},
                     "tags": {"type": "string"},
+                    "ocr": {
+                        "type": "array",
+                        "items": {
+                            "type": "object",
+                            "properties": {
+                                "w": {"type": "integer"},
+                                "surface": {"type": "string"},
+                                "suggest": {"type": "string"},
+                                "note": {"type": "string"},
+                            },
+                            "required": ["w", "surface", "suggest"],
+                        },
+                    },
                 },
                 "required": ["id", "tags"],
             },
@@ -74,6 +87,8 @@ CLAUSE SEGMENTATION RULES (Innermost Clause — MACULA style)
 5. Target natural concise innermost clauses (like MACULA GNT: typical clause length 2–7 words).
 6. For `καὶ εἶπεν ὁ θεός Γενηθήτω φῶς`: `καί` = `-`, `εἶπεν ὁ θεός` = `1v 1s 1s`, `Γενηθήτω φῶς` = `2v 2s`.
 7. For `ὁ θεὸς` / proper names without a morph tag, still assign the right clause & role from Greek syntax and context!
+
+OCR FLAGS (optional): the Swete text was OCR'd. If a word looks like a likely OCR corruption (impossible Greek form, wrong/missing accent or breathing making a non-word, Latin look-alike letters, split/merged words, lemma/parsing contradicting the surface), add to that sentence `"ocr": [{"w": <1-based word index>, "surface": "<as given>", "suggest": "<corrected form>", "note": "<brief reason>"}]`. Flag only confident cases; never change word count or tags because of it. Omit `ocr` when none.
 
 EXAMPLES
 Example 1 (copula + prepositional predicate + conjunction):
@@ -208,12 +223,44 @@ def pack_batches(work_data: dict) -> list[dict]:
     return batches
 
 
-def validate_sentences(expected_sents: dict[int, dict], returned: list[dict]) -> tuple[dict[int, str], list[tuple[int, str]]]:
-    """Return (valid_map, errors_list)."""
+def validate_sentences(expected_sents: dict[int, dict], returned: list[dict]) -> tuple[dict[int, str], list[tuple[int, str]], dict[int, list[dict]]]:
+    """Return (valid_map, errors_list, ocr_map)."""
     by_id = {}
+    ocr_map: dict[int, list[dict]] = {}
     for item in returned:
-        if isinstance(item, dict) and isinstance(item.get("id"), int) and isinstance(item.get("tags"), str):
-            by_id[item["id"]] = item["tags"].strip()
+        if not isinstance(item, dict) or not isinstance(item.get("id"), int):
+            continue
+        sid = item["id"]
+        if isinstance(item.get("tags"), str):
+            by_id[sid] = item["tags"].strip()
+        raw_ocr = item.get("ocr")
+        sent = expected_sents.get(sid)
+        if sent is not None and isinstance(raw_ocr, list):
+            n = len(sent["words"])
+            cleaned = []
+            for entry in raw_ocr:
+                if not isinstance(entry, dict):
+                    continue
+                w = entry.get("w")
+                surface = entry.get("surface")
+                suggest = entry.get("suggest")
+                if (
+                    isinstance(w, int)
+                    and not isinstance(w, bool)
+                    and 1 <= w <= n
+                    and isinstance(surface, str)
+                    and isinstance(suggest, str)
+                ):
+                    surf_s = surface.strip()
+                    sugg_s = suggest.strip()
+                    if surf_s and sugg_s and surf_s != sugg_s:
+                        rec = {"w": w, "surface": surf_s, "suggest": sugg_s}
+                        note = entry.get("note")
+                        if isinstance(note, str) and note.strip():
+                            rec["note"] = note.strip()
+                        cleaned.append(rec)
+            if cleaned:
+                ocr_map[sid] = cleaned
 
     valid = {}
     errors = []
@@ -232,7 +279,7 @@ def validate_sentences(expected_sents: dict[int, dict], returned: list[dict]) ->
             errors.append((sid, f"S{sid} had invalid tag(s): {bad[:5]}"))
             continue
         valid[sid] = " ".join(toks)
-    return valid, errors
+    return valid, errors, ocr_map
 
 
 def fallback_tag_sentence(sent: dict) -> str:
@@ -278,14 +325,26 @@ async def run_batch(batch: dict) -> dict:
             expected_sents[s["id"]] = s
 
     resolved = {}
+    ocr_by_sid: dict[int, list[dict]] = {}
     fallbacks = set()
     retries = 0
+
+    def merge_ocr(new_map: dict[int, list[dict]]) -> None:
+        for sid, items in new_map.items():
+            existing = ocr_by_sid.setdefault(sid, [])
+            seen = {(e["w"], e["surface"], e["suggest"]) for e in existing}
+            for e in items:
+                key = (e["w"], e["surface"], e["suggest"])
+                if key not in seen:
+                    existing.append(e)
+                    seen.add(key)
 
     try:
         prompt = build_prompt(batch["paragraphs"], f"{batch['name']} ({work}) {batch_id}")
         res = await agent(prompt, schema=SCHEMA, role=f"Tag {batch_id}", model=MODEL)
-        valid, errs = validate_sentences(expected_sents, res.get("sentences", []))
+        valid, errs, ocr_map = validate_sentences(expected_sents, res.get("sentences", []))
         resolved.update(valid)
+        merge_ocr(ocr_map)
 
         # Up to 2 targeted retries for only the failing sentences
         attempt = 0
@@ -307,13 +366,14 @@ async def run_batch(batch: dict) -> dict:
             r_prompt = build_prompt(retry_paras, f"{batch['name']} ({work}) {batch_id} retry {attempt}", retry_note=note)
             r_res = await agent(r_prompt, schema=SCHEMA, role=f"Retry{attempt} {batch_id}", model=MODEL)
             subset = {sid: expected_sents[sid] for sid in err_ids}
-            valid2, errs = validate_sentences(subset, r_res.get("sentences", []))
+            valid2, errs, ocr_map2 = validate_sentences(subset, r_res.get("sentences", []))
             resolved.update(valid2)
+            merge_ocr(ocr_map2)
     except BudgetExceeded:
         raise
     except Exception as exc:
         log(f"ERROR in {batch_id}: {exc}")
-        return {"batchId": batch_id, "work": work, "ok": False, "error": str(exc), "fallbacks": 0, "retries": retries}
+        return {"batchId": batch_id, "work": work, "ok": False, "error": str(exc), "fallbacks": 0, "retries": retries, "ocr_flags": 0}
 
     # Apply deterministic fallback only for sentences that failed all attempts
     for sid, sent in expected_sents.items():
@@ -321,11 +381,17 @@ async def run_batch(batch: dict) -> dict:
             resolved[sid] = fallback_tag_sentence(sent)
             fallbacks.add(sid)
 
+    ocr_count = sum(len(v) for v in ocr_by_sid.values())
     payload = {
         "work": work,
         "batchId": batch_id,
         "sentences": [
-            {"id": sid, "tags": resolved[sid], **({"fallback": True} if sid in fallbacks else {})}
+            {
+                "id": sid,
+                "tags": resolved[sid],
+                **({"fallback": True} if sid in fallbacks else {}),
+                **({"ocr": ocr_by_sid[sid]} if ocr_by_sid.get(sid) else {}),
+            }
             for sid in sorted(expected_sents.keys())
         ],
     }
@@ -341,6 +407,7 @@ async def run_batch(batch: dict) -> dict:
         "words": batch["wordCount"],
         "fallbacks": len(fallbacks),
         "retries": retries,
+        "ocr_flags": ocr_count,
     }
 
 
@@ -368,11 +435,12 @@ total_ok = 0
 total_err = 0
 total_fb = 0
 total_retries = 0
+total_ocr = 0
 failed_batches = []
 budget_stopped = False
 
 async def run_waves(scope):
-    global total_ok, total_err, total_fb, total_retries
+    global total_ok, total_err, total_fb, total_retries, total_ocr
     for i in range(0, len(all_batches), CONCURRENCY):
         wave = all_batches[i : i + CONCURRENCY]
         wave_num = (i // CONCURRENCY) + 1
@@ -383,13 +451,15 @@ async def run_waves(scope):
         w_err = sum(1 for r in results if not r["ok"])
         w_fb = sum(r["fallbacks"] for r in results)
         w_ret = sum(r["retries"] for r in results)
+        w_ocr = sum(r.get("ocr_flags", 0) for r in results)
         total_ok += w_ok
         total_err += w_err
         total_fb += w_fb
         total_retries += w_ret
+        total_ocr += w_ocr
         failed_batches.extend(r["batchId"] for r in results if not r["ok"])
         tu = tokens_used(scope)
-        log(f"Wave {wave_num}/{total_waves} done: ok={w_ok}, err={w_err}, fb={w_fb}, retries={w_ret} | total_tokens={tu['total_tokens']}/{MAX_TOKENS}")
+        log(f"Wave {wave_num}/{total_waves} done: ok={w_ok}, err={w_err}, fb={w_fb}, retries={w_ret}, ocr={w_ocr} | total_tokens={tu['total_tokens']}/{MAX_TOKENS}")
 
 try:
     await with_budget(run_waves, max_tokens=MAX_TOKENS)
@@ -405,6 +475,7 @@ print(json.dumps({
     "skipped_batches": skipped,
     "fallbacks": total_fb,
     "retries": total_retries,
+    "ocr_flags": total_ocr,
     "budget_stopped": budget_stopped,
     "max_tokens": MAX_TOKENS,
     "tokens_used": tokens_used(),

@@ -1,5 +1,7 @@
 # GNT Reader — working notes for AI sessions
 
+See `AGENTS.md` for the agent-agnostic overview and `docs/restart.md` for cold-session continuation.
+
 A reading-focused PWA for the Greek NT / Hebrew OT (Vite + React + TS). Data is
 MACULA Lowfat XML; see `docs/adr/0001-day-one-decisions.md` (+ its amendments),
 `docs/config.md`, and `docs/data-sources-and-licenses.md`.

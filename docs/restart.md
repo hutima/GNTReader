@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-28 (LXX syntax plumbing + 10/57 books merged; remaining 47 books queued across 18 budget-capped restart waves)
+Last updated: 2026-12-28 (LXX syntax plumbing + 11/57 books merged; session in progress targeting `013` → `014` → `015` → `[016,017]` at `concurrency: 2`, cap 6M)
 
 ## What this project is
 
@@ -80,7 +80,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `src/io/lxx.ts`, `src/io/sources.ts`, `src/domain/schema.ts` — parallel lazy loading of `public/lxx-syntax/<work>.json` (`LXX_TOKENIZATION_REVISION = 'lxx-syntax-1'`, `lxx-corpus-2` retained for offline upgrades) + `lxxExtraSyntax` so even un-lemmatized Swete words participate in clause highlighting.
   - `src/sw.ts` (`CORPUS_CACHE = 'corpus-v9'`), `vite.config.ts` (`lxx-syntax/**` in `globIgnores`) — runtime-cached on demand, never precached.
   - `src/ui/VerseView.tsx` & `src/ui/DetailPanel.tsx` & `src/ui/syntax.ts` — colored tap-to-highlight clause tinting (`.syn-*`, identical to GNT / Hebrew OT) and `Automated · provisional` provenance label in `DetailPanel`.
-- **Completed & compiled books (`public/lxx-syntax/*.json` — 10 of 57 works, 175,483 words, ~89.4% roled, 0 fallbacks):**
+- **Completed & compiled books (`public/lxx-syntax/*.json` — 11 of 57 works, 193,142 words, ~89.3% roled, 0 fallbacks):**
   - `001` Genesis (`32,211` words, 17 batches, `258.8 KB`)
   - `002` Exodus (`24,390` words, 12 batches, `195.0 KB`)
   - `003` Leviticus (`18,906` words, 10 batches, `147.8 KB`)
@@ -90,6 +90,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `008` Judges (Alexandrinus) (`15,547` words, 9 batches, `118.7 KB`, `87.2%` roled)
   - `010` Ruth (`2,027` words, 4 batches, `14.8 KB`)
   - `011` 1 Kingdoms (`19,697` words, 10 batches, `153.0 KB`, `86.6%` roled)
+  - `012` 2 Kingdoms (`17,659` words, 10 batches, `135.5 KB`, `88.0%` roled)
   - `041` Jonah (`1,080` words, 2 batches, `7.8 KB`)
 
 ### Token usage & hard budget limit for future waves
@@ -107,19 +108,71 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
     - `006` Joshua (7 batches): `856,273` (`460,283` in / `395,990` out, 3 retries, 0 fallbacks)
     - `008` Judges (Alexandrinus) (9 batches): `886,857` (`494,261` in / `392,596` out, 2 retries, 0 fallbacks)
   - Restart Wave 3 (`011` 1 Kingdoms — 10 batches / 19,697 words): **`1,088,911` total tokens** (`592,061` in / `496,850` out; **`55.28` tokens/word**, 2 targeted retries, 0 fallbacks).
+  - Restart Wave 4 (`012` 2 Kingdoms — 10 batches / 17,659 words, `concurrency: 2`): **`989,315` total tokens** (`529,906` in / `459,409` out; **`56.02` tokens/word**, 1 targeted retry, 0 fallbacks).
 - **Enforced limit (~30% of earlier Wave 1):**
-  - `scripts/generate/lxx-syntax-workflow.py` defaults to `model="flash"`, `max_tokens=2_100_000` (enforced via `with_budget`), `max_batches=16`, `batch_words=2200`, `concurrency=8`.
+  - `scripts/generate/lxx-syntax-workflow.py` defaults to `model="flash"`, `max_tokens=2_100_000` (enforced via `with_budget`), `max_batches=16`, `batch_words=2200`, `concurrency=8` — **always pass `concurrency: 2`** in `Args` (user-mandated max 2 parallel agents; the earlier `concurrency=8` attempt on 2026-12-28 was cancelled with all 8 agents ending "without calling finish", `0` checkpoints).
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
+### Session in progress (2026-12-28)
+- **Target waves (sequential):** `012` (done) → `013` (3 Kingdoms, est. 11 batches) → `014` (4 Kingdoms, est. 9 batches) → `015` (est. 8 batches) → `["016", "017"]` (est. 16 batches, if budget allows).
+- **Session token cap:** `~6M` (raised by user mid-session from `~3.3M`; ~110k tokens/batch; stop before starting the next wave if adding its estimated spend would exceed `6M`).
+- **Current status:** `012` compiled (`989,315` tokens, `1` retry, `0` fallbacks, `88.0%` roled, `135.5 KB`); `013` running at `concurrency: 2` with optional OCR flagging enabled.
+- **Detecting progress after a cutoff:** compare `ls .generate-cache/lxx-syntax/chunks/<work>/ | wc -l` against `est_batches` in `scripts/generate/lxx-syntax-progress.json` (`012`=10 done, `013`=11, `014`=9). A book is complete only when all its batches are checkpointed; rerunning the same wave automatically skips cached chunks.
+- **OCR flags (from wave `013` on):** tagger emits optional `ocr` replacement candidates per sentence (`012` and earlier books have none). After each wave run `npm run generate:lxx-syntax:ocr-flags -- <works>` and commit `scripts/generate/lxx-ocr-flags/*.json` (review list only — no automatic text replacement).
+- **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
+
 ### Remaining work & exact restart steps
-- **Partial:** none.
-- **Pending (47 books):** `422,782` words across works `012`–`040`, `042`–`059`.
-- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **18 budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["012"]` 2 Kingdoms).
+- **Partial:** none (check `.generate-cache/lxx-syntax/chunks/` after any interrupted run).
+- **Pending (46 books):** `405,123` words across works `013`–`040`, `042`–`059`.
+- **Pre-packed restart schedule:** `scripts/generate/lxx-syntax-progress.json` lists all **17 remaining budget-capped restart waves** (each ≤ 16 batches / ≤ 36k words except `027` at 17, starting with `["013"]` 3 Kingdoms).
 - **How to resume one wave in a future session:**
   1. Ensure extracted Swete files exist (if `.generate-cache/lxx-syntax/extracted/` was cleared, regenerate deterministically with `npm run generate:lxx-syntax:extract`).
-  2. Pick the next wave from `scripts/generate/lxx-syntax-progress.json` (`restart_waves[i].works`) and run `run_workflow` with `ScriptPath=".../scripts/generate/lxx-syntax-workflow.py"` and `Args={"works": [...], "batch_words": 2200, "concurrency": 8, "max_batches": 16, "max_tokens": 2100000, "model": "flash"}`. Existing chunks in `.generate-cache/lxx-syntax/chunks/<work>/` are skipped automatically.
+  2. Pick the next wave from `scripts/generate/lxx-syntax-progress.json` (`restart_waves[i].works`) and run `run_workflow` with `ScriptPath=".../scripts/generate/lxx-syntax-workflow.py"` and `Args={"works": [...], "batch_words": 2200, "concurrency": 2, "max_batches": 16, "max_tokens": 2100000, "model": "flash"}`. Existing chunks in `.generate-cache/lxx-syntax/chunks/<work>/` are skipped automatically.
   3. Compile newly completed books: `npm run generate:lxx-syntax:compile -- <work1> <work2> ...`
   4. Update `scripts/generate/lxx-syntax-progress.json` and `docs/restart.md`, then run `npm run typecheck && npm run lint && npm run build && NODE_OPTIONS=--no-experimental-webstorage npm test` (Note: Node 26 requires `--no-experimental-webstorage` for Vitest + happy-dom `localStorage`, or use Node 22 via `.nvmrc`).
+
+### Cold-session restart prompt (agent-agnostic)
+
+Copy and paste the block below into any AI agent session to resume cleanly from whatever chunks and commits are on disk:
+
+````markdown
+Resume LXX syntax tagging for `hutima/GNTReader` (`/Users/hutima/.gemini/antigravity/scratch/GNTReader`, branch `main`).
+
+Act as orchestrator, be ready for a surprise token budget end, and orchestrate at most 2 parallel tagging agents (`concurrency: 2`).
+
+## 1. Read First (do not re-explore the whole repo)
+Read only these three files before taking action:
+- `docs/restart.md` (section: "LXX Syntax Tagging — Cold-Session Restart Guide")
+- `scripts/generate/lxx-syntax-progress.json`
+- `scripts/generate/lxx-syntax-workflow.py`
+
+## 2. Session Target Budget & Model Rules (do NOT re-test `flash_lite`)
+1. **Per-session token target (~3.3M cumulative tokens):**
+   - Check `current_session.tokens_spent` in `scripts/generate/lxx-syntax-progress.json` and subtract it from the `3.3M` cap to compute remaining headroom for the current wave group (or use a fresh `~3.3M` cap when starting a new session after prior waves were committed).
+   - **Hard stop rule:** Track cumulative `tokens_used["total_tokens"]` across sequential runs; do not start another wave if adding its estimated spend (`est_batches * ~110k` tokens) would push total session spend past `~3.3M` tokens.
+   - After **every** completed wave, immediately update `scripts/generate/lxx-syntax-progress.json` (`current_session.tokens_spent`, `current_session.status`) and `docs/restart.md` so another cutoff leaves accurate state.
+2. **Gemini Batch API (50% cheaper, no 429s) if available:** Check whether `GEMINI_API_KEY` is configured. Only if it is set (or I choose to provide it), generate JSONL requests using the exact `INSTRUCTIONS`, `SCHEMA`, and `pack_batches` logic from `scripts/generate/lxx-syntax-workflow.py`, submit multiple `restart_waves` as a single async Batch API job (`gemini-2.5-flash`), and write validated outputs to `.generate-cache/lxx-syntax/chunks/<work>/<batchId>.json`.
+3. **Workflow / sub-agent runner (default when `GEMINI_API_KEY` is unset):**
+   - **Skip re-benchmarking `flash_lite`.** Use a flash-tier model (`model="flash"`), `batch_words=2200`, `concurrency=2`, `max_batches=16`, `max_tokens=2100000`.
+   - Run waves **sequentially**, never overlapping, to prevent HTTP 429s; keep `INSTRUCTIONS` byte-identical for implicit caching.
+   - Never re-tag batches already checkpointed in `.generate-cache/lxx-syntax/chunks/<work>/`.
+
+## 3. Execution Steps
+1. Verify `.generate-cache/lxx-syntax/extracted/` exists (all 57 files); if missing, regenerate with `npm run generate:lxx-syntax:extract`.
+2. **First inspect `.generate-cache/lxx-syntax/chunks/`** for partially done books (e.g., `012`, `013`, `014`):
+   - Compare `ls .generate-cache/lxx-syntax/chunks/<work>/ | wc -l` against `est_batches` in `scripts/generate/lxx-syntax-progress.json`.
+   - Any book whose chunk count matches `est_batches` but lacks `public/lxx-syntax/<work>.json` should be compiled right away before tagging more waves.
+   - Resume the first incomplete `restart_wave` (cached batches in `.generate-cache/lxx-syntax/chunks/<work>/` are skipped automatically).
+3. Run `scripts/generate/lxx-syntax-workflow.py` with `Args={"works": [...], "batch_words": 2200, "concurrency": 2, "max_batches": 16, "max_tokens": 2100000, "model": "flash"}` via your agent runtime's workflow/sub-agent runner (Antigravity: `run_workflow` with `ScriptPath="/Users/hutima/.gemini/antigravity/scratch/GNTReader/scripts/generate/lxx-syntax-workflow.py"`). Runtimes without that runner must reproduce the same `INSTRUCTIONS`, `SCHEMA`, `pack_batches`, and validation logic and write chunks to `.generate-cache/lxx-syntax/chunks/<work>/<batchId>.json`. Run waves sequentially and stop before starting the next wave if cumulative session spend would exceed the remaining budget.
+4. Compile all newly completed books:
+   `npm run generate:lxx-syntax:compile -- <work1> <work2> ...`
+   And aggregate optional OCR flags (emitted from wave `013` on; `012` and earlier have none):
+   `npm run generate:lxx-syntax:ocr-flags -- <work1> <work2> ...`
+5. Update `scripts/generate/lxx-syntax-progress.json` (move completed works into `completed_works`, update `pending_works_count`, remove consumed `restart_waves`, update `current_session`, keep `recommended_concurrency: 2`) and `docs/restart.md` with newly completed books, remaining `restart_waves`, current status, and actual token spend.
+6. Verify everything passes:
+   `npm run typecheck && npm run lint && npm run build && NODE_OPTIONS=--no-experimental-webstorage npm test`
+7. Report books compiled, retry/fallback counts, OCR flags collected, cumulative tokens spent (vs the ~3.3M target), and commit & push only the intended files (`public/lxx-syntax/*.json`, `scripts/generate/lxx-ocr-flags/*.json`, `scripts/generate/lxx-ocr-flags.mjs`, `package.json` if changed, `scripts/generate/lxx-syntax-progress.json`, `scripts/generate/lxx-syntax-workflow.py` if changed, `docs/restart.md`, `AGENTS.md` if changed — excluding `tsconfig.*.tsbuildinfo` and `.generate-cache/`) directly to `origin/main`.
+````
 
 ## Open issues
 

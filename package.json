@@ -26,6 +26,7 @@
     "generate:lxx-crosswalk": "node --expose-gc --import tsx scripts/generate/lxx-crosswalk.mjs",
     "generate:lxx-syntax:extract": "node --import tsx scripts/generate/lxx-syntax-extract.ts",
     "generate:lxx-syntax:compile": "node --import tsx scripts/generate/lxx-syntax-compile.ts",
+    "generate:lxx-syntax:ocr-flags": "node scripts/generate/lxx-ocr-flags.mjs",
     "report:lxx-corpus": "node --import tsx scripts/generate/lxx-corpus-report.ts"
   },
   "dependencies": {
