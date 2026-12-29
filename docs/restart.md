@@ -115,7 +115,11 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `scripts/generate/lxx-syntax-workflow.py` defaults to `model="flash"`, `max_tokens=2_100_000` (enforced via `with_budget`), `max_batches=16`, `batch_words=2200`, `concurrency=8` — **always pass `concurrency: 2`** in `Args` (user-mandated max 2 parallel agents; the earlier `concurrency=8` attempt on 2026-12-28 was cancelled with all 8 agents ending "without calling finish", `0` checkpoints).
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
-### Last session (2026-12-29)
+### Last session (2026-12-29, in progress)
+- **Session spend:** `251,833 / 3,000,000` tokens (`8.4%` of cap; `014` slice 1 `b0000`–`b0001`: `128,734` in / `123,099` out, `1` retry, `0` fallbacks, `169` OCR flags).
+- **Status:** `014` (4 Kingdoms) partial `2/9` batches checkpointed (`169` OCR flags in `scripts/generate/lxx-ocr-flags/014.json`). Next slice: `b0002`–`b0003`.
+
+### Previous session (2026-12-29)
 - **Session spend:** `909,979 / 1,122,357` tokens (`81.1%` of dynamic 80% cap; `b0004`–`b0010` completed in 4 slices: `260,606 + 274,478 + 269,692 + 105,203`).
 - **Status:** `013` (3 Kingdoms) **complete & compiled** (`20,241` words, `88.9%` roled, `3,420` clauses, `0` fallbacks, `156.2 KB`) with **`1,025` OCR flags** in `scripts/generate/lxx-ocr-flags/013.json`. Stopped before `014` (`9` batches would exceed remaining `212,378` headroom).
 - **Completion rate:** `213,383 / 598,265` words compiled = **`35.7%`** (`12/57` books).
