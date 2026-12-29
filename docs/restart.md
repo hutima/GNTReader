@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-29 (LXX syntax plumbing + 11/57 books compiled; `013` partial 4/11 batches with 320 OCR flags; session ended)
+Last updated: 2026-12-29 (LXX syntax plumbing + 11/57 books compiled; `013` partial 4/11; resuming `013` at `b0004` under `1,122,357` token cap)
 
 ## What this project is
 
@@ -114,7 +114,12 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `scripts/generate/lxx-syntax-workflow.py` defaults to `model="flash"`, `max_tokens=2_100_000` (enforced via `with_budget`), `max_batches=16`, `batch_words=2200`, `concurrency=8` — **always pass `concurrency: 2`** in `Args` (user-mandated max 2 parallel agents; the earlier `concurrency=8` attempt on 2026-12-28 was cancelled with all 8 agents ending "without calling finish", `0` checkpoints).
   - Do **not** exceed ~16 batches (~30k–36k words / ~2.1M tokens) per workflow run so individual quota limits are respected.
 
-### Session ended (2026-12-28 / 2026-12-29)
+### Session in progress (2026-12-29)
+- **Session token cap:** `1,122,357` tokens (`80%` of prior session's `1,402,946`).
+- **Target:** finish `013` (3 Kingdoms — `7` batches left: `b0004`–`b0010`, `13,485` words) in 2-batch sequential slices at `concurrency: 2`; do not start `014` (`9` batches would exceed cap).
+- **Current status:** `tokens_spent: 0 / 1,122,357`; resuming `013` at `b0004` (`4/11` batches done, `6,756 / 20,241` words = `33.4%`).
+
+### Previous session ended (2026-12-28 / 2026-12-29)
 - **Session spend:** `1,402,946` total tokens (`012`: `989,315` + `013` partial 4/11: `413,631`) vs `6,000,000` cap.
 - **Status:** session ended early after `013` Wave 2/6 (`013_b0000`–`013_b0003` checkpointed, `320` OCR flags aggregated in `scripts/generate/lxx-ocr-flags/013.json`). Do **not** compile `013` yet.
 - **Next session:** rerun `restart_waves[0] = ["013"]` at `concurrency: 2` — cached chunks `b0000`–`b0003` are skipped automatically, resuming at `b0004` (`7` batches / `13,485` words left).

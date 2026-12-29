@@ -83,6 +83,11 @@
       "fallbacks": 0,
       "ocr_flags": 320
     },
+    "session_2026_12_28": {
+      "token_cap": 6000000,
+      "tokens_spent": 1402946,
+      "status": "ended early: 013 partial 4/11 (320 OCR flags)"
+    },
     "future_wave_max_tokens": 2100000,
     "future_wave_ratio_of_wave1": 0.3,
     "recommended_batch_words": 2200,
@@ -90,18 +95,15 @@
     "recommended_concurrency": 2
   },
   "current_session": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "target_waves": [
-      [
-        "012"
-      ],
       [
         "013"
       ]
     ],
-    "token_cap": 6000000,
-    "tokens_spent": 1402946,
-    "status": "ended early: 013 partial 4/11 (320 OCR flags)"
+    "token_cap": 1122357,
+    "tokens_spent": 0,
+    "status": "resuming 013 at b0004"
   },
   "completed_works": [
     {
