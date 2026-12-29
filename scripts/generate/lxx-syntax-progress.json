@@ -105,7 +105,7 @@
     ],
     "token_cap": 1122357,
     "tokens_spent": 909979,
-    "status": "completed 013 (909,979 / 1,122,357 tokens); stopped before 014"
+    "status": "ended: 013 complete; next 014; next-session default cap = 80% of 909,979 = 727,983"
   },
   "completed_works": [
     {
