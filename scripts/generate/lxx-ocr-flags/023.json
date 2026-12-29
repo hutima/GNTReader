@@ -403,5 +403,158 @@
     "suggest": "ἐφαίνοντο",
     "note": "Corrupt imperfect form.",
     "batchId": "023_b0001"
+  },
+  {
+    "sentenceId": 298,
+    "chapterLabel": "4",
+    "w": 9,
+    "surface": "θυήιαγνήριον",
+    "suggest": "θυσιαστήριον",
+    "note": "Corrupted spelling",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 298,
+    "chapterLabel": "4",
+    "w": 15,
+    "surface": "ἐποίησαυ",
+    "suggest": "ἐποίησαν",
+    "note": "Final ν misread",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 301,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "ἐγκαινιασμον",
+    "suggest": "ἐγκαινιασμὸν",
+    "note": "Missing accent",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 302,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "πρόσωτπον",
+    "suggest": "πρόσωπον",
+    "note": "Intrusive τ",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 323,
+    "chapterLabel": "5",
+    "w": 33,
+    "surface": "Γαλιλαίᾳ",
+    "suggest": "Γαλιλαία",
+    "note": "Nominative subject requires nominative ending",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 326,
+    "chapterLabel": "5",
+    "w": 10,
+    "surface": "Γαλιλαία",
+    "suggest": "Γαλιλαίᾳ",
+    "note": "Dative after ἐν",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 329,
+    "chapterLabel": "5",
+    "w": 5,
+    "surface": "ΙΙρόστητε",
+    "suggest": "Πρόστητε",
+    "note": "Π misread as ΙΙ",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 349,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "προσευχῆ",
+    "suggest": "προσευχῇ",
+    "note": "Missing dative iota",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 350,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "Μακκαβαός",
+    "suggest": "Μακκαβαῖος",
+    "note": "Corrupted proper name",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 352,
+    "chapterLabel": "5",
+    "w": 22,
+    "surface": "ἐνέπρησει",
+    "suggest": "ἐνέπρησεν",
+    "note": "Aorist ending corrupted",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 359,
+    "chapterLabel": "5",
+    "w": 15,
+    "surface": "παρεμβυλὴν",
+    "suggest": "παρεμβολὴν",
+    "note": "Vowel misread",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 376,
+    "chapterLabel": "5",
+    "w": 9,
+    "surface": "ἐξεφίζωσευ",
+    "suggest": "ἐξεφίζωσεν",
+    "note": "Corrupted verbal spelling",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 377,
+    "chapterLabel": "5",
+    "w": 11,
+    "surface": "πρώσωπον",
+    "suggest": "πρόσωπον",
+    "note": "Incorrect vowel",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 386,
+    "chapterLabel": "5",
+    "w": 12,
+    "surface": "ἡμἐρᾳ",
+    "suggest": "ἡμέρᾳ",
+    "note": "Misplaced breathing",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 389,
+    "chapterLabel": "5",
+    "w": 19,
+    "surface": "ἡκούετο",
+    "suggest": "ἠκούετο",
+    "note": "Incorrect breathing",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 395,
+    "chapterLabel": "5",
+    "w": 19,
+    "surface": "κοτέκαυσεν",
+    "suggest": "κατέκαυσεν",
+    "note": "Corrupted augment",
+    "batchId": "023_b0002"
+  },
+  {
+    "sentenceId": 402,
+    "chapterLabel": "6",
+    "w": 14,
+    "surface": "ἁγίασμ",
+    "suggest": "ἁγίασμα",
+    "note": "Truncated word",
+    "batchId": "023_b0002"
   }
 ]
