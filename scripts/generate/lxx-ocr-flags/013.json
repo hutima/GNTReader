@@ -6937,5 +6937,1625 @@
     "suggest": "προσώπου",
     "note": "final ς instead of medial σ",
     "batchId": "013_b0007"
+  },
+  {
+    "sentenceId": 885,
+    "chapterLabel": "17",
+    "w": 5,
+    "surface": "κρὸς",
+    "suggest": "πρὸς",
+    "note": "κ for π in πρὸς",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 893,
+    "chapterLabel": "17",
+    "w": 26,
+    "surface": "υδρία",
+    "suggest": "ὑδρία",
+    "note": "missing rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 893,
+    "chapterLabel": "17",
+    "w": 30,
+    "surface": "ἐκλείψειν",
+    "suggest": "ἐκλείψει",
+    "note": "infinitive form for finite fut ind 3sg (spurious final ν)",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 894,
+    "chapterLabel": "17",
+    "w": 4,
+    "surface": "γυνῆ",
+    "suggest": "γυνή",
+    "note": "circumflex for acute accent",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 898,
+    "chapterLabel": "17",
+    "w": 9,
+    "surface": "οὖ",
+    "suggest": "οὗ",
+    "note": "smooth breathing for rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 900,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "εἰσηλθες",
+    "suggest": "εἰσῆλθες",
+    "note": "missing circumflex accent",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 902,
+    "chapterLabel": "17",
+    "w": 15,
+    "surface": "ᾦ",
+    "suggest": "ᾧ",
+    "note": "smooth breathing for rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 903,
+    "chapterLabel": "17",
+    "w": 13,
+    "surface": "ἦς",
+    "suggest": "ἧς",
+    "note": "smooth breathing for rough breathing (relative pronoun misparsed as εἰμί)",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 904,
+    "chapterLabel": "17",
+    "w": 23,
+    "surface": "εις",
+    "suggest": "εἰς",
+    "note": "missing smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 905,
+    "chapterLabel": "17",
+    "w": 5,
+    "surface": "αὐνεβόησεν",
+    "suggest": "ἀνεβόησεν",
+    "note": "spurious υ in ἀνεβόησεν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 906,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "ὑπερᾠου",
+    "suggest": "ὑπερῴου",
+    "note": "circumflex for acute accent on penult before long ultima",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 910,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "και",
+    "suggest": "καὶ",
+    "note": "missing grave accent",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 910,
+    "chapterLabel": "18",
+    "w": 11,
+    "surface": "καραταιὰ",
+    "suggest": "κραταιὰ",
+    "note": "spurious α in κραταιὰ",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 911,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "Άχαὰβ",
+    "suggest": "Ἀχαὰβ",
+    "note": "acute/tonos instead of smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 911,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "Άβδειοὺ",
+    "suggest": "Ἀβδειοὺ",
+    "note": "acute/tonos instead of smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 912,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "Ἀβδειου",
+    "suggest": "Ἀβδειοὺ",
+    "note": "missing grave accent",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "ἒλαβεν",
+    "suggest": "ἔλαβεν",
+    "note": "grave accent instead of smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "18",
+    "w": 14,
+    "surface": "ἑδατὸν",
+    "suggest": "ἑκατὸν",
+    "note": "δ for κ in ἑκατὸν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "18",
+    "w": 15,
+    "surface": "ἂνδρας",
+    "suggest": "ἄνδρας",
+    "note": "grave accent instead of smooth breathing+acute",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "18",
+    "w": 18,
+    "surface": "ἒκρυψεν",
+    "suggest": "ἔκρυψεν",
+    "note": "grave accent instead of smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "18",
+    "w": 25,
+    "surface": "Διέτρεθεν",
+    "suggest": "διέτρεφεν",
+    "note": "θ for φ and uppercase Δ in διέτρεφεν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "18",
+    "w": 26,
+    "surface": "αὐτοῦς",
+    "suggest": "αὐτούς",
+    "note": "circumflex for acute accent",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "18",
+    "w": 28,
+    "surface": "ἒρτῳ",
+    "suggest": "ἄρτῳ",
+    "note": "ἒ for ἄ in ἄρτῳ",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "18",
+    "w": 30,
+    "surface": "ὓδατι",
+    "suggest": "ὕδατι",
+    "note": "grave accent instead of rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 914,
+    "chapterLabel": "18",
+    "w": 21,
+    "surface": "εὓρωμεν",
+    "suggest": "εὕρωμεν",
+    "note": "grave accent instead of rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 914,
+    "chapterLabel": "18",
+    "w": 24,
+    "surface": "ππεριποιηςώμεθα",
+    "suggest": "περιποιησώμεθα",
+    "note": "doubled π and final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 914,
+    "chapterLabel": "18",
+    "w": 25,
+    "surface": "ἲππους",
+    "suggest": "ἵππους",
+    "note": "grave accent instead of rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 916,
+    "chapterLabel": "18",
+    "w": 11,
+    "surface": "ἂλλῃ",
+    "suggest": "ἄλλῃ",
+    "note": "grave accent instead of smooth breathing+acute",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 918,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "ἒσπεσεν",
+    "suggest": "ἔσπευσεν",
+    "note": "grave for smooth breathing and missing υ in ἔσπευσεν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 918,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "ἒπεσεν",
+    "suggest": "ἔπεσεν",
+    "note": "grave accent instead of smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 921,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "εῖπεν",
+    "suggest": "εἶπεν",
+    "note": "missing smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 922,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "ἒστιν",
+    "suggest": "ἔστιν",
+    "note": "grave accent instead of smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 922,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "ἒθνος",
+    "suggest": "ἔθνος",
+    "note": "grave accent instead of smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 922,
+    "chapterLabel": "18",
+    "w": 20,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "grave accent instead of smooth breathing+acute",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 922,
+    "chapterLabel": "18",
+    "w": 22,
+    "surface": "εὓρηκέν",
+    "suggest": "εὕρηκέν",
+    "note": "grave accent instead of rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 924,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "ἒσται",
+    "suggest": "ἔσται",
+    "note": "grave accent instead of smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 926,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "κύιον",
+    "suggest": "κύριον",
+    "note": "missing ρ in κύριον",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 927,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "δυρίῳ",
+    "suggest": "κυρίῳ",
+    "note": "δ for κ in κυρίῳ",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 927,
+    "chapterLabel": "18",
+    "w": 14,
+    "surface": "τοῦς",
+    "suggest": "τοὺς",
+    "note": "circumflex for grave accent",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 927,
+    "chapterLabel": "18",
+    "w": 16,
+    "surface": "Κυρίιου",
+    "suggest": "Κυρίου",
+    "note": "doubled ι in Κυρίου",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 927,
+    "chapterLabel": "18",
+    "w": 18,
+    "surface": "ἒκρυψα",
+    "suggest": "ἔκρυψα",
+    "note": "grave accent instead of smooth breathing+acute",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 927,
+    "chapterLabel": "18",
+    "w": 22,
+    "surface": "ἂρτοις",
+    "suggest": "ἄρτοις",
+    "note": "grave accent instead of smooth breathing+acute",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 927,
+    "chapterLabel": "18",
+    "w": 24,
+    "surface": "ὓδατι",
+    "suggest": "ὕδατι",
+    "note": "grave accent instead of rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 930,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "grave accent instead of rough breathing+acute",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 931,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "ἐποφεύθη",
+    "suggest": "ἐπορεύθη",
+    "note": "φ for ρ in ἐπορεύθη",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 931,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "συναντὴν",
+    "suggest": "συνάντησιν",
+    "note": "corrupted/abbreviated form of συνάντησιν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 934,
+    "chapterLabel": "18",
+    "w": 23,
+    "surface": "κύμιον",
+    "suggest": "κύριον",
+    "note": "μ for ρ in κύριον",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 935,
+    "chapterLabel": "18",
+    "w": 18,
+    "surface": "τετρακοςίους",
+    "suggest": "τετρακοσίους",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 935,
+    "chapterLabel": "18",
+    "w": 25,
+    "surface": "ἀλςῶν",
+    "suggest": "ἀλσῶν",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 935,
+    "chapterLabel": "18",
+    "w": 26,
+    "surface": "τετρακοςίους",
+    "suggest": "τετρακοσίους",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 937,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "προςήγαγεν",
+    "suggest": "προσήγαγεν",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 938,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "χαλανεῖτε",
+    "suggest": "χωλανεῖτε",
+    "note": "missing ω (α for ω) in χωλανεῖτε",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 942,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "ἐκλεξάσθωσν",
+    "suggest": "ἐκλεξάσθωσαν",
+    "note": "missing α in ἐκλεξάσθωσαν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 942,
+    "chapterLabel": "18",
+    "w": 11,
+    "surface": "μελιςάτωσαν",
+    "suggest": "μελισάτωσαν",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 951,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "ἐμθκτήρισεν",
+    "suggest": "ἐμυκτήρισεν",
+    "note": "θ for υ in ἐμυκτήρισεν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 951,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "Ἐπικαλείσθε",
+    "suggest": "Ἐπικαλεῖσθε",
+    "note": "acute for circumflex accent",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 951,
+    "chapterLabel": "18",
+    "w": 15,
+    "surface": "μεηάλῃ",
+    "suggest": "μεγάλῃ",
+    "note": "η for γ in μεγάλῃ",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 951,
+    "chapterLabel": "18",
+    "w": 28,
+    "surface": "ἀυτός",
+    "suggest": "αὐτός",
+    "note": "smooth breathing on α instead of υ in αὐτός",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "κατε",
+    "suggest": "κατετέμνοντο",
+    "note": "split word (first half of κατετέμνοντο)",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "τέμνοντο",
+    "suggest": "κατετέμνοντο",
+    "note": "split word (second half of κατετέμνοντο)",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "σειρομόσταις",
+    "suggest": "σειρομάσταις",
+    "note": "ο for α in σειρομάσταις",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "18",
+    "w": 15,
+    "surface": "αἴματος",
+    "suggest": "αἵματος",
+    "note": "smooth breathing for rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "18",
+    "w": 21,
+    "surface": "οὖ",
+    "suggest": "οὗ",
+    "note": "smooth breathing for rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 953,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "καρὸς",
+    "suggest": "καιρὸς",
+    "note": "missing ι in καιρὸς",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 953,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "θυςίαν",
+    "suggest": "θυσίαν",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 953,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "Ηλειοὺ",
+    "suggest": "Ἠλειοὺ",
+    "note": "missing smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 953,
+    "chapterLabel": "18",
+    "w": 17,
+    "surface": "προσοχθιςμάτων",
+    "suggest": "προσοχθισμάτων",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 956,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "προςή",
+    "suggest": "προσήγαγεν",
+    "note": "split word (first half of προσήγαγεν) and final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 956,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "γαγεν",
+    "suggest": "προσήγαγεν",
+    "note": "split word (second half of προσήγαγεν)",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 956,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "πᾶν",
+    "suggest": "πᾶς",
+    "note": "ν for ς in πᾶς",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 959,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "ὁλοκαςύτωμα",
+    "suggest": "ὁλοκαύτωμα",
+    "note": "spurious ς in ὁλοκαύτωμα",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 965,
+    "chapterLabel": "18",
+    "w": 20,
+    "surface": "ἐπάκουςόν",
+    "suggest": "ἐπάκουσόν",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 966,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "ἐπάκουςόν",
+    "suggest": "ἐπάκουσόν",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 970,
+    "chapterLabel": "18",
+    "w": 10,
+    "surface": "τοξῦ",
+    "suggest": "τοῦ",
+    "note": "spurious ξ in τοῦ",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 971,
+    "chapterLabel": "18",
+    "w": 10,
+    "surface": "χιμάρρουν",
+    "suggest": "χειμάρρουν",
+    "note": "ι for ει in χειμάρρουν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 971,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "ἔσθαξεν",
+    "suggest": "ἔσφαξεν",
+    "note": "θ for φ in ἔσφαξεν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 974,
+    "chapterLabel": "18",
+    "w": 15,
+    "surface": "πρόςωπον",
+    "suggest": "πρόσωπον",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 974,
+    "chapterLabel": "18",
+    "w": 17,
+    "surface": "ἀνμέσον",
+    "suggest": "ἀνὰ μέσον",
+    "note": "merged/corrupted ἀνὰ μέσον",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 974,
+    "chapterLabel": "18",
+    "w": 20,
+    "surface": "ἐαυτοῦ",
+    "suggest": "ἑαυτοῦ",
+    "note": "smooth breathing for rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 974,
+    "chapterLabel": "18",
+    "w": 24,
+    "surface": "παιδάρίῳ",
+    "suggest": "παιδαρίῳ",
+    "note": "double acute accent on παιδαρίῳ",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 976,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "ἐπίλτρεψον",
+    "suggest": "ἐπίστρεψον",
+    "note": "λτ for στ in ἐπίστρεψον",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 978,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "ανάγουσα",
+    "suggest": "ἀνάγουσα",
+    "note": "missing smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 979,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "ἅρμασου",
+    "suggest": "ἅρμα σου",
+    "note": "merged words ἅρμα σου",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 980,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "οὐρανὸςσυνεσκότασεν",
+    "suggest": "οὐρανὸς συνεσκότασεν",
+    "note": "merged words οὐρανὸς συνεσκότασεν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 981,
+    "chapterLabel": "18",
+    "w": 10,
+    "surface": "ὑετος",
+    "suggest": "ὑετὸς",
+    "note": "missing acute accent",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 984,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "ὀσθὺν",
+    "suggest": "ὀσφὺν",
+    "note": "θ for φ in ὀσφὺν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 984,
+    "chapterLabel": "18",
+    "w": 11,
+    "surface": "Ἰσράλ",
+    "suggest": "Ἰσραήλ",
+    "note": "missing η in Ἰσραήλ",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 986,
+    "chapterLabel": "19",
+    "w": 18,
+    "surface": "ὀ",
+    "suggest": "ὁ",
+    "note": "smooth breathing for rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 987,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "ἐξοβήθη",
+    "suggest": "ἐφοβήθη",
+    "note": "ξ for φ in ἐφοβήθη",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 987,
+    "chapterLabel": "19",
+    "w": 11,
+    "surface": "ἐαυτοῦ",
+    "suggest": "ἑαυτοῦ",
+    "note": "smooth breathing for rough breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1001,
+    "chapterLabel": "19",
+    "w": 10,
+    "surface": "εν",
+    "suggest": "ἐν",
+    "note": "missing smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1001,
+    "chapterLabel": "19",
+    "w": 17,
+    "surface": "ζητοῆσί",
+    "suggest": "ζητοῦσί",
+    "note": "η for υ in ζητοῦσί",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1002,
+    "chapterLabel": "19",
+    "w": 7,
+    "surface": "ἑνώπιον",
+    "suggest": "ἐνώπιον",
+    "note": "rough breathing for smooth breathing",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1008,
+    "chapterLabel": "19",
+    "w": 16,
+    "surface": "ἐξὴλθεν",
+    "suggest": "ἐξῆλθεν",
+    "note": "grave for circumflex accent",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1011,
+    "chapterLabel": "19",
+    "w": 9,
+    "surface": "τὴς",
+    "suggest": "τὴν",
+    "note": "ς for ν in τὴν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1011,
+    "chapterLabel": "19",
+    "w": 16,
+    "surface": "ὁρδὸν",
+    "suggest": "ὁδὸν",
+    "note": "spurious ρ in ὁδὸν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "19",
+    "w": 3,
+    "surface": "Ἐλεισαῖς",
+    "suggest": "Ἐλεισαῖε",
+    "note": "ς for ε in Ἐλεισαῖε",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1016,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "καταλείχεις",
+    "suggest": "καταλείψεις",
+    "note": "χ for ψ in καταλείψεις",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1016,
+    "chapterLabel": "19",
+    "w": 6,
+    "surface": "χιλάδας",
+    "suggest": "χιλιάδας",
+    "note": "missing ι in χιλιάδας",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1017,
+    "chapterLabel": "19",
+    "w": 9,
+    "surface": "Σαθάτ",
+    "suggest": "Σαφάτ",
+    "note": "θ for φ in Σαφάτ",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1017,
+    "chapterLabel": "19",
+    "w": 14,
+    "surface": "βουςίν",
+    "suggest": "βουσίν",
+    "note": "final ς inside word",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1019,
+    "chapterLabel": "19",
+    "w": 5,
+    "surface": "ἐπέρριχε",
+    "suggest": "ἐπέρριψεν",
+    "note": "χ for ψ and missing final ν in ἐπέρριψεν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1022,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "ἀνέστρεχεν",
+    "suggest": "ἀνέστρεψεν",
+    "note": "χ for ψ in ἀνέστρεψεν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1022,
+    "chapterLabel": "19",
+    "w": 3,
+    "surface": "ἐξόπιθεν",
+    "suggest": "ἐξόπισθεν",
+    "note": "missing σ in ἐξόπισθεν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1022,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "ζεύην",
+    "suggest": "ζεύγη",
+    "note": "missing γ and extra ν in ζεύγη",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1022,
+    "chapterLabel": "19",
+    "w": 18,
+    "surface": "σκεύσει",
+    "suggest": "σκεύεσιν",
+    "note": "missing ε and ν in σκεύεσιν",
+    "batchId": "013_b0008"
+  },
+  {
+    "sentenceId": 1024,
+    "chapterLabel": "20",
+    "w": 8,
+    "surface": "Ἰσρανλείτῃ",
+    "suggest": "Ἰσραηλείτῃ",
+    "note": "ν misread for η",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1028,
+    "chapterLabel": "20",
+    "w": 16,
+    "surface": "πρόσω",
+    "suggest": "πρόσωπον",
+    "note": "word split across line break (with token 17 πον)",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1028,
+    "chapterLabel": "20",
+    "w": 17,
+    "surface": "πον",
+    "suggest": "πρόσωπον",
+    "note": "second half of split word πρόσωπον (with token 16 πρόσω)",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1029,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "γυνὴαὐτοὺ",
+    "suggest": "γυνὴ αὐτοῦ",
+    "note": "missing space between words and grave accent for circumflex",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1029,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "ελάλησεν",
+    "suggest": "ἐλάλησεν",
+    "note": "missing smooth breathing",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1031,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "βουλει",
+    "suggest": "βούλει",
+    "note": "missing acute accent",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1036,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "ἐσθραγίσατο",
+    "suggest": "ἐσφραγίσατο",
+    "note": "θ misread for φ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1042,
+    "chapterLabel": "20",
+    "w": 11,
+    "surface": "κληρονομει",
+    "suggest": "κληρονόμει",
+    "note": "missing acute accent",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1042,
+    "chapterLabel": "20",
+    "w": 21,
+    "surface": "αργυρίου",
+    "suggest": "ἀργυρίου",
+    "note": "missing smooth breathing",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1042,
+    "chapterLabel": "20",
+    "w": 24,
+    "surface": "εστιν",
+    "suggest": "ἔστιν",
+    "note": "missing smooth breathing and accent",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1043,
+    "chapterLabel": "20",
+    "w": 8,
+    "surface": "Ναβουθὰι",
+    "suggest": "Ναβουθαὶ",
+    "note": "accent placed on α instead of ι in αι diphthong",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1045,
+    "chapterLabel": "20",
+    "w": 4,
+    "surface": "π",
+    "suggest": "πρὸς",
+    "note": "split word across line break (with token 5 ρὸς)",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1045,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "ρὸς",
+    "suggest": "πρὸς",
+    "note": "second half of split word πρὸς (with token 4 π)",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1046,
+    "chapterLabel": "20",
+    "w": 35,
+    "surface": "κύωες",
+    "suggest": "κύνες",
+    "note": "ω misread for ν",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1046,
+    "chapterLabel": "20",
+    "w": 41,
+    "surface": "πόρωαι",
+    "suggest": "πόρναι",
+    "note": "ω misread for ν",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1047,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "Ἀχαἀβ",
+    "suggest": "Ἀχαάβ",
+    "note": "smooth breathing misread on internal vowel instead of acute accent",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1047,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ἀλειού",
+    "suggest": "Ἠλειού",
+    "note": "Ἀ misread for Ἠ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1048,
+    "chapterLabel": "20",
+    "w": 12,
+    "surface": "παρορηίσαι",
+    "suggest": "παροργίσαι",
+    "note": "η misread for γ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1048,
+    "chapterLabel": "20",
+    "w": 13,
+    "surface": "αὐτον",
+    "suggest": "αὐτόν",
+    "note": "missing accent",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1049,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "ἀπίσω",
+    "suggest": "ὀπίσω",
+    "note": "α misread for ο",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1050,
+    "chapterLabel": "20",
+    "w": 4,
+    "surface": "υἶκόν",
+    "suggest": "οἶκόν",
+    "note": "υ misread for ο",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1050,
+    "chapterLabel": "20",
+    "w": 8,
+    "surface": "οὖκον",
+    "suggest": "οἶκον",
+    "note": "υ misread for ι",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1050,
+    "chapterLabel": "20",
+    "w": 16,
+    "surface": "Βααςὰ",
+    "suggest": "Βαασὰ",
+    "note": "final sigma ς used word-medially instead of σ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1050,
+    "chapterLabel": "20",
+    "w": 23,
+    "surface": "παρώρηισας",
+    "suggest": "παρώργισας",
+    "note": "η misread for γ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1050,
+    "chapterLabel": "20",
+    "w": 25,
+    "surface": "ἐξήματρες",
+    "suggest": "ἐξήμαρτες",
+    "note": "transposed letters τρ for ρτ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1051,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "καταφάγουται",
+    "suggest": "καταφάγονται",
+    "note": "υ misread for ν",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1052,
+    "chapterLabel": "20",
+    "w": 2,
+    "surface": "τεθνη",
+    "suggest": "τεθνηκότα",
+    "note": "split word across line break (with token 3 κότα)",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1052,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "κότα",
+    "suggest": "τεθνηκότα",
+    "note": "second half of split word τεθνηκότα (with token 2 τεθνη)",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1054,
+    "chapterLabel": "20",
+    "w": 15,
+    "surface": "ἐξωλεθρευσεν",
+    "suggest": "ἐξωλέθρευσεν",
+    "note": "missing acute accent",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1054,
+    "chapterLabel": "20",
+    "w": 17,
+    "surface": "ἀπὰ",
+    "suggest": "ἀπὸ",
+    "note": "α misread for ο",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1054,
+    "chapterLabel": "20",
+    "w": 20,
+    "surface": "Ἰσραληλ",
+    "suggest": "Ἰσραήλ",
+    "note": "spurious λ inserted and missing acute accent",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1055,
+    "chapterLabel": "20",
+    "w": 13,
+    "surface": "ἐρορεύετο",
+    "suggest": "ἐπορεύετο",
+    "note": "ρ misread for π",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1056,
+    "chapterLabel": "20",
+    "w": 2,
+    "surface": "περιεβάετο",
+    "suggest": "περιεβάλετο",
+    "note": "missing λ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1056,
+    "chapterLabel": "20",
+    "w": 7,
+    "surface": "ᾖ",
+    "suggest": "ᾗ",
+    "note": "smooth breathing instead of rough breathing (relative pronoun dative, not εἰμί)",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1056,
+    "chapterLabel": "20",
+    "w": 13,
+    "surface": "ἐπρεύθη",
+    "suggest": "ἐπορεύθη",
+    "note": "missing ο",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1057,
+    "chapterLabel": "20",
+    "w": 17,
+    "surface": "κατενύγν",
+    "suggest": "κατενύγη",
+    "note": "ν misread for η",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1061,
+    "chapterLabel": "21",
+    "w": 4,
+    "surface": "περιεκάθιεαν",
+    "suggest": "περιεκάθισαν",
+    "note": "ε misread for σ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1062,
+    "chapterLabel": "21",
+    "w": 2,
+    "surface": "ἀπέστελιλεν",
+    "suggest": "ἀπέστειλεν",
+    "note": "spurious λ inserted before ι",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1065,
+    "chapterLabel": "21",
+    "w": 4,
+    "surface": "ὤραν",
+    "suggest": "ὥραν",
+    "note": "smooth breathing instead of rough breathing",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1065,
+    "chapterLabel": "21",
+    "w": 8,
+    "surface": "παὶδάς",
+    "suggest": "παῖδάς",
+    "note": "grave accent instead of circumflex",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1065,
+    "chapterLabel": "21",
+    "w": 16,
+    "surface": "σουκαὶ",
+    "suggest": "σου καὶ",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1067,
+    "chapterLabel": "21",
+    "w": 17,
+    "surface": "οὖτος",
+    "suggest": "οὗτος",
+    "note": "smooth breathing instead of rough breathing",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1067,
+    "chapterLabel": "21",
+    "w": 27,
+    "surface": "καὶπερὶ",
+    "suggest": "καὶ περὶ",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1069,
+    "chapterLabel": "21",
+    "w": 11,
+    "surface": "ἀκούςῃς",
+    "suggest": "ἀκούσῃς",
+    "note": "final sigma ς used word-medially instead of σ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1069,
+    "chapterLabel": "21",
+    "w": 14,
+    "surface": "θελήςῃς",
+    "suggest": "θελήσῃς",
+    "note": "final sigma ς used word-medially instead of σ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1070,
+    "chapterLabel": "21",
+    "w": 5,
+    "surface": "υἰοῦ",
+    "suggest": "υἱοῦ",
+    "note": "smooth breathing instead of rough breathing on ι",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1070,
+    "chapterLabel": "21",
+    "w": 7,
+    "surface": "Δέγετε",
+    "suggest": "Λέγετε",
+    "note": "Δ misread for Λ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1070,
+    "chapterLabel": "21",
+    "w": 13,
+    "surface": "απέσταλκας",
+    "suggest": "ἀπέσταλκας",
+    "note": "missing smooth breathing",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1070,
+    "chapterLabel": "21",
+    "w": 14,
+    "surface": "πρὸςτὸν",
+    "suggest": "πρὸς τὸν",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1070,
+    "chapterLabel": "21",
+    "w": 24,
+    "surface": "οὑ",
+    "suggest": "οὐ",
+    "note": "rough breathing instead of smooth breathing",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1070,
+    "chapterLabel": "21",
+    "w": 25,
+    "surface": "δυνήσομαιποιῆσαι",
+    "suggest": "δυνήσομαι ποιῆσαι",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1071,
+    "chapterLabel": "21",
+    "w": 2,
+    "surface": "ἀπὴραν",
+    "suggest": "ἀπῆραν",
+    "note": "grave accent instead of circumflex",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1074,
+    "chapterLabel": "21",
+    "w": 2,
+    "surface": "καυχάσω",
+    "suggest": "καυχάσθω",
+    "note": "missing θ in 3rd sg imperative -σθω",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1074,
+    "chapterLabel": "21",
+    "w": 7,
+    "surface": "ὁρθός",
+    "suggest": "ὀρθός",
+    "note": "rough breathing instead of smooth breathing",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1076,
+    "chapterLabel": "21",
+    "w": 4,
+    "surface": "παιςὶν",
+    "suggest": "παισὶν",
+    "note": "final sigma ς used word-medially instead of σ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1078,
+    "chapterLabel": "21",
+    "w": 5,
+    "surface": "προςῆλθεν",
+    "suggest": "προσῆλθεν",
+    "note": "final sigma ς used word-medially instead of σ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1084,
+    "chapterLabel": "21",
+    "w": 13,
+    "surface": "καἲ",
+    "suggest": "καὶ",
+    "note": "smooth breathing instead of grave accent",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1085,
+    "chapterLabel": "21",
+    "w": 8,
+    "surface": "νἱὸν",
+    "suggest": "υἱὸν",
+    "note": "ν misread for υ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1088,
+    "chapterLabel": "21",
+    "w": 4,
+    "surface": "παιδάια",
+    "suggest": "παιδάρια",
+    "note": "missing ρ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1095,
+    "chapterLabel": "21",
+    "w": 7,
+    "surface": "πα΄ντας",
+    "suggest": "πάντας",
+    "note": "accent detached after α instead of on α",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1096,
+    "chapterLabel": "21",
+    "w": 17,
+    "surface": "ὄτι",
+    "suggest": "ὅτι",
+    "note": "smooth breathing instead of rough breathing",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1096,
+    "chapterLabel": "21",
+    "w": 21,
+    "surface": "οἱὸς",
+    "suggest": "υἱὸς",
+    "note": "ο misread for υ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1097,
+    "chapterLabel": "21",
+    "w": 5,
+    "surface": "Συμιας",
+    "suggest": "Συρίας",
+    "note": "μ misread for ρ and missing acute accent",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1098,
+    "chapterLabel": "21",
+    "w": 2,
+    "surface": "δὲπολεμήσωμεν",
+    "suggest": "δὲ πολεμήσωμεν",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1100,
+    "chapterLabel": "21",
+    "w": 4,
+    "surface": "ἕκαστονεἰς",
+    "suggest": "ἕκαστον εἰς",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1105,
+    "chapterLabel": "21",
+    "w": 26,
+    "surface": "πεζῶνμιᾷ",
+    "suggest": "πεζῶν μιᾷ",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1107,
+    "chapterLabel": "21",
+    "w": 9,
+    "surface": "οἶκοντοῦ",
+    "suggest": "οἶκον τοῦ",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1108,
+    "chapterLabel": "21",
+    "w": 6,
+    "surface": "Οἶδαὅτι",
+    "suggest": "Οἶδα ὅτι",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1111,
+    "chapterLabel": "21",
+    "w": 3,
+    "surface": "Εἰἔτι",
+    "suggest": "Εἰ ἔτι",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1113,
+    "chapterLabel": "21",
+    "w": 16,
+    "surface": "εἶπονἈδελφός",
+    "suggest": "εἶπον Ἀδελφός",
+    "note": "missing space between words",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1119,
+    "chapterLabel": "21",
+    "w": 12,
+    "surface": "πληςίον",
+    "suggest": "πλησίον",
+    "note": "final sigma ς used word-medially instead of σ",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1126,
+    "chapterLabel": "21",
+    "w": 6,
+    "surface": "βασιλέυς",
+    "suggest": "βασιλεύς",
+    "note": "accent placed on ε instead of υ in ευ diphthong",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1128,
+    "chapterLabel": "21",
+    "w": 25,
+    "surface": "παρ",
+    "suggest": "παρ’",
+    "note": "missing elision apostrophe",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1130,
+    "chapterLabel": "21",
+    "w": 29,
+    "surface": "ἄντὸ",
+    "suggest": "ἀντὶ",
+    "note": "grave accent on α and ο misread for ι (should be ἀντὶ)",
+    "batchId": "013_b0009"
   }
 ]

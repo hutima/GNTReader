@@ -102,8 +102,8 @@
       ]
     ],
     "token_cap": 1122357,
-    "tokens_spent": 535084,
-    "status": "013 8/11 batches (b0000-b0007, 15,183/20,241w = 75.0%); launching b0008-b0009"
+    "tokens_spent": 804776,
+    "status": "013 10/11 batches (b0000-b0009, 19,086/20,241w = 94.3%); launching final batch b0010"
   },
   "completed_works": [
     {
@@ -184,10 +184,12 @@
         "013_b0004",
         "013_b0005",
         "013_b0006",
-        "013_b0007"
+        "013_b0007",
+        "013_b0008",
+        "013_b0009"
       ],
       "batches_total": 11,
-      "words_done": 15183,
+      "words_done": 19086,
       "words_total": 20241
     }
   },
