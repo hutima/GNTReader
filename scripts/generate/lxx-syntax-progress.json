@@ -105,21 +105,77 @@
     "future_wave_ratio_of_wave1": 0.3,
     "recommended_batch_words": 2200,
     "recommended_max_batches_per_run": 16,
-    "recommended_concurrency": 2
+    "recommended_concurrency": 2,
+    "wave_015": {
+      "name": "1 Chronicles",
+      "batches_completed": 8,
+      "est_batches": 8,
+      "total_tokens": 962580,
+      "input_tokens": 493369,
+      "output_tokens": 374682,
+      "retries": 8,
+      "fallbacks": 1,
+      "ocr_flags": 351,
+      "unclassified": 94529,
+      "words": 15943,
+      "tokens_per_word": 60.38
+    },
+    "session_2026_12_29_luna": {
+      "words": 3731,
+      "total_tokens": 177630,
+      "input_tokens": 74710,
+      "output_tokens": 8391,
+      "unclassified": 94529,
+      "retries": 4,
+      "fallbacks": 1,
+      "ocr_flags": 63,
+      "slices": [
+        [
+          {
+            "batchId": "015_b0006",
+            "work": "015",
+            "ok": true,
+            "sents": 147,
+            "words": 2054,
+            "fallbacks": 0,
+            "retries": 2,
+            "ocr_flags": 32,
+            "unclassified": 94529,
+            "total_tokens": 94529
+          },
+          {
+            "batchId": "015_b0007",
+            "work": "015",
+            "ok": true,
+            "sents": 93,
+            "words": 1677,
+            "fallbacks": 1,
+            "retries": 2,
+            "ocr_flags": 31,
+            "input_tokens": 74710,
+            "cached_input_tokens": 8832,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 8391,
+            "reasoning_output_tokens": 744,
+            "total_tokens": 83101
+          }
+        ]
+      ],
+      "model": "gpt-6-luna",
+      "tokens_per_word": 47.61
+    }
   },
   "current_session": {
     "date": "2026-12-29",
     "target_waves": [
       [
-        "014"
-      ],
-      [
         "015"
       ]
     ],
-    "token_cap": 2000000,
-    "tokens_spent": 1928627,
-    "status": "ended at 2M cap: 014 complete; 015 partial 6/8 batches (288 OCR flags); next-session default cap = 80% of 1,928,627 = 1,542,902"
+    "token_cap": 1542902,
+    "tokens_spent": 177630,
+    "status": "Checkpoint after slice 1 Partial: none. Unstarted: 43. Next: 016_b0000, 016_b0001. Next-session default cap = 142,104.",
+    "next_session_default_cap": 142104
   },
   "ocr_review": {
     "budget_cap": 500000,
@@ -135,7 +191,7 @@
     "remaining_unreviewed_flags": {
       "013": 825,
       "014": 433,
-      "015": 288
+      "015": 351
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -234,30 +290,18 @@
       "words": 1080,
       "batches": 2,
       "ocr_review": "pending"
+    },
+    {
+      "work": "015",
+      "name": "1 Chronicles",
+      "words": 15943,
+      "batches": 8,
+      "ocr_review": "pending"
     }
   ],
-  "partial_works": {
-    "015": {
-      "name": "1 Chronicles",
-      "batches_completed": 6,
-      "est_batches": 8,
-      "total_tokens": 784950,
-      "input_tokens": 418659,
-      "output_tokens": 366291,
-      "retries": 4,
-      "fallbacks": 0,
-      "ocr_flags": 288
-    }
-  },
-  "pending_works_count": 44,
+  "partial_works": {},
+  "pending_works_count": 43,
   "restart_waves": [
-    {
-      "works": [
-        "015"
-      ],
-      "est_batches": 8,
-      "est_words": 15943
-    },
     {
       "works": [
         "016",
