@@ -1,0 +1,245 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "Ετους",
+    "suggest": "Ἔτους",
+    "note": "Missing breathing and accent.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "ἐβαἡμέραις",
+    "suggest": "ἐβασίλευσεν",
+    "note": "Corrupt overlapping words.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 8,
+    "surface": "σίλευσεν",
+    "suggest": "ἡμέραις",
+    "note": "Corrupt overlapping words.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 15,
+    "surface": "μεγάλη",
+    "suggest": "μεγάλῃ",
+    "note": "Dative agreement with πόλει.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 4,
+    "chapterLabel": "1",
+    "w": 12,
+    "surface": "Ἀρφαξὰβ",
+    "suggest": "Ἀρφαξάδ",
+    "note": "Likely final letter corruption.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 5,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "κατοικοῦν",
+    "suggest": "κατοικοῦντες",
+    "note": "Participle split before its ending.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 5,
+    "chapterLabel": "1",
+    "w": 8,
+    "surface": "τες",
+    "suggest": "κατοικοῦντες",
+    "note": "Detached participial ending.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 5,
+    "chapterLabel": "1",
+    "w": 22,
+    "surface": "Υδάσπην",
+    "suggest": "Ὑδάσπην",
+    "note": "Missing breathing.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 8,
+    "chapterLabel": "1",
+    "w": 49,
+    "surface": "ἐλ",
+    "suggest": "ἐλθεῖν",
+    "note": "Word split across sentence boundary.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 9,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "θεῖν",
+    "suggest": "ἐλθεῖν",
+    "note": "Continuation of preceding sentence's split infinitive.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 10,
+    "chapterLabel": "1",
+    "w": 25,
+    "surface": "ἀλλ",
+    "suggest": "ἀλλʼ",
+    "note": "Missing elision mark.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 11,
+    "chapterLabel": "1",
+    "w": 57,
+    "surface": "ἐλ",
+    "suggest": "ἐλθεῖν",
+    "note": "Infinitive split across sentence boundary.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 12,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "θεῖν",
+    "suggest": "ἐλθεῖν",
+    "note": "Continuation of preceding split infinitive.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 12,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "δρία",
+    "suggest": "ὅρια",
+    "note": "Likely OCR corruption of ὅρια.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "2",
+    "w": 21,
+    "surface": "αὐτάν",
+    "suggest": "αὐτόν",
+    "note": "Incorrect vowel in accusative pronoun.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 24,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "αἰχμαλαωσίαν",
+    "suggest": "αἰχμαλωσίαν",
+    "note": "Transposed vowels.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 30,
+    "chapterLabel": "2",
+    "w": 25,
+    "surface": "ὦν",
+    "suggest": "ὧν",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 30,
+    "chapterLabel": "2",
+    "w": 30,
+    "surface": "ἐπισιτισμὸ",
+    "suggest": "ἐπισιτισμὸν",
+    "note": "Missing final nu.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 37,
+    "chapterLabel": "2",
+    "w": 14,
+    "surface": "ᾖλ",
+    "suggest": "ᾖλθεν",
+    "note": "Verb split across sentence boundary.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 38,
+    "chapterLabel": "2",
+    "w": 1,
+    "surface": "θεν",
+    "suggest": "ᾖλθεν",
+    "note": "Continuation of preceding split verb.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 44,
+    "chapterLabel": "3",
+    "w": 14,
+    "surface": "ἐλθλὼν",
+    "suggest": "ἐλθὼν",
+    "note": "Duplicated lambda.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "3",
+    "w": 6,
+    "surface": "οὐτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Likely corruption of possessive pronoun.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 55,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "αὶ",
+    "suggest": "καὶ",
+    "note": "Missing initial kappa.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 60,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "μισθωτὸ",
+    "suggest": "μισθωτὸς",
+    "note": "Missing final sigma.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "4",
+    "w": 2,
+    "surface": "εὰτήκουσεν",
+    "suggest": "εἰσήκουσεν",
+    "note": "Corrupt form of εἰσακούω.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "5",
+    "w": 18,
+    "surface": "ὐρινῆς",
+    "suggest": "ὀρινῆς",
+    "note": "Malformed breathing and initial vowel.",
+    "batchId": "020_b0000"
+  },
+  {
+    "sentenceId": 69,
+    "chapterLabel": "5",
+    "w": 36,
+    "surface": "ὀρίνῆ",
+    "suggest": "ὀρεινῇ",
+    "note": "Malformed spelling and accent of ὀρεινῇ.",
+    "batchId": "020_b0000"
+  }
+]
