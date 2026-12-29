@@ -1672,5 +1672,491 @@
     "suggest": "εἶπεν",
     "note": "Missing initial breathing.",
     "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 556,
+    "chapterLabel": "14",
+    "w": 19,
+    "surface": "εἰσ’",
+    "suggest": "εἰσ",
+    "note": "Split prefix of εἰσελθάτωσαν.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 556,
+    "chapterLabel": "14",
+    "w": 20,
+    "surface": "ἐλθάτωσαν",
+    "suggest": "εἰσελθάτωσαν",
+    "note": "Join with preceding prefix.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 559,
+    "chapterLabel": "14",
+    "w": 10,
+    "surface": "ἐνδοξαςο",
+    "suggest": "ἐνδοξασθέντος",
+    "note": "Corrupted and split participle.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 559,
+    "chapterLabel": "14",
+    "w": 11,
+    "surface": "μένου",
+    "suggest": "ἐνδοξασθέντος",
+    "note": "Fragment of preceding participle.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 568,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "ἐγενήΘη",
+    "suggest": "ἐγενήθη",
+    "note": "Spurious capital Θ within word.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 569,
+    "chapterLabel": "14",
+    "w": 8,
+    "surface": "Ἰσπάήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Corrupted proper name.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 570,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "πολεμοῖ",
+    "suggest": "πολεμεῖ",
+    "note": "Incorrect vowel in verbal form; lemma πόλεμος is also inconsistent.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 571,
+    "chapterLabel": "14",
+    "w": 13,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 574,
+    "chapterLabel": "14",
+    "w": 17,
+    "surface": "εἰσπε",
+    "suggest": "εἰσπορευμένους",
+    "note": "Split and corrupted participle.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 574,
+    "chapterLabel": "14",
+    "w": 18,
+    "surface": "πορευμένους",
+    "suggest": "εἰσπορευομένους",
+    "note": "Fragment of split participle; vowel missing.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 576,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "ἠοῖ",
+    "suggest": "οἱ",
+    "note": "Corrupted article before υἱοὶ.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 585,
+    "chapterLabel": "15",
+    "w": 6,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript in dative.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 620,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "ἮλΘον",
+    "suggest": "Ἦλθον",
+    "note": "Spurious capital Θ within word.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 620,
+    "chapterLabel": "15",
+    "w": 13,
+    "surface": "ἢν",
+    "suggest": "ἦν",
+    "note": "Incorrect accent for imperfect εἰμί.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 622,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "διεγόγγυςεν",
+    "suggest": "διεγόγγυσεν",
+    "note": "ς substituted for σ within word.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 624,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "ἕλιξεν",
+    "suggest": "ἔδειξεν",
+    "note": "Context suggests ἔδειξεν, showed.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 625,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "ὤθετο",
+    "suggest": "ἔθετο",
+    "note": "Corrupted aorist of τίθημι.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 625,
+    "chapterLabel": "15",
+    "w": 13,
+    "surface": "ν",
+    "suggest": "ἐὰν",
+    "note": "Truncated conditional conjunction.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 627,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "ηΚαὶ",
+    "suggest": "Καὶ",
+    "note": "Extraneous initial η.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 628,
+    "chapterLabel": "16",
+    "w": 4,
+    "surface": "ἡλθοσαν",
+    "suggest": "ἦλθον",
+    "note": "Corrupted aorist plural of ἔρχομαι.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 636,
+    "chapterLabel": "16",
+    "w": 7,
+    "surface": "κύριοι",
+    "suggest": "κύριον",
+    "note": "Accusative expected as subject of διδόναι.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 639,
+    "chapterLabel": "16",
+    "w": 11,
+    "surface": "Ηροσέλθατε",
+    "suggest": "Προσέλθατε",
+    "note": "Corrupted imperative of προσέρχομαι.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 641,
+    "chapterLabel": "16",
+    "w": 7,
+    "surface": "υἶῶν",
+    "suggest": "υἱῶν",
+    "note": "Incorrect breathing and duplicated accent.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 645,
+    "chapterLabel": "16",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 645,
+    "chapterLabel": "16",
+    "w": 5,
+    "surface": "ὀρτυγομήτρα",
+    "suggest": "ὀρτυγομήτρα",
+    "note": "Apparently duplicated quail noun at word 6.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 649,
+    "chapterLabel": "16",
+    "w": 3,
+    "surface": "ᾔδε’",
+    "suggest": "ᾔδεσαν",
+    "note": "Possible truncated form; with following ἴσαν, expected ᾔδεσαν.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 652,
+    "chapterLabel": "16",
+    "w": 4,
+    "surface": "συσκη",
+    "suggest": "συσκηνίοις",
+    "note": "Split word.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 652,
+    "chapterLabel": "16",
+    "w": 5,
+    "surface": "νίοις",
+    "suggest": "συσκηνίοις",
+    "note": "Continuation of preceding word.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 663,
+    "chapterLabel": "16",
+    "w": 1,
+    "surface": "εἰσήλθοσαν",
+    "suggest": "εἰσῆλθον",
+    "note": "Nonstandard or corrupted aorist plural; verify edition.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 663,
+    "chapterLabel": "16",
+    "w": 10,
+    "surface": "Μωσεῖ",
+    "suggest": "Μωυσῇ",
+    "note": "Corrupted dative proper name.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 668,
+    "chapterLabel": "16",
+    "w": 2,
+    "surface": "κατελίποσαν",
+    "suggest": "κατέλιπον",
+    "note": "Nonstandard or corrupted aorist plural; verify edition.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 674,
+    "chapterLabel": "16",
+    "w": 8,
+    "surface": "ἐξήλθοσάν",
+    "suggest": "ἐξῆλθον",
+    "note": "Nonstandard or corrupted aorist plural; verify edition.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 681,
+    "chapterLabel": "16",
+    "w": 12,
+    "surface": "ἐνκρὶς",
+    "suggest": "ἐγκρὶς",
+    "note": "Nasal assimilation before κ.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 683,
+    "chapterLabel": "16",
+    "w": 2,
+    "surface": "εἰπεν",
+    "suggest": "εἶπεν",
+    "note": "Missing proper accent and breathing.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 686,
+    "chapterLabel": "16",
+    "w": 6,
+    "surface": "ἐΦάγοσαν",
+    "suggest": "ἔφαγον",
+    "note": "Spurious capital Φ and corrupted aorist ending.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 688,
+    "chapterLabel": "17",
+    "w": 16,
+    "surface": "Τυρίου",
+    "suggest": "κυρίου",
+    "note": "Context requires κυρίου, with ῥήματος.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 688,
+    "chapterLabel": "17",
+    "w": 18,
+    "surface": "παρενεβάλοσαν",
+    "suggest": "παρενέβαλον",
+    "note": "Corrupted or nonstandard aorist plural; verify edition.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 688,
+    "chapterLabel": "17",
+    "w": 20,
+    "surface": "ΡαΦιδείν",
+    "suggest": "Ῥαφιδείν",
+    "note": "Spurious capital Φ and missing breathing.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 690,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "φυσῆν",
+    "suggest": "Μωυσῆν",
+    "note": "Corrupted proper name after πρὸς.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 691,
+    "chapterLabel": "17",
+    "w": 5,
+    "surface": "ΤΙ",
+    "suggest": "Τί",
+    "note": "Capitalization and accent corruption.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 693,
+    "chapterLabel": "17",
+    "w": 8,
+    "surface": "Ινα",
+    "suggest": "Ἵνα",
+    "note": "Missing breathing and accent.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 693,
+    "chapterLabel": "17",
+    "w": 23,
+    "surface": "δίψει",
+    "suggest": "δίψει",
+    "note": "",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 695,
+    "chapterLabel": "17",
+    "w": 5,
+    "surface": "σουσίν",
+    "suggest": "καταλιθοβολήσουσίν",
+    "note": "Duplicated ending of preceding verb.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 696,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "Ηροπορεύου",
+    "suggest": "Προπορεύου",
+    "note": "Corrupted imperative.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 705,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 705,
+    "chapterLabel": "17",
+    "w": 3,
+    "surface": "Ιησοῦς",
+    "suggest": "Ἰησοῦς",
+    "note": "Missing breathing.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 705,
+    "chapterLabel": "17",
+    "w": 11,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 711,
+    "chapterLabel": "17",
+    "w": 4,
+    "surface": "χεφες",
+    "suggest": "χεῖρες",
+    "note": "Corrupted plural of χείρ.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 711,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "ἑ",
+    "suggest": "ἐστηριγμέναι",
+    "note": "Split and corrupted participle with following fragment.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 711,
+    "chapterLabel": "17",
+    "w": 7,
+    "surface": "γμέναι",
+    "suggest": "ἐστηριγμέναι",
+    "note": "Continuation of corrupted participle.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 713,
+    "chapterLabel": "17",
+    "w": 17,
+    "surface": "Ἰησοῖ",
+    "suggest": "Ἰησοῦ",
+    "note": "Unexpected dative form of Ἰησοῦς; verify edition.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 714,
+    "chapterLabel": "17",
+    "w": 5,
+    "surface": "Κύρῳ",
+    "suggest": "Κυρίῳ",
+    "note": "Likely missing syllable in divine title.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 715,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "ἕτι",
+    "suggest": "ἔτι",
+    "note": "Incorrect breathing.",
+    "batchId": "002_b0004"
+  },
+  {
+    "sentenceId": 715,
+    "chapterLabel": "17",
+    "w": 12,
+    "surface": "γενεάς",
+    "suggest": "γενεάς",
+    "note": "",
+    "batchId": "002_b0004"
   }
 ]

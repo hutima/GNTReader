@@ -34,5 +34,68 @@
     "suggest": "πολιτείαν",
     "note": "Expected accusative of πολιτεία.",
     "batchId": "025_b0000"
+  },
+  {
+    "sentenceId": 91,
+    "chapterLabel": "4",
+    "w": 21,
+    "surface": "προκατεσκιρωμένης",
+    "suggest": "προκατεσκιρρωμένης",
+    "note": "Double rho in the verb stem.",
+    "batchId": "025_b0001"
+  },
+  {
+    "sentenceId": 93,
+    "chapterLabel": "4",
+    "w": 9,
+    "surface": "οἴκτιστος",
+    "suggest": "οἰκτρότατος",
+    "note": "Likely superlative of οἰκτρός.",
+    "batchId": "025_b0001"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "4",
+    "w": 13,
+    "surface": "ἐπικύφων",
+    "suggest": "ἐπικύφων",
+    "note": "Unicode accent normalization.",
+    "batchId": "025_b0001"
+  },
+  {
+    "sentenceId": 100,
+    "chapterLabel": "4",
+    "w": 30,
+    "surface": "ἐπιβούλων",
+    "suggest": "ἐπιβούλων",
+    "note": "Unicode accent normalization.",
+    "batchId": "025_b0001"
+  },
+  {
+    "sentenceId": 108,
+    "chapterLabel": "4",
+    "w": 8,
+    "surface": "πλειόνων",
+    "suggest": "πλειόνων",
+    "note": "Unicode accent normalization.",
+    "batchId": "025_b0001"
+  },
+  {
+    "sentenceId": 140,
+    "chapterLabel": "5",
+    "w": 15,
+    "surface": "διεσκεδάσθαι",
+    "suggest": "διεσκεδάσθαι",
+    "note": "Unicode accent normalization.",
+    "batchId": "025_b0001"
+  },
+  {
+    "sentenceId": 152,
+    "chapterLabel": "5",
+    "w": 7,
+    "surface": "ἐνπληθυνθεὶς",
+    "suggest": "ἐμπληθυνθεὶς",
+    "note": "Assimilated prefix ἐμ- before π.",
+    "batchId": "025_b0001"
   }
 ]
