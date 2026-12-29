@@ -394,5 +394,86 @@
     "suggest": "ἔδωκα",
     "note": "Extra vowel in aorist of δίδωμι.",
     "batchId": "018_b0002"
+  },
+  {
+    "sentenceId": 331,
+    "chapterLabel": "12",
+    "w": 11,
+    "surface": "ἄνθρανπος",
+    "suggest": "ἄνθρωπος",
+    "note": "Misread vowel in ἄνθρωπος.",
+    "batchId": "018_b0003"
+  },
+  {
+    "sentenceId": 331,
+    "chapterLabel": "12",
+    "w": 15,
+    "surface": "υἱρῖς",
+    "suggest": "υἱοῖς",
+    "note": "Dative plural of υἱός.",
+    "batchId": "018_b0003"
+  },
+  {
+    "sentenceId": 343,
+    "chapterLabel": "12",
+    "w": 18,
+    "surface": "σὓς",
+    "suggest": "οὓς",
+    "note": "Relative pronoun required before εἶπέν.",
+    "batchId": "018_b0003"
+  },
+  {
+    "sentenceId": 378,
+    "chapterLabel": "13",
+    "w": 7,
+    "surface": "υἱρῦ",
+    "suggest": "υἱοῦ",
+    "note": "Corrupted genitive of υἱός.",
+    "batchId": "018_b0003"
+  },
+  {
+    "sentenceId": 410,
+    "chapterLabel": "14",
+    "w": 17,
+    "surface": "θυγατέ",
+    "suggest": "θυγατέρων",
+    "note": "Split genitive plural with word 18.",
+    "batchId": "018_b0003"
+  },
+  {
+    "sentenceId": 436,
+    "chapterLabel": "15",
+    "w": 5,
+    "surface": "εὔροσαν",
+    "suggest": "εὕροσαν",
+    "note": "Incorrect breathing of εὕροσαν.",
+    "batchId": "018_b0003"
+  },
+  {
+    "sentenceId": 439,
+    "chapterLabel": "15",
+    "w": 16,
+    "surface": "ἐνκατελίπομεν",
+    "suggest": "ἐγκατελίπομεν",
+    "note": "Assimilation of ἐν- before κ.",
+    "batchId": "018_b0003"
+  },
+  {
+    "sentenceId": 460,
+    "chapterLabel": "16",
+    "w": 6,
+    "surface": "λέγαν",
+    "suggest": "λέγων",
+    "note": "Expected nominative participle λέγων.",
+    "batchId": "018_b0003"
+  },
+  {
+    "sentenceId": 462,
+    "chapterLabel": "16",
+    "w": 7,
+    "surface": "δῆμα",
+    "suggest": "ῥῆμα",
+    "note": "Likely misreading of ῥῆμα.",
+    "batchId": "018_b0003"
   }
 ]
