@@ -1,0 +1,146 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "Και",
+    "suggest": "Καὶ",
+    "note": "Missing accent.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 11,
+    "chapterLabel": "1",
+    "w": 15,
+    "surface": "ἀπα",
+    "suggest": "ἀπὰ",
+    "note": "Missing accent; likely ἀπὸ in context.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 40,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "εἵκοσι",
+    "suggest": "εἴκοσι",
+    "note": "Incorrect breathing.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "2",
+    "w": 5,
+    "surface": "τριαάκοντα",
+    "suggest": "τριάκοντα",
+    "note": "Duplicated vowel.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 58,
+    "chapterLabel": "2",
+    "w": 29,
+    "surface": "υρὶ",
+    "suggest": "υἱοὶ",
+    "note": "Corrupted repeated list formula.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 58,
+    "chapterLabel": "2",
+    "w": 77,
+    "surface": "θἱοὶ",
+    "suggest": "υἱοὶ",
+    "note": "Initial letter corruption.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 62,
+    "chapterLabel": "2",
+    "w": 7,
+    "surface": "υἰρὶ",
+    "suggest": "υἱοὶ",
+    "note": "Corrupted list formula.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 62,
+    "chapterLabel": "2",
+    "w": 12,
+    "surface": "ΖαρβελθεΊ",
+    "suggest": "Ζαρβελθεί",
+    "note": "Incorrect final capital and accent.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "w": 1,
+    "surface": "ἵπτ",
+    "suggest": "ἵπποι",
+    "note": "Split word with following token.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "ποι",
+    "suggest": "ἵπποι",
+    "note": "Continuation of split word.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "w": 11,
+    "surface": "πέντη",
+    "suggest": "πέντε",
+    "note": "Likely corrupted numeral.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 69,
+    "chapterLabel": "2",
+    "w": 1,
+    "surface": "μηλοι",
+    "suggest": "κάμηλοι",
+    "note": "Split across preceding sentence boundary.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 70,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "εἶκοσι",
+    "suggest": "εἴκοσι",
+    "note": "Incorrect accent.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "2",
+    "w": 20,
+    "surface": "ανιεὶμ",
+    "suggest": "Ανιεὶμ",
+    "note": "Proper name lacks initial capitalization.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 94,
+    "chapterLabel": "4",
+    "w": 20,
+    "surface": "ἐκζητοῖῦμεν",
+    "suggest": "ἐκζητοῦμεν",
+    "note": "Malformed circumflex and vowel sequence.",
+    "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 114,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "περὶτούτου",
+    "suggest": "περὶ τούτου",
+    "note": "Merged preposition and pronoun.",
+    "batchId": "018_b0000"
+  }
+]
