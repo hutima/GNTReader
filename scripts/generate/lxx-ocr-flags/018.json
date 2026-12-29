@@ -142,5 +142,104 @@
     "suggest": "περὶ τούτου",
     "note": "Merged preposition and pronoun.",
     "batchId": "018_b0000"
+  },
+  {
+    "sentenceId": 121,
+    "chapterLabel": "5",
+    "w": 3,
+    "surface": "εἴποσαν",
+    "suggest": "εἶπαν",
+    "note": "Nonstandard aorist form of λέγω.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 129,
+    "chapterLabel": "5",
+    "w": 5,
+    "surface": "ἡραοτήσαμεν",
+    "suggest": "ἠρωτήσαμεν",
+    "note": "Corrupted aorist spelling.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 130,
+    "chapterLabel": "5",
+    "w": 4,
+    "surface": "ῤῆμα",
+    "suggest": "ῥῆμα",
+    "note": "Incorrect breathing on initial rho.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "6",
+    "w": 8,
+    "surface": "οἰ",
+    "suggest": "οἱ",
+    "note": "Incorrect breathing on article.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 157,
+    "chapterLabel": "6",
+    "w": 16,
+    "surface": "ἐνκαίνια",
+    "suggest": "ἐγκαίνια",
+    "note": "Nasal assimilation before κ.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 174,
+    "chapterLabel": "7",
+    "w": 42,
+    "surface": "ἑκουσια",
+    "suggest": "ἑκουσιαζομένων",
+    "note": "Word split across positions 42–43.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 175,
+    "chapterLabel": "7",
+    "w": 3,
+    "surface": "προσπορευομενον",
+    "suggest": "προσπορευόμενον",
+    "note": "Missing accent.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 183,
+    "chapterLabel": "7",
+    "w": 33,
+    "surface": "ἑτοίμαως",
+    "suggest": "ἑτοίμως",
+    "note": "Corrupted adverb spelling.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 213,
+    "chapterLabel": "8",
+    "w": 27,
+    "surface": "ἐνέγκαι",
+    "suggest": "ἐνεγκεῖν",
+    "note": "Unusual infinitive spelling; standard aorist infinitive of φέρω.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 220,
+    "chapterLabel": "8",
+    "w": 40,
+    "surface": "ἐνκαταλείποντας",
+    "suggest": "ἐγκαταλείποντας",
+    "note": "Nasal assimilation before κ.",
+    "batchId": "018_b0001"
+  },
+  {
+    "sentenceId": 225,
+    "chapterLabel": "8",
+    "w": 6,
+    "surface": "τὴυ",
+    "suggest": "τὴν",
+    "note": "Latin-like final letter in article.",
+    "batchId": "018_b0001"
   }
 ]
