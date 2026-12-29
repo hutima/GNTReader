@@ -95,7 +95,6 @@ describe('Swete reading edition', () => {
       expect(fetch.mock.calls.map(([url]) => url).sort()).toEqual([
         '/lxx-morph/001.json?v=lxx-syntax-1',
         '/lxx-syntax/001.json?v=lxx-syntax-1',
-        '/lxx/tlg0527.tlg001.1st1K-grc1.xml',
         upstream,
       ]);
     } finally {

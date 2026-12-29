@@ -38,11 +38,12 @@ describe('Full-LXX Swete build manifest', () => {
     expect(sirach).toMatchObject({
       editionSuffix: 'grc2',
       filename: 'tlg0527.tlg034.1st1K-grc2.xml',
-      swetePath: 'data/tlg0527/tlg034/tlg0527.tlg034.1st1K-grc2.xml',
+      swetePath: 'public/lxx/tlg0527.tlg034.1st1K-grc2.xml',
       ctsUrn: 'urn:cts:greekLit:tlg0527.tlg034.1st1K-grc2',
     });
     expect(lxxSweteFilename('034', 'grc2')).toBe('tlg0527.tlg034.1st1K-grc2.xml');
     expect(lxxSweteRepoPath('001')).toBe('data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml');
+    expect(lxxSweteRawUrl('001', 'grc1')).toContain('OpenGreekAndLatin/First1KGreek');
   });
 
   it('marks Haggai, Ruth, and Judith as validation holdbacks', () => {
@@ -54,9 +55,9 @@ describe('Full-LXX Swete build manifest', () => {
     expect(LXX_WORKS).toHaveLength(57);
     expect(LXX_BOOKS).toHaveLength(57);
     expect(new Set(LXX_WORKS.map((w) => w.bookNum)).size).toBe(57);
-    expect(lxxBookUrl(1)).toBe(lxxSweteRawUrl('001', 'grc1'));
-    expect(lxxBookUrl(1050)).toBe(lxxSweteRawUrl('050', 'grc1'));
-    expect(lxxBookUrl(1034)).toBe(lxxSweteRawUrl('034', 'grc2'));
+    expect(lxxBookUrl(1)).toBe('/lxx/tlg0527.tlg001.1st1K-grc1.xml');
+    expect(lxxBookUrl(1050)).toBe('/lxx/tlg0527.tlg050.1st1K-grc1.xml');
+    expect(lxxBookUrl(1034)).toBe('/lxx/tlg0527.tlg034.1st1K-grc2.xml');
     expect(lxxBookUrl(21)).toBe('/lxx/tlg0527.tlg030.openlxx-grc1.xml');
     expect(lxxBookUrl(1022)).toBe('/lxx/tlg0527.tobit-s.openlxx-grc1.xml');
   });

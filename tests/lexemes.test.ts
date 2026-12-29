@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { GreekLexiconEntry } from '@/io/greekLexicon';
 import type { StrongsEntry } from '@/io/strongs';
 import {
+  buildAlphaRailItems,
   buildRawGreekLexemes,
   buildRawHebrewLexemes,
   cleanDictionaryGloss,
@@ -175,5 +176,39 @@ describe('merging lexemes and English glosses', () => {
     const wall = mergedEng.find((r) => r.gloss === 'wall')!;
     expect(wall.strongs).toEqual(['H2346', 'H7791', 'H7792']);
     expect(formatLemmaPreview(wall.lemmas)).toBe('חוֹמָה, שׁוּר');
+  });
+
+  it('groups digit-leading English glosses under "#" before A–Z rather than by an internal letter', () => {
+    const merged = mergeEnglishGlosses(
+      [
+        { id: '1', lemma: 'α', gloss: '1 winter yearling' },
+        { id: '2', lemma: 'β', gloss: 'apple' },
+        { id: '3', lemma: 'γ', gloss: 'water' },
+      ],
+      'grc',
+    );
+    expect(merged.map((r) => [r.letter, r.gloss])).toEqual([
+      ['#', '1 winter yearling'],
+      ['A', 'apple'],
+      ['W', 'water'],
+    ]);
+  });
+});
+
+describe('buildAlphaRailItems', () => {
+  const alphabet = ['#', ...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('')];
+
+  it('returns all letters unchanged when they fit', () => {
+    const items = buildAlphaRailItems(alphabet, 30);
+    expect(items).toHaveLength(alphabet.length);
+    expect(items.every((i) => i.kind === 'letter')).toBe(true);
+  });
+
+  it('condenses with middots to fit maxSlots while preserving first and last letters', () => {
+    const items = buildAlphaRailItems(alphabet, 15);
+    expect(items.length).toBeLessThanOrEqual(15);
+    expect(items[0]).toEqual({ kind: 'letter', label: '#', target: '#' });
+    expect(items[items.length - 1]).toEqual({ kind: 'letter', label: 'Z', target: 'Z' });
+    expect(items.some((i) => i.kind === 'dot' && i.label === '·')).toBe(true);
   });
 });

@@ -1,4 +1,4 @@
-import { render, screen, within } from '@testing-library/react';
+import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { clearGreekLexiconCache } from '@/io/greekLexicon';
@@ -60,19 +60,33 @@ afterEach(() => {
 });
 
 describe('SearchPanel modes and scopes', () => {
-  it('shows book, testament, and All OT/NT scopes in Greek (no current chapter) and supports By lexeme original & English views', async () => {
+  it('shows Selected book + dropdown, All OT, All NT, and All Greek OT/NT scopes in Greek and supports By lexeme original & English views', async () => {
     useAppStore.setState({ testament: 'gnt', edition: 'hebrew', bookNum: 4, chapter: 1 });
     const user = userEvent.setup();
     render(<SearchPanel />);
 
     const scopeBar = screen.getByRole('tablist', { name: 'Scope' });
     expect(within(scopeBar).queryByRole('tab', { name: 'John 1' })).not.toBeInTheDocument();
-    expect(within(scopeBar).getByRole('tab', { name: 'All of John' })).toHaveAttribute('aria-selected', 'true');
+    expect(within(scopeBar).getByRole('tab', { name: 'Selected book' })).toHaveAttribute('aria-selected', 'true');
+    expect(within(scopeBar).getByRole('tab', { name: 'All OT' })).toBeInTheDocument();
     expect(within(scopeBar).getByRole('tab', { name: 'All NT' })).toBeInTheDocument();
-    expect(within(scopeBar).getByRole('tab', { name: 'All OT/NT' })).toBeInTheDocument();
+    expect(within(scopeBar).getByRole('tab', { name: 'All Greek OT/NT' })).toBeInTheDocument();
+
+    const bookSelect = screen.getByLabelText('Book to search') as HTMLSelectElement;
+    expect(bookSelect.value).toBe('gnt:4');
+    // Can target an LXX book while currently reading NT
+    await user.selectOptions(bookSelect, 'lxx:2');
+    expect(bookSelect.value).toBe('lxx:2');
 
     await user.click(screen.getByRole('tab', { name: 'By lexeme' }));
     await screen.findByText(/2 lexemes/);
+
+    // Note appears on All Greek OT/NT in By lexeme mode
+    expect(screen.queryByText(/Download all books to cache/i)).not.toBeInTheDocument();
+    const lexemeScopeBar = screen.getByRole('tablist', { name: 'Scope' });
+    await user.click(within(lexemeScopeBar).getByRole('tab', { name: 'All Greek OT/NT' }));
+    expect(screen.getByText(/Download all books to cache/i)).toBeInTheDocument();
+    expect(screen.queryByLabelText('Book to search')).not.toBeInTheDocument();
 
     const list = screen.getByRole('list');
     expect(list).toHaveTextContent('G746 - ἀρχή - beginning');
@@ -100,15 +114,21 @@ describe('SearchPanel modes and scopes', () => {
     expect(screen.queryByLabelText('Strong’s words only')).not.toBeInTheDocument();
   });
 
-  it('hides All OT/NT in Hebrew mode and formats merged Hebrew lexemes as Strongs - root - gloss', async () => {
+  it('hides All NT and All Greek OT/NT in Hebrew mode, provides OT book selector, and formats merged Hebrew lexemes', async () => {
     useAppStore.setState({ testament: 'ot', edition: 'hebrew', bookNum: 1, chapter: 1 });
     const user = userEvent.setup();
     render(<SearchPanel />);
 
     const scopeBar = screen.getByRole('tablist', { name: 'Scope' });
-    expect(within(scopeBar).getByRole('tab', { name: 'All of Genesis' })).toBeInTheDocument();
+    expect(within(scopeBar).getByRole('tab', { name: 'Selected book' })).toHaveAttribute('aria-selected', 'true');
     expect(within(scopeBar).getByRole('tab', { name: 'All OT' })).toBeInTheDocument();
-    expect(within(scopeBar).queryByRole('tab', { name: 'All OT/NT' })).not.toBeInTheDocument();
+    expect(within(scopeBar).queryByRole('tab', { name: 'All NT' })).not.toBeInTheDocument();
+    expect(within(scopeBar).queryByRole('tab', { name: 'All Greek OT/NT' })).not.toBeInTheDocument();
+
+    const bookSelect = screen.getByLabelText('Book to search') as HTMLSelectElement;
+    expect(bookSelect.value).toBe('1');
+    await user.selectOptions(bookSelect, '2');
+    expect(bookSelect.value).toBe('2');
 
     await user.click(screen.getByRole('tab', { name: 'By lexeme' }));
     await screen.findByText(/3 lexemes/);
@@ -121,5 +141,47 @@ describe('SearchPanel modes and scopes', () => {
     await user.click(screen.getByRole('tab', { name: 'English gloss' }));
     const buttons = within(list).getAllByRole('button');
     expect(buttons.map((b) => b.querySelector('span')?.textContent)).toEqual(['create', 'God', 'wall']);
+  });
+
+  it('scrubs through letters when dragging a pointer vertically across the left letter rail', async () => {
+    useAppStore.setState({ testament: 'ot', edition: 'hebrew', bookNum: 1, chapter: 1 });
+    const user = userEvent.setup();
+    render(<SearchPanel />);
+
+    await user.click(screen.getByRole('tab', { name: 'By lexeme' }));
+    await screen.findByText(/3 lexemes/);
+    await user.click(screen.getByRole('tab', { name: 'English gloss' }));
+
+    const scroller = screen.getByRole('navigation', { name: 'Jump to letter' });
+    vi.spyOn(scroller, 'getBoundingClientRect').mockReturnValue({
+      top: 100,
+      bottom: 400,
+      height: 300,
+      left: 0,
+      right: 30,
+      width: 30,
+      x: 0,
+      y: 100,
+      toJSON: () => ({}),
+    });
+
+    const scrolledLetters: string[] = [];
+    const origScrollIntoView = Element.prototype.scrollIntoView;
+    Element.prototype.scrollIntoView = function (this: Element) {
+      const letter = this.getAttribute('data-letter');
+      if (letter) scrolledLetters.push(letter);
+    };
+
+    try {
+      // Letters for Hebrew English glosses are C, G, W
+      fireEvent.pointerDown(scroller, { pointerId: 1, isPrimary: true, button: 0, clientY: 110 });
+      fireEvent.pointerMove(window, { pointerId: 1, isPrimary: true, clientY: 250 });
+      fireEvent.pointerMove(window, { pointerId: 1, isPrimary: true, clientY: 380 });
+      fireEvent.pointerUp(window, { pointerId: 1, isPrimary: true, clientY: 380 });
+
+      expect(scrolledLetters).toEqual(['C', 'G', 'W']);
+    } finally {
+      Element.prototype.scrollIntoView = origScrollIntoView;
+    }
   });
 });

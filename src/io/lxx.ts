@@ -101,9 +101,14 @@ export function sweteDocumentToChapters(
       let display = chapter === 1 && verses.length === 0 ? lxxOpeningText(text, book.num) : text;
       const correction = corrections?.[verseKey];
       if (correction) {
-        const [source, printed] = correction;
-        if (!display.includes(source)) throw new Error(`Stale Greek transcription correction at ${ref}.`);
-        display = display.replace(source, printed);
+        const pairs: readonly (readonly [string, string])[] =
+          typeof correction[0] === 'string'
+            ? [correction as readonly [string, string]]
+            : (correction as readonly (readonly [string, string])[]);
+        for (const [source, printed] of pairs) {
+          if (!display.includes(source)) throw new Error(`Stale Greek transcription correction at ${ref}.`);
+          display = display.replace(source, printed);
+        }
       }
       const chunks = display.split(' ');
       const extraSyntax: Record<string, NonNullable<ReadingVerse['lxxExtraSyntax']>[string]> = {};

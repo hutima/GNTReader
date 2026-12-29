@@ -900,6 +900,50 @@ button.hit:active {
   overflow-y: auto;
   padding-top: 0.5rem;
 }
+.scope-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.scope-book-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-wrap: nowrap;
+  max-width: 100%;
+}
+.scope-pill {
+  padding: 0.32rem 0.6rem;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--muted);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  white-space: nowrap;
+}
+.scope-pill.on {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.scope-book-select {
+  padding: 0.3rem 0.45rem;
+  font-size: 0.84rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--fg);
+  max-width: 12.5rem;
+  min-width: 0;
+}
+.search-scope-note {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
 .lexeme-pane {
   display: flex;
   flex: 1;
@@ -907,26 +951,62 @@ button.hit:active {
   gap: 0.4rem;
 }
 .alpha-scroller {
+  position: relative;
   flex-shrink: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.1rem;
-  overflow-y: auto;
-  padding: 0.35rem 0.15rem;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 0.25rem 0.15rem;
   border-right: 1px solid var(--line);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
 .alpha-btn {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   min-width: 1.65rem;
-  min-height: 1.5rem;
-  font-size: 0.78rem;
+  min-height: 0;
+  max-height: 1.5rem;
+  padding: 0;
+  font-size: 0.75rem;
   font-weight: 600;
+  line-height: 1;
   color: var(--accent);
   border-radius: 6px;
 }
+.alpha-btn.alpha-dot {
+  color: var(--muted);
+  font-weight: 700;
+}
 .alpha-btn:hover,
-.alpha-btn:active {
+.alpha-btn:active,
+.alpha-btn.active {
   background: var(--accent-soft);
+}
+.alpha-scrub-badge {
+  position: fixed;
+  left: 3.1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  min-width: 2.4rem;
+  height: 2.4rem;
+  padding: 0 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  pointer-events: none;
 }
 .lexeme-list > li {
   content-visibility: auto;

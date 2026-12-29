@@ -179,10 +179,12 @@ async function previousLxxChapter(bookNum: number, chapter: number): Promise<Rea
 async function loadLxxBook(book: BookInfo): Promise<void> {
   const upstream = lxxBookUrl(book.num);
   const filename = upstream.slice(upstream.lastIndexOf('/') + 1);
+  const localUrl = `${base()}lxx/${filename}`;
+  const urls = localUrl === upstream ? [localUrl] : [localUrl, upstream];
   const work = LXX_WORKS.find((entry) => entry.bookNum === book.num);
   const [xml, morphology, syntax] = await Promise.all([
     fetchFirst(
-      [`${base()}lxx/${filename}`, upstream],
+      urls,
       `${book.name} in Greek`,
       { headers: { Accept: 'application/xml' } },
     ),

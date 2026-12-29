@@ -172,20 +172,21 @@ export interface MergedEnglishGloss {
 }
 
 function initialGreekLetter(lemma: string): string {
-  const folded = foldGreekSearch(lemma);
-  const first = folded.match(/[α-ω]/u)?.[0];
-  return first ? first.toUpperCase() : '#';
+  const folded = foldGreekSearch(lemma).trim();
+  const first = folded[0];
+  return first && /[α-ω]/u.test(first) ? first.toUpperCase() : '#';
 }
 
 function initialHebrewLetter(lemma: string): string {
-  const folded = foldAccents(lemma);
-  const first = folded.match(/[\u05d0-\u05ea]/u)?.[0];
-  return first ?? '#';
+  const folded = foldAccents(lemma).trim();
+  const first = folded[0];
+  return first && /[\u05d0-\u05ea]/u.test(first) ? first : '#';
 }
 
 function initialEnglishLetter(gloss: string): string {
-  const first = gloss.match(/[a-z]/iu)?.[0];
-  return first ? first.toUpperCase() : '#';
+  const folded = gloss.trim().normalize('NFD').replace(/\p{M}/gu, '');
+  const first = folded[0];
+  return first && /[a-z]/iu.test(first) ? first.toUpperCase() : '#';
 }
 
 function strongSortOrder(a: string, b: string): number {
@@ -302,12 +303,16 @@ export function mergeOriginalLexemes(
     });
   }
 
-  rows.sort(
-    (a, b) =>
+  rows.sort((a, b) => {
+    const aHash = a.letter === '#' ? 0 : 1;
+    const bHash = b.letter === '#' ? 0 : 1;
+    if (aHash !== bHash) return aHash - bHash;
+    return (
       a.lemma.localeCompare(b.lemma, locale) ||
       a.gloss.localeCompare(b.gloss, 'en') ||
-      a.id.localeCompare(b.id),
-  );
+      a.id.localeCompare(b.id)
+    );
+  });
   return rows;
 }
 
@@ -366,7 +371,12 @@ export function mergeEnglishGlosses(
     });
   }
 
-  rows.sort((a, b) => a.gloss.localeCompare(b.gloss, 'en'));
+  rows.sort((a, b) => {
+    const aHash = a.letter === '#' ? 0 : 1;
+    const bHash = b.letter === '#' ? 0 : 1;
+    if (aHash !== bHash) return aHash - bHash;
+    return a.gloss.localeCompare(b.gloss, 'en');
+  });
   return rows;
 }
 
@@ -411,4 +421,51 @@ export function formatStrongsPrefix(strongs: string[]): string {
 export function formatLemmaPreview(lemmas: string[]): string {
   if (lemmas.length <= 2) return lemmas.join(', ');
   return `${lemmas.slice(0, 2).join(', ')} (+${lemmas.length - 2})`;
+}
+
+export interface AlphaRailItem {
+  kind: 'letter' | 'dot';
+  label: string;
+  target: string;
+}
+
+/**
+ * Condense a letter list with middots (`·`) when vertical space is limited so
+ * the entire rail fits without scrolling (e.g. `# A · C · E ... Z`).
+ */
+export function buildAlphaRailItems(
+  letters: readonly string[],
+  maxSlots: number,
+): AlphaRailItem[] {
+  const n = letters.length;
+  if (n === 0) return [];
+  const cap = Math.max(3, Math.floor(maxSlots));
+  if (n <= cap) {
+    return letters.map((letter) => ({ kind: 'letter', label: letter, target: letter }));
+  }
+
+  // Reserve space for `·` markers between non-adjacent visible letters:
+  // K letters + at most (K - 1) dots = 2K - 1 <= cap.
+  const k = Math.max(2, Math.floor((cap + 1) / 2));
+  const indices: number[] = [];
+  for (let i = 0; i < k; i++) {
+    const idx = Math.round((i * (n - 1)) / (k - 1));
+    if (indices[indices.length - 1] !== idx) indices.push(idx);
+  }
+  if (indices[indices.length - 1] !== n - 1) indices[indices.length - 1] = n - 1;
+
+  const items: AlphaRailItem[] = [];
+  for (let i = 0; i < indices.length; i++) {
+    const cur = indices[i]!;
+    if (i > 0) {
+      const prev = indices[i - 1]!;
+      if (cur - prev > 1) {
+        const mid = Math.floor((prev + cur) / 2);
+        items.push({ kind: 'dot', label: '·', target: letters[mid]! });
+      }
+    }
+    const letter = letters[cur]!;
+    items.push({ kind: 'letter', label: letter, target: letter });
+  }
+  return items;
 }

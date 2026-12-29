@@ -1,10 +1,12 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type React from 'react';
 import { foldAccents, foldGreekSearch } from '@/domain/normalize';
-import { bookInfo } from '@/io/books';
+import { booksOf } from '@/io/books';
 import { loadGreekLexicon } from '@/io/greekLexicon';
 import { LXX_BOOKS, LXX_SOURCE } from '@/io/lxxBooks';
 import { loadStrongs } from '@/io/strongs';
 import {
+  buildAlphaRailItems,
   buildRawGreekLexemes,
   buildRawHebrewLexemes,
   formatLemmaPreview,
@@ -63,7 +65,24 @@ const POS = [
 type SearchMode = 'word' | 'lexeme';
 type SearchLang = 'grc' | 'hbo';
 type LexemeOrder = 'original' | 'english';
-type ScopeMode = 'book' | 'testament' | 'all-greek';
+type ScopeMode = 'book' | 'all-ot' | 'all-nt' | 'all-greek';
+
+const ALPHA_SLOT_MIN_PX = 18;
+
+function defaultGreekBookKey(testament: 'gnt' | 'ot', edition: string, bookNum: number): string {
+  if (testament === 'gnt') return `gnt:${bookNum}`;
+  if (testament === 'ot' && edition === 'lxx' && LXX_BOOKS.some((b) => b.num === bookNum)) {
+    return `lxx:${bookNum}`;
+  }
+  return `gnt:${booksOf('gnt')[0]!.num}`;
+}
+
+function defaultHebrewBookNum(testament: 'gnt' | 'ot', edition: string, bookNum: number): number {
+  if (testament === 'ot' && edition === 'hebrew' && booksOf('ot').some((b) => b.num === bookNum)) {
+    return bookNum;
+  }
+  return booksOf('ot')[0]!.num;
+}
 
 function Select({
   label,
@@ -115,21 +134,29 @@ export function SearchPanel() {
   const [q, setQ] = useState<SearchQuery>({ field: 'any' });
   const [activeGroupLabel, setActiveGroupLabel] = useState<string | null>(null);
   const [scope, setScope] = useState<ScopeMode>('book');
+  const [selectedGreekBookKey, setSelectedGreekBookKey] = useState<string>(() =>
+    defaultGreekBookKey(testament, edition, bookNum),
+  );
+  const [selectedHebrewBookNum, setSelectedHebrewBookNum] = useState<number>(() =>
+    defaultHebrewBookNum(testament, edition, bookNum),
+  );
   const [result, setResult] = useState<SearchResult | null>(null);
   const [progress, setProgress] = useState<SearchProgress | null>(null);
   const [running, setRunning] = useState(false);
+  const [railMaxSlots, setRailMaxSlots] = useState<number>(30);
+  const [scrubLetter, setScrubLetter] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
   const lexemeScrollRef = useRef<HTMLDivElement | null>(null);
+  const alphaNavRef = useRef<HTMLElement | null>(null);
+  const cleanupRailDrag = useRef<(() => void) | null>(null);
 
   const greek = searchLang === 'grc';
-  const hasCurrentBookInLang =
-    (greek && currentGreek) || (!greek && testament === 'ot' && edition === 'hebrew');
-  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum);
+  const gntBooks = useMemo(() => booksOf('gnt'), []);
+  const otBooks = useMemo(() => booksOf('ot'), []);
 
   useEffect(() => {
-    if (!greek && scope === 'all-greek') setScope('testament');
-    if (!hasCurrentBookInLang && scope === 'book') setScope('testament');
-  }, [greek, hasCurrentBookInLang, scope]);
+    if (!greek && (scope === 'all-nt' || scope === 'all-greek')) setScope('all-ot');
+  }, [greek, scope]);
 
   useEffect(() => {
     if (prefill) {
@@ -138,9 +165,14 @@ export function SearchPanel() {
       setQ({ field: 'any', ...prefill });
       setActiveGroupLabel(null);
       setScope('book');
+      if (currentGreek) {
+        setSelectedGreekBookKey(defaultGreekBookKey(testament, edition, bookNum));
+      } else {
+        setSelectedHebrewBookNum(defaultHebrewBookNum(testament, edition, bookNum));
+      }
       consumeSearchPrefill();
     }
-  }, [prefill, currentGreek, consumeSearchPrefill]);
+  }, [prefill, currentGreek, testament, edition, bookNum, consumeSearchPrefill]);
 
   useEffect(() => {
     if (mode !== 'lexeme') return;
@@ -164,7 +196,13 @@ export function SearchPanel() {
     };
   }, [mode, greek]);
 
-  useEffect(() => () => abortRef.current?.abort(), []);
+  useEffect(
+    () => () => {
+      abortRef.current?.abort();
+      cleanupRailDrag.current?.();
+    },
+    [],
+  );
 
   const scopedRawLexemes = useMemo(() => {
     if (!rawLexemes) return null;
@@ -204,10 +242,90 @@ export function SearchPanel() {
     return { letters: [...first.keys()], firstIndexByLetter: first };
   }, [filteredOriginalLexemes, filteredEnglishGlosses, lexemeOrder]);
 
-  function jumpToLetter(letter: string) {
-    const el = lexemeScrollRef.current?.querySelector<HTMLElement>(`[data-letter="${CSS.escape(letter)}"]`);
+  useEffect(() => {
+    if (mode !== 'lexeme') return;
+    const nav = alphaNavRef.current;
+    if (!nav) return;
+    const measure = () => {
+      const h = nav.clientHeight;
+      if (h > 0) setRailMaxSlots(Math.max(5, Math.floor((h - 8) / ALPHA_SLOT_MIN_PX)));
+    };
+    measure();
+    if (typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(measure);
+    ro.observe(nav);
+    return () => ro.disconnect();
+  }, [mode, letters.length]);
+
+  const railItems = useMemo(
+    () => buildAlphaRailItems(letters, railMaxSlots),
+    [letters, railMaxSlots],
+  );
+
+  const jumpToLetter = useCallback((letter: string) => {
+    const el = lexemeScrollRef.current?.querySelector<HTMLElement>(
+      `[data-letter="${CSS.escape(letter)}"]`,
+    );
     el?.scrollIntoView({ block: 'start' });
-  }
+  }, []);
+
+  const letterAtClientY = useCallback(
+    (nav: HTMLElement, clientY: number): string | undefined => {
+      if (letters.length === 0) return undefined;
+      const rect = nav.getBoundingClientRect();
+      if (rect.height <= 0) return letters[0];
+      const ratio = Math.max(0, Math.min(0.9999, (clientY - rect.top) / rect.height));
+      return letters[Math.floor(ratio * letters.length)];
+    },
+    [letters],
+  );
+
+  const onRailPointerDown = (e: React.PointerEvent<HTMLElement>) => {
+    if (!e.isPrimary || e.button !== 0 || letters.length === 0 || cleanupRailDrag.current) return;
+    const nav = e.currentTarget;
+    const { pointerId } = e;
+    e.preventDefault();
+
+    const targetBtn = (e.target as HTMLElement | null)?.closest<HTMLElement>('[data-rail-target]');
+    let lastLetter = targetBtn?.dataset.railTarget ?? letterAtClientY(nav, e.clientY);
+    if (lastLetter) {
+      setScrubLetter(lastLetter);
+      jumpToLetter(lastLetter);
+    }
+
+    const move = (ev: PointerEvent) => {
+      if (ev.pointerId !== pointerId) return;
+      const next = letterAtClientY(nav, ev.clientY);
+      if (next && next !== lastLetter) {
+        lastLetter = next;
+        setScrubLetter(next);
+        jumpToLetter(next);
+      }
+    };
+
+    const end = (ev: PointerEvent) => {
+      if (ev.pointerId !== pointerId) return;
+      cleanupRailDrag.current?.();
+      setScrubLetter(null);
+    };
+
+    window.addEventListener('pointermove', move, true);
+    window.addEventListener('pointerup', end, true);
+    window.addEventListener('pointercancel', end, true);
+    nav.addEventListener('lostpointercapture', end);
+    cleanupRailDrag.current = () => {
+      window.removeEventListener('pointermove', move, true);
+      window.removeEventListener('pointerup', end, true);
+      window.removeEventListener('pointercancel', end, true);
+      nav.removeEventListener('lostpointercapture', end);
+      cleanupRailDrag.current = null;
+    };
+    try {
+      nav.setPointerCapture(pointerId);
+    } catch {
+      // Window listeners still track the active pointer.
+    }
+  };
 
   const patch = (p: Partial<SearchQuery>) => {
     if ('text' in p || 'strong' in p) {
@@ -227,51 +345,63 @@ export function SearchPanel() {
     setResult(null);
     setProgress(null);
     try {
-      const r = !greek
-        ? targetScope === 'book' && hasCurrentBookInLang && book
-          ? await searchScope(
-              {
-                testament: 'ot',
-                edition: 'hebrew',
-                bookNum,
-                startChapter: 1,
-                endChapter: book.chapters,
-              },
-              effectiveQuery,
-              { signal: abortRef.current.signal, onProgress: setProgress },
-            )
-          : await searchTestament('ot', effectiveQuery, {
+      let r: SearchResult;
+      if (!greek) {
+        if (targetScope === 'book') {
+          const targetBook = otBooks.find((b) => b.num === selectedHebrewBookNum) ?? otBooks[0]!;
+          r = await searchScope(
+            {
+              testament: 'ot',
               edition: 'hebrew',
-              signal: abortRef.current.signal,
-              onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
-            })
-        : targetScope === 'all-greek'
-          ? await searchAllGreek(effectiveQuery, {
-              signal: abortRef.current.signal,
-              onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
-            })
-          : targetScope === 'testament'
-            ? await searchTestament(currentGreek ? testament : 'gnt', effectiveQuery, {
-                edition: lxx ? 'lxx' : 'hebrew',
-                signal: abortRef.current.signal,
-                onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
-              })
-            : book
-              ? await searchScope(
-                  {
-                    testament,
-                    edition: lxx ? 'lxx' : 'hebrew',
-                    bookNum,
-                    startChapter: 1,
-                    endChapter: book.chapters,
-                  },
-                  effectiveQuery,
-                  { signal: abortRef.current.signal, onProgress: setProgress },
-                )
-              : await searchAllGreek(effectiveQuery, {
-                  signal: abortRef.current.signal,
-                  onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
-                });
+              bookNum: targetBook.num,
+              startChapter: 1,
+              endChapter: targetBook.chapters,
+            },
+            effectiveQuery,
+            { signal: abortRef.current.signal, onProgress: setProgress },
+          );
+        } else {
+          r = await searchTestament('ot', effectiveQuery, {
+            edition: 'hebrew',
+            signal: abortRef.current.signal,
+            onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
+          });
+        }
+      } else if (targetScope === 'all-greek') {
+        r = await searchAllGreek(effectiveQuery, {
+          signal: abortRef.current.signal,
+          onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
+        });
+      } else if (targetScope === 'all-ot') {
+        r = await searchTestament('ot', effectiveQuery, {
+          edition: 'lxx',
+          signal: abortRef.current.signal,
+          onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
+        });
+      } else if (targetScope === 'all-nt') {
+        r = await searchTestament('gnt', effectiveQuery, {
+          signal: abortRef.current.signal,
+          onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
+        });
+      } else {
+        const [prefix, numStr] = selectedGreekBookKey.split(':');
+        const targetNum = Number(numStr);
+        const targetIsLxx = prefix === 'lxx';
+        const targetBook = targetIsLxx
+          ? (LXX_BOOKS.find((b) => b.num === targetNum) ?? LXX_BOOKS[0]!)
+          : (gntBooks.find((b) => b.num === targetNum) ?? gntBooks[0]!);
+        r = await searchScope(
+          {
+            testament: targetIsLxx ? 'ot' : 'gnt',
+            edition: targetIsLxx ? 'lxx' : 'hebrew',
+            bookNum: targetBook.num,
+            startChapter: 1,
+            endChapter: targetBook.chapters,
+          },
+          effectiveQuery,
+          { signal: abortRef.current.signal, onProgress: setProgress },
+        );
+      }
       setResult(r);
     } finally {
       setRunning(false);
@@ -316,38 +446,87 @@ export function SearchPanel() {
   }
 
   const scopeSelector = (
-    <div className="segmented compact" role="tablist" aria-label="Scope">
-      {hasCurrentBookInLang && book && (
+    <div className="scope-controls" role="tablist" aria-label="Scope">
+      <div className="scope-book-group">
         <button
           type="button"
           role="tab"
           aria-selected={scope === 'book'}
-          className={scope === 'book' ? 'on' : ''}
+          className={`scope-pill${scope === 'book' ? ' on' : ''}`}
           onClick={() => setScope('book')}
         >
-          All of {book.name}
+          Selected book
         </button>
-      )}
-      <button
-        type="button"
-        role="tab"
-        aria-selected={scope === 'testament'}
-        className={scope === 'testament' ? 'on' : ''}
-        onClick={() => setScope('testament')}
-      >
-        {!greek ? 'All OT' : currentGreek && lxx ? 'All OT' : 'All NT'}
-      </button>
-      {greek && (
+        {scope === 'book' && (
+          <select
+            className="scope-book-select"
+            aria-label="Book to search"
+            value={greek ? selectedGreekBookKey : String(selectedHebrewBookNum)}
+            onChange={(e) => {
+              if (greek) setSelectedGreekBookKey(e.target.value);
+              else setSelectedHebrewBookNum(Number(e.target.value));
+            }}
+          >
+            {greek ? (
+              <>
+                <optgroup label="Old Testament (LXX)">
+                  {LXX_BOOKS.map((b) => (
+                    <option key={`lxx:${b.num}`} value={`lxx:${b.num}`}>
+                      {b.name}
+                    </option>
+                  ))}
+                </optgroup>
+                <optgroup label="New Testament">
+                  {gntBooks.map((b) => (
+                    <option key={`gnt:${b.num}`} value={`gnt:${b.num}`}>
+                      {b.name}
+                    </option>
+                  ))}
+                </optgroup>
+              </>
+            ) : (
+              otBooks.map((b) => (
+                <option key={b.num} value={String(b.num)}>
+                  {b.name}
+                </option>
+              ))
+            )}
+          </select>
+        )}
+      </div>
+      <div className="segmented compact">
         <button
           type="button"
           role="tab"
-          aria-selected={scope === 'all-greek'}
-          className={scope === 'all-greek' ? 'on' : ''}
-          onClick={() => setScope('all-greek')}
+          aria-selected={scope === 'all-ot'}
+          className={scope === 'all-ot' ? 'on' : ''}
+          onClick={() => setScope('all-ot')}
         >
-          All OT/NT
+          All OT
         </button>
-      )}
+        {greek && (
+          <>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={scope === 'all-nt'}
+              className={scope === 'all-nt' ? 'on' : ''}
+              onClick={() => setScope('all-nt')}
+            >
+              All NT
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={scope === 'all-greek'}
+              className={scope === 'all-greek' ? 'on' : ''}
+              onClick={() => setScope('all-greek')}
+            >
+              All Greek OT/NT
+            </button>
+          </>
+        )}
+      </div>
     </div>
   );
 
@@ -468,6 +647,19 @@ export function SearchPanel() {
                   </label>
                 )}
               </div>
+              {greek && scope === 'all-greek' && (
+                <p className="search-scope-note">
+                  Download all books to cache in{' '}
+                  <button
+                    type="button"
+                    className="link-btn"
+                    onClick={() => openPanel('settings')}
+                  >
+                    Settings
+                  </button>{' '}
+                  to speed up search.
+                </p>
+              )}
             </>
           )}
         </div>
@@ -616,17 +808,29 @@ export function SearchPanel() {
           ) : (
             <div className="lexeme-pane">
               {letters.length > 0 && (
-                <nav className="alpha-scroller" aria-label="Jump to letter">
-                  {letters.map((letter) => (
+                <nav
+                  ref={alphaNavRef}
+                  className={`alpha-scroller${scrubLetter ? ' scrubbing' : ''}`}
+                  aria-label="Jump to letter"
+                  onPointerDown={onRailPointerDown}
+                >
+                  {railItems.map((item, idx) => (
                     <button
-                      key={letter}
+                      key={`${item.kind}:${item.target}:${idx}`}
                       type="button"
-                      className="alpha-btn"
-                      onClick={() => jumpToLetter(letter)}
+                      className={`alpha-btn${item.kind === 'dot' ? ' alpha-dot' : ''}${scrubLetter === item.target ? ' active' : ''}`}
+                      data-rail-target={item.target}
+                      aria-label={item.kind === 'dot' ? `Jump near ${item.target}` : item.label}
+                      onClick={() => jumpToLetter(item.target)}
                     >
-                      {letter}
+                      {item.label}
                     </button>
                   ))}
+                  {scrubLetter && (
+                    <div className="alpha-scrub-badge" aria-hidden="true">
+                      {scrubLetter}
+                    </div>
+                  )}
                 </nav>
               )}
               <div className="search-scroll" ref={lexemeScrollRef}>

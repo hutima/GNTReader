@@ -6,12 +6,14 @@ export type LxxEditionSuffix = 'grc1' | 'grc2';
 export type LxxWorkState = 'released' | 'staged' | 'pending' | 'blocked';
 export type LxxBlockReason = 'parser' | 'source';
 
+export type LxxTextCorrection = readonly [string, string] | readonly (readonly [string, string])[];
+
 export interface LxxReaderConfig {
   bookNum: number;
   chapters: number;
   chapterLabels?: readonly string[];
   morphologyRevision?: number;
-  textCorrections?: Readonly<Record<string, readonly [string, string]>>;
+  textCorrections?: Readonly<Record<string, LxxTextCorrection>>;
   openingTypography?: { source: string; display: string };
   /** Supply a title for a Greek book or edition without a shared Hebrew entry. */
   title?: Pick<BookInfo, 'name' | 'abbr'>;
@@ -87,7 +89,7 @@ function entry(seed: ManifestSeed): LxxManifestEntry {
   const editionSuffix = seed.work === null ? null : (seed.editionSuffix === undefined ? 'grc1' : seed.editionSuffix);
   const hasCtsFile = seed.work !== null && editionSuffix !== null;
   const filename = seed.filename ?? (hasCtsFile ? lxxSweteFilename(seed.work!, editionSuffix!) : null);
-  const swetePath = seed.swetePath ?? (hasCtsFile ? lxxSweteRepoPath(seed.work!, editionSuffix!) : null);
+  const swetePath = seed.swetePath ?? (filename ? `public/lxx/${filename}` : null);
   return {
     id: seed.id ?? `swete:${seed.work}`,
     work: seed.work,
@@ -141,10 +143,44 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
       },
     },
   }),
-  entry({ work: '002', name: 'Exodus', abbr: 'Exod', annotations: 'exodus', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 2, chapters: 40 } }),
-  entry({ work: '003', name: 'Leviticus', abbr: 'Lev', annotations: 'leviticus', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 3, chapters: 27 } }),
-  entry({ work: '004', name: 'Numbers', abbr: 'Num', annotations: 'numbers', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 4, chapters: 36 } }),
-  entry({ work: '005', name: 'Deuteronomy', abbr: 'Deut', annotations: 'deuteronomy', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 5, chapters: 34 } }),
+  entry({
+    work: '002', name: 'Exodus', abbr: 'Exod', annotations: 'exodus', state: 'staged',
+    note: 'Accessible in reader (partially reviewed).',
+    reader: {
+      bookNum: 2, chapters: 40, morphologyRevision: 3,
+      textCorrections: {
+        '34:6': [
+          ['παρῆλ- θεν', 'παρῆλθεν'],
+          ['θεὸςοἰκτείρ- μῶν', 'θεὸς οἰκτείρμων'],
+        ],
+        '34:15': ['οὕτων', 'αὐτῶν'],
+      },
+    },
+  }),
+  entry({
+    work: '003', name: 'Leviticus', abbr: 'Lev', annotations: 'leviticus', state: 'staged',
+    note: 'Accessible in reader (partially reviewed).',
+    reader: {
+      bookNum: 3, chapters: 27, morphologyRevision: 3,
+      openingTypography: { source: 'KAI', display: 'Καὶ' },
+    },
+  }),
+  entry({
+    work: '004', name: 'Numbers', abbr: 'Num', annotations: 'numbers', state: 'staged',
+    note: 'Accessible in reader (partially reviewed).',
+    reader: {
+      bookNum: 4, chapters: 36, morphologyRevision: 3,
+      openingTypography: { source: 'KAI', display: 'Καὶ' },
+    },
+  }),
+  entry({
+    work: '005', name: 'Deuteronomy', abbr: 'Deut', annotations: 'deuteronomy', state: 'staged',
+    note: 'Accessible in reader (partially reviewed).',
+    reader: {
+      bookNum: 5, chapters: 34, morphologyRevision: 3,
+      openingTypography: { source: 'OYTOI', display: 'Οὗτοι' },
+    },
+  }),
   entry({
     work: '006', name: 'Joshua', abbr: 'Josh', annotations: 'joshua-vaticanus-b', state: 'staged',
     note: 'CTS metadata names Vaticanus and Alexandrinus. Audit manuscript-specific alignment before final release.',
@@ -196,9 +232,33 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
     reader: { bookNum: 1021, chapters: 14, title: { name: 'Tobit', abbr: 'Tob' } },
   }),
   entry({ work: '023', name: '1 Maccabees', abbr: '1Macc', annotations: '1-maccabees', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 1023, chapters: 16, title: { name: '1 Maccabees', abbr: '1Macc' } } }),
-  entry({ work: '024', name: '2 Maccabees', abbr: '2Macc', annotations: '2-maccabees', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 1024, chapters: 15, title: { name: '2 Maccabees', abbr: '2Macc' } } }),
-  entry({ work: '025', name: '3 Maccabees', abbr: '3Macc', annotations: '3-maccabees', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 1025, chapters: 7, title: { name: '3 Maccabees', abbr: '3Macc' } } }),
-  entry({ work: '026', name: '4 Maccabees', abbr: '4Macc', annotations: '4-maccabees', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 1026, chapters: 18, title: { name: '4 Maccabees', abbr: '4Macc' } } }),
+  entry({
+    work: '024', name: '2 Maccabees', abbr: '2Macc', annotations: '2-maccabees', state: 'staged',
+    note: 'Accessible in reader (partially reviewed).',
+    reader: {
+      bookNum: 1024, chapters: 15, morphologyRevision: 3,
+      openingTypography: { source: 'A ΤΟΙΣ', display: 'Τοῖς' },
+      title: { name: '2 Maccabees', abbr: '2Macc' },
+    },
+  }),
+  entry({
+    work: '025', name: '3 Maccabees', abbr: '3Macc', annotations: '3-maccabees', state: 'staged',
+    note: 'Accessible in reader (partially reviewed).',
+    reader: {
+      bookNum: 1025, chapters: 7, morphologyRevision: 3,
+      openingTypography: { source: 'Ο ΔΕ', display: 'Ὁ δὲ' },
+      title: { name: '3 Maccabees', abbr: '3Macc' },
+    },
+  }),
+  entry({
+    work: '026', name: '4 Maccabees', abbr: '4Macc', annotations: '4-maccabees', state: 'staged',
+    note: 'Accessible in reader (partially reviewed).',
+    reader: {
+      bookNum: 1026, chapters: 18, morphologyRevision: 3,
+      openingTypography: { source: 'ΦIΔΟΣOΦΩΤΑΤΟΝ', display: 'Φιλοσοφώτατον' },
+      title: { name: '4 Maccabees', abbr: '4Macc' },
+    },
+  }),
   entry({
     work: '027', name: 'Psalms', abbr: 'Ps', annotations: 'psalms-lxx',
     state: 'released', brentonCode: 'PSA',
@@ -258,7 +318,10 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
   entry({
     work: '039', name: 'Joel', abbr: 'Joel', annotations: 'joel', state: 'staged',
     note: 'Preserve the three Swete chapter labels. Review the Hebrew chapter boundaries separately.',
-    reader: { bookNum: 29, chapters: 3 },
+    reader: {
+      bookNum: 29, chapters: 3, morphologyRevision: 3,
+      openingTypography: { source: 'ΛΟΓΟΣ ΟΣ', display: 'Λόγος' },
+    },
   }),
   entry({ work: '040', name: 'Obadiah', abbr: 'Obad', annotations: 'obadiah', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 31, chapters: 1 } }),
   entry({
@@ -388,7 +451,14 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
       },
     },
   }),
-  entry({ work: '051', name: 'Lamentations', abbr: 'Lam', annotations: 'lamentations', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 25, chapters: 5 } }),
+  entry({
+    work: '051', name: 'Lamentations', abbr: 'Lam', annotations: 'lamentations', state: 'staged',
+    note: 'Accessible in reader (partially reviewed).',
+    reader: {
+      bookNum: 25, chapters: 5, morphologyRevision: 3,
+      openingTypography: { source: 'Ἄλεφ.Πῶς', display: 'Ἄλεφ. Πῶς' },
+    },
+  }),
   entry({
     work: '052', name: 'Letter of Jeremiah', abbr: 'EpJer', annotations: 'letter-of-jeremiah',
     state: 'staged',
@@ -398,8 +468,24 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
   entry({ work: '053', name: 'Ezekiel', abbr: 'Ezek', annotations: 'ezekiel', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 26, chapters: 48 } }),
   entry({ work: '054', name: 'Susanna (Old Greek)', abbr: 'Sus-OG', annotations: 'susanna', state: 'staged', note: 'Separate Old Greek work.', reader: { bookNum: 1054, chapters: 1, title: { name: 'Susanna (Old Greek)', abbr: 'Sus-OG' } } }),
   entry({ work: '055', name: 'Susanna (Theodotion)', abbr: 'Sus-Th', annotations: 'susanna-theodotion', state: 'staged', note: 'Separate Theodotion work.', reader: { bookNum: 1055, chapters: 1, title: { name: 'Susanna (Theodotion)', abbr: 'Sus-Th' } } }),
-  entry({ work: '056', name: 'Daniel (Old Greek)', abbr: 'Dan-OG', annotations: 'daniel', state: 'staged', note: 'Separate Old Greek work.', reader: { bookNum: 1056, chapters: 12, title: { name: 'Daniel (Old Greek)', abbr: 'Dan-OG' } } }),
-  entry({ work: '057', name: 'Daniel (Theodotion)', abbr: 'Dan-Th', annotations: 'daniel-theodotion', state: 'staged', note: 'Separate Theodotion work.', reader: { bookNum: 1057, chapters: 12, title: { name: 'Daniel (Theodotion)', abbr: 'Dan-Th' } } }),
+  entry({
+    work: '056', name: 'Daniel (Old Greek)', abbr: 'Dan-OG', annotations: 'daniel', state: 'staged',
+    note: 'Separate Old Greek work.',
+    reader: {
+      bookNum: 1056, chapters: 12, morphologyRevision: 3,
+      openingTypography: { source: 'ΕΙΙΙ', display: 'Ἐπὶ' },
+      title: { name: 'Daniel (Old Greek)', abbr: 'Dan-OG' },
+    },
+  }),
+  entry({
+    work: '057', name: 'Daniel (Theodotion)', abbr: 'Dan-Th', annotations: 'daniel-theodotion', state: 'staged',
+    note: 'Separate Theodotion work.',
+    reader: {
+      bookNum: 1057, chapters: 12, morphologyRevision: 3,
+      openingTypography: { source: 'En', display: 'Ἐν' },
+      title: { name: 'Daniel (Theodotion)', abbr: 'Dan-Th' },
+    },
+  }),
   entry({ work: '058', name: 'Bel and the Dragon (Old Greek)', abbr: 'Bel-OG', annotations: 'bel-and-the-dragon', state: 'staged', note: 'Separate Old Greek work.', reader: { bookNum: 1058, chapters: 1, title: { name: 'Bel and the Dragon (Old Greek)', abbr: 'Bel-OG' } } }),
   entry({ work: '059', name: 'Bel and the Dragon (Theodotion)', abbr: 'Bel-Th', annotations: 'bel-and-the-dragon-theodotion', state: 'staged', note: 'Separate Theodotion work.', reader: { bookNum: 1059, chapters: 1, title: { name: 'Bel and the Dragon (Theodotion)', abbr: 'Bel-Th' } } }),
   entry({
