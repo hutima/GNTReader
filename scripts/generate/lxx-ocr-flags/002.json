@@ -1258,5 +1258,419 @@
     "suggest": "ἀπὸ",
     "note": "Incorrect accent and breathing.",
     "batchId": "002_b0002"
+  },
+  {
+    "sentenceId": 425,
+    "chapterLabel": "12",
+    "w": 12,
+    "surface": "Ο",
+    "suggest": "Ὁ",
+    "note": "Missing breathing.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 426,
+    "chapterLabel": "12",
+    "w": 1,
+    "surface": "λήλησον",
+    "suggest": "λάλησον",
+    "note": "Corrupted imperative of λαλέω.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 427,
+    "chapterLabel": "12",
+    "w": 7,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 432,
+    "chapterLabel": "12",
+    "w": 11,
+    "surface": "στακαι",
+    "suggest": "σταθμῶν",
+    "note": "First part of corrupted σταθμῶν.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 442,
+    "chapterLabel": "12",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted future of εἰμί.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 444,
+    "chapterLabel": "12",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted future of εἰμί.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 447,
+    "chapterLabel": "12",
+    "w": 19,
+    "surface": "ἡμέας",
+    "suggest": "ἡμέρας",
+    "note": "Missing rho in genitive of ἡμέρα.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 452,
+    "chapterLabel": "12",
+    "w": 20,
+    "surface": "ἴως",
+    "suggest": "ἕως",
+    "note": "Corrupted spelling of ἕως.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 454,
+    "chapterLabel": "12",
+    "w": 13,
+    "surface": "ἔν",
+    "suggest": "ἐν",
+    "note": "Incorrect accent on preposition.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 457,
+    "chapterLabel": "12",
+    "w": 1,
+    "surface": "λήμΨεσθε",
+    "suggest": "λήμψεσθε",
+    "note": "Unexpected capital Ψ.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 458,
+    "chapterLabel": "12",
+    "w": 4,
+    "surface": "ἐξ",
+    "suggest": "ἐξελεύσεσθε ἕκαστος",
+    "note": "Context indicates a missing verb before ἕκαστος; surface ἐξ is incomplete.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 462,
+    "chapterLabel": "12",
+    "w": 8,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Relative pronoun requires rough breathing and grave accent.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 463,
+    "chapterLabel": "12",
+    "w": 11,
+    "surface": "λάτρια",
+    "suggest": "λατρεία",
+    "note": "Corrupted spelling of λατρεία.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 468,
+    "chapterLabel": "12",
+    "w": 18,
+    "surface": "πάση",
+    "suggest": "πάσῃ",
+    "note": "Missing iota subscript.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 475,
+    "chapterLabel": "12",
+    "w": 39,
+    "surface": "ἱματισ",
+    "suggest": "ἱματισμόν",
+    "note": "Word split across tokens 39–40.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 479,
+    "chapterLabel": "12",
+    "w": 2,
+    "surface": "νανέβη",
+    "suggest": "ἀνέβη",
+    "note": "Duplicated initial ν.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 479,
+    "chapterLabel": "12",
+    "w": 5,
+    "surface": "πρόβάτα",
+    "suggest": "πρόβατα",
+    "note": "Extra accent.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 488,
+    "chapterLabel": "12",
+    "w": 6,
+    "surface": "περιτεμεις",
+    "suggest": "περιτεμεῖς",
+    "note": "Missing circumflex in future verb.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 490,
+    "chapterLabel": "12",
+    "w": 13,
+    "surface": "ἵξω",
+    "suggest": "ἔξω",
+    "note": "Context requires ἔξω, outside.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 492,
+    "chapterLabel": "12",
+    "w": 7,
+    "surface": "προσήλντος",
+    "suggest": "προσήλυτος",
+    "note": "Corrupted noun for a proselyte.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 493,
+    "chapterLabel": "12",
+    "w": 3,
+    "surface": "προσελεύιματιοις",
+    "suggest": "προσελεύσεται",
+    "note": "Corrupted future of προσέρχομαι.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 495,
+    "chapterLabel": "12",
+    "w": 5,
+    "surface": "ἐνχωρίῳ",
+    "suggest": "ἐγχωρίῳ",
+    "note": "Incorrect nasal spelling.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 495,
+    "chapterLabel": "12",
+    "w": 9,
+    "surface": "π",
+    "suggest": "προσηλύτῳ",
+    "note": "Word split across tokens 9–10.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 495,
+    "chapterLabel": "12",
+    "w": 12,
+    "surface": "ὑμὶν",
+    "suggest": "ὑμῖν",
+    "note": "Incorrect accent.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 496,
+    "chapterLabel": "12",
+    "w": 5,
+    "surface": "Ισ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Proper name split across tokens 5–6.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 497,
+    "chapterLabel": "12",
+    "w": 11,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 500,
+    "chapterLabel": "13",
+    "w": 12,
+    "surface": "ἧ",
+    "suggest": "ᾗ",
+    "note": "Relative pronoun requires iota subscript.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 504,
+    "chapterLabel": "13",
+    "w": 19,
+    "surface": "εὐαίων",
+    "suggest": "Εὐαίων",
+    "note": "Proper ethnic name requires initial capital.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 504,
+    "chapterLabel": "13",
+    "w": 21,
+    "surface": "Αμορραίων",
+    "suggest": "Ἀμορραίων",
+    "note": "Missing initial breathing.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 504,
+    "chapterLabel": "13",
+    "w": 28,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 505,
+    "chapterLabel": "13",
+    "w": 4,
+    "surface": "ἄςυμα",
+    "suggest": "ἄζυμα",
+    "note": "Misrecognized ζ as ς.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 514,
+    "chapterLabel": "13",
+    "w": 2,
+    "surface": "πρωτώ",
+    "suggest": "πρωτότοκον",
+    "note": "Word split across tokens 2–3.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 517,
+    "chapterLabel": "13",
+    "w": 16,
+    "surface": "ἕς",
+    "suggest": "ἕως",
+    "note": "Missing omega in ἕως.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 520,
+    "chapterLabel": "13",
+    "w": 1,
+    "surface": "Ὣς",
+    "suggest": "Ὡς",
+    "note": "Incorrect breathing and accent on conjunction.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 524,
+    "chapterLabel": "13",
+    "w": 6,
+    "surface": "ἸωσὴΦ",
+    "suggest": "Ἰωσὴφ",
+    "note": "Unexpected capital Φ.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 526,
+    "chapterLabel": "13",
+    "w": 8,
+    "surface": "ἐστρατο",
+    "suggest": "ἐστρατοπέδευσαν",
+    "note": "Word split across tokens 8–9.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 526,
+    "chapterLabel": "13",
+    "w": 14,
+    "surface": "ἰρημον",
+    "suggest": "ἔρημον",
+    "note": "Corrupted spelling and accent.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 528,
+    "chapterLabel": "13",
+    "w": 5,
+    "surface": "οτύλος",
+    "suggest": "στῦλος",
+    "note": "Corrupted στῦλος.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 528,
+    "chapterLabel": "13",
+    "w": 11,
+    "surface": "ατύλος",
+    "suggest": "στῦλος",
+    "note": "Corrupted στῦλος.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 529,
+    "chapterLabel": "14",
+    "w": 16,
+    "surface": "ἐπαύλεως",
+    "suggest": "ἐπαύλεως",
+    "note": "",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 529,
+    "chapterLabel": "14",
+    "w": 27,
+    "surface": "Βεελσεπφών",
+    "suggest": "Βεελσεπφών",
+    "note": "",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 537,
+    "chapterLabel": "14",
+    "w": 21,
+    "surface": "ἐξαποστἑλͅαι",
+    "suggest": "ἐξαποστεῖλαι",
+    "note": "Corrupted infinitive of ἐξαποστέλλω.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 542,
+    "chapterLabel": "14",
+    "w": 21,
+    "surface": "εελσεπφών",
+    "suggest": "Βεελσεπφών",
+    "note": "Missing initial Β and breathing.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 544,
+    "chapterLabel": "14",
+    "w": 12,
+    "surface": "ἐστρατο",
+    "suggest": "ἐστρατοπέδευσαν",
+    "note": "Word split across tokens 12–13.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 545,
+    "chapterLabel": "14",
+    "w": 5,
+    "surface": "Ἰσπαὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Misrecognized ρ as π.",
+    "batchId": "002_b0003"
+  },
+  {
+    "sentenceId": 550,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "εῖπεν",
+    "suggest": "εἶπεν",
+    "note": "Missing initial breathing.",
+    "batchId": "002_b0003"
   }
 ]
