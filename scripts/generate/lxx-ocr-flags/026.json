@@ -16,5 +16,95 @@
     "suggest": "μιαροφαγῆσαι",
     "note": "Spelling agrees with lemma μιαροφαγέω.",
     "batchId": "026_b0000"
+  },
+  {
+    "sentenceId": 126,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "μιεροφαγήσαιμεν",
+    "suggest": "μιαροφαγήσαιμεν",
+    "note": "Vowel spelling.",
+    "batchId": "026_b0001"
+  },
+  {
+    "sentenceId": 132,
+    "chapterLabel": "5",
+    "w": 3,
+    "surface": "μιεροφαγοῦμεν",
+    "suggest": "μιαροφαγοῦμεν",
+    "note": "Vowel spelling.",
+    "batchId": "026_b0001"
+  },
+  {
+    "sentenceId": 135,
+    "chapterLabel": "5",
+    "w": 15,
+    "surface": "μιεροφαγίᾳ",
+    "suggest": "μιαροφαγίᾳ",
+    "note": "Vowel spelling.",
+    "batchId": "026_b0001"
+  },
+  {
+    "sentenceId": 152,
+    "chapterLabel": "6",
+    "w": 14,
+    "surface": "ἐξανίσταυτο",
+    "suggest": "ἐξανίστατο",
+    "note": "Malformed imperfect middle form.",
+    "batchId": "026_b0001"
+  },
+  {
+    "sentenceId": 155,
+    "chapterLabel": "6",
+    "w": 12,
+    "surface": "συνπαθείᾳ",
+    "suggest": "συμπαθείᾳ",
+    "note": "Assimilated prefix spelling.",
+    "batchId": "026_b0001"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "6",
+    "w": 58,
+    "surface": "μιεροφαγίας",
+    "suggest": "μιαροφαγίας",
+    "note": "Vowel spelling.",
+    "batchId": "026_b0001"
+  },
+  {
+    "sentenceId": 236,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "μμστισταί",
+    "suggest": "μαστισταί",
+    "note": "Malformed noun for scourgers.",
+    "batchId": "026_b0001"
+  },
+  {
+    "sentenceId": 236,
+    "chapterLabel": "9",
+    "w": 15,
+    "surface": "χεῦρας",
+    "suggest": "χεῖρας",
+    "note": "Accusative plural of χείρ.",
+    "batchId": "026_b0001"
+  },
+  {
+    "sentenceId": 239,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "μιερώτατε",
+    "suggest": "μιαρώτατε",
+    "note": "Vowel spelling.",
+    "batchId": "026_b0001"
+  },
+  {
+    "sentenceId": 240,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "ἀπαλλαγὴς",
+    "suggest": "ἀπαλλαγῇς",
+    "note": "Subjunctive passive after ὅπως.",
+    "batchId": "026_b0001"
   }
 ]

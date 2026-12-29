@@ -205,5 +205,122 @@
     "w": 1,
     "surface": "φαλμὸς",
     "suggest": "ψαλμὸς"
+  },
+  {
+    "sentenceId": 239,
+    "chapterLabel": "13",
+    "batchId": "027_b0001",
+    "note": "Imperfect of εἰμί requires smooth breathing and circumflex.",
+    "w": 6,
+    "surface": "ἣν",
+    "suggest": "ἦν"
+  },
+  {
+    "sentenceId": 264,
+    "chapterLabel": "15",
+    "batchId": "027_b0001",
+    "note": "The prefix ἐν- assimilates to ἐγ- before κ.",
+    "w": 3,
+    "surface": "ἐνκαταλείψεις",
+    "suggest": "ἐγκαταλείψεις"
+  },
+  {
+    "sentenceId": 276,
+    "chapterLabel": "16",
+    "batchId": "027_b0001",
+    "note": "Likely OCR confusion of ν with υ in the imperative κλῖνον.",
+    "w": 1,
+    "surface": "κλῖυον",
+    "suggest": "κλῖνον"
+  },
+  {
+    "sentenceId": 276,
+    "chapterLabel": "16",
+    "batchId": "027_b0001",
+    "note": "Missing accent.",
+    "w": 9,
+    "surface": "ῥηματων",
+    "suggest": "ῥημάτων"
+  },
+  {
+    "sentenceId": 288,
+    "chapterLabel": "17",
+    "batchId": "027_b0001",
+    "note": "Incorrect breathing and accent in the proper name.",
+    "w": 5,
+    "surface": "Δαυεἰδ",
+    "suggest": "Δαυείδ"
+  },
+  {
+    "sentenceId": 306,
+    "chapterLabel": "17",
+    "batchId": "027_b0001",
+    "note": "The prefix ἐν- assimilates to ἐμ- before π.",
+    "w": 18,
+    "surface": "ἐνπνεύσεως",
+    "suggest": "ἐμπνεύσεως"
+  },
+  {
+    "sentenceId": 306,
+    "chapterLabel": "17",
+    "batchId": "027_b0001",
+    "note": "Genitive of ὀργή is expected in πνεύματος ὀργῆς σου.",
+    "w": 20,
+    "surface": "ἀργῆς",
+    "suggest": "ὀργῆς"
+  },
+  {
+    "sentenceId": 330,
+    "chapterLabel": "17",
+    "batchId": "027_b0001",
+    "note": "Missing accent in the aorist indicative.",
+    "w": 9,
+    "surface": "ἠσθενησαν",
+    "suggest": "ἠσθένησαν"
+  },
+  {
+    "sentenceId": 346,
+    "chapterLabel": "18",
+    "batchId": "027_b0001",
+    "note": "Missing initial ε in the preposition εἰς.",
+    "w": 1,
+    "surface": "ἰς",
+    "suggest": "Εἰς"
+  },
+  {
+    "sentenceId": 347,
+    "chapterLabel": "18",
+    "batchId": "027_b0001",
+    "note": "Likely OCR insertion of ε in the proper name.",
+    "w": 3,
+    "surface": "Δαυείδ",
+    "suggest": "Δαυίδ"
+  },
+  {
+    "sentenceId": 369,
+    "chapterLabel": "19",
+    "batchId": "027_b0001",
+    "note": "Likely OCR insertion of ε in the proper name.",
+    "w": 3,
+    "surface": "Δαυείδ",
+    "suggest": "Δαυίδ"
+  },
+  {
+    "sentenceId": 383,
+    "chapterLabel": "20",
+    "batchId": "027_b0001",
+    "note": "Likely OCR insertion of ε in the proper name.",
+    "w": 3,
+    "surface": "Δαυείδ",
+    "suggest": "Δαυίδ"
+  },
+  {
+    "sentenceId": 390,
+    "chapterLabel": "20",
+    "batchId": "027_b0001",
+    "note": "Missing accent on the accusative pronoun.",
+    "w": 14,
+    "surface": "αὐτον",
+    "suggest": "αὐτόν"
   }
 ]
