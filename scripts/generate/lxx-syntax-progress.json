@@ -2873,7 +2873,7 @@
     },
     "active_workers": [],
     "orchestrator": "codex-25946-a41518",
-    "updated_utc": "2026-12-29T23:29:24+00:00",
+    "updated_utc": "2026-12-29T23:29:50+00:00",
     "stage": "OCR before syntax from 024"
   },
   "ocr_review": {
@@ -2896,7 +2896,7 @@
       "026"
     ],
     "flags_reviewed": 4491,
-    "corrections_applied": 574,
+    "corrections_applied": 833,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
     "remaining_unreviewed_flags": {
@@ -2979,11 +2979,6 @@
         "fix": 123,
         "keep": 34,
         "uncertain": 5
-      },
-      "026": {
-        "fix": 275,
-        "keep": 29,
-        "uncertain": 10
       }
     },
     "prior_review_budget_cap": 500000,
@@ -3164,6 +3159,18 @@
           "uncertain": 3
         },
         "post_tag_flags": 11
+      },
+      "026": {
+        "words": 7878,
+        "batches": 4,
+        "applied": 259,
+        "verses": 167,
+        "rejected": 2,
+        "review_counts": {
+          "fix": 275,
+          "keep": 29,
+          "uncertain": 10
+        }
       }
     }
   },
@@ -3345,7 +3352,7 @@
         "026"
       ],
       "est_batches": 4,
-      "est_words": 7892
+      "est_words": 7878
     },
     {
       "works": [

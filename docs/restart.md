@@ -130,7 +130,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-29T23:29:24+00:00 by codex-25946-a41518. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
+Updated 2026-12-29T23:29:50+00:00 by codex-25946-a41518. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
 
 | Orchestrator | Worker | Task | Batch | Started (UTC) | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -142,7 +142,7 @@ Updated 2026-12-29T23:29:24+00:00 by codex-25946-a41518. Check local claims in `
 - `gpt-6-luna` via Codex CLI. Slice spends 177,630 + 220,011 + 171,112 + 195,650 + 177,576 + 188,191 + 189,517 + 191,553 + 124,872 + 83,600 + 108,991 + 116,151 + 114,157 + 145,244 + 137,882 + 147,968 + 105,882 + 151,782 + 142,906 + 133,201 + 152,157 + 152,278 + 131,384 + 206,645 + 185,868 + 113,426 + 128,882 + 223,007 + 161,875 + 194,819 + 207,200 + 177,251 + 162,033 + 166,822 + 126,844 + 213,080 + 241,601 + 175,486 + 172,927 + 141,353 + 116,385 + 236,506 + 235,076 + 222,544 + 20,552 + 182,099 + 223,004 + 175,101 + 210,976 + 205,998 + 161,807 + 76,421 + 82,696 + 73,527 = **8,681,506** tokens (no session cap). 112 retries, 58 fallbacks, 2946 new OCR flags.
 - OCR used 3,253,449 tokens for 3,991 reviewed flags, plus 75,699 words screened. Review decisions are tracked. Older correction candidates await application and retagging.
 - Uncapped session, slice 54 (2 worker results recorded). Partial: none. Unstarted: 33. Next: 026_b0000, 026_b0001. Next-session default cap = 6,945,204.
-- Completion rate 352,922 / 598,246 words (59.0%), 24/57 books.
+- Completion rate 352,922 / 598,232 words (59.0%), 24/57 books.
 
 ### Previous session (2026-12-29, Flash)
 - **Syntax session spend:** `1,928,627 / 2,000,000` tokens (`96.4%` of cap; `014` complete `1,143,677` + `015` slices 1–3 `b0000`–`b0005`: `255,104 + 257,370 + 272,476` = `784,950` [`418,659` in / `366,291` out], `4` retries, `0` fallbacks, `288` OCR flags). Stopped cleanly before `015` `b0006`–`b0007` (`71,373` remaining < `135k` per-batch estimate).
@@ -172,9 +172,9 @@ Updated 2026-12-29T23:29:24+00:00 by codex-25946-a41518. Check local claims in `
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4. Prepared 024 (91 applied), 025 (25 applied). Older scans 001 17/17, 002 9/12. Unscanned older works 003, 004, 005, 006, 008, 010, 011, 012, 041. Check active claims before assigning the next missing batch.
+- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied). Older scans 001 17/17, 002 9/12. Unscanned older works 003, 004, 005, 006, 008, 010, 011, 012, 041. Check active claims before assigning the next missing batch.
 - **Partial** none. Resume 026_b0000, 026_b0001. A fresh clone starts partial books at b0000.
-- **Pending** 33 books including 33 unstarted, 245,324 words in total. Local cache leaves 137 batches / 245,324 words to tag.
+- **Pending** 33 books including 33 unstarted, 245,310 words in total. Local cache leaves 137 batches / 245,310 words to tag.
 - **OCR backlog** 485 unreviewed flags across 024 (21), 025 (11), 002 (453). Partial books have raw flag counts. Retag queue has 106 sentences for 013 and 187 for 014.
 - **Pre-packed restart schedule** 11 waves in `scripts/generate/lxx-syntax-progress.json`.
 
