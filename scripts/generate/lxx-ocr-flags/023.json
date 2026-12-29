@@ -1051,5 +1051,230 @@
     "suggest": "ἦν",
     "note": "Copula breathing and accent.",
     "batchId": "023_b0005"
+  },
+  {
+    "sentenceId": 793,
+    "chapterLabel": "11",
+    "w": 20,
+    "surface": "συνμίσγειν",
+    "suggest": "συμμίσγειν",
+    "note": "Assimilation of ν before μ.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 801,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "εύδόκησεν",
+    "suggest": "εὐδόκησεν",
+    "note": "Incorrect initial breathing.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 804,
+    "chapterLabel": "11",
+    "w": 1,
+    "surface": "θστάκαμεν",
+    "suggest": "ἑστάκαμεν",
+    "note": "Initial theta appears to replace the breathing and epsilon.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 807,
+    "chapterLabel": "11",
+    "w": 17,
+    "surface": "ἡμίν",
+    "suggest": "ἡμῖν",
+    "note": "Incorrect accent.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 810,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "ἴδεν",
+    "suggest": "εἶδεν",
+    "note": "Likely OCR spelling of the aorist of ὁράω.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "ἀπἡγγειλαν",
+    "suggest": "ἀπήγγειλαν",
+    "note": "Misplaced breathing in the verb.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 820,
+    "chapterLabel": "11",
+    "w": 12,
+    "surface": "ἤλθοσαν",
+    "suggest": "ἦλθοσαν",
+    "note": "Incorrect accent on augmented verb.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 820,
+    "chapterLabel": "11",
+    "w": 15,
+    "surface": "βασιλέι",
+    "suggest": "βασιλεῖ",
+    "note": "Incorrect dative accentuation.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 822,
+    "chapterLabel": "11",
+    "w": 16,
+    "surface": "δῆς",
+    "suggest": "τῆς",
+    "note": "Likely OCR substitution of delta for tau.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 826,
+    "chapterLabel": "11",
+    "w": 6,
+    "surface": "ἐλάβοσαν",
+    "suggest": "ἔλαβον",
+    "note": "Likely corrupted third plural aorist.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 829,
+    "chapterLabel": "11",
+    "w": 14,
+    "surface": "βασιλειᾳ",
+    "suggest": "βασιλείᾳ",
+    "note": "Missing accent and iota subscript.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 837,
+    "chapterLabel": "11",
+    "w": 6,
+    "surface": "Ἰωνάθα",
+    "suggest": "Ἰωνάθα",
+    "note": "Accent normalization.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 837,
+    "chapterLabel": "11",
+    "w": 8,
+    "surface": "Ἵστημί",
+    "suggest": "ἵστημί",
+    "note": "Incorrect capitalization and accent.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 837,
+    "chapterLabel": "11",
+    "w": 18,
+    "surface": "νομῶον",
+    "suggest": "νομῶν",
+    "note": "Extra omicron in genitive plural.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 837,
+    "chapterLabel": "11",
+    "w": 20,
+    "surface": "εἶυαί",
+    "suggest": "εἶναί",
+    "note": "Nu misrecognized as upsilon.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 859,
+    "chapterLabel": "11",
+    "w": 31,
+    "surface": "ἡμἐρᾳ",
+    "suggest": "ἡμέρᾳ",
+    "note": "Incorrect accent placement and breathing.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 860,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "ἐπέστρέψεν",
+    "suggest": "ἐπέστρεψεν",
+    "note": "Double accent.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 863,
+    "chapterLabel": "12",
+    "w": 4,
+    "surface": "Ρώμην",
+    "suggest": "Ῥώμην",
+    "note": "Missing initial breathing.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 892,
+    "chapterLabel": "12",
+    "w": 7,
+    "surface": "ἐκατελαβεν",
+    "suggest": "κατέλαβεν",
+    "note": "Likely duplicated augment and missing accent.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 894,
+    "chapterLabel": "12",
+    "w": 3,
+    "surface": "ᾖλθεν",
+    "suggest": "ἦλθεν",
+    "note": "Incorrect iota subscript.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 897,
+    "chapterLabel": "12",
+    "w": 5,
+    "surface": "ξεκκλησίασεν",
+    "suggest": "ἐξεκκλησίασεν",
+    "note": "Likely missing initial epsilon.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 901,
+    "chapterLabel": "12",
+    "w": 19,
+    "surface": "συλλαββεῖν",
+    "suggest": "συλλαβεῖν",
+    "note": "Doubled beta.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 907,
+    "chapterLabel": "12",
+    "w": 14,
+    "surface": "οἴτιωες",
+    "suggest": "οἵτινες",
+    "note": "Omega appears in place of nu.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 923,
+    "chapterLabel": "12",
+    "w": 3,
+    "surface": "πολεμήσωμενν",
+    "suggest": "πολεμήσωμεν",
+    "note": "Duplicated final nu.",
+    "batchId": "023_b0006"
+  },
+  {
+    "sentenceId": 923,
+    "chapterLabel": "12",
+    "w": 8,
+    "surface": "ἀνθρόπων",
+    "suggest": "ἀνθρώπων",
+    "note": "Incorrect accent.",
+    "batchId": "023_b0006"
   }
 ]

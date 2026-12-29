@@ -997,5 +997,68 @@
     "w": 1,
     "surface": "Ο",
     "suggest": "Ὁ"
+  },
+  {
+    "sentenceId": 546,
+    "chapterLabel": "14",
+    "batchId": "024_b0005",
+    "note": "Missing diaeresis.",
+    "w": 11,
+    "surface": "Ἰουδαισμοῦ",
+    "suggest": "Ἰουδαϊσμοῦ"
+  },
+  {
+    "sentenceId": 546,
+    "chapterLabel": "14",
+    "batchId": "024_b0005",
+    "note": "Missing diaeresis.",
+    "w": 18,
+    "surface": "Ἰουδαισμοῦ",
+    "suggest": "Ἰουδαϊσμοῦ"
+  },
+  {
+    "sentenceId": 549,
+    "chapterLabel": "14",
+    "batchId": "024_b0005",
+    "note": "Unexpected μ before πτ; compare supplied lemma.",
+    "w": 21,
+    "surface": "περικατάλημπτος",
+    "suggest": "περικατάληπτος"
+  },
+  {
+    "sentenceId": 551,
+    "chapterLabel": "14",
+    "batchId": "024_b0005",
+    "note": "Likely ι/υ confusion in the participle.",
+    "w": 5,
+    "surface": "κατευθικτήσας",
+    "suggest": "κατευθυκτήσας"
+  },
+  {
+    "sentenceId": 566,
+    "chapterLabel": "15",
+    "batchId": "024_b0005",
+    "note": "Likely missing ει in the accusative of ἀσφάλεια.",
+    "w": 10,
+    "surface": "ἀσφαλίαν",
+    "suggest": "ἀσφάλειαν"
+  },
+  {
+    "sentenceId": 588,
+    "chapterLabel": "15",
+    "batchId": "024_b0005",
+    "note": "Likely ε/α confusion in μιαρός.",
+    "w": 5,
+    "surface": "μιεροῦ",
+    "suggest": "μιαροῦ"
+  },
+  {
+    "sentenceId": 592,
+    "chapterLabel": "15",
+    "batchId": "024_b0005",
+    "note": "Missing diaeresis indicating separate vowels.",
+    "w": 18,
+    "surface": "Μαρδοχαικῆς",
+    "suggest": "Μαρδοχαϊκῆς"
   }
 ]
