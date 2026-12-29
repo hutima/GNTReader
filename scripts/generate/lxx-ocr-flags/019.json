@@ -178,5 +178,248 @@
     "suggest": "πράγματα",
     "note": "Continuation of split word.",
     "batchId": "019_b0000"
+  },
+  {
+    "sentenceId": 130,
+    "chapterLabel": "4",
+    "w": 23,
+    "surface": "Κὐριε",
+    "suggest": "Κύριε",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 131,
+    "chapterLabel": "4",
+    "w": 13,
+    "surface": "αὐτόῶν",
+    "suggest": "αὐτῶν",
+    "note": "Malformed genitive pronoun.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 132,
+    "chapterLabel": "4",
+    "w": 22,
+    "surface": "στενοχαορίας",
+    "suggest": "στενοχωρίας",
+    "note": "Likely misspelling of στενοχωρίας.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 136,
+    "chapterLabel": "4",
+    "w": 2,
+    "surface": "κἰνδυνός",
+    "suggest": "κίνδυνός",
+    "note": "Incorrect breathing and accentuation.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 136,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "χερί",
+    "suggest": "χειρί",
+    "note": "Missing iota in dative of χείρ.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 137,
+    "chapterLabel": "4",
+    "w": 2,
+    "surface": "δκουον",
+    "suggest": "ἤκουον",
+    "note": "Likely OCR corruption of ἤκουον.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 137,
+    "chapterLabel": "4",
+    "w": 33,
+    "surface": "ἐποί",
+    "suggest": "ἐποίησας",
+    "note": "Split verbal form with following word.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 137,
+    "chapterLabel": "4",
+    "w": 34,
+    "surface": "ησας",
+    "suggest": "ἐποίησας",
+    "note": "Continuation of split verbal form.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 143,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "παραδιγμάτισον",
+    "suggest": "παραδειγμάτισον",
+    "note": "Likely missing epsilon in verbal stem.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 157,
+    "chapterLabel": "4",
+    "w": 21,
+    "surface": "λίθων",
+    "suggest": "λίθων",
+    "note": "Nonstandard accent encoding.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "πρόσαωπον",
+    "suggest": "πρόσωπον",
+    "note": "Extra alpha.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "πεπυραομένον",
+    "suggest": "πεπυρωμένον",
+    "note": "Likely OCR corruption of perfect participle.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 159,
+    "chapterLabel": "4",
+    "w": 10,
+    "surface": "ἐυ",
+    "suggest": "ἐν",
+    "note": "Likely nu misread as upsilon.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 162,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "ἐοτὰ",
+    "suggest": "ἐστιν",
+    "note": "Malformed verb; likely copula.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 178,
+    "chapterLabel": "5",
+    "w": 3,
+    "surface": "Γὸ",
+    "suggest": "Τὸ",
+    "note": "Gamma likely misread for tau.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 183,
+    "chapterLabel": "5",
+    "w": 17,
+    "surface": "ἐμέκαὶ",
+    "suggest": "ἐμέ καὶ",
+    "note": "Merged pronoun and conjunction.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 189,
+    "chapterLabel": "6",
+    "w": 1,
+    "surface": "εὗρευ",
+    "suggest": "εὗρεν",
+    "note": "Likely final nu misread as upsilon.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 189,
+    "chapterLabel": "6",
+    "w": 25,
+    "surface": "ἐπιβαλεῖλ",
+    "suggest": "ἐπιβαλεῖν",
+    "note": "Infinitive final nu misread as lambda.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 190,
+    "chapterLabel": "6",
+    "w": 11,
+    "surface": "Μαρδοχαίηῳ",
+    "suggest": "Μαρδοχαίῳ",
+    "note": "Extra eta.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 195,
+    "chapterLabel": "6",
+    "w": 6,
+    "surface": "βασλέως",
+    "suggest": "βασιλέως",
+    "note": "Missing iota.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 202,
+    "chapterLabel": "6",
+    "w": 10,
+    "surface": "ἐστόλμσεν",
+    "suggest": "ἐστόλισεν",
+    "note": "Malformed verb, likely aorist of στολίζω.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 208,
+    "chapterLabel": "6",
+    "w": 15,
+    "surface": "Ἐσθῆήρ",
+    "suggest": "Ἐσθήρ",
+    "note": "Duplicated accented vowel.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "7",
+    "w": 1,
+    "surface": "Ἑἰσῆλθεν",
+    "suggest": "Εἰσῆλθεν",
+    "note": "Duplicated initial vowel and breathing.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "7",
+    "w": 7,
+    "surface": "συνπιεῖν",
+    "suggest": "συμπιεῖν",
+    "note": "Expected nasal assimilation.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 217,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "βασλέως",
+    "suggest": "βασιλέως",
+    "note": "Missing iota.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 218,
+    "chapterLabel": "7",
+    "w": 4,
+    "surface": "ἐξαυέστη",
+    "suggest": "ἐξανέστη",
+    "note": "Likely nu misread as upsilon.",
+    "batchId": "019_b0001"
+  },
+  {
+    "sentenceId": 221,
+    "chapterLabel": "7",
+    "w": 5,
+    "surface": "Ὡστε",
+    "suggest": "Ὥστε",
+    "note": "Incorrect accent.",
+    "batchId": "019_b0001"
   }
 ]
