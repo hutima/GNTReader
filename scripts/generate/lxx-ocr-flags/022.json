@@ -16,5 +16,14 @@
     "suggest": "ἀποδεδειγμένον",
     "note": "Missing epsilon in perfect participle stem.",
     "batchId": "022_b0000"
+  },
+  {
+    "sentenceId": 433,
+    "chapterLabel": "14",
+    "w": 6,
+    "surface": "ἑπτὰ",
+    "suggest": "ἑπτά",
+    "note": "Incorrect accentuation.",
+    "batchId": "022_b0003"
   }
 ]
