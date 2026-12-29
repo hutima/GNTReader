@@ -583,5 +583,266 @@
     "suggest": "χηρεύσεως",
     "note": "Corrupt genitive spelling.",
     "batchId": "020_b0001"
+  },
+  {
+    "sentenceId": 164,
+    "chapterLabel": "8",
+    "w": 12,
+    "surface": "ὼλιγοψύχησαν",
+    "suggest": "ὠλιγοψύχησαν",
+    "note": "Incorrect breathing.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 165,
+    "chapterLabel": "8",
+    "w": 7,
+    "surface": "σὃς",
+    "suggest": "οὓς",
+    "note": "Relative pronoun agreeing with λόγους.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 165,
+    "chapterLabel": "8",
+    "w": 22,
+    "surface": "Ἀσσυ",
+    "suggest": "Ἀσσυρίοις",
+    "note": "Word split across words 22–23.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 169,
+    "chapterLabel": "8",
+    "w": 21,
+    "surface": "ἐλα",
+    "suggest": "ἐλαλήσατε",
+    "note": "Verb split across words 21–22.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 179,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "ὦν",
+    "suggest": "ὧν",
+    "note": "Relative pronoun requires rough breathing and circumflex.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 182,
+    "chapterLabel": "8",
+    "w": 49,
+    "surface": "οὖ",
+    "suggest": "οὗ",
+    "note": "Relative adverb of place.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 189,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "ὃτὶ",
+    "suggest": "ὅτι",
+    "note": "Corrupted conjunction.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 194,
+    "chapterLabel": "8",
+    "w": 3,
+    "surface": "ζείας",
+    "suggest": "Ὀζείας",
+    "note": "Initial syllable missing from proper name.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 200,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "ἀυθʼ",
+    "suggest": "ἀνθʼ",
+    "note": "Incorrect consonant in elided preposition.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 200,
+    "chapterLabel": "9",
+    "w": 10,
+    "surface": "στραωμνὴν",
+    "suggest": "στρατωμνὴν",
+    "note": "Corrupted noun.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 200,
+    "chapterLabel": "9",
+    "w": 13,
+    "surface": "ήδέσατο",
+    "suggest": "ἡδέσατο",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 200,
+    "chapterLabel": "9",
+    "w": 19,
+    "surface": "αἵμα",
+    "suggest": "αἷμα",
+    "note": "Incorrect accent.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 203,
+    "chapterLabel": "9",
+    "w": 6,
+    "surface": "ἐκείναων",
+    "suggest": "ἐκεῖνα",
+    "note": "Corrupted demonstrative.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 208,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "σκήναωμα",
+    "suggest": "σκήνωμα",
+    "note": "Corrupted spelling.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 208,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "ααταπαύσεως",
+    "suggest": "καταπαύσεως",
+    "note": "Corrupted initial consonant.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "βλέψου",
+    "suggest": "βλέψον",
+    "note": "Expected imperative form.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 210,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "πάτάξον",
+    "suggest": "πάταξον",
+    "note": "Duplicated accent.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 210,
+    "chapterLabel": "9",
+    "w": 6,
+    "surface": "μσυ",
+    "suggest": "μου",
+    "note": "Letter substitution.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 210,
+    "chapterLabel": "9",
+    "w": 13,
+    "surface": "αἰτοῦ",
+    "suggest": "αὐτοῦ",
+    "note": "Corrupted pronoun.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 211,
+    "chapterLabel": "9",
+    "w": 21,
+    "surface": "ἀντιλήμπταωρ",
+    "suggest": "ἀντιλήμπτωρ",
+    "note": "Corrupted noun ending.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 211,
+    "chapterLabel": "9",
+    "w": 22,
+    "surface": "ἀσθενούνταωυ",
+    "suggest": "ἀσθενούντων",
+    "note": "Corrupted participial ending.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 211,
+    "chapterLabel": "9",
+    "w": 23,
+    "surface": "ἀπεγνωσμέναον",
+    "suggest": "ἀπεγνωσμένων",
+    "note": "Corrupted genitive plural ending.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 212,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "υαὶ",
+    "suggest": "ναὶ",
+    "note": "Likely misread initial letter.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 212,
+    "chapterLabel": "9",
+    "w": 26,
+    "surface": "εἰσάκουσου",
+    "suggest": "εἰσάκουσον",
+    "note": "Imperative ending corrupted.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 212,
+    "chapterLabel": "9",
+    "w": 39,
+    "surface": "μάώλωπα",
+    "suggest": "μώλωπα",
+    "note": "Extra letter.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 212,
+    "chapterLabel": "9",
+    "w": 40,
+    "surface": "αὺτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Incorrect accent.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 230,
+    "chapterLabel": "10",
+    "w": 3,
+    "surface": "Θυηάτηρ",
+    "suggest": "Θυγάτηρ",
+    "note": "Corrupted noun.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 231,
+    "chapterLabel": "10",
+    "w": 27,
+    "surface": "ὀρίνῆς",
+    "suggest": "ὀρεινῆς",
+    "note": "Corrupted adjective spelling.",
+    "batchId": "020_b0002"
+  },
+  {
+    "sentenceId": 235,
+    "chapterLabel": "10",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν",
+    "note": "Conditional conjunction corrupted.",
+    "batchId": "020_b0002"
   }
 ]
