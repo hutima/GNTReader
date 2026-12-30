@@ -8,7 +8,7 @@ Run everything from the repository root. All in-progress state is on disk under 
 
 **User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
 
-**Wave 13 checkpoint (2026-12-30)** — 54/57 compiled; 056 Daniel (Old Greek) shipped. Remaining: 048 Isaiah (13 batches, partly tagged: see `wave.py status`), 049 Jeremiah (15) and 053 Ezekiel (15). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
+**Wave 14 checkpoint (2026-12-30)** — 55/57 compiled; 048 Isaiah shipped and 056 Daniel (Old Greek) corrected. Remaining: 049 Jeremiah (15 batches, partly tagged: see `wave.py status`) and 053 Ezekiel (15). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
 
 ## Pick up where the last agent stopped
 

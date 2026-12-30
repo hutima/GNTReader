@@ -14,7 +14,7 @@ These instructions apply to every agent runtime. The user switches between Claud
 
 **User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
 
-**Wave 13 checkpoint (2026-12-30)** — 54/57 compiled; 056 Daniel (Old Greek) shipped. Remaining: 048 Isaiah (13 batches, partly tagged: see `wave.py status`), 049 Jeremiah (15) and 053 Ezekiel (15). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
+**Wave 14 checkpoint (2026-12-30)** — 55/57 compiled; 048 Isaiah shipped and 056 Daniel (Old Greek) corrected. Remaining: 049 Jeremiah (15 batches, partly tagged: see `wave.py status`) and 053 Ezekiel (15). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
 
 - **Resume:** run `python3 -B scripts/generate/swete_wave/wave.py status`, then follow `scripts/generate/swete_wave/README.md`.
 - **Details and history:** `docs/restart.md`, LXX section. Machine-readable progress: `scripts/generate/lxx-syntax-progress.json`.
@@ -25,11 +25,11 @@ These instructions apply to every agent runtime. The user switches between Claud
 - **Status below is generated** by `scripts/generate/swete_wave/ledger.py`. Do not edit it by hand.
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T18:15Z. 54/57 LXX books compiled (516,476 words).
+Updated 2026-12-30T19:09Z. 55/57 LXX books compiled (543,405 words).
 
 1. Compiled books still needing text fixes: none
 2. Base text, morphology and gloss fixes pending: none
-3. Syntax tagging pending: `048`, `049`, `053`
+3. Syntax tagging pending: `049`, `053`
 <!-- swete-ledger:end -->
 
 **Tag reuse (user decision, 2026-12-30):** keep a sentence's old syntax tags when only accents or capitals changed and its letters, punctuation and grammar data all match (`wave.py reuse`); retag every other changed sentence.
