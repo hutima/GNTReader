@@ -23,6 +23,13 @@ for a in sys.argv[1:]:
             if y.endswith('s') and re.search(r'\b(masc|fem)\b.* acc\b',q['parsing'] or '') and not re.search(r'\b(nom|voc)\b',q['parsing']) and not any(z[len(c):] in('v','vc') and z.startswith(c) and 'inf' in (r['parsing'] or '') for r,z in zip(W,t)): hint.append('ACC '+q['surface'])
         for j,(q,y) in enumerate(zip(W,t)):
             c=re.match(r'\d*',y)[0]; r=cl.get(c,[])
+            # A shifted tag sequence can have the correct total length.
+            verbal = y[len(c):] in ('v', 'vc', 'aux')
+            pos = q.get('pos')
+            if (pos in ('verb', 'infinitive') and not verbal) or (
+                pos in ('noun', 'article', 'preposition', 'conjunction', 'propernoun') and verbal
+            ):
+                hint.append(f"CHECK {q['surface']}[{y}] ({pos})")
             if k(q) in('τις','τι') and y==c+'s' and not {'v','p'}&set(r) and len(r)>1: hint.append('QUESTION WORD IS p')
             if k(q)=='ονομα' and y==c+'s' and not {'v','p'}&set(r) and len(r)>2: hint.append('THE NAME IS p')
         bad+=hint[:4]

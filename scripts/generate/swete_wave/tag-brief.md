@@ -7,7 +7,7 @@ You were given a directory D and a list of batches. For each batch B, in order:
 2. Validate with: python3 -B scripts/generate/swete_wave/wave.py check D/B
    Fix any reported sentence by re-reading its words and re-tagging it, never by padding or truncating blindly. Repeat until it prints OK.
 3. Run: python3 -B scripts/generate/swete_wave/tag_lint.py D/B
-   Re-read every sentence it lists and correct the real mistakes, then run step 2 again. Genuine lists may stay flagged.
+   Re-read every sentence it lists and correct the real mistakes, then run step 2 again. Genuine lists may stay flagged. CHECK flags can mean tags have shifted onto neighboring words. Inspect the whole flagged sentence as word[tag], including the words after the flag, and fix it before moving on. Morphology can be wrong, so judge each case from the Greek.
 
 Common mistake: the predicate of a "to be" or verbless clause is `p`, never `s`. Only what the clause is about is `s`.
   Αὗται[1s] δὲ[-] αἱ[1p] γενέσεις[1p] Ἠσαύ[1p]      ἐσμεν[1vc] οἰκέται[1p]      Ἐλιφάς[1s] υἱὸς[1p] Ἀδὰ[1p]
