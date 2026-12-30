@@ -205,5 +205,77 @@
     "suggest": "ἥλασον",
     "note": "Imperative accent appears suspect.",
     "batchId": "034_b0004"
+  },
+  {
+    "sentenceId": 1043,
+    "chapterLabel": "32",
+    "w": 2,
+    "surface": "μέσᾳῳ",
+    "suggest": "μέσῳ",
+    "note": "Malformed dative of μέσος",
+    "batchId": "034_b0005"
+  },
+  {
+    "sentenceId": 1064,
+    "chapterLabel": "33",
+    "w": 3,
+    "surface": "ἐνπιστεύσει",
+    "suggest": "ἐμπιστεύσει",
+    "note": "Assimilation of ν before π",
+    "batchId": "034_b0005"
+  },
+  {
+    "sentenceId": 1112,
+    "chapterLabel": "34",
+    "w": 1,
+    "surface": "πνεῖ",
+    "suggest": "πνεῦμα",
+    "note": "Truncated noun",
+    "batchId": "034_b0005"
+  },
+  {
+    "sentenceId": 1117,
+    "chapterLabel": "34",
+    "w": 4,
+    "surface": "μεμαοκημένη",
+    "suggest": "μεμωμημένη",
+    "note": "Malformed participle, correction uncertain",
+    "batchId": "034_b0005"
+  },
+  {
+    "sentenceId": 1123,
+    "chapterLabel": "34",
+    "w": 4,
+    "surface": "εἶς",
+    "suggest": "εἷς",
+    "note": "Incorrect breathing for numeral",
+    "batchId": "034_b0005"
+  },
+  {
+    "sentenceId": 1124,
+    "chapterLabel": "34",
+    "w": 1,
+    "surface": "εἶς",
+    "suggest": "εἷς",
+    "note": "Incorrect breathing for numeral",
+    "batchId": "034_b0005"
+  },
+  {
+    "sentenceId": 1155,
+    "chapterLabel": "36",
+    "w": 13,
+    "surface": "εῦροισαν",
+    "suggest": "εὕροισαν",
+    "note": "Missing rough breathing",
+    "batchId": "034_b0005"
+  },
+  {
+    "sentenceId": 1164,
+    "chapterLabel": "36",
+    "w": 1,
+    "surface": "Τᾶν",
+    "suggest": "Πᾶν",
+    "note": "Likely initial letter misrecognition",
+    "batchId": "034_b0005"
   }
 ]

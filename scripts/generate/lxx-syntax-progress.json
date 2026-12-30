@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 203575,
-      "total_tokens": 19256447,
-      "input_tokens": 17678763,
-      "output_tokens": 1483155,
+      "words": 205435,
+      "total_tokens": 19352227,
+      "input_tokens": 17764573,
+      "output_tokens": 1493125,
       "unclassified": 94529,
-      "retries": 161,
+      "retries": 162,
       "fallbacks": 62,
-      "ocr_flags": 6821,
+      "ocr_flags": 6829,
       "slices": [
         [
           {
@@ -6126,12 +6126,46 @@
             "reasoning_output_tokens": 146,
             "total_tokens": 79661
           }
+        ],
+        [
+          {
+            "batchId": "035_ocr_b0001",
+            "work": "035",
+            "ok": true,
+            "total": 80,
+            "retries": 0,
+            "fix": 72,
+            "keep": 8,
+            "uncertain": 0,
+            "input_tokens": 20050,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2527,
+            "reasoning_output_tokens": 24,
+            "total_tokens": 22577
+          },
+          {
+            "batchId": "034_b0005",
+            "work": "034",
+            "ok": true,
+            "sents": 177,
+            "words": 1860,
+            "fallbacks": 0,
+            "retries": 1,
+            "ocr_flags": 8,
+            "input_tokens": 65760,
+            "cached_input_tokens": 5376,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 7443,
+            "reasoning_output_tokens": 100,
+            "total_tokens": 73203
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 44.53,
-      "ocr_tokens": 10190563,
-      "ocr_flags_reviewed": 8247,
+      "tokens_per_word": 44.49,
+      "ocr_tokens": 10213140,
+      "ocr_flags_reviewed": 8327,
       "scan_words": 276901
     },
     "wave_016": {
@@ -6380,15 +6414,15 @@
     "wave_034": {
       "name": "Sirach",
       "est_batches": 9,
-      "batches_completed": 5,
-      "words": 10480,
-      "total_tokens": 380360,
-      "input_tokens": 339773,
-      "output_tokens": 40587,
-      "retries": 4,
+      "batches_completed": 6,
+      "words": 12340,
+      "total_tokens": 453563,
+      "input_tokens": 405533,
+      "output_tokens": 48030,
+      "retries": 5,
       "fallbacks": 0,
-      "ocr_flags": 23,
-      "tokens_per_word": 36.29
+      "ocr_flags": 31,
+      "tokens_per_word": 36.76
     }
   },
   "current_session": {
@@ -6456,8 +6490,8 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 19256447,
-    "status": "Uncapped session, slice 135 (3 worker results recorded). Partial: 034 5/9. Unstarted: 24. Next: 034_b0005, 034_b0006.",
+    "tokens_spent": 19352227,
+    "status": "Uncapped session, slice 136 (2 worker results recorded). Partial: 034 6/9. Unstarted: 24. Next: 034_b0006, 034_b0007.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -6465,17 +6499,17 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-952d83",
-    "updated_utc": "2026-12-30T02:36:33+00:00",
+    "updated_utc": "2026-12-30T02:39:11+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
-      "syntax-1": "034_b0005",
-      "ocr-first": "035_ocr_b0001",
-      "ocr-catchup": "010_b0000"
+      "ocr-catchup": "010_b0000",
+      "syntax-1": "034_b0006",
+      "ocr-first": "prepare 035"
     },
     "in_progress_tokens": {}
   },
   "ocr_review": {
-    "tokens_spent": 10679661,
+    "tokens_spent": 10702238,
     "books_reviewed": [
       "013",
       "014",
@@ -6508,7 +6542,7 @@
       "008",
       "035"
     ],
-    "flags_reviewed": 8747,
+    "flags_reviewed": 8827,
     "corrections_applied": 2065,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -6540,9 +6574,9 @@
       "032": 0,
       "033": 0,
       "006": 0,
-      "034": 23,
+      "034": 31,
       "008": 0,
-      "035": 80
+      "035": 0
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -6680,9 +6714,9 @@
         "keep": 66
       },
       "035": {
-        "fix": 96,
+        "fix": 168,
         "uncertain": 4,
-        "unreviewed": 80
+        "keep": 8
       }
     },
     "prior_review_budget_cap": 500000,
@@ -6748,10 +6782,10 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 10190563,
+    "current_session_tokens": 10213140,
     "next_review": [
-      "035_ocr_b0001",
-      "010_b0000"
+      "010_b0000",
+      "prepare 035"
     ],
     "local_candidates": {
       "015": {
@@ -6871,8 +6905,8 @@
         "rejected": 4
       },
       "035": {
-        "verses": 79,
-        "rejected": 0
+        "verses": 121,
+        "rejected": 3
       }
     },
     "older_scans": {
@@ -7112,7 +7146,7 @@
           "uncertain": 12,
           "keep": 24
         },
-        "post_tag_flags": 23
+        "post_tag_flags": 31
       }
     },
     "pending_application_verses": {
@@ -7140,7 +7174,7 @@
       "033": 6,
       "006": 180,
       "008": 170,
-      "035": 79
+      "035": 121
     }
   },
   "completed_works": [
@@ -7373,15 +7407,15 @@
     "034": {
       "name": "Sirach",
       "est_batches": 9,
-      "batches_completed": 5,
-      "words": 10480,
-      "total_tokens": 380360,
-      "input_tokens": 339773,
-      "output_tokens": 40587,
-      "retries": 4,
+      "batches_completed": 6,
+      "words": 12340,
+      "total_tokens": 453563,
+      "input_tokens": 405533,
+      "output_tokens": 48030,
+      "retries": 5,
       "fallbacks": 0,
-      "ocr_flags": 23,
-      "tokens_per_word": 36.29
+      "ocr_flags": 31,
+      "tokens_per_word": 36.76
     }
   },
   "pending_works_count": 25,
