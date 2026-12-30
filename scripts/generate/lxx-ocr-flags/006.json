@@ -1393,5 +1393,473 @@
     "suggest": "Λεμνὰ",
     "note": "Proper name capitalization and accent.",
     "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 483,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "Αὓτη",
+    "suggest": "Αὕτη",
+    "note": "Incorrect accent and breathing combination.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 484,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "Ἐγενή",
+    "suggest": "Ἐγενήθησαν",
+    "note": "Word split across tokens 1–2.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 484,
+    "chapterLabel": "15",
+    "w": 18,
+    "surface": "καιβισελεὴλ",
+    "suggest": "καὶ Βισελεὴλ",
+    "note": "Conjunction merged with place name.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 484,
+    "chapterLabel": "15",
+    "w": 31,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 485,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 488,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 495,
+    "chapterLabel": "15",
+    "w": 20,
+    "surface": "Ἐσκαι",
+    "suggest": "Ἐσκαίμαν",
+    "note": "Place name split across tokens 20–21.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 499,
+    "chapterLabel": "15",
+    "w": 28,
+    "surface": "αὐτ’",
+    "suggest": "αὐτῶν",
+    "note": "Possessive pronoun appears truncated.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 499,
+    "chapterLabel": "15",
+    "w": 38,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 503,
+    "chapterLabel": "16",
+    "w": 31,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 503,
+    "chapterLabel": "16",
+    "w": 53,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 503,
+    "chapterLabel": "16",
+    "w": 54,
+    "surface": "ἱστᾶι",
+    "suggest": "ἵσταται",
+    "note": "Likely corrupted verbal form before ἡ διέξοδος.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 512,
+    "chapterLabel": "16",
+    "w": 27,
+    "surface": "κῶμα",
+    "suggest": "κῶμαι",
+    "note": "Plural article αἱ requires plural noun.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 514,
+    "chapterLabel": "16",
+    "w": 6,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 518,
+    "chapterLabel": "17",
+    "w": 22,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 518,
+    "chapterLabel": "17",
+    "w": 32,
+    "surface": "Ὃφερ",
+    "suggest": "Ὅφερ",
+    "note": "Incorrect accent and breathing combination.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 520,
+    "chapterLabel": "17",
+    "w": 5,
+    "surface": "Ὃφερ",
+    "suggest": "Ὅφερ",
+    "note": "Incorrect accent and breathing combination.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 524,
+    "chapterLabel": "17",
+    "w": 15,
+    "surface": "Ο",
+    "suggest": "ὁ",
+    "note": "Missing breathing on article.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 525,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 529,
+    "chapterLabel": "17",
+    "w": 3,
+    "surface": "δρία",
+    "suggest": "ὅρια",
+    "note": "Initial letters misrecognized.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 529,
+    "chapterLabel": "17",
+    "w": 18,
+    "surface": "῾",
+    "suggest": "λιβός",
+    "note": "Stray breathing mark occupies expected direction word; restoration uncertain.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 531,
+    "chapterLabel": "17",
+    "w": 13,
+    "surface": "τερέμινθος",
+    "suggest": "τερέμινθος",
+    "note": "",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 533,
+    "chapterLabel": "17",
+    "w": 12,
+    "surface": "ἱστᾶι",
+    "suggest": "ἵσταται",
+    "note": "Likely corrupted verbal form before ἡ θάλασσα.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 534,
+    "chapterLabel": "17",
+    "w": 10,
+    "surface": "ὄπ’",
+    "suggest": "ἀπ’",
+    "note": "Expected elided ἀπό.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 535,
+    "chapterLabel": "17",
+    "w": 14,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 539,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "Αντεῖπαν",
+    "suggest": "Ἀντεῖπαν",
+    "note": "Missing breathing on initial vowel.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 542,
+    "chapterLabel": "17",
+    "w": 8,
+    "surface": "Εφράιμ",
+    "suggest": "Ἐφράιμ",
+    "note": "Missing initial breathing.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 543,
+    "chapterLabel": "17",
+    "w": 2,
+    "surface": "ἳππος",
+    "suggest": "ἵππος",
+    "note": "Incorrect accent on initial vowel.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 543,
+    "chapterLabel": "17",
+    "w": 7,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 543,
+    "chapterLabel": "17",
+    "w": 10,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Dative requires iota subscript.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 543,
+    "chapterLabel": "17",
+    "w": 20,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 548,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 550,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "Ἓως",
+    "suggest": "Ἕως",
+    "note": "Incorrect breathing and accent combination.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 550,
+    "chapterLabel": "18",
+    "w": 10,
+    "surface": "κληροἣν",
+    "suggest": "κληρονομεῖν",
+    "note": "Corrupted infinitive; likely κληρονομεῖν from context.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 552,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 552,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "διήλθοσαν",
+    "suggest": "διῆλθον",
+    "note": "Likely corrupted aorist plural form.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 562,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "κηῆρ",
+    "suggest": "κλῆρος",
+    "note": "Corrupted noun before πρῶτος; restoration uncertain.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 563,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "ὃρια",
+    "suggest": "ὅρια",
+    "note": "Incorrect accent and breathing combination.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 566,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "δρία",
+    "suggest": "ὅρια",
+    "note": "Initial letters misrecognized.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 568,
+    "chapterLabel": "18",
+    "w": 23,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 568,
+    "chapterLabel": "18",
+    "w": 33,
+    "surface": "πόλι",
+    "suggest": "πόλις",
+    "note": "Missing final sigma.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 570,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "Γασεἱν",
+    "suggest": "Γασεΐν",
+    "note": "Incorrect breathing on internal vowel; spelling uncertain.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 575,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "ἑ",
+    "suggest": "ἐπὶ",
+    "note": "Apparent split or corrupted preposition across tokens 13–14.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 584,
+    "chapterLabel": "19",
+    "w": 34,
+    "surface": "ἀυτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Incorrect breathing placement.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 584,
+    "chapterLabel": "19",
+    "w": 36,
+    "surface": "οεκα",
+    "suggest": "δέκα",
+    "note": "Initial delta likely misrecognized.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 584,
+    "chapterLabel": "19",
+    "w": 39,
+    "surface": "αἰ",
+    "suggest": "αἱ",
+    "note": "Article requires rough breathing.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 585,
+    "chapterLabel": "19",
+    "w": 14,
+    "surface": "κυκλῳ",
+    "suggest": "κύκλῳ",
+    "note": "Missing accent.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 590,
+    "chapterLabel": "19",
+    "w": 3,
+    "surface": "ὃρια",
+    "suggest": "ὅρια",
+    "note": "Incorrect accent and breathing combination.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 595,
+    "chapterLabel": "19",
+    "w": 1,
+    "surface": "αὔτη",
+    "suggest": "αὕτη",
+    "note": "Incorrect breathing and accent combination.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 597,
+    "chapterLabel": "19",
+    "w": 12,
+    "surface": "Ἁγεὶν",
+    "suggest": "Ἁγείν",
+    "note": "Likely place name; accent normalization uncertain.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 598,
+    "chapterLabel": "19",
+    "w": 4,
+    "surface": "δρία",
+    "suggest": "ὅρια",
+    "note": "Initial letters misrecognized.",
+    "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 600,
+    "chapterLabel": "19",
+    "w": 10,
+    "surface": "οἱ",
+    "suggest": "αἱ",
+    "note": "Article should agree with feminine πόλεις.",
+    "batchId": "006_b0004"
   }
 ]
