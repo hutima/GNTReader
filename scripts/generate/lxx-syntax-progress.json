@@ -4186,12 +4186,12 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T00:43:49+00:00",
+    "updated_utc": "2026-12-30T00:44:12+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
-      "syntax-1": "027_b0011",
-      "ocr-first": "prepare 029",
-      "ocr-catchup": "004_b0008"
+      "ocr-first": "024_ocr_b0000",
+      "ocr-catchup": "004_b0008",
+      "syntax-1": "027_b0011"
     },
     "in_progress_tokens": {}
   },
@@ -4220,7 +4220,7 @@
       "029"
     ],
     "flags_reviewed": 5977,
-    "corrections_applied": 1205,
+    "corrections_applied": 1248,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
     "remaining_unreviewed_flags": {
@@ -4250,7 +4250,7 @@
       "013": 106,
       "014": 187
     },
-    "status": "Candidate verses pending application tracked separately from post-OCR retagging. Pre-syntax corrections applied through 028.",
+    "status": "Candidate verses pending application tracked separately from post-OCR retagging. Pre-syntax corrections applied through 029.",
     "review_counts": {
       "015": {
         "fix": 330,
@@ -4318,11 +4318,6 @@
         "fix": 256,
         "uncertain": 17,
         "keep": 35
-      },
-      "029": {
-        "fix": 43,
-        "uncertain": 5,
-        "keep": 10
       }
     },
     "prior_review_budget_cap": 500000,
@@ -4390,7 +4385,7 @@
     ],
     "current_session_tokens": 6168248,
     "next_review": [
-      "prepare 029",
+      "024_ocr_b0000",
       "004_b0008"
     ],
     "local_candidates": {
@@ -4588,6 +4583,18 @@
           "fix": 65,
           "keep": 5
         }
+      },
+      "029": {
+        "words": 11060,
+        "batches": 6,
+        "applied": 43,
+        "verses": 40,
+        "rejected": 0,
+        "review_counts": {
+          "fix": 43,
+          "uncertain": 5,
+          "keep": 10
+        }
       }
     },
     "pending_application_verses": {
@@ -4602,8 +4609,7 @@
       "001": 585,
       "023": 109,
       "002": 368,
-      "003": 198,
-      "029": 40
+      "003": 198
     }
   },
   "completed_works": [
@@ -4815,7 +4821,7 @@
         "031"
       ],
       "est_batches": 13,
-      "est_words": 21717
+      "est_words": 21720
     },
     {
       "works": [
