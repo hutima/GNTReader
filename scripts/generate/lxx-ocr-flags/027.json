@@ -448,5 +448,23 @@
     "suggest": "Ἑρμών",
     "note": "Nonstandard spelling of Hermon.",
     "batchId": "027_b0014"
+  },
+  {
+    "sentenceId": 3147,
+    "chapterLabel": "140",
+    "w": 14,
+    "surface": "ἑσπερινῄ",
+    "suggest": "ἑσπερινή",
+    "note": "Adjective agreeing with nominative θυσία.",
+    "batchId": "027_b0015"
+  },
+  {
+    "sentenceId": 3149,
+    "chapterLabel": "140",
+    "w": 21,
+    "surface": "συνδοιάσω",
+    "suggest": "συνδυάσω",
+    "note": "Spelling of συνδυάζω.",
+    "batchId": "027_b0015"
   }
 ]

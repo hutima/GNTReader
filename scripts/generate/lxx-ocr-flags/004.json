@@ -4381,5 +4381,68 @@
     "suggest": "κατέφυγεν",
     "note": "Word split at next token.",
     "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1635,
+    "chapterLabel": "36",
+    "w": 27,
+    "surface": "ἆν",
+    "suggest": "ἂν",
+    "note": "Incorrect circumflex on the modal particle.",
+    "batchId": "004_b0012"
+  },
+  {
+    "sentenceId": 1636,
+    "chapterLabel": "36",
+    "w": 8,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0012"
+  },
+  {
+    "sentenceId": 1637,
+    "chapterLabel": "36",
+    "w": 6,
+    "surface": "ἱσραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Incorrect breathing and capitalization.",
+    "batchId": "004_b0012"
+  },
+  {
+    "sentenceId": 1640,
+    "chapterLabel": "36",
+    "w": 10,
+    "surface": "ἁλλὰ",
+    "suggest": "ἀλλὰ",
+    "note": "Incorrect rough breathing.",
+    "batchId": "004_b0012"
+  },
+  {
+    "sentenceId": 1641,
+    "chapterLabel": "36",
+    "w": 1,
+    "surface": "ὂν",
+    "suggest": "ὃν",
+    "note": "Relative pronoun requires rough breathing in ὃν τρόπον.",
+    "batchId": "004_b0012"
+  },
+  {
+    "sentenceId": 1645,
+    "chapterLabel": "36",
+    "w": 4,
+    "surface": "ὶ",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0012"
+  },
+  {
+    "sentenceId": 1645,
+    "chapterLabel": "36",
+    "w": 7,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "004_b0012"
   }
 ]
