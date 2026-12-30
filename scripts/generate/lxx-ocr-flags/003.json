@@ -1,86 +1,5 @@
 [
   {
-    "sentenceId": 5,
-    "chapterLabel": "1",
-    "w": 5,
-    "surface": "ἔνατι",
-    "suggest": "ἔναντι",
-    "note": "Missing ν.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 6,
-    "chapterLabel": "1",
-    "w": 3,
-    "surface": "οίσουσιν",
-    "suggest": "προσοίσουσιν",
-    "note": "Split verb with word 2.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 6,
-    "chapterLabel": "1",
-    "w": 26,
-    "surface": "μὰ",
-    "suggest": "μαρτυρίου",
-    "note": "Split word with 27.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 6,
-    "chapterLabel": "1",
-    "w": 27,
-    "surface": "τυρίου",
-    "suggest": "μαρτυρίου",
-    "note": "Second part of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 7,
-    "chapterLabel": "1",
-    "w": 1,
-    "surface": "ἐκδείραντες",
-    "suggest": "ἐκδείραντες",
-    "note": "Duplicated word at 2.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 8,
-    "chapterLabel": "1",
-    "w": 7,
-    "surface": "ἱεραῖς",
-    "suggest": "ἱερεῖς",
-    "note": "Nominative plural required.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 9,
-    "chapterLabel": "1",
-    "w": 7,
-    "surface": "ἱεραῖς",
-    "suggest": "ἱερεῖς",
-    "note": "Nominative plural required.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 9,
-    "chapterLabel": "1",
-    "w": 30,
-    "surface": "ία",
-    "suggest": "ἴα",
-    "note": "Likely fragment of δι’ in context τὰ δὲ δι’ αὐτοῦ.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 16,
-    "chapterLabel": "1",
-    "w": 5,
-    "surface": "ἱεραῖς",
-    "suggest": "ἱερεῖς",
-    "note": "Nominative plural required.",
-    "batchId": "003_b0000"
-  },
-  {
     "sentenceId": 18,
     "chapterLabel": "1",
     "w": 3,
@@ -90,493 +9,7 @@
     "batchId": "003_b0000"
   },
   {
-    "sentenceId": 33,
-    "chapterLabel": "2",
-    "w": 10,
-    "surface": "Τυρίῳ",
-    "suggest": "θυρίῳ",
-    "note": "Likely corruption of θυρίῳ / τῳρίῳ; context requires the term τηγάνῳ.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 36,
-    "chapterLabel": "2",
-    "w": 3,
-    "surface": "Τυρίῳ",
-    "suggest": "τηγάνου",
-    "note": "Contextual formula θυσία ἐστὶν τηγάνου; uncertain OCR.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 39,
-    "chapterLabel": "2",
-    "w": 2,
-    "surface": "π",
-    "suggest": "προσεγγίσας",
-    "note": "Split word with 3.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 39,
-    "chapterLabel": "2",
-    "w": 3,
-    "surface": "ροσεγγίσας",
-    "suggest": "προσεγγίσας",
-    "note": "Continuation of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 42,
-    "chapterLabel": "2",
-    "w": 6,
-    "surface": "Τυρίῳ",
-    "suggest": "θυμίαμα",
-    "note": "Context suggests a sacrificial substance; exact reading uncertain.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 43,
-    "chapterLabel": "2",
-    "w": 8,
-    "surface": "π",
-    "suggest": "προσοίσετε",
-    "note": "Split word with 9.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 43,
-    "chapterLabel": "2",
-    "w": 9,
-    "surface": "ροσοίσετε",
-    "suggest": "προσοίσετε",
-    "note": "Continuation of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 43,
-    "chapterLabel": "2",
-    "w": 10,
-    "surface": "ὄπ",
-    "suggest": "ὅπ",
-    "note": "Likely fragment of ὅπερ; reading uncertain.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 44,
-    "chapterLabel": "2",
-    "w": 3,
-    "surface": "π",
-    "suggest": "προσοίσετε",
-    "note": "Split word with 4.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 44,
-    "chapterLabel": "2",
-    "w": 4,
-    "surface": "ροσοίσετε",
-    "suggest": "προσοίσετε",
-    "note": "Continuation of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 45,
-    "chapterLabel": "2",
-    "w": 2,
-    "surface": "ἑ",
-    "suggest": "ἑα",
-    "note": "Likely split or truncated prepositional form; context suggests ὃ δ’ ἂν.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 46,
-    "chapterLabel": "2",
-    "w": 7,
-    "surface": "ὀλισθήσεται",
-    "suggest": "ἁλισθήσεται",
-    "note": "Salt-related verb ἁλίζω expected.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 47,
-    "chapterLabel": "2",
-    "w": 2,
-    "surface": "διαπαύσετε",
-    "suggest": "διαπαύσετε",
-    "note": "Valid form; null.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 49,
-    "chapterLabel": "2",
-    "w": 2,
-    "surface": "π",
-    "suggest": "προσοίσεις",
-    "note": "Split word with 3.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 49,
-    "chapterLabel": "2",
-    "w": 3,
-    "surface": "ροσοίσεις",
-    "suggest": "προσοίσεις",
-    "note": "Continuation of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 52,
-    "chapterLabel": "2",
-    "w": 8,
-    "surface": "ἀπὸ",
-    "suggest": "ἀπ’",
-    "note": "Possible incomplete phrase before σὺν; exact reading uncertain.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 54,
-    "chapterLabel": "3",
-    "w": 23,
-    "surface": "ἆ",
-    "suggest": "ἂν",
-    "note": "Likely misread particle in conditional expression.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 56,
-    "chapterLabel": "3",
-    "w": 2,
-    "surface": "π",
-    "suggest": "προσχεοῦσιν",
-    "note": "Split word with 3.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 56,
-    "chapterLabel": "3",
-    "w": 3,
-    "surface": "ροσχεοῦσιν",
-    "suggest": "προσχεοῦσιν",
-    "note": "Continuation of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 56,
-    "chapterLabel": "3",
-    "w": 8,
-    "surface": "ἱεραῖς",
-    "suggest": "ἱερεῖς",
-    "note": "Nominative plural required.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 57,
-    "chapterLabel": "3",
-    "w": 2,
-    "surface": "προσ",
-    "suggest": "προσάξουσιν",
-    "note": "Split word with 3.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 57,
-    "chapterLabel": "3",
-    "w": 3,
-    "surface": "ἄξουσιν",
-    "suggest": "προσάξουσιν",
-    "note": "Continuation of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 58,
-    "chapterLabel": "3",
-    "w": 8,
-    "surface": "ἱεραῖς",
-    "suggest": "ἱερεῖς",
-    "note": "Nominative plural required.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 63,
-    "chapterLabel": "3",
-    "w": 2,
-    "surface": "π",
-    "suggest": "προσχεοῦσιν",
-    "note": "Split word with 3.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 63,
-    "chapterLabel": "3",
-    "w": 13,
-    "surface": "στήριον",
-    "suggest": "θυσιαστήριον",
-    "note": "Truncated noun.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 64,
-    "chapterLabel": "3",
-    "w": 2,
-    "surface": "π",
-    "suggest": "προσοίσει",
-    "note": "Split word with 3.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 64,
-    "chapterLabel": "3",
-    "w": 3,
-    "surface": "ροσοίσει",
-    "suggest": "προσοίσει",
-    "note": "Continuation of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 64,
-    "chapterLabel": "3",
-    "w": 8,
-    "surface": "σὼ",
-    "suggest": "σωτηρίου",
-    "note": "Truncated word in sacrificial formula; uncertain expansion.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 70,
-    "chapterLabel": "3",
-    "w": 7,
-    "surface": "ἱεραῖς",
-    "suggest": "ἱερεῖς",
-    "note": "Nominative plural required.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 75,
-    "chapterLabel": "3",
-    "w": 10,
-    "surface": "ία",
-    "suggest": "αὐτῶν",
-    "note": "Corrupt text in ἐν αὐτῶν/ὑμῶν phrase; likely ἱερείᾳ or similar, uncertain.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 79,
-    "chapterLabel": "4",
-    "w": 12,
-    "surface": "Τυρίου",
-    "suggest": "Κυρίου",
-    "note": "Expected ἔναντι Κυρίου.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 79,
-    "chapterLabel": "4",
-    "w": 20,
-    "surface": "κὴρ",
-    "suggest": "κεφαλὴν",
-    "note": "Truncated or corrupt κεφαλήν.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 82,
-    "chapterLabel": "4",
-    "w": 16,
-    "surface": "θυ",
-    "suggest": "θυμιάματος",
-    "note": "Split word with 17.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 82,
-    "chapterLabel": "4",
-    "w": 17,
-    "surface": "μιάματος",
-    "suggest": "θυμιάματος",
-    "note": "Continuation of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 86,
-    "chapterLabel": "4",
-    "w": 28,
-    "surface": "ἵξω",
-    "suggest": "ἔξω",
-    "note": "Expected locative adverb ἔξω.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 89,
-    "chapterLabel": "4",
-    "w": 8,
-    "surface": "χεἰρας",
-    "suggest": "χεῖρας",
-    "note": "Misplaced breathing and accent.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 91,
-    "chapterLabel": "4",
-    "w": 19,
-    "surface": "κατα",
-    "suggest": "καταπετάσματος",
-    "note": "Split word with 20.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 91,
-    "chapterLabel": "4",
-    "w": 20,
-    "surface": "πετάσματος",
-    "suggest": "καταπετάσματος",
-    "note": "Continuation of split word.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 99,
-    "chapterLabel": "4",
-    "w": 4,
-    "surface": "ἀμάρῃ",
-    "suggest": "ἄρχων",
-    "note": "Corrupt wording; expected a subject for the conditional, likely ἄρχων. Exact reading uncertain.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 107,
-    "chapterLabel": "4",
-    "w": 2,
-    "surface": "λἠμψεται",
-    "suggest": "λήμψεται",
-    "note": "Misplaced breathing and accent.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 111,
-    "chapterLabel": "4",
-    "w": 12,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 113,
-    "chapterLabel": "4",
-    "w": 28,
-    "surface": "Τυρίου",
-    "suggest": "Κυρίου",
-    "note": "Expected τὸ ὁλοκαύτωμα Κυρίου.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 114,
-    "chapterLabel": "4",
-    "w": 14,
-    "surface": "αυτω",
-    "suggest": "αὐτῷ",
-    "note": "Missing breathing and accent.",
-    "batchId": "003_b0000"
-  },
-  {
-    "sentenceId": 118,
-    "chapterLabel": "5",
-    "w": 13,
-    "surface": "ὦν",
-    "suggest": "ὧν",
-    "note": "Missing rough breathing.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 127,
-    "chapterLabel": "5",
-    "w": 11,
-    "surface": "ἅτι",
-    "suggest": "ὅτι",
-    "note": "Likely misread conjunction introducing explanation.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 128,
-    "chapterLabel": "5",
-    "w": 6,
-    "surface": "ἴε",
-    "suggest": "ἱερέα",
-    "note": "Word split across indices 6–7.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 152,
-    "chapterLabel": "6",
-    "w": 11,
-    "surface": "Ααρων",
-    "suggest": "Ἀαρών",
-    "note": "Missing breathing and accent.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 174,
-    "chapterLabel": "6",
-    "w": 4,
-    "surface": "ἐπιραωτισθῇ",
-    "suggest": "ἐπιρραντισθῇ",
-    "note": "Likely OCR corruption of the verb for sprinkling.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 180,
-    "chapterLabel": "6",
-    "w": 10,
-    "surface": "π",
-    "suggest": "πλημμελίας",
-    "note": "Word split at indices 10–11.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 188,
-    "chapterLabel": "6",
-    "w": 10,
-    "surface": "πλημ",
-    "suggest": "πλημμελίας",
-    "note": "Word split at indices 10–11.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 194,
-    "chapterLabel": "7",
-    "w": 27,
-    "surface": "πεφυ",
-    "suggest": "πεφυραμένην",
-    "note": "Word split at indices 27–28.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 196,
-    "chapterLabel": "7",
-    "w": 3,
-    "surface": "ἱν",
-    "suggest": "ἕν",
-    "note": "Likely OCR confusion of numeral ἕν.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 200,
-    "chapterLabel": "7",
-    "w": 12,
-    "surface": "π",
-    "suggest": "προσαγάγῃ",
-    "note": "Word split at indices 12–13.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 202,
-    "chapterLabel": "7",
-    "w": 19,
-    "surface": "λογὶς",
-    "suggest": "λογισθήσεται",
-    "note": "Word split and accent corrupted at indices 19–20.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 209,
+    "sentenceId": 210,
     "chapterLabel": "7",
     "w": 11,
     "surface": "Πᾶν’",
@@ -585,169 +18,7 @@
     "batchId": "003_b0001"
   },
   {
-    "sentenceId": 214,
-    "chapterLabel": "7",
-    "w": 20,
-    "surface": "ν",
-    "suggest": "στέαρ",
-    "note": "Likely truncated στέαρ after τὸ.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 214,
-    "chapterLabel": "7",
-    "w": 22,
-    "surface": "Τυρίῳ",
-    "suggest": "πυρί",
-    "note": "Likely OCR corruption of πυρί in sacrificial context.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 215,
-    "chapterLabel": "7",
-    "w": 3,
-    "surface": "π",
-    "suggest": "προσοίσουσιν",
-    "note": "Word split at indices 3–4.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 215,
-    "chapterLabel": "7",
-    "w": 6,
-    "surface": "κὰρ",
-    "suggest": "καρπώματα",
-    "note": "Word split at indices 6–8.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 216,
-    "chapterLabel": "7",
-    "w": 12,
-    "surface": "π",
-    "suggest": "προσοίσει",
-    "note": "Word split at indices 12–13.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 221,
-    "chapterLabel": "7",
-    "w": 18,
-    "surface": "π",
-    "suggest": "προσηγάγετο",
-    "note": "Word split at indices 18–19.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 221,
-    "chapterLabel": "7",
-    "w": 37,
-    "surface": "Ἰσραηλ",
-    "suggest": "Ἰσραήλ",
-    "note": "Missing accent.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 223,
-    "chapterLabel": "7",
-    "w": 9,
-    "surface": "περ",
-    "suggest": "περὶ",
-    "note": "Missing final vowel and accent.",
-    "batchId": "003_b0001"
-  },
-  {
-    "sentenceId": 227,
-    "chapterLabel": "8",
-    "w": 2,
-    "surface": "εἰπεν",
-    "suggest": "εἶπεν",
-    "note": "Missing circumflex.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 227,
-    "chapterLabel": "8",
-    "w": 3,
-    "surface": "Μωσῆς",
-    "suggest": "Μωυσῆς",
-    "note": "Missing υ in the name.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 227,
-    "chapterLabel": "8",
-    "w": 4,
-    "surface": "τῆ",
-    "suggest": "τῇ",
-    "note": "Missing dative iota subscript.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 229,
-    "chapterLabel": "8",
-    "w": 9,
-    "surface": "τὴν",
-    "suggest": "τῇ",
-    "note": "Likely dative article in the girding expression.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 236,
-    "chapterLabel": "8",
-    "w": 2,
-    "surface": "π",
-    "suggest": "προσήγαγεν",
-    "note": "Verb split across words 2–3.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 236,
-    "chapterLabel": "8",
-    "w": 3,
-    "surface": "ροσήγαγεν",
-    "suggest": "προσήγαγεν",
-    "note": "Continuation of split verb.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 242,
-    "chapterLabel": "8",
-    "w": 19,
-    "surface": "ἵξω",
-    "suggest": "ἔξω",
-    "note": "Expected ἔξω τῆς παρεμβολῆς.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 254,
-    "chapterLabel": "8",
-    "w": 2,
-    "surface": "π",
-    "suggest": "προσέχεεν",
-    "note": "Verb split across words 2–3.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 254,
-    "chapterLabel": "8",
-    "w": 3,
-    "surface": "ροσέχεεν",
-    "suggest": "προσέχεεν",
-    "note": "Continuation of split verb.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 256,
-    "chapterLabel": "8",
-    "w": 11,
-    "surface": "λάβεν",
-    "suggest": "ἔλαβεν",
-    "note": "Missing initial augment and incorrect accent.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 259,
+    "sentenceId": 260,
     "chapterLabel": "8",
     "w": 1,
     "surface": "κάρπωμά",
@@ -756,106 +27,7 @@
     "batchId": "003_b0002"
   },
   {
-    "sentenceId": 264,
-    "chapterLabel": "8",
-    "w": 9,
-    "surface": "ἐν",
-    "suggest": "ἔξω",
-    "note": "Context suggests ἔξω καὶ ἀπὸ τῆς θύρας.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 272,
-    "chapterLabel": "9",
-    "w": 20,
-    "surface": "ὁλοκάρ",
-    "suggest": "ὁλοκάρπωσιν",
-    "note": "Word split across 20–21.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 272,
-    "chapterLabel": "9",
-    "w": 21,
-    "surface": "πωσιν",
-    "suggest": "ὁλοκάρπωσιν",
-    "note": "Continuation of split noun.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 272,
-    "chapterLabel": "9",
-    "w": 31,
-    "surface": "Τυρίου",
-    "suggest": "Κυρίου",
-    "note": "Likely Κ misread as Τ in ἔναντι Κυρίου.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 293,
-    "chapterLabel": "9",
-    "w": 21,
-    "surface": "καἰ",
-    "suggest": "καὶ",
-    "note": "Incorrect breathing and accent.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 304,
-    "chapterLabel": "10",
-    "w": 2,
-    "surface": "κατενύχ",
-    "suggest": "κατενύχθη",
-    "note": "Truncated verb; expected a passive finite form.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 304,
-    "chapterLabel": "10",
-    "w": 21,
-    "surface": "Ηροσέλθατε",
-    "suggest": "Προσέλθατε",
-    "note": "Initial Π misread as Η.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 306,
-    "chapterLabel": "10",
-    "w": 43,
-    "surface": "ἐνπυρικαι",
-    "suggest": "ἐμπυρικαϊσμὸν",
-    "note": "Likely corrupted and split form of ἐμπυρικαϊσμόν.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 306,
-    "chapterLabel": "10",
-    "w": 44,
-    "surface": "σμὸν",
-    "suggest": "ἐμπυρικαϊσμόν",
-    "note": "Continuation of split noun.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 310,
-    "chapterLabel": "10",
-    "w": 3,
-    "surface": "Κὐριος",
-    "suggest": "Κύριος",
-    "note": "Breathing misplaced on initial consonant.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 310,
-    "chapterLabel": "10",
-    "w": 12,
-    "surface": "καἰ",
-    "suggest": "καὶ",
-    "note": "Incorrect breathing and accent.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 318,
+    "sentenceId": 319,
     "chapterLabel": "10",
     "w": 3,
     "surface": "ἐντέταλταί",
@@ -864,7 +36,7 @@
     "batchId": "003_b0002"
   },
   {
-    "sentenceId": 323,
+    "sentenceId": 324,
     "chapterLabel": "10",
     "w": 13,
     "surface": "ἐνπεπύριστο",
@@ -873,7 +45,7 @@
     "batchId": "003_b0002"
   },
   {
-    "sentenceId": 328,
+    "sentenceId": 329,
     "chapterLabel": "10",
     "w": 9,
     "surface": "προσαγιόχασιν",
@@ -882,214 +54,7 @@
     "batchId": "003_b0002"
   },
   {
-    "sentenceId": 334,
-    "chapterLabel": "11",
-    "w": 4,
-    "surface": "ὅτο",
-    "suggest": "ὅτι",
-    "note": "Expected causal conjunction ὅτι.",
-    "batchId": "003_b0002"
-  },
-  {
-    "sentenceId": 344,
-    "chapterLabel": "11",
-    "w": 8,
-    "surface": "κοὶ",
-    "suggest": "καὶ",
-    "note": "Vowel misread.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 345,
-    "chapterLabel": "11",
-    "w": 39,
-    "surface": "εἰβιν",
-    "suggest": "ἶβιν",
-    "note": "Likely misspelling of the bird name.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 348,
-    "chapterLabel": "11",
-    "w": 1,
-    "surface": "ὦι",
-    "suggest": "ᾧ",
-    "note": "Incorrect breathing and iota notation.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 350,
-    "chapterLabel": "11",
-    "w": 27,
-    "surface": "αὐτῶ",
-    "suggest": "αὐτῷ",
-    "note": "Missing iota subscript.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 351,
-    "chapterLabel": "11",
-    "w": 10,
-    "surface": "στιν",
-    "suggest": "ἐστὶν",
-    "note": "Missing initial vowel.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 355,
-    "chapterLabel": "11",
-    "w": 8,
-    "surface": "ἱστᾶι",
-    "suggest": "ἱστᾷ",
-    "note": "Incorrect iota notation.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 360,
-    "chapterLabel": "11",
-    "w": 3,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Missing final iota.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 377,
-    "chapterLabel": "11",
-    "w": 3,
-    "surface": "ἑ",
-    "suggest": "ἐσθίων",
-    "note": "Apparently truncated participle; correction inferred from context.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 381,
-    "chapterLabel": "11",
-    "w": 11,
-    "surface": "ἑρτετοῖς",
-    "suggest": "ἑρπετοῖς",
-    "note": "Τ misread for π.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 381,
-    "chapterLabel": "11",
-    "w": 22,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Missing final iota.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 387,
-    "chapterLabel": "11",
-    "w": 7,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Missing final iota.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 387,
-    "chapterLabel": "11",
-    "w": 18,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Missing final iota.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 387,
-    "chapterLabel": "11",
-    "w": 42,
-    "surface": "ἐσθιόκαὶ",
-    "suggest": "ἐσθιόμενα",
-    "note": "Corrupted participle with apparent merged conjunction; καὶ follows at word 43.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 388,
-    "chapterLabel": "12",
-    "w": 10,
-    "surface": "ὴλ",
-    "suggest": "Ἰσραὴλ",
-    "note": "Truncated proper name.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 397,
-    "chapterLabel": "12",
-    "w": 19,
-    "surface": "περι",
-    "suggest": "περὶ",
-    "note": "Missing accent.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 398,
-    "chapterLabel": "12",
-    "w": 2,
-    "surface": "ἑ",
-    "suggest": "ἐξ",
-    "note": "Corrupted preposition in split expression.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 398,
-    "chapterLabel": "12",
-    "w": 3,
-    "surface": "ὶ",
-    "suggest": "ιλάσεται",
-    "note": "Severely truncated verb; phrase likely ἐξιλάσεται.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 399,
-    "chapterLabel": "13",
-    "w": 9,
-    "surface": "Ἀνἐάν",
-    "suggest": "Ἀν ἐάν",
-    "note": "Merged conditional particles.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 402,
-    "chapterLabel": "13",
-    "w": 11,
-    "surface": "κοὶ",
-    "suggest": "καὶ",
-    "note": "Vowel misread.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 423,
-    "chapterLabel": "13",
-    "w": 18,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Missing final iota.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 426,
-    "chapterLabel": "13",
-    "w": 7,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Missing final iota.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 431,
-    "chapterLabel": "13",
-    "w": 6,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Missing final iota.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 436,
+    "sentenceId": 437,
     "chapterLabel": "13",
     "w": 29,
     "surface": "ἐνκοιλοτέρα",
@@ -1098,7 +63,7 @@
     "batchId": "003_b0003"
   },
   {
-    "sentenceId": 438,
+    "sentenceId": 439,
     "chapterLabel": "13",
     "w": 15,
     "surface": "ἐνκοιλοτέρα",
@@ -1107,106 +72,7 @@
     "batchId": "003_b0003"
   },
   {
-    "sentenceId": 439,
-    "chapterLabel": "13",
-    "w": 11,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Missing final iota.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 439,
-    "chapterLabel": "13",
-    "w": 13,
-    "surface": "ο",
-    "suggest": "ἰδοὺ",
-    "note": "Uncertain stray character after ἰδού; likely OCR duplication.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 440,
-    "chapterLabel": "13",
-    "w": 17,
-    "surface": "τῷ",
-    "suggest": "τὸ",
-    "note": "Likely article misread before μετὰ τὸ ξυρηθῆναι.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 442,
-    "chapterLabel": "13",
-    "w": 36,
-    "surface": "ἅκ",
-    "suggest": "ἂκ",
-    "note": "Possibly corrupted ἂν or ἐὰν; reading uncertain.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 447,
-    "chapterLabel": "13",
-    "w": 13,
-    "surface": "ὄφη",
-    "suggest": "ὄψις",
-    "note": "Likely corrupted noun meaning appearance; contextual correction uncertain.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 450,
-    "chapterLabel": "13",
-    "w": 5,
-    "surface": "ὧ",
-    "suggest": "ᾧ",
-    "note": "Missing iota subscript.",
-    "batchId": "003_b0003"
-  },
-  {
-    "sentenceId": 453,
-    "chapterLabel": "13",
-    "w": 72,
-    "surface": "ἱερῖ",
-    "suggest": "ἱερεῖ",
-    "note": "Incorrect dative spelling.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 454,
-    "chapterLabel": "13",
-    "w": 7,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 458,
-    "chapterLabel": "13",
-    "w": 23,
-    "surface": "ᾧτ’",
-    "suggest": "ᾧ",
-    "note": "Extraneous letters after relative pronoun.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 463,
-    "chapterLabel": "13",
-    "w": 1,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 463,
-    "chapterLabel": "13",
-    "w": 3,
-    "surface": "ἴδη",
-    "suggest": "ἴδῃ",
-    "note": "Subjunctive spelling after ἐάν.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 464,
+    "sentenceId": 465,
     "chapterLabel": "13",
     "w": 14,
     "surface": "τῆ",
@@ -1215,115 +81,7 @@
     "batchId": "003_b0004"
   },
   {
-    "sentenceId": 478,
-    "chapterLabel": "14",
-    "w": 4,
-    "surface": "εἰσελεύεἰς",
-    "suggest": "εἰσελεύσεται",
-    "note": "Malformed future verb.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 479,
-    "chapterLabel": "14",
-    "w": 9,
-    "surface": "τῆ",
-    "suggest": "τῆς",
-    "note": "Missing final sigma in genitive article.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 481,
-    "chapterLabel": "14",
-    "w": 5,
-    "surface": "ὀγδόη",
-    "suggest": "ὀγδόῃ",
-    "note": "Dative agreement with ἡμέρᾳ.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 482,
-    "chapterLabel": "14",
-    "w": 11,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 483,
-    "chapterLabel": "14",
-    "w": 12,
-    "surface": "τῆς",
-    "suggest": ",",
-    "note": "Stray article interrupts coordinated objects.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 483,
-    "chapterLabel": "14",
-    "w": 23,
-    "surface": "Κύρου",
-    "suggest": "Κυρίου",
-    "note": "Likely corruption of divine title.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 487,
-    "chapterLabel": "14",
-    "w": 12,
-    "surface": "ἑ",
-    "suggest": "ἐπιθήσει",
-    "note": "Fragment where a verb is expected.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 487,
-    "chapterLabel": "14",
-    "w": 23,
-    "surface": "δεξι’",
-    "suggest": "δεξιοῦ",
-    "note": "Truncated adjective.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 491,
-    "chapterLabel": "14",
-    "w": 2,
-    "surface": "ποήσει",
-    "suggest": "ποιήσει",
-    "note": "Missing iota in verb.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 493,
-    "chapterLabel": "14",
-    "w": 6,
-    "surface": "ὁλοιοι",
-    "suggest": "ὁλοκαύτωμα",
-    "note": "Corrupted sacrificial noun.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 493,
-    "chapterLabel": "14",
-    "w": 7,
-    "surface": "του",
-    "suggest": "τὸ",
-    "note": "Likely stray corrupted article.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 493,
-    "chapterLabel": "14",
-    "w": 9,
-    "surface": "καύτωμα",
-    "suggest": "ὁλοκαύτωμα",
-    "note": "Apparently split or duplicated noun.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 496,
+    "sentenceId": 497,
     "chapterLabel": "14",
     "w": 7,
     "surface": "ὀγδόῃ",
@@ -1332,16 +90,7 @@
     "batchId": "003_b0004"
   },
   {
-    "sentenceId": 497,
-    "chapterLabel": "14",
-    "w": 18,
-    "surface": "Τυρίου",
-    "suggest": "Κυρίου",
-    "note": "Likely corruption of divine title.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 499,
+    "sentenceId": 500,
     "chapterLabel": "14",
     "w": 4,
     "surface": "ἐλαίου",
@@ -1350,7 +99,7 @@
     "batchId": "003_b0004"
   },
   {
-    "sentenceId": 500,
+    "sentenceId": 501,
     "chapterLabel": "14",
     "w": 14,
     "surface": "τῆ",
@@ -1359,295 +108,7 @@
     "batchId": "003_b0004"
   },
   {
-    "sentenceId": 506,
-    "chapterLabel": "14",
-    "w": 10,
-    "surface": "ἂμ",
-    "suggest": "ἂν",
-    "note": "Incorrect final consonant before εἰσέλθητε.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 506,
-    "chapterLabel": "14",
-    "w": 17,
-    "surface": "ἢν",
-    "suggest": "ἣν",
-    "note": "Relative pronoun requires grave accent.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 506,
-    "chapterLabel": "14",
-    "w": 33,
-    "surface": "ἑνκτήτου",
-    "suggest": "ἐνκτήτου",
-    "note": "Incorrect initial breathing; likely ἐγκτήτου.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 507,
-    "chapterLabel": "14",
-    "w": 13,
-    "surface": "ἴε",
-    "suggest": "ἴδῃ",
-    "note": "Corrupted subjunctive form.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 515,
-    "chapterLabel": "14",
-    "w": 11,
-    "surface": "κω",
-    "suggest": "ἔξω",
-    "note": "Corrupted adverb before τῆς πόλεως.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 524,
-    "chapterLabel": "14",
-    "w": 6,
-    "surface": "ἕλ’",
-    "suggest": "ἓν",
-    "note": "Corrupted numeral modifying ὀρνίθιον.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 525,
-    "chapterLabel": "14",
-    "w": 29,
-    "surface": "μαὶ",
-    "suggest": "καὶ",
-    "note": "Incorrect initial consonant.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 525,
-    "chapterLabel": "14",
-    "w": 35,
-    "surface": "τῶ",
-    "suggest": "τῷ",
-    "note": "Missing iota subscript in dative article.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 533,
-    "chapterLabel": "15",
-    "w": 4,
-    "surface": "ἧ",
-    "suggest": "ᾗ",
-    "note": "Relative dative requires smooth breathing and iota subscript.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 538,
-    "chapterLabel": "15",
-    "w": 14,
-    "surface": "ἱστᾶι",
-    "suggest": "ἔσται",
-    "note": "Corrupted copula in predicate construction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 539,
-    "chapterLabel": "15",
-    "w": 7,
-    "surface": "ἦ",
-    "suggest": "ᾖ",
-    "note": "Subjunctive required after ἐάν.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 540,
-    "chapterLabel": "15",
-    "w": 9,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 541,
-    "chapterLabel": "15",
-    "w": 15,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 543,
-    "chapterLabel": "15",
-    "w": 1,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 543,
-    "chapterLabel": "15",
-    "w": 8,
-    "surface": "ἱστᾶι",
-    "suggest": "ἔσται",
-    "note": "Corrupted copula in predicate construction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 545,
-    "chapterLabel": "15",
-    "w": 5,
-    "surface": "ὀγδόη",
-    "suggest": "ὀγδόῃ",
-    "note": "Dative agreement with ἡμέρᾳ.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 545,
-    "chapterLabel": "15",
-    "w": 14,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 546,
-    "chapterLabel": "15",
-    "w": 9,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0004"
-  },
-  {
-    "sentenceId": 547,
-    "chapterLabel": "15",
-    "w": 18,
-    "surface": "ακαθαρτος",
-    "suggest": "ἀκάθαρτος",
-    "note": "Missing breathing and accent.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 548,
-    "chapterLabel": "15",
-    "w": 4,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 549,
-    "chapterLabel": "15",
-    "w": 27,
-    "surface": "ἑ",
-    "suggest": "ἐν",
-    "note": "Corrupted preposition before τῷ.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 550,
-    "chapterLabel": "15",
-    "w": 3,
-    "surface": "ἁπτόαὐτῆς",
-    "suggest": "ἁπτόμενος αὐτῆς",
-    "note": "Merged and truncated participial expression.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 550,
-    "chapterLabel": "15",
-    "w": 13,
-    "surface": "κοιἐπ’",
-    "suggest": "κοιμηθῇ ἐπ’",
-    "note": "Truncated verb merged with preposition.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 551,
-    "chapterLabel": "15",
-    "w": 5,
-    "surface": "ς",
-    "suggest": "ἐκ",
-    "note": "Isolated final sigma in place of preposition.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 551,
-    "chapterLabel": "15",
-    "w": 12,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 560,
-    "chapterLabel": "15",
-    "w": 5,
-    "surface": "ὀγδόη",
-    "suggest": "ὀγδόῃ",
-    "note": "Dative required after τῇ ἡμέρᾳ.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 566,
-    "chapterLabel": "16",
-    "w": 3,
-    "surface": "κόριος",
-    "suggest": "κύριος",
-    "note": "Incorrect vowel in κύριος.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 573,
-    "chapterLabel": "16",
-    "w": 8,
-    "surface": "τῆ",
-    "suggest": "τῆς",
-    "note": "Missing final sigma in genitive article.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 589,
-    "chapterLabel": "16",
-    "w": 39,
-    "surface": "ἅκ",
-    "suggest": "ἁγίων",
-    "note": "Truncated word; context refers to impurities or holy things, exact reading uncertain.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 595,
-    "chapterLabel": "16",
-    "w": 11,
-    "surface": "ἐνδύαὐτοῦ",
-    "suggest": "ἐνδύματα αὐτοῦ",
-    "note": "Merged and truncated words referring to his garments.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 598,
-    "chapterLabel": "16",
-    "w": 25,
-    "surface": "ἵξω",
-    "suggest": "ἔξω",
-    "note": "Expected adverb meaning outside.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 600,
-    "chapterLabel": "16",
-    "w": 2,
-    "surface": "ἕαται",
-    "suggest": "ἔσται",
-    "note": "Corrupted future of εἰμί.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 601,
+    "sentenceId": 602,
     "chapterLabel": "16",
     "w": 5,
     "surface": "ἑβδόμῳ",
@@ -1656,7 +117,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 606,
+    "sentenceId": 607,
     "chapterLabel": "16",
     "w": 10,
     "surface": "ἃν",
@@ -1665,25 +126,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 610,
-    "chapterLabel": "17",
-    "w": 44,
-    "surface": "ὄις",
-    "suggest": "ὃς",
-    "note": "Corrupted relative pronoun before ἂν.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 611,
-    "chapterLabel": "17",
-    "w": 41,
-    "surface": "προσεωέγκαι",
-    "suggest": "προσενέγκαι",
-    "note": "Corrupted infinitive of προσφέρω.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 613,
+    "sentenceId": 614,
     "chapterLabel": "17",
     "w": 36,
     "surface": "αὐτά",
@@ -1692,79 +135,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 614,
-    "chapterLabel": "17",
-    "w": 12,
-    "surface": "Τυρίου",
-    "suggest": "Κυρίου",
-    "note": "Context requires the Lord.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 614,
-    "chapterLabel": "17",
-    "w": 27,
-    "surface": "Τυρίῳ",
-    "suggest": "Κυρίῳ",
-    "note": "Context requires the Lord.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 616,
-    "chapterLabel": "17",
-    "w": 3,
-    "surface": "ἱστᾶι",
-    "suggest": "ἔσται",
-    "note": "Corrupted verb in formula for perpetual statute.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 617,
-    "chapterLabel": "17",
-    "w": 5,
-    "surface": "Ἅνθρωπος",
-    "suggest": "Ἄνθρωπος",
-    "note": "Incorrect breathing.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 619,
-    "chapterLabel": "17",
-    "w": 17,
-    "surface": "ἑ",
-    "suggest": "ἑξιλάσασθαι",
-    "note": "Truncated word before περὶ τῶν ψυχῶν.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 620,
-    "chapterLabel": "17",
-    "w": 7,
-    "surface": "λάσεται",
-    "suggest": "ἐξιλάσεται",
-    "note": "Truncated verb of atonement; exact prefix uncertain.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 623,
-    "chapterLabel": "17",
-    "w": 22,
-    "surface": "πόσης",
-    "suggest": "πάσης",
-    "note": "Context repeats πάσης σαρκὸς.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 625,
-    "chapterLabel": "17",
-    "w": 10,
-    "surface": "τοι",
-    "suggest": "τοῖς",
-    "note": "Dative plural article before αὐτόχθοσιν.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 627,
+    "sentenceId": 628,
     "chapterLabel": "18",
     "w": 9,
     "surface": "υἱοῖς’",
@@ -1773,34 +144,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 629,
-    "chapterLabel": "18",
-    "w": 1,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 630,
-    "chapterLabel": "18",
-    "w": 4,
-    "surface": "ὶ",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 633,
-    "chapterLabel": "18",
-    "w": 1,
-    "surface": "αἰ",
-    "suggest": "ὁ",
-    "note": "Article expected before participle; alternatively εἰ if conditional.",
-    "batchId": "003_b0005"
-  },
-  {
-    "sentenceId": 638,
+    "sentenceId": 639,
     "chapterLabel": "18",
     "w": 3,
     "surface": "σού",
@@ -1809,25 +153,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 676,
-    "chapterLabel": "18",
-    "w": 20,
-    "surface": "ὒ",
-    "suggest": "ὑμῶν",
-    "note": "Corrupted pronoun before ἐν αὐτοῖς.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 676,
-    "chapterLabel": "18",
-    "w": 28,
-    "surface": "ὒμῶν",
-    "suggest": "ὑμῶν",
-    "note": "Incorrect initial breathing and accent.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 677,
+    "sentenceId": 679,
     "chapterLabel": "19",
     "w": 8,
     "surface": "τῆ",
@@ -1836,25 +162,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 680,
-    "chapterLabel": "19",
-    "w": 8,
-    "surface": "ποιήὑμῖν",
-    "suggest": "ποιήσετε ὑμῖν",
-    "note": "Merged and truncated verb and pronoun.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 686,
-    "chapterLabel": "19",
-    "w": 9,
-    "surface": "ἤια",
-    "suggest": "ἅγια",
-    "note": "Corrupted form of ἅγια.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 690,
+    "sentenceId": 692,
     "chapterLabel": "19",
     "w": 1,
     "surface": "τῶ",
@@ -1863,25 +171,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 700,
-    "chapterLabel": "19",
-    "w": 10,
-    "surface": "δικαιοσύνη",
-    "suggest": "δικαιοσύνῃ",
-    "note": "Dative required after ἐν.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 700,
-    "chapterLabel": "19",
-    "w": 13,
-    "surface": "πλησί",
-    "suggest": "πλησίον",
-    "note": "Word split across indices 13–14.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 704,
+    "sentenceId": 706,
     "chapterLabel": "19",
     "w": 6,
     "surface": "τῆ",
@@ -1890,16 +180,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 711,
-    "chapterLabel": "19",
-    "w": 2,
-    "surface": "ἀπο",
-    "suggest": "ἀπό",
-    "note": "Incorrect accent; also syntactically suspect before θανοῦνται.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 716,
+    "sentenceId": 718,
     "chapterLabel": "19",
     "w": 2,
     "surface": "τῶ",
@@ -1908,7 +189,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 716,
+    "sentenceId": 718,
     "chapterLabel": "19",
     "w": 4,
     "surface": "τῶ",
@@ -1917,25 +198,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 722,
-    "chapterLabel": "19",
-    "w": 4,
-    "surface": "θυγαατέρα",
-    "suggest": "θυγατέρα",
-    "note": "Duplicated alpha.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 724,
-    "chapterLabel": "19",
-    "w": 10,
-    "surface": "θοις",
-    "suggest": "θεοῖς",
-    "note": "Corrupted dative plural of θεός.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 730,
+    "sentenceId": 733,
     "chapterLabel": "19",
     "w": 4,
     "surface": "προσέλθῃ",
@@ -1944,7 +207,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 732,
+    "sentenceId": 735,
     "chapterLabel": "19",
     "w": 2,
     "surface": "προσήλυτοι",
@@ -1953,7 +216,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 737,
+    "sentenceId": 740,
     "chapterLabel": "19",
     "w": 3,
     "surface": "πάντα",
@@ -1962,169 +225,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 743,
-    "chapterLabel": "20",
-    "w": 20,
-    "surface": "αὐτῶ",
-    "suggest": "αὐτῷ",
-    "note": "Dative pronoun requires iota subscript.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 744,
-    "chapterLabel": "20",
-    "w": 6,
-    "surface": "ἐνγαστριμύθοις",
-    "suggest": "ἐγγαστριμύθοις",
-    "note": "Incorrect nasal spelling of ἐγγαστρίμυθος.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 756,
-    "chapterLabel": "20",
-    "w": 3,
-    "surface": "λάβ",
-    "suggest": "λάβῃ",
-    "note": "Truncated subjunctive after ἐάν.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 762,
-    "chapterLabel": "20",
-    "w": 4,
-    "surface": "ἀπεκάλυ",
-    "suggest": "ἀπεκάλυψεν",
-    "note": "Verb split across indices 4–5.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 763,
-    "chapterLabel": "20",
-    "w": 24,
-    "surface": "αὔης",
-    "suggest": "αὐτῆς",
-    "note": "Corrupted feminine genitive pronoun.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 769,
-    "chapterLabel": "20",
-    "w": 2,
-    "surface": "ἀν’",
-    "suggest": "ἂν",
-    "note": "Conditional particle incorrectly written as elided preposition.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 777,
-    "chapterLabel": "20",
-    "w": 12,
-    "surface": "μέ",
-    "suggest": "μέσον",
-    "note": "Corrupted repetition of ἀνὰ μέσον.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 780,
-    "chapterLabel": "20",
-    "w": 8,
-    "surface": "αὐτῶν",
-    "suggest": "αὐτοῖς",
-    "note": "Context suggests dative, though the supplied form is a valid genitive.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 780,
-    "chapterLabel": "20",
-    "w": 9,
-    "surface": "ἐνγαστρίμυθος",
-    "suggest": "ἐγγαστρίμυθος",
-    "note": "Incorrect nasal spelling.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 791,
-    "chapterLabel": "21",
-    "w": 12,
-    "surface": "πατμὸς",
-    "suggest": "πατρὸς",
-    "note": "Corrupted genitive of πατήρ.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 801,
-    "chapterLabel": "21",
-    "w": 6,
-    "surface": "κολοβόριν",
-    "suggest": "κολοβόριον",
-    "note": "Unusual form; likely corrupted adjective describing mutilation.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 801,
-    "chapterLabel": "21",
-    "w": 36,
-    "surface": "ὴ",
-    "suggest": "ἢ",
-    "note": "Incorrect accent and breathing.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 802,
-    "chapterLabel": "21",
-    "w": 7,
-    "surface": "τᾶι",
-    "suggest": "τῷ",
-    "note": "Corrupted dative neuter article before infinitive.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 804,
-    "chapterLabel": "21",
-    "w": 15,
-    "surface": "ὦι",
-    "suggest": "ᾧ",
-    "note": "Corrupted relative pronoun.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 809,
-    "chapterLabel": "22",
-    "w": 33,
-    "surface": "ἦ",
-    "suggest": "ᾖ",
-    "note": "Subjunctive of εἰμί requires iota subscript.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 812,
-    "chapterLabel": "22",
-    "w": 9,
-    "surface": "ὧ",
-    "suggest": "ᾧ",
-    "note": "Dative relative pronoun requires iota subscript.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 812,
-    "chapterLabel": "22",
-    "w": 38,
-    "surface": "ἀν’",
-    "suggest": "ἂν",
-    "note": "Conditional particle incorrectly written as elided preposition.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 815,
-    "chapterLabel": "22",
-    "w": 1,
-    "surface": "θνγσιμαῖον",
-    "suggest": "θνησιμαῖον",
-    "note": "Corrupted word for an animal that died naturally.",
-    "batchId": "003_b0006"
-  },
-  {
-    "sentenceId": 818,
+    "sentenceId": 821,
     "chapterLabel": "22",
     "w": 3,
     "surface": "βεβηλώσουσιν",
@@ -2133,331 +234,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 829,
-    "chapterLabel": "22",
-    "w": 48,
-    "surface": "αἵρέσιν",
-    "suggest": "αἵρεσιν",
-    "note": "Duplicated accent.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 862,
-    "chapterLabel": "23",
-    "w": 22,
-    "surface": "θεῶ",
-    "suggest": "θεῷ",
-    "note": "Missing iota subscript in dative.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 874,
-    "chapterLabel": "23",
-    "w": 6,
-    "surface": "αὐτῶ",
-    "suggest": "αὐτῷ",
-    "note": "Missing iota subscript.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 874,
-    "chapterLabel": "23",
-    "w": 7,
-    "surface": "ὦσται",
-    "suggest": "ὥσται",
-    "note": "Malformed breathing and accent; likely corrupted form.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 883,
-    "chapterLabel": "23",
-    "w": 9,
-    "surface": "ἄτῃ",
-    "suggest": "δεκάτῃ",
-    "note": "Likely truncated δεκάτῃ in the tenth-day expression.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 885,
-    "chapterLabel": "23",
-    "w": 9,
-    "surface": "ύτῃ",
-    "suggest": "ταύτῃ",
-    "note": "Initial letters missing.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 893,
-    "chapterLabel": "23",
-    "w": 10,
-    "surface": "Ισραὴν",
-    "suggest": "Ἰσραὴλ",
-    "note": "Missing breathing and final lambda misread as nu.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 895,
-    "chapterLabel": "23",
-    "w": 3,
-    "surface": "προσ",
-    "suggest": "προσάξετε",
-    "note": "Verb split across words 3–4.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 895,
-    "chapterLabel": "23",
-    "w": 4,
-    "surface": "ἄξετε",
-    "suggest": "προσάξετε",
-    "note": "Continuation of split verb.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 898,
-    "chapterLabel": "23",
-    "w": 15,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Truncated conjunction.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 900,
-    "chapterLabel": "23",
-    "w": 17,
-    "surface": "ἑορτά",
-    "suggest": "ἑορτάσατε",
-    "note": "Verb split across sentence boundary.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 901,
-    "chapterLabel": "23",
-    "w": 1,
-    "surface": "σατε",
-    "suggest": "ἑορτάσατε",
-    "note": "Continuation of verb in preceding sentence.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 901,
-    "chapterLabel": "23",
-    "w": 4,
-    "surface": "ζ΄",
-    "suggest": "ζʹ",
-    "note": "Numeral sign normalization.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 907,
-    "chapterLabel": "23",
-    "w": 12,
-    "surface": "Ἰσραὴν",
-    "suggest": "Ἰσραὴλ",
-    "note": "Final lambda misread as nu.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 909,
-    "chapterLabel": "23",
-    "w": 6,
-    "surface": "Τυρίου",
-    "suggest": "Κυρίου",
-    "note": "Likely initial Κ misread as Τ in formula τὰς ἑορτὰς Κυρίου.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 910,
-    "chapterLabel": "24",
-    "w": 10,
-    "surface": "ήλ",
-    "suggest": "Ἰσραήλ",
-    "note": "Truncated proper name.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 910,
-    "chapterLabel": "24",
-    "w": 15,
-    "surface": "ἐλάινον",
-    "suggest": "ἐλάϊνον",
-    "note": "Missing diaeresis.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 915,
-    "chapterLabel": "24",
-    "w": 2,
-    "surface": "σετε",
-    "suggest": "θήσετε",
-    "note": "Likely truncated future verb θήσετε.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 915,
-    "chapterLabel": "24",
-    "w": 9,
-    "surface": "ἱν",
-    "suggest": "ἕν",
-    "note": "Likely vowel misrecognition in τὸ ἕν.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 918,
-    "chapterLabel": "24",
-    "w": 3,
-    "surface": "λάρων",
-    "suggest": "Ἀαρὼν",
-    "note": "Likely corrupted proper name Aaron.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 919,
-    "chapterLabel": "24",
-    "w": 14,
-    "surface": "αὐώνιον",
-    "suggest": "αἰώνιον",
-    "note": "Vowel sequence misrecognized.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 923,
-    "chapterLabel": "24",
-    "w": 7,
-    "surface": "θ",
-    "suggest": "ἡ",
-    "note": "Likely article misrecognized.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 925,
-    "chapterLabel": "24",
-    "w": 2,
-    "surface": "ν",
-    "suggest": "ἐλάλησεν",
-    "note": "Truncated verb in introductory formula.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 925,
-    "chapterLabel": "24",
-    "w": 7,
-    "surface": "Εξάγαγε",
-    "suggest": "Ἐξάγαγε",
-    "note": "Missing initial breathing.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 925,
-    "chapterLabel": "24",
-    "w": 9,
-    "surface": "κατάρασά",
-    "suggest": "καταρασάμενον",
-    "note": "Verb participle split across sentence boundary.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 926,
-    "chapterLabel": "24",
-    "w": 1,
-    "surface": "μένον",
-    "suggest": "καταρασάμενον",
-    "note": "Continuation of preceding participle.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 929,
-    "chapterLabel": "24",
-    "w": 1,
-    "surface": "ἐόν",
-    "suggest": "ἐάν",
-    "note": "Likely corruption of conditional conjunction.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 930,
-    "chapterLabel": "24",
-    "w": 2,
-    "surface": "θρωπος",
-    "suggest": "ἄνθρωπος",
-    "note": "Initial letters missing.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 932,
-    "chapterLabel": "24",
-    "w": 9,
-    "surface": "ἐπὸν",
-    "suggest": "ἐποίησεν",
-    "note": "Likely truncated verb in quoted comparison.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 932,
-    "chapterLabel": "24",
-    "w": 10,
-    "surface": "ησεν",
-    "suggest": "ἐποίησεν",
-    "note": "Continuation of split verb; supplied lemma also conflicts.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 934,
-    "chapterLabel": "24",
-    "w": 1,
-    "surface": "ὃς",
-    "suggest": "ἄνθρωπος",
-    "note": "Possible truncated initial subject; uncertain.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 937,
-    "chapterLabel": "24",
-    "w": 10,
-    "surface": "Μβυσῇ",
-    "suggest": "Μωυσῇ",
-    "note": "Omega misrecognized as beta.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 940,
-    "chapterLabel": "25",
-    "w": 1,
-    "surface": "ἠῶ",
-    "suggest": "τῷ",
-    "note": "Likely corrupted article before ἔτει.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 953,
-    "chapterLabel": "25",
-    "w": 6,
-    "surface": "ἱστᾶι",
-    "suggest": "ἱστᾷ",
-    "note": "Nonstandard subscript representation; likely intended contracted form.",
-    "batchId": "003_b0007"
-  },
-  {
-    "sentenceId": 973,
-    "chapterLabel": "25",
-    "w": 11,
-    "surface": "ὦι",
-    "suggest": "ᾧ",
-    "note": "Relative pronoun requires rough breathing and iota subscript.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 974,
-    "chapterLabel": "25",
-    "w": 20,
-    "surface": "ἴως",
-    "suggest": "ἕως",
-    "note": "Temporal conjunction/preposition.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 975,
+    "sentenceId": 976,
     "chapterLabel": "25",
     "w": 1,
     "surface": "Εὰν",
@@ -2466,7 +243,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 980,
+    "sentenceId": 981,
     "chapterLabel": "25",
     "w": 5,
     "surface": "Λευειτῶν",
@@ -2475,7 +252,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 980,
+    "sentenceId": 981,
     "chapterLabel": "25",
     "w": 16,
     "surface": "Λευείταις",
@@ -2484,18 +261,9 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 981,
+    "sentenceId": 982,
     "chapterLabel": "25",
     "w": 7,
-    "surface": "Λευειτῶν",
-    "suggest": "Λευιτῶν",
-    "note": "Unexpected ει in the ethnic name.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 981,
-    "chapterLabel": "25",
-    "w": 25,
     "surface": "Λευειτῶν",
     "suggest": "Λευιτῶν",
     "note": "Unexpected ει in the ethnic name.",
@@ -2504,59 +272,14 @@
   {
     "sentenceId": 982,
     "chapterLabel": "25",
-    "w": 14,
-    "surface": "ἀυτῶν",
-    "suggest": "αὐτῶν",
-    "note": "Breathing belongs on the second vowel of the diphthong.",
+    "w": 25,
+    "surface": "Λευειτῶν",
+    "suggest": "Λευιτῶν",
+    "note": "Unexpected ει in the ethnic name.",
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 988,
-    "chapterLabel": "25",
-    "w": 13,
-    "surface": "ὒ",
-    "suggest": "σοι",
-    "note": "Likely corrupted pronoun in δοῦναι σοι τὴν γῆν.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1000,
-    "chapterLabel": "25",
-    "w": 36,
-    "surface": "ἱστᾶι",
-    "suggest": "ἔσται",
-    "note": "Likely OCR corruption in λύτρωσις ἔσται αὐτῷ.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1006,
-    "chapterLabel": "25",
-    "w": 1,
-    "surface": "νέαν",
-    "suggest": "ἐὰν",
-    "note": "Conditional conjunction expected before ὀλίγον καταλειφθῇ.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1006,
-    "chapterLabel": "25",
-    "w": 12,
-    "surface": "ὀφέσεως",
-    "suggest": "ἀφέσεως",
-    "note": "Expected ἄφεσις, release.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1007,
-    "chapterLabel": "25",
-    "w": 3,
-    "surface": "ἐνιαυ",
-    "suggest": "ἐνιαυτοῦ",
-    "note": "Word split before τοῦ.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1009,
+    "sentenceId": 1010,
     "chapterLabel": "25",
     "w": 9,
     "surface": "τῶ",
@@ -2565,7 +288,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 1025,
+    "sentenceId": 1026,
     "chapterLabel": "26",
     "w": 2,
     "surface": "ἐνπεριπατήσω",
@@ -2574,70 +297,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 1027,
-    "chapterLabel": "26",
-    "w": 15,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Incomplete conjunction.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1033,
-    "chapterLabel": "26",
-    "w": 8,
-    "surface": "κα",
-    "suggest": "καὶ",
-    "note": "Incomplete conjunction.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1034,
-    "chapterLabel": "26",
-    "w": 19,
-    "surface": "ὒ",
-    "suggest": "ἃς",
-    "note": "Likely corrupted relative pronoun following ἁμαρτίας.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1034,
-    "chapterLabel": "26",
-    "w": 31,
-    "surface": "κ",
-    "suggest": "ἐπὶ",
-    "note": "Likely truncated preposition before ὑμᾶς.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1034,
-    "chapterLabel": "26",
-    "w": 40,
-    "surface": "ποήσω",
-    "suggest": "ποιήσω",
-    "note": "Missing ι in the verb form.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1035,
-    "chapterLabel": "26",
-    "w": 6,
-    "surface": "παιδευἀλλὰ",
-    "suggest": "παιδευθῆτε ἀλλὰ",
-    "note": "Merged and truncated words.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1035,
-    "chapterLabel": "26",
-    "w": 16,
-    "surface": "ᾦ",
-    "suggest": "πλαγίῳ",
-    "note": "Possible corruption adjacent to πλαγίῳ; verify against edition.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1039,
+    "sentenceId": 1040,
     "chapterLabel": "26",
     "w": 1,
     "surface": "Εὰν",
@@ -2646,16 +306,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 1042,
-    "chapterLabel": "26",
-    "w": 8,
-    "surface": "ἑ",
-    "suggest": "ἐν",
-    "note": "Likely truncated preposition in καὶ ἐν τὰ ἅγια; verify edition.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1059,
+    "sentenceId": 1060,
     "chapterLabel": "26",
     "w": 4,
     "surface": "ἐνκαταλειφθήσεται",
@@ -2664,111 +315,12 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 1065,
-    "chapterLabel": "26",
-    "w": 7,
-    "surface": "προστάγματό",
-    "suggest": "προστάγματά",
-    "note": "Expected neuter plural with τὰ.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1068,
-    "chapterLabel": "27",
-    "w": 11,
-    "surface": "του",
-    "suggest": "τοῦ",
-    "note": "Missing breathing and accent.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1068,
-    "chapterLabel": "27",
-    "w": 16,
-    "surface": "μηνιαιου",
-    "suggest": "μηνιαίου",
-    "note": "Missing accent.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1068,
-    "chapterLabel": "27",
-    "w": 18,
-    "surface": "πενταέτους",
-    "suggest": "πενταετοῦς",
-    "note": "Incorrect accentuation of the inflected adjective.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1068,
-    "chapterLabel": "27",
-    "w": 20,
-    "surface": "η",
-    "suggest": "ἡ",
-    "note": "Article requires rough breathing.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1068,
-    "chapterLabel": "27",
-    "w": 21,
-    "surface": "τιμη",
-    "suggest": "τιμὴ",
-    "note": "Missing accent.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1068,
-    "chapterLabel": "27",
-    "w": 22,
-    "surface": "του",
-    "suggest": "τοῦ",
-    "note": "Missing accent and breathing.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1072,
+    "sentenceId": 1073,
     "chapterLabel": "27",
     "w": 1,
     "surface": "Εὰν",
     "suggest": "Ἐὰν",
     "note": "Missing breathing.",
     "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1078,
-    "chapterLabel": "27",
-    "w": 8,
-    "surface": "ἑ",
-    "suggest": "ἐ",
-    "note": "Likely stray fragment before ἐπίπεμπτον; verify against edition.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1081,
-    "chapterLabel": "27",
-    "w": 1,
-    "surface": "τᾶι",
-    "suggest": "τῇ",
-    "note": "Isolated uncertain form; possible OCR corruption of the dative article.",
-    "batchId": "003_b0008"
-  },
-  {
-    "sentenceId": 1098,
-    "chapterLabel": "27",
-    "w": 2,
-    "surface": "όνάθεμα",
-    "suggest": "ἀνάθεμα",
-    "note": "Corrupted initial vowel and accent.",
-    "batchId": "003_b0009"
-  },
-  {
-    "sentenceId": 1103,
-    "chapterLabel": "27",
-    "w": 5,
-    "surface": "αἰ",
-    "suggest": "καὶ",
-    "note": "Missing initial κ in coordinating conjunction.",
-    "batchId": "003_b0009"
   }
 ]

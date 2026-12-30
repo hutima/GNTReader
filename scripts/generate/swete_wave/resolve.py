@@ -77,31 +77,33 @@ def apply(w,files):
             if not pr: rej.append({'id':i,'verse':v,'before':it.get('before'),'after':a,'reason':'not_unique_or_missing'}); continue
             ev[v]=cur.replace(pr[0],pr[1],1); acc.append({'id':i,'verse':v,'kind':u['kind'],'pair':list(pr)})
     return acc,rej
-cmd,*a=sys.argv[1:]
-if cmd=='prep':
-    N=80
-    for w in a:
-        plan,ev=load(w); items=[(i,u) for i,u in enumerate(plan['unresolved']) if u['kind'] not in SKIP_KINDS]
-        bs=[items[i:i+N] for i in range(0,len(items),N)]; tot=0
-        for n,b in enumerate(bs):
-            L=[INSTRUCTIONS,f'=== WORK {w} BATCH {n+1}/{len(bs)} ===']
-            for i,u in b:
-                full=ev.get(u['verse'],u.get('reader','')); r=full or u.get('reader',''); j=f" | J={u['jasinski']}" if u.get('jasinski') else ''
-                L.append(f"ID={i} [{u['verse']}] ({u['kind']}/{u.get('reason','')})\n  R: {r}\n  W: {u.get('wong','')}{j}")
-            t='\n'.join(L); tot+=len(t); (D/f'{w}_r{n:02d}.prompt.txt').write_text(t); (D/f'{w}_r{n:02d}.ids.json').write_text(json.dumps([i for i,_ in b]))
-        print(w,'items',len(items),'batches',len(bs),'chars',tot)
-elif cmd=='check':
-    bad=0
-    for b in a:
-        f=D/f'{b}.out.json'
-        try: acc,rej=apply(b[:3],[f])
-        except Exception as e: print(b,'ERROR',repr(e)); bad=1; continue
-        print(b,'usable',len(acc),'rejected',len(rej)); [print('  ',json.dumps(r,ensure_ascii=False)) for r in rej]; bad|=bool(rej)
-    sys.exit(bad)
-elif cmd=='finish':
-    for w in a:
-        ids=sorted(D.glob(f'{w}_r*.ids.json')); files=[Path(str(p).replace('.ids.','.out.')) for p in ids]
-        miss=[f.name for f in files if not f.exists()]
-        if miss: sys.exit(f'{w} missing {miss}')
-        acc,rej=apply(w,files); n=sum(len(J(p)) for p in ids)
-        (P/f'{w}-resolved.json').write_text(json.dumps({'work':w,'reviewed_items':n,'accepted_count':len(acc),'rejected_count':len(rej),'accepted':acc,'rejected':rej},ensure_ascii=False,indent=2)+'\n'); print(w,'reviewed',n,'accepted',len(acc),'rejected',len(rej))
+def main():
+    cmd,*a=sys.argv[1:]
+    if cmd=='prep':
+        N=80
+        for w in a:
+            plan,ev=load(w); items=[(i,u) for i,u in enumerate(plan['unresolved']) if u['kind'] not in SKIP_KINDS]
+            bs=[items[i:i+N] for i in range(0,len(items),N)]; tot=0
+            for n,b in enumerate(bs):
+                L=[INSTRUCTIONS,f'=== WORK {w} BATCH {n+1}/{len(bs)} ===']
+                for i,u in b:
+                    full=ev.get(u['verse'],u.get('reader','')); r=full or u.get('reader',''); j=f" | J={u['jasinski']}" if u.get('jasinski') else ''
+                    L.append(f"ID={i} [{u['verse']}] ({u['kind']}/{u.get('reason','')})\n  R: {r}\n  W: {u.get('wong','')}{j}")
+                t='\n'.join(L); tot+=len(t); (D/f'{w}_r{n:02d}.prompt.txt').write_text(t); (D/f'{w}_r{n:02d}.ids.json').write_text(json.dumps([i for i,_ in b]))
+            print(w,'items',len(items),'batches',len(bs),'chars',tot)
+    elif cmd=='check':
+        bad=0
+        for b in a:
+            f=D/f'{b}.out.json'
+            try: acc,rej=apply(b[:3],[f])
+            except Exception as e: print(b,'ERROR',repr(e)); bad=1; continue
+            print(b,'usable',len(acc),'rejected',len(rej)); [print('  ',json.dumps(r,ensure_ascii=False)) for r in rej]; bad|=bool(rej)
+        sys.exit(bad)
+    elif cmd=='finish':
+        for w in a:
+            ids=sorted(D.glob(f'{w}_r*.ids.json')); files=[Path(str(p).replace('.ids.','.out.')) for p in ids]
+            miss=[f.name for f in files if not f.exists()]
+            if miss: sys.exit(f'{w} missing {miss}')
+            acc,rej=apply(w,files); n=sum(len(J(p)) for p in ids)
+            (P/f'{w}-resolved.json').write_text(json.dumps({'work':w,'reviewed_items':n,'accepted_count':len(acc),'rejected_count':len(rej),'accepted':acc,'rejected':rej},ensure_ascii=False,indent=2)+'\n'); print(w,'reviewed',n,'accepted',len(acc),'rejected',len(rej))
+if __name__=='__main__': main()   # review.py imports this file: nothing may run then

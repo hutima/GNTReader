@@ -522,7 +522,7 @@ def apply_wave(repo_root: Path, wave: str, works: list[str]) -> dict[str, Any]:
                 disp = disp.replace(before, after, 1)
 
         old_rev = info['morphologyRevision']
-        new_rev = 1 if old_rev is None else int(old_rev) + 1
+        new_rev = (2 if old_rev is None else int(old_rev)) + 1  # an unset revision is cached as v2 (src/persistence/db.ts)
         key_order = list(original_verses.keys())
         manifest_src = update_manifest_work_block(
             manifest_src, w, new_rev, merged, key_order

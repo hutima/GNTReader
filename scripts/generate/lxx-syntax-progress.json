@@ -7325,7 +7325,7 @@
     ],
     "token_cap": null,
     "tokens_spent": 30406955,
-    "status": "40/57 books compiled (473,927 words). Next: (1) fix compiled works 001, 002, 003, 004, 005, 006, 008, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 028, 029, 030, 031, 032, 033, 034, 035; (2) base text/morph/glosses for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059; (3) syntax tagging for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059",
+    "status": "40/57 books compiled (475,470 words). Next: (1) fix compiled works 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 028, 029, 030, 031, 032, 033, 034, 035; (2) base text/morph/glosses for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059; (3) syntax tagging for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -7333,7 +7333,7 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-30T12:45Z",
+    "updated_utc": "2026-12-30T13:09Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
       "swete": "See swete.next and swete.waves."
@@ -8301,49 +8301,49 @@
     {
       "work": "001",
       "name": "Genesis",
-      "words": 32211,
+      "words": 32636,
       "batches": 17,
       "ocr_review": "reviewed"
     },
     {
       "work": "002",
       "name": "Exodus",
-      "words": 24390,
+      "words": 24646,
       "batches": 12,
       "ocr_review": "reviewed"
     },
     {
       "work": "003",
       "name": "Leviticus",
-      "words": 18906,
+      "words": 19043,
       "batches": 10,
       "ocr_review": "reviewed"
     },
     {
       "work": "004",
       "name": "Numbers",
-      "words": 24721,
+      "words": 24976,
       "batches": 13,
       "ocr_review": "reviewed"
     },
     {
       "work": "005",
       "name": "Deuteronomy",
-      "words": 22303,
-      "batches": 11,
+      "words": 22501,
+      "batches": 12,
       "ocr_review": "reviewed"
     },
     {
       "work": "006",
       "name": "Joshua",
-      "words": 14601,
-      "batches": 7,
+      "words": 14843,
+      "batches": 8,
       "ocr_review": "reviewed"
     },
     {
       "work": "008",
       "name": "Judges (Alexandrinus)",
-      "words": 15547,
+      "words": 15577,
       "batches": 9,
       "ocr_review": "reviewed"
     },
@@ -8847,7 +8847,7 @@
       }
     },
     "comparison": "012 (23:30) and 027 (118:28-35 + relabels 118:131/118:133) inserted, regenerated, selectively retagged (1+12 sentences, 1111+3310 reused), repacked, compiled and verified (40/57 compiled, 472,745 words). Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging. Bible Hub checks covered six target references across six pages, not full collation. Haggai 2:1 date spans a different boundary in Bible Hub. Preserve reader numbering. Joel had three fallback sentences. All three new books passed tests. Local insert.py and target.py are unrun drafts. Review first, including source attribution, actual HTML reftext markers and tests. Keep insertions pending until validated.",
-    "next": "(1) fix compiled works 001, 002, 003, 004, 005, 006, 008, 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 028, 029, 030, 031, 032, 033, 034, 035; (2) base text/morph/glosses for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059; (3) syntax tagging for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059",
+    "next": "(1) fix compiled works 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 028, 029, 030, 031, 032, 033, 034, 035; (2) base text/morph/glosses for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059; (3) syntax tagging for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -9363,14 +9363,7 @@
       "016",
       "032",
       "033",
-      "034",
-      "001",
-      "002",
-      "003",
-      "004",
-      "005",
-      "006",
-      "008"
+      "034"
     ],
     "clean_compiled_works": [
       "039",
@@ -9378,6 +9371,13 @@
       "045"
     ],
     "compiled_works_fixed_and_shipped": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "008",
       "010",
       "011",
       "012",
@@ -9472,6 +9472,51 @@
             "batches": 17
           }
         }
+      },
+      {
+        "wave": "wave5",
+        "kind": "fix",
+        "works": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "008"
+        ],
+        "note": "4,688 reviewed repairs in the Pentateuch, Joshua and Judges; changed sentences retagged, accent-only sentences kept their old tags",
+        "completed_utc": "2026-12-30T13:09Z",
+        "stats": {
+          "001": {
+            "words": 32636,
+            "batches": 17
+          },
+          "002": {
+            "words": 24646,
+            "batches": 12
+          },
+          "003": {
+            "words": 19043,
+            "batches": 10
+          },
+          "004": {
+            "words": 24976,
+            "batches": 13
+          },
+          "005": {
+            "words": 22501,
+            "batches": 12
+          },
+          "006": {
+            "words": 14843,
+            "batches": 8
+          },
+          "008": {
+            "words": 15577,
+            "batches": 9
+          }
+        }
       }
     ],
     "worker_tokens": {
@@ -9507,7 +9552,15 @@
       "tag_wave5_002_b0_b2": 288237,
       "tag_wave5_002_b3_b5": 231002,
       "tag_wave5_002_b6_003_b4": 178713,
-      "tag_wave5_003_b0_b1": 95545
+      "tag_wave5_003_b0_b1": 95545,
+      "tag_wave5_003_c0_c1_008_c3": 215279,
+      "tag_wave5_004_c0_c2": 238851,
+      "tag_wave5_005_c0_c2": 289604,
+      "tag_wave5_004_c3_c5": 218687,
+      "tag_wave5_006_c0_c2": 254292,
+      "tag_wave5_005_c3_c5": 231307,
+      "tag_wave5_006_c3_c4_008_c0": 193016,
+      "tag_wave5_008_c1_c2": 191884
     }
   }
 }

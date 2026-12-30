@@ -59,6 +59,19 @@ export default defineConfig({
       },
     }),
   ],
+  build: {
+    rollupOptions: {
+      output: {
+        // The LXX correction table and glosses are large data that change on their own schedule. Separate chunks keep
+        // every file under Workbox's 2 MiB precache limit, and an app update does not re-download them.
+        manualChunks(id) {
+          if (id.includes('/src/io/lxxManifest')) return 'lxx-corrections';
+          if (id.includes('/src/io/lxx-glosses/')) return 'lxx-glosses';
+          return undefined;
+        },
+      },
+    },
+  },
   test: {
     globals: true, // enables Testing Library auto-cleanup between tests
     environment: 'happy-dom',

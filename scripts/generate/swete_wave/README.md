@@ -89,6 +89,12 @@ Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render onl
 
 ## Known follow-ups
 
+- `.generate-cache/lxx-syntax/pending-patches.json` lists `[work, verse, before, after]` fixes found while checking reviewed books.
+  Apply each with `patch.py` right after `wave.py start` for that book, then `wave.py resume`.
+- Mechanical scan damage left in waves 2-5, for the catch-up wave: capitals inside words (`ἸωσὴΦ`), final sigma inside words (`προςώπου`),
+  medial sigma at word end (`ὄροσ`), doubled punctuation (`,.`). No letters change, so `wave.py reuse` keeps the tags.
+- A work without `morphologyRevision` is cached on readers' devices as `v2`. `apply_wave.py` therefore starts at 3. Never set 1 or 2 by hand on such a work.
+
 - Catch-up wave for works applied before `stray` existed: `010`-`014`, `027`, `036`-`038`, `041`. Run `stray` on them and repair
   the damaged chapter openings: `011` 8:21 and doubled punctuation in 4:21; `013` 5:17-6:1, 14:1, 14:31, 15:34, 16:1; `014` 7:1, 19:1, 22:20-23:1, 23:37-24:1, 24:20-25:1.
 - `033` 3:4b-3:17 is absent from the TEI: correct 3:4 and add 3:5-3:17 from Wong with `verseInsertions`, as `011` 4:22 does.

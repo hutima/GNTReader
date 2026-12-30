@@ -64,9 +64,12 @@ describe('Swete reading edition', () => {
   });
 
   it('versions the bracket-aware cache while retaining keys for an offline upgrade', () => {
-    expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v2-lxx-syntax-2/1/1`);
-    expect(chapterCacheKey(LXX_SOURCE, 1, 1, 'lxx-corpus-2')).toBe(`${LXX_SOURCE}-v2-lxx-corpus-2/1/1`);
-    expect(chapterCacheKey(LXX_SOURCE, 1, 1, 'elision-2')).toBe(`${LXX_SOURCE}-v2-elision-2/1/1`);
+    // Works without a revision are cached as v2, so a corrected work must move past it or readers keep the old text.
+    const genesis = LXX_WORKS.find((work) => work.bookNum === 1)!.morphologyRevision;
+    expect(genesis).toBeGreaterThan(2);
+    expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v${genesis}-lxx-syntax-2/1/1`);
+    expect(chapterCacheKey(LXX_SOURCE, 1, 1, 'lxx-corpus-2')).toBe(`${LXX_SOURCE}-v${genesis}-lxx-corpus-2/1/1`);
+    expect(chapterCacheKey(LXX_SOURCE, 1, 1, 'elision-2')).toBe(`${LXX_SOURCE}-v${genesis}-elision-2/1/1`);
     expect(chapterCacheKey(LXX_SOURCE, 32, 2, null)).toBe(`${LXX_SOURCE}-v${LXX_WORKS.find((work) => work.bookNum === 32)!.morphologyRevision}/32/2`);
   });
 
@@ -75,7 +78,8 @@ describe('Swete reading edition', () => {
   });
 
   it('keeps the Hebrew and Greek chapter caches separate and deduplicates a Greek book load', async () => {
-    const xml = XML.replace('n="1"><head>I</head>', 'n="CHAPTER"><head>I</head>');
+    // Verse 99 exists in no chapter, so this stand-in text never meets a Genesis transcription correction.
+    const xml = XML.replace('n="1"><head>I</head>', 'n="CHAPTER"><head>I</head>').replace('n="9"', 'n="99"');
     const body = `<root>${Array.from({ length: 50 }, (_, i) =>
       xml.replace('CHAPTER', String(i + 1))).join('')}</root>`;
     const upstream = lxxBookUrl(1);
@@ -93,7 +97,7 @@ describe('Swete reading edition', () => {
       expect(first).toMatchObject({ sourceId: LXX_SOURCE, chapter: 1 });
       expect(second).toMatchObject({ sourceId: LXX_SOURCE, chapter: 2 });
       expect(fetch.mock.calls.map(([url]) => url).sort()).toEqual([
-        '/lxx-morph/001.json?v=lxx-syntax-2',
+        `/lxx-morph/001.json?v=lxx-syntax-2-${LXX_WORKS.find((work) => work.bookNum === 1)!.morphologyRevision}`,
         '/lxx-syntax/001.json?v=lxx-syntax-2',
         upstream,
       ]);
