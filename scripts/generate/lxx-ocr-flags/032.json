@@ -2104,5 +2104,230 @@
     "w": 1,
     "surface": "ἀναλήμψεται",
     "suggest": "ἀναλήψεται"
+  },
+  {
+    "sentenceId": 817,
+    "chapterLabel": "28",
+    "batchId": "032_b0004",
+    "note": "Expected nasal assimilation before κ.",
+    "w": 3,
+    "surface": "συνκλεισμὸν",
+    "suggest": "συγκλεισμὸν"
+  },
+  {
+    "sentenceId": 818,
+    "chapterLabel": "28",
+    "batchId": "032_b0004",
+    "note": "Expected nasal assimilation before β.",
+    "w": 3,
+    "surface": "συνβασταχθήσεται",
+    "suggest": "συμβασταχθήσεται"
+  },
+  {
+    "sentenceId": 821,
+    "chapterLabel": "28",
+    "batchId": "032_b0004",
+    "note": "Expected nasal assimilation before β.",
+    "w": 9,
+    "surface": "συνβασταχτήσεται",
+    "suggest": "συμβασταχθήσεται"
+  },
+  {
+    "sentenceId": 840,
+    "chapterLabel": "29",
+    "batchId": "032_b0004",
+    "note": "Incorrect accent on conjunction.",
+    "w": 1,
+    "surface": "ὅτὶ",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 905,
+    "chapterLabel": "31",
+    "batchId": "032_b0004",
+    "note": "Expected γ before κ.",
+    "w": 11,
+    "surface": "ἐνκάθετος",
+    "suggest": "ἐγκάθετος"
+  },
+  {
+    "sentenceId": 912,
+    "chapterLabel": "31",
+    "batchId": "032_b0004",
+    "note": "Likely lost initial syllable in word for examination.",
+    "w": 5,
+    "surface": "ἔτασίν",
+    "suggest": "ἐξέτασίν"
+  },
+  {
+    "sentenceId": 912,
+    "chapterLabel": "31",
+    "batchId": "032_b0004",
+    "note": "Latin-like ρ substituted for ο.",
+    "w": 9,
+    "surface": "κύριρς",
+    "suggest": "κύριος"
+  },
+  {
+    "sentenceId": 917,
+    "chapterLabel": "31",
+    "batchId": "032_b0004",
+    "note": "Incorrect initial vowel in ὀρφανός.",
+    "w": 17,
+    "surface": "ἀρφανῷ",
+    "suggest": "ὀρφανῷ"
+  },
+  {
+    "sentenceId": 920,
+    "chapterLabel": "31",
+    "batchId": "032_b0004",
+    "note": "Malformed breathing and vowel in shoulder plural.",
+    "w": 14,
+    "surface": "ὔμοι",
+    "suggest": "ὦμοι"
+  },
+  {
+    "sentenceId": 936,
+    "chapterLabel": "31",
+    "batchId": "032_b0004",
+    "note": "Malformed aorist of ἀποδίδωμι.",
+    "w": 24,
+    "surface": "ἀπέδανκα",
+    "suggest": "ἀπέδωκα"
+  },
+  {
+    "sentenceId": 936,
+    "chapterLabel": "31",
+    "batchId": "032_b0004",
+    "note": "Missing ει in χρεοφειλέτης.",
+    "w": 28,
+    "surface": "χρεοφιλέτου",
+    "suggest": "χρεοφειλέτου"
+  },
+  {
+    "sentenceId": 944,
+    "chapterLabel": "32",
+    "batchId": "032_b0004",
+    "note": "Extraneous υ with circumflex.",
+    "w": 6,
+    "surface": "φίῦλων",
+    "suggest": "φίλων"
+  },
+  {
+    "sentenceId": 944,
+    "chapterLabel": "32",
+    "batchId": "032_b0004",
+    "note": "Split verbal form; following θησαν completes it.",
+    "w": 11,
+    "surface": "ἠδυνή",
+    "suggest": "ἠδυνήθησαν"
+  },
+  {
+    "sentenceId": 944,
+    "chapterLabel": "32",
+    "batchId": "032_b0004",
+    "note": "Detached ending of preceding verb.",
+    "w": 12,
+    "surface": "θησαν",
+    "suggest": "ἠδυνήθησαν"
+  },
+  {
+    "sentenceId": 945,
+    "chapterLabel": "32",
+    "batchId": "032_b0004",
+    "note": "Missing ι in Elihu's name.",
+    "w": 1,
+    "surface": "Ἐλους",
+    "suggest": "Ἐλιοῦς"
+  },
+  {
+    "sentenceId": 946,
+    "chapterLabel": "32",
+    "batchId": "032_b0004",
+    "note": "Missing ι in Elihu's name.",
+    "w": 3,
+    "surface": "Ἐλους",
+    "suggest": "Ἐλιοῦς"
+  },
+  {
+    "sentenceId": 947,
+    "chapterLabel": "32",
+    "batchId": "032_b0004",
+    "note": "Incorrect accentuation of enclitic εἰμι.",
+    "w": 12,
+    "surface": "εὶμι",
+    "suggest": "εἰμι"
+  },
+  {
+    "sentenceId": 961,
+    "chapterLabel": "32",
+    "batchId": "032_b0004",
+    "note": "Missing rough breathing on initial Υ.",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 964,
+    "chapterLabel": "32",
+    "batchId": "032_b0004",
+    "note": "Incorrect accent on conjunction.",
+    "w": 2,
+    "surface": "ἳνα",
+    "suggest": "ἵνα"
+  },
+  {
+    "sentenceId": 973,
+    "chapterLabel": "33",
+    "batchId": "032_b0004",
+    "note": "ν misread for υ; missing breathing.",
+    "w": 8,
+    "surface": "αντοκράτορος",
+    "suggest": "αὐτοκράτορος"
+  },
+  {
+    "sentenceId": 974,
+    "chapterLabel": "33",
+    "batchId": "032_b0004",
+    "note": "Malformed form; likely conditional particle.",
+    "w": 1,
+    "surface": "ἐὸ",
+    "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 997,
+    "chapterLabel": "33",
+    "batchId": "032_b0004",
+    "note": "Initial ς misread for ζ.",
+    "w": 10,
+    "surface": "ςωὴ",
+    "suggest": "ζωὴ"
+  },
+  {
+    "sentenceId": 997,
+    "chapterLabel": "33",
+    "batchId": "032_b0004",
+    "note": "Incorrect vowel in genitive pronoun.",
+    "w": 11,
+    "surface": "αὐταῦ",
+    "suggest": "αὐτοῦ"
+  },
+  {
+    "sentenceId": 999,
+    "chapterLabel": "33",
+    "batchId": "032_b0004",
+    "note": "ρ misread for ο.",
+    "w": 7,
+    "surface": "Κύριρν",
+    "suggest": "Κύριον"
+  },
+  {
+    "sentenceId": 1008,
+    "chapterLabel": "33",
+    "batchId": "032_b0004",
+    "note": "Malformed aorist of ῥύομαι.",
+    "w": 2,
+    "surface": "ἐρὔσατο",
+    "suggest": "ἐρρύσατο"
   }
 ]

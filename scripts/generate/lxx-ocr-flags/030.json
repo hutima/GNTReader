@@ -1,11 +1,56 @@
 [
   {
-    "sentenceId": 1,
-    "chapterLabel": "1",
-    "batchId": "030_b0000",
-    "note": "Missing breathing and accent.",
+    "sentenceId": 103,
+    "chapterLabel": "4",
+    "w": 2,
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "note": "Augmented aorist spelling.",
+    "batchId": "030_b0000"
+  },
+  {
+    "sentenceId": 107,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "note": "Augmented aorist spelling.",
+    "batchId": "030_b0000"
+  },
+  {
+    "sentenceId": 120,
+    "chapterLabel": "4",
     "w": 1,
-    "surface": "Ρηματα",
-    "suggest": "Ῥήματα"
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "note": "Augmented aorist spelling.",
+    "batchId": "030_b0000"
+  },
+  {
+    "sentenceId": 133,
+    "chapterLabel": "5",
+    "w": 4,
+    "surface": "εὔξασθαί",
+    "suggest": "εὔξασθαι",
+    "note": "Final accent before following word.",
+    "batchId": "030_b0000"
+  },
+  {
+    "sentenceId": 133,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "εὔξασθαί",
+    "suggest": "εὔξασθαι",
+    "note": "Final accent before following word.",
+    "batchId": "030_b0000"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "5",
+    "w": 2,
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "note": "Augmented aorist spelling.",
+    "batchId": "030_b0000"
   }
 ]
