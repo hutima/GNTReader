@@ -2752,5 +2752,23 @@
     "suggest": "τῇ",
     "note": "Isolated uncertain form; possible OCR corruption of the dative article.",
     "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1098,
+    "chapterLabel": "27",
+    "w": 2,
+    "surface": "όνάθεμα",
+    "suggest": "ἀνάθεμα",
+    "note": "Corrupted initial vowel and accent.",
+    "batchId": "003_b0009"
+  },
+  {
+    "sentenceId": 1103,
+    "chapterLabel": "27",
+    "w": 5,
+    "surface": "αἰ",
+    "suggest": "καὶ",
+    "note": "Missing initial κ in coordinating conjunction.",
+    "batchId": "003_b0009"
   }
 ]
