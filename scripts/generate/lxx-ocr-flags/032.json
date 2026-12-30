@@ -1,0 +1,596 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Missing breathing and accent.",
+    "w": 1,
+    "surface": "Ανθρωπος",
+    "suggest": "Ἄνθρωπος"
+  },
+  {
+    "sentenceId": 2,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Verb εἰμί requires circumflex.",
+    "w": 2,
+    "surface": "ἣν",
+    "suggest": "ἦν"
+  },
+  {
+    "sentenceId": 8,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Malformed imperfect plural.",
+    "w": 8,
+    "surface": "ἐποιοῦσαν",
+    "suggest": "ἐποίουν"
+  },
+  {
+    "sentenceId": 15,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Missing iota.",
+    "w": 8,
+    "surface": "δανοίᾳ",
+    "suggest": "διανοίᾳ"
+  },
+  {
+    "sentenceId": 17,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Rho misread for omicron.",
+    "w": 9,
+    "surface": "κυρίρυ",
+    "suggest": "κυρίου"
+  },
+  {
+    "sentenceId": 18,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Incorrect accentuation.",
+    "w": 3,
+    "surface": "περιἐφραξας",
+    "suggest": "περιέφραξας"
+  },
+  {
+    "sentenceId": 18,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Corrupt adverb in parallel with ἔξω.",
+    "w": 9,
+    "surface": "ἕσαν",
+    "suggest": "ἔσω"
+  },
+  {
+    "sentenceId": 18,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Spurious breathing.",
+    "w": 11,
+    "surface": "οἰκἰας",
+    "suggest": "οἰκίας"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Extraneous alpha.",
+    "w": 8,
+    "surface": "πάνταον",
+    "suggest": "πάντων"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Final nu misread as upsilon.",
+    "w": 9,
+    "surface": "ὧυ",
+    "suggest": "ὧν"
+  },
+  {
+    "sentenceId": 22,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Corrupt noun.",
+    "w": 4,
+    "surface": "κύρωως",
+    "suggest": "κύριος"
+  },
+  {
+    "sentenceId": 22,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Incorrect verb spelling.",
+    "w": 12,
+    "surface": "δίδαυμι",
+    "suggest": "δίδωμι"
+  },
+  {
+    "sentenceId": 24,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Corrupt nominative plural.",
+    "w": 8,
+    "surface": "υἱρὶ",
+    "suggest": "υἱοὶ"
+  },
+  {
+    "sentenceId": 25,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Incorrect final vowel.",
+    "w": 2,
+    "surface": "ἰδοὸ",
+    "suggest": "ἰδοὺ"
+  },
+  {
+    "sentenceId": 25,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Omega misread for epsilon.",
+    "w": 3,
+    "surface": "ἄγγωλος",
+    "suggest": "ἄγγελος"
+  },
+  {
+    "sentenceId": 25,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Extraneous chi.",
+    "w": 9,
+    "surface": "αὐτχῷ",
+    "suggest": "αὐτῷ"
+  },
+  {
+    "sentenceId": 29,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Corrupt adverb.",
+    "w": 24,
+    "surface": "ὁμοίαος",
+    "suggest": "ὁμοίως"
+  },
+  {
+    "sentenceId": 31,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Missing article vowel.",
+    "w": 11,
+    "surface": "ἱ",
+    "suggest": "οἱ"
+  },
+  {
+    "sentenceId": 31,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Numerical abbreviation for three.",
+    "w": 16,
+    "surface": "γ'",
+    "suggest": "τρεῖς"
+  },
+  {
+    "sentenceId": 31,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Missing breathing and augment notation.",
+    "w": 22,
+    "surface": "ήχμαλώτευσαν",
+    "suggest": "ᾐχμαλώτευσαν"
+  },
+  {
+    "sentenceId": 33,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Corrupt breathing and duplicated eta.",
+    "w": 32,
+    "surface": "ὲτελεύτηησαν",
+    "suggest": "ἐτελεύτησαν"
+  },
+  {
+    "sentenceId": 37,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Nu misread as upsilon.",
+    "w": 11,
+    "surface": "κόμηυ",
+    "suggest": "κόμην"
+  },
+  {
+    "sentenceId": 37,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Kappa misread for sigma.",
+    "w": 15,
+    "surface": "πεκὼν",
+    "suggest": "πεσὼν"
+  },
+  {
+    "sentenceId": 41,
+    "chapterLabel": "1",
+    "batchId": "032_b0000",
+    "note": "Spurious breathing.",
+    "w": 4,
+    "surface": "Κυρἰου",
+    "suggest": "Κυρίου"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Omicron misread for sigma.",
+    "w": 9,
+    "surface": "ἀπολέοαι",
+    "suggest": "ἀπολέσαι"
+  },
+  {
+    "sentenceId": 49,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Incorrect initial vowel and breathing.",
+    "w": 5,
+    "surface": "ἁπάρχοντα",
+    "suggest": "ὑπάρχοντα"
+  },
+  {
+    "sentenceId": 50,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Spurious breathing.",
+    "w": 8,
+    "surface": "Δἐρμα",
+    "suggest": "Δέρμα"
+  },
+  {
+    "sentenceId": 52,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Merged words.",
+    "w": 16,
+    "surface": "αὐτοῦεἰ",
+    "suggest": "αὐτοῦ εἰ"
+  },
+  {
+    "sentenceId": 52,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Extraneous initial character.",
+    "w": 17,
+    "surface": "Ιμὴν",
+    "suggest": "μὴν"
+  },
+  {
+    "sentenceId": 53,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Nu misread for pi.",
+    "w": 1,
+    "surface": "εἶνεν",
+    "suggest": "εἶπεν"
+  },
+  {
+    "sentenceId": 53,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Merged and truncated words.",
+    "w": 10,
+    "surface": "αὐμόνον",
+    "suggest": "αὐτὸ μόνον"
+  },
+  {
+    "sentenceId": 55,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Mu misread for alpha.",
+    "w": 10,
+    "surface": "κμὶ",
+    "suggest": "καὶ"
+  },
+  {
+    "sentenceId": 55,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Corrupt word in context of scraping pus.",
+    "w": 15,
+    "surface": "χῶρα",
+    "suggest": "χρῶτα"
+  },
+  {
+    "sentenceId": 60,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Incorrect accent.",
+    "w": 1,
+    "surface": "σὓς",
+    "suggest": "σὺς"
+  },
+  {
+    "sentenceId": 61,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Delta misread for theta.",
+    "w": 8,
+    "surface": "αἴδριος",
+    "suggest": "αἴθριος"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Nu misread as upsilon.",
+    "w": 23,
+    "surface": "υῦν",
+    "suggest": "νῦν"
+  },
+  {
+    "sentenceId": 65,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Incorrect genitive plural ending.",
+    "w": 9,
+    "surface": "ἀφρόναν",
+    "suggest": "ἀφρόνων"
+  },
+  {
+    "sentenceId": 66,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Corrupt first part of split verb.",
+    "w": 11,
+    "surface": "ὐποί",
+    "suggest": "ὑπο"
+  },
+  {
+    "sentenceId": 66,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Continuation of ὑποίσομεν.",
+    "w": 12,
+    "surface": "σομεν",
+    "suggest": "οίσομεν"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Corrupt dative plural participle.",
+    "w": 5,
+    "surface": "συμβεβηκόσαὶ",
+    "suggest": "συμβεβηκόσιν"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Missing omicron.",
+    "w": 12,
+    "surface": "ἐναντίν",
+    "suggest": "ἐναντίον"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Pi misread for tau.",
+    "w": 4,
+    "surface": "πρεῖς",
+    "suggest": "τρεῖς"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Extraneous upsilon.",
+    "w": 5,
+    "surface": "φίῦλοι",
+    "suggest": "φίλοι"
+  },
+  {
+    "sentenceId": 72,
+    "chapterLabel": "2",
+    "batchId": "032_b0000",
+    "note": "Extraneous omicron.",
+    "w": 5,
+    "surface": "δεινοὴν",
+    "suggest": "δεινὴν"
+  },
+  {
+    "sentenceId": 73,
+    "chapterLabel": "3",
+    "batchId": "032_b0000",
+    "note": "Relative dative requires iota subscript.",
+    "w": 18,
+    "surface": "ἧ",
+    "suggest": "ᾗ"
+  },
+  {
+    "sentenceId": 83,
+    "chapterLabel": "3",
+    "batchId": "032_b0000",
+    "note": "Mu misread for iota.",
+    "w": 1,
+    "surface": "δμὰ",
+    "suggest": "διὰ"
+  },
+  {
+    "sentenceId": 83,
+    "chapterLabel": "3",
+    "batchId": "032_b0000",
+    "note": "Rho misread for mu.",
+    "w": 15,
+    "surface": "ἀπωλόρην",
+    "suggest": "ἀπωλόμην"
+  },
+  {
+    "sentenceId": 84,
+    "chapterLabel": "3",
+    "batchId": "032_b0000",
+    "note": "Incorrect breathing and accent.",
+    "w": 19,
+    "surface": "ὣσπερ",
+    "suggest": "ὥσπερ"
+  },
+  {
+    "sentenceId": 94,
+    "chapterLabel": "3",
+    "batchId": "032_b0000",
+    "note": "Extraneous alpha.",
+    "w": 4,
+    "surface": "σίταων",
+    "suggest": "σίτων"
+  },
+  {
+    "sentenceId": 98,
+    "chapterLabel": "4",
+    "batchId": "032_b0000",
+    "note": "Corrupt initial rho.",
+    "w": 3,
+    "surface": "όημάτων",
+    "suggest": "ῥημάτων"
+  },
+  {
+    "sentenceId": 98,
+    "chapterLabel": "4",
+    "batchId": "032_b0000",
+    "note": "Check second person form with τίς.",
+    "w": 6,
+    "surface": "ὑποίσεις",
+    "suggest": "ὑποίσει"
+  },
+  {
+    "sentenceId": 99,
+    "chapterLabel": "4",
+    "batchId": "032_b0000",
+    "note": "Omega misread for nu.",
+    "w": 1,
+    "surface": "ωῦν",
+    "suggest": "νῦν"
+  },
+  {
+    "sentenceId": 100,
+    "chapterLabel": "4",
+    "batchId": "032_b0000",
+    "note": "Missing epsilon in aorist of ὁράω.",
+    "w": 15,
+    "surface": "ἴδον",
+    "suggest": "εἶδον"
+  },
+  {
+    "sentenceId": 108,
+    "chapterLabel": "4",
+    "batchId": "032_b0000",
+    "note": "Missing iota in σείω aorist.",
+    "w": 15,
+    "surface": "διέσεσεν",
+    "suggest": "διέσεισεν"
+  },
+  {
+    "sentenceId": 110,
+    "chapterLabel": "4",
+    "batchId": "032_b0000",
+    "note": "Missing epsilon in aorist of ὁράω.",
+    "w": 1,
+    "surface": "ἴδον",
+    "suggest": "εἶδον"
+  },
+  {
+    "sentenceId": 111,
+    "chapterLabel": "4",
+    "batchId": "032_b0000",
+    "note": "Delta misread for upsilon.",
+    "w": 3,
+    "surface": "αδραν",
+    "suggest": "αὔραν"
+  },
+  {
+    "sentenceId": 114,
+    "chapterLabel": "4",
+    "batchId": "032_b0000",
+    "note": "Relative pronoun requires rough breathing.",
+    "w": 7,
+    "surface": "ὦν",
+    "suggest": "ὧν"
+  },
+  {
+    "sentenceId": 117,
+    "chapterLabel": "5",
+    "batchId": "032_b0000",
+    "note": "Incorrect accent and breathing.",
+    "w": 8,
+    "surface": "εἲ",
+    "suggest": "εἰ"
+  },
+  {
+    "sentenceId": 123,
+    "chapterLabel": "5",
+    "batchId": "032_b0000",
+    "note": "Corrupt nominative plural.",
+    "w": 5,
+    "surface": "δίκαιωρι",
+    "suggest": "δίκαιοι"
+  },
+  {
+    "sentenceId": 123,
+    "chapterLabel": "5",
+    "batchId": "032_b0000",
+    "note": "Corrupt future plural copula.",
+    "w": 13,
+    "surface": "ἔσσυται",
+    "suggest": "ἔσονται"
+  },
+  {
+    "sentenceId": 127,
+    "chapterLabel": "5",
+    "batchId": "032_b0000",
+    "note": "Multiple OCR substitutions.",
+    "w": 18,
+    "surface": "ἀυεξιχνίὼμσπα",
+    "suggest": "ἀνεξιχνίαστα"
+  },
+  {
+    "sentenceId": 127,
+    "chapterLabel": "5",
+    "batchId": "032_b0000",
+    "note": "Missing iota.",
+    "w": 26,
+    "surface": "ἀρθμός",
+    "suggest": "ἀριθμός"
+  },
+  {
+    "sentenceId": 145,
+    "chapterLabel": "5",
+    "batchId": "032_b0000",
+    "note": "Pi misread for tau.",
+    "w": 8,
+    "surface": "πὰ",
+    "suggest": "τὰ"
+  },
+  {
+    "sentenceId": 146,
+    "chapterLabel": "5",
+    "batchId": "032_b0000",
+    "note": "Check spelling of θιμωνιά.",
+    "w": 13,
+    "surface": "θιμονιὰ",
+    "suggest": "θιμωνιὰ"
+  },
+  {
+    "sentenceId": 146,
+    "chapterLabel": "5",
+    "batchId": "032_b0000",
+    "note": "Assimilation before kappa.",
+    "w": 17,
+    "surface": "συνκομισθεῖσα",
+    "suggest": "συγκομισθεῖσα"
+  },
+  {
+    "sentenceId": 148,
+    "chapterLabel": "5",
+    "batchId": "032_b0000",
+    "note": "Incorrect breathing and accent.",
+    "w": 5,
+    "surface": "εἵ",
+    "suggest": "εἰ"
+  }
+]
