@@ -223,5 +223,257 @@
     "suggest": "σκληρὰς",
     "note": "Feminine accusative plural expected with ὁδούς.",
     "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 90,
+    "chapterLabel": "3",
+    "w": 18,
+    "surface": "ἐγνωκότος",
+    "suggest": "ἐγνωκότας",
+    "note": "Accusative plural participle agreeing with τοὺς.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 94,
+    "chapterLabel": "3",
+    "w": 14,
+    "surface": "τοῖ",
+    "suggest": "τοῖς",
+    "note": "Dative plural article before υἱοῖς.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "3",
+    "w": 2,
+    "surface": "ἐποίησον",
+    "suggest": "ἐποίησαν",
+    "note": "Plural indicative agrees with οἱ υἱοὶ.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 112,
+    "chapterLabel": "3",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 125,
+    "chapterLabel": "3",
+    "w": 6,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 139,
+    "chapterLabel": "3",
+    "w": 5,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 140,
+    "chapterLabel": "3",
+    "w": 7,
+    "surface": "ἀπέιθανεν",
+    "suggest": "ἀπέθανεν",
+    "note": "Intrusive iota in aorist form.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 149,
+    "chapterLabel": "4",
+    "w": 36,
+    "surface": "Νεξθαλεὶ",
+    "suggest": "Νεφθαλεὶ",
+    "note": "Consonant misread in tribal name.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 149,
+    "chapterLabel": "4",
+    "w": 65,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "ἁ",
+    "suggest": "ὁ",
+    "note": "Article before masculine proper name Βαράκ.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "4",
+    "w": 9,
+    "surface": "κἀδης",
+    "suggest": "Κάδης",
+    "note": "Place name requires initial capital and smooth breathing.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 155,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Conjunction split across words 6–8.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 156,
+    "chapterLabel": "4",
+    "w": 22,
+    "surface": "ἑστιν",
+    "suggest": "ἐστιν",
+    "note": "Incorrect rough breathing.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "4",
+    "w": 23,
+    "surface": "ἐξελεύσετ",
+    "suggest": "ἐξελεύσεται",
+    "note": "Truncated future middle form.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 160,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 160,
+    "chapterLabel": "4",
+    "w": 18,
+    "surface": "ῥομ",
+    "suggest": "ῥομφαίας",
+    "note": "Word split across words 18–19.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 174,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 174,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "ἁ",
+    "suggest": "ὃν",
+    "note": "Relative pronoun required after τὸν.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 182,
+    "chapterLabel": "5",
+    "w": 2,
+    "surface": "ἑν",
+    "suggest": "ἐν",
+    "note": "Incorrect rough breathing.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 182,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "ἑν",
+    "suggest": "ἐν",
+    "note": "Incorrect rough breathing.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "5",
+    "w": 3,
+    "surface": "σαμεγὰρ",
+    "suggest": "Σαμεγὰρ",
+    "note": "Proper name requires capitalization.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 186,
+    "chapterLabel": "5",
+    "w": 1,
+    "surface": "έξελέξαντο",
+    "suggest": "ἐξελέξαντο",
+    "note": "Incorrect initial accent and missing breathing.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 196,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "Ἀβεινένμ",
+    "suggest": "Ἀβεινέεμ",
+    "note": "Corrupted proper name ending.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "5",
+    "w": 9,
+    "surface": "ἑμοῦ",
+    "suggest": "ἐμοῦ",
+    "note": "Incorrect rough breathing.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 210,
+    "chapterLabel": "5",
+    "w": 10,
+    "surface": "νεφθαλεὶ",
+    "suggest": "Νεφθαλεὶ",
+    "note": "Tribal name requires capitalization.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 220,
+    "chapterLabel": "5",
+    "w": 6,
+    "surface": "Κύρου",
+    "suggest": "κυρίου",
+    "note": "Context calls for the Lord, with an omitted iota.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 241,
+    "chapterLabel": "6",
+    "w": 10,
+    "surface": "ἴνως",
+    "suggest": "ἕως",
+    "note": "Corrupted conjunction before ἐλθεῖν.",
+    "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 243,
+    "chapterLabel": "6",
+    "w": 11,
+    "surface": "ὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Truncated name of Israel.",
+    "batchId": "008_b0001"
   }
 ]

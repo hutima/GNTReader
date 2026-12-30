@@ -128,7 +128,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-30T02:12:54+00:00 by codex-44707-2458da. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
+Updated 2026-12-30T02:14:17+00:00 by codex-44707-2458da. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
 
 | Orchestrator | Worker | Task | Batch | Started (UTC) | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -137,9 +137,9 @@ Updated 2026-12-30T02:12:54+00:00 by codex-44707-2458da. Check local claims in `
 **Workflow** From 024 onward, screen the extracted Greek, triage and review flags, validate correction candidates, regenerate affected morphology and glosses, and re-extract before syntax tagging. One worker handles older OCR. Never overwrite cached syntax or reassign a live claim.
 
 ### Last session (2026-12-29, Codex)
-- `gpt-6-luna` via Codex CLI. Cumulative usage over 123 slices including any in-progress retries = **17,926,411** tokens (no session cap). 156 retries, 62 fallbacks, 6205 new OCR flags.
-- OCR used 9,240,887 tokens for 7,455 reviewed flags, plus 251,949 words screened. Review decisions are tracked. Older correction candidates await application and retagging.
-- Uncapped session, slice 123 (2 worker results recorded). Partial: none. Unstarted: 25. Next: 034_b0000, 034_b0001.
+- `gpt-6-luna` via Codex CLI. Cumulative usage over 124 slices including any in-progress retries = **18,042,919** tokens (no session cap). 156 retries, 62 fallbacks, 6299 new OCR flags.
+- OCR used 9,357,395 tokens for 7,455 reviewed flags, plus 256,263 words screened. Review decisions are tracked. Older correction candidates await application and retagging.
+- Uncapped session, slice 124 (2 worker results recorded). Partial: none. Unstarted: 25. Next: 034_b0000, 034_b0001.
 - Completion rate 436,973 / 598,224 words (73.0%), 32/57 books.
 
 ### Previous session (2026-12-29, Flash)
@@ -170,12 +170,12 @@ Updated 2026-12-30T02:12:54+00:00 by codex-44707-2458da. Check local claims in `
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **Current or next by lane** syntax-1 waiting for OCR 034, ocr-first 034_b0006, ocr-catchup 008_b0001. Check claims first.
+- **Current or next by lane** syntax-1 waiting for OCR 034, ocr-first 034_b0007, ocr-catchup 008_b0002. Check claims first.
 - **Pending correction application** Candidate verses by work, excluding already applied sets — 001 (585), 002 (368), 003 (198), 004 (326), 005 (269), 006 (180), 015 (249), 016 (221), 017 (54), 018 (53), 019 (51), 020 (78), 021 (23), 022 (2), 023 (109), 024 (7), 025 (4), 026 (10), 027 (46), 028 (1), 029 (1), 032 (22). Retagging is tracked separately below.
-- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4, 027 17/17, 028 3/3, 029 6/6, 030 3/3, 031 1/1, 032 7/7, 033 4/4, 034 6/9. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied), 027 (308 applied), 028 (64 applied), 029 (43 applied), 030 (1 applied), 031 (39 applied), 032 (319 applied), 033 (161 applied). Older scans 001 17/17, 002 12/12, 003 10/10, 004 13/13, 005 11/11, 006 7/7, 008 1/9. Unscanned older works 010, 011, 012, 041. Check active claims before assigning the next missing batch.
+- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4, 027 17/17, 028 3/3, 029 6/6, 030 3/3, 031 1/1, 032 7/7, 033 4/4, 034 7/9. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied), 027 (308 applied), 028 (64 applied), 029 (43 applied), 030 (1 applied), 031 (39 applied), 032 (319 applied), 033 (161 applied). Older scans 001 17/17, 002 12/12, 003 10/10, 004 13/13, 005 11/11, 006 7/7, 008 2/9. Unscanned older works 010, 011, 012, 041. Check active claims before assigning the next missing batch.
 - **Partial** none. Resume 034_b0000, 034_b0001. A fresh clone starts partial books at b0000.
 - **Pending** 25 books including 25 unstarted, 161,251 words in total. Local cache leaves 92 batches / 161,251 words to tag.
-- **OCR backlog** 279 unreviewed flags across 033 (9), 034 (245), 008 (25). Partial books have raw flag counts. Retag queue has 106 sentences for 013 and 187 for 014.
+- **OCR backlog** 373 unreviewed flags across 033 (9), 034 (311), 008 (53). Partial books have raw flag counts. Retag queue has 106 sentences for 013 and 187 for 014.
 - **Pre-packed restart schedule** 7 waves in `scripts/generate/lxx-syntax-progress.json`.
 
 ### Cold-session restart prompt (agent-agnostic)
@@ -195,7 +195,7 @@ Read only these four files before taking action:
 - `scripts/generate/lxx-syntax-workflow.py`
 
 ## 2. Session and worker rules
-Continue until stopped or runtime exhaustion. No session cap. Cumulative Luna spend 17,926,411. Current or next assignments — syntax-1 waiting for OCR 034, ocr-first 034_b0006, ocr-catchup 008_b0001.
+Continue until stopped or runtime exhaustion. No session cap. Cumulative Luna spend 18,042,919. Current or next assignments — syntax-1 waiting for OCR 034, ocr-first 034_b0007, ocr-catchup 008_b0002.
 Inspect claims, cached chunks, scan stats and live processes before resuming. Local supervisor at /Users/hutima/Documents/Codex/2026-12-29/continue-lxx-syntax-tagging-and-or/work/resume_luna.py uses the adjacent scan receipts and an exclusive supervisor.lock. Run from repo root only when idle. Never duplicate active or complete work.
 Use up to three gpt-6-luna Codex CLI workers, one per lane. Supply inline Greek and morphology, unchanged workflow instructions and structured JSON with no tools. Preserve 2,200-word packing, validation, targeted retries and fallback.
 From 024 onward scan, triage, review, validate and apply corrections, regenerate morphology, glosses and extraction before tagging. Preserve prior chunks and review additional flags. Continue older OCR in order. Track application and retagging separately.

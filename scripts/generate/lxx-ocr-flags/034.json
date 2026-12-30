@@ -2203,5 +2203,599 @@
     "w": 8,
     "surface": "οὄ",
     "suggest": "οὗ"
+  },
+  {
+    "sentenceId": 1178,
+    "chapterLabel": "37",
+    "batchId": "034_b0006",
+    "note": "Incorrect breathing and accent.",
+    "w": 6,
+    "surface": "ἔταῖρος",
+    "suggest": "ἑταῖρος"
+  },
+  {
+    "sentenceId": 1187,
+    "chapterLabel": "37",
+    "batchId": "034_b0006",
+    "note": "Missing elision mark.",
+    "w": 8,
+    "surface": "ἀλλ",
+    "suggest": "ἀλλʼ"
+  },
+  {
+    "sentenceId": 1196,
+    "chapterLabel": "37",
+    "batchId": "034_b0006",
+    "note": "Corrupted vowel sequence.",
+    "w": 3,
+    "surface": "πανοῖργος",
+    "suggest": "πανοῦργος"
+  },
+  {
+    "sentenceId": 1198,
+    "chapterLabel": "37",
+    "batchId": "034_b0006",
+    "note": "Missing iota.",
+    "w": 7,
+    "surface": "χάρς",
+    "suggest": "χάρις"
+  },
+  {
+    "sentenceId": 1199,
+    "chapterLabel": "37",
+    "batchId": "034_b0006",
+    "note": "Corrupted verb form.",
+    "w": 1,
+    "surface": "ατιν",
+    "suggest": "ἐστίν"
+  },
+  {
+    "sentenceId": 1209,
+    "chapterLabel": "37",
+    "batchId": "034_b0006",
+    "note": "Incorrect breathing and missing elision mark.",
+    "w": 1,
+    "surface": "δἰ",
+    "suggest": "διʼ"
+  },
+  {
+    "sentenceId": 1210,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Missing initial tau.",
+    "w": 1,
+    "surface": "ίμα",
+    "suggest": "Τίμα"
+  },
+  {
+    "sentenceId": 1210,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted and merged article and noun.",
+    "w": 2,
+    "surface": "Τἰατρὸν",
+    "suggest": "τὸν ἰατρὸν"
+  },
+  {
+    "sentenceId": 1210,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Incorrect accent.",
+    "w": 6,
+    "surface": "τιμαίς",
+    "suggest": "τίμαις"
+  },
+  {
+    "sentenceId": 1211,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted initial letters and breathing.",
+    "w": 3,
+    "surface": "Γψἰστου",
+    "suggest": "Ὑψίστου"
+  },
+  {
+    "sentenceId": 1219,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted imperative.",
+    "w": 8,
+    "surface": "εδξαι",
+    "suggest": "εὖξαι"
+  },
+  {
+    "sentenceId": 1219,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted initial vowel sequence.",
+    "w": 17,
+    "surface": "εδθυνον",
+    "suggest": "εὔθυνον"
+  },
+  {
+    "sentenceId": 1220,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted participial ending.",
+    "w": 11,
+    "surface": "ὑπάρχαον",
+    "suggest": "ὑπάρχων"
+  },
+  {
+    "sentenceId": 1223,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted accusative ending.",
+    "w": 12,
+    "surface": "Κυρίὰυ",
+    "suggest": "Κύριον"
+  },
+  {
+    "sentenceId": 1223,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted genitive ending.",
+    "w": 21,
+    "surface": "ἐμβιώσεαος",
+    "suggest": "ἐμβιώσεως"
+  },
+  {
+    "sentenceId": 1224,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Incorrect accent.",
+    "w": 21,
+    "surface": "θρῆνου",
+    "suggest": "θρήνου"
+  },
+  {
+    "sentenceId": 1224,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Imperative ending corrupted.",
+    "w": 27,
+    "surface": "περίστειλου",
+    "suggest": "περίστειλον"
+  },
+  {
+    "sentenceId": 1225,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Case ending appears corrupted before ἡμέραν.",
+    "w": 12,
+    "surface": "ἀξίου",
+    "suggest": "ἀξίαν"
+  },
+  {
+    "sentenceId": 1226,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Incorrect initial breathing.",
+    "w": 1,
+    "surface": "ὰπὸ",
+    "suggest": "ἀπὸ"
+  },
+  {
+    "sentenceId": 1230,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted verb form.",
+    "w": 10,
+    "surface": "ἁφελήσεις",
+    "suggest": "ὠφελήσεις"
+  },
+  {
+    "sentenceId": 1233,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Incorrect final consonant.",
+    "w": 1,
+    "surface": "ἐμ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1236,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted vowel sequence and missing diacritics.",
+    "w": 5,
+    "surface": "αδλακας",
+    "suggest": "αὔλακας"
+  },
+  {
+    "sentenceId": 1245,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Extraneous initial tau.",
+    "w": 1,
+    "surface": "Τἐν",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1247,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Nu misread as upsilon.",
+    "w": 14,
+    "surface": "ἄυευ",
+    "suggest": "ἄνευ"
+  },
+  {
+    "sentenceId": 1249,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Missing initial letters of preposition.",
+    "w": 1,
+    "surface": "ὶ",
+    "suggest": "ἐπὶ"
+  },
+  {
+    "sentenceId": 1249,
+    "chapterLabel": "38",
+    "batchId": "034_b0006",
+    "note": "Corrupted subjunctive ending.",
+    "w": 8,
+    "surface": "ἐκφάναοσιν",
+    "suggest": "ἐκφάνωσιν"
+  },
+  {
+    "sentenceId": 1253,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Nu misread as upsilon.",
+    "w": 6,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1256,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Corrupted vowel sequence.",
+    "w": 5,
+    "surface": "δωλεύσεται",
+    "suggest": "δουλεύσεται"
+  },
+  {
+    "sentenceId": 1258,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Initial letter and final accent corrupted.",
+    "w": 6,
+    "surface": "σροσευχῆ",
+    "suggest": "προσευχῇ"
+  },
+  {
+    "sentenceId": 1260,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Initial sigma misread for pi.",
+    "w": 7,
+    "surface": "σροσευχῇ",
+    "suggest": "προσευχῇ"
+  },
+  {
+    "sentenceId": 1261,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Initial alpha misread as rho.",
+    "w": 1,
+    "surface": "ρὐτὸς",
+    "suggest": "αὐτὸς"
+  },
+  {
+    "sentenceId": 1261,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Final nu misread as upsilon.",
+    "w": 3,
+    "surface": "βουλὴυ",
+    "suggest": "βουλὴν"
+  },
+  {
+    "sentenceId": 1261,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Nu misread as upsilon.",
+    "w": 8,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1261,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Corrupted nu and omicron sequence.",
+    "w": 12,
+    "surface": "διαοοηθήσεται",
+    "suggest": "διανοηθήσεται"
+  },
+  {
+    "sentenceId": 1262,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Corrupted final nu.",
+    "w": 3,
+    "surface": "παιδείαο",
+    "suggest": "παιδείαν"
+  },
+  {
+    "sentenceId": 1262,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Kappa misread as alpha.",
+    "w": 4,
+    "surface": "διδασααλίας",
+    "suggest": "διδασκαλίας"
+  },
+  {
+    "sentenceId": 1262,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Nu misread as upsilon.",
+    "w": 7,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1263,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Final nu misread as upsilon.",
+    "w": 2,
+    "surface": "τὴυ",
+    "suggest": "τὴν"
+  },
+  {
+    "sentenceId": 1264,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Corrupted nominative ending and accent.",
+    "w": 4,
+    "surface": "μνημοσύνου",
+    "suggest": "μνημόσυνον"
+  },
+  {
+    "sentenceId": 1264,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Nu misread as upsilon.",
+    "w": 7,
+    "surface": "ὄυομα",
+    "suggest": "ὄνομα"
+  },
+  {
+    "sentenceId": 1265,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Final nu misread as upsilon.",
+    "w": 2,
+    "surface": "σοφίαυ",
+    "suggest": "σοφίαν"
+  },
+  {
+    "sentenceId": 1265,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Final nu misread as upsilon.",
+    "w": 7,
+    "surface": "τὸυ",
+    "suggest": "τὸν"
+  },
+  {
+    "sentenceId": 1265,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Corrupted accusative ending.",
+    "w": 8,
+    "surface": "ἔπαινου",
+    "suggest": "ἔπαινον"
+  },
+  {
+    "sentenceId": 1268,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Initial rho and breathing corrupted.",
+    "w": 11,
+    "surface": "όεύματος",
+    "suggest": "ῥεύματος"
+  },
+  {
+    "sentenceId": 1269,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Omicron misread as rho.",
+    "w": 2,
+    "surface": "Κύριρν",
+    "suggest": "Κύριον"
+  },
+  {
+    "sentenceId": 1276,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Nu misread as omicron.",
+    "w": 9,
+    "surface": "κρυβῆοαι",
+    "suggest": "κρυβῆναι"
+  },
+  {
+    "sentenceId": 1282,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Alpha misread as rho.",
+    "w": 1,
+    "surface": "ρἱ",
+    "suggest": "αἱ"
+  },
+  {
+    "sentenceId": 1285,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Incorrect breathing.",
+    "w": 1,
+    "surface": "ἁρχὴ",
+    "suggest": "ἀρχὴ"
+  },
+  {
+    "sentenceId": 1288,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Sigma misread as omicron.",
+    "w": 1,
+    "surface": "ἔοτιν",
+    "suggest": "ἔστιν"
+  },
+  {
+    "sentenceId": 1291,
+    "chapterLabel": "39",
+    "batchId": "034_b0006",
+    "note": "Final sigma misread as omicron.",
+    "w": 10,
+    "surface": "εἰο",
+    "suggest": "εἰς"
+  },
+  {
+    "sentenceId": 1297,
+    "chapterLabel": "40",
+    "batchId": "034_b0006",
+    "note": "Extraneous alpha.",
+    "w": 5,
+    "surface": "ἀνθρώπαῳ",
+    "suggest": "ἀνθρώπῳ"
+  },
+  {
+    "sentenceId": 1300,
+    "chapterLabel": "40",
+    "batchId": "034_b0006",
+    "note": "Extraneous alpha.",
+    "w": 9,
+    "surface": "τεταπειναωμένου",
+    "suggest": "τεταπεινωμένου"
+  },
+  {
+    "sentenceId": 1300,
+    "chapterLabel": "40",
+    "batchId": "034_b0006",
+    "note": "Dative iota missing.",
+    "w": 11,
+    "surface": "γῆ",
+    "suggest": "γῇ"
+  },
+  {
+    "sentenceId": 1300,
+    "chapterLabel": "40",
+    "batchId": "034_b0006",
+    "note": "Corrupted genitive ending.",
+    "w": 18,
+    "surface": "στέφανοο",
+    "suggest": "στεφάνου"
+  },
+  {
+    "sentenceId": 1303,
+    "chapterLabel": "40",
+    "batchId": "034_b0006",
+    "note": "Incorrect breathing and missing elision mark.",
+    "w": 11,
+    "surface": "ἁπ",
+    "suggest": "ἀπʼ"
+  },
+  {
+    "sentenceId": 1307,
+    "chapterLabel": "40",
+    "batchId": "034_b0006",
+    "note": "Initial rho and breathing corrupted.",
+    "w": 7,
+    "surface": "όομφαία",
+    "suggest": "ῥομφαία"
+  },
+  {
+    "sentenceId": 1311,
+    "chapterLabel": "40",
+    "batchId": "034_b0006",
+    "note": "Initial rho and breathing corrupted.",
+    "w": 7,
+    "surface": "ὸίζαι",
+    "suggest": "ῥίζαι"
+  },
+  {
+    "sentenceId": 1312,
+    "chapterLabel": "40",
+    "batchId": "034_b0006",
+    "note": "Possible corrupted form.",
+    "w": 1,
+    "surface": "ἄχει",
+    "suggest": "ἄχυει"
+  },
+  {
+    "sentenceId": 1329,
+    "chapterLabel": "40",
+    "batchId": "034_b0006",
+    "note": "Breathing substituted for accent.",
+    "w": 10,
+    "surface": "βἰος",
+    "suggest": "βίος"
+  },
+  {
+    "sentenceId": 1333,
+    "chapterLabel": "41",
+    "batchId": "034_b0006",
+    "note": "Missing accent.",
+    "w": 2,
+    "surface": "θανατε",
+    "suggest": "θάνατε"
+  },
+  {
+    "sentenceId": 1335,
+    "chapterLabel": "41",
+    "batchId": "034_b0006",
+    "note": "Corrupted dative ending and accent.",
+    "w": 12,
+    "surface": "εὐδοκίὰ",
+    "suggest": "εὐδοκίᾳ"
+  },
+  {
+    "sentenceId": 1336,
+    "chapterLabel": "41",
+    "batchId": "034_b0006",
+    "note": "Corrupted diphthong.",
+    "w": 1,
+    "surface": "εὗτε",
+    "suggest": "εἴτε"
+  },
+  {
+    "sentenceId": 1336,
+    "chapterLabel": "41",
+    "batchId": "034_b0006",
+    "note": "Incorrect accent.",
+    "w": 5,
+    "surface": "εἶτε",
+    "suggest": "εἴτε"
+  },
+  {
+    "sentenceId": 1336,
+    "chapterLabel": "41",
+    "batchId": "034_b0006",
+    "note": "Corrupted word.",
+    "w": 11,
+    "surface": "δοῦ",
+    "suggest": "ᾅδου"
+  },
+  {
+    "sentenceId": 1339,
+    "chapterLabel": "41",
+    "batchId": "034_b0006",
+    "note": "Missing elision mark.",
+    "w": 6,
+    "surface": "δι",
+    "suggest": "διʼ"
+  },
+  {
+    "sentenceId": 1347,
+    "chapterLabel": "41",
+    "batchId": "034_b0006",
+    "note": "Corrupted vowel sequence and accent.",
+    "w": 8,
+    "surface": "ὠφελία",
+    "suggest": "ὠφέλεια"
   }
 ]
