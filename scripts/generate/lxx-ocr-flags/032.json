@@ -61,5 +61,32 @@
     "suggest": "θερισθῇ",
     "note": "Corrupt verbal form.",
     "batchId": "032_b0001"
+  },
+  {
+    "sentenceId": 441,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "ἴα",
+    "suggest": "τίς",
+    "note": "Likely corrupt interrogative introducing the predicate.",
+    "batchId": "032_b0002"
+  },
+  {
+    "sentenceId": 471,
+    "chapterLabel": "16",
+    "w": 3,
+    "surface": "ἐσὶν",
+    "suggest": "ἐστὶν",
+    "note": "Missing τ in ἐστίν.",
+    "batchId": "032_b0002"
+  },
+  {
+    "sentenceId": 519,
+    "chapterLabel": "17",
+    "w": 4,
+    "surface": "ᾔδης",
+    "suggest": "ᾅδης",
+    "note": "Likely ᾅδης, Hades, modifying οἶκος.",
+    "batchId": "032_b0002"
   }
 ]
