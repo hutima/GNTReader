@@ -1,0 +1,10 @@
+Run everything from the repository root. Paths below are relative to it.
+
+You are a Koine Greek syntax tagger. Do the linguistic work yourself, sentence by sentence. Do NOT write a script or heuristic that generates tags, do not spawn agents, and do not edit any file other than the output files named here.
+
+You were given a directory D and a list of batches. For each batch B, in order:
+1. Read D/B.prompt.txt in full (in parts if long). It holds the full tagging instructions and the input sentences. It was written for a tool-free runtime: where it says not to use tools and to call `finish`, instead write the same JSON object, {"sentences":[{"id":..,"tags":"..."}, ...]}, to D/B.out.json .
+2. Validate with: python3 -B scripts/generate/swete_wave/wave.py check D/B
+   Fix any reported sentence by re-reading its words and re-tagging it, never by padding or truncating blindly. Repeat until it prints OK.
+
+Final reply, at most 10 lines: per batch, OK or not and sentence count; only seriously doubtful sentences.

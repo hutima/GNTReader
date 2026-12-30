@@ -6,7 +6,25 @@ A reading-focused PWA for the Greek NT, Hebrew OT, and Septuagint (LXX) (Vite + 
 
 - Read `docs/restart.md` first for cold-session continuation and current repo state.
 - Read `docs/adr/0001-day-one-decisions.md` (and its amendments) for architecture decisions; see also `docs/config.md` and `docs/data-sources-and-licenses.md`.
-- For LXX syntax tagging resumption across any agent runtime, use the **"Cold-session restart prompt (agent-agnostic)"** subsection in `docs/restart.md` (paired with `scripts/generate/lxx-syntax-progress.json` and `scripts/generate/lxx-syntax-workflow.py`).
+- For the LXX (Swete) correction and syntax project, see the section below.
+
+## LXX correction and syntax project (in progress)
+
+These instructions apply to every agent runtime. The user switches between Claude, ChatGPT and Gemini, so leave all state on disk and keep this file and `docs/restart.md` current.
+
+- **Resume:** run `python3 -B scripts/generate/swete_wave/wave.py status`, then follow `scripts/generate/swete_wave/README.md`.
+- **Details and history:** `docs/restart.md`, LXX section. Machine-readable progress: `scripts/generate/lxx-syntax-progress.json`.
+- **Limits:** one orchestrating agent, at most 3 workers in total, no nested workers.
+- **Push:** the user has asked for each verified LXX wave to be committed and pushed to `origin/main`.
+- **Status below is generated** by `scripts/generate/swete_wave/ledger.py`. Do not edit it by hand.
+
+<!-- swete-ledger:start -->
+Updated 2026-12-30T05:29Z. 40/57 LXX books compiled (473,260 words).
+
+1. Compiled books still needing text fixes: `001`, `002`, `003`, `004`, `005`, `006`, `008`, `010`, `011`, `012`, `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `027`, `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035`, `036`, `037`, `038`, `041`
+2. Base text, morphology and gloss fixes pending: `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059`
+3. Syntax tagging pending: `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059`
+<!-- swete-ledger:end -->
 
 ## Verify before claiming done
 
@@ -21,4 +39,4 @@ For interactive UI gestures (bottom-sheet grabber / swipe-to-dismiss, scroll, fo
 ## Commit hygiene
 
 - Stage only intended files; never commit `tsconfig.*.tsbuildinfo` or `.generate-cache/`.
-- Push to `origin/main` only when requested.
+- Push to `origin/main` only when requested (LXX waves: standing request, see above).

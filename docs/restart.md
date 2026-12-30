@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T05:20Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T05:29Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -138,12 +138,12 @@ Updated 2026-12-30T05:20Z. Maximum 3 simultaneous workers; nested subagents disa
 | Fixes wave1 | `013`, `014` | **Done** (`3667579`) | 638 + 804 repairs, Bucket B backlog cleared |
 | Already clean | `039`, `040`, `045` | **Done** | 0 fixes needed |
 | Fixes wave2 | `013`, `014` | **Done** (2026-12-30) | 12 + 6 unspaced-elision repairs; 20 sentences retagged, 2,297 reused |
-| 1. Remaining compiled-book fixes | `001`, `002`, `003`, `004`, `005`, `006`, `008`, `010`, `011`, `012`, `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `027`, `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035`, `036`, `037`, `038`, `041` | **Pending** | Resolved on disk, awaiting apply: `010`, `036`, `037`, `038`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `028`, `029`, `030`, `031`, `035`, `015`, `016`, `032`, `033`, `034` |
+| 1. Remaining compiled-book fixes | `001`, `002`, `003`, `004`, `005`, `006`, `008`, `010`, `011`, `012`, `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `027`, `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035`, `036`, `037`, `038`, `041` | **Pending** | Resolved on disk, awaiting apply: `010`, `036`, `037`, `038`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `028`, `029`, `030`, `031`, `035`, `015`, `016`, `032`, `033`, `034`, `011`, `012` |
 | 2. Remaining base text, morphology, glosses | `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059` | **Pending** | Must ship before step 3 |
 | 3. Remaining syntax tagging | `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059` | **Pending** | `batch_words=2200` |
 
 - **Totals:** 40/57 books compiled, **473,260** words.
-- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; Claude Code worker tokens recorded so far **113,490** (subagent totals as reported by the runtime, per worker in `swete.claude_worker_tokens`; orchestrator usage is not included).
+- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **1,013,945** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
 <!-- swete-ledger:end -->
 - **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive `flash` workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
 
@@ -182,55 +182,22 @@ Updated 2026-12-30T05:20Z. Maximum 3 simultaneous workers; nested subagents disa
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- See active Swete assignments above for the paused checkpoint.
-- **Pending correction application** See ocr_review.pending_application_verses in progress JSON. Applied Swete repairs are recorded separately above.
-- **OCR restart** First compare witnesses. Use substantive disagreements and gaps only. See progress JSON for historical scans and current regenerated books.
-- **Partial** []. Check claims and corrected batches above.
-- **Pending** 17 works. See progress JSON for remaining waves.
-- **Historical OCR backlog** 011 (340), 038 (7), plus 039 (4 incidental syntax flags). Separate review is no longer required. Retag backlog 013 (106), 014 (187).
-- **Pre-packed restart schedule** 6 waves in `scripts/generate/lxx-syntax-progress.json`.
+See the progress table under "Active LXX assignments" above, then run `python3 -B scripts/generate/swete_wave/wave.py status` for work in flight. The procedure is in `scripts/generate/swete_wave/README.md`.
 
 ### Cold-session restart prompt (agent-agnostic)
 
 Copy and paste the block below into any AI agent session to resume cleanly from whatever chunks and commits are on disk:
 
 ````markdown
-Continue the LXX Swete transcription correction and syntax tagging project for `hutima/GNTReader` (`/Users/hutima/.gemini/antigravity/scratch/GNTReader`, branch `main`).
+Continue the LXX Swete correction and syntax tagging project in the GNTReader repository, branch `main`.
 
-## 1. Read First & Check Disk State
-Read only these files before dispatching work:
-- `AGENTS.md`
-- `docs/restart.md` (section: "LXX Syntax Tagging — Cold-Session Restart Guide")
-- `scripts/generate/lxx-syntax-progress.json`
-- `scripts/generate/lxx-syntax-workflow.py`
-- `scripts/generate/swete_wong_plan.py`, `scripts/generate/swete_retag.py`, `scripts/generate/swete_repack.py`, `scripts/generate/swete_verify.py`
-
-Before launching workers, inspect:
-- `git status -sb` and `git log -n 5 --oneline`
-- Active processes and `.generate-cache/lxx-syntax/claims/` (reconcile or clear stale claims before starting; never restart old `resume_luna.py` supervisors unchanged)
-- `.generate-cache/lxx-syntax/swete-plans/` (`<work>.json`, `<work>-resolved.json`, `summary.json`) and `.generate-cache/lxx-syntax/swete-wave-backup/`
-Treat actual repo files, `lxx-syntax-progress.json`, and local caches as authoritative.
-
-## 2. Role, Workers & Strategy
-- Act strictly as a thin orchestrator; keep context small. Delegate routine editing, linguistic resolution, retagging, syntax tagging, and validation to inexpensive capable workers (e.g. `flash` tier).
-- Maximum 3 simultaneous workers across the entire project (including retries and workflow concurrency). Disable nested subagents in workers.
-- Primary comparator: pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`); supplementary: pinned Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`). Do NOT substitute Rahlfs, Brenton, or MT. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates.
-- Preserve `010` Ruth 1:2 regression and historical `010` (4 chunks) / `041` (2 chunks) pilot boundaries. Use `swete_retag.py` + `swete_repack.py` for exact fingerprint reuse and 2,200-word packing elsewhere.
-
-## 3. Strict Order of Operations
-Check the progress table in `docs/restart.md` and `lxx-syntax-progress.json`, and continue in this exact order:
-1. **Finish all remaining fixes on the 40 compiled books first** (remaining works are listed in the progress table):
-   - Where no `<work>-resolved.json` exists, resolve the plan's `unresolved` items first. Then apply `auto_apply` + resolved pairs, bump `morphologyRevision`, regenerate `public/lxx-morph/`, `src/io/lxx-glosses/`, and `extracted/`, retag only changed sentences with byte-identical `lxx-syntax-workflow.py` prompts (`swete_retag.py` + `swete_repack.py`), compile, aggregate OCR flags, bump `CORPUS_CACHE` in `src/sw.ts`, verify, commit, and push each wave.
-2. **Apply & ship base text, morphology, and gloss fixes for all 17 uncompiled books (`042`–`059`)** — verify, commit, and push them to `origin/main` BEFORE finalizing syntax tagging.
-3. **Finalize syntax tagging for `042`–`059`** using `scripts/generate/lxx-syntax-workflow.py` (`batch_words=2200`, concurrency <= 3), compiling, aggregating OCR flags, verifying, updating docs, committing, and pushing after each wave.
-
-## 4. Verification, Docs & Commit Hygiene
-- Update BOTH `docs/restart.md` (progress table, active assignments, token counts, and this cold-start prompt) and `scripts/generate/lxx-syntax-progress.json` after every worker return. Never invent missing token numbers.
-- After each meaningful slice, run:
-  - `SWETE_REPO=$PWD GNTREADER_ROOT=$PWD python3 -B -m unittest discover -s scripts/generate -p 'test_swete*.py'`
-  - `python3 -B scripts/generate/swete_verify.py --root . <works>`
-  - `npm run typecheck && npm run lint && npm run build && NODE_OPTIONS=--no-experimental-webstorage npm test`
-- Commit and push intended files to `origin/main`. Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, temporary scratch scripts, or raw Wong comparison dumps.
+1. Read `AGENTS.md`, the "Active LXX assignments" section of `docs/restart.md`, and `scripts/generate/swete_wave/README.md`.
+2. Run `git status -sb`, `git log -n 5 --oneline` and `python3 -B scripts/generate/swete_wave/wave.py status`. Files on disk are authoritative. Uncommitted text or morphology changes belong to the open wave, so finish it and do not discard them. Never restart `resume_luna.py`.
+3. Work in this order: (1) remaining fixes on compiled books, (2) base text, morphology and gloss fixes for every uncompiled book, shipped before (3) syntax tagging of those books.
+4. Act as a thin orchestrator. Use your runtime's inexpensive capable workers with the briefs in `scripts/generate/swete_wave/`. At most 3 workers at once in total, no nested workers.
+5. Wong is the primary witness and Jasinski the second. Never substitute Rahlfs, Brenton or the MT. Skip Bible Hub, PDF scans and separate OCR review. Preserve the `010` Ruth 1:2 regression and the `010`/`041` pilot batches.
+6. For each wave: check worker output, run `ledger.py`, run `verify.sh`, commit named files, push to `origin/main`. Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo` or witness text dumps. Never invent token numbers.
+7. Keep `AGENTS.md` and `docs/restart.md` current and free of runtime-specific instructions, because the user switches between Claude, ChatGPT and Gemini.
 ````
 
 ## Open issues

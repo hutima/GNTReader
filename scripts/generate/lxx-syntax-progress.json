@@ -7333,10 +7333,10 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-30T05:20Z",
+    "updated_utc": "2026-12-30T05:29Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
-      "swete": "See swete.next and swete.claude_waves."
+      "swete": "See swete.next and swete.waves."
     },
     "in_progress_tokens": 0,
     "paused": true
@@ -9367,7 +9367,9 @@
       "016",
       "032",
       "033",
-      "034"
+      "034",
+      "011",
+      "012"
     ],
     "clean_compiled_works": [
       "039",
@@ -9383,7 +9385,7 @@
       "040",
       "045"
     ],
-    "claude_waves": [
+    "waves": [
       {
         "wave": "wave2",
         "kind": "fix",
@@ -9405,8 +9407,12 @@
         }
       }
     ],
-    "claude_worker_tokens": {
-      "retag_wave2_013_014": 113490
+    "worker_tokens": {
+      "retag_wave2_013_014": 113490,
+      "resolve_011_r00_r03": 240959,
+      "resolve_011_r04_r07": 240732,
+      "resolve_012_r00_r03": 246836,
+      "resolve_012_r04_r06": 171928
     }
   }
 }
