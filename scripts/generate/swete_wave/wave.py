@@ -43,10 +43,11 @@ def regen(works,wave):
     run('npm','run','-s','generate:lxx-syntax:extract','--',*works)
 def gate(works):
     """Tagging is the expensive step: refuse to write tag work while the text still has known kinds of damage."""
-    sys.path.insert(0,str(S)); av=sys.argv; sys.argv=['x']; import scan,doubles; sys.argv=av; bad=[]
+    sys.path.insert(0,str(S)); av=sys.argv; sys.argv=['x']; import scan,doubles,carry; sys.argv=av; bad=[]
     for w in works:
         d=J(C/'swete'/f'{w}.json'); bad+=[f'{w} {v} {n}: {c}' for v,n,c in scan.blocking(d['base'])]; dl=doubles.doubles(d,d['base'])
         bad+=[f'{w} {x[0]} repeats {x[1]}' for x in dl if doubles.lettered(x) or x[2]>=60]
+        bad+=[f'{w} {k} repeats the last word of {p}: {t}' for p,k,t in carry.carries(w,d['base']) if k[-1].isalpha()]
         pend=C/'pending-patches.json'; bad+=[f'{w} {x[1]} waits in pending-patches.json' for x in (J(pend) if pend.exists() else []) if x[0]==w]
     if bad and not checked: print(*bad,sep='\n'); sys.exit(f'{len(bad)} text problems. Fix them (patch.py, pending.py), resume, and try again; add --text-checked only after reading every line above.')
 def wd(w): return C/'swete-wave-backup'/w

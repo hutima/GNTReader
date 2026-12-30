@@ -1,6 +1,6 @@
 [
   {
-    "sentenceId": 41,
+    "sentenceId": 38,
     "chapterLabel": "2",
     "w": 1,
     "surface": "ἡμάρτοσαν",
@@ -9,25 +9,7 @@
     "batchId": "028_b0000"
   },
   {
-    "sentenceId": 65,
-    "chapterLabel": "2",
-    "w": 9,
-    "surface": "ᾔδεεσαν",
-    "suggest": "ᾔδεισαν",
-    "note": "Unexpected pluperfect spelling.",
-    "batchId": "028_b0000"
-  },
-  {
-    "sentenceId": 117,
-    "chapterLabel": "3",
-    "w": 13,
-    "surface": "σοῖ",
-    "suggest": "σοῦ",
-    "note": "Expected genitive after πλήν.",
-    "batchId": "028_b0000"
-  },
-  {
-    "sentenceId": 118,
+    "sentenceId": 103,
     "chapterLabel": "3",
     "w": 9,
     "surface": "μεγαλορημοσύνη",

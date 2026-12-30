@@ -1,15 +1,6 @@
 [
   {
-    "sentenceId": 5,
-    "chapterLabel": "1",
-    "w": 2,
-    "surface": "ἣν",
-    "suggest": "ἦν",
-    "note": "Imperfect of εἰμί required.",
-    "batchId": "032_b0000"
-  },
-  {
-    "sentenceId": 8,
+    "sentenceId": 7,
     "chapterLabel": "1",
     "w": 8,
     "surface": "ἐποιοῦσαν",
@@ -18,16 +9,7 @@
     "batchId": "032_b0000"
   },
   {
-    "sentenceId": 9,
-    "chapterLabel": "1",
-    "w": 10,
-    "surface": "Ἰὼ",
-    "suggest": "Ἰώβ",
-    "note": "Incomplete proper name.",
-    "batchId": "032_b0000"
-  },
-  {
-    "sentenceId": 31,
+    "sentenceId": 29,
     "chapterLabel": "1",
     "w": 16,
     "surface": "γ'",
@@ -36,70 +18,7 @@
     "batchId": "032_b0000"
   },
   {
-    "sentenceId": 66,
-    "chapterLabel": "2",
-    "w": 11,
-    "surface": "ὑποίσ",
-    "suggest": "ὑποίσομεν",
-    "note": "Word split across indices 11–12.",
-    "batchId": "032_b0000"
-  },
-  {
-    "sentenceId": 151,
-    "chapterLabel": "6",
-    "w": 19,
-    "surface": "λαλεῖνἵκεντοῦσί",
-    "suggest": "λαλεῖν ἵκεντοῦσί",
-    "note": "Merged words; latter portion appears corrupt.",
-    "batchId": "032_b0001"
-  },
-  {
-    "sentenceId": 231,
-    "chapterLabel": "8",
-    "w": 4,
-    "surface": "θερωρθῆ",
-    "suggest": "θερισθῇ",
-    "note": "Corrupt verbal form.",
-    "batchId": "032_b0001"
-  },
-  {
-    "sentenceId": 441,
-    "chapterLabel": "15",
-    "w": 1,
-    "surface": "ἴα",
-    "suggest": "τίς",
-    "note": "Likely corrupt interrogative introducing the predicate.",
-    "batchId": "032_b0002"
-  },
-  {
-    "sentenceId": 471,
-    "chapterLabel": "16",
-    "w": 3,
-    "surface": "ἐσὶν",
-    "suggest": "ἐστὶν",
-    "note": "Missing τ in ἐστίν.",
-    "batchId": "032_b0002"
-  },
-  {
-    "sentenceId": 519,
-    "chapterLabel": "17",
-    "w": 4,
-    "surface": "ᾔδης",
-    "suggest": "ᾅδης",
-    "note": "Likely ᾅδης, Hades, modifying οἶκος.",
-    "batchId": "032_b0002"
-  },
-  {
-    "sentenceId": 606,
-    "chapterLabel": "20",
-    "w": 3,
-    "surface": "ἴμελξιν",
-    "suggest": "ἄμελξιν",
-    "note": "Likely corruption of ἄμελξιν, milking.",
-    "batchId": "032_b0003"
-  },
-  {
-    "sentenceId": 621,
+    "sentenceId": 569,
     "chapterLabel": "21",
     "w": 1,
     "surface": "Υπολαβὼν",
@@ -108,7 +27,7 @@
     "batchId": "032_b0003"
   },
   {
-    "sentenceId": 635,
+    "sentenceId": 582,
     "chapterLabel": "21",
     "w": 3,
     "surface": "ὠφελία",
@@ -117,7 +36,7 @@
     "batchId": "032_b0003"
   },
   {
-    "sentenceId": 661,
+    "sentenceId": 605,
     "chapterLabel": "22",
     "w": 1,
     "surface": "Υπολαβὼν",
@@ -126,7 +45,7 @@
     "batchId": "032_b0003"
   },
   {
-    "sentenceId": 663,
+    "sentenceId": 607,
     "chapterLabel": "22",
     "w": 2,
     "surface": "ὠφελία",
@@ -135,7 +54,7 @@
     "batchId": "032_b0003"
   },
   {
-    "sentenceId": 695,
+    "sentenceId": 636,
     "chapterLabel": "23",
     "w": 1,
     "surface": "Υπολαβὼν",
@@ -144,43 +63,7 @@
     "batchId": "032_b0003"
   },
   {
-    "sentenceId": 779,
-    "chapterLabel": "27",
-    "w": 6,
-    "surface": "προῶμα",
-    "suggest": "προῶμαι",
-    "note": "Likely first-person middle form with missing iota.",
-    "batchId": "032_b0003"
-  },
-  {
-    "sentenceId": 979,
-    "chapterLabel": "33",
-    "w": 1,
-    "surface": "χλὴν",
-    "suggest": "γλὴν",
-    "note": "Possible OCR corruption of χθὲς; reading uncertain.",
-    "batchId": "032_b0004"
-  },
-  {
-    "sentenceId": 997,
-    "chapterLabel": "33",
-    "w": 12,
-    "surface": "ν",
-    "suggest": "ἐν",
-    "note": "Missing initial epsilon.",
-    "batchId": "032_b0004"
-  },
-  {
-    "sentenceId": 1051,
-    "chapterLabel": "34",
-    "w": 8,
-    "surface": "δήματα",
-    "suggest": "ῥήματα",
-    "note": "Likely misrecognized initial letters.",
-    "batchId": "032_b0005"
-  },
-  {
-    "sentenceId": 1082,
+    "sentenceId": 1009,
     "chapterLabel": "36",
     "w": 6,
     "surface": "δι",
@@ -189,25 +72,7 @@
     "batchId": "032_b0005"
   },
   {
-    "sentenceId": 1137,
-    "chapterLabel": "38",
-    "w": 27,
-    "surface": "καρδία",
-    "suggest": "καρδίᾳ",
-    "note": "Dative after ἐν.",
-    "batchId": "032_b0005"
-  },
-  {
-    "sentenceId": 1140,
-    "chapterLabel": "38",
-    "w": 2,
-    "surface": "ἧς",
-    "suggest": "ἦς",
-    "note": "Likely interrogative construction ποῦ ἦς.",
-    "batchId": "032_b0005"
-  },
-  {
-    "sentenceId": 1150,
+    "sentenceId": 1070,
     "chapterLabel": "38",
     "w": 10,
     "surface": "ἀλλ",
@@ -216,43 +81,7 @@
     "batchId": "032_b0005"
   },
   {
-    "sentenceId": 1172,
-    "chapterLabel": "38",
-    "w": 5,
-    "surface": "ἔκλαενς",
-    "suggest": "ἔκλαιες",
-    "note": "Malformed verb; likely imperfect second singular.",
-    "batchId": "032_b0005"
-  },
-  {
-    "sentenceId": 1196,
-    "chapterLabel": "39",
-    "w": 9,
-    "surface": "καταγελῶ",
-    "suggest": "καταγελᾷ",
-    "note": "Context requires third singular.",
-    "batchId": "032_b0005"
-  },
-  {
-    "sentenceId": 1213,
-    "chapterLabel": "40",
-    "w": 11,
-    "surface": "ἡ",
-    "suggest": "ἢ",
-    "note": "Comparative conjunction before βραχίων.",
-    "batchId": "032_b0006"
-  },
-  {
-    "sentenceId": 1213,
-    "chapterLabel": "40",
-    "w": 13,
-    "surface": "σοί",
-    "suggest": "σοι",
-    "note": "Enclitic dative pronoun.",
-    "batchId": "032_b0006"
-  },
-  {
-    "sentenceId": 1225,
+    "sentenceId": 1136,
     "chapterLabel": "40",
     "w": 7,
     "surface": "ἐνκαταπαίζεσθαι",
@@ -261,34 +90,7 @@
     "batchId": "032_b0006"
   },
   {
-    "sentenceId": 1226,
-    "chapterLabel": "40",
-    "w": 8,
-    "surface": "τετρά",
-    "suggest": "τετράποσιν",
-    "note": "Likely split compound with following ποσιν.",
-    "batchId": "032_b0006"
-  },
-  {
-    "sentenceId": 1235,
-    "chapterLabel": "40",
-    "w": 5,
-    "surface": "ῥἴνα",
-    "suggest": "ῥῖνα",
-    "note": "Incorrect breathing and accent.",
-    "batchId": "032_b0006"
-  },
-  {
-    "sentenceId": 1266,
-    "chapterLabel": "41",
-    "w": 4,
-    "surface": "χόρθον",
-    "suggest": "χόρτον",
-    "note": "Likely letter substitution in χόρτον.",
-    "batchId": "032_b0006"
-  },
-  {
-    "sentenceId": 1272,
+    "sentenceId": 1175,
     "chapterLabel": "41",
     "w": 10,
     "surface": "ἐνκαταπαίζεσθαι",
@@ -297,30 +99,12 @@
     "batchId": "032_b0006"
   },
   {
-    "sentenceId": 1274,
+    "sentenceId": 1177,
     "chapterLabel": "42",
     "w": 1,
     "surface": "Υπολαβὼν",
     "suggest": "Ὑπολαβὼν",
     "note": "Missing initial rough breathing.",
-    "batchId": "032_b0006"
-  },
-  {
-    "sentenceId": 1314,
-    "chapterLabel": "42",
-    "w": 10,
-    "surface": "θαιμι",
-    "suggest": "Θαιμανίτιδος",
-    "note": "Likely split place name with following νείτιδος.",
-    "batchId": "032_b0006"
-  },
-  {
-    "sentenceId": 1314,
-    "chapterLabel": "42",
-    "w": 11,
-    "surface": "νείτιδος",
-    "suggest": "Θαιμανίτιδος",
-    "note": "Continuation of split place name.",
     "batchId": "032_b0006"
   }
 ]

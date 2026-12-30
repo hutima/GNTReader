@@ -1,51 +1,6 @@
 [
   {
-    "sentenceId": 66,
-    "chapterLabel": "4",
-    "w": 19,
-    "surface": "ταῖς",
-    "suggest": "τοῖς",
-    "note": "Dative article agreement with ἐκλεκτοῖς.",
-    "batchId": "033_b0000"
-  },
-  {
-    "sentenceId": 74,
-    "chapterLabel": "4",
-    "w": 12,
-    "surface": "αὐτὸ",
-    "suggest": "αὐτὸν",
-    "note": "Accusative object of θλιψάντων.",
-    "batchId": "033_b0000"
-  },
-  {
-    "sentenceId": 98,
-    "chapterLabel": "5",
-    "w": 4,
-    "surface": "δυνάμεος",
-    "suggest": "δυνάμεως",
-    "note": "Expected genitive of δύναμις.",
-    "batchId": "033_b0000"
-  },
-  {
-    "sentenceId": 117,
-    "chapterLabel": "6",
-    "w": 19,
-    "surface": "ὑπαντῶ",
-    "suggest": "ὑπαντᾷ",
-    "note": "Context requires third singular present.",
-    "batchId": "033_b0000"
-  },
-  {
-    "sentenceId": 177,
-    "chapterLabel": "8",
-    "w": 1,
-    "surface": "κἰσελθὼν",
-    "suggest": "καὶ εἰσελθὼν",
-    "note": "Merged conjunction and participle.",
-    "batchId": "033_b0001"
-  },
-  {
-    "sentenceId": 367,
+    "sentenceId": 353,
     "chapterLabel": "17",
     "w": 3,
     "surface": "ἀποκτέννει",
@@ -54,30 +9,12 @@
     "batchId": "033_b0002"
   },
   {
-    "sentenceId": 395,
-    "chapterLabel": "18",
-    "w": 6,
-    "surface": "καταδικ",
-    "suggest": "καταδικαζομένη",
-    "note": "Truncated form, correction uncertain.",
-    "batchId": "033_b0002"
-  },
-  {
-    "sentenceId": 410,
+    "sentenceId": 396,
     "chapterLabel": "19",
     "w": 18,
     "surface": "ἀφείλω",
     "suggest": "ἀφεῖλο",
     "note": "Expected second singular aorist of ἀφαιρέω; accent and ending appear corrupt.",
-    "batchId": "033_b0002"
-  },
-  {
-    "sentenceId": 429,
-    "chapterLabel": "19",
-    "w": 10,
-    "surface": "ἐνερἀλλὰ",
-    "suggest": "ἀλλὰ",
-    "note": "Merged or corrupt word before ἀλλά.",
-    "batchId": "033_b0002"
+    "batchId": "033_b0003"
   }
 ]

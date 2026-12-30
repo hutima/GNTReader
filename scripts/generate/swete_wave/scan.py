@@ -10,6 +10,7 @@ def scan(base):
         t=ud.normalize('NFC',t)
         for n,p in P.items():
             for m in re.finditer(p,t): yield v,n,t[max(0,m.start()-18):m.end()+18]
+        for m in re.finditer(r'\S*[^\W\d_][,.·;][^\W\d_]\S*',t): yield v,'nospace',m[0]
         for m in re.finditer(r'\w+',t):
             if any(c.isupper() for c in m[0][1:]) and not m[0].isupper(): yield v,'capital',m[0]
 def blocking(base): return [x for x in scan(base) if x[1]!='double']

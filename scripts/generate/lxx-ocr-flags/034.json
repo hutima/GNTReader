@@ -1,6 +1,6 @@
 [
   {
-    "sentenceId": 47,
+    "sentenceId": 45,
     "chapterLabel": "2",
     "w": 2,
     "surface": "οἰκτείρμων",
@@ -9,16 +9,7 @@
     "batchId": "034_b0000"
   },
   {
-    "sentenceId": 58,
-    "chapterLabel": "3",
-    "w": 10,
-    "surface": "σαωθῆτε",
-    "suggest": "σωθῆτε",
-    "note": "Aorist passive subjunctive of σῴζω.",
-    "batchId": "034_b0000"
-  },
-  {
-    "sentenceId": 109,
+    "sentenceId": 106,
     "chapterLabel": "4",
     "w": 23,
     "surface": "ἐνπιστεύσῃ",
@@ -27,16 +18,7 @@
     "batchId": "034_b0000"
   },
   {
-    "sentenceId": 177,
-    "chapterLabel": "6",
-    "w": 3,
-    "surface": "ὖμόν",
-    "suggest": "ὦμόν",
-    "note": "Accusative of ὦμος, shoulder.",
-    "batchId": "034_b0000"
-  },
-  {
-    "sentenceId": 202,
+    "sentenceId": 196,
     "chapterLabel": "7",
     "w": 12,
     "surface": "προσενέγκαι",
@@ -45,7 +27,7 @@
     "batchId": "034_b0001"
   },
   {
-    "sentenceId": 255,
+    "sentenceId": 247,
     "chapterLabel": "8",
     "w": 8,
     "surface": "ἐνκαθίσῃ",
@@ -54,16 +36,7 @@
     "batchId": "034_b0001"
   },
   {
-    "sentenceId": 384,
-    "chapterLabel": "12",
-    "w": 1,
-    "surface": "ἐὸν",
-    "suggest": "ἐὰν",
-    "note": "Conditional conjunction with subjunctive ποιῆς.",
-    "batchId": "034_b0001"
-  },
-  {
-    "sentenceId": 502,
+    "sentenceId": 476,
     "chapterLabel": "16",
     "w": 9,
     "surface": "ἐνπιστεύσῃς",
@@ -72,34 +45,7 @@
     "batchId": "034_b0002"
   },
   {
-    "sentenceId": 540,
-    "chapterLabel": "17",
-    "w": 13,
-    "surface": "οὗς",
-    "suggest": "οὖς",
-    "note": "Noun for ear requires circumflex.",
-    "batchId": "034_b0002"
-  },
-  {
-    "sentenceId": 549,
-    "chapterLabel": "17",
-    "w": 9,
-    "surface": "πρόσαωπον",
-    "suggest": "πρόσωπον",
-    "note": "Extra alpha in noun.",
-    "batchId": "034_b0002"
-  },
-  {
-    "sentenceId": 577,
-    "chapterLabel": "18",
-    "w": 2,
-    "surface": "καύσαωνα",
-    "suggest": "καύσωνα",
-    "note": "Extra alpha in accusative noun.",
-    "batchId": "034_b0002"
-  },
-  {
-    "sentenceId": 603,
+    "sentenceId": 572,
     "chapterLabel": "19",
     "w": 3,
     "surface": "ἐνπιστεύων",
@@ -108,25 +54,7 @@
     "batchId": "034_b0002"
   },
   {
-    "sentenceId": 747,
-    "chapterLabel": "23",
-    "w": 5,
-    "surface": "μοσεν",
-    "suggest": "ὤμοσεν",
-    "note": "Missing initial letters of ὤμοσεν.",
-    "batchId": "034_b0003"
-  },
-  {
-    "sentenceId": 805,
-    "chapterLabel": "24",
-    "w": 1,
-    "surface": "κἶπα",
-    "suggest": "εἶπα",
-    "note": "Corrupted form of εἶπα.",
-    "batchId": "034_b0003"
-  },
-  {
-    "sentenceId": 811,
+    "sentenceId": 764,
     "chapterLabel": "25",
     "w": 12,
     "surface": "συνπεριφερόμενοι",
@@ -136,42 +64,6 @@
   },
   {
     "sentenceId": 877,
-    "chapterLabel": "27",
-    "w": 5,
-    "surface": "ἐνφραγμὸς",
-    "suggest": "ἐμφραγμὸς",
-    "note": "Nasal assimilation before φ.",
-    "batchId": "034_b0004"
-  },
-  {
-    "sentenceId": 907,
-    "chapterLabel": "28",
-    "w": 4,
-    "surface": "πλούτου",
-    "suggest": "πλοῦτον",
-    "note": "Accusative after κατά in parallel construction.",
-    "batchId": "034_b0004"
-  },
-  {
-    "sentenceId": 918,
-    "chapterLabel": "28",
-    "w": 6,
-    "surface": "ὁς",
-    "suggest": "ὃς",
-    "note": "Relative pronoun requires rough breathing.",
-    "batchId": "034_b0004"
-  },
-  {
-    "sentenceId": 930,
-    "chapterLabel": "29",
-    "w": 11,
-    "surface": "εὑρήκεις",
-    "suggest": "εὑρήσεις",
-    "note": "Future indicative expected in context.",
-    "batchId": "034_b0004"
-  },
-  {
-    "sentenceId": 931,
     "chapterLabel": "29",
     "w": 5,
     "surface": "δάνος",
@@ -180,43 +72,7 @@
     "batchId": "034_b0004"
   },
   {
-    "sentenceId": 934,
-    "chapterLabel": "29",
-    "w": 11,
-    "surface": "εἰρεμα",
-    "suggest": "ἠρέμα",
-    "note": "Adverb spelling appears corrupt.",
-    "batchId": "034_b0004"
-  },
-  {
-    "sentenceId": 953,
-    "chapterLabel": "29",
-    "w": 17,
-    "surface": "εἵ",
-    "suggest": "εἴ",
-    "note": "Conditional conjunction has smooth breathing.",
-    "batchId": "034_b0004"
-  },
-  {
-    "sentenceId": 968,
-    "chapterLabel": "30",
-    "w": 1,
-    "surface": "ἡλάσον",
-    "suggest": "ἥλασον",
-    "note": "Imperative accent appears suspect.",
-    "batchId": "034_b0004"
-  },
-  {
-    "sentenceId": 1043,
-    "chapterLabel": "32",
-    "w": 2,
-    "surface": "μέσᾳῳ",
-    "suggest": "μέσῳ",
-    "note": "Malformed dative of μέσος",
-    "batchId": "034_b0005"
-  },
-  {
-    "sentenceId": 1064,
+    "sentenceId": 1009,
     "chapterLabel": "33",
     "w": 3,
     "surface": "ἐνπιστεύσει",
@@ -225,97 +81,7 @@
     "batchId": "034_b0005"
   },
   {
-    "sentenceId": 1112,
-    "chapterLabel": "34",
-    "w": 1,
-    "surface": "πνεῖ",
-    "suggest": "πνεῦμα",
-    "note": "Truncated noun",
-    "batchId": "034_b0005"
-  },
-  {
-    "sentenceId": 1117,
-    "chapterLabel": "34",
-    "w": 4,
-    "surface": "μεμαοκημένη",
-    "suggest": "μεμωμημένη",
-    "note": "Malformed participle, correction uncertain",
-    "batchId": "034_b0005"
-  },
-  {
-    "sentenceId": 1123,
-    "chapterLabel": "34",
-    "w": 4,
-    "surface": "εἶς",
-    "suggest": "εἷς",
-    "note": "Incorrect breathing for numeral",
-    "batchId": "034_b0005"
-  },
-  {
-    "sentenceId": 1124,
-    "chapterLabel": "34",
-    "w": 1,
-    "surface": "εἶς",
-    "suggest": "εἷς",
-    "note": "Incorrect breathing for numeral",
-    "batchId": "034_b0005"
-  },
-  {
-    "sentenceId": 1155,
-    "chapterLabel": "36",
-    "w": 13,
-    "surface": "εῦροισαν",
-    "suggest": "εὕροισαν",
-    "note": "Missing rough breathing",
-    "batchId": "034_b0005"
-  },
-  {
-    "sentenceId": 1164,
-    "chapterLabel": "36",
-    "w": 1,
-    "surface": "Τᾶν",
-    "suggest": "Πᾶν",
-    "note": "Likely initial letter misrecognition",
-    "batchId": "034_b0005"
-  },
-  {
-    "sentenceId": 1177,
-    "chapterLabel": "37",
-    "w": 1,
-    "surface": "Τᾶς",
-    "suggest": "Τίς",
-    "note": "Likely corrupted interrogative.",
-    "batchId": "034_b0006"
-  },
-  {
-    "sentenceId": 1181,
-    "chapterLabel": "37",
-    "w": 5,
-    "surface": "τῆ",
-    "suggest": "τῇ",
-    "note": "Missing iota subscript.",
-    "batchId": "034_b0006"
-  },
-  {
-    "sentenceId": 1268,
-    "chapterLabel": "39",
-    "w": 3,
-    "surface": "υἱὰρὶ",
-    "suggest": "υἱοὶ",
-    "note": "Corrupted vocative plural form.",
-    "batchId": "034_b0006"
-  },
-  {
-    "sentenceId": 1282,
-    "chapterLabel": "39",
-    "w": 2,
-    "surface": "ὀδοὶ",
-    "suggest": "ὁδοὶ",
-    "note": "Missing rough breathing.",
-    "batchId": "034_b0006"
-  },
-  {
-    "sentenceId": 1312,
+    "sentenceId": 1240,
     "chapterLabel": "40",
     "w": 1,
     "surface": "ἄχει",
@@ -324,7 +90,7 @@
     "batchId": "034_b0006"
   },
   {
-    "sentenceId": 1604,
+    "sentenceId": 1522,
     "chapterLabel": "50",
     "w": 18,
     "surface": "ἐνπιστεῦσαι",

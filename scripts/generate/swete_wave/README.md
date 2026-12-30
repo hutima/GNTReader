@@ -93,13 +93,16 @@ multiply the batches by 80,000 and compare that with what is left of the usage l
 1. Before `wave.py start`: `review.py finish`, `attest.py WORK`, `scan.py --plan WORK`, `doubles.py --plan WORK`. Read every line, including the
    verse as it will stand, against Wong. Edits not yet applied are removed from `WORK-resolved.json`, not undone later.
 2. After `start`: `pending.py WORK...`, `patch.py`, one `resume`, then `losses.py`, `scan.py`, `doubles.py` again.
+   `stops.py --queue WORK...` before `pending.py` finds commas the scan misread as full stops: they split sentences, so they must go before tagging.
 3. `wave.py reuse` (or `tagprep`) runs `scan.py` and `doubles.py` itself and refuses to write tag work while damage remains.
 4. Workers get batches only after that. Read `tag_lint.py` on each returned batch and correct single sentences yourself. Do not
    send a batch back for a handful of mistakes, and never have a whole batch redone that agrees 85% or more with the old tags.
 5. Text damage found after tagging goes to `pending-patches.json` for the next wave with that book, unless it changes words.
 6. Wong prints lettered verses (36:4a) inside the main verse. If our text has the lettered verse, reject the insertion.
 7. Run a tool on one book before running it on twelve, and copy `swete-plans/` before any `finish`.
-8. Do not redo finished steps. `review.py finish` has been run for every remaining book, `wave.py reuse` runs once per wave, and an answered
+8. Text damage found after tagging but before `finish`: `port.py save`, fix with `patch.py`/`pending.py`, `wave.py resume`, `port.py fill`.
+   The finished tags are carried over and only sentences whose words changed need tags. `carry.py` finds a verse that repeats the last word of the one before.
+9. Do not redo finished steps. `review.py finish` has been run for every remaining book, `wave.py reuse` runs once per wave, and an answered
    batch that prints OK is never tagged again. `wave.py status` shows what is really missing.
 
 ## New books
@@ -131,12 +134,15 @@ multiply the batches by 80,000 and compare that with what is left of the usage l
 - A work without `morphologyRevision` is cached on readers' devices as `v2`. `apply_wave.py` therefore starts at 3. Never set 1 or 2 by hand on such a work.
 
 - Catch-up wave for works applied before `stray` existed: run `review.py stray` on `010`-`014`, `027`, `036`-`038`, `041`.
-- `033` 3:4b-3:17 is absent from the TEI: correct 3:4 and add 3:5-3:17 from Wong with `verseInsertions`, as `011` 4:22 does.
+- `stops.py` found about 380 misread full stops in shipped books, 244 of them in the Psalms (`027`), not queued. Each fix joins two sentences, which must then be
+  retagged (roughly 6-8 batches in all). Fix them in the catch-up wave only if the user agrees to that cost. Those of `042`-`059` are queued: they cost nothing extra.
 - Restore the earlier, better tags for `011` 30:27 (S1250, dative list is `io`) and `012` 4:2 (S149): only accents had changed there.
   The old tags are in `swete-wave-backup/wave4/.generate-cache/lxx-syntax/chunks/`.
 - `tag_lint.py D/BATCH...` finds tags that pass the word count but call a predicate a subject. Run it on every returned batch
   before `wave.py finish`; send flagged sentences back when a batch is well above 5%. Waves 2-4 were shipped without it:
   lint their retagged sentences in the catch-up wave.
+- `finish` prints errors for `030` (7:30, 8:2, 8:17: the source splits each into two pieces under one number) and `028` (14:37 has no word data).
+  Both were so before wave 7. Every other book must print `errors {}`.
 - `tag_compare.py WAVE BATCH...` shows where new tags differ from the old ones although only accents changed; `--restore` puts old tags back.
 - User decision (2026-12-30): after `losses.py` is clean and before tagging, run `wave.py reuse WAVE WORK...`. It keeps old tags where only accents
   or capitals changed and punctuation and grammar data match, as an answered `_r0000` batch, and repacks the rest as `_cNNNN` batches.
