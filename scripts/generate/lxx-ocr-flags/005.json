@@ -2212,5 +2212,356 @@
     "suggest": "ὁ πρὸς",
     "note": "Corrupt merged words before τοὺς νεκρούς.",
     "batchId": "005_b0005"
+  },
+  {
+    "sentenceId": 618,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "κου",
+    "suggest": "μου",
+    "note": "Likely corruption of possessive μου after ὀνόματι.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 621,
+    "chapterLabel": "19",
+    "w": 10,
+    "surface": "μερίζει",
+    "suggest": "μερίζει",
+    "note": "Accent normalization.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 628,
+    "chapterLabel": "19",
+    "w": 33,
+    "surface": "πόσας",
+    "suggest": "πόσας",
+    "note": "Accent normalization.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 630,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 631,
+    "chapterLabel": "19",
+    "w": 7,
+    "surface": "ῥῶπος",
+    "suggest": "ἄνθρωπος",
+    "note": "Fragment duplicating the preceding noun.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 632,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction at sentence boundary.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 632,
+    "chapterLabel": "19",
+    "w": 9,
+    "surface": "λῆμ’",
+    "suggest": "λήμψονται",
+    "note": "Word split across S632–633.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 633,
+    "chapterLabel": "19",
+    "w": 1,
+    "surface": "ψονται",
+    "suggest": "λήμψονται",
+    "note": "Continuation of λήμψονται from S632.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 634,
+    "chapterLabel": "19",
+    "w": 7,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Dative requires iota subscript.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 634,
+    "chapterLabel": "19",
+    "w": 19,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Incorrect accent and iota spelling.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 638,
+    "chapterLabel": "19",
+    "w": 32,
+    "surface": "οι",
+    "suggest": "οἳ",
+    "note": "Relative pronoun lacks breathing and accent.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 645,
+    "chapterLabel": "20",
+    "w": 2,
+    "surface": "πορεύεσεσθε",
+    "suggest": "πορεύεσθε",
+    "note": "Duplicated syllable.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 645,
+    "chapterLabel": "20",
+    "w": 34,
+    "surface": "σαι",
+    "suggest": "σῶσαι",
+    "note": "Likely truncated infinitive following ὑμῖν.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 647,
+    "chapterLabel": "20",
+    "w": 16,
+    "surface": "ένκαινιεῖ",
+    "suggest": "ἐγκαινιεῖ",
+    "note": "Incorrect breathing and consonant assimilation.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 649,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "άποθάνῃ",
+    "suggest": "ἀποθάνῃ",
+    "note": "Incorrect breathing on initial alpha.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 651,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "οἰκίον",
+    "suggest": "οἰκίαν",
+    "note": "Likely OCR confusion in τὴν οἰκίαν.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 652,
+    "chapterLabel": "20",
+    "w": 18,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript and circumflex.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 655,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "ἕαται",
+    "suggest": "ἔσται",
+    "note": "Likely OCR corruption of future copula.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 659,
+    "chapterLabel": "20",
+    "w": 22,
+    "surface": "ἐνπνέον",
+    "suggest": "ἐμπνέον",
+    "note": "Incorrect consonant assimilation.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 659,
+    "chapterLabel": "20",
+    "w": 42,
+    "surface": "ἐνετεὶλατὸ",
+    "suggest": "ἐνετείλατο",
+    "note": "Incorrect accent placement.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 663,
+    "chapterLabel": "20",
+    "w": 13,
+    "surface": "ἐς",
+    "suggest": "εἰς",
+    "note": "Likely missing iota in preposition.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 665,
+    "chapterLabel": "21",
+    "w": 13,
+    "surface": "δίσοι",
+    "suggest": "δίδωσί σοι",
+    "note": "Likely merged and truncated verb and pronoun.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 665,
+    "chapterLabel": "21",
+    "w": 32,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 680,
+    "chapterLabel": "21",
+    "w": 11,
+    "surface": "ὑπάρητις",
+    "suggest": "ὑπάρχοντα",
+    "note": "Corrupted split word across positions 11–12.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 681,
+    "chapterLabel": "21",
+    "w": 1,
+    "surface": "άλλὰ",
+    "suggest": "ἀλλὰ",
+    "note": "Missing initial breathing.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 682,
+    "chapterLabel": "21",
+    "w": 19,
+    "surface": "σὐτὸν",
+    "suggest": "αὐτὸν",
+    "note": "Incorrect initial letter.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 682,
+    "chapterLabel": "21",
+    "w": 21,
+    "surface": "ἱν",
+    "suggest": "ἵνα",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 683,
+    "chapterLabel": "21",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 683,
+    "chapterLabel": "21",
+    "w": 36,
+    "surface": "πεῖθε",
+    "suggest": "πειθεῖ",
+    "note": "Likely incorrect accent and spelling for the verb meaning disobeys or refuses persuasion in context.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 686,
+    "chapterLabel": "21",
+    "w": 4,
+    "surface": "ἔν",
+    "suggest": "ἐν",
+    "note": "Preposition incorrectly accented.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 689,
+    "chapterLabel": "22",
+    "w": 4,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Dative article lacks iota subscript.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 691,
+    "chapterLabel": "22",
+    "w": 17,
+    "surface": "ἀπότω",
+    "suggest": "ἀπόληται",
+    "note": "Corrupted split form with following λῆται.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 695,
+    "chapterLabel": "22",
+    "w": 12,
+    "surface": "γυναικίαν",
+    "suggest": "γυναικείαν",
+    "note": "Likely corrupted feminine adjective modifying στολήν.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 696,
+    "chapterLabel": "22",
+    "w": 6,
+    "surface": "σού",
+    "suggest": "σου",
+    "note": "Possessive enclitic should be unaccented here.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 705,
+    "chapterLabel": "22",
+    "w": 1,
+    "surface": "Ἐἀν",
+    "suggest": "Ἐὰν",
+    "note": "Incorrect accent and breathing placement.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 707,
+    "chapterLabel": "22",
+    "w": 24,
+    "surface": "νεανιδος",
+    "suggest": "νεανίδος",
+    "note": "Missing accent.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 708,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Incorrect accent and iota spelling.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 709,
+    "chapterLabel": "22",
+    "w": 39,
+    "surface": "ἐκπορνεῦαὐτῆς",
+    "suggest": "ἐκπορνεῦσαι αὐτὴν",
+    "note": "Merged and truncated infinitive phrase.",
+    "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 710,
+    "chapterLabel": "22",
+    "w": 7,
+    "surface": "ἀυτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Incorrect breathing placement.",
+    "batchId": "005_b0006"
   }
 ]
