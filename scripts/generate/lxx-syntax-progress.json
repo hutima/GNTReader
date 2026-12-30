@@ -7325,7 +7325,7 @@
     ],
     "token_cap": null,
     "tokens_spent": 30406955,
-    "status": "Paused after a6f9a5f. No workers or claims. Do not restart old supervisors. Check disk first. First apply Wong comparisons across all 57 books. Begin with anchored additions for 012 23:30 and 027 118:28–35, regenerate, validate and retag changed sentences only. Resolve other supported changes before completing syntax starting at 042_b0000. Use cached alignment and deterministic context validation, reuse unchanged syntax, send only changed or untagged sentences to Luna. No separate OCR review gate.",
+    "status": "Slice 1 complete: integrated anchored missing passages (012 23:30, 027 118:28-35 + 118:131/118:133 relabels), retagged 13 sentences, repacked/compiled/verified 012 & 027. Next: commit & push swete_wong_plan.py, apply current fixes across all 40 compiled books, then apply base text fixes for 042-059 before finalizing syntax tagging.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -8364,7 +8364,7 @@
     {
       "work": "012",
       "name": "2 Kingdoms",
-      "words": 17659,
+      "words": 17666,
       "batches": 10,
       "ocr_review": "pending"
     },
@@ -8476,7 +8476,7 @@
     {
       "work": "027",
       "name": "Psalms",
-      "words": 34236,
+      "words": 34321,
       "batches": 17,
       "ocr_review": "reviewed"
     },
@@ -8846,8 +8846,8 @@
         "usage_note": "Stopped after saving QA. Final CLI usage unavailable. Total is a lower bound."
       }
     },
-    "comparison": "Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging. Bible Hub checks covered six target references across six pages, not full collation. Haggai 2:1 date spans a different boundary in Bible Hub. Preserve reader numbering. Joel had three fallback sentences. All three new books passed tests. Local insert.py and target.py are unrun drafts. Review first, including source attribution, actual HTML reftext markers and tests. Keep insertions pending until validated.",
-    "next": "Paused after a6f9a5f. No workers or claims. Do not restart old supervisors. Check disk first. First apply Wong comparisons across all 57 books. Begin with anchored additions for 012 23:30 and 027 118:28–35, regenerate, validate and retag changed sentences only. Resolve other supported changes before completing syntax starting at 042_b0000. Use cached alignment and deterministic context validation, reuse unchanged syntax, send only changed or untagged sentences to Luna. No separate OCR review gate.",
+    "comparison": "012 (23:30) and 027 (118:28-35 + relabels 118:131/118:133) inserted, regenerated, selectively retagged (1+12 sentences, 1111+3310 reused), repacked, compiled and verified (40/57 compiled, 472,745 words). Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging. Bible Hub checks covered six target references across six pages, not full collation. Haggai 2:1 date spans a different boundary in Bible Hub. Preserve reader numbering. Joel had three fallback sentences. All three new books passed tests. Local insert.py and target.py are unrun drafts. Review first, including source attribution, actual HTML reftext markers and tests. Keep insertions pending until validated.",
+    "next": "1. Ship swete_wong_plan.py once Worker 2 completes. 2. Apply & ship Wong-first fixes across all 40 compiled books (starting with 013/014 + Bucket B backlog). 3. Apply & ship base text + morphology + gloss fixes for all 17 uncompiled books (042-059) BEFORE finalizing syntax tagging. 4. Complete syntax tagging starting at 042_b0000.",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -9197,6 +9197,54 @@
         "Surface normalization candidates are heuristic and may reflect homoglyph normalization.",
         "027 and 012 current verifier results refer to current inputs; pre-insertion inputs require matching historical morphology and chunks."
       ]
+    },
+    "insertions": {
+      "012": {
+        "verses": [
+          "23:30"
+        ],
+        "reused": 1111,
+        "retagged": [
+          1051
+        ],
+        "compiled": true,
+        "words": 17666,
+        "batches": 10
+      },
+      "027": {
+        "verses": [
+          "118:28",
+          "118:29",
+          "118:30",
+          "118:31",
+          "118:32",
+          "118:33",
+          "118:34",
+          "118:35"
+        ],
+        "relabels": [
+          "118:131",
+          "118:133"
+        ],
+        "reused": 3310,
+        "retagged": [
+          2722,
+          2723,
+          2724,
+          2725,
+          2726,
+          2727,
+          2728,
+          2729,
+          2730,
+          2731,
+          2846,
+          2848
+        ],
+        "compiled": true,
+        "words": 34321,
+        "batches": 17
+      }
     }
   }
 }

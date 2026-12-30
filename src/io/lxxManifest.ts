@@ -8,11 +8,27 @@ export type LxxBlockReason = 'parser' | 'source';
 
 export type LxxTextCorrection = readonly [string, string] | readonly (readonly [string, string])[];
 
+/** A group of printed verses absent from the pinned transcription. */
+export interface LxxVerseInsertion {
+  after: string;
+  before: string;
+  verses: readonly { label: string; text: string }[];
+}
+
+/** An anchored relabel for a misnumbered verse in the pinned transcription. */
+export interface LxxVerseRelabel {
+  readonly after: string;
+  readonly from: string;
+  readonly to: string;
+}
+
 export interface LxxReaderConfig {
   bookNum: number;
   chapters: number;
   chapterLabels?: readonly string[];
   morphologyRevision?: number;
+  verseInsertions?: readonly LxxVerseInsertion[];
+  verseRelabels?: readonly LxxVerseRelabel[];
   textCorrections?: Readonly<Record<string, LxxTextCorrection>>;
   openingTypography?: { source: string; display: string };
   /** Supply a title for a Greek book or edition without a shared Hebrew entry. */
@@ -206,7 +222,15 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
     },
   }),
   entry({ work: '011', name: '1 Kingdoms', abbr: '1Kgd', annotations: '1-samuel', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 9, chapters: 31, title: { name: '1 Kingdoms', abbr: '1Kgd' } } }),
-  entry({ work: '012', name: '2 Kingdoms', abbr: '2Kgd', annotations: '2-samuel', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 10, chapters: 24, title: { name: '2 Kingdoms', abbr: '2Kgd' } } }),
+  entry({ work: '012', name: '2 Kingdoms', abbr: '2Kgd', annotations: '2-samuel', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: {
+      // Supplemented from Wong LXX-Swete-1930 / Bible Hub SEPD (printed Swete omits 23:30); internal [31] marker stripped, separate 23:31 preserved.
+      verseInsertions: [{
+        after: '23:29', before: '23:31',
+        verses: [
+          { label: '30', text: 'Ἁδαοὶ ἀπὸ χειμάρρων, Γαδαβιὴλ υἱὸς τοῦ Ἀραβωθαίου.' },
+        ],
+      }],
+      morphologyRevision: 1, bookNum: 10, chapters: 24, title: { name: '2 Kingdoms', abbr: '2Kgd' } } }),
   entry({
     work: '013', name: '3 Kingdoms', abbr: '3Kgd', annotations: '1-kings', state: 'staged',
     note: 'Accessible in reader (partially reviewed).',
@@ -916,7 +940,25 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
     state: 'released', brentonCode: 'PSA',
     note: 'Released pilot. Direct reader verses exclude five nested TEI verse elements in the Psalm 3 headings. Preserve Psalm 151.',
     reader: {
-      textCorrections: {
+      // Restored from printed Swete II, p. 377 (checked against Bible Hub SEPD Ps 119:28-35); 118:29 uses reader apostrophe.
+      verseInsertions: [{
+        after: '118:27', before: '118:36',
+        verses: [
+          { label: '28', text: 'ἐνύσταξεν ἡ ψυχή μου ἀπὸ ἀκηδίας, βεβαίωσόν με ἐν τοῖς λόγοις σου·' },
+          { label: '29', text: 'ὁδὸν ἀδικίας ἀπόστησον ἀπ’ ἐμοῦ, καὶ τῷ νόμῳ σου ἐλέησόν με.' },
+          { label: '30', text: 'ὁδὸν ἀληθείας ᾑρετισάμην· τὰ κρίματά σου οὐκ ἐπελαθόμην.' },
+          { label: '31', text: 'ἐκολλήθην τοῖς μαρτυρίοις σου· Κύριε, μή με καταισχύνῃς.' },
+          { label: '32', text: 'ὁδὸν ἐντολῶν σου ἔδραμον, ὅταν ἐπλάτυνας τὴν καρδίαν μου.' },
+          { label: '33', text: 'Νομοθέτησόν με, Κύριε, τὴν ὁδὸν τῶν δικαιωμάτων σου, καὶ ἐκζητήσω αὐτὴν διὰ παντός.' },
+          { label: '34', text: 'συνέτισόν με, καὶ ἐκζητήσω τὸν νόμον σου, καὶ φυλάξω αὐτὸν ἐν ὅλῃ καρδίᾳ μου.' },
+          { label: '35', text: 'ὁδήγησόν με ἐν τρίβῳ τῶν ἐντολῶν σου, ὅτι αὐτὸν ἠθέλησα.' },
+        ],
+      }],
+      verseRelabels: [
+        { after: '118:130', from: '118:31', to: '131' },
+        { after: '118:132', from: '118:33', to: '133' },
+      ],
+      morphologyRevision: 1, textCorrections: {
         '1:3': ["τἀς", "τὰς"],
         '2:7': ["⁷ἰός", "⁷υἱός"],
         '3:2': ["θλἰβοντές", "θλίβοντές"],

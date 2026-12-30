@@ -84,10 +84,38 @@ export function sweteDocumentToChapters(
     if (chapterDivs.length !== book.chapters) throw new Error(`Incomplete Greek text for ${book.name}.`);
     chapters = chapterDivs;
   }
-  const corrections = LXX_WORKS.find((entry) => entry.bookNum === book.num)?.textCorrections;
-  return chapters.map((element, index) => {
+  const config = LXX_WORKS.find((entry) => entry.bookNum === book.num);
+  const corrections = config?.textCorrections;
+  const insertions = config?.verseInsertions ?? [];
+  const beforeAnchors = new Map<string, (typeof insertions)[number]>();
+  const afterAnchors = new Set<string>();
+  for (const insertion of insertions) {
+    if (!insertion.after || !insertion.before || insertion.after === insertion.before ||
+        beforeAnchors.has(insertion.before) || afterAnchors.has(insertion.after) || !insertion.verses.length) {
+      throw new Error('Invalid or duplicate Greek insertion anchors.');
+    }
+    beforeAnchors.set(insertion.before, insertion);
+    afterAnchors.add(insertion.after);
+  }
+  const relabels = config?.verseRelabels ?? [];
+  const relabelMap = new Map<string, (typeof relabels)[number]>();
+  for (const relabel of relabels) {
+    const number = /^(\d+)(?:[a-z][a-z0-9]*)?$/iu.exec(relabel.to);
+    const pairKey = `${relabel.after}\0${relabel.from}`;
+    if (!relabel.after || !relabel.from || !number || !Number.isSafeInteger(Number(number[1])) ||
+        Number(number[1]) < 1 || relabelMap.has(pairKey)) {
+      throw new Error('Invalid or duplicate Greek verse relabel anchors.');
+    }
+    relabelMap.set(pairKey, relabel);
+  }
+  const usedKeys = new Set<string>();
+  const parsedChapterLabels = new Set<string>();
+  const matchedAnchors = new Set<string>();
+  const matchedRelabels = new Set<(typeof relabels)[number]>();
+  const result = chapters.map((element, index) => {
     const chapter = index + 1;
     const chapterLabel = book.chapterLabels?.[index] ?? String(chapter);
+    parsedChapterLabels.add(chapterLabel);
     if (!chapterless && element.getAttribute('n') !== chapterLabel) {
       throw new Error(`Unexpected Greek chapter order in ${book.name}.`);
     }
@@ -161,6 +189,52 @@ export function sweteDocumentToChapters(
       });
       headings = [];
     };
+    let previousSourceKey: string | undefined;
+    const pushSourceVerse = (label: string, verse: number, text: string) => {
+      const keyFor = (value: string) => chapterLabel ? `${chapterLabel}:${value}` : value;
+      let key = keyFor(label);
+      if (relabels.length && previousSourceKey !== undefined) {
+        const relabel = relabelMap.get(`${previousSourceKey}\0${key}`);
+        if (relabel) {
+          matchedRelabels.add(relabel);
+          label = relabel.to;
+          const number = /^(\d+)(?:[a-z][a-z0-9]*)?$/iu.exec(label);
+          if (!number || !Number.isSafeInteger(Number(number[1])) || Number(number[1]) < 1) {
+            throw new Error('Invalid Greek verse relabel.');
+          }
+          verse = Number(number[1]);
+          key = keyFor(label);
+        }
+      }
+      const register = (value: string) => {
+        if (usedKeys.has(value)) throw new Error(`Duplicate Greek verse key: ${value}.`);
+        usedKeys.add(value);
+      };
+      if (insertions.length || relabels.length) {
+        const insertion = beforeAnchors.get(key);
+        if (insertion) {
+          if (previousSourceKey !== insertion.after) {
+            throw new Error(`Missing or stale Greek insertion anchors: ${insertion.after} / ${key}.`);
+          }
+          matchedAnchors.add(key);
+          const sourceHeadings = headings;
+          headings = [];
+          for (const added of insertion.verses) {
+            const number = /^(\d+)(?:[a-z][a-z0-9]*)?$/iu.exec(added.label);
+            if (!number || !Number.isSafeInteger(Number(number[1])) || Number(number[1]) < 1 ||
+                !added.text || added.text !== added.text.replace(/\s+/gu, ' ').trim()) {
+              throw new Error('Invalid Greek verse insertion.');
+            }
+            register(keyFor(added.label));
+            pushVerse(added.label, Number(number[1]), added.text);
+          }
+          headings = sourceHeadings;
+        }
+        register(key);
+      }
+      pushVerse(label, verse, text);
+      previousSourceKey = key;
+    };
     for (const node of Array.from(element.childNodes)) {
       if (node.nodeType !== 1) continue;
       const part = node as Element;
@@ -182,7 +256,7 @@ export function sweteDocumentToChapters(
       }
       const number = /^(\d+)(?:[a-z][a-z0-9]*)?$/iu.exec(verseLabel);
       if (!number || Number(number[1]) < 1) throw new Error(`Invalid verse in ${book.name} ${chapter}.`);
-      pushVerse(verseLabel, Number(number[1]), readingText(part));
+      pushSourceVerse(verseLabel, Number(number[1]), readingText(part));
     }
     if (!verses.length) {
       // Verseless poetic divisions (such as Odes 14) store lines in <lg>/<l>.
@@ -194,11 +268,26 @@ export function sweteDocumentToChapters(
           const text = readingText(line);
           if (!text) continue;
           lineNumber++;
-          pushVerse(String(lineNumber), lineNumber, text);
+          pushSourceVerse(String(lineNumber), lineNumber, text);
         }
       }
     }
     if (!verses.length) throw new Error(`Missing Greek verses for ${book.name} ${chapter}.`);
     return { ...identity, chapterLabel, sourceId: LXX_SOURCE, verses };
   });
+  const inParsedChapter = (key: string) => {
+    const sep = key.indexOf(':');
+    return sep < 0 || parsedChapterLabels.has(key.slice(0, sep));
+  };
+  for (const insertion of insertions) {
+    if (inParsedChapter(insertion.before) && !matchedAnchors.has(insertion.before)) {
+      throw new Error('Missing Greek insertion anchors.');
+    }
+  }
+  for (const relabel of relabels) {
+    if (inParsedChapter(relabel.from) && !matchedRelabels.has(relabel)) {
+      throw new Error('Missing Greek verse relabel anchors.');
+    }
+  }
+  return result;
 }
