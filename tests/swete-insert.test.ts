@@ -75,12 +75,18 @@ describe('Swete whole-verse insertions', () => {
     } })[0]!.verses[1]!.tokens[0]?.syntax).toBeUndefined();
   });
 
+  it('restores verses at the end of a chapter', () => {
+    fixture.insertions.splice(0, Infinity, { after: '118:37', before: '118:end', verses: [{ label: '38', text: 'τέλος.' }] });
+    expect(chapters()[0]!.verses.map(v => v.editionText?.label)).toEqual(['27', '36', '37', '38']);
+  });
+
   it('rejects missing, reversed and nonadjacent anchors', () => {
     for (const anchors of [
       { after: '118:26', before: '118:36' },
       { after: '118:27', before: '118:99' },
       { after: '118:36', before: '118:27' },
       { after: '118:27', before: '118:37' },
+      { after: '118:36', before: '118:end' },
     ]) {
       fixture.insertions.splice(0, Infinity, { ...insertion, ...anchors });
       expect(() => chapters()).toThrow(/anchors/);

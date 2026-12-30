@@ -90,7 +90,7 @@ def merged(rt,hs):
         cur=cur.replace(before,after,1); pairs.append([before,after])
     return pairs
 def files(w): return sorted(D.glob(f'{w}_v*.cand.json'))
-def merged(w,partial=False):
+def gather(w,partial=False):
     """Accepted edits by verse. A verse set by hand (_vh) beats the gap batch (_vg), which beats the ordinary batches."""
     own={}
     for tag in('vg','vh'):
@@ -103,12 +103,13 @@ def merged(w,partial=False):
         c,acc=verdict(f); tot+=len(c); tag=f.name.split('.')[0].split('_')[1]
         for i in acc:
             x=c[str(i)]
+            if x['a']==x['b'] and not x['new']: continue   # trimmed to nothing
             if own.get(x['verse'],tag)==tag: by.setdefault(x['verse'],[]).append((x['a'],x['b'],x['new']))
     return by,tot
 def edited(w,base):
     """Every verse with all accepted edits applied, for the audit."""
     out={v:ud.normalize('NFC',t) for v,t in base.items()}
-    for v,xs in merged(w,True)[0].items():
+    for v,xs in gather(w,True)[0].items():
         for x,y,n in sorted(xs,reverse=True): out[v]=out[v][:x]+n+out[v][y:]
     return out
 def verdict(f):
@@ -267,7 +268,7 @@ def main():
         f.write_text(json.dumps(o)); verdict(D/f'{a[0]}.cand.json')
     elif cmd=='finish':
         for w in a:
-            base=state(w)['base']; by,tot=merged(w)
+            base=state(w)['base']; by,tot=gather(w)
             rf=P/f'{w}-resolved.json'; d=J(rf) if rf.exists() else {'work':w,'accepted':[],'rejected':[]}; n=0; bad=[]
             for v,hs in by.items():
                 ps=merged(ud.normalize('NFC',base[v]),hs)

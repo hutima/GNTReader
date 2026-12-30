@@ -1,14 +1,5 @@
 [
   {
-    "sentenceId": 120,
-    "chapterLabel": "8",
-    "w": 13,
-    "surface": "γῆ",
-    "suggest": "γῇ",
-    "note": "ἐν requires dative.",
-    "batchId": "027_b0000"
-  },
-  {
     "sentenceId": 159,
     "chapterLabel": "9",
     "w": 6,
@@ -34,15 +25,6 @@
     "suggest": "ἐγκαταλέλειπται",
     "note": "Assimilation of ἐν- before κ.",
     "batchId": "027_b0000"
-  },
-  {
-    "sentenceId": 264,
-    "chapterLabel": "15",
-    "w": 3,
-    "surface": "ἐνκαταλείψεις",
-    "suggest": "ἐγκαταλείψεις",
-    "note": "Assimilated prefix spelling.",
-    "batchId": "027_b0001"
   },
   {
     "sentenceId": 306,
@@ -81,7 +63,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 756,
+    "sentenceId": 755,
     "chapterLabel": "36",
     "w": 5,
     "surface": "ἐνκατάλιπε",
@@ -90,7 +72,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 774,
+    "sentenceId": 773,
     "chapterLabel": "36",
     "w": 8,
     "surface": "ἴδον",
@@ -99,7 +81,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 774,
+    "sentenceId": 773,
     "chapterLabel": "36",
     "w": 10,
     "surface": "ἐνκαταλελιμμένον",
@@ -108,16 +90,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 777,
-    "chapterLabel": "36",
-    "w": 7,
-    "surface": "ἐνκαταλείψει",
-    "suggest": "ἐγκαταλείψει",
-    "note": "Assimilation of ἐν- before κ.",
-    "batchId": "027_b0003"
-  },
-  {
-    "sentenceId": 783,
+    "sentenceId": 782,
     "chapterLabel": "36",
     "w": 6,
     "surface": "ἐνκαταλίπῃ",
@@ -126,7 +99,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 788,
+    "sentenceId": 787,
     "chapterLabel": "36",
     "w": 8,
     "surface": "ἐνκατάλιμμα",
@@ -135,7 +108,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 789,
+    "sentenceId": 788,
     "chapterLabel": "36",
     "w": 9,
     "surface": "ἐνκαταλίμματα",
@@ -144,7 +117,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 803,
+    "sentenceId": 802,
     "chapterLabel": "37",
     "w": 6,
     "surface": "ἐνπαιγμῶν",
@@ -153,7 +126,7 @@
     "batchId": "027_b0004"
   },
   {
-    "sentenceId": 806,
+    "sentenceId": 805,
     "chapterLabel": "37",
     "w": 5,
     "surface": "ἐνκατέλιπέν",
@@ -162,7 +135,7 @@
     "batchId": "027_b0004"
   },
   {
-    "sentenceId": 819,
+    "sentenceId": 818,
     "chapterLabel": "37",
     "w": 2,
     "surface": "ἐνκαταλίπῃς",
@@ -171,7 +144,7 @@
     "batchId": "027_b0004"
   },
   {
-    "sentenceId": 871,
+    "sentenceId": 870,
     "chapterLabel": "39",
     "w": 12,
     "surface": "ἐνκατέλιπέν",
@@ -180,7 +153,7 @@
     "batchId": "027_b0004"
   },
   {
-    "sentenceId": 1030,
+    "sentenceId": 1029,
     "chapterLabel": "47",
     "w": 6,
     "surface": "ἤλθοσαν",
@@ -189,7 +162,7 @@
     "batchId": "027_b0005"
   },
   {
-    "sentenceId": 1120,
+    "sentenceId": 1118,
     "chapterLabel": "50",
     "w": 11,
     "surface": "ἐνκαίνισον",
@@ -198,7 +171,7 @@
     "batchId": "027_b0005"
   },
   {
-    "sentenceId": 1135,
+    "sentenceId": 1133,
     "chapterLabel": "51",
     "w": 2,
     "surface": "ἐνκαυχᾷ",
@@ -207,7 +180,7 @@
     "batchId": "027_b0005"
   },
   {
-    "sentenceId": 1142,
+    "sentenceId": 1140,
     "chapterLabel": "51",
     "w": 1,
     "surface": "διάψαλμα",
@@ -216,7 +189,7 @@
     "batchId": "027_b0005"
   },
   {
-    "sentenceId": 1464,
+    "sentenceId": 1462,
     "chapterLabel": "67",
     "w": 1,
     "surface": "ἴνα",
@@ -225,16 +198,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1467,
-    "chapterLabel": "67",
-    "w": 9,
-    "surface": "ἁγία",
-    "suggest": "ἁγίῳ",
-    "note": "Dative agreement required after ἐν τῷ.",
-    "batchId": "027_b0007"
-  },
-  {
-    "sentenceId": 1519,
+    "sentenceId": 1517,
     "chapterLabel": "68",
     "w": 7,
     "surface": "ἐνπαγῶ",
@@ -243,7 +207,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1521,
+    "sentenceId": 1519,
     "chapterLabel": "68",
     "w": 11,
     "surface": "συνσχέτω",
@@ -252,7 +216,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1573,
+    "sentenceId": 1570,
     "chapterLabel": "70",
     "w": 2,
     "surface": "ἀπορίψῃς",
@@ -261,7 +225,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1574,
+    "sentenceId": 1571,
     "chapterLabel": "70",
     "w": 8,
     "surface": "ἐνκαταλίπῃς",
@@ -270,7 +234,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1576,
+    "sentenceId": 1573,
     "chapterLabel": "70",
     "w": 14,
     "surface": "ἐνκατέλιπεν",
@@ -279,7 +243,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1587,
+    "sentenceId": 1584,
     "chapterLabel": "70",
     "w": 4,
     "surface": "ἐνκαταλίπῃς",
@@ -288,25 +252,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1626,
-    "chapterLabel": "72",
-    "w": 1,
-    "surface": "δενοήθησαν",
-    "suggest": "διενοήθησαν",
-    "note": "Likely missing ι in διενοήθησαν.",
-    "batchId": "027_b0007"
-  },
-  {
-    "sentenceId": 1631,
-    "chapterLabel": "72",
-    "w": 3,
-    "surface": "Ἀρα",
-    "suggest": "ἆρα",
-    "note": "Expected interrogative accent and breathing.",
-    "batchId": "027_b0007"
-  },
-  {
-    "sentenceId": 1827,
+    "sentenceId": 1824,
     "chapterLabel": "78",
     "w": 3,
     "surface": "εἵπωσιν",
@@ -315,16 +261,7 @@
     "batchId": "027_b0008"
   },
   {
-    "sentenceId": 2263,
-    "chapterLabel": "101",
-    "w": 13,
-    "surface": "ἦ",
-    "suggest": "ᾗ",
-    "note": "Relative dative with ἡμέρᾳ.",
-    "batchId": "027_b0011"
-  },
-  {
-    "sentenceId": 2330,
+    "sentenceId": 2327,
     "chapterLabel": "103",
     "w": 6,
     "surface": "ἀσφαλίαν",
@@ -333,16 +270,7 @@
     "batchId": "027_b0011"
   },
   {
-    "sentenceId": 2340,
-    "chapterLabel": "103",
-    "w": 4,
-    "surface": "καρίαν",
-    "suggest": "καρδίαν",
-    "note": "Accusative of καρδία, heart.",
-    "batchId": "027_b0011"
-  },
-  {
-    "sentenceId": 2399,
+    "sentenceId": 2396,
     "chapterLabel": "104",
     "w": 5,
     "surface": "βασιλειῶν",
@@ -351,7 +279,7 @@
     "batchId": "027_b0011"
   },
   {
-    "sentenceId": 2460,
+    "sentenceId": 2457,
     "chapterLabel": "105",
     "w": 2,
     "surface": "ἐνκαυχᾶσθαι",
@@ -360,7 +288,7 @@
     "batchId": "027_b0012"
   },
   {
-    "sentenceId": 2526,
+    "sentenceId": 2523,
     "chapterLabel": "108",
     "w": 2,
     "surface": "ἐξεραυνησάτω",
@@ -369,7 +297,7 @@
     "batchId": "027_b0012"
   },
   {
-    "sentenceId": 2535,
+    "sentenceId": 2532,
     "chapterLabel": "108",
     "w": 12,
     "surface": "ἔνκατα",
@@ -378,25 +306,7 @@
     "batchId": "027_b0012"
   },
   {
-    "sentenceId": 2558,
-    "chapterLabel": "109",
-    "w": 10,
-    "surface": "βασι",
-    "suggest": "βασιλεῖς",
-    "note": "Truncated word for kings, accusative plural.",
-    "batchId": "027_b0012"
-  },
-  {
-    "sentenceId": 2612,
-    "chapterLabel": "113",
-    "w": 1,
-    "surface": "τὸ",
-    "suggest": "τὰ",
-    "note": "Article should agree with plural εἴδωλα.",
-    "batchId": "027_b0013"
-  },
-  {
-    "sentenceId": 2697,
+    "sentenceId": 2694,
     "chapterLabel": "118",
     "w": 7,
     "surface": "ἐνκαταλίπῃς",
@@ -405,25 +315,7 @@
     "batchId": "027_b0013"
   },
   {
-    "sentenceId": 2710,
-    "chapterLabel": "118",
-    "w": 5,
-    "surface": "γῆ",
-    "suggest": "γῇ",
-    "note": "Dative required after ἐν τῇ.",
-    "batchId": "027_b0013"
-  },
-  {
-    "sentenceId": 2749,
-    "chapterLabel": "118",
-    "w": 2,
-    "surface": "σάν",
-    "suggest": "σὰν",
-    "note": "Possessive σός accusative feminine plural, agreeing with δικαιώματα; likely σὰν or σὰ with the phrase ψαλτὰ ἦσαν.",
-    "batchId": "027_b0013"
-  },
-  {
-    "sentenceId": 2796,
+    "sentenceId": 2793,
     "chapterLabel": "118",
     "w": 4,
     "surface": "ἐνκατέλειπον",
@@ -432,16 +324,7 @@
     "batchId": "027_b0013"
   },
   {
-    "sentenceId": 2940,
-    "chapterLabel": "123",
-    "w": 1,
-    "surface": "Εί",
-    "suggest": "Εἰ",
-    "note": "Incorrect breathing and accent.",
-    "batchId": "027_b0014"
-  },
-  {
-    "sentenceId": 3025,
+    "sentenceId": 3021,
     "chapterLabel": "132",
     "w": 3,
     "surface": "Ἁερμὼν",
@@ -450,16 +333,7 @@
     "batchId": "027_b0014"
   },
   {
-    "sentenceId": 3157,
-    "chapterLabel": "140",
-    "w": 14,
-    "surface": "ἑσπερινῄ",
-    "suggest": "ἑσπερινή",
-    "note": "Adjective agreeing with nominative θυσία.",
-    "batchId": "027_b0015"
-  },
-  {
-    "sentenceId": 3159,
+    "sentenceId": 3155,
     "chapterLabel": "140",
     "w": 21,
     "surface": "συνδοιάσω",
@@ -468,21 +342,12 @@
     "batchId": "027_b0015"
   },
   {
-    "sentenceId": 3304,
+    "sentenceId": 3300,
     "chapterLabel": "149",
     "w": 9,
     "surface": "ῥομφαὶαι",
     "suggest": "ῥομφαῖαι",
-    "note": "Incorrect accent on the diphthong.",
-    "batchId": "027_b0016"
-  },
-  {
-    "sentenceId": 3304,
-    "chapterLabel": "149",
-    "w": 39,
-    "surface": "ποῦ",
-    "suggest": "τοῦ",
-    "note": "Context requires the articular infinitive τοῦ ποιῆσαι.",
+    "note": "accent misplaced on the alpha (grave where the acute/circumflex of the nominative plural is expected)",
     "batchId": "027_b0016"
   }
 ]

@@ -190,8 +190,33 @@ export function sweteDocumentToChapters(
       headings = [];
     };
     let previousSourceKey: string | undefined;
+    const keyFor = (value: string) => chapterLabel ? `${chapterLabel}:${value}` : value;
+    const register = (value: string) => {
+      if (usedKeys.has(value)) throw new Error(`Duplicate Greek verse key: ${value}.`);
+      usedKeys.add(value);
+    };
+    // Adds restored verses ahead of the verse (or `<chapter>:end`) that anchors them.
+    const insertBefore = (key: string) => {
+      const insertion = beforeAnchors.get(key);
+      if (!insertion) return;
+      if (previousSourceKey !== insertion.after) {
+        throw new Error(`Missing or stale Greek insertion anchors: ${insertion.after} / ${key}.`);
+      }
+      matchedAnchors.add(key);
+      const sourceHeadings = headings;
+      headings = [];
+      for (const added of insertion.verses) {
+        const number = /^(\d+)(?:[a-z][a-z0-9]*)?$/iu.exec(added.label);
+        if (!number || !Number.isSafeInteger(Number(number[1])) || Number(number[1]) < 1 ||
+            !added.text || added.text !== added.text.replace(/\s+/gu, ' ').trim()) {
+          throw new Error('Invalid Greek verse insertion.');
+        }
+        register(keyFor(added.label));
+        pushVerse(added.label, Number(number[1]), added.text);
+      }
+      headings = sourceHeadings;
+    };
     const pushSourceVerse = (label: string, verse: number, text: string) => {
-      const keyFor = (value: string) => chapterLabel ? `${chapterLabel}:${value}` : value;
       let key = keyFor(label);
       if (relabels.length && previousSourceKey !== undefined) {
         const relabel = relabelMap.get(`${previousSourceKey}\0${key}`);
@@ -206,30 +231,8 @@ export function sweteDocumentToChapters(
           key = keyFor(label);
         }
       }
-      const register = (value: string) => {
-        if (usedKeys.has(value)) throw new Error(`Duplicate Greek verse key: ${value}.`);
-        usedKeys.add(value);
-      };
       if (insertions.length || relabels.length) {
-        const insertion = beforeAnchors.get(key);
-        if (insertion) {
-          if (previousSourceKey !== insertion.after) {
-            throw new Error(`Missing or stale Greek insertion anchors: ${insertion.after} / ${key}.`);
-          }
-          matchedAnchors.add(key);
-          const sourceHeadings = headings;
-          headings = [];
-          for (const added of insertion.verses) {
-            const number = /^(\d+)(?:[a-z][a-z0-9]*)?$/iu.exec(added.label);
-            if (!number || !Number.isSafeInteger(Number(number[1])) || Number(number[1]) < 1 ||
-                !added.text || added.text !== added.text.replace(/\s+/gu, ' ').trim()) {
-              throw new Error('Invalid Greek verse insertion.');
-            }
-            register(keyFor(added.label));
-            pushVerse(added.label, Number(number[1]), added.text);
-          }
-          headings = sourceHeadings;
-        }
+        insertBefore(key);
         register(key);
       }
       pushVerse(label, verse, text);
@@ -272,6 +275,7 @@ export function sweteDocumentToChapters(
         }
       }
     }
+    insertBefore(keyFor('end'));
     if (!verses.length) throw new Error(`Missing Greek verses for ${book.name} ${chapter}.`);
     return { ...identity, chapterLabel, sourceId: LXX_SOURCE, verses };
   });

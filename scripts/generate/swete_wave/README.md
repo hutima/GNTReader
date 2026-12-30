@@ -45,6 +45,7 @@ python3 -B $T/review.py fix 012_v00 accept 20 35   # change a verdict (accept|re
 python3 -B $T/review.py fix 012_v00 set 20 'TEXT'   # accept with corrected wording when the witness has a typo
 python3 -B $T/review.py stray 012            # verses the planner skipped (lettered, renumbered, accent-only slips). Code accepts the
 #   obvious ones (012_va). Workers answer 012_vs if it exists; then audit it too.
+python3 -B $T/tidy_stray.py 012               # after 012_vs is answered: fixes the mistakes workers make on these by rule
 python3 -B $T/review.py hand 012 14:27 'FULL VERSE'   # badly damaged or empty verses, e.g. ones holding only a chapter numeral
 python3 -B $T/review.py finish 012           # appends accepted edits to swete-plans/012-resolved.json
 python3 -B $T/attest.py 012                  # review every flagged edit against the full verse
