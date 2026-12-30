@@ -19,7 +19,7 @@ These instructions apply to every agent runtime. The user switches between Claud
 - **Status below is generated** by `scripts/generate/swete_wave/ledger.py`. Do not edit it by hand.
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T07:15Z. 40/57 LXX books compiled (473,927 words).
+Updated 2026-12-30T07:21Z. 40/57 LXX books compiled (473,927 words).
 
 1. Compiled books still needing text fixes: `001`, `002`, `003`, `004`, `005`, `006`, `008`, `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035`
 2. Base text, morphology and gloss fixes pending: `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059`
