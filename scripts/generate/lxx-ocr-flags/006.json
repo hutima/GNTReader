@@ -889,5 +889,509 @@
     "suggest": "αὐτῶν",
     "note": "Missing initial alpha.",
     "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 372,
+    "chapterLabel": "11",
+    "w": 4,
+    "surface": "ἐνπωέον",
+    "suggest": "ἔμψυχον",
+    "note": "Corrupt form; context suggests a living thing.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 372,
+    "chapterLabel": "11",
+    "w": 17,
+    "surface": "ἐνπνέον",
+    "suggest": "ἔμπνεον",
+    "note": "Incorrect consonant assimilation.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 374,
+    "chapterLabel": "11",
+    "w": 13,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 375,
+    "chapterLabel": "11",
+    "w": 6,
+    "surface": "σμένας",
+    "suggest": "οὔσας",
+    "note": "Corrupt participial form.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 378,
+    "chapterLabel": "11",
+    "w": 16,
+    "surface": "ἕλ’",
+    "suggest": "ἕν",
+    "note": "Corrupt numeral in οὐδὲ ἕν.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 378,
+    "chapterLabel": "11",
+    "w": 17,
+    "surface": "ἐνπνέον",
+    "suggest": "ἔμπνεον",
+    "note": "Incorrect consonant assimilation.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 379,
+    "chapterLabel": "11",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 379,
+    "chapterLabel": "11",
+    "w": 14,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 380,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "πόντων",
+    "suggest": "πάντων",
+    "note": "Vowel misread.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 380,
+    "chapterLabel": "11",
+    "w": 6,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 381,
+    "chapterLabel": "11",
+    "w": 9,
+    "surface": "πασαν",
+    "suggest": "πᾶσαν",
+    "note": "Missing accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 381,
+    "chapterLabel": "11",
+    "w": 36,
+    "surface": "ὃ",
+    "suggest": "ἣ",
+    "note": "Relative pronoun appears to refer to the feminine geographical region.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 382,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "πόντος",
+    "suggest": "πάντας",
+    "note": "Expected accusative plural modifier of βασιλεῖς.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 385,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "ἐλάβοσαν",
+    "suggest": "ἔλαβον",
+    "note": "Nonstandard aorist ending.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 385,
+    "chapterLabel": "11",
+    "w": 9,
+    "surface": "κατιαὐτῶν",
+    "suggest": "κατ' αὐτῶν",
+    "note": "Merged words and incorrect vowel.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 385,
+    "chapterLabel": "11",
+    "w": 18,
+    "surface": "ιν",
+    "suggest": "ἂν",
+    "note": "Corrupt particle between ἵνα and ὅπως.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 387,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "ἑ",
+    "suggest": "ἔλαβεν",
+    "note": "Apparently truncated verb.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 392,
+    "chapterLabel": "12",
+    "w": 12,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 393,
+    "chapterLabel": "12",
+    "w": 6,
+    "surface": "ὂς",
+    "suggest": "ὃς",
+    "note": "Incorrect accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 398,
+    "chapterLabel": "12",
+    "w": 19,
+    "surface": "πα",
+    "suggest": "παρὰ",
+    "note": "Apparently truncated preposition.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 398,
+    "chapterLabel": "12",
+    "w": 20,
+    "surface": "ἁ",
+    "suggest": "τὴν",
+    "note": "Corrupt article before θάλασσαν.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 398,
+    "chapterLabel": "12",
+    "w": 34,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 399,
+    "chapterLabel": "12",
+    "w": 42,
+    "surface": "Ἀταφόυτ",
+    "suggest": "Ἀταφούτ",
+    "note": "Accent placement on diphthong.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 402,
+    "chapterLabel": "13",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 403,
+    "chapterLabel": "13",
+    "w": 5,
+    "surface": "καταλελιμμενη",
+    "suggest": "καταλελειμμένη",
+    "note": "Incorrect perfect stem spelling and missing accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 408,
+    "chapterLabel": "13",
+    "w": 20,
+    "surface": "Ἰαραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing sigma in proper name.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 410,
+    "chapterLabel": "13",
+    "w": 8,
+    "surface": "νομία",
+    "suggest": "νομίᾳ",
+    "note": "Missing iota subscript in dative.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 415,
+    "chapterLabel": "13",
+    "w": 5,
+    "surface": "το",
+    "suggest": "τὰ",
+    "note": "Article agreement with ὅρια.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 415,
+    "chapterLabel": "13",
+    "w": 8,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 417,
+    "chapterLabel": "13",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 424,
+    "chapterLabel": "13",
+    "w": 5,
+    "surface": "δρία",
+    "suggest": "ὅρια",
+    "note": "Corrupt word for boundaries.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 425,
+    "chapterLabel": "13",
+    "w": 7,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 425,
+    "chapterLabel": "13",
+    "w": 32,
+    "surface": "ἁ",
+    "suggest": "καὶ",
+    "note": "Corrupt conjunction before Σεραδά.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 425,
+    "chapterLabel": "13",
+    "w": 35,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 426,
+    "chapterLabel": "13",
+    "w": 2,
+    "surface": "πόσας",
+    "suggest": "πάσας",
+    "note": "Vowel misread.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 426,
+    "chapterLabel": "13",
+    "w": 24,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 426,
+    "chapterLabel": "13",
+    "w": 27,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 426,
+    "chapterLabel": "13",
+    "w": 36,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 436,
+    "chapterLabel": "13",
+    "w": 4,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 438,
+    "chapterLabel": "13",
+    "w": 26,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 441,
+    "chapterLabel": "14",
+    "w": 8,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 443,
+    "chapterLabel": "14",
+    "w": 10,
+    "surface": "ἁλλ’",
+    "suggest": "ἀλλ’",
+    "note": "Incorrect breathing.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 445,
+    "chapterLabel": "14",
+    "w": 2,
+    "surface": "προσήληθοσαν",
+    "suggest": "προσήλθοσαν",
+    "note": "Extra eta in aorist form.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 448,
+    "chapterLabel": "14",
+    "w": 15,
+    "surface": "ἵστα",
+    "suggest": "ἔσται",
+    "note": "Corrupt verb in context of the land belonging to descendants.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 455,
+    "chapterLabel": "14",
+    "w": 24,
+    "surface": "προστάτματι",
+    "suggest": "προστάγματι",
+    "note": "Incorrect consonant in dative of πρόσταγμα.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 455,
+    "chapterLabel": "14",
+    "w": 25,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Initial letter misread.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 459,
+    "chapterLabel": "15",
+    "w": 4,
+    "surface": "ὃρια",
+    "suggest": "ὅρια",
+    "note": "Incorrect accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 462,
+    "chapterLabel": "15",
+    "w": 4,
+    "surface": "ὃρια",
+    "suggest": "ὅρια",
+    "note": "Incorrect accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 464,
+    "chapterLabel": "15",
+    "w": 3,
+    "surface": "ὃρια",
+    "suggest": "ὅρια",
+    "note": "Incorrect accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 465,
+    "chapterLabel": "15",
+    "w": 17,
+    "surface": "προσβάσεως᾿",
+    "suggest": "προσβάσεως",
+    "note": "Stray apostrophe.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 465,
+    "chapterLabel": "15",
+    "w": 31,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 467,
+    "chapterLabel": "15",
+    "w": 4,
+    "surface": "ὃριον",
+    "suggest": "ὅριον",
+    "note": "Incorrect accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 469,
+    "chapterLabel": "15",
+    "w": 18,
+    "surface": "ὃρια",
+    "suggest": "ὅρια",
+    "note": "Incorrect accent.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 469,
+    "chapterLabel": "15",
+    "w": 23,
+    "surface": "ἑ",
+    "suggest": "ἐ",
+    "note": "First fragment of ἐπὶ.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 469,
+    "chapterLabel": "15",
+    "w": 24,
+    "surface": "πὶ",
+    "suggest": "ἐπὶ",
+    "note": "Second fragment of split preposition.",
+    "batchId": "006_b0003"
+  },
+  {
+    "sentenceId": 469,
+    "chapterLabel": "15",
+    "w": 25,
+    "surface": "λέμνα",
+    "suggest": "Λεμνὰ",
+    "note": "Proper name capitalization and accent.",
+    "batchId": "006_b0003"
   }
 ]
