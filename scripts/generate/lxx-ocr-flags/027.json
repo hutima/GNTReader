@@ -61,5 +61,86 @@
     "suggest": "Κύριε",
     "note": "Nonstandard accent combination.",
     "batchId": "027_b0001"
+  },
+  {
+    "sentenceId": 627,
+    "chapterLabel": "31",
+    "w": 16,
+    "surface": "ἐνπαγῆναι",
+    "suggest": "ἐμπαγῆναι",
+    "note": "Assimilation of ἐν- before π.",
+    "batchId": "027_b0003"
+  },
+  {
+    "sentenceId": 637,
+    "chapterLabel": "31",
+    "w": 4,
+    "surface": "συνβιβῶ",
+    "suggest": "συμβιβῶ",
+    "note": "Assimilation of συν- before β.",
+    "batchId": "027_b0003"
+  },
+  {
+    "sentenceId": 756,
+    "chapterLabel": "36",
+    "w": 5,
+    "surface": "ἐνκατάλιπε",
+    "suggest": "ἐγκατάλιπε",
+    "note": "Assimilation of ἐν- before κ.",
+    "batchId": "027_b0003"
+  },
+  {
+    "sentenceId": 774,
+    "chapterLabel": "36",
+    "w": 8,
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "note": "Expected aorist of ὁράω.",
+    "batchId": "027_b0003"
+  },
+  {
+    "sentenceId": 774,
+    "chapterLabel": "36",
+    "w": 10,
+    "surface": "ἐνκαταλελιμμένον",
+    "suggest": "ἐγκαταλελιμμένον",
+    "note": "Assimilation of ἐν- before κ.",
+    "batchId": "027_b0003"
+  },
+  {
+    "sentenceId": 777,
+    "chapterLabel": "36",
+    "w": 7,
+    "surface": "ἐνκαταλείψει",
+    "suggest": "ἐγκαταλείψει",
+    "note": "Assimilation of ἐν- before κ.",
+    "batchId": "027_b0003"
+  },
+  {
+    "sentenceId": 783,
+    "chapterLabel": "36",
+    "w": 6,
+    "surface": "ἐνκαταλίπῃ",
+    "suggest": "ἐγκαταλίπῃ",
+    "note": "Assimilation of ἐν- before κ.",
+    "batchId": "027_b0003"
+  },
+  {
+    "sentenceId": 788,
+    "chapterLabel": "36",
+    "w": 8,
+    "surface": "ἐνκατάλιμμα",
+    "suggest": "ἐγκατάλιμμα",
+    "note": "Assimilation of ἐν- before κ.",
+    "batchId": "027_b0003"
+  },
+  {
+    "sentenceId": 789,
+    "chapterLabel": "36",
+    "w": 9,
+    "surface": "ἐνκαταλίμματα",
+    "suggest": "ἐγκαταλίμματα",
+    "note": "Assimilation of ἐν- before κ.",
+    "batchId": "027_b0003"
   }
 ]

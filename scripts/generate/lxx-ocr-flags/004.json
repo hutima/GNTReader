@@ -1,0 +1,272 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 11,
+    "surface": "ῇ",
+    "suggest": "τῇ",
+    "note": "Missing article initial.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 24,
+    "chapterLabel": "1",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 25,
+    "chapterLabel": "1",
+    "w": 16,
+    "surface": "ὁ",
+    "suggest": "ὀνομάτων",
+    "note": "Contextual omission of ὀνομάτων in the recurring formula κατὰ ἀριθμὸν ὀνομάτων αὐτῶν.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 25,
+    "chapterLabel": "1",
+    "w": 24,
+    "surface": "εἰκο",
+    "suggest": "εἰκοσαετοῦς",
+    "note": "Truncated word.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 26,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "ἑπίσκεψις",
+    "suggest": "ἐπίσκεψις",
+    "note": "Incorrect initial breathing.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 35,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "υἱοὶς",
+    "suggest": "υἱοῖς",
+    "note": "Incorrect accentuation of dative plural.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 37,
+    "chapterLabel": "1",
+    "w": 5,
+    "surface": "αυγγενίας",
+    "suggest": "συγγενίας",
+    "note": "Initial letters corrupted.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 39,
+    "chapterLabel": "1",
+    "w": 13,
+    "surface": "σὐτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Corrupted pronoun.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 41,
+    "chapterLabel": "1",
+    "w": 5,
+    "surface": "αυγγενίας",
+    "suggest": "συγγενίας",
+    "note": "Initial letters corrupted.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "1",
+    "w": 31,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 50,
+    "chapterLabel": "1",
+    "w": 5,
+    "surface": "Δευείτας",
+    "suggest": "Λευείτας",
+    "note": "Initial Δ misread for Λ.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 60,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "παρεμβα",
+    "suggest": "παρεμβαλόντες",
+    "note": "First portion of split word.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 64,
+    "chapterLabel": "2",
+    "w": 15,
+    "surface": "χαιλών",
+    "suggest": "Χαιλών",
+    "note": "Proper name requires initial capital.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "ἐξαροῦ",
+    "suggest": "ἐξαροῦσιν",
+    "note": "First portion of split word.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 75,
+    "chapterLabel": "2",
+    "w": 9,
+    "surface": "παρεμ",
+    "suggest": "παρεμβολὴ",
+    "note": "First portion of split word.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 78,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "μένοι",
+    "suggest": "ἐπεσκεμμένοι",
+    "note": "Truncated participle in recurring census formula.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 80,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "οὐτοῦ",
+    "suggest": "αὐτοῦ",
+    "note": "Corrupted possessive pronoun.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 81,
+    "chapterLabel": "2",
+    "w": 15,
+    "surface": "Γσδεωνεί",
+    "suggest": "Γεδεωνεί",
+    "note": "σ misread for ε.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 82,
+    "chapterLabel": "2",
+    "w": 9,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "ο misread for α.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 85,
+    "chapterLabel": "2",
+    "w": 9,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "ο misread for α.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 85,
+    "chapterLabel": "2",
+    "w": 11,
+    "surface": "ὄρχων",
+    "suggest": "ἄρχων",
+    "note": "Incorrect initial vowel.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 87,
+    "chapterLabel": "2",
+    "w": 11,
+    "surface": "τόν",
+    "suggest": "τῶν",
+    "note": "Accusative article misread in genitive phrase τῶν υἱῶν.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 94,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "ἐπίκατ’",
+    "suggest": "ἐπίσκεψις",
+    "note": "Corrupted census noun across words 3–4.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 94,
+    "chapterLabel": "2",
+    "w": 5,
+    "surface": "τὼν",
+    "suggest": "τῶν",
+    "note": "Incorrect circumflex accent.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "ἐπίὺν",
+    "suggest": "ἐπίσκεψις",
+    "note": "Corrupted census noun.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 97,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "συνέτφαξν",
+    "suggest": "συνέταξεν",
+    "note": "Corrupted verb form.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 100,
+    "chapterLabel": "3",
+    "w": 5,
+    "surface": "τόν",
+    "suggest": "τῶν",
+    "note": "Incorrect article in genitive plural τῶν υἱῶν.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 132,
+    "chapterLabel": "3",
+    "w": 13,
+    "surface": "ἐπί",
+    "suggest": "ἐπίσκεψις",
+    "note": "First portion of split word continued in S133.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 137,
+    "chapterLabel": "3",
+    "w": 20,
+    "surface": "καὶτὸ",
+    "suggest": "καὶ τὸ",
+    "note": "Merged conjunction and article.",
+    "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 149,
+    "chapterLabel": "3",
+    "w": 3,
+    "surface": "ἲς",
+    "suggest": "καὶ",
+    "note": "Corrupted conjunction.",
+    "batchId": "004_b0000"
+  }
+]
