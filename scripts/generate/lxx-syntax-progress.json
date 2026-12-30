@@ -122,9 +122,9 @@
     },
     "session_2026_12_29_luna": {
       "words": 225797,
-      "total_tokens": 26429994,
-      "input_tokens": 24663657,
-      "output_tokens": 1671808,
+      "total_tokens": 29150350,
+      "input_tokens": 27345415,
+      "output_tokens": 1710406,
       "unclassified": 94529,
       "retries": 177,
       "fallbacks": 64,
@@ -7235,47 +7235,19 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 26429994,
+    "tokens_spent": 29150350,
     "status": "Swete comparison",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
       "ocr": 2
     },
-    "active_workers": [
-      {
-        "worker": "gaps",
-        "task": "Implement swete_gaps.py and test_swete_gaps.py to classify and recover missing spans and unresolved coverage across 57 reader works deterministically from local .generate-cache/lxx-syntax/swete-audit/NNN.json reports (being populated). Distinguish missing verses versus splits/merges using high similarity concatenated windows between anchors, handle long gaps with conservative local alignment. Exclude ambiguous duplicates. Run on available reports. Report concise actual counts. Never infer Greek or apply changes.",
-        "batch": "swete-gaps",
-        "owner": "codex-78265-7d3779",
-        "started": "2026-12-30T03:39:16+00:00",
-        "status": "running",
-        "model": "gpt-6-luna"
-      },
-      {
-        "worker": "quality",
-        "task": "Implement swete_verify.py and test_swete_verify.py to validate end-to-end integrity after book regeneration against prior inputs/chunks, full verse/sentence/chunk/token positions, morphology, gloss availability, syntactic roles and compiled fingerprints for all works. Read-only CLI. Run on Ruth including backup in .generate-cache/lxx-syntax/swete-backup/010 and current data, and 013/014 where feasible. Flag gaps without fabricating data. Concise aggregate tool outputs.",
-        "batch": "swete-quality",
-        "owner": "codex-78265-7d3779",
-        "started": "2026-12-30T03:39:16+00:00",
-        "status": "running",
-        "model": "gpt-6-luna"
-      },
-      {
-        "worker": "repairs",
-        "task": "Implement swete_repairs.py tests test_swete_repairs.py general deterministic generation of validated sequential manifest pairs from agreed Jasinski and Wong readings. Inputs: function plan(export, jasinski, wong, prior) returning tuple (pairs, unresolved), export = swete/NNN.json, jasinski and wong are reader verse->text dicts for aligned witnesses, prior is corrections dict from ocr-review/NNN-corrections.json. Preserve verified edits, typography, apostrophes, opening, punctuation. Validate prior fixes in order only when confirmed. Detect ALL remaining word differences (incl omissions) on prior results and repair unambiguous mutually supported word replacements incl accents and breathings with unique exact context. Use Jasinski as source CC BY-SA, Wong only comparison. Record rejected/ambiguous, never silently overwrite, test real Joel incl 1:15 (both forms ταλαιπωρία and ταλαιπωρίας printed confirmed, use unique contexts), and Obadiah. Do not send entire books to model. No root writes.",
-        "batch": "swete-repairs",
-        "owner": "codex-78265-7d3779",
-        "started": "2026-12-30T03:39:16+00:00",
-        "status": "running",
-        "model": "gpt-6-luna"
-      }
-    ],
-    "orchestrator": "codex-78265-7d3779",
-    "updated_utc": "2026-12-30T03:39:16+00:00",
+    "active_workers": [],
+    "orchestrator": "codex-80759-44e55e",
+    "updated_utc": "2026-12-30T03:47:53+00:00",
     "stage": "Swete",
     "next_batches": {
-      "swete": "Resolve Joel and prepare 039_b0000. Check all 57 including compiled works. Prefer sensible source readings, no speculative OCR if comparison suffices. Consult print only if neither reading makes sense."
+      "swete": "Tag 039, 040, 045. Check insertion integration for 012 and 027."
     },
     "in_progress_tokens": 0,
     "paused": false
@@ -7320,7 +7292,7 @@
       "039"
     ],
     "flags_reviewed": 9127,
-    "corrections_applied": 2356,
+    "corrections_applied": 2478,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
     "remaining_unreviewed_flags": {
@@ -7359,13 +7331,15 @@
       "037": 0,
       "011": 340,
       "038": 7,
-      "039": 0
+      "039": 0,
+      "040": 0,
+      "045": 0
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
       "014": 187
     },
-    "status": "Candidate verses pending application tracked separately from post-OCR retagging. Pre-syntax corrections applied through 038.",
+    "status": "Application and retagging separate. See swete.regenerated for new books and evidence.",
     "review_counts": {
       "015": {
         "fix": 330,
@@ -7516,10 +7490,6 @@
       },
       "037": {
         "fix": 4
-      },
-      "039": {
-        "fix": 39,
-        "keep": 6
       }
     },
     "prior_review_budget_cap": 500000,
@@ -7725,10 +7695,6 @@
       },
       "038": {
         "verses": 34,
-        "rejected": 0
-      },
-      "039": {
-        "verses": 28,
         "rejected": 0
       }
     },
@@ -8051,6 +8017,33 @@
           "keep": 5
         },
         "post_tag_flags": 7
+      },
+      "039": {
+        "words": 1573,
+        "batches": 1,
+        "applied": 67,
+        "verses": 47,
+        "rejected": 0,
+        "review_counts": {
+          "fix": 39,
+          "keep": 6
+        }
+      },
+      "040": {
+        "words": 456,
+        "batches": 1,
+        "applied": 17,
+        "verses": 11,
+        "rejected": 0,
+        "review_counts": {}
+      },
+      "045": {
+        "words": 948,
+        "batches": 1,
+        "applied": 38,
+        "verses": 23,
+        "rejected": 0,
+        "review_counts": {}
       }
     },
     "pending_application_verses": {
@@ -8082,8 +8075,7 @@
       "035": 5,
       "036": 1,
       "010": 31,
-      "037": 4,
-      "039": 28
+      "037": 4
     },
     "jasinski_comparison": {
       "editor": "Christoph Jasinski",
@@ -8489,7 +8481,7 @@
         "047"
       ],
       "est_batches": 10,
-      "est_words": 12580
+      "est_words": 12581
     },
     {
       "works": [
@@ -8623,10 +8615,73 @@
         "reasoning_output_tokens": 1576,
         "total_tokens": 392252,
         "exit": 0
+      },
+      "gaps": {
+        "input_tokens": 262851,
+        "cached_input_tokens": 238301,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4943,
+        "reasoning_output_tokens": 580,
+        "total_tokens": 267794,
+        "exit": 0
+      },
+      "quality": {
+        "input_tokens": 778831,
+        "cached_input_tokens": 742147,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 10358,
+        "reasoning_output_tokens": 1691,
+        "total_tokens": 789189,
+        "exit": 0
+      },
+      "repairs": {
+        "input_tokens": 979145,
+        "cached_input_tokens": 948932,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 12254,
+        "reasoning_output_tokens": 3461,
+        "total_tokens": 991399,
+        "exit": 0
+      },
+      "morph2": {
+        "input_tokens": 18587,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 435,
+        "reasoning_output_tokens": 72,
+        "total_tokens": 19022,
+        "exit": 0
+      },
+      "passage": {
+        "input_tokens": 245371,
+        "cached_input_tokens": 221114,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4190,
+        "reasoning_output_tokens": 919,
+        "total_tokens": 249561,
+        "exit": 0
+      },
+      "pilot": {
+        "input_tokens": 381310,
+        "cached_input_tokens": 360005,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6104,
+        "reasoning_output_tokens": 1157,
+        "total_tokens": 387414,
+        "exit": 0
+      },
+      "boundary": {
+        "input_tokens": 15663,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 314,
+        "reasoning_output_tokens": 100,
+        "total_tokens": 15977,
+        "exit": 0
       }
     },
-    "comparison": "Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 37/57 compiled, 469,676 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 possible missing verse labels, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 pending. Retag backlog 013 (106) and 014 (187).",
-    "next": "Resolve Joel and prepare 039_b0000. Check all 57 including compiled works. Prefer sensible source readings, no speculative OCR if comparison suffices. Consult print only if neither reading makes sense.",
+    "comparison": "Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 37/57 compiled, 469,676 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Resolve verse boundaries before inserting. Reordered 004/006 and 057 3:77 present. Reference policy — Bible Hub Swete is canonical for readings. Compare its Wong source locally, verify disputed boundaries against Bible Hub. Avoid PDF scans. Use Luna for checks. Preserve provenance and reader numbering.",
+    "next": "Tag 039, 040, 045. Check insertion integration for 012 and 027.",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -8671,6 +8726,71 @@
       "jasinski_possible_missing_verses": 0,
       "agreement": 3,
       "duplicate_reader": 3
-    }
+    },
+    "gaps": {
+      "wong_split_merge": 119,
+      "jasinski_split_merge": 3,
+      "wong_missing_candidate_spans": 8,
+      "wong_missing_candidate_labels": 23,
+      "unresolved_wong_spans": 773,
+      "unresolved_jasinski_spans": 42
+    },
+    "missing_verse_investigation": {
+      "027": "118:28–35 absent in XML (jumps 27 to 36), print pp. 377–378",
+      "012": "Bible Hub 2 Samuel 23:30 present unlike print I p665. Restore before 31 excluding internal bracketed number, per boundary worker.",
+      "004,006": "reordered labels present",
+      "030": "duplicate label quarantine",
+      "057": "3:77 present"
+    },
+    "regenerated": {
+      "039": {
+        "words": 1573,
+        "batches": 1,
+        "applied": 67,
+        "verses": 47,
+        "rejected": 0,
+        "review_counts": {
+          "fix": 39,
+          "keep": 6
+        }
+      },
+      "040": {
+        "words": 456,
+        "batches": 1,
+        "applied": 17,
+        "verses": 11,
+        "rejected": 0,
+        "review_counts": {}
+      },
+      "045": {
+        "words": 948,
+        "batches": 1,
+        "applied": 38,
+        "verses": 23,
+        "rejected": 0,
+        "review_counts": {}
+      }
+    },
+    "evidence": {
+      "039": "Jasinski DONE b54817435e4de153d045fd418385843b1bc716fa CC BY-SA 4.0, compared locally with Wong 1d3efc3c63bd384a4f3f07ed37eef54b0d45ac33. Prior OCR candidates rechecked. Retain opening typography. 1:11 ὑπὲρ (printed vol III p.39), 3:5 ὧν per Jasinski. 3:16 retain δὲ. 1:15 both overlapping forms confirmed printed p.39, https://archive.org/details/oldtestgreek00unknuoft/page/39 .",
+      "040": "Jasinski DONE b54817435e4de153d045fd418385843b1bc716fa CC BY-SA 4.0, compared locally with Wong 1d3efc3c63bd384a4f3f07ed37eef54b0d45ac33. Prior OCR candidates rechecked. Restore opening two words as a sentence, following Jasinski and Wong with reader capitalization. Damaged XML paragraph ΡΑΣΙΣ Ὀβδειού. precedes verse 1 and was omitted from reader.",
+      "045": "Jasinski DONE b54817435e4de153d045fd418385843b1bc716fa CC BY-SA 4.0, compared locally with Wong 1d3efc3c63bd384a4f3f07ed37eef54b0d45ac33. Prior OCR candidates rechecked. Preserve opening capitalization and parenthetical alternate number. Jasinski 1:9 breathing and 2:4 joined line-break name."
+    },
+    "reference_policy": "Bible Hub Swete is canonical for readings. Compare its Wong source locally, verify disputed boundaries against Bible Hub. Avoid PDF scans. Use Luna for checks. Preserve provenance and reader numbering.",
+    "boundary_checks": [
+      {
+        "work": "012",
+        "safe": true,
+        "reason": "Bible Hub canonical alignment supports assigning the entire supplied Wong excerpt to 23:30. The internal [31] is a source numbering marker. The separate 23:31 begins Ἀσβὼθ. Printed Swete I p665 does not independently establish this boundary.",
+        "numberHandling": "Exclude [31] from lexical tokens. Preserve it as source metadata if needed. Keep the separate 23:31 anchor once. Boundary confidence high under the stipulated canonical source."
+      },
+      {
+        "work": "027",
+        "safe": true,
+        "reason": "The eight supplied verses align consecutively between 118:27 and 118:36. Bible Hub Psalm 119 corresponds to reader Psalm 118. Printed Swete II p377 corroborates verses 28–35.",
+        "numberHandling": "Map Psalm 119:28–35 to reader 118:28–35, retaining verse numbers. No duplication or reconstruction. Boundary confidence high."
+      }
+    ],
+    "morphology": "All seven unannotated words in 039/040/045 supplied. Reviewed ὑπερχυθήσονται under existing ὑπερχέω."
   }
 }

@@ -1,0 +1,407 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "Λογος",
+    "suggest": "Λόγος"
+  },
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Missing breathing and accent.",
+    "w": 2,
+    "surface": "ος",
+    "suggest": "ὃς"
+  },
+  {
+    "sentenceId": 7,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Word split across indices 4–5.",
+    "w": 4,
+    "surface": "πί",
+    "suggest": "πίνοντες"
+  },
+  {
+    "sentenceId": 7,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Continuation of split word.",
+    "w": 5,
+    "surface": "νοντες",
+    "suggest": "πίνοντες"
+  },
+  {
+    "sentenceId": 9,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Accusative ending corrupted.",
+    "w": 3,
+    "surface": "ἄμπελόυ",
+    "suggest": "ἄμπελόν"
+  },
+  {
+    "sentenceId": 9,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Assimilated prefix.",
+    "w": 12,
+    "surface": "συνκλασμόν",
+    "suggest": "συγκλασμόν"
+  },
+  {
+    "sentenceId": 11,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Final ν misread as υ.",
+    "w": 9,
+    "surface": "τὸυ",
+    "suggest": "τὸν"
+  },
+  {
+    "sentenceId": 11,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Accusative adjective expected.",
+    "w": 13,
+    "surface": "παρθενικοῦ",
+    "suggest": "παρθενικόν"
+  },
+  {
+    "sentenceId": 12,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Two words merged.",
+    "w": 1,
+    "surface": "ἐξῆρταιθυσία",
+    "suggest": "ἐξῆρται θυσία"
+  },
+  {
+    "sentenceId": 12,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Incorrect breathing.",
+    "w": 5,
+    "surface": "οἵκου",
+    "suggest": "οἴκου"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Incorrect vowel in perfect stem.",
+    "w": 2,
+    "surface": "τεταλαιπόρηκεν",
+    "suggest": "τεταλαιπώρηκεν"
+  },
+  {
+    "sentenceId": 19,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Initial θ misread.",
+    "w": 9,
+    "surface": "ἡυσιαστηρίῳ",
+    "suggest": "θυσιαστηρίῳ"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Incorrect breathing.",
+    "w": 10,
+    "surface": "οἵκου",
+    "suggest": "οἴκου"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Initial ν misread as υ.",
+    "w": 2,
+    "surface": "υηστείαν",
+    "suggest": "νηστείαν"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Extraneous α.",
+    "w": 30,
+    "surface": "ταλαιπαωρία",
+    "suggest": "ταλαιπωρία"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Extraneous α.",
+    "w": 32,
+    "surface": "ταλαιπαωρίας",
+    "suggest": "ταλαιπωρίας"
+  },
+  {
+    "sentenceId": 22,
+    "chapterLabel": "1",
+    "batchId": "039_b0000",
+    "note": "Incorrect breathing.",
+    "w": 8,
+    "surface": "οἵκου",
+    "suggest": "οἴκου"
+  },
+  {
+    "sentenceId": 29,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Likely intrusive ε in the place name.",
+    "w": 4,
+    "surface": "Σειών",
+    "suggest": "Σιών"
+  },
+  {
+    "sentenceId": 34,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Missing breathing.",
+    "w": 14,
+    "surface": "αφανισμοῦ",
+    "suggest": "ἀφανισμοῦ"
+  },
+  {
+    "sentenceId": 35,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Extraneous initial article or merged text.",
+    "w": 1,
+    "surface": "ὁὡς",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 37,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Extraneous α.",
+    "w": 7,
+    "surface": "πρόσαωπον",
+    "suggest": "πρόσωπον"
+  },
+  {
+    "sentenceId": 38,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Incorrect accent.",
+    "w": 1,
+    "surface": "ὼς",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 45,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Extraneous α in adjective.",
+    "w": 43,
+    "surface": "ἐλεήμαων",
+    "suggest": "ἐλεήμων"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Corrupted aorist subjunctive of λέγω.",
+    "w": 34,
+    "surface": "εἵπαωσιν",
+    "suggest": "εἴπωσιν"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Initial Π misread as Ι.",
+    "w": 38,
+    "surface": "Ιοῦ",
+    "suggest": "Ποῦ"
+  },
+  {
+    "sentenceId": 55,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Incorrect vowel and accentuation.",
+    "w": 24,
+    "surface": "πρόιμον",
+    "suggest": "πρώϊμον"
+  },
+  {
+    "sentenceId": 55,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Incorrect breathing.",
+    "w": 35,
+    "surface": "ὐπερχυθήσονται",
+    "suggest": "ὑπερχυθήσονται"
+  },
+  {
+    "sentenceId": 59,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "ν misread as υ.",
+    "w": 31,
+    "surface": "νεαυίσκοι",
+    "suggest": "νεανίσκοι"
+  },
+  {
+    "sentenceId": 62,
+    "chapterLabel": "2",
+    "batchId": "039_b0000",
+    "note": "Incorrect accent.",
+    "w": 10,
+    "surface": "αἵμα",
+    "suggest": "αἷμα"
+  },
+  {
+    "sentenceId": 66,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Initial Τ misread as Ι.",
+    "w": 5,
+    "surface": "Ἰύρος",
+    "suggest": "Τύρος"
+  },
+  {
+    "sentenceId": 66,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Extraneous ε.",
+    "w": 10,
+    "surface": "Γαλειλαία",
+    "suggest": "Γαλιλαία"
+  },
+  {
+    "sentenceId": 69,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Incorrect breathing and final ν misread as υ.",
+    "w": 13,
+    "surface": "Ἐλλήνωυ",
+    "suggest": "Ἑλλήνων"
+  },
+  {
+    "sentenceId": 71,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "ν misread as υ.",
+    "w": 3,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 71,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Final ν misread as υ; accusative singular expected.",
+    "w": 7,
+    "surface": "πόλεμου",
+    "suggest": "πόλεμον"
+  },
+  {
+    "sentenceId": 71,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "ν misread as υ.",
+    "w": 14,
+    "surface": "ἀναβαίυετε",
+    "suggest": "ἀναβαίνετε"
+  },
+  {
+    "sentenceId": 71,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Initial ῥ misread as ό.",
+    "w": 23,
+    "surface": "όομφαίας",
+    "suggest": "ῥομφαίας"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "ν misread as υ.",
+    "w": 2,
+    "surface": "ἀυαβαινέτωσαν",
+    "suggest": "ἀναβαινέτωσαν"
+  },
+  {
+    "sentenceId": 77,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "ν misread as υ.",
+    "w": 5,
+    "surface": "πεπλήθυυται",
+    "suggest": "πεπλήθυνται"
+  },
+  {
+    "sentenceId": 79,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Final ν misread as υ.",
+    "w": 12,
+    "surface": "αὐτῶυ",
+    "suggest": "αὐτῶν"
+  },
+  {
+    "sentenceId": 82,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "ν misread as υ.",
+    "w": 11,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 84,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "ν misread as υ.",
+    "w": 3,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 84,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Initial ῥ misread as ό.",
+    "w": 14,
+    "surface": "όυήσονται",
+    "suggest": "ῥυήσονται"
+  },
+  {
+    "sentenceId": 84,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Initial ῥ misread.",
+    "w": 21,
+    "surface": "ὸυήσονται",
+    "suggest": "ῥυήσονται"
+  },
+  {
+    "sentenceId": 84,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Incorrect breathing.",
+    "w": 26,
+    "surface": "οἵκου",
+    "suggest": "οἴκου"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "3",
+    "batchId": "039_b0000",
+    "note": "Accent and breathing corrupted.",
+    "w": 2,
+    "surface": "δἐ",
+    "suggest": "δὲ"
+  }
+]

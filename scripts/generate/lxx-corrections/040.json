@@ -1,0 +1,24 @@
+[
+  {
+    "ref": "1:1",
+    "index": 2,
+    "word": "Ὀβδειού",
+    "annotation": [
+      "Ὀβδειού",
+      "indeclinable",
+      "propernoun"
+    ],
+    "note": "Reviewed in the corrected Swete context after witness alignment."
+  },
+  {
+    "ref": "1:12",
+    "index": 23,
+    "word": "μεγαλορημονῇς",
+    "annotation": [
+      "μεγαλορημονέω",
+      "pres subj act 2nd sg",
+      "verb"
+    ],
+    "note": "Reviewed in the corrected Swete context after witness alignment."
+  }
+]
