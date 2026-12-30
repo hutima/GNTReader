@@ -250,3 +250,10 @@ reused; supersede rather than edit destructively. Every investigation over
   src/ui/BookPicker.tsx, tests/reader-anchor.test.ts,
   tests/visible-chapter.test.tsx, docs/verification/browser-smoke.mjs
   (steps 10a-10d), FL-004 (distinct height/prepend anchor, cross-linked).
+
+## FL-009 — LXX syntax can stay missing after a data release (2026-12-30)
+
+- Status: fixed in 688cf84. Live upgrade smoke pending.
+- Cause: IndexedDB could return a chapter parsed before the syntax file existed. The service worker cache name did not invalidate that record. The reset button also left normalized chapters intact.
+- Fix: Vite embeds per-file digests. A changed book gets versioned requests and its saved chapter must match the combined stamp. Old records remain available when offline. Partial annotation loads are not persisted as current. Reset clears the chapter store.
+- Evidence: tests/lxx-cache.test.ts covers old, unversioned and current records with simulated offline requests. tests/lxx.test.ts checks the three versioned fetches. See the live upgrade steps in restart.md.

@@ -35,6 +35,8 @@ Updated 2026-12-30T21:11Z. 57/57 LXX books compiled (601,542 words).
 **Tag reuse (user decision, 2026-12-30):** keep a sentence's old syntax tags when only accents or capitals changed and its letters, punctuation and grammar data all match (`wave.py reuse`); retag every other changed sentence.
 
 
+For LXX releases, follow the cache upgrade and Pages checks in docs/restart.md (FL-009). Report push and deployment status separately.
+
 ## Verify before claiming done
 
 ```bash

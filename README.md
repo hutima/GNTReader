@@ -70,6 +70,14 @@ offline smoke checklist above against the deployed URL, and remember FL-001:
 any change to cached data shapes/URLs must bump `CORPUS_CACHE` in
 `src/sw.ts` in the same commit.
 
+### Refreshing LXX data
+
+After a successful Pages deployment, use **Check for updates**, accept **Refresh now**
+when offered, and reopen the book online. The reader refreshes changed books on demand.
+An older copy may appear offline. Use **Clear cache & reload** only as a last resort
+while online. It removes downloaded chapters and cached files, so reopen the books
+you need before going offline. A queued deployment cannot be fixed by clearing caches.
+
 ## Data sources
 
 All corpus data is CC BY 4.0 / public-domain material fetched on demand from

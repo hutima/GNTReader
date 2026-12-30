@@ -10,6 +10,13 @@ Next, review suspected commas read as full stops, then run targeted syntax QC. T
 
 Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. See docs/restart.md for the next session.
 
+## Release cache check
+
+Vite hashes each LXX book’s XML, morphology and syntax at build time (FL-009).
+Generate all assets before building. Check both the Pages run and an upgraded
+reader using the smoke steps in docs/restart.md. A successful push alone
+does not establish that the live site has updated.
+
 ## Pick up where the last agent stopped
 
 ```bash

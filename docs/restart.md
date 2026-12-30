@@ -216,7 +216,24 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
 Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional.
 Next, review suspected commas read as full stops, then run targeted syntax QC. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging.
 
+## Cache hotfix and deployment checks (688cf84, 2026-12-30)
+
+The hotfix passed the production build, lint, typecheck, 73 Python and 289 Vitest tests. Confirm the latest Pages deployment separately. GitHub reported Actions runner delays during release. Check the current run and the published service worker before attributing stale content to the reader.
+
+1. In an existing installation, open Settings online, check for an update and accept it. Reopen a previously saved LXX chapter. Confirm the XML, morphology and syntax URLs use the book’s digest version and that syntax appears. Compare with a fresh installation.
+2. Confirm a previously cached chapter still opens offline. A fallback is not evidence of the new release. Reconnect and restart to retry an incomplete download. Use Clear cache & reload only online as a last resort. It also removes normalized chapters.
+3. Keep the FL-009 tests. Rebuild after changing files. Bump the tokenization revision for parser or alignment changes that leave data files unchanged. Preserve the waiting-worker policy.
+
 ## Post-release fixes
+
+### Ruth 1:3 (010) — reported regression, investigate before bulk punctuation edits
+
+- Reproduce in the reader before changing data. At release e251a8f the saved verse agrees with Wong and Jasinski on the comma after Νωεμείν and the final stop after αὐτῆς. Run `python3 -B scripts/generate/swete_wave/wit.py 010/1:3` and `python3 -B scripts/generate/swete_wave/stops.py 010` without --queue. The latter found zero candidates in Ruth. Keep 1:3 as a negative control for comma repair. A comma can separate clauses within one sentence.
+- Expected in 010_b0000, S5: 15 words, one sentence, two V-S clauses. Word 2 ἀπέθανεν governs the subject phrase at 3–7. Word 9 κατελείφθη governs the coordinated subject at 10–15. The opening and connecting καί (1, 8) have no role. The καί at 11 belongs to the second subject. Compare local clause membership, not absolute IDs. Since 5e3b8a1 the IDs shifted from 11/12 to 10/11, but fingerprint `308b5456`, roles and boundaries stayed the same.
+- Check the third word separately. Both witnesses have a smooth breathing on Ἀβειμέλεχ. The base uses a spacing mark (᾿Αβειμέλεχ), the extracted surface is Αβειμέλεχ, and public/lxx-morph/010.json has index 0 there even in 5e3b8a1. The syntax subject tag is present. This is a longstanding morphology gap, not proof of the reported regression.
+- Compare a fresh load with an upgraded offline cache. Tap each verb and the name. Check punctuation display, distinct clause highlights, name detail and `lxxExtraSyntax` for the unannotated word in src/io/lxx.ts. Add a focused reader regression test for the reproduced failure. If only the UI or cache differs, fix that path without retagging. If source or morphology changes, regenerate and verify matching fingerprints and review affected tags. Preserve the Ruth 1:2 Μωὰβ and Κελαιών repairs and the four Ruth / two Jonah pilot chunks.
+
+### Punctuation and targeted syntax QC
 
 1. Verify main and the local cache first. Check wave.py status, swete.waves, pending-patches.json and the existing plans and chunks. A clean clone lacks the ignored cache. Resume an open wave before starting another. No initial tag batches remain.
 2. Set T=scripts/generate/swete_wave. Start with python3 -B $T/stops.py 027 without --queue. Previous estimates were about 380 candidates including 244 in Psalms. Recount and inspect each in context with wit.py against Wong and Jasinski. A difference alone does not establish a scan error. Preserve sound Swete punctuation.
