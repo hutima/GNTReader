@@ -295,5 +295,293 @@
     "w": 8,
     "surface": "υῷ",
     "suggest": "θύσω"
+  },
+  {
+    "sentenceId": 195,
+    "chapterLabel": "6",
+    "batchId": "028_b0001",
+    "note": "Missing initial vowel.",
+    "w": 1,
+    "surface": "ν",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 202,
+    "chapterLabel": "6",
+    "batchId": "028_b0001",
+    "note": "OCR confusion of ν and υ.",
+    "w": 1,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 206,
+    "chapterLabel": "6",
+    "batchId": "028_b0001",
+    "note": "Likely misread final ν.",
+    "w": 3,
+    "surface": "εἶδου",
+    "suggest": "εἶδον"
+  },
+  {
+    "sentenceId": 226,
+    "chapterLabel": "6",
+    "batchId": "028_b0001",
+    "note": "Word split across tokens 6–7.",
+    "w": 6,
+    "surface": "ἵπ",
+    "suggest": "ἵππους"
+  },
+  {
+    "sentenceId": 238,
+    "chapterLabel": "7",
+    "batchId": "028_b0001",
+    "note": "Likely OCR confusion of ν and υ.",
+    "w": 8,
+    "surface": "μον",
+    "suggest": "μου"
+  },
+  {
+    "sentenceId": 245,
+    "chapterLabel": "7",
+    "batchId": "028_b0001",
+    "note": "Missing iota subscript.",
+    "w": 2,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 245,
+    "chapterLabel": "7",
+    "batchId": "028_b0001",
+    "note": "Dative requires iota subscript.",
+    "w": 3,
+    "surface": "ἡμέρα",
+    "suggest": "ἡμέρᾳ"
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "7",
+    "batchId": "028_b0001",
+    "note": "Likely OCR intrusion; verify against edition.",
+    "w": 8,
+    "surface": "πίσας",
+    "suggest": ","
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "7",
+    "batchId": "028_b0001",
+    "note": "Truncated genitive.",
+    "w": 18,
+    "surface": "θέο",
+    "suggest": "θεοῦ"
+  },
+  {
+    "sentenceId": 265,
+    "chapterLabel": "8",
+    "batchId": "028_b0001",
+    "note": "Likely OCR corruption of genitive article.",
+    "w": 10,
+    "surface": "τοὶ",
+    "suggest": "τοῦ"
+  },
+  {
+    "sentenceId": 266,
+    "chapterLabel": "8",
+    "batchId": "028_b0001",
+    "note": "Likely vowel misread.",
+    "w": 1,
+    "surface": "κατικαμπτόμενος",
+    "suggest": "κατακαμπτόμενος"
+  },
+  {
+    "sentenceId": 266,
+    "chapterLabel": "8",
+    "batchId": "028_b0001",
+    "note": "Intrusive τ.",
+    "w": 9,
+    "surface": "ὑτπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 266,
+    "chapterLabel": "8",
+    "batchId": "028_b0001",
+    "note": "Duplicated vowel.",
+    "w": 10,
+    "surface": "ἁμαρτιίῶν",
+    "suggest": "ἁμαρτιῶν"
+  },
+  {
+    "sentenceId": 266,
+    "chapterLabel": "8",
+    "batchId": "028_b0001",
+    "note": "Intrusive τ.",
+    "w": 15,
+    "surface": "μτοι",
+    "suggest": "μοι"
+  },
+  {
+    "sentenceId": 277,
+    "chapterLabel": "9",
+    "batchId": "028_b0001",
+    "note": "Incorrect breathing accent.",
+    "w": 16,
+    "surface": "εὺθεῖαι",
+    "suggest": "εὐθεῖαι"
+  },
+  {
+    "sentenceId": 278,
+    "chapterLabel": "9",
+    "batchId": "028_b0001",
+    "note": "Incorrect accent.",
+    "w": 9,
+    "surface": "ἡμίν",
+    "suggest": "ἡμῖν"
+  },
+  {
+    "sentenceId": 280,
+    "chapterLabel": "9",
+    "batchId": "028_b0001",
+    "note": "Expected genitive after ἀπό.",
+    "w": 7,
+    "surface": "σοῖ",
+    "suggest": "σοῦ"
+  },
+  {
+    "sentenceId": 288,
+    "chapterLabel": "9",
+    "batchId": "028_b0001",
+    "note": "Word split across tokens 18–19.",
+    "w": 18,
+    "surface": "ἁμαρ",
+    "suggest": "ἁμαρτίας"
+  },
+  {
+    "sentenceId": 289,
+    "chapterLabel": "9",
+    "batchId": "028_b0001",
+    "note": "Incorrect rough breathing.",
+    "w": 3,
+    "surface": "ἕστιν",
+    "suggest": "ἔστιν"
+  },
+  {
+    "sentenceId": 290,
+    "chapterLabel": "9",
+    "batchId": "028_b0001",
+    "note": "Missing accent.",
+    "w": 8,
+    "surface": "προσ",
+    "suggest": "πρὸς"
+  },
+  {
+    "sentenceId": 301,
+    "chapterLabel": "10",
+    "batchId": "028_b0001",
+    "note": "Incorrect initial breathing and accent.",
+    "w": 4,
+    "surface": "ὴμῶν",
+    "suggest": "ἡμῶν"
+  },
+  {
+    "sentenceId": 302,
+    "chapterLabel": "10",
+    "batchId": "028_b0001",
+    "note": "Incorrect breathing placement.",
+    "w": 1,
+    "surface": "Εὺλογητὸς",
+    "suggest": "Εὐλογητὸς"
+  },
+  {
+    "sentenceId": 306,
+    "chapterLabel": "10",
+    "batchId": "028_b0001",
+    "note": "Incorrect breathing placement.",
+    "w": 1,
+    "surface": "εὺλογημένος",
+    "suggest": "εὐλογημένος"
+  },
+  {
+    "sentenceId": 307,
+    "chapterLabel": "10",
+    "batchId": "028_b0001",
+    "note": "Incorrect breathing placement.",
+    "w": 1,
+    "surface": "εὺλογημένος",
+    "suggest": "εὐλογημένος"
+  },
+  {
+    "sentenceId": 308,
+    "chapterLabel": "10",
+    "batchId": "028_b0001",
+    "note": "Incorrect breathing placement.",
+    "w": 1,
+    "surface": "εὺλογεῖτε",
+    "suggest": "εὐλογεῖτε"
+  },
+  {
+    "sentenceId": 318,
+    "chapterLabel": "10",
+    "batchId": "028_b0001",
+    "note": "Incorrect breathing placement.",
+    "w": 1,
+    "surface": "εὺλογεῖτε",
+    "suggest": "εὐλογεῖτε"
+  },
+  {
+    "sentenceId": 331,
+    "chapterLabel": "10",
+    "batchId": "028_b0001",
+    "note": "Intrusive τ.",
+    "w": 3,
+    "surface": "ὑτπερυψοῦτε",
+    "suggest": "ὑπερυψοῦτε"
+  },
+  {
+    "sentenceId": 383,
+    "chapterLabel": "12",
+    "batchId": "028_b0001",
+    "note": "Word split across tokens 6–7.",
+    "w": 6,
+    "surface": "δέσ",
+    "suggest": "δέσποτα"
+  },
+  {
+    "sentenceId": 384,
+    "chapterLabel": "12",
+    "batchId": "028_b0001",
+    "note": "Likely incorrect initial vowel and breathing.",
+    "w": 2,
+    "surface": "ἴδον",
+    "suggest": "εἶδον"
+  },
+  {
+    "sentenceId": 386,
+    "chapterLabel": "13",
+    "batchId": "028_b0001",
+    "note": "Likely vowel misread.",
+    "w": 1,
+    "surface": "καθὰς",
+    "suggest": "καθὼς"
+  },
+  {
+    "sentenceId": 389,
+    "chapterLabel": "13",
+    "batchId": "028_b0001",
+    "note": "Corrupted infinitive ending.",
+    "w": 6,
+    "surface": "ἑτοιμάσιι",
+    "suggest": "ἑτοιμάσαι"
+  },
+  {
+    "sentenceId": 392,
+    "chapterLabel": "14",
+    "batchId": "028_b0001",
+    "note": "Corrupted present indicative ending.",
+    "w": 14,
+    "surface": "εὐλογοίμέν",
+    "suggest": "εὐλογοῦμέν"
   }
 ]

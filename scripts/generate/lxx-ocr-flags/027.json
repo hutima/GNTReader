@@ -34,5 +34,32 @@
     "suggest": "ἐγκαταλέλειπται",
     "note": "Assimilation of ἐν- before κ.",
     "batchId": "027_b0000"
+  },
+  {
+    "sentenceId": 264,
+    "chapterLabel": "15",
+    "w": 3,
+    "surface": "ἐνκαταλείψεις",
+    "suggest": "ἐγκαταλείψεις",
+    "note": "Assimilated prefix spelling.",
+    "batchId": "027_b0001"
+  },
+  {
+    "sentenceId": 306,
+    "chapterLabel": "17",
+    "w": 18,
+    "surface": "ἐνπνεύσεως",
+    "suggest": "ἐμπνεύσεως",
+    "note": "Assimilated prefix spelling.",
+    "batchId": "027_b0001"
+  },
+  {
+    "sentenceId": 384,
+    "chapterLabel": "20",
+    "w": 1,
+    "surface": "Κύρίε",
+    "suggest": "Κύριε",
+    "note": "Nonstandard accent combination.",
+    "batchId": "027_b0001"
   }
 ]
