@@ -106,5 +106,32 @@
     "suggest": "ἐμπιστεύων",
     "note": "Assimilation of ν before π.",
     "batchId": "034_b0002"
+  },
+  {
+    "sentenceId": 747,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "μοσεν",
+    "suggest": "ὤμοσεν",
+    "note": "Missing initial letters of ὤμοσεν.",
+    "batchId": "034_b0003"
+  },
+  {
+    "sentenceId": 805,
+    "chapterLabel": "24",
+    "w": 1,
+    "surface": "κἶπα",
+    "suggest": "εἶπα",
+    "note": "Corrupted form of εἶπα.",
+    "batchId": "034_b0003"
+  },
+  {
+    "sentenceId": 811,
+    "chapterLabel": "25",
+    "w": 12,
+    "surface": "συνπεριφερόμενοι",
+    "suggest": "συμπεριφερόμενοι",
+    "note": "Assimilation of ν to μ before π.",
+    "batchId": "034_b0003"
   }
 ]

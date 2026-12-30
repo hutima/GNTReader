@@ -1375,5 +1375,248 @@
     "w": 1,
     "surface": "εὺδοκίᾳ",
     "suggest": "εὐδοκίᾳ"
+  },
+  {
+    "sentenceId": 311,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Merged words.",
+    "w": 9,
+    "surface": "ἔτιὅτι",
+    "suggest": "ἔτι ὅτι"
+  },
+  {
+    "sentenceId": 311,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Final ν misread as α.",
+    "w": 18,
+    "surface": "ἡμῶα",
+    "suggest": "ἡμῶν"
+  },
+  {
+    "sentenceId": 312,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Missing vowel.",
+    "w": 19,
+    "surface": "αὐτν",
+    "suggest": "αὐτόν"
+  },
+  {
+    "sentenceId": 314,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Missing accent.",
+    "w": 11,
+    "surface": "ὠμοσας",
+    "suggest": "ὤμοσας"
+  },
+  {
+    "sentenceId": 317,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Incorrect initial accent and breathing.",
+    "w": 8,
+    "surface": "ήρήμωσαν",
+    "suggest": "ἠρήμωσαν"
+  },
+  {
+    "sentenceId": 321,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Corrupted pronoun before ἕνα.",
+    "w": 13,
+    "surface": "οὐτων",
+    "suggest": "αὐτῶν"
+  },
+  {
+    "sentenceId": 327,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "ν misread as υ.",
+    "w": 1,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 330,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Likely missing ω in genitive plural.",
+    "w": 10,
+    "surface": "συμμίκτον",
+    "suggest": "συμμίκτων"
+  },
+  {
+    "sentenceId": 339,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Genitive required after ἀπό.",
+    "w": 3,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτοῦ"
+  },
+  {
+    "sentenceId": 341,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Dative ending required after ἐν.",
+    "w": 9,
+    "surface": "ἀπειθεία",
+    "suggest": "ἀπειθείᾳ"
+  },
+  {
+    "sentenceId": 342,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Incorrect accentuation.",
+    "w": 1,
+    "surface": "ἲδὲ",
+    "suggest": "ἴδε"
+  },
+  {
+    "sentenceId": 342,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Missing rough breathing.",
+    "w": 14,
+    "surface": "ὸν",
+    "suggest": "ὃν"
+  },
+  {
+    "sentenceId": 344,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Initial ῥ misread.",
+    "w": 23,
+    "surface": "ὸάβδῳ",
+    "suggest": "ῥάβδῳ"
+  },
+  {
+    "sentenceId": 345,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Final ν misread as υ.",
+    "w": 11,
+    "surface": "φυγεῖυ",
+    "suggest": "φυγεῖν"
+  },
+  {
+    "sentenceId": 345,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Likely corrupted negation.",
+    "w": 27,
+    "surface": "οδ",
+    "suggest": "οὐ"
+  },
+  {
+    "sentenceId": 345,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Split word continued at word 29.",
+    "w": 28,
+    "surface": "ἀφηγήσετα",
+    "suggest": "ἀφηγήσεται"
+  },
+  {
+    "sentenceId": 345,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Corrupted perfect participle.",
+    "w": 36,
+    "surface": "ἡγασμέύου",
+    "suggest": "ἡγιασμένου"
+  },
+  {
+    "sentenceId": 345,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Final ῦ misread as δ.",
+    "w": 39,
+    "surface": "θεοδ",
+    "suggest": "θεοῦ"
+  },
+  {
+    "sentenceId": 346,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Extraneous accented ο.",
+    "w": 17,
+    "surface": "εἰδὼὸς",
+    "suggest": "εἰδὼς"
+  },
+  {
+    "sentenceId": 350,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "ψ misread as φ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 366,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "ν misread as υ.",
+    "w": 33,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 367,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Missing elision mark.",
+    "w": 13,
+    "surface": "ἐπ",
+    "suggest": "ἐπʼ"
+  },
+  {
+    "sentenceId": 368,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Initial ῥ misread as ό.",
+    "w": 2,
+    "surface": "όήματα",
+    "suggest": "ῥήματα"
+  },
+  {
+    "sentenceId": 373,
+    "chapterLabel": "17",
+    "batchId": "035_b0002",
+    "note": "Initial ῥ misread as ό.",
+    "w": 1,
+    "surface": "όύσεται",
+    "suggest": "ῥύσεται"
+  },
+  {
+    "sentenceId": 377,
+    "chapterLabel": "18",
+    "batchId": "035_b0002",
+    "note": "τ misread as π in ὦτα.",
+    "w": 13,
+    "surface": "ὦπά",
+    "suggest": "ὦτά"
+  },
+  {
+    "sentenceId": 378,
+    "chapterLabel": "18",
+    "batchId": "035_b0002",
+    "note": "Possibly truncated possessive; uncertain.",
+    "w": 1,
+    "surface": "ἡ",
+    "suggest": "ἡμῶν"
+  },
+  {
+    "sentenceId": 382,
+    "chapterLabel": "18",
+    "batchId": "035_b0002",
+    "note": "Initial ῥ misread as ὸ.",
+    "w": 2,
+    "surface": "ὸάβδον",
+    "suggest": "ῥάβδον"
   }
 ]
