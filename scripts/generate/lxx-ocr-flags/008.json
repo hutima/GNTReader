@@ -475,5 +475,257 @@
     "suggest": "Ἰσραὴλ",
     "note": "Truncated name of Israel.",
     "batchId": "008_b0001"
+  },
+  {
+    "sentenceId": 253,
+    "chapterLabel": "6",
+    "w": 3,
+    "surface": "ἐξέρριψεν",
+    "suggest": "ἐξέριψεν",
+    "note": "Incorrect doubled ρ and lemma.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 256,
+    "chapterLabel": "6",
+    "w": 14,
+    "surface": "Ἰ",
+    "suggest": "Ἰσραήλ",
+    "note": "Truncated proper name.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 262,
+    "chapterLabel": "6",
+    "w": 2,
+    "surface": "προσήηισεν",
+    "suggest": "προσήγγισεν",
+    "note": "Corrupted verb form.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 268,
+    "chapterLabel": "6",
+    "w": 11,
+    "surface": "ἄηελον",
+    "suggest": "ἄγγελον",
+    "note": "Corrupted consonants in ἄγγελον.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 271,
+    "chapterLabel": "6",
+    "w": 16,
+    "surface": "δς",
+    "suggest": "ὃς",
+    "note": "Missing breathing and accent, with δ for ὃ.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 277,
+    "chapterLabel": "6",
+    "w": 2,
+    "surface": "εἰν",
+    "suggest": "εἰς",
+    "note": "Final ν appears in place of ς in the preposition.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 280,
+    "chapterLabel": "6",
+    "w": 8,
+    "surface": "ἰωάς",
+    "suggest": "Ἰωάς",
+    "note": "Proper name requires initial capital.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 285,
+    "chapterLabel": "6",
+    "w": 12,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Dative singular requires iota subscript.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 286,
+    "chapterLabel": "6",
+    "w": 16,
+    "surface": "Ἐζερεἑλ",
+    "suggest": "Ἐζερεέλ",
+    "note": "Internal rough breathing appears corrupted in the place name.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 297,
+    "chapterLabel": "7",
+    "w": 5,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Dative singular requires iota subscript.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 301,
+    "chapterLabel": "7",
+    "w": 7,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 301,
+    "chapterLabel": "7",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 304,
+    "chapterLabel": "7",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστῶ",
+    "note": "First-person verb form appears corrupted.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 304,
+    "chapterLabel": "7",
+    "w": 5,
+    "surface": "ὀπῶ",
+    "suggest": "εἴπω",
+    "note": "Corrupted form of λέγω in the conditional clause.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 305,
+    "chapterLabel": "7",
+    "w": 10,
+    "surface": "πορεύεσται",
+    "suggest": "πορεύσεται",
+    "note": "Misordered letters in the future form.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 307,
+    "chapterLabel": "7",
+    "w": 8,
+    "surface": "ἄη",
+    "suggest": "ἂν",
+    "note": "Corrupted conditional particle.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 308,
+    "chapterLabel": "7",
+    "w": 19,
+    "surface": "κατάλοιπον",
+    "suggest": "κατάλοιπον",
+    "note": "Accent appears misplaced.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 314,
+    "chapterLabel": "7",
+    "w": 9,
+    "surface": "Φάρα",
+    "suggest": "Φάρα",
+    "note": "",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 315,
+    "chapterLabel": "7",
+    "w": 14,
+    "surface": "πεντή",
+    "suggest": "πεντήκοντα",
+    "note": "First part of a split numeral.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 315,
+    "chapterLabel": "7",
+    "w": 15,
+    "surface": "κοντα",
+    "suggest": "πεντήκοντα",
+    "note": "Second part of a split numeral.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 320,
+    "chapterLabel": "7",
+    "w": 12,
+    "surface": "σύνκρισιν",
+    "suggest": "σύγκρισιν",
+    "note": "Nasal assimilation before κ in σύγκρισις.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 322,
+    "chapterLabel": "7",
+    "w": 10,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστῶ",
+    "note": "First-person verb form appears corrupted.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 323,
+    "chapterLabel": "7",
+    "w": 24,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 334,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 334,
+    "chapterLabel": "7",
+    "w": 17,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 336,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "όνὴρ",
+    "suggest": "ὁ ἀνὴρ",
+    "note": "Article and noun appear merged and corrupted.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 336,
+    "chapterLabel": "8",
+    "w": 5,
+    "surface": "Ἐφρόιμ",
+    "suggest": "Ἐφράιμ",
+    "note": "Corrupted proper name.",
+    "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 344,
+    "chapterLabel": "8",
+    "w": 18,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0002"
   }
 ]

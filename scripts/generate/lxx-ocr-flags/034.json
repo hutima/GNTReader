@@ -2797,5 +2797,140 @@
     "w": 8,
     "surface": "ὠφελία",
     "suggest": "ὠφέλεια"
+  },
+  {
+    "sentenceId": 1355,
+    "chapterLabel": "42",
+    "batchId": "034_b0007",
+    "note": "Extra vowel in participle.",
+    "w": 6,
+    "surface": "εὑρίσκαων",
+    "suggest": "εὑρίσκων"
+  },
+  {
+    "sentenceId": 1404,
+    "chapterLabel": "43",
+    "batchId": "034_b0007",
+    "note": "Incorrect circumflex character.",
+    "w": 9,
+    "surface": "παγεῑσα",
+    "suggest": "παγεῖσα"
+  },
+  {
+    "sentenceId": 1420,
+    "chapterLabel": "43",
+    "batchId": "034_b0007",
+    "note": "Extraneous υ in verb.",
+    "w": 5,
+    "surface": "ἐκδιυηγήσεται",
+    "suggest": "ἐκδιηγήσεται"
+  },
+  {
+    "sentenceId": 1426,
+    "chapterLabel": "44",
+    "batchId": "034_b0007",
+    "note": "π misread for τ.",
+    "w": 8,
+    "surface": "αὐποῦ",
+    "suggest": "αὐτοῦ"
+  },
+  {
+    "sentenceId": 1428,
+    "chapterLabel": "44",
+    "batchId": "034_b0007",
+    "note": "Final ν misread as υ.",
+    "w": 4,
+    "surface": "αὐτῶυ",
+    "suggest": "αὐτῶν"
+  },
+  {
+    "sentenceId": 1444,
+    "chapterLabel": "44",
+    "batchId": "034_b0007",
+    "note": "Accusative/genitive ending corrupted; ἕως requires genitive.",
+    "w": 37,
+    "surface": "ἄκροσ",
+    "suggest": "ἄκρου"
+  },
+  {
+    "sentenceId": 1445,
+    "chapterLabel": "44",
+    "batchId": "034_b0007",
+    "note": "Incorrect accent on initial diphthong.",
+    "w": 12,
+    "surface": "εὺλογίαν",
+    "suggest": "εὐλογίαν"
+  },
+  {
+    "sentenceId": 1457,
+    "chapterLabel": "45",
+    "batchId": "034_b0007",
+    "note": "Extra α in verb.",
+    "w": 6,
+    "surface": "ἐστερέαωσεν",
+    "suggest": "ἐστερέωσεν"
+  },
+  {
+    "sentenceId": 1467,
+    "chapterLabel": "45",
+    "batchId": "034_b0007",
+    "note": "Context requires teaching or enlightening Israel; likely OCR corruption.",
+    "w": 19,
+    "surface": "φονῆσαι",
+    "suggest": "φωτίσαι"
+  },
+  {
+    "sentenceId": 1468,
+    "chapterLabel": "45",
+    "batchId": "034_b0007",
+    "note": "Dative article lacks iota subscript.",
+    "w": 8,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 1469,
+    "chapterLabel": "45",
+    "batchId": "034_b0007",
+    "note": "Final ν misread as υ.",
+    "w": 7,
+    "surface": "συνετελέσθησαυ",
+    "suggest": "συνετελέσθησαν"
+  },
+  {
+    "sentenceId": 1472,
+    "chapterLabel": "45",
+    "batchId": "034_b0007",
+    "note": "Nonstandard accent encoding.",
+    "w": 12,
+    "surface": "σπέρματι",
+    "suggest": "σπέρματι"
+  },
+  {
+    "sentenceId": 1510,
+    "chapterLabel": "47",
+    "batchId": "034_b0007",
+    "note": "Nonstandard accent encoding.",
+    "w": 8,
+    "surface": "Ὑψίστῳ",
+    "suggest": "Ὑψίστῳ"
+  },
+  {
+    "sentenceId": 1513,
+    "chapterLabel": "47",
+    "batchId": "034_b0007",
+    "note": "Extraneous initial ε.",
+    "w": 1,
+    "surface": "εἔδωκεν",
+    "suggest": "ἔδωκεν"
+  },
+  {
+    "sentenceId": 1513,
+    "chapterLabel": "47",
+    "batchId": "034_b0007",
+    "note": "Nonstandard accent encoding.",
+    "w": 8,
+    "surface": "μέχρι",
+    "suggest": "μέχρι"
   }
 ]
