@@ -1,0 +1,200 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 19,
+    "surface": "θερόπων",
+    "suggest": "θεράπων",
+    "note": "Incorrect vowel in noun.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 10,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "οὑν",
+    "suggest": "οὖν",
+    "note": "Incorrect accent.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 10,
+    "chapterLabel": "1",
+    "w": 23,
+    "surface": "γα",
+    "suggest": "ἵνα",
+    "note": "Corrupted conjunction before συνῇς.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "1",
+    "w": 5,
+    "surface": "εἶπ’",
+    "suggest": "εἶπαν",
+    "note": "Likely corrupted verb in εἶπαν ἄν.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "ἀν’",
+    "suggest": "ἄν",
+    "note": "Incorrect elision of particle.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 22,
+    "chapterLabel": "1",
+    "w": 11,
+    "surface": "ἢν",
+    "suggest": "ἦν",
+    "note": "Incorrect accent for imperfect of εἰμί.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 22,
+    "chapterLabel": "1",
+    "w": 13,
+    "surface": "Μωυσῆ",
+    "suggest": "Μωυσῇ",
+    "note": "Dative requires iota subscript.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 25,
+    "chapterLabel": "2",
+    "w": 7,
+    "surface": "Σάττειν",
+    "suggest": "Σάττιν",
+    "note": "Possible spelling variation of the place name.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 26,
+    "chapterLabel": "2",
+    "w": 18,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 30,
+    "chapterLabel": "2",
+    "w": 14,
+    "surface": "Εἰδεληλύθασιν",
+    "suggest": "Εἰσεληλύθασιν",
+    "note": "Corrupted perfect of εἰσέρχομαι.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 38,
+    "chapterLabel": "2",
+    "w": 10,
+    "surface": "ἵστη",
+    "suggest": "ἔστη",
+    "note": "Likely corrupted finite verb.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "2",
+    "w": 5,
+    "surface": "ὂν",
+    "suggest": "ἂν",
+    "note": "Likely conditional particle, as in ὃν ἂν παραδοῖ.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 45,
+    "chapterLabel": "2",
+    "w": 17,
+    "surface": "ἡμέας",
+    "suggest": "ἡμέρας",
+    "note": "Missing rho in accusative plural of ἡμέρα.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 45,
+    "chapterLabel": "2",
+    "w": 19,
+    "surface": "ἀν’",
+    "suggest": "ἂν",
+    "note": "Incorrect elision of particle.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "2",
+    "w": 12,
+    "surface": "ἑαυτῷ",
+    "suggest": "ἔξω",
+    "note": "Likely corrupted adverb in ἐξέλθῃ τὴν θύραν τῆς οἰκίας σου ἔξω.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 60,
+    "chapterLabel": "3",
+    "w": 2,
+    "surface": "προσεηίσητε",
+    "suggest": "προσεγγίσητε",
+    "note": "Corrupted verb meaning approach.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 61,
+    "chapterLabel": "3",
+    "w": 1,
+    "surface": "ἵν",
+    "suggest": "ἵνα",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 66,
+    "chapterLabel": "3",
+    "w": 25,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 76,
+    "chapterLabel": "3",
+    "w": 10,
+    "surface": "ἱν",
+    "suggest": "εἰς",
+    "note": "Corrupted preposition before ἀφεστηκὸς; possibly ἦν.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 85,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 92,
+    "chapterLabel": "4",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0000"
+  }
+]

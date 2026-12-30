@@ -151,5 +151,23 @@
     "suggest": "προῶμαι",
     "note": "Likely first-person middle form with missing iota.",
     "batchId": "032_b0003"
+  },
+  {
+    "sentenceId": 979,
+    "chapterLabel": "33",
+    "w": 1,
+    "surface": "χλὴν",
+    "suggest": "γλὴν",
+    "note": "Possible OCR corruption of χθὲς; reading uncertain.",
+    "batchId": "032_b0004"
+  },
+  {
+    "sentenceId": 997,
+    "chapterLabel": "33",
+    "w": 12,
+    "surface": "ν",
+    "suggest": "ἐν",
+    "note": "Missing initial epsilon.",
+    "batchId": "032_b0004"
   }
 ]
