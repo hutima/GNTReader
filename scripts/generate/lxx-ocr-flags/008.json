@@ -1726,5 +1726,779 @@
     "suggest": "Σαμψών",
     "note": "Alpha misrecognized as sigma in Samson's name.",
     "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 749,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "Ἀγιάζουσα",
+    "suggest": "Ἁγιάζουσα",
+    "note": "Missing rough breathing.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 750,
+    "chapterLabel": "17",
+    "w": 2,
+    "surface": "ἁ",
+    "suggest": "τὰ",
+    "note": "Corrupted article in τὰ ἀργύριον context; likely τὸ or τὰ.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 750,
+    "chapterLabel": "17",
+    "w": 4,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 751,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "ἀργυρίου",
+    "suggest": "ἀργύριον",
+    "note": "Accusative object expected.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 757,
+    "chapterLabel": "17",
+    "w": 3,
+    "surface": "νεανίας",
+    "suggest": "νεανίας",
+    "note": "Surface is nominative singular despite accusative plural parsing.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 759,
+    "chapterLabel": "17",
+    "w": 15,
+    "surface": "τόπῳ",
+    "suggest": "τόπον",
+    "note": "Object of εὕρῃ expected in accusative.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 761,
+    "chapterLabel": "17",
+    "w": 8,
+    "surface": "Βαιθλέεμ",
+    "suggest": "Βαιθλεέμ",
+    "note": "Accent placement.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 761,
+    "chapterLabel": "17",
+    "w": 18,
+    "surface": "τόπῳ",
+    "suggest": "τόπον",
+    "note": "Object of εὕρω expected in accusative.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 765,
+    "chapterLabel": "17",
+    "w": 4,
+    "surface": "τήν",
+    "suggest": "αὐτόν",
+    "note": "Apparent corruption of object pronoun.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 767,
+    "chapterLabel": "17",
+    "w": 7,
+    "surface": "ἀγαθυνεὶ",
+    "suggest": "ἀγαθυνεῖ",
+    "note": "Circumflex required on contracted future.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 768,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "Εν",
+    "suggest": "Ἐν",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 770,
+    "chapterLabel": "18",
+    "w": 19,
+    "surface": "κατα",
+    "suggest": "κατὰ",
+    "note": "Missing accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 772,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "ηύλίσθησαν",
+    "suggest": "ηὐλίσθησαν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 772,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "ἢν",
+    "suggest": "τῷ",
+    "note": "Corrupted article before οἴκῳ.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 774,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 776,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "ἐμισθώσατό",
+    "suggest": "ἐμισθώσατό",
+    "note": "Incorrect accent encoding/placement.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 777,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "Ερώτησον",
+    "suggest": "Ἐρώτησον",
+    "note": "Missing breathing.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 779,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "πόρε",
+    "suggest": "πορεύεσθε",
+    "note": "Fragment duplicated before complete verb.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 784,
+    "chapterLabel": "18",
+    "w": 19,
+    "surface": "Μειχα",
+    "suggest": "Μειχαία",
+    "note": "Truncated name.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 785,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "του",
+    "suggest": "τοῦ",
+    "note": "Missing accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 785,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "εαυτη",
+    "suggest": "ἑαυτῇ",
+    "note": "Missing breathing, accent and iota subscript.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 785,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "κατοικησαι",
+    "suggest": "κατοικῆσαι",
+    "note": "Missing accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 785,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "του",
+    "suggest": "τοῦ",
+    "note": "Missing accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "τωι",
+    "suggest": "τῇ",
+    "note": "Corrupted article before ἡμερῶν.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "ημερων",
+    "suggest": "ἡμερῶν",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 4,
+    "surface": "εκεινων",
+    "suggest": "ἐκείνων",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "ἄπο",
+    "suggest": "ἀπό",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 9,
+    "surface": "δημων",
+    "suggest": "δήμων",
+    "note": "Missing accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "συγγενειων",
+    "suggest": "συγγενειῶν",
+    "note": "Missing accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 14,
+    "surface": "ανδρας",
+    "suggest": "ἄνδρας",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 15,
+    "surface": "ἄπο",
+    "suggest": "ἀπό",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 17,
+    "surface": "ἀυτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Incorrect breathing placement.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 19,
+    "surface": "ἄπο",
+    "suggest": "ἀπό",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 20,
+    "surface": "Σαραα",
+    "suggest": "Σαραά",
+    "note": "Missing accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 24,
+    "surface": "ἄπο",
+    "suggest": "ἀπό",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 26,
+    "surface": "Εσθαοᾶ",
+    "suggest": "Ἐσθαόλ",
+    "note": "Corrupted place name.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 27,
+    "surface": "εξιχνιασατε",
+    "suggest": "ἐξιχνιάσατε",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 28,
+    "surface": "εξεραυνησατε",
+    "suggest": "ἐξεραυνήσατε",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 37,
+    "surface": "Μειχα",
+    "suggest": "Μειχαία",
+    "note": "Truncated name.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 46,
+    "surface": "ἀυτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Incorrect breathing placement.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 49,
+    "surface": "τὼ",
+    "suggest": "τῷ",
+    "note": "Incorrect article form.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 51,
+    "surface": "Μειχα",
+    "suggest": "Μειχαία",
+    "note": "Truncated name.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 786,
+    "chapterLabel": "18",
+    "w": 54,
+    "surface": "παι",
+    "suggest": "παιδὶ",
+    "note": "Truncated noun.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "δαριου",
+    "suggest": "Δανιου",
+    "note": "Corrupted name fragment.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "νεωτέρου",
+    "suggest": "νεωτέρου",
+    "note": "Accent encoding.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "τὼ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 21,
+    "surface": "Μειχα",
+    "suggest": "Μειχαία",
+    "note": "Truncated name.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 34,
+    "surface": "αυτη",
+    "suggest": "αὐτῇ",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 36,
+    "surface": "ἀύτης",
+    "suggest": "αὐτῆς",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 44,
+    "surface": "εἰρήνηι",
+    "suggest": "εἰρήνῃ",
+    "note": "Nonstandard iota notation.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 51,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Incorrect accent in relative pronoun.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 55,
+    "surface": "παρεγενοντο",
+    "suggest": "παρεγένοντο",
+    "note": "Missing accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 57,
+    "surface": "ειδαν",
+    "suggest": "εἶδαν",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 62,
+    "surface": "αυτης",
+    "suggest": "αὐτῆς",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 64,
+    "surface": "ἀυτὴ",
+    "suggest": "αὐτὴν",
+    "note": "Incorrect breathing and case ending.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 66,
+    "surface": "επ",
+    "suggest": "ἐπ’",
+    "note": "Missing breathing and elision mark.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 69,
+    "surface": "ως",
+    "suggest": "ὡς",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "18",
+    "w": 72,
+    "surface": "Σειδ",
+    "suggest": "Σιδωνίων",
+    "note": "Truncated corrupted name.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 789,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "κάτα",
+    "suggest": "κατὰ",
+    "note": "Incorrect accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 789,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "ἡ",
+    "suggest": "τὴν",
+    "note": "Accusative article expected after κατά.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "Σιδω",
+    "suggest": "Σιδωνίων",
+    "note": "Name split across words.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "ησυχαζοντας",
+    "suggest": "ἡσυχάζοντας",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "ελπιδι",
+    "suggest": "ἐλπίδι",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "η",
+    "suggest": "ἢ",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "καταισχ",
+    "suggest": "καταισχύνων",
+    "note": "Truncated participle.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 792,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "Σειδ",
+    "suggest": "Σιδῶνος",
+    "note": "Truncated corrupted place name.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 793,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "εχουσιν",
+    "suggest": "ἔχουσιν",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 793,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "ανθρ",
+    "suggest": "ἄνθρωπον",
+    "note": "Truncated noun.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "οὑ",
+    "suggest": "οὐ",
+    "note": "Incorrect breathing.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "ἢν",
+    "suggest": "ἦν",
+    "note": "Incorrect accent for imperfect εἰμί.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "μέτα",
+    "suggest": "μετὰ",
+    "note": "Incorrect accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "Συριας",
+    "suggest": "Συρίας",
+    "note": "Missing accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "τοι",
+    "suggest": "τοῖς",
+    "note": "Missing final sigma and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "αδελφοις",
+    "suggest": "ἀδελφοῖς",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "18",
+    "w": 14,
+    "surface": "ελεγον",
+    "suggest": "ἔλεγον",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 798,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "πλατεὶα",
+    "suggest": "πλατεῖα",
+    "note": "Incorrect accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 798,
+    "chapterLabel": "18",
+    "w": 29,
+    "surface": "ῥῆ",
+    "suggest": "ῥήματος",
+    "note": "Word split across tokens.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 803,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "ἐκεὶθεν",
+    "suggest": "ἐκεῖθεν",
+    "note": "Incorrect accent.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 804,
+    "chapterLabel": "18",
+    "w": 7,
+    "surface": "σθαι",
+    "suggest": "κατασκέψασθαι",
+    "note": "Truncated infinitive.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "18",
+    "w": 3,
+    "surface": "ψᾶν",
+    "suggest": "πᾶν",
+    "note": "Likely OCR confusion of π and ψ.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "18",
+    "w": 16,
+    "surface": "ἔμπορσθεν",
+    "suggest": "ἔμπροσθεν",
+    "note": "Transposed letters.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 820,
+    "chapterLabel": "18",
+    "w": 24,
+    "surface": "προσ",
+    "suggest": "προσθήσουσιν",
+    "note": "Verb split into two tokens.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 821,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "Δὸν",
+    "suggest": "Δὰν",
+    "note": "Corrupted proper name.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 824,
+    "chapterLabel": "18",
+    "w": 25,
+    "surface": "ἐλπίδ",
+    "suggest": "ἐλπίδι",
+    "note": "Truncated word.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 829,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "ἃν",
+    "suggest": "τὸ",
+    "note": "Likely intrusive OCR token before τὸ γλυπτόν.",
+    "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 830,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "Ἰωναθὰμ",
+    "suggest": "Ἰωναθὰν",
+    "note": "Likely final consonant confusion.",
+    "batchId": "008_b0006"
   }
 ]
