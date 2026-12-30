@@ -122,9 +122,9 @@
     },
     "session_2026_12_29_luna": {
       "words": 228774,
-      "total_tokens": 29919920,
-      "input_tokens": 28096027,
-      "output_tokens": 1729364,
+      "total_tokens": 30406955,
+      "input_tokens": 28575557,
+      "output_tokens": 1736869,
       "unclassified": 94529,
       "retries": 182,
       "fallbacks": 67,
@@ -7324,22 +7324,22 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 29919920,
-    "status": "Swete comparison",
+    "tokens_spent": 30406955,
+    "status": "Paused after a6f9a5f. No workers or claims. Do not restart old supervisors. Check disk first. First apply Wong comparisons across all 57 books. Begin with anchored additions for 012 23:30 and 027 118:28–35, regenerate, validate and retag changed sentences only. Resolve other supported changes before completing syntax starting at 042_b0000. Use cached alignment and deterministic context validation, reuse unchanged syntax, send only changed or untagged sentences to Luna. No separate OCR review gate.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
       "ocr": 2
     },
     "active_workers": [],
-    "orchestrator": "codex-80759-44e55e",
-    "updated_utc": "2026-12-30T03:50:16+00:00",
-    "stage": "Swete",
+    "orchestrator": null,
+    "updated_utc": "2026-12-30T03:54:30+00:00",
+    "stage": "Paused after Bible Hub checks",
     "next_batches": {
-      "swete": "Restore 012 and 027 using checked insertion parser and selective repack. Prepare 042–044, 046, 047 from aligned sources."
+      "swete": "Paused after a6f9a5f. No workers or claims. Do not restart old supervisors. Check disk first. First apply Wong comparisons across all 57 books. Begin with anchored additions for 012 23:30 and 027 118:28–35, regenerate, validate and retag changed sentences only. Resolve other supported changes before completing syntax starting at 042_b0000. Use cached alignment and deterministic context validation, reuse unchanged syntax, send only changed or untagged sentences to Luna. No separate OCR review gate."
     },
     "in_progress_tokens": 0,
-    "paused": false
+    "paused": true
   },
   "ocr_review": {
     "tokens_spent": 11860598,
@@ -7428,7 +7428,7 @@
       "013": 106,
       "014": 187
     },
-    "status": "Application and retagging separate. See swete.regenerated for new books and evidence.",
+    "status": "Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging.",
     "review_counts": {
       "015": {
         "fix": 330,
@@ -8821,10 +8821,33 @@
         "reasoning_output_tokens": 1557,
         "total_tokens": 557756,
         "exit": 0
+      },
+      "hubcheck": {
+        "input_tokens": 272858,
+        "cached_input_tokens": 233941,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1897,
+        "reasoning_output_tokens": 482,
+        "total_tokens": 274755,
+        "exit": 0
+      },
+      "hubdiff": {
+        "input_tokens": 206672,
+        "cached_input_tokens": 182859,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5608,
+        "reasoning_output_tokens": 850,
+        "total_tokens": 212280,
+        "exit": 0
+      },
+      "retagcheck": {
+        "total_tokens": 0,
+        "exit": 1,
+        "usage_note": "Stopped after saving QA. Final CLI usage unavailable. Total is a lower bound."
       }
     },
-    "comparison": "Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs).",
-    "next": "Restore 012 and 027 using checked insertion parser and selective repack. Prepare 042–044, 046, 047 from aligned sources.",
+    "comparison": "Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging. Bible Hub checks covered six target references across six pages, not full collation. Haggai 2:1 date spans a different boundary in Bible Hub. Preserve reader numbering. Joel had three fallback sentences. All three new books passed tests. Local insert.py and target.py are unrun drafts. Review first, including source attribution, actual HTML reftext markers and tests. Keep insertions pending until validated.",
+    "next": "Paused after a6f9a5f. No workers or claims. Do not restart old supervisors. Check disk first. First apply Wong comparisons across all 57 books. Begin with anchored additions for 012 23:30 and 027 118:28–35, regenerate, validate and retag changed sentences only. Resolve other supported changes before completing syntax starting at 042_b0000. Use cached alignment and deterministic context validation, reuse unchanged syntax, send only changed or untagged sentences to Luna. No separate OCR review gate.",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -8919,7 +8942,7 @@
       "040": "Jasinski DONE b54817435e4de153d045fd418385843b1bc716fa CC BY-SA 4.0, compared locally with Wong 1d3efc3c63bd384a4f3f07ed37eef54b0d45ac33. Prior OCR candidates rechecked. Restore opening two words as a sentence, following Jasinski and Wong with reader capitalization. Damaged XML paragraph ΡΑΣΙΣ Ὀβδειού. precedes verse 1 and was omitted from reader.",
       "045": "Jasinski DONE b54817435e4de153d045fd418385843b1bc716fa CC BY-SA 4.0, compared locally with Wong 1d3efc3c63bd384a4f3f07ed37eef54b0d45ac33. Prior OCR candidates rechecked. Preserve opening capitalization and parenthetical alternate number. Jasinski 1:9 breathing and 2:4 joined line-break name."
     },
-    "reference_policy": "Bible Hub Swete is canonical for readings. Compare its Wong source locally, verify disputed boundaries against Bible Hub. Avoid PDF scans. Use Luna for checks. Preserve provenance and reader numbering.",
+    "reference_policy": "Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging.",
     "boundary_checks": [
       {
         "work": "012",
@@ -8935,9 +8958,245 @@
       }
     ],
     "morphology": "All seven unannotated words in 039/040/045 supplied. Reviewed ὑπερχυθήσονται under existing ὑπερχέω.",
-    "inflight": {
-      "039_b0000": 72020,
-      "045_b0000": 59454
+    "inflight": {},
+    "hub_checks": {
+      "source": "BibleHub Swete (SEPD); credited to Eliran Wong",
+      "checked": {
+        "039": {
+          "pages": [
+            "joel/1",
+            "joel/2",
+            "joel/3"
+          ],
+          "target_refs": [
+            "1:11",
+            "3:5",
+            "3:16"
+          ],
+          "result": "Targets agree with Hub in reader and Wong after Unicode, case and punctuation normalization."
+        },
+        "040": {
+          "pages": [
+            "obadiah/1"
+          ],
+          "target_refs": [
+            "1:1"
+          ],
+          "result": "Reader and Wong agree with Hub words; title capitalization and apostrophe typography differ."
+        },
+        "045": {
+          "pages": [
+            "haggai/1",
+            "haggai/2"
+          ],
+          "target_refs": [
+            "1:9",
+            "2:1"
+          ],
+          "result": "1:9 words agree; punctuation differs. 2:1 has a verse boundary issue."
+        }
+      },
+      "coverage": "All six pages viewed; explicit verse comparisons limited to target_refs. No claim of complete verse collation.",
+      "discrepancies": [
+        {
+          "work": "045",
+          "ref": "2:1",
+          "kind": "versification",
+          "current": "Date beginning τῇ τετράδι and following Τῷ μηνὶ in 2:1",
+          "preferred": "For Hub alignment, place date at end of 1:15; retain Τῷ μηνὶ onward in 2:1",
+          "wong": "Date and following clause both in 2:1",
+          "evidence": [
+            "haggai/1",
+            "haggai/2"
+          ],
+          "note": "Hub chapter 2 displays an empty verse 1 marker; date is visible after the 1:15 text. Preserve reader numbering pending deliberate boundary policy."
+        }
+      ]
+    },
+    "quality_checks": {
+      "books": {
+        "039": {
+          "counts": {
+            "sentences": 87,
+            "words": 1573,
+            "dictionary_gloss": 1567,
+            "roled": 1414,
+            "low_confidence": 5,
+            "unroled": 159,
+            "gloss_unavailable": 1,
+            "verses": 73
+          },
+          "errors": {},
+          "manifest_pairs": 67,
+          "manifest_replay_failures": [],
+          "export_display_difference_verses": [
+            "1:1"
+          ],
+          "backup": {
+            "original_changed_verses": 0,
+            "base_changed_verses": 47
+          },
+          "approved": {
+            "pairs": 67,
+            "manifest_different_verses": []
+          },
+          "prior_tags": "No backup chunks; prior tag reuse cannot be verified",
+          "changed_display_verses_vs_base": 47,
+          "gloss_delta": {
+            "added": 1,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        "040": {
+          "counts": {
+            "sentences": 30,
+            "words": 456,
+            "dictionary_gloss": 455,
+            "roled": 410,
+            "low_confidence": 1,
+            "unroled": 46,
+            "verses": 21
+          },
+          "errors": {},
+          "manifest_pairs": 17,
+          "manifest_replay_failures": [],
+          "export_display_difference_verses": [],
+          "backup": {
+            "original_changed_verses": 0,
+            "base_changed_verses": 11
+          },
+          "approved": {
+            "pairs": 17,
+            "manifest_different_verses": []
+          },
+          "prior_tags": "No backup chunks; prior tag reuse cannot be verified",
+          "changed_display_verses_vs_base": 11,
+          "gloss_delta": {
+            "added": 1,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        "045": {
+          "counts": {
+            "sentences": 37,
+            "words": 948,
+            "dictionary_gloss": 934,
+            "roled": 874,
+            "low_confidence": 13,
+            "unroled": 74,
+            "gloss_unavailable": 1,
+            "verses": 37
+          },
+          "errors": {},
+          "manifest_pairs": 38,
+          "manifest_replay_failures": [],
+          "export_display_difference_verses": [
+            "1:1"
+          ],
+          "backup": {
+            "original_changed_verses": 0,
+            "base_changed_verses": 23
+          },
+          "approved": {
+            "pairs": 38,
+            "manifest_different_verses": []
+          },
+          "prior_tags": "No backup chunks; prior tag reuse cannot be verified",
+          "changed_display_verses_vs_base": 23,
+          "gloss_delta": {
+            "added": 1,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        "010": {
+          "counts": {
+            "sentences": 145,
+            "words": 2028,
+            "low_confidence": 43,
+            "unroled": 277,
+            "dictionary_gloss": 1896,
+            "roled": 1751,
+            "unannotated_words": 87,
+            "gloss_unavailable": 1,
+            "transliterated_name": 1,
+            "verses": 85
+          },
+          "errors": {},
+          "manifest_pairs": 3,
+          "manifest_replay_failures": [],
+          "export_display_difference_verses": [
+            "1:1"
+          ],
+          "backup": {
+            "original_changed_verses": 0,
+            "base_changed_verses": 1
+          },
+          "approved": {
+            "pairs": 3,
+            "manifest_different_verses": []
+          },
+          "prior_tags": {
+            "counts": {
+              "reusable_sentences": 143,
+              "changed_or_ambiguous_sentences": 2
+            },
+            "errors": {}
+          },
+          "changed_display_verses_vs_base": 1,
+          "gloss_delta": {
+            "added": 2,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        "012": {
+          "counts": {
+            "sentences": 1111,
+            "words": 17659,
+            "low_confidence": 425,
+            "unroled": 2121,
+            "dictionary_gloss": 16648,
+            "roled": 15538,
+            "unannotated_words": 570,
+            "gloss_unavailable": 8,
+            "transliterated_name": 8,
+            "verses": 695
+          },
+          "errors": {},
+          "manifest_pairs": 0,
+          "manifest_replay_failures": [],
+          "export_display_difference_verses": [
+            "1:1"
+          ]
+        },
+        "027": {
+          "counts": {
+            "sentences": 3312,
+            "words": 34236,
+            "dictionary_gloss": 34014,
+            "roled": 31661,
+            "unroled": 2575,
+            "unannotated_words": 152,
+            "low_confidence": 70,
+            "verses": 2509,
+            "surface_normalization_candidates": 7
+          },
+          "errors": {},
+          "manifest_pairs": 308,
+          "manifest_replay_failures": [],
+          "export_display_difference_verses": [
+            "1:1"
+          ]
+        }
+      },
+      "notes": [
+        "Read-only checks use cached exports and current manifest. Source text fingerprint is pre-display correction.",
+        "Surface normalization candidates are heuristic and may reflect homoglyph normalization.",
+        "027 and 012 current verifier results refer to current inputs; pre-insertion inputs require matching historical morphology and chunks."
+      ]
     }
   }
 }
