@@ -17,6 +17,15 @@ A clause without a verb still has a predicate when it says something about its s
 An accusative is never `s` unless it is the subject of an infinitive. In a list whose verb is left out it is `o`: κριοὺς[1o] πέντε[1o]
 A dative of the person something is given, said or belongs to is `io`, not `adv`.
 
+Keep these exact to the last sentence. Quality drops late in a batch, and tag_lint.py now reports it as "drift" (keep it under 5%):
+- Every finite verb has its own clause number (MERGED): καὶ[-] ἐγενήθη[1v] ... καὶ[-] ἐγενήθη[2v]. A coordinated verb is a new clause.
+- A genitive that depends on a noun has the same tag as that noun, never `adv` (GEN): τὴν[1o] δόξαν[1o] τοῦ[1o] ἱματισμοῦ[1o] αὐτῶν[1o]
+- A participle that acts as a verb is `v` in its own clause: λέγων[2v]. One used as a noun has the role of that noun: οἱ[1s] λέγοντες[1s] (PTC).
+- In a clause without a verb the prepositional phrase or adjective is the predicate: ἡ[1s] ἐξουσία[1s] αὐτοῦ[1s] εἰς[1p] γενεὰν[1p]. The possessive stays `s` (GENP).
+- A vocative is `adv`: Βασιλεῦ[1adv] (VOC).
+- A flag is a reason to re-read the sentence. Never change one word's tag just to make a flag go away: a correct sentence may stay flagged.
+- `vc` is only for copulas such as εἰμί and γίνομαι (VC). Every other verb is `v`.
+
 Other workers run at the same time. If you save scratch parts, put the FULL batch name (e.g. 002_wave5_b0003) in every
 filename, and before writing D/B.out.json make sure its sentence ids are the ones in D/B.prompt.txt.
 

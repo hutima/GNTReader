@@ -8,7 +8,7 @@ Run everything from the repository root. All in-progress state is on disk under 
 
 **User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
 
-**Wave 12 checkpoint (2026-12-30)** — 53/57 compiled. The four remaining books at this checkpoint were 056 Daniel (Old Greek), 048 Isaiah, 049 Jeremiah and 053 Ezekiel. Start with 056 unless the live ledger or wave status has advanced. The 49 batches total 96,015 words. Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
+**Wave 13 checkpoint (2026-12-30)** — 54/57 compiled; 056 Daniel (Old Greek) shipped. Remaining: 048 Isaiah (13 batches, partly tagged: see `wave.py status`), 049 Jeremiah (15) and 053 Ezekiel (15). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
 
 ## Pick up where the last agent stopped
 
@@ -29,7 +29,10 @@ One lead agent plans, runs the tools and checks. Workers only tag or judge. This
 - The lead stays thin. It never tags a whole batch itself and never reads whole batches, prompt files or worker logs: it reads what
   `wave.py check`, `tag_lint.py` and `tag_compare.py` print, cut to a few hundred characters a line.
 - Workers use the cheapest model that passes those checks. Do not use the lead's own model for tagging if a cheaper one is available.
-- At most 3 workers in total, none nested. Give each about 3 tag batches or 4 review batches: start-up cost is paid once per worker.
+- At most 3 workers in total, none nested. Give a small model ONE tag batch per worker (4 review batches are fine): in wave 13 its first
+  batch had 0-7% drift, its second and third 10-68%, and those had to be redone. A returned batch must show drift under 5% in `tag_lint.py`; if one half is far
+  above that, back up the output, have a fresh worker redo only that half, and fix scattered sentences with `splitclause.py D/BATCH ID 'A..B' 'A..B=role'`.
+  Read a sample too: workers have changed single words just to silence a flag (GENP). Do not edit a batch before its worker has reported.
   No two workers get the same batch. List the running workers before each launch.
 - The whole worker prompt is: the repository root, "read and follow" the brief, the directory D, the batch names in order, "no other agents, no git,
   no script may choose tags". The brief holds the rest. Do not paste Greek text, the README or project history into it.

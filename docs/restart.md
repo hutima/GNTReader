@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T14:38Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T18:15Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -148,12 +148,13 @@ Updated 2026-12-30T14:38Z. Maximum 3 simultaneous workers; nested subagents disa
 | Syntax wave10 | `054`, `055` | **Done** (2026-12-30) | Compiled both versions of Susanna with zero fallbacks. Checked article and verb alignment. |
 | Syntax wave11 | `050`, `051` | **Done** (2026-12-30) | Baruch and Lamentations compiled without fallbacks. Lamentations S7 and S206 have verbal readings despite noun morphology. Revisit morphology with later catch-up. |
 | Syntax wave12 | `046`, `057` | **Done** (2026-12-30) | Compiled Zechariah and Daniel (Theodotion), 808 sentences across nine batches. No fallbacks. Reviewed remaining lint warnings including 046 S207 and 057 S3 morphology ambiguities. |
+| Syntax wave13 | `056` | **Done** (2026-12-30) | Compiled Daniel (Old Greek), 595 sentences in six batches, no fallbacks. Added drift checks to tag_lint.py after small-model workers degraded on later batches; about 60 sentences corrected by hand. |
 | 1. Remaining compiled-book fixes | none | **Done** | Resolved on disk, awaiting apply: none |
 | 2. Remaining base text, morphology, glosses | none | **Done** | Must ship before step 3 |
-| 3. Remaining syntax tagging | `048`, `049`, `053`, `056` | **Pending** | `batch_words=2200` |
+| 3. Remaining syntax tagging | `048`, `049`, `053` | **Pending** | `batch_words=2200` |
 
-- **Totals:** 53/57 books compiled, **505,527** words.
-- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **10,931,762** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
+- **Totals:** 54/57 books compiled, **516,476** words.
+- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **11,642,835** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
 <!-- swete-ledger:end -->
 - **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
 
@@ -210,16 +211,17 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
    Work in flight is in `.generate-cache/`, on this Mac only (not in git). Never delete it. Never run `resume_luna.py`.
 
 ## State (2026-12-30; wave.py status is authoritative)
-- Waves through wave12 shipped. All 57 base texts ready. Syntax compiled for 53/57 books.
-- Syntax remaining: 048 049 053 056. Check tag-work and status first. Reuse prepared prompts and validate any saved answers before assigning work.
-- Step B complete. Do not repeat review, base application or regeneration. Keep the 323 shipped-book patches deferred. No wave open, no worker running and no pending tag outputs at the wave 12 checkpoint.
+- Waves through wave13 shipped. All 57 base texts ready. Syntax compiled for 54/57 books.
+- Syntax remaining: 048 049 053. Check tag-work and status first. Reuse prepared prompts and validate any saved answers before assigning work.
+  An answered 048 batch counts as finished only if `tag_lint.py` shows drift under 5%; `drift-backup/` holds rejected first attempts, do not restore them.
+- Step B complete. Do not repeat review, base application or regeneration. Keep the 323 shipped-book patches deferred. No wave open, no worker running and 048 tag outputs in progress at the wave 13 checkpoint.
 - For new books tag_compare.py checks against wave8 with no old tags. Link each answered file into swete-wave-backup/wave8/work for comparison. Read morphology warnings from tag_lint.py and check the word alignment.
 
 ## Next steps (tools in scripts/generate/swete_wave/)
 **User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
 
 C. Syntax for those books: `wave.py tagprep` -> workers -> checks -> `wave.py taginstall` -> README "New books" -> Ship (ledger kind `syntax`).
-   Remaining: 96,015 words across 49 batches (about 3.92 million worker tokens over several windows). Start with 056 Daniel (Old Greek), 6 batches. Then 048 Isaiah (13), 049 Jeremiah (15), 053 Ezekiel (15).
+   Remaining: 85,066 words across 43 batches, part of 048 already tagged. Order: 048 Isaiah (13), 049 Jeremiah (15), 053 Ezekiel (15).
 D. Done when `status` shows nothing open, 57/57 books are compiled, `verify.sh` is green and everything is pushed.
 
 Ship = bump `CORPUS_CACHE` in `src/sw.ts`, run `ledger.py`, run `verify.sh` (must end `ALL GREEN`), commit named files, push.
@@ -229,12 +231,12 @@ Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, `__pycache__` or witn
 - Tagging is almost the whole cost, about 80,000 worker tokens a batch. The text must be final before any batch is tagged.
   `wave.py reuse` and `tagprep` refuse to run on damaged text: fix the text, do not override them.
 - Never repeat a finished step: no `review.py prep` or `finish` on these books, no second `wave.py reuse`, no retagging of a batch that passes.
-- Correct a few wrong sentences yourself with `settag.py`. Do not send a batch back for them.
+- Correct a few wrong sentences yourself with `splitclause.py` or `settag.py`. Do not send a batch back for them.
 - Keep tool output short. Do not read whole prompt files, data files or worker logs.
 
 ## Orchestration (details in the README)
 - You plan, run tools and check. Workers tag, on the cheapest model that passes the checks, with `tag-brief.md` and a short prompt.
-- At most 3 workers at once in total, none nested, about 3 tag batches each. Do not poll them.
+- At most 3 workers at once in total, none nested, ONE tag batch each on a small model (quality collapses after the first; see README). Do not poll them.
 - A worker's report is a claim, not proof. Run `wave.py check`, `tag_lint.py` and `tag_compare.py` on every batch and read what they flag.
 - Record the token counts your runtime reports with `ledger.py`. Never invent one; leave it out if there is none.
 
