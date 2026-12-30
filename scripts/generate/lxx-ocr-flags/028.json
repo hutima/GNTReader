@@ -583,5 +583,50 @@
     "w": 14,
     "surface": "εὐλογοίμέν",
     "suggest": "εὐλογοῦμέν"
+  },
+  {
+    "sentenceId": 395,
+    "chapterLabel": "14",
+    "batchId": "028_b0002",
+    "note": "Missing final sigma.",
+    "w": 4,
+    "surface": "πατρό",
+    "suggest": "πατρός"
+  },
+  {
+    "sentenceId": 402,
+    "chapterLabel": "14",
+    "batchId": "028_b0002",
+    "note": "Missing breathing and incorrect accent.",
+    "w": 1,
+    "surface": "αμὴν",
+    "suggest": "ἀμήν"
+  },
+  {
+    "sentenceId": 409,
+    "chapterLabel": "14",
+    "batchId": "028_b0002",
+    "note": "Copula requires smooth breathing and circumflex.",
+    "w": 2,
+    "surface": "εἷ",
+    "suggest": "εἶ"
+  },
+  {
+    "sentenceId": 413,
+    "chapterLabel": "14",
+    "batchId": "028_b0002",
+    "note": "Incomplete conjunction.",
+    "w": 8,
+    "surface": "ὅτ",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 413,
+    "chapterLabel": "14",
+    "batchId": "028_b0002",
+    "note": "Copula requires smooth breathing.",
+    "w": 10,
+    "surface": "εἷ",
+    "suggest": "εἶ"
   }
 ]

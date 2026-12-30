@@ -3522,7 +3522,9 @@
     "category": "diacritic_only",
     "surface": "Εὰν",
     "suggest": "Ἐὰν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "᾿Εὰν",
+    "printed": "Ἐὰν"
   },
   {
     "flagId": "003_S1068_w11",
@@ -3532,7 +3534,9 @@
     "category": "diacritic_only",
     "surface": "του",
     "suggest": "τοῦ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἡ τιμὴ του ἄρσενος",
+    "printed": "ἡ τιμὴ τοῦ ἄρσενος"
   },
   {
     "flagId": "003_S1068_w16",
@@ -3542,7 +3546,9 @@
     "category": "diacritic_only",
     "surface": "μηνιαιου",
     "suggest": "μηνιαίου",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "μηνιαιου",
+    "printed": "μηνιαίου"
   },
   {
     "flagId": "003_S1068_w18",
@@ -3552,7 +3558,7 @@
     "category": "diacritic_only",
     "surface": "πενταέτους",
     "suggest": "πενταετοῦς",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "003_S1068_w20",
@@ -3562,7 +3568,9 @@
     "category": "diacritic_only",
     "surface": "η",
     "suggest": "ἡ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἔσται η τιμη",
+    "printed": "ἔσται ἡ τιμὴ"
   },
   {
     "flagId": "003_S1068_w21",
@@ -3572,7 +3580,9 @@
     "category": "diacritic_only",
     "surface": "τιμη",
     "suggest": "τιμὴ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "η τιμη του",
+    "printed": "ἡ τιμὴ τοῦ"
   },
   {
     "flagId": "003_S1068_w22",
@@ -3582,7 +3592,9 @@
     "category": "diacritic_only",
     "surface": "του",
     "suggest": "τοῦ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τιμη του ἄρσενος",
+    "printed": "τιμὴ τοῦ ἄρσενος"
   },
   {
     "flagId": "003_S1072_w1",
@@ -3592,6 +3604,8 @@
     "category": "diacritic_only",
     "surface": "Εὰν",
     "suggest": "Ἐὰν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "᾿Εὰν",
+    "printed": "Ἐὰν"
   }
 ]
