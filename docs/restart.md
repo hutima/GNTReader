@@ -248,6 +248,12 @@ The hotfix passed the production build, lint, typecheck, 73 Python and 289 Vites
 5. **Ruth 1:3 and missing morphology.** 3,807 Greek words have no morphology entry; 106 of them start with a spacing breathing mark
    (`᾿Αβειμέλεχ`), as in Ruth 1:3. Treat those 106 first. Judge the rest from a sample before doing more.
 
+**Decisions for this plan (user, 2026-12-30 evening).** Work from the smallest impact to the largest: display fix, then the books with the fewest
+text changes, Psalms last. Use low-cost but accurate methods: review only the affected verse (plus a neighbour when the sentence crosses into it), and give
+workers only the changed sentences, with at most the sentence before and after as read-only context. When Wong and Jasinski cannot settle a reading, check another
+online LXX (even one with a different text base), then an English translation, only to choose between readings that fit the damaged Swete text.
+Fix the 106 spacing-breathing words first, then decide on the other missing morphology from a sample.
+
 **Budget (user, 2026-12-30): start nothing new at 75% of the five-hour limit, then wind down.** Count running workers: about 3% a batch. Commit each step separately with `verify.sh` green. A push can cancel a Pages deployment
 that is still queued, so check `gh run list` and confirm the last push deployed.
 

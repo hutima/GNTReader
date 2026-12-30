@@ -9,14 +9,11 @@ import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
 import hebrewPoetryLayout from './ot-poetry.json';
 import { TokenSpan } from './TokenSpan';
+import { stripLxxEditorialMarks, stripLxxEditorialText } from './lxxEditorial';
 import { roleClass } from './syntax';
 import { isKnown } from './vocab';
 
 const lineIndents: Readonly<Partial<Record<string, number>>> = { ...poetryLayout, ...hebrewPoetryLayout };
-
-function stripLxxEditorialMarks(s: string): string {
-  return s.replace(/[¶§]/gu, '');
-}
 
 function renderBracketedSegment(
   segment: string,
@@ -141,7 +138,7 @@ export const VerseView = memo(function VerseView({
     const bracketState = { inBracket: startsInBracket };
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
-        {heading && <span className="lxx-heading grc">{stripLxxEditorialMarks(heading).replace(/\s+/gu, ' ').trim()}</span>}
+        {heading && <span className="lxx-heading grc">{stripLxxEditorialText(heading)}</span>}
         <sup className="verse-num">{label}</sup>
         <span className="grc">
           {hasInteractiveTokens ? (() => {
@@ -242,7 +239,7 @@ export const VerseView = memo(function VerseView({
             });
             return rendered;
           })() : renderBracketedSegment(
-            stripLxxEditorialMarks(display.slice(markerLength)).replace(/\s+/gu, ' ').trimStart(),
+            stripLxxEditorialText(display.slice(markerLength)),
             bracketState,
             lxxBrackets,
           )}

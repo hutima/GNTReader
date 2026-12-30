@@ -69,11 +69,11 @@ describe('Swete dictionary glosses', () => {
     };
     const { container, rerender } = render(<VerseView {...props} verse={verse} />);
     expect(container.querySelector('.verse-num')).toHaveTextContent(/^8$/u);
-    expect(container.querySelector('.grc')?.textContent?.trim()).toBe('beginning, 11 λόγοι.');
+    expect(container.querySelector('.grc')?.textContent?.trim()).toBe('beginning, λόγοι.');
     fireEvent.click(screen.getByText('beginning'));
     expect(props.onSelect).toHaveBeenCalledWith(known);
     rerender(<VerseView {...props} verse={{ ...verse, tokens: [] }} />);
-    expect(container.querySelector('.grc')).toHaveTextContent('ἀρχῇ, 11 λόγοι.');
+    expect(container.querySelector('.grc')).toHaveTextContent('ἀρχῇ, λόγοι.');
   });
 
   it('shows a contextual gloss on an unparsed word and withholds it when the verse changes', () => {
