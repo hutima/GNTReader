@@ -85,14 +85,14 @@ elif cmd=='status':
         if d.name in done or not (d/'applied-summary.json').exists(): continue
         bs=sorted((d/'work').glob('*.batch.json')); todo=[b.name.split('.')[0] for b in bs if check(b)[2]]
         print('OPEN WAVE',d.name,'works',*J(d/'applied-summary.json')['works'],'|','batches',len(bs),'| untagged or invalid:',*(todo or ['none, run finish']))
-    for label,d,suf in(('RESOLVE',C/'swete-plans/resolve-work','.ids.json'),('TAG',C/'tag-work','.batch.json')):
+    for label,d,suf in(('REVIEW',C/'swete-plans/review-work','.cand.json'),('RESOLVE',C/'swete-plans/resolve-work','.ids.json'),('TAG',C/'tag-work','.batch.json')):
         by={}
         for f in sorted(d.glob('*'+suf)):
             b=f.name[:-len(suf)]
             if label=='RESOLVE' and (C/'swete-plans'/f'{b[:3]}-resolved.json').exists(): continue
             if label=='TAG' and (C/'chunks'/b[:3]/f'{b}.json').exists(): continue
             by.setdefault(b[:3],[]).append((b,(d/f'{b}.out.json').exists()))
-        for w,x in by.items(): print(label,w,'done',sum(o for _,o in x),'of',len(x),'| missing:',*([b for b,o in x if not o] or ['none, run resolve.py finish' if label=='RESOLVE' else 'none, run taginstall']))
+        for w,x in by.items(): print(label,w,'done',sum(o for _,o in x),'of',len(x),'| missing:',*([b for b,o in x if not o] or [{'REVIEW':'none, run review.py finish','RESOLVE':'none, run resolve.py finish','TAG':'none, run taginstall'}[label]]))
 elif cmd=='tagprep':
     for w in a: prompts(C/'tag-work',[b for b in W['pack_batches'](J(C/'extracted'/f'{w}.json')) if not (C/'chunks'/w/f"{b['batchId']}.json").exists()])
 elif cmd=='taginstall':

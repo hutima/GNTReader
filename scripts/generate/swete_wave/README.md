@@ -22,7 +22,9 @@ finish that wave. Run only one orchestrating agent at a time, and at most 3 work
 
 Give a worker the brief and its batch names. Use an inexpensive capable model.
 
-- Text differences: `resolve-brief.md`, batches such as `012_r00` (up to 4 per worker).
+- Text differences: `review-brief.md`, batches such as `012_v00` (up to 4 per worker). Code aligns each verse with Wong and
+  places the edits. The worker only accepts or rejects them. (`resolve.py` / `resolve-brief.md` is the older free-form
+  method. Workers misplaced words with it, so do not start new books with it.)
 - Syntax tags: `tag-brief.md`, a directory D and batches such as `010_wave3_b0000` (about 2-4 per worker).
 
 A runtime without file tools can be given `BATCH.prompt.txt` as the whole prompt. Save its JSON answer as `BATCH.out.json`.
@@ -31,11 +33,11 @@ A runtime without file tools can be given `BATCH.prompt.txt` as the whole prompt
 
 ```bash
 T=scripts/generate/swete_wave
-python3 -B $T/resolve.py prep 012            # skip if swete-plans/012-resolved.json exists
+python3 -B $T/review.py prep 012             # writes .generate-cache/lxx-syntax/swete-plans/review-work/012_v*.prompt.txt
 #   workers answer each batch, then:
-python3 -B $T/resolve.py check 012_r00       # anchors usable
-python3 -B $T/attest.py 012_r00              # review every flagged edit against the full verse
-python3 -B $T/resolve.py finish 012          # writes 012-resolved.json
+python3 -B $T/review.py check 012_v00
+python3 -B $T/review.py finish 012           # appends accepted edits to swete-plans/012-resolved.json
+python3 -B $T/attest.py 012                  # review every flagged edit against the full verse
 python3 -B $T/wave.py start wave4 012        # new wave name each time
 #   workers tag .generate-cache/lxx-syntax/swete-wave-backup/wave4/work/*, then:
 python3 -B $T/wave.py finish wave4 012       # must print errors {}
@@ -60,7 +62,7 @@ Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render onl
 
 ## New books
 
-1. Base text: `resolve.py`, then `wave.py start` (no tagging happens for books without checkpoints), ledger kind `base`.
+1. Base text: `review.py`, then `wave.py start` (no tagging happens for books without checkpoints), ledger kind `base`.
 2. Syntax, only after every base text has shipped: `wave.py tagprep 042`, workers tag `.generate-cache/lxx-syntax/tag-work/`,
    then `wave.py taginstall 042`, ledger kind `syntax`.
 

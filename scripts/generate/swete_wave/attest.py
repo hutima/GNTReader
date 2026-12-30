@@ -50,7 +50,7 @@ for x in [y for y in sys.argv[1:] if y!='--drop']:
     items=[(i['id'],i['verse'],*i['pair']) for i in d['accepted']] if res else [(i['id'],un[i['id']]['verse'],i['before'],i['after']) for i in d['apply']]
     bad=set(); n=0; cur=base(w)
     for i,v,b,a in items:
-        u=un[i] if i<len(un) and un[i]['verse']==v else {'verse':v}
+        u=un[i] if isinstance(i,int) and i<len(un) and un[i]['verse']==v else {'verse':v}
         o=flag(w,u,b,a)
         # Whole-verse test: catches attested words inserted in the wrong place. Needs unapplied text.
         N=lambda t:ud.normalize('NFC',t)
