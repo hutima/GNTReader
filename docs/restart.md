@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T13:52Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T14:04Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -143,8 +143,9 @@ Updated 2026-12-30T13:52Z. Maximum 3 simultaneous workers; nested subagents disa
 | Fixes wave5 | `001`, `002`, `003`, `004`, `005`, `006`, `008` | **Done** (2026-12-30) | 4,688 reviewed repairs in the Pentateuch, Joshua and Judges; changed sentences retagged, accent-only sentences kept their old tags |
 | Fixes wave6 | `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026` | **Done** (2026-12-30) | Chronicles to 4 Maccabees corrected against Wong; changed sentences retagged, accent-only sentences kept their old tags |
 | Fixes wave7 | `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035` | **Done** (2026-12-30) | Odes to Psalms of Solomon corrected against Wong; Wisdom 3:5-3:17 restored; misread full stops repaired before tagging |
+| Base text wave8 | `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059` | **Done** (2026-12-30) | Corrected all 17 remaining base texts, regenerated morphology and glosses, and checked verse boundaries. Syntax pending. |
 | 1. Remaining compiled-book fixes | none | **Done** | Resolved on disk, awaiting apply: none |
-| 2. Remaining base text, morphology, glosses | `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059` | **Pending** | Must ship before step 3 |
+| 2. Remaining base text, morphology, glosses | none | **Done** | Must ship before step 3 |
 | 3. Remaining syntax tagging | `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059` | **Pending** | `batch_words=2200` |
 
 - **Totals:** 40/57 books compiled, **475,830** words.
@@ -204,18 +205,15 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
    Files on disk are authoritative. Uncommitted text, morphology or gloss changes are an open wave: finish it, never discard it.
    Work in flight is in `.generate-cache/`, on this Mac only (not in git). Never delete it. Never run `resume_luna.py`.
 
-## State (2026-12-30; `wave.py status` is authoritative)
-- Pushed: waves 2-7 = `001`-`006`, `008`, `010`-`038`, `041`; `039 040 045` needed no fixes. No wave is open. 40/57 books compiled.
-- `042`-`044`, `046`-`059`: edits reviewed and `review.py finish` run. Nothing applied yet.
-- `.generate-cache/lxx-syntax/pending-patches.json` holds 535 small ready fixes: 323 for shipped books, 212 for `042`-`059`.
+## State (2026-12-30; wave.py status is authoritative)
+- Waves 2–7 and base wave8 shipped. All 57 base texts are ready. Syntax compiled for 40/57 books.
+- Step B complete for 042–044 and 046–059. Do not repeat review, base application or regeneration.
+- 323 pending patches for shipped books. No wave open at the wave8 checkpoint.
 
-## Steps, in order (tools in `scripts/generate/swete_wave/`)
-A. Catch-up wave on shipped books: the README's "Known follow-ups". Mostly `pending.py` and `reuse`; retag only the sentences those lists name.
-   Not urgent: B may go first, since it needs no tagging and costs little.
-B. Base text, morphology and glosses for `042 043 044 046`-`059`: `scan.py --plan`, `doubles.py --plan`, `wave.py start`, type check, `pending.py`,
-   `patch.py --punct`, one `resume`, then `losses.py`, `scan.py`, `doubles.py`, `carry.py`, `stops.py`. No tagging. Ship (ledger kind `base`).
+## Steps, in order (tools in scripts/generate/swete_wave/)
+**User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
 C. Syntax for those books: `wave.py tagprep` -> workers -> checks -> `wave.py taginstall` -> README "New books" -> Ship (ledger kind `syntax`).
-   About 123,000 words in 2,200-word batches: roughly 56 batches, 4-5 million worker tokens. Spread it over several usage windows.
+   125,712 words in 2,200-word batches, with a final partial batch per book, 4-5 million worker tokens. Spread it over several usage windows.
 D. Done when `status` shows nothing open, 57/57 books are compiled, `verify.sh` is green and everything is pushed.
 
 Ship = bump `CORPUS_CACHE` in `src/sw.ts`, run `ledger.py`, run `verify.sh` (must end `ALL GREEN`), commit named files, push.
@@ -244,7 +242,7 @@ Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, `__pycache__` or witn
 - Never weaken a test to make it pass. Preserve the `010` Ruth 1:2 regression and the `010` (4 chunks) and `041` (2 chunks) batch boundaries.
 
 ## Budget and handover
-Check the usage limit before each launch, if your runtime shows it. Near 80%, start only workers that will finish before 90%. At about 90%,
+Check the usage limit before each launch, if your runtime shows it. At about 80%,
 start nothing new, record tokens, update `AGENTS.md` and `docs/restart.md`, commit only a finished and green wave, leave any open wave on disk,
 and give the user this prompt again with the current state filled in. Keep all notes free of instructions tied to one AI tool.
 ````

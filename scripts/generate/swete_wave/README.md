@@ -6,6 +6,8 @@ The scripts write prompt files and validate answer files. The agent you are usin
 Run everything from the repository root. All in-progress state is on disk under `.generate-cache/lxx-syntax/`
 (git-ignored, on this machine only), so one agent can stop and another can continue.
 
+**User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
+
 ## Pick up where the last agent stopped
 
 ```bash

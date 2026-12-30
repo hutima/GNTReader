@@ -12,6 +12,8 @@ A reading-focused PWA for the Greek NT, Hebrew OT, and Septuagint (LXX) (Vite + 
 
 These instructions apply to every agent runtime. The user switches between Claude, ChatGPT and Gemini, so leave all state on disk and keep this file and `docs/restart.md` current.
 
+**User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
+
 - **Resume:** run `python3 -B scripts/generate/swete_wave/wave.py status`, then follow `scripts/generate/swete_wave/README.md`.
 - **Details and history:** `docs/restart.md`, LXX section. Machine-readable progress: `scripts/generate/lxx-syntax-progress.json`.
 - **Limits:** one orchestrating agent, at most 3 workers in total, no nested workers.
@@ -21,10 +23,10 @@ These instructions apply to every agent runtime. The user switches between Claud
 - **Status below is generated** by `scripts/generate/swete_wave/ledger.py`. Do not edit it by hand.
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T13:52Z. 40/57 LXX books compiled (475,830 words).
+Updated 2026-12-30T14:04Z. 40/57 LXX books compiled (475,830 words).
 
 1. Compiled books still needing text fixes: none
-2. Base text, morphology and gloss fixes pending: `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059`
+2. Base text, morphology and gloss fixes pending: none
 3. Syntax tagging pending: `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059`
 <!-- swete-ledger:end -->
 

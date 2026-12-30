@@ -50,16 +50,16 @@ describe('Swete reading edition', () => {
   it('joins the printed Baruch words while retaining the raw TEI text', () => {
     const book = LXX_BOOKS.find(({ num }) => num === 1050)!;
     const xml = `<root>
-      <div subtype="chapter" n="1"><div subtype="verse" n="1"><p>λόγος</p></div></div>
-      <div subtype="chapter" n="2"><div subtype="verse" n="24"><p>σου οὓ ς ἐλάλησας</p></div></div>
-      <div subtype="chapter" n="3"><div subtype="verse" n="3"><p>ἡμεῖς ἀπολ. λύμενοι τὸν</p></div></div>
-      <div subtype="chapter" n="4"><div subtype="verse" n="1"><p>λόγος</p></div></div>
-      <div subtype="chapter" n="5"><div subtype="verse" n="1"><p>λόγος</p></div></div>
+      <div subtype="chapter" n="1"><div subtype="verse" n="1"><p>ΚAI οὗτοι οἱ λόγοι τοῦ βιβλίου οὓς ἔγραψεν B αροὺχ υἱὸς Νηρίου υἱοῦ Μαασαίου υἱοῦ Σεδεκίου υἱοῦ Ἀσαδίου υἱοῦ Χελκίου ἐν Βαβυλῶνι,</p></div></div>
+      <div subtype="chapter" n="2"><div subtype="verse" n="24"><p>καὶ οὐκ ὴκούσαμεν τῆς φωνῆς σου ἐργάσασθαι τῷ βασιλεῖ Βαβυλῶνος, καὶ ἔστησας τοὺς λόγους σου οὓ ς ἐλάλησας ἐν χερσὶν τῶν παίδων σου τῶν προφητῶν τοῦ ἐξενεχθῆναι τὰ ὀστᾶ βασιλέων ἡμῶν καὶ τὰ ὀστᾶ τῶν πατέρων ἡμῶν ἐκ τοῦ τόπου αὐτῶν.</p></div></div>
+      <div subtype="chapter" n="3"><div subtype="verse" n="3"><p>ὅτι σὺ καθήμενος τὸν αἰῶνα, καὶ ἡμεῖς ἀπολ. λύμενοι τὸν αἰῶνα.</p></div></div>
+      <div subtype="chapter" n="4"><div subtype="verse" n="1"><p>Αὕτη ἡ βίβλος τῶν προσταγμάτων τοῦ θεοῦ, καὶ ὁ νόμος ὁ ὑπάρχααον εἰς τὸν αἰώνα· πάντες οἵ κρατοῦντες αὐτὴν, εἰς ζωήν· οἱ δὲ καταλείποντες αὐτὴν ἀποθανοῦνται.</p></div></div>
+      <div subtype="chapter" n="5"><div subtype="verse" n="1"><p>Ἔκδυσαι, Ἰερουσαλήμ, τὴν στολὴν τοῦ πένθους καὶ τῆς κακώσεως σου, καὶ ἔνδυσαι τὴν εὐπρέπειαν τῆς παρά τοῦ θεοῦ δόξης εἰς τὸν αἰῶνα.</p></div></div>
     </root>`;
     const chapters = sweteXmlToChapters(xml, book);
     expect(chapters.slice(1, 3).map(chapter => chapter.verses[0]?.editionText)).toMatchObject([
-      { label: '24', text: 'σου οὓ ς ἐλάλησας', display: 'σου οὓς ἐλάλησας' },
-      { label: '3', text: 'ἡμεῖς ἀπολ. λύμενοι τὸν', display: 'ἡμεῖς ἀπολλύμενοι τὸν' },
+      { label: '24', text: 'καὶ οὐκ ὴκούσαμεν τῆς φωνῆς σου ἐργάσασθαι τῷ βασιλεῖ Βαβυλῶνος, καὶ ἔστησας τοὺς λόγους σου οὓ ς ἐλάλησας ἐν χερσὶν τῶν παίδων σου τῶν προφητῶν τοῦ ἐξενεχθῆναι τὰ ὀστᾶ βασιλέων ἡμῶν καὶ τὰ ὀστᾶ τῶν πατέρων ἡμῶν ἐκ τοῦ τόπου αὐτῶν.', display: 'καὶ οὐκ ἠκούσαμεν τῆς φωνῆς σου ἐργάσασθαι τῷ βασιλεῖ Βαβυλῶνος, καὶ ἔστησας τοὺς λόγους σου οὓς ἐλάλησας ἐν χερσὶν τῶν παίδων σου τῶν προφητῶν τοῦ ἐξενεχθῆναι τὰ ὀστᾶ βασιλέων ἡμῶν καὶ τὰ ὀστᾶ τῶν πατέρων ἡμῶν ἐκ τοῦ τόπου αὐτῶν.' },
+      { label: '3', text: 'ὅτι σὺ καθήμενος τὸν αἰῶνα, καὶ ἡμεῖς ἀπολ. λύμενοι τὸν αἰῶνα.', display: 'ὅτι σὺ καθήμενος τὸν αἰῶνα, καὶ ἡμεῖς ἀπολλύμενοι τὸν αἰῶνα.' },
     ]);
   });
 
@@ -195,7 +195,7 @@ describe('Swete reading edition', () => {
     const xml = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body><div type="edition">
       <div subtype="chapter" n="32">
         <div subtype="verse" n="head"><p>Τάδε λέγει Κύριος</p></div>
-        <div subtype="verse" n="1"><p>ἰδοὺ γὰρ βασιλεὺς</p></div>
+        <div subtype="verse" n="1"><p>ἰδοὺ γὰρ βασιλεὺς δίκαιος βασιλεύσει, καὶ ἄρχοντες μετὰ κρίσεως ἄρυβήσεται</p></div>
       </div>
     </div></body></text></TEI>`;
     const book = sweteBookInfoFromDocument(parseXml(xml), { num: 23, name: 'Isaiah', abbr: 'Isa' });
@@ -204,7 +204,7 @@ describe('Swete reading edition', () => {
     expect(chapter!.verses).toHaveLength(1);
     expect(chapter!.verses[0]).toMatchObject({
       ref: 'Isaiah 32:1',
-      editionText: { label: '1', heading: 'Τάδε λέγει Κύριος', text: 'ἰδοὺ γὰρ βασιλεὺς' },
+      editionText: { label: '1', heading: 'Τάδε λέγει Κύριος', text: 'ἰδοὺ γὰρ βασιλεὺς δίκαιος βασιλεύσει, καὶ ἄρχοντες μετὰ κρίσεως ἄρυβήσεται', display: 'ἰδοὺ γὰρ βασιλεὺς δίκαιος βασιλεύσει, καὶ ἄρχοντες μετὰ κρίσεως ἄρξουσιν' },
     });
   });
 
@@ -212,16 +212,16 @@ describe('Swete reading edition', () => {
     const xml = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body><div type="edition">
       <head>ΕΠΙΣΤΟΛΗ ΙΕΡΕΜΙΟΥ</head>
       <p>Ἀντίγραφον ἐπιστολῆς</p>
-      <div subtype="verse" n="1"><p>Διὰ τὰς ἁμαρτίας</p></div>
-      <div subtype="verse" n="2"><p>εἰσελθόντες οὖν</p></div>
+      <div subtype="verse" n="1"><p>Διὰ τὰς ἁμαρτίας ὑμῶν ἄς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων.</p></div>
+      <div subtype="verse" n="2"><p>εἰσελθόντες οὗν εἰς Βαβυλῶνα ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης.</p></div>
     </div></body></text></TEI>`;
     const book = sweteBookInfoFromDocument(parseXml(xml), { num: 1052, name: 'Letter of Jeremiah', abbr: 'EpJer' });
     expect(book).toMatchObject({ chapters: 1, chapterLabels: [''] });
     const [chapter] = sweteXmlToChapters(xml, book);
     expect(chapter!.chapterLabel).toBe('');
-    expect(chapter!.verses.map((v) => ({ ref: v.ref, heading: v.editionText?.heading, text: v.editionText?.text }))).toEqual([
-      { ref: 'Letter of Jeremiah 1', heading: 'Ἀντίγραφον ἐπιστολῆς', text: 'Διὰ τὰς ἁμαρτίας' },
-      { ref: 'Letter of Jeremiah 2', heading: '', text: 'εἰσελθόντες οὖν' },
+    expect(chapter!.verses.map((v) => ({ ref: v.ref, heading: v.editionText?.heading, text: v.editionText?.text, display: v.editionText?.display }))).toEqual([
+      { ref: 'Letter of Jeremiah 1', heading: 'Ἀντίγραφον ἐπιστολῆς', text: 'Διὰ τὰς ἁμαρτίας ὑμῶν ἄς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων.', display: 'Διὰ τὰς ἁμαρτίας ὑμῶν ἃς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων.' },
+      { ref: 'Letter of Jeremiah 2', heading: '', text: 'εἰσελθόντες οὗν εἰς Βαβυλῶνα ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης.', display: 'εἰσελθόντες οὖν εἰς Βαβυλῶνα ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης.' },
     ]);
   });
 
