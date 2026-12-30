@@ -1114,5 +1114,356 @@
     "suggest": "καὶ",
     "note": "Incomplete conjunction.",
     "batchId": "011_b0003"
+  },
+  {
+    "sentenceId": 490,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "γειλεν",
+    "suggest": "ἀπήγγειλεν",
+    "note": "Fragment of preceding verb.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 492,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "λχιτὼβ",
+    "suggest": "Ἀχιτὼβ",
+    "note": "Initial lambda misread for alpha.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 495,
+    "chapterLabel": "14",
+    "w": 2,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 495,
+    "chapterLabel": "14",
+    "w": 5,
+    "surface": "καὶὄνοματ",
+    "suggest": "καὶ ὄνομα",
+    "note": "Merged words and stray final tau.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 496,
+    "chapterLabel": "14",
+    "w": 16,
+    "surface": "ἐργομένῳ",
+    "suggest": "ἐρχομένῳ",
+    "note": "Gamma misread for chi.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 496,
+    "chapterLabel": "14",
+    "w": 17,
+    "surface": "Γαβαί",
+    "suggest": "Γαβαί",
+    "note": "",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 502,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "ἑ",
+    "suggest": "ἑκεῖ",
+    "note": "Split word with following κεῖ.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 502,
+    "chapterLabel": "14",
+    "w": 8,
+    "surface": "κεῖ",
+    "suggest": "ἑκεῖ",
+    "note": "Second part of split ἑκεῖ.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 511,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Incorrect accent on relative pronoun.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 514,
+    "chapterLabel": "14",
+    "w": 14,
+    "surface": "τετα",
+    "suggest": "τεταραγμένη",
+    "note": "Word split across sentence boundary.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 515,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "και",
+    "suggest": "καὶ",
+    "note": "Missing accent.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 515,
+    "chapterLabel": "14",
+    "w": 2,
+    "surface": "ραγμένη",
+    "suggest": "τεταραγμένη",
+    "note": "Continuation of preceding split word.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 525,
+    "chapterLabel": "14",
+    "w": 3,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing breathing.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 525,
+    "chapterLabel": "14",
+    "w": 15,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Omicron misread for alpha.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 534,
+    "chapterLabel": "14",
+    "w": 2,
+    "surface": "Ἰωαθὰν",
+    "suggest": "Ἰωναθὰν",
+    "note": "Missing nu in name.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 534,
+    "chapterLabel": "14",
+    "w": 3,
+    "surface": "ιὐκ",
+    "suggest": "οὐκ",
+    "note": "Initial iota misread for omicron.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 536,
+    "chapterLabel": "14",
+    "w": 9,
+    "surface": "ορκίσας",
+    "suggest": "ὁρκίσας",
+    "note": "Missing breathing.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 540,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "ἔσθων",
+    "suggest": "ἐσθίων",
+    "note": "Malformed present participle of ἐσθίω.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 545,
+    "chapterLabel": "14",
+    "w": 5,
+    "surface": "Ημάρτηκεν",
+    "suggest": "Ἡμάρτηκεν",
+    "note": "Missing breathing.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 548,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing iota and accent.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 551,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "καταῶν",
+    "suggest": "καταβῶμεν",
+    "note": "Malformed verb in context.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 552,
+    "chapterLabel": "14",
+    "w": 3,
+    "surface": "Πᾶν’",
+    "suggest": "Πᾶν",
+    "note": "Stray apostrophe.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 557,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "Ηροσαγάγετε",
+    "suggest": "Προσαγάγετε",
+    "note": "Initial eta misread for pi.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 560,
+    "chapterLabel": "14",
+    "w": 5,
+    "surface": "Υμεῖς",
+    "suggest": "Ὑμεῖς",
+    "note": "Missing breathing.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 565,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 566,
+    "chapterLabel": "14",
+    "w": 3,
+    "surface": "Ἰωνασθὰν",
+    "suggest": "Ἰωναθὰν",
+    "note": "Extra sigma in name.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 570,
+    "chapterLabel": "14",
+    "w": 20,
+    "surface": "Ιωναθάν",
+    "suggest": "Ἰωναθάν",
+    "note": "Missing breathing.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 571,
+    "chapterLabel": "14",
+    "w": 5,
+    "surface": "Ἰωανθάν",
+    "suggest": "Ἰωναθάν",
+    "note": "Transposed letters in name.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 572,
+    "chapterLabel": "14",
+    "w": 16,
+    "surface": "μο",
+    "suggest": "μου",
+    "note": "Missing upsilon.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 579,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "φύλων",
+    "suggest": "φύλων",
+    "note": "Continuation of preceding ἀλλοφύλων.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 584,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "αὐνανείν",
+    "suggest": "αὐνανείν",
+    "note": "Incorrect vowel in transliterated expression.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 584,
+    "chapterLabel": "14",
+    "w": 6,
+    "surface": "ἐπάταξεντὸν",
+    "suggest": "ἐπάταξεν τὸν",
+    "note": "Merged words.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 586,
+    "chapterLabel": "14",
+    "w": 13,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 595,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "ἀναθεμετιεῖς",
+    "suggest": "ἀναθεματιεῖς",
+    "note": "Epsilon misread for alpha.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 599,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "εἴπει",
+    "suggest": "εἶπεν",
+    "note": "Malformed narrative verb.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 599,
+    "chapterLabel": "15",
+    "w": 19,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 603,
+    "chapterLabel": "15",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Omicron misread for alpha.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 632,
+    "chapterLabel": "15",
+    "w": 13,
+    "surface": "ῥ’",
+    "suggest": "ῥῆμα",
+    "note": "Truncated noun.",
+    "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 637,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "ἀνέστρεωεν",
+    "suggest": "ἀνέστρεψεν",
+    "note": "Omega misread for psi.",
+    "batchId": "011_b0004"
   }
 ]

@@ -25,5 +25,14 @@
     "suggest": "οὐδ’",
     "note": "Context requires οὐδ’ ὣς, meaning not even so.",
     "batchId": "037_b0000"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "9",
+    "w": 2,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires iota subscript and circumflex.",
+    "batchId": "037_b0001"
   }
 ]
