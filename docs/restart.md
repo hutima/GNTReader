@@ -128,17 +128,17 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-30T04:58Z. **Paused cleanly at user request. Zero active workers, zero active claims (`.generate-cache/lxx-syntax/claims/` empty).** Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T05:06Z. **Paused cleanly at user request. Zero active workers, zero active claims (`.generate-cache/lxx-syntax/claims/` empty).** Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage / Slice | Works | Status | Notes |
 | --- | --- | --- | --- |
 | Stage 1 — Missing passages + repack | `012`, `027`, `swete_repack.py` | **Done (`ee2a00e`)** | `012` `23:30` + `027` `118:28–35` & `118:131`/`133` relabels; `test_swete_repack.py` integrated |
-| Stage 2 — Wong-first planner | All 57 works (`swete_wong_plan.py`) | **Done (`0523c82`)** | `4,173` `auto_apply` + `8,307` `unresolved`; `71/71` Python tests green |
-| Stage 3 Wave 1 — Compiled fixes + Bucket B | `013`, `014` | **Done (this checkpoint)** | `013` (`638` pairs, `20,392w`, `436` retagged, `781` reused, `0` fb, `177` OCR flags) & `014` (`804` pairs, `18,614w`, `496` retagged, `604` reused, `0` fb, `140` OCR flags); Bucket B `106`/`187` cleared; `swete_verify.py` `errors {}` |
+| Stage 2 — Wong-first planner + elision rule | All 57 works (`swete_wong_plan.py`) | **Done (`0523c82` + elision update)** | Added unspaced-elision split rule (`+29` repairs across `004/005/012/013/014`, e.g. `013 1:33` `μεθ’ὑμῶν -> μεθ’ ὑμῶν`); refreshed remaining plans: `3,858` `auto_apply` + `7,684` `unresolved` (`72/72` Python tests green) |
+| Stage 3 Wave 1 — Compiled fixes + Bucket B | `013`, `014` | **Done (`3667579`); `+18` auto follow-up** | `638`+`804` repairs & `106`+`187` Bucket B cleared (`0` fb, `swete_verify.py` `errors {}`); needs tiny follow-up apply/retag for the newly detected `12` (`013`, incl. `1:33`) + `6` (`014`) remaining `auto_apply` pairs |
 | Stage 3 Clean compiled works | `039`, `040`, `045` | **Clean (0 fixes)** | Verified `0` `auto_apply` and `0` actionable `unresolved` |
-| Stage 3 Waves 2–5 — Resolved, awaiting apply/retag | `010`, `036–038`, `017–022`, `023–026`, `028–031`, `035`, `015–016`, `032–034` | **Resolved on disk** | `24` works resolved (`0` rejected) in `.generate-cache/lxx-syntax/swete-plans/*-resolved.json`; ready for `/scratch/apply_wave.py` + `retag_wave.py` (preserve `010`/`041` pilot boundaries) |
-| Stage 3 Remaining compiled waves | `041` (`auto=14, unres=0`); `011`, `012`, `027`, `001–008` | **Pending** | `task-277` (`011/012/027`) cancelled early (`011` partially cached in task log only, no `*-resolved.json` written yet); all 40 compiled works must ship fixes BEFORE new books |
+| Stage 3 Waves 2–5 — Resolved, awaiting apply/retag | `010`, `036–038`, `017–022`, `023–026`, `028–031`, `035`, `015–016`, `032–034` | **Resolved on disk** | `24` works resolved (`0` rejected) in `.generate-cache/lxx-syntax/swete-plans/*-resolved.json`; ready for `apply_wave.py` + `retag_wave.py` (preserve `010`/`041` pilot boundaries) |
+| Stage 3 Remaining compiled waves | `041` (`auto=14, unres=0`); `011`, `012`, `027`, `001–008` | **Pending** | Includes `004` (`1`), `005` (`1`), `012` (`10`) unspaced elisions; `task-277` (`011/012/027`) cancelled early (no `*-resolved.json` written yet); all 40 compiled works must ship fixes BEFORE new books |
 | Stage 4 — New-book base text + morph + glosses | `042`–`059` (17 books) | **Pending (`0%` started)** | `1,395` `auto_apply` + `830` `unresolved` planned; apply, regenerate morph/glosses/extracted, commit & push BEFORE finalizing syntax |
 | Stage 5 — Finalize syntax tagging | `042`–`059` (17 books) | **Pending (`0%` started)** | Resumes at `042_b0000` ONLY after Stage 4 ships |
 
@@ -218,7 +218,9 @@ Treat actual repo files, `lxx-syntax-progress.json`, and local caches as authori
 
 ## 3. Strict Order of Operations
 Check the progress table in `docs/restart.md` and `lxx-syntax-progress.json`, and continue in this exact order:
-1. **Finish all remaining fixes on the 40 compiled books first** (applying `auto_apply` + resolved `unresolved` pairs in `src/io/lxxManifest.ts`, bumping `morphologyRevision`, regenerating `public/lxx-morph/`, `src/io/lxx-glosses/`, and `extracted/`, retagging only changed/backlogged sentences with byte-identical `lxx-syntax-workflow.py` prompts, repacking, compiling, aggregating OCR flags, bumping `CORPUS_CACHE` in `src/sw.ts`, verifying, committing, and pushing each wave).
+1. **Finish all remaining fixes on the 40 compiled books first**:
+   - First apply the newly detected unspaced-elision/auto pairs on `013` (`12` pairs incl. `1:33` `μεθ’ὑμῶν -> μεθ’ ὑμῶν`) and `014` (`6` remaining `auto_apply` pairs), regenerate morph/glosses/extraction, and selectively retag/repack/compile only those touched sentences (`swete_retag.py` + `swete_repack.py`).
+   - Apply the 24 already-resolved compiled works (`010, 036–038, 017–022, 023–026, 028–031, 035, 015–016, 032–034`) + `041`, then resolve/apply `011, 012, 027` and `001–008` (whose refreshed plans already include the `004`/`005`/`012` unspaced-elision repairs); bump `morphologyRevision`, regenerate `public/lxx-morph/`, `src/io/lxx-glosses/`, and `extracted/`, retag only changed sentences with byte-identical `lxx-syntax-workflow.py` prompts, repack, compile, aggregate OCR flags, bump `CORPUS_CACHE` in `src/sw.ts`, verify, commit, and push each wave.
 2. **Apply & ship base text, morphology, and gloss fixes for all 17 uncompiled books (`042`–`059`)** — verify, commit, and push them to `origin/main` BEFORE finalizing syntax tagging.
 3. **Finalize syntax tagging for `042`–`059`** using `scripts/generate/lxx-syntax-workflow.py` (`batch_words=2200`, concurrency <= 3), compiling, aggregating OCR flags, verifying, updating docs, committing, and pushing after each wave.
 

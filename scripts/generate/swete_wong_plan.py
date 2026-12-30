@@ -992,6 +992,33 @@ def plan_work(
                 snippet_around(current[verse], s, e), new_span, j_slice_text,
             )
 
+        # Deterministic pass for unspaced elisions (e.g. μεθ’ὑμῶν -> μεθ’ ὑμῶν)
+        # where word_spans splits on the apostrophe so token alignment is equal
+        # and the hunk loop skipped the missing space as whitespace-invisible.
+        cur_spans = word_spans(current[verse])
+        cur_plain = [plain_key(w) for _, _, w in cur_spans]
+        rw_map = swete_repairs.mapping(cur_plain, w_plain)
+        rj_elision_map = swete_repairs.mapping(cur_plain, j_plain) if j_text is not None else {}
+        for idx in range(len(cur_spans) - 2, -1, -1):
+            r_start, r_end, r_word = cur_spans[idx]
+            n_start, n_end, n_word = cur_spans[idx + 1]
+            if r_end != n_start or not r_word or r_word[-1] not in APOSTROPHES:
+                continue
+            if idx not in rw_map or (idx + 1) not in rw_map or rw_map[idx + 1] != rw_map[idx] + 1:
+                continue
+            m = rw_map[idx]
+            w_gap = w_text[w_spans[m][1]:w_spans[m + 1][0]]
+            if not w_gap or not all(c.isspace() for c in w_gap):
+                continue
+            j_sep = False
+            if j_text is not None and idx in rj_elision_map and (idx + 1) in rj_elision_map:
+                jm = rj_elision_map[idx]
+                if rj_elision_map[idx + 1] == jm + 1:
+                    j_gap = j_text[j_spans[jm][1]:j_spans[jm + 1][0]]
+                    j_sep = bool(j_gap) and all(c.isspace() for c in j_gap)
+            src = "jasinski+wong" if j_sep else "wong_only"
+            try_auto_apply(verse, r_start, n_end, f"{r_word} {n_word}", "merged_word", src)
+
     for g in rem_gaps:
         r_lbls = g["reader"]
         w_lbls = g["witness"]

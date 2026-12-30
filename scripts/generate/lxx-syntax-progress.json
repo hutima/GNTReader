@@ -8847,7 +8847,7 @@
       }
     },
     "comparison": "012 (23:30) and 027 (118:28-35 + relabels 118:131/118:133) inserted, regenerated, selectively retagged (1+12 sentences, 1111+3310 reused), repacked, compiled and verified (40/57 compiled, 472,745 words). Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging. Bible Hub checks covered six target references across six pages, not full collation. Haggai 2:1 date spans a different boundary in Bible Hub. Preserve reader numbering. Joel had three fallback sentences. All three new books passed tests. Local insert.py and target.py are unrun drafts. Review first, including source attribution, actual HTML reftext markers and tests. Keep insertions pending until validated.",
-    "next": "Paused cleanly at user request (no active workers or claims). Next: (1) apply, regenerate, retag changed sentences, compile, verify & push the 24 already-resolved compiled works (010,036-038,041; 017-022; 023-026,028-031,035; 015-016,032-034) plus resolve/apply remaining compiled works (011,012,027; 001-008); (2) apply & ship base text, morph, and gloss fixes for all 17 uncompiled books (042-059) BEFORE finalizing syntax tagging; (3) finalize syntax tagging starting at 042_b0000.",
+    "next": "Paused cleanly at user request (zero active workers or claims). Next: (1) apply the 29 new unspaced-elision auto_apply repairs (incl. 013: 12 incl. 1:33 μεθ’ὑμῶν, 014: 6 remaining auto_apply, plus 004/005/012 in their waves) and apply/retag/compile/push the 24 already-resolved compiled works (010,036-038,041; 017-022; 023-026,028-031,035; 015-016,032-034) plus resolve/apply remaining compiled works (011,012,027; 001-008); (2) apply & ship base text, morph, and gloss fixes for all 17 uncompiled books (042-059) BEFORE finalizing syntax tagging; (3) finalize syntax tagging starting at 042_b0000.",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -9248,18 +9248,28 @@
     },
     "wong_plans": {
       "total_works": 57,
-      "total_auto_apply_pairs": 4173,
-      "total_unresolved": 8307,
+      "total_auto_apply_pairs": 3858,
+      "total_unresolved": 7684,
       "compiled_40_works": {
-        "auto_apply_pairs": 2778,
-        "unresolved": 7477
+        "auto_apply_pairs": 2463,
+        "unresolved": 6854
       },
       "uncompiled_17_works": {
         "auto_apply_pairs": 1395,
         "unresolved": 830
       },
+      "unspaced_elisions_added": {
+        "004": 1,
+        "005": 1,
+        "012": 10,
+        "013": 12,
+        "014": 5,
+        "total": 29
+      },
       "stale_audits": [
         "012",
+        "013",
+        "014",
         "027",
         "039",
         "040",

@@ -161,6 +161,33 @@ class WongPlanUnitTests(unittest.TestCase):
         self.assertNotIn("1:2", plan["auto_apply"])
         self.assertFalse(any(u["verse"] == "1:2" for u in plan["unresolved"]))
 
+    def test_unspaced_elision_split_and_glitch_guard(self):
+        export = {
+            "work": "013",
+            "original": {"1:33": "Δάβετε τοὺς δούλους μεθ’ὑμῶν."},
+            "base": {
+                "1:33": "Λάβετε τοὺς δούλους μεθ’ὑμῶν.",
+                "1:34": "Ἀν’άβλεψον.",
+            },
+            "duplicates": {},
+            "protectedVerses": ["1:33"],
+        }
+        witness = {
+            "1:33": "Λάβετε τοὺς δούλους μεθ᾽ ὑμῶν.",
+            "1:34": "Ἀνάβλεψον.",
+        }
+        plan = planner.plan_work(export, witness)
+        replay_plan(export, plan)
+        self.assertEqual(plan["auto_apply"].get("1:33"), [["μεθ’ὑμῶν", "μεθ’ ὑμῶν"]])
+        self.assertEqual(
+            [d["kind"] for d in plan["auto_apply_details"] if d["verse"] == "1:33"],
+            ["merged_word"],
+        )
+        # Stray apostrophe inside a single Wong word must NOT trigger the elision split.
+        self.assertFalse(
+            any(d["verse"] == "1:34" and d["kind"] == "merged_word" for d in plan["auto_apply_details"])
+        )
+
 
 @unittest.skipUnless(
     os.environ.get("SWETE_REPO") or os.environ.get("GNTREADER_ROOT"),
@@ -201,6 +228,10 @@ class RealCorpusPlanTests(unittest.TestCase):
             _, plan = self._plan_for(w)
             self.assertEqual(plan["counts"]["auto_apply_pairs"], 0, msg=f"{w} unexpected auto_apply")
             self.assertTrue(plan["audit_stale"], msg=f"{w} should detect stale audit")
+
+        # 013 1:33 must detect the unspaced elision μεθ’ὑμῶν -> μεθ’ ὑμῶν
+        _, kgd3 = self._plan_for("013")
+        self.assertIn(["μεθ’ὑμῶν", "μεθ’ ὑμῶν"], kgd3["auto_apply"].get("1:33", []))
 
     def test_known_non_gaps_and_030_quarantine(self):
         # 004 Numbers and 006 Joshua reordered labels recorded as non_gaps
