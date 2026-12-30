@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T07:21Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T07:29Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -145,7 +145,7 @@ Updated 2026-12-30T07:21Z. Maximum 3 simultaneous workers; nested subagents disa
 | 3. Remaining syntax tagging | `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059` | **Pending** | `batch_words=2200` |
 
 - **Totals:** 40/57 books compiled, **473,927** words.
-- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **6,694,764** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
+- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **6,790,309** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
 <!-- swete-ledger:end -->
 - **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive `flash` workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
 
@@ -202,8 +202,17 @@ Finish it through the final syntax tagging. Everything below uses ordinary shell
    finish that wave first and never discard them. Work in flight is in `.generate-cache/` on this Mac only (not in git).
    Never delete it, never restart `resume_luna.py`, and run one lead agent at a time.
 
+## State when this prompt was last updated (2026-12-30; `wave.py status` is authoritative)
+- Pushed: waves 2-4 (`010`-`014`, `027`, `036`-`038`, `041`).
+- OPEN, uncommitted, on this Mac: `wave5` = `001 002 003 004 005 006 008`. Text applied and checked for losses. 19 of 42 tag batches are
+  answered and checked: all of `001` and `002`, and `003` b0, b1, b4. Still to tag: `003` b2-b3, `004` b0-b5, `005` b0-b5, `006` b0-b4, `008` b0-b3.
+  Batch folder: `.generate-cache/lxx-syntax/swete-wave-backup/wave5/work`. No workers were left running.
+- Edit reviews are answered for `015`-`026`, `028`-`035`, `043`-`046`, `048`-`059`. `015`-`035` and `043`-`059` were audited once and
+  corrected; they still need `review.py finish`. `042` and `047` have a plan
+  file but no review batches yet: run `review.py prep`, `gaps` and `stray` on them as the README describes.
+
 ## Steps, in this order
-A. OPEN WAVE, if any: get missing tag batches answered, run `wave.py check` AND `tag_lint.py` on each, `wave.py finish`, then "Ship" below.
+A. OPEN WAVE, if any: get missing tag batches answered, run `wave.py check`, `tag_lint.py` AND `tag_compare.py` on each, `wave.py finish`, then "Ship" below.
    Its text has already passed `losses.py`. Later text fixes go through `patch.py`, then `wave.py resume WAVE WORK...`; note that `resume`
    can renumber batches, so do it before tagging, not after.
 B. Finish edit reviews that `status` lists as missing (`*_vs`, `*_vg`, `*_vNN`). Then for each book:
@@ -215,7 +224,7 @@ C. Compiled books, as waves of about 3-7 books:
    4. Catch-up: `010`-`014`, `027`, `036`-`038`, `041`. Run `review.py stray` on them, repair the damaged chapter openings
       listed under "Known follow-ups" in the README, and apply OCR flags the taggers raised if Wong confirms them.
       Also run `tag_lint.py` on the wave 2-4 retagged sentences and correct real mistakes (waves 2-4 shipped before that check existed).
-   Each wave: `wave.py start` -> `losses.py` (fix every real loss before tagging) -> workers tag -> `wave.py check` + `tag_lint.py` -> `wave.py finish` -> Ship.
+   Each wave: `wave.py start` -> `losses.py` (fix every real loss before tagging) -> workers tag -> `wave.py check` + `tag_lint.py` + `tag_compare.py` -> `wave.py finish` -> Ship.
 D. Base text, morphology and glosses for every uncompiled book: `042 043 044 046 047 048 049 050 051 052 053 054 055 056 057 058 059`.
    Same review steps and `wave.py start`; no tagging happens yet. Ship all of them (ledger kind `base`) before step E.
 E. Syntax for those same books: `wave.py tagprep WORK...` (2,200-word batches) -> workers tag `.generate-cache/lxx-syntax/tag-work/`
@@ -237,7 +246,9 @@ Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, `__pycache__` or witn
 - Workers reject too many insertions. Wong transcribes the same edition, so a word it has and we lack is normally a word our scan lost.
   Wong also has its own misprints: use `review.py fix BATCH set N TEXT` to accept an edit with the typo corrected.
 - Tagging mistakes that pass `wave.py check`: the predicate of "these are the generations of X" tagged `s` instead of `p`, and
-  indirect objects tagged `adv`. Compare with the previous tags in `swete-wave-backup/WAVE/.generate-cache/lxx-syntax/chunks/` when unsure.
+  indirect objects tagged `adv`. `tag_compare.py` prints old and new tags side by side; `--restore` puts better old tags back.
+- When you correct tags by position, print word[tag] afterwards and read it: off-by-one edits still pass the count check.
+- A worker's report is a claim, not proof. One said no script made its tags when it had filled runs by code. Run the checks yourself.
 - Workers running together share a scratch folder: file names there must carry the full batch name, or one book's tags land in another's file.
 - OPEN QUESTION for the user (ask once, unless `AGENTS.md` records an answer): when only accents or capitals of a sentence changed, may its
   old tags be kept if the letters and the grammar data given to the tagger are both unchanged? In wave 5 that is 1,430 of 4,402 changed

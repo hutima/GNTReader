@@ -7333,7 +7333,7 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-30T07:21Z",
+    "updated_utc": "2026-12-30T07:29Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
       "swete": "See swete.next and swete.waves."
@@ -9506,7 +9506,8 @@
       "repair_wave5_001_lint": 185243,
       "tag_wave5_002_b0_b2": 288237,
       "tag_wave5_002_b3_b5": 231002,
-      "tag_wave5_002_b6_003_b4": 178713
+      "tag_wave5_002_b6_003_b4": 178713,
+      "tag_wave5_003_b0_b1": 95545
     }
   }
 }

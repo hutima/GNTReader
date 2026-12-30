@@ -97,3 +97,4 @@ Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render onl
 - `tag_lint.py D/BATCH...` finds tags that pass the word count but call a predicate a subject. Run it on every returned batch
   before `wave.py finish`; send flagged sentences back when a batch is well above 5%. Waves 2-4 were shipped without it:
   lint their retagged sentences in the catch-up wave.
+- `tag_compare.py WAVE BATCH...` shows where new tags differ from the old ones although only accents changed; `--restore` puts old tags back.
