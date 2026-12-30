@@ -43,5 +43,23 @@
     "suggest": "συγκoίτου",
     "note": "Nasal assimilation before κ.",
     "batchId": "038_b0000"
+  },
+  {
+    "sentenceId": 130,
+    "chapterLabel": "7",
+    "w": 2,
+    "surface": "ἐπίχαιρέ",
+    "suggest": "ἐπιχαῖρέ",
+    "note": "Incorrect accentuation.",
+    "batchId": "038_b0001"
+  },
+  {
+    "sentenceId": 139,
+    "chapterLabel": "7",
+    "w": 10,
+    "surface": "κατασκηνοῦντας",
+    "suggest": "κατασκηνοῦντα",
+    "note": "Accusative participle should agree with neuter plural πρόβατα.",
+    "batchId": "038_b0001"
   }
 ]
