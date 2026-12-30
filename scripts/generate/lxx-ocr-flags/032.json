@@ -232,5 +232,95 @@
     "suggest": "καταγελᾷ",
     "note": "Context requires third singular.",
     "batchId": "032_b0005"
+  },
+  {
+    "sentenceId": 1213,
+    "chapterLabel": "40",
+    "w": 11,
+    "surface": "ἡ",
+    "suggest": "ἢ",
+    "note": "Comparative conjunction before βραχίων.",
+    "batchId": "032_b0006"
+  },
+  {
+    "sentenceId": 1213,
+    "chapterLabel": "40",
+    "w": 13,
+    "surface": "σοί",
+    "suggest": "σοι",
+    "note": "Enclitic dative pronoun.",
+    "batchId": "032_b0006"
+  },
+  {
+    "sentenceId": 1225,
+    "chapterLabel": "40",
+    "w": 7,
+    "surface": "ἐνκαταπαίζεσθαι",
+    "suggest": "ἐγκαταπαίζεσθαι",
+    "note": "Assimilation before κ.",
+    "batchId": "032_b0006"
+  },
+  {
+    "sentenceId": 1226,
+    "chapterLabel": "40",
+    "w": 8,
+    "surface": "τετρά",
+    "suggest": "τετράποσιν",
+    "note": "Likely split compound with following ποσιν.",
+    "batchId": "032_b0006"
+  },
+  {
+    "sentenceId": 1235,
+    "chapterLabel": "40",
+    "w": 5,
+    "surface": "ῥἴνα",
+    "suggest": "ῥῖνα",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "032_b0006"
+  },
+  {
+    "sentenceId": 1266,
+    "chapterLabel": "41",
+    "w": 4,
+    "surface": "χόρθον",
+    "suggest": "χόρτον",
+    "note": "Likely letter substitution in χόρτον.",
+    "batchId": "032_b0006"
+  },
+  {
+    "sentenceId": 1272,
+    "chapterLabel": "41",
+    "w": 10,
+    "surface": "ἐνκαταπαίζεσθαι",
+    "suggest": "ἐγκαταπαίζεσθαι",
+    "note": "Assimilation before κ.",
+    "batchId": "032_b0006"
+  },
+  {
+    "sentenceId": 1274,
+    "chapterLabel": "42",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν",
+    "note": "Missing initial rough breathing.",
+    "batchId": "032_b0006"
+  },
+  {
+    "sentenceId": 1314,
+    "chapterLabel": "42",
+    "w": 10,
+    "surface": "θαιμι",
+    "suggest": "Θαιμανίτιδος",
+    "note": "Likely split place name with following νείτιδος.",
+    "batchId": "032_b0006"
+  },
+  {
+    "sentenceId": 1314,
+    "chapterLabel": "42",
+    "w": 11,
+    "surface": "νείτιδος",
+    "suggest": "Θαιμανίτιδος",
+    "note": "Continuation of split place name.",
+    "batchId": "032_b0006"
   }
 ]

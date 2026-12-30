@@ -538,5 +538,356 @@
     "suggest": "καὶ",
     "note": "Incomplete conjunction.",
     "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 256,
+    "chapterLabel": "9",
+    "w": 27,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 259,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 263,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "ἐποί",
+    "suggest": "ἐποίησεν",
+    "note": "Truncated verb.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "9",
+    "w": 4,
+    "surface": "ονὸμἄ",
+    "suggest": "ὄνομα",
+    "note": "Corrupted noun accents.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "αὐτου",
+    "suggest": "αὐτοῦ",
+    "note": "Missing accent.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "έποίησεν",
+    "suggest": "ἐποίησεν",
+    "note": "Incorrect initial breathing and accent.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "έν",
+    "suggest": "ἐν",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "9",
+    "w": 10,
+    "surface": "Αἰγὐπτῴ",
+    "suggest": "Αἰγύπτῳ",
+    "note": "Incorrect breathing and accent placement.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 271,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "οἲ",
+    "suggest": "οἳ",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "9",
+    "w": 2,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 273,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "θησαν",
+    "suggest": "τῇ ὁδῷ",
+    "note": "Context suggests a corrupted phrase meaning on the journey; uncertain.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 279,
+    "chapterLabel": "9",
+    "w": 17,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 282,
+    "chapterLabel": "9",
+    "w": 17,
+    "surface": "Ἰαραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing sigma in proper name.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 290,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "ὀπὸς",
+    "suggest": "ἀπὸς",
+    "note": "Corrupt word; likely part of a phrase expressing service to God, possibly ἀπ’.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 291,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "Ἀνηηἑλη",
+    "suggest": "Ἀνήγγειλαν",
+    "note": "Corrupted verb; context suggests they reported.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 303,
+    "chapterLabel": "10",
+    "w": 29,
+    "surface": "μὲ",
+    "suggest": "με",
+    "note": "Enclitic accusative pronoun lacks accent here.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 311,
+    "chapterLabel": "10",
+    "w": 2,
+    "surface": "ὑπολειξ",
+    "suggest": "ὑπολειφθήσεται",
+    "note": "Truncated verb; context predicts none shall remain.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 317,
+    "chapterLabel": "10",
+    "w": 20,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing on iota.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 320,
+    "chapterLabel": "10",
+    "w": 2,
+    "surface": "ἵστη",
+    "suggest": "ἔστη",
+    "note": "Context requires a finite past form of ἵστημι.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 326,
+    "chapterLabel": "10",
+    "w": 15,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 331,
+    "chapterLabel": "10",
+    "w": 19,
+    "surface": "Ἰ",
+    "suggest": "Ἰερειμούθ",
+    "note": "Truncated proper name, consistent with the preceding list.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 332,
+    "chapterLabel": "10",
+    "w": 3,
+    "surface": "γαγον",
+    "suggest": "ἤγαγον",
+    "note": "Missing augment and accent.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 332,
+    "chapterLabel": "10",
+    "w": 10,
+    "surface": "πά",
+    "suggest": "πάντας",
+    "note": "Truncated adjective modifying the accusative plural.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 339,
+    "chapterLabel": "10",
+    "w": 18,
+    "surface": "ἔνπνεον",
+    "suggest": "ἔμπνεον",
+    "note": "Expected assimilation to μ before π.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 342,
+    "chapterLabel": "10",
+    "w": 20,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 342,
+    "chapterLabel": "10",
+    "w": 22,
+    "surface": "ἔνπνεον",
+    "suggest": "ἔμπνεον",
+    "note": "Expected assimilation to μ before π.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 343,
+    "chapterLabel": "10",
+    "w": 4,
+    "surface": "βααιλεῖ",
+    "suggest": "βασιλεῖ",
+    "note": "Sigma misread as alpha.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 343,
+    "chapterLabel": "10",
+    "w": 9,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 345,
+    "chapterLabel": "10",
+    "w": 31,
+    "surface": "Αεβνά",
+    "suggest": "Λεβνά",
+    "note": "Initial lambda misread as alpha.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 347,
+    "chapterLabel": "10",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing on iota.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 348,
+    "chapterLabel": "10",
+    "w": 38,
+    "surface": "ἐνπνέον",
+    "suggest": "ἐμπνέον",
+    "note": "Expected assimilation to μ before π.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 350,
+    "chapterLabel": "10",
+    "w": 9,
+    "surface": "ἐνπνέον",
+    "suggest": "ἐμπνέον",
+    "note": "Expected assimilation to μ before π.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 353,
+    "chapterLabel": "10",
+    "w": 18,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 356,
+    "chapterLabel": "10",
+    "w": 7,
+    "surface": "ἐνπνέον",
+    "suggest": "ἐμπνέον",
+    "note": "Expected assimilation to μ before π.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 360,
+    "chapterLabel": "11",
+    "w": 55,
+    "surface": "παραλίοθς",
+    "suggest": "παραλίους",
+    "note": "Theta misread for upsilon.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 362,
+    "chapterLabel": "11",
+    "w": 13,
+    "surface": "βάλον",
+    "suggest": "ἔβαλον",
+    "note": "Missing augment.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 366,
+    "chapterLabel": "11",
+    "w": 23,
+    "surface": "κοτ’",
+    "suggest": "κατ’",
+    "note": "Vowel misread in preposition.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 367,
+    "chapterLabel": "11",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "006_b0002"
+  },
+  {
+    "sentenceId": 369,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "ὐτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Missing initial alpha.",
+    "batchId": "006_b0002"
   }
 ]
