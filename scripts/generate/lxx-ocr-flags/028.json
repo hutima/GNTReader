@@ -1,0 +1,299 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "028_b0000",
+    "note": "Missing breathing and accent.",
+    "w": 1,
+    "surface": "Ασωμεν",
+    "suggest": "ᾌσωμεν"
+  },
+  {
+    "sentenceId": 8,
+    "chapterLabel": "1",
+    "batchId": "028_b0000",
+    "note": "Diaeresis on the dative ending.",
+    "w": 7,
+    "surface": "ἰσχύι",
+    "suggest": "ἰσχύϊ"
+  },
+  {
+    "sentenceId": 15,
+    "chapterLabel": "1",
+    "batchId": "028_b0000",
+    "note": "Incorrect breathing and accent.",
+    "w": 5,
+    "surface": "ὔδατι",
+    "suggest": "ὕδατι"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "1",
+    "batchId": "028_b0000",
+    "note": "Latin-like lambda misread for initial omega with rough breathing.",
+    "w": 1,
+    "surface": "λδήγησας",
+    "suggest": "ὡδήγησας"
+  },
+  {
+    "sentenceId": 22,
+    "chapterLabel": "1",
+    "batchId": "028_b0000",
+    "note": "Incorrect initial vowel and breathing.",
+    "w": 1,
+    "surface": "ἐδῖνες",
+    "suggest": "ὠδῖνες"
+  },
+  {
+    "sentenceId": 30,
+    "chapterLabel": "1",
+    "batchId": "028_b0000",
+    "note": "Missing accent.",
+    "w": 11,
+    "surface": "θαλασσης",
+    "suggest": "θαλάσσης"
+  },
+  {
+    "sentenceId": 53,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Extraneous iota.",
+    "w": 1,
+    "surface": "ὡις",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 60,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Extraneous omicron in the genitive plural of ἀρήν.",
+    "w": 8,
+    "surface": "ἀρνοῶν",
+    "suggest": "ἀρνῶν"
+  },
+  {
+    "sentenceId": 62,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Incorrect nasal spelling before κ.",
+    "w": 2,
+    "surface": "ἐνκατέλειπεν",
+    "suggest": "ἐγκατέλειπεν"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "κ misread for ε.",
+    "w": 1,
+    "surface": "θκὸν",
+    "suggest": "θεὸν"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "υ misread for γ in the compound verb.",
+    "w": 5,
+    "surface": "ἐυκατέλειπες",
+    "suggest": "ἐγκατέλειπες"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Incorrect breathing and accent.",
+    "w": 1,
+    "surface": "ὄτι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 74,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Missing rough breathing and iota subscript.",
+    "w": 10,
+    "surface": "ἄδου",
+    "suggest": "ᾅδου"
+  },
+  {
+    "sentenceId": 79,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Missing initial ε and accent.",
+    "w": 1,
+    "surface": "ξωθεν",
+    "suggest": "ἔξωθεν"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Spurious grave accent.",
+    "w": 1,
+    "surface": "οὺκ",
+    "suggest": "οὐκ"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Missing elision mark.",
+    "w": 5,
+    "surface": "παρ",
+    "suggest": "παρ᾽"
+  },
+  {
+    "sentenceId": 106,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Dative feminine agreement with the implied χείρ.",
+    "w": 12,
+    "surface": "δεξιῷ",
+    "suggest": "δεξιᾷ"
+  },
+  {
+    "sentenceId": 107,
+    "chapterLabel": "2",
+    "batchId": "028_b0000",
+    "note": "Accent normalization before an enclitic.",
+    "w": 6,
+    "surface": "μάχαιράν",
+    "suggest": "μάχαιράν"
+  },
+  {
+    "sentenceId": 114,
+    "chapterLabel": "3",
+    "batchId": "028_b0000",
+    "note": "χ misread for the dative ending ῳ.",
+    "w": 6,
+    "surface": "Κυρίχ",
+    "suggest": "Κυρίῳ"
+  },
+  {
+    "sentenceId": 117,
+    "chapterLabel": "3",
+    "batchId": "028_b0000",
+    "note": "Incorrect rough breathing.",
+    "w": 10,
+    "surface": "ἕστιν",
+    "suggest": "ἔστιν"
+  },
+  {
+    "sentenceId": 123,
+    "chapterLabel": "3",
+    "batchId": "028_b0000",
+    "note": "Misplaced accent and missing iota subscript.",
+    "w": 7,
+    "surface": "ἅδοῦ",
+    "suggest": "ᾅδου"
+  },
+  {
+    "sentenceId": 126,
+    "chapterLabel": "3",
+    "batchId": "028_b0000",
+    "note": "ι misread for υ.",
+    "w": 4,
+    "surface": "εἰχομένῳ",
+    "suggest": "εὐχομένῳ"
+  },
+  {
+    "sentenceId": 132,
+    "chapterLabel": "3",
+    "batchId": "028_b0000",
+    "note": "σ misread for π.",
+    "w": 7,
+    "surface": "σοιεῖν",
+    "suggest": "ποιεῖν"
+  },
+  {
+    "sentenceId": 150,
+    "chapterLabel": "iva",
+    "batchId": "028_b0000",
+    "note": "Nonstandard acute character encoding.",
+    "w": 10,
+    "surface": "ὑετόν",
+    "suggest": "ὑετόν"
+  },
+  {
+    "sentenceId": 168,
+    "chapterLabel": "ivb",
+    "batchId": "028_b0000",
+    "note": "υ misread for ν.",
+    "w": 1,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 168,
+    "chapterLabel": "ivb",
+    "batchId": "028_b0000",
+    "note": "Incorrect accent on the dative plural pronoun.",
+    "w": 7,
+    "surface": "ἡμίν",
+    "suggest": "ἡμῖν"
+  },
+  {
+    "sentenceId": 171,
+    "chapterLabel": "ivb",
+    "batchId": "028_b0000",
+    "note": "Incorrect initial accent and breathing.",
+    "w": 10,
+    "surface": "ὼδινήσαμεν",
+    "suggest": "ὠδινήσαμεν"
+  },
+  {
+    "sentenceId": 174,
+    "chapterLabel": "ivb",
+    "batchId": "028_b0000",
+    "note": "υ misread for ν.",
+    "w": 1,
+    "surface": "ἀυαστήσονται",
+    "suggest": "ἀναστήσονται"
+  },
+  {
+    "sentenceId": 174,
+    "chapterLabel": "ivb",
+    "batchId": "028_b0000",
+    "note": "υ misread for ν.",
+    "w": 7,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 181,
+    "chapterLabel": "5",
+    "batchId": "028_b0000",
+    "note": "αο misread for ω.",
+    "w": 7,
+    "surface": "μετεαορισμοί",
+    "suggest": "μετεωρισμοί"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "5",
+    "batchId": "028_b0000",
+    "note": "Split word; combine with following χάστη and correct σ to χ.",
+    "w": 4,
+    "surface": "ἐσ",
+    "suggest": "ἐσχάτη"
+  },
+  {
+    "sentenceId": 189,
+    "chapterLabel": "5",
+    "batchId": "028_b0000",
+    "note": "Incorrect nasal spelling before κ.",
+    "w": 7,
+    "surface": "ἐνκατέλιπον",
+    "suggest": "ἐγκατέλιπον"
+  },
+  {
+    "sentenceId": 191,
+    "chapterLabel": "5",
+    "batchId": "028_b0000",
+    "note": "Missing letters in the future of θύω.",
+    "w": 8,
+    "surface": "υῷ",
+    "suggest": "θύσω"
+  }
+]
