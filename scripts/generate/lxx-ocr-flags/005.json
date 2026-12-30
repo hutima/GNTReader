@@ -1321,5 +1321,419 @@
     "suggest": "ὕδωρ",
     "note": "Corrupted letters and breathing.",
     "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 401,
+    "chapterLabel": "11",
+    "w": 8,
+    "surface": "συνσχῇ",
+    "suggest": "συσχῇ",
+    "note": "Incorrect consonant assimilation.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 404,
+    "chapterLabel": "11",
+    "w": 9,
+    "surface": "ὑμὠν",
+    "suggest": "ὑμῶν",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 404,
+    "chapterLabel": "11",
+    "w": 15,
+    "surface": "μακροημερευσητε",
+    "suggest": "μακροημερεύσητε",
+    "note": "Missing accent.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 404,
+    "chapterLabel": "11",
+    "w": 16,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 405,
+    "chapterLabel": "11",
+    "w": 17,
+    "surface": "Τύριον",
+    "suggest": "Κύριον",
+    "note": "Initial Τ misread for Κ.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 407,
+    "chapterLabel": "11",
+    "w": 4,
+    "surface": "οὑ",
+    "suggest": "οὗ",
+    "note": "Incorrect accent.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 407,
+    "chapterLabel": "11",
+    "w": 12,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted verbal form.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 408,
+    "chapterLabel": "11",
+    "w": 6,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 411,
+    "chapterLabel": "11",
+    "w": 1,
+    "surface": "Ιδοὺ",
+    "suggest": "Ἰδοὺ",
+    "note": "Missing breathing on initial iota.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 413,
+    "chapterLabel": "11",
+    "w": 13,
+    "surface": "ὃσα",
+    "suggest": "ὅσα",
+    "note": "Incorrect accent.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 418,
+    "chapterLabel": "12",
+    "w": 15,
+    "surface": "ἧ",
+    "suggest": "ᾗ",
+    "note": "Relative pronoun requires dative iota subscript.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 429,
+    "chapterLabel": "12",
+    "w": 11,
+    "surface": "σον",
+    "suggest": "σου",
+    "note": "Final nu misread for upsilon.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 429,
+    "chapterLabel": "12",
+    "w": 52,
+    "surface": "ἐῷ",
+    "suggest": "εὕξησθε",
+    "note": "Corrupted or truncated form following the dative.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 434,
+    "chapterLabel": "12",
+    "w": 5,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 437,
+    "chapterLabel": "12",
+    "w": 4,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Initial Τ misread for Κ.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 438,
+    "chapterLabel": "12",
+    "w": 4,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Initial Τ misread for Κ.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 438,
+    "chapterLabel": "12",
+    "w": 12,
+    "surface": "ἔπι",
+    "suggest": "ἐπιβάλῃς",
+    "note": "Prefix of verb separated by OCR.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 438,
+    "chapterLabel": "12",
+    "w": 13,
+    "surface": "βάλῃς",
+    "suggest": "ἐπιβάλῃς",
+    "note": "Continuation of split verb.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 439,
+    "chapterLabel": "12",
+    "w": 4,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς",
+    "note": "Incorrect consonant assimilation.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 448,
+    "chapterLabel": "12",
+    "w": 1,
+    "surface": "οοὐ",
+    "suggest": "οὐ",
+    "note": "Duplicated initial omicron.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 454,
+    "chapterLabel": "12",
+    "w": 27,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 455,
+    "chapterLabel": "12",
+    "w": 15,
+    "surface": "Ἠὼς",
+    "suggest": "Πῶς",
+    "note": "Initial letters misread in interrogative.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 460,
+    "chapterLabel": "12",
+    "w": 7,
+    "surface": "ὄπ’",
+    "suggest": "ἀπ’",
+    "note": "Incorrect vowel in preposition.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 461,
+    "chapterLabel": "13",
+    "w": 31,
+    "surface": "λατρεύ",
+    "suggest": "λατρεύσωμεν",
+    "note": "Verb split across words 31–32.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 461,
+    "chapterLabel": "13",
+    "w": 32,
+    "surface": "σωμεν",
+    "suggest": "λατρεύσωμεν",
+    "note": "Continuation of split verb.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 464,
+    "chapterLabel": "13",
+    "w": 15,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 464,
+    "chapterLabel": "13",
+    "w": 17,
+    "surface": "προσ",
+    "suggest": "προσ­τεθήσεσθε",
+    "note": "Prefix of verb split from remainder.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 464,
+    "chapterLabel": "13",
+    "w": 18,
+    "surface": "τεθήσεσθε",
+    "suggest": "προσ­τεθήσεσθε",
+    "note": "Continuation of split verb.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 465,
+    "chapterLabel": "13",
+    "w": 9,
+    "surface": "ἐνύπνιονζόμενος",
+    "suggest": "ἐνυπνιαζόμενος",
+    "note": "Corrupted participial form.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 466,
+    "chapterLabel": "13",
+    "w": 16,
+    "surface": "τοὺ",
+    "suggest": "τοῦ",
+    "note": "Incorrect accent on article.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 466,
+    "chapterLabel": "13",
+    "w": 30,
+    "surface": "Κὐριος",
+    "suggest": "Κύριος",
+    "note": "Incorrect breathing and missing accent.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 467,
+    "chapterLabel": "13",
+    "w": 2,
+    "surface": "ἀφανι",
+    "suggest": "ἀφανιεῖς",
+    "note": "Verb split across words 2–3.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 467,
+    "chapterLabel": "13",
+    "w": 3,
+    "surface": "εῖς",
+    "suggest": "ἀφανιεῖς",
+    "note": "Continuation of split verb.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 468,
+    "chapterLabel": "13",
+    "w": 30,
+    "surface": "φἰλος",
+    "suggest": "φίλος",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 476,
+    "chapterLabel": "13",
+    "w": 12,
+    "surface": "ἐνπρήσεις",
+    "suggest": "ἐμπρήσεις",
+    "note": "Incorrect consonant assimilation.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 477,
+    "chapterLabel": "13",
+    "w": 8,
+    "surface": "ἀνοι",
+    "suggest": "οἰκοδομηθήσεται",
+    "note": "Extraneous OCR fragment preceding verb.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 484,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "ὐνυχίζον",
+    "suggest": "ὀνυχίζον",
+    "note": "Initial omicron misread as upsilon.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 486,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "διχη",
+    "suggest": "διχηλοῦσιν",
+    "note": "Verb split across words 7–8.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 486,
+    "chapterLabel": "14",
+    "w": 8,
+    "surface": "λοῦσιν",
+    "suggest": "διχηλοῦσιν",
+    "note": "Continuation of split verb.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 487,
+    "chapterLabel": "14",
+    "w": 16,
+    "surface": "μαρυκᾶται",
+    "suggest": "μηρυκᾶται",
+    "note": "Vowel misread in verb.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 488,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "ὐτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Missing initial alpha.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 489,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 494,
+    "chapterLabel": "14",
+    "w": 26,
+    "surface": "ἁ",
+    "suggest": "ἅλα",
+    "note": "Apparently truncated bird name.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 494,
+    "chapterLabel": "14",
+    "w": 37,
+    "surface": "ὅμ",
+    "suggest": "ὅμοια",
+    "note": "Truncated adjective.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 494,
+    "chapterLabel": "14",
+    "w": 48,
+    "surface": "αὐτῷ",
+    "suggest": "ὅμοια",
+    "note": "Repeated dative appears to replace adjective.",
+    "batchId": "005_b0004"
+  },
+  {
+    "sentenceId": 497,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "φάτῷ",
+    "suggest": "φάγεσθε",
+    "note": "Corrupted verbal form.",
+    "batchId": "005_b0004"
   }
 ]

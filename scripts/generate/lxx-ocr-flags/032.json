@@ -1645,5 +1645,464 @@
     "w": 1,
     "surface": "οἴδα",
     "suggest": "οἶδα"
+  },
+  {
+    "sentenceId": 589,
+    "chapterLabel": "20",
+    "batchId": "032_b0003",
+    "note": "Initial letter misread.",
+    "w": 1,
+    "surface": "γπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 606,
+    "chapterLabel": "20",
+    "batchId": "032_b0003",
+    "note": "Likely accent omission in optative of δίδωμι.",
+    "w": 2,
+    "surface": "δοι",
+    "suggest": "δοῖ"
+  },
+  {
+    "sentenceId": 606,
+    "chapterLabel": "20",
+    "batchId": "032_b0003",
+    "note": "Apparent stray initial iota; context requires a form of μέλξις.",
+    "w": 3,
+    "surface": "ἴμελξιν",
+    "suggest": "μελξιν"
+  },
+  {
+    "sentenceId": 611,
+    "chapterLabel": "20",
+    "batchId": "032_b0003",
+    "note": "Likely ει reduced to ι by OCR.",
+    "w": 3,
+    "surface": "ὑπόλιμμα",
+    "suggest": "ὑπόλειμμα"
+  },
+  {
+    "sentenceId": 612,
+    "chapterLabel": "20",
+    "batchId": "032_b0003",
+    "note": "Adverb already, without iota subscript.",
+    "w": 4,
+    "surface": "ᾔδη",
+    "suggest": "ἤδη"
+  },
+  {
+    "sentenceId": 612,
+    "chapterLabel": "20",
+    "batchId": "032_b0003",
+    "note": "Missing iota.",
+    "w": 6,
+    "surface": "θλβήσεται",
+    "suggest": "θλιβήσεται"
+  },
+  {
+    "sentenceId": 621,
+    "chapterLabel": "21",
+    "batchId": "032_b0003",
+    "note": "Missing breathing.",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 634,
+    "chapterLabel": "21",
+    "batchId": "032_b0003",
+    "note": "Incorrect breathing and iota subscript.",
+    "w": 1,
+    "surface": "τἰ",
+    "suggest": "τί"
+  },
+  {
+    "sentenceId": 635,
+    "chapterLabel": "21",
+    "batchId": "032_b0003",
+    "note": "Likely ει misread as ι.",
+    "w": 3,
+    "surface": "ὠφελία",
+    "suggest": "ὠφέλεια"
+  },
+  {
+    "sentenceId": 642,
+    "chapterLabel": "21",
+    "batchId": "032_b0003",
+    "note": "Likely corrupted proper name Ἰακώβ; context refers to Jacob.",
+    "w": 6,
+    "surface": "ἴοκῳ",
+    "suggest": "Ἰακὼβ"
+  },
+  {
+    "sentenceId": 647,
+    "chapterLabel": "21",
+    "batchId": "032_b0003",
+    "note": "Missing space between negation and participle.",
+    "w": 1,
+    "surface": "οὐφαγὼν",
+    "suggest": "οὐ φαγὼν"
+  },
+  {
+    "sentenceId": 651,
+    "chapterLabel": "21",
+    "batchId": "032_b0003",
+    "note": "Extra alpha in verb stem.",
+    "w": 1,
+    "surface": "ἐραωτήσατε",
+    "suggest": "ἐρωτήσατε"
+  },
+  {
+    "sentenceId": 661,
+    "chapterLabel": "22",
+    "batchId": "032_b0003",
+    "note": "Missing breathing.",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 661,
+    "chapterLabel": "22",
+    "batchId": "032_b0003",
+    "note": "Likely ει misread for ι in the gentilic.",
+    "w": 5,
+    "surface": "Θαιμανείτης",
+    "suggest": "Θαιμανίτης"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "22",
+    "batchId": "032_b0003",
+    "note": "Conditional conjunction before subjunctive.",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 689,
+    "chapterLabel": "22",
+    "batchId": "032_b0003",
+    "note": "Incorrect breathing/accent.",
+    "w": 13,
+    "surface": "ὣσπερ",
+    "suggest": "ὥσπερ"
+  },
+  {
+    "sentenceId": 693,
+    "chapterLabel": "22",
+    "batchId": "032_b0003",
+    "note": "Stray quotation mark.",
+    "w": 6,
+    "surface": "῾",
+    "suggest": "«"
+  },
+  {
+    "sentenceId": 693,
+    "chapterLabel": "22",
+    "batchId": "032_b0003",
+    "note": "Missing breathing.",
+    "w": 7,
+    "surface": "Υπερηφανεύσατο",
+    "suggest": "Ὑπερηφανεύσατο"
+  },
+  {
+    "sentenceId": 694,
+    "chapterLabel": "22",
+    "batchId": "032_b0003",
+    "note": "Rho requires rough breathing.",
+    "w": 1,
+    "surface": "ῤύσεται",
+    "suggest": "ῥύσεται"
+  },
+  {
+    "sentenceId": 695,
+    "chapterLabel": "23",
+    "batchId": "032_b0003",
+    "note": "Missing breathing.",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 695,
+    "chapterLabel": "23",
+    "batchId": "032_b0003",
+    "note": "Missing initial breathing.",
+    "w": 4,
+    "surface": "Ιὼβ",
+    "suggest": "Ἰὼβ"
+  },
+  {
+    "sentenceId": 715,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Circumflex incorrectly placed on the first vowel of the diphthong.",
+    "w": 6,
+    "surface": "ὦραι",
+    "suggest": "ὧραι"
+  },
+  {
+    "sentenceId": 727,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Initial omicron misread as sigma.",
+    "w": 5,
+    "surface": "σἴκων",
+    "suggest": "οἴκων"
+  },
+  {
+    "sentenceId": 740,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Letters transposed and accent misplaced.",
+    "w": 3,
+    "surface": "ὁμίχηλ",
+    "suggest": "ὁμίχλη"
+  },
+  {
+    "sentenceId": 741,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Missing accent.",
+    "w": 2,
+    "surface": "δε",
+    "suggest": "δὲ"
+  },
+  {
+    "sentenceId": 744,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Gamma misread as upsilon.",
+    "w": 2,
+    "surface": "τοιυαροῦν",
+    "suggest": "τοιγαροῦν"
+  },
+  {
+    "sentenceId": 744,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Missing tau.",
+    "w": 5,
+    "surface": "πισεύσῃ",
+    "suggest": "πιστεύσῃ"
+  },
+  {
+    "sentenceId": 745,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Initial nu misread as omega.",
+    "w": 7,
+    "surface": "ωόσῳ",
+    "suggest": "νόσῳ"
+  },
+  {
+    "sentenceId": 746,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Initial breathing misread as accent.",
+    "w": 3,
+    "surface": "έκάκωσεν",
+    "suggest": "ἐκάκωσεν"
+  },
+  {
+    "sentenceId": 748,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Accent misread as breathing.",
+    "w": 13,
+    "surface": "εὶς",
+    "suggest": "εἰς"
+  },
+  {
+    "sentenceId": 748,
+    "chapterLabel": "24",
+    "batchId": "032_b0003",
+    "note": "Incorrect rough breathing.",
+    "w": 14,
+    "surface": "οὑδὲν",
+    "suggest": "οὐδὲν"
+  },
+  {
+    "sentenceId": 749,
+    "chapterLabel": "25",
+    "batchId": "032_b0003",
+    "note": "Feminine accusative agreement with understood creation.",
+    "w": 18,
+    "surface": "σύμπασον",
+    "suggest": "σύμπασαν"
+  },
+  {
+    "sentenceId": 749,
+    "chapterLabel": "25",
+    "batchId": "032_b0003",
+    "note": "Missing breathing; acute displaced.",
+    "w": 20,
+    "surface": "ύψίστῳ",
+    "suggest": "ὑψίστῳ"
+  },
+  {
+    "sentenceId": 750,
+    "chapterLabel": "25",
+    "batchId": "032_b0003",
+    "note": "Final sigma required.",
+    "w": 3,
+    "surface": "τισ",
+    "suggest": "τις"
+  },
+  {
+    "sentenceId": 751,
+    "chapterLabel": "25",
+    "batchId": "032_b0003",
+    "note": "Spurious acute on initial vowel.",
+    "w": 1,
+    "surface": "ἔπὶ",
+    "suggest": "ἐπὶ"
+  },
+  {
+    "sentenceId": 752,
+    "chapterLabel": "25",
+    "batchId": "032_b0003",
+    "note": "Gamma misread as upsilon.",
+    "w": 2,
+    "surface": "υὰρ",
+    "suggest": "γὰρ"
+  },
+  {
+    "sentenceId": 753,
+    "chapterLabel": "25",
+    "batchId": "032_b0003",
+    "note": "Grave misread as breathing on the diphthong.",
+    "w": 5,
+    "surface": "αὺτὸν",
+    "suggest": "αὐτὸν"
+  },
+  {
+    "sentenceId": 754,
+    "chapterLabel": "25",
+    "batchId": "032_b0003",
+    "note": "Initial breathing misread as acute.",
+    "w": 6,
+    "surface": "έπιφαύσκει",
+    "suggest": "ἐπιφαύσκει"
+  },
+  {
+    "sentenceId": 756,
+    "chapterLabel": "25",
+    "batchId": "032_b0003",
+    "note": "Missing rough breathing.",
+    "w": 6,
+    "surface": "υίὸς",
+    "suggest": "υἱὸς"
+  },
+  {
+    "sentenceId": 756,
+    "chapterLabel": "25",
+    "batchId": "032_b0003",
+    "note": "Initial sigma misread as alpha.",
+    "w": 8,
+    "surface": "ακώληξ",
+    "suggest": "σκώληξ"
+  },
+  {
+    "sentenceId": 758,
+    "chapterLabel": "26",
+    "batchId": "032_b0003",
+    "note": "Circumflex should be grave in context.",
+    "w": 3,
+    "surface": "ᾦ",
+    "suggest": "ᾧ"
+  },
+  {
+    "sentenceId": 758,
+    "chapterLabel": "26",
+    "batchId": "032_b0003",
+    "note": "Circumflex should be grave in context.",
+    "w": 7,
+    "surface": "ᾦ",
+    "suggest": "ᾧ"
+  },
+  {
+    "sentenceId": 759,
+    "chapterLabel": "26",
+    "batchId": "032_b0003",
+    "note": "Nu misread for upsilon in perfect middle ending.",
+    "w": 2,
+    "surface": "συμβεβούλενσαι",
+    "suggest": "συμβεβούλευσαι"
+  },
+  {
+    "sentenceId": 762,
+    "chapterLabel": "26",
+    "batchId": "032_b0003",
+    "note": "Likely corrupted superlative modifying δύναμις.",
+    "w": 3,
+    "surface": "μευίστιη",
+    "suggest": "μεγίστη"
+  },
+  {
+    "sentenceId": 763,
+    "chapterLabel": "26",
+    "batchId": "032_b0003",
+    "note": "Initial breathing misread as acute.",
+    "w": 2,
+    "surface": "άνήγγειλας",
+    "suggest": "ἀνήγγειλας"
+  },
+  {
+    "sentenceId": 765,
+    "chapterLabel": "26",
+    "batchId": "032_b0003",
+    "note": "Possible merged words; reading requires confirmation against the edition.",
+    "w": 3,
+    "surface": "μαιωθήσονται",
+    "suggest": "μὴ ὠθήσονται"
+  },
+  {
+    "sentenceId": 777,
+    "chapterLabel": "27",
+    "batchId": "032_b0003",
+    "note": "Missing iota in προοίμιον.",
+    "w": 7,
+    "surface": "προομίῳ",
+    "suggest": "προοιμίῳ"
+  },
+  {
+    "sentenceId": 779,
+    "chapterLabel": "27",
+    "batchId": "032_b0003",
+    "note": "Likely truncated first person middle form; verify against edition.",
+    "w": 6,
+    "surface": "προῶμα",
+    "suggest": "προῶμαι"
+  },
+  {
+    "sentenceId": 779,
+    "chapterLabel": "27",
+    "batchId": "032_b0003",
+    "note": "Pi misread for tau.",
+    "w": 10,
+    "surface": "ἐμαυπῷ",
+    "suggest": "ἐμαυτῷ"
+  },
+  {
+    "sentenceId": 789,
+    "chapterLabel": "27",
+    "batchId": "032_b0003",
+    "note": "Conditional conjunction before subjunctive.",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 796,
+    "chapterLabel": "27",
+    "batchId": "032_b0003",
+    "note": "Likely intrusive mu in future of ἀναλαμβάνω.",
+    "w": 1,
+    "surface": "ἀναλήμψεται",
+    "suggest": "ἀναλήψεται"
   }
 ]
