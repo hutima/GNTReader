@@ -2500,5 +2500,545 @@
     "suggest": "Ἰωναθὰν",
     "note": "Likely final consonant confusion.",
     "batchId": "008_b0006"
+  },
+  {
+    "sentenceId": 838,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "αύτῆς",
+    "suggest": "αὐτῆς",
+    "note": "Incorrect initial breathing/accent.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 850,
+    "chapterLabel": "19",
+    "w": 4,
+    "surface": "ἀγαθυνθήἡ",
+    "suggest": "ἀγαθυνθήτω",
+    "note": "Corrupted imperative ending.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 850,
+    "chapterLabel": "19",
+    "w": 17,
+    "surface": "σκήνωμά",
+    "suggest": "σκήνωμά",
+    "note": "Accent before enclitic σου.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 853,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "ἢλθοσαν",
+    "suggest": "ἤλθοσαν",
+    "note": "Incorrect initial breathing and accent.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 857,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "ἤλως",
+    "suggest": "ἥλιος",
+    "note": "Corrupted noun for sun.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 862,
+    "chapterLabel": "19",
+    "w": 11,
+    "surface": "ἔρχΣῃ",
+    "suggest": "ἔρχῃ",
+    "note": "Intrusive capital sigma.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 872,
+    "chapterLabel": "19",
+    "w": 11,
+    "surface": "παρανόμων",
+    "suggest": "παρανόμων",
+    "note": "Valid genitive plural; no correction needed.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 872,
+    "chapterLabel": "19",
+    "w": 31,
+    "surface": "Εξένεγκε",
+    "suggest": "Ἐξένεγκε",
+    "note": "Missing breathing on initial capital.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 873,
+    "chapterLabel": "19",
+    "w": 27,
+    "surface": "ίαν",
+    "suggest": "μου",
+    "note": "Extraneous fragment before μου; likely duplication from οἰκίαν.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 879,
+    "chapterLabel": "19",
+    "w": 13,
+    "surface": "ἵξω",
+    "suggest": "ἔξω",
+    "note": "Likely corrupted adverb following πρὸς αὐτούς.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 880,
+    "chapterLabel": "19",
+    "w": 2,
+    "surface": "ἥνωσαν",
+    "suggest": "ἔγνωσαν",
+    "note": "Likely corrupted verb from γινώσκω in this context.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 880,
+    "chapterLabel": "19",
+    "w": 7,
+    "surface": "οὐτῇ",
+    "suggest": "αὐτῇ",
+    "note": "Incorrect initial letters in pronoun.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 882,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel substitution in conjunction.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 883,
+    "chapterLabel": "19",
+    "w": 14,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel substitution in conjunction.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 888,
+    "chapterLabel": "19",
+    "w": 18,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 890,
+    "chapterLabel": "19",
+    "w": 6,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 892,
+    "chapterLabel": "20",
+    "w": 10,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 893,
+    "chapterLabel": "20",
+    "w": 10,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 894,
+    "chapterLabel": "20",
+    "w": 11,
+    "surface": "πονηρία",
+    "suggest": "πονηρία",
+    "note": "",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 898,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "κ",
+    "suggest": "καὶ",
+    "note": "Stray or truncated character before conjunction.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 898,
+    "chapterLabel": "20",
+    "w": 16,
+    "surface": "ζέμα",
+    "suggest": "ζέμα",
+    "note": "",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 899,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 901,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "Γαηαά",
+    "suggest": "Γαβαά",
+    "note": "Likely OCR substitution of η for β in place name.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 903,
+    "chapterLabel": "20",
+    "w": 23,
+    "surface": "Γασβαὰ",
+    "suggest": "Γαβαὰ",
+    "note": "Likely intrusive σ in place name.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 903,
+    "chapterLabel": "20",
+    "w": 34,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 904,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 905,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 905,
+    "chapterLabel": "20",
+    "w": 14,
+    "surface": "ἴ’",
+    "suggest": "ἡ",
+    "note": "Corrupted feminine article before πονηρία.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 906,
+    "chapterLabel": "20",
+    "w": 18,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 907,
+    "chapterLabel": "20",
+    "w": 13,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 908,
+    "chapterLabel": "20",
+    "w": 8,
+    "surface": "πόλεων",
+    "suggest": "πόλεων",
+    "note": "",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 908,
+    "chapterLabel": "20",
+    "w": 17,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 909,
+    "chapterLabel": "20",
+    "w": 12,
+    "surface": "πόλεων",
+    "suggest": "πόλεων",
+    "note": "",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 911,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "20",
+    "w": 10,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript in dative article.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "20",
+    "w": 11,
+    "surface": "θεῶ",
+    "suggest": "θεῷ",
+    "note": "Missing iota subscript in dative noun.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 913,
+    "chapterLabel": "20",
+    "w": 21,
+    "surface": "ἀρχῆ",
+    "suggest": "ἀρχῇ",
+    "note": "Missing iota subscript in dative noun.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 917,
+    "chapterLabel": "20",
+    "w": 12,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 918,
+    "chapterLabel": "20",
+    "w": 4,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 919,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ισαρὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Transposed letters and missing breathing in Israel.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 922,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 923,
+    "chapterLabel": "20",
+    "w": 21,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 927,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 928,
+    "chapterLabel": "20",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel substitution in conjunction.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 929,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 933,
+    "chapterLabel": "20",
+    "w": 4,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 936,
+    "chapterLabel": "20",
+    "w": 4,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 936,
+    "chapterLabel": "20",
+    "w": 11,
+    "surface": "Μαρααγάβε",
+    "suggest": "Μαρααγαβέ",
+    "note": "",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 937,
+    "chapterLabel": "20",
+    "w": 10,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 939,
+    "chapterLabel": "20",
+    "w": 8,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 939,
+    "chapterLabel": "20",
+    "w": 18,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 939,
+    "chapterLabel": "20",
+    "w": 20,
+    "surface": "ἐκείνη",
+    "suggest": "ἐκείνῃ",
+    "note": "Dative agreement with ἡμέρᾳ; missing iota subscript.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 940,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "ἔιδον",
+    "suggest": "εἶδον",
+    "note": "Incorrect accent and breathing in aorist of ὁράω.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 941,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 942,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "αὶ",
+    "suggest": "καὶ",
+    "note": "Missing initial κ in conjunction.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 949,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 951,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "20",
+    "w": 4,
+    "surface": "ἴν",
+    "suggest": "ἦν",
+    "note": "Likely corrupted imperfect of εἰμί.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 953,
+    "chapterLabel": "20",
+    "w": 2,
+    "surface": "κόπτον",
+    "suggest": "κόπτον",
+    "note": "",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 957,
+    "chapterLabel": "20",
+    "w": 7,
+    "surface": "Βενιομεὶν",
+    "suggest": "Βενιαμεὶν",
+    "note": "Vowel substitution in Benjamin.",
+    "batchId": "008_b0007"
   }
 ]
