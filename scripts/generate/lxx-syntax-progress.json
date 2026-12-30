@@ -6202,13 +6202,13 @@
       "ocr": 2
     },
     "active_workers": [],
-    "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T02:21:54+00:00",
+    "orchestrator": "codex-44707-952d83",
+    "updated_utc": "2026-12-30T02:22:17+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
-      "syntax-1": "waiting for OCR 034",
-      "ocr-first": "prepare 034",
-      "ocr-catchup": "008_b0008"
+      "ocr-first": "033_ocr_b0000",
+      "ocr-catchup": "008_b0008",
+      "syntax-1": "034_b0000"
     },
     "in_progress_tokens": {}
   },
@@ -6245,7 +6245,7 @@
       "034"
     ],
     "flags_reviewed": 8292,
-    "corrections_applied": 1768,
+    "corrections_applied": 2065,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
     "remaining_unreviewed_flags": {
@@ -6283,7 +6283,7 @@
       "013": 106,
       "014": 187
     },
-    "status": "Candidate verses pending application tracked separately from post-OCR retagging. Pre-syntax corrections applied through 033.",
+    "status": "Candidate verses pending application tracked separately from post-OCR retagging. Pre-syntax corrections applied through 034.",
     "review_counts": {
       "015": {
         "fix": 330,
@@ -6403,11 +6403,6 @@
         "fix": 232,
         "uncertain": 41,
         "keep": 16
-      },
-      "034": {
-        "fix": 301,
-        "uncertain": 12,
-        "keep": 24
       }
     },
     "prior_review_budget_cap": 500000,
@@ -6475,7 +6470,7 @@
     ],
     "current_session_tokens": 9871446,
     "next_review": [
-      "prepare 034",
+      "033_ocr_b0000",
       "008_b0008"
     ],
     "local_candidates": {
@@ -6812,6 +6807,18 @@
           "keep": 5
         },
         "post_tag_flags": 9
+      },
+      "034": {
+        "words": 18424,
+        "batches": 9,
+        "applied": 297,
+        "verses": 248,
+        "rejected": 0,
+        "review_counts": {
+          "fix": 301,
+          "uncertain": 12,
+          "keep": 24
+        }
       }
     },
     "pending_application_verses": {
@@ -6836,8 +6843,7 @@
       "004": 326,
       "032": 22,
       "005": 269,
-      "006": 180,
-      "034": 248
+      "006": 180
     }
   },
   "completed_works": [
@@ -7077,7 +7083,7 @@
         "037"
       ],
       "est_batches": 16,
-      "est_words": 30355
+      "est_words": 30363
     },
     {
       "works": [
