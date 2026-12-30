@@ -259,5 +259,158 @@
     "w": 1,
     "surface": "ἐὸν",
     "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "7",
+    "batchId": "034_b0001",
+    "note": "Missing dative iota subscript after ἐν.",
+    "w": 6,
+    "surface": "ἀληθεία",
+    "suggest": "ἀληθείᾳ"
+  },
+  {
+    "sentenceId": 220,
+    "chapterLabel": "7",
+    "batchId": "034_b0001",
+    "note": "Malformed imperative; plural subject κτήνη.",
+    "w": 8,
+    "surface": "ἐμμενέταω",
+    "suggest": "ἐμμενέτωσαν"
+  },
+  {
+    "sentenceId": 224,
+    "chapterLabel": "7",
+    "batchId": "034_b0001",
+    "note": "Extra α in πρόσωπον.",
+    "w": 11,
+    "surface": "πρόσαωπόν",
+    "suggest": "πρόσωπόν"
+  },
+  {
+    "sentenceId": 225,
+    "chapterLabel": "7",
+    "batchId": "034_b0001",
+    "note": "Missing breathing and accent on imperative.",
+    "w": 1,
+    "surface": "εκδου",
+    "suggest": "ἔκδου"
+  },
+  {
+    "sentenceId": 227,
+    "chapterLabel": "7",
+    "batchId": "034_b0001",
+    "note": "Incorrect breathing on internal ι.",
+    "w": 3,
+    "surface": "καρδἰᾳ",
+    "suggest": "καρδίᾳ"
+  },
+  {
+    "sentenceId": 236,
+    "chapterLabel": "7",
+    "batchId": "034_b0001",
+    "note": "Expected participle of πενθέω; υ misread for ν.",
+    "w": 7,
+    "surface": "πευθούντων",
+    "suggest": "πενθούντων"
+  },
+  {
+    "sentenceId": 238,
+    "chapterLabel": "7",
+    "batchId": "034_b0001",
+    "note": "Extra α in genitive plural.",
+    "w": 4,
+    "surface": "τοιούταων",
+    "suggest": "τοιούτων"
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "8",
+    "batchId": "034_b0001",
+    "note": "Expected γ before κ in the compound.",
+    "w": 8,
+    "surface": "ἐνκαθίσῃ",
+    "suggest": "ἐγκαθίσῃ"
+  },
+  {
+    "sentenceId": 256,
+    "chapterLabel": "8",
+    "batchId": "034_b0001",
+    "note": "Incorrect breathing on internal ω.",
+    "w": 3,
+    "surface": "ἀνθρὠπῳ",
+    "suggest": "ἀνθρώπῳ"
+  },
+  {
+    "sentenceId": 279,
+    "chapterLabel": "9",
+    "batchId": "034_b0001",
+    "note": "Malformed adjective in comparison of old and new friends.",
+    "w": 10,
+    "surface": "ἔφισος",
+    "suggest": "ἴσος"
+  },
+  {
+    "sentenceId": 291,
+    "chapterLabel": "9",
+    "batchId": "034_b0001",
+    "note": "υ misread for ν.",
+    "w": 1,
+    "surface": "ἄυδρες",
+    "suggest": "ἄνδρες"
+  },
+  {
+    "sentenceId": 291,
+    "chapterLabel": "9",
+    "batchId": "034_b0001",
+    "note": "Malformed imperative of εἰμί.",
+    "w": 3,
+    "surface": "ἔσταοσαν",
+    "suggest": "ἔστωσαν"
+  },
+  {
+    "sentenceId": 330,
+    "chapterLabel": "10",
+    "batchId": "034_b0001",
+    "note": "Initial π misrecognized as γτ.",
+    "w": 1,
+    "surface": "γτλούσιος",
+    "suggest": "πλούσιος"
+  },
+  {
+    "sentenceId": 349,
+    "chapterLabel": "11",
+    "batchId": "034_b0001",
+    "note": "Initial υ misread for ν.",
+    "w": 5,
+    "surface": "υόησον",
+    "suggest": "νόησον"
+  },
+  {
+    "sentenceId": 356,
+    "chapterLabel": "11",
+    "batchId": "034_b0001",
+    "note": "η misread for σ.",
+    "w": 1,
+    "surface": "ἔητιν",
+    "suggest": "ἔστιν"
+  },
+  {
+    "sentenceId": 361,
+    "chapterLabel": "11",
+    "batchId": "034_b0001",
+    "note": "Malformed vowel sequence in passive future.",
+    "w": 12,
+    "surface": "εὐοδααοθήσεται",
+    "suggest": "εὐοδωθήσεται"
+  },
+  {
+    "sentenceId": 404,
+    "chapterLabel": "12",
+    "batchId": "034_b0001",
+    "note": "ο misread for α.",
+    "w": 10,
+    "surface": "κοὶ",
+    "suggest": "καὶ"
   }
 ]

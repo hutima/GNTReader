@@ -43,5 +43,41 @@
     "suggest": "καὶ εἰσελθὼν",
     "note": "Merged conjunction and participle.",
     "batchId": "033_b0001"
+  },
+  {
+    "sentenceId": 367,
+    "chapterLabel": "17",
+    "w": 3,
+    "surface": "ἀποκτέννει",
+    "suggest": "ἀποκτέννει",
+    "note": "Acute vowel uses a different Unicode accent form.",
+    "batchId": "033_b0002"
+  },
+  {
+    "sentenceId": 395,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "καταδικ",
+    "suggest": "καταδικαζομένη",
+    "note": "Truncated form, correction uncertain.",
+    "batchId": "033_b0002"
+  },
+  {
+    "sentenceId": 410,
+    "chapterLabel": "19",
+    "w": 18,
+    "surface": "ἀφείλω",
+    "suggest": "ἀφεῖλο",
+    "note": "Expected second singular aorist of ἀφαιρέω; accent and ending appear corrupt.",
+    "batchId": "033_b0002"
+  },
+  {
+    "sentenceId": 429,
+    "chapterLabel": "19",
+    "w": 10,
+    "surface": "ἐνερἀλλὰ",
+    "suggest": "ἀλλὰ",
+    "note": "Merged or corrupt word before ἀλλά.",
+    "batchId": "033_b0002"
   }
 ]

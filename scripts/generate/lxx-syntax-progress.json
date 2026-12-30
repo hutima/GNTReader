@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 190593,
-      "total_tokens": 17349567,
-      "input_tokens": 15910944,
-      "output_tokens": 1344094,
+      "words": 192721,
+      "total_tokens": 17539788,
+      "input_tokens": 16089122,
+      "output_tokens": 1356137,
       "unclassified": 94529,
-      "retries": 154,
+      "retries": 155,
       "fallbacks": 62,
-      "ocr_flags": 5918,
+      "ocr_flags": 5981,
       "slices": [
         [
           {
@@ -5457,13 +5457,61 @@
             "reasoning_output_tokens": 132,
             "total_tokens": 97540
           }
+        ],
+        [
+          {
+            "work": "006",
+            "batchId": "006_b0006",
+            "scan": true,
+            "pre": false,
+            "scan_words": 1903,
+            "ocr_flags": 42,
+            "retries": 0,
+            "input_tokens": 50265,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2047,
+            "reasoning_output_tokens": 37,
+            "total_tokens": 52312
+          },
+          {
+            "work": "034",
+            "batchId": "034_b0001",
+            "scan": true,
+            "pre": true,
+            "scan_words": 2108,
+            "ocr_flags": 17,
+            "retries": 0,
+            "input_tokens": 54396,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2308,
+            "reasoning_output_tokens": 35,
+            "total_tokens": 56704
+          },
+          {
+            "batchId": "033_b0002",
+            "work": "033",
+            "ok": true,
+            "sents": 140,
+            "words": 2128,
+            "fallbacks": 0,
+            "retries": 1,
+            "ocr_flags": 4,
+            "input_tokens": 73517,
+            "cached_input_tokens": 12672,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 7688,
+            "reasoning_output_tokens": 44,
+            "total_tokens": 81205
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 45.02,
-      "ocr_tokens": 8768893,
+      "tokens_per_word": 44.95,
+      "ocr_tokens": 8877909,
       "ocr_flags_reviewed": 7166,
-      "scan_words": 238218
+      "scan_words": 242229
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -5698,15 +5746,15 @@
     "wave_033": {
       "name": "Wisdom of Solomon",
       "est_batches": 4,
-      "batches_completed": 2,
-      "words": 4223,
-      "total_tokens": 193843,
-      "input_tokens": 177371,
-      "output_tokens": 16472,
-      "retries": 4,
+      "batches_completed": 3,
+      "words": 6351,
+      "total_tokens": 275048,
+      "input_tokens": 250888,
+      "output_tokens": 24160,
+      "retries": 5,
       "fallbacks": 1,
-      "ocr_flags": 5,
-      "tokens_per_word": 45.9
+      "ocr_flags": 9,
+      "tokens_per_word": 43.31
     }
   },
   "current_session": {
@@ -5771,8 +5819,8 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 17349567,
-    "status": "Uncapped session, slice 118 (3 worker results recorded). Partial: 033 2/4. Unstarted: 25. Next: 033_b0002, 033_b0003.",
+    "tokens_spent": 17539788,
+    "status": "Uncapped session, slice 119 (3 worker results recorded). Partial: 033 3/4. Unstarted: 25. Next: 033_b0003, 034_b0000.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -5780,17 +5828,17 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T02:04:34+00:00",
+    "updated_utc": "2026-12-30T02:07:19+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
-      "syntax-1": "033_b0002",
-      "ocr-first": "034_b0001",
-      "ocr-catchup": "006_b0006"
+      "syntax-1": "033_b0003",
+      "ocr-first": "034_b0002",
+      "ocr-catchup": "006_ocr_b0000"
     },
     "in_progress_tokens": {}
   },
   "ocr_review": {
-    "tokens_spent": 9257991,
+    "tokens_spent": 9367007,
     "books_reviewed": [
       "013",
       "014",
@@ -5849,9 +5897,9 @@
       "031": 0,
       "005": 0,
       "032": 0,
-      "033": 5,
-      "006": 247,
-      "034": 29
+      "033": 9,
+      "006": 289,
+      "034": 46
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -6037,10 +6085,10 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 8768893,
+    "current_session_tokens": 8877909,
     "next_review": [
-      "034_b0001",
-      "006_b0006"
+      "034_b0002",
+      "006_ocr_b0000"
     ],
     "local_candidates": {
       "015": {
@@ -6175,9 +6223,9 @@
         "flags": 442
       },
       "006": {
-        "batches_completed": 6,
+        "batches_completed": 7,
         "est_batches": 7,
-        "flags": 247
+        "flags": 289
       }
     },
     "pre_syntax_scans": {
@@ -6232,9 +6280,9 @@
         "flags": 178
       },
       "034": {
-        "batches_completed": 1,
+        "batches_completed": 2,
         "est_batches": 9,
-        "flags": 29
+        "flags": 46
       }
     },
     "pre_syntax_ready": {
@@ -6362,7 +6410,7 @@
           "uncertain": 8,
           "keep": 5
         },
-        "post_tag_flags": 5
+        "post_tag_flags": 9
       }
     },
     "pending_application_verses": {
@@ -6612,15 +6660,15 @@
     "033": {
       "name": "Wisdom of Solomon",
       "est_batches": 4,
-      "batches_completed": 2,
-      "words": 4223,
-      "total_tokens": 193843,
-      "input_tokens": 177371,
-      "output_tokens": 16472,
-      "retries": 4,
+      "batches_completed": 3,
+      "words": 6351,
+      "total_tokens": 275048,
+      "input_tokens": 250888,
+      "output_tokens": 24160,
+      "retries": 5,
       "fallbacks": 1,
-      "ocr_flags": 5,
-      "tokens_per_word": 45.9
+      "ocr_flags": 9,
+      "tokens_per_word": 43.31
     }
   },
   "pending_works_count": 26,

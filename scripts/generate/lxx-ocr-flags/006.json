@@ -2221,5 +2221,383 @@
     "suggest": "καὶ",
     "note": "Truncated conjunction.",
     "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 711,
+    "chapterLabel": "22",
+    "w": 5,
+    "surface": "ἀσίᾳ",
+    "suggest": "ἀπειθείᾳ",
+    "note": "Apparently truncated or corrupt noun; reading uncertain.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 716,
+    "chapterLabel": "22",
+    "w": 37,
+    "surface": "Κύρῳ",
+    "suggest": "κυρίῳ",
+    "note": "Context requires the Lord as recipient.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 716,
+    "chapterLabel": "22",
+    "w": 46,
+    "surface": "θυσίας",
+    "suggest": "θυσίαις",
+    "note": "Dative expected after ἐν.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 719,
+    "chapterLabel": "22",
+    "w": 1,
+    "surface": "ἡμὴ",
+    "suggest": "μὴ",
+    "note": "Extraneous initial breathing vowel in μὴ γένοιτο.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 719,
+    "chapterLabel": "22",
+    "w": 18,
+    "surface": "θυσιαστηριον",
+    "suggest": "θυσιαστήριον",
+    "note": "Missing accent.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 720,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "φεινεὲς",
+    "suggest": "Φινεὲς",
+    "note": "Proper name capitalization and spelling.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 720,
+    "chapterLabel": "22",
+    "w": 23,
+    "surface": "Ρουβὴν",
+    "suggest": "Ῥουβὴν",
+    "note": "Missing rough breathing.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 728,
+    "chapterLabel": "23",
+    "w": 18,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing in conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 729,
+    "chapterLabel": "23",
+    "w": 33,
+    "surface": "ἡμέροις",
+    "suggest": "ἡμέραις",
+    "note": "Incorrect dative plural ending.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 730,
+    "chapterLabel": "23",
+    "w": 23,
+    "surface": "ἑ",
+    "suggest": "ἐ",
+    "note": "Stray breathing vowel before ἐκπολεμήσας; likely extraneous.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 732,
+    "chapterLabel": "23",
+    "w": 3,
+    "surface": "Ἰοπδάνου",
+    "suggest": "Ἰορδάνου",
+    "note": "Corrupted spelling of Jordan.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 739,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "ῶν",
+    "suggest": "ὧν",
+    "note": "Missing rough breathing in relative pronoun.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 742,
+    "chapterLabel": "23",
+    "w": 2,
+    "surface": "ὑμὠν",
+    "suggest": "ὑμῶν",
+    "note": "Incorrect accent/breathing on omega.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 745,
+    "chapterLabel": "23",
+    "w": 24,
+    "surface": "ἄη",
+    "suggest": "ἂν",
+    "note": "Temporal conjunction ἕως requires ἂν here.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 746,
+    "chapterLabel": "23",
+    "w": 7,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupt conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 748,
+    "chapterLabel": "23",
+    "w": 8,
+    "surface": "πάντα",
+    "suggest": "πάντα",
+    "note": "",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 748,
+    "chapterLabel": "23",
+    "w": 12,
+    "surface": "κόλα",
+    "suggest": "καλά",
+    "note": "Likely corrupt modifier of ῥήματα; reading uncertain.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 749,
+    "chapterLabel": "24",
+    "w": 6,
+    "surface": "Ἰσρὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing alpha in Israel.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 753,
+    "chapterLabel": "24",
+    "w": 15,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupt conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 758,
+    "chapterLabel": "24",
+    "w": 6,
+    "surface": "παέρας",
+    "suggest": "πατέρας",
+    "note": "Missing tau in accusative plural fathers.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 765,
+    "chapterLabel": "24",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 765,
+    "chapterLabel": "24",
+    "w": 18,
+    "surface": "Χεῖρας",
+    "suggest": "χεῖρας",
+    "note": "Unnecessary capitalization.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 767,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "ἀβέστη",
+    "suggest": "ἀνέστη",
+    "note": "Corrupt verb form; context requires arose.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 769,
+    "chapterLabel": "24",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 770,
+    "chapterLabel": "24",
+    "w": 22,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 772,
+    "chapterLabel": "24",
+    "w": 12,
+    "surface": "ήμῶν",
+    "suggest": "ἡμῶν",
+    "note": "Incorrect initial accent and breathing.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 775,
+    "chapterLabel": "24",
+    "w": 5,
+    "surface": "οὑς",
+    "suggest": "οὓς",
+    "note": "Missing accent on relative pronoun.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 777,
+    "chapterLabel": "24",
+    "w": 8,
+    "surface": "ἐκλέὑμῖν",
+    "suggest": "ἐκλέξασθε",
+    "note": "Merged or corrupt imperative and following pronoun; exact reading uncertain.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 779,
+    "chapterLabel": "24",
+    "w": 8,
+    "surface": "ἥμιν",
+    "suggest": "ἡμῖν",
+    "note": "Incorrect accent on dative pronoun.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 781,
+    "chapterLabel": "24",
+    "w": 20,
+    "surface": "αὔη",
+    "suggest": "αὐτῇ",
+    "note": "Corrupt dative pronoun after ἐν.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 782,
+    "chapterLabel": "24",
+    "w": 6,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupt conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "24",
+    "w": 7,
+    "surface": "Ούχί",
+    "suggest": "Οὐχί",
+    "note": "Missing initial breathing.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "24",
+    "w": 4,
+    "surface": "πρὸς",
+    "suggest": "ὁ λαὸς",
+    "note": "Apparent duplication or corruption before πρὸς Ἰησοῦν; exact reading uncertain.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 793,
+    "chapterLabel": "24",
+    "w": 5,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing in conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 795,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "ἱστοὶ",
+    "suggest": "ἔσται",
+    "note": "Corrupt verb in construction with οὗτος; reading uncertain.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 800,
+    "chapterLabel": "24",
+    "w": 13,
+    "surface": "τἀς",
+    "suggest": "τὰς",
+    "note": "Incorrect accent and breathing on article.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 801,
+    "chapterLabel": "24",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing in conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 802,
+    "chapterLabel": "24",
+    "w": 29,
+    "surface": "Σικιμοις",
+    "suggest": "Σικίμοις",
+    "note": "Missing accent.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 803,
+    "chapterLabel": "24",
+    "w": 5,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupt conjunction.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 803,
+    "chapterLabel": "24",
+    "w": 20,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 803,
+    "chapterLabel": "24",
+    "w": 25,
+    "surface": "ὄερι",
+    "suggest": "ὄρει",
+    "note": "Corrupt spelling of dative ὄρει.",
+    "batchId": "006_b0006"
+  },
+  {
+    "sentenceId": 807,
+    "chapterLabel": "24",
+    "w": 16,
+    "surface": "κύκλω",
+    "suggest": "κύκλῳ",
+    "note": "Adverbial dative requires iota subscript.",
+    "batchId": "006_b0006"
   }
 ]
