@@ -2437,5 +2437,320 @@
     "suggest": "ἱστᾷ",
     "note": "Nonstandard subscript representation; likely intended contracted form.",
     "batchId": "003_b0007"
+  },
+  {
+    "sentenceId": 973,
+    "chapterLabel": "25",
+    "w": 11,
+    "surface": "ὦι",
+    "suggest": "ᾧ",
+    "note": "Relative pronoun requires rough breathing and iota subscript.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 974,
+    "chapterLabel": "25",
+    "w": 20,
+    "surface": "ἴως",
+    "suggest": "ἕως",
+    "note": "Temporal conjunction/preposition.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 975,
+    "chapterLabel": "25",
+    "w": 1,
+    "surface": "Εὰν",
+    "suggest": "Ἐὰν",
+    "note": "Missing breathing.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 980,
+    "chapterLabel": "25",
+    "w": 5,
+    "surface": "Λευειτῶν",
+    "suggest": "Λευιτῶν",
+    "note": "Unexpected ει in the ethnic name.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 980,
+    "chapterLabel": "25",
+    "w": 16,
+    "surface": "Λευείταις",
+    "suggest": "Λευίταις",
+    "note": "Unexpected ει in the ethnic name.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 981,
+    "chapterLabel": "25",
+    "w": 7,
+    "surface": "Λευειτῶν",
+    "suggest": "Λευιτῶν",
+    "note": "Unexpected ει in the ethnic name.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 981,
+    "chapterLabel": "25",
+    "w": 25,
+    "surface": "Λευειτῶν",
+    "suggest": "Λευιτῶν",
+    "note": "Unexpected ει in the ethnic name.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 982,
+    "chapterLabel": "25",
+    "w": 14,
+    "surface": "ἀυτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Breathing belongs on the second vowel of the diphthong.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 988,
+    "chapterLabel": "25",
+    "w": 13,
+    "surface": "ὒ",
+    "suggest": "σοι",
+    "note": "Likely corrupted pronoun in δοῦναι σοι τὴν γῆν.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1000,
+    "chapterLabel": "25",
+    "w": 36,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Likely OCR corruption in λύτρωσις ἔσται αὐτῷ.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1006,
+    "chapterLabel": "25",
+    "w": 1,
+    "surface": "νέαν",
+    "suggest": "ἐὰν",
+    "note": "Conditional conjunction expected before ὀλίγον καταλειφθῇ.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1006,
+    "chapterLabel": "25",
+    "w": 12,
+    "surface": "ὀφέσεως",
+    "suggest": "ἀφέσεως",
+    "note": "Expected ἄφεσις, release.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1007,
+    "chapterLabel": "25",
+    "w": 3,
+    "surface": "ἐνιαυ",
+    "suggest": "ἐνιαυτοῦ",
+    "note": "Word split before τοῦ.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "25",
+    "w": 9,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1025,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "ἐνπεριπατήσω",
+    "suggest": "ἐμπεριπατήσω",
+    "note": "Expected assimilated prefix ἐμ-.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "26",
+    "w": 15,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1033,
+    "chapterLabel": "26",
+    "w": 8,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1034,
+    "chapterLabel": "26",
+    "w": 19,
+    "surface": "ὒ",
+    "suggest": "ἃς",
+    "note": "Likely corrupted relative pronoun following ἁμαρτίας.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1034,
+    "chapterLabel": "26",
+    "w": 31,
+    "surface": "κ",
+    "suggest": "ἐπὶ",
+    "note": "Likely truncated preposition before ὑμᾶς.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1034,
+    "chapterLabel": "26",
+    "w": 40,
+    "surface": "ποήσω",
+    "suggest": "ποιήσω",
+    "note": "Missing ι in the verb form.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1035,
+    "chapterLabel": "26",
+    "w": 6,
+    "surface": "παιδευἀλλὰ",
+    "suggest": "παιδευθῆτε ἀλλὰ",
+    "note": "Merged and truncated words.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1035,
+    "chapterLabel": "26",
+    "w": 16,
+    "surface": "ᾦ",
+    "suggest": "πλαγίῳ",
+    "note": "Possible corruption adjacent to πλαγίῳ; verify against edition.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1039,
+    "chapterLabel": "26",
+    "w": 1,
+    "surface": "Εὰν",
+    "suggest": "Ἐὰν",
+    "note": "Missing breathing.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1042,
+    "chapterLabel": "26",
+    "w": 8,
+    "surface": "ἑ",
+    "suggest": "ἐν",
+    "note": "Likely truncated preposition in καὶ ἐν τὰ ἅγια; verify edition.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1059,
+    "chapterLabel": "26",
+    "w": 4,
+    "surface": "ἐνκαταλειφθήσεται",
+    "suggest": "ἐγκαταλειφθήσεται",
+    "note": "Expected assimilated prefix ἐγ-.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1065,
+    "chapterLabel": "26",
+    "w": 7,
+    "surface": "προστάγματό",
+    "suggest": "προστάγματά",
+    "note": "Expected neuter plural with τὰ.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1068,
+    "chapterLabel": "27",
+    "w": 11,
+    "surface": "του",
+    "suggest": "τοῦ",
+    "note": "Missing breathing and accent.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1068,
+    "chapterLabel": "27",
+    "w": 16,
+    "surface": "μηνιαιου",
+    "suggest": "μηνιαίου",
+    "note": "Missing accent.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1068,
+    "chapterLabel": "27",
+    "w": 18,
+    "surface": "πενταέτους",
+    "suggest": "πενταετοῦς",
+    "note": "Incorrect accentuation of the inflected adjective.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1068,
+    "chapterLabel": "27",
+    "w": 20,
+    "surface": "η",
+    "suggest": "ἡ",
+    "note": "Article requires rough breathing.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1068,
+    "chapterLabel": "27",
+    "w": 21,
+    "surface": "τιμη",
+    "suggest": "τιμὴ",
+    "note": "Missing accent.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1068,
+    "chapterLabel": "27",
+    "w": 22,
+    "surface": "του",
+    "suggest": "τοῦ",
+    "note": "Missing accent and breathing.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1072,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "Εὰν",
+    "suggest": "Ἐὰν",
+    "note": "Missing breathing.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1078,
+    "chapterLabel": "27",
+    "w": 8,
+    "surface": "ἑ",
+    "suggest": "ἐ",
+    "note": "Likely stray fragment before ἐπίπεμπτον; verify against edition.",
+    "batchId": "003_b0008"
+  },
+  {
+    "sentenceId": 1081,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "τᾶι",
+    "suggest": "τῇ",
+    "note": "Isolated uncertain form; possible OCR corruption of the dative article.",
+    "batchId": "003_b0008"
   }
 ]
