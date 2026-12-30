@@ -430,5 +430,23 @@
     "suggest": "ἐγκατέλειπον",
     "note": "Nasal assimilation in ἐγκαταλείπω.",
     "batchId": "027_b0013"
+  },
+  {
+    "sentenceId": 2930,
+    "chapterLabel": "123",
+    "w": 1,
+    "surface": "Εί",
+    "suggest": "Εἰ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "027_b0014"
+  },
+  {
+    "sentenceId": 3015,
+    "chapterLabel": "132",
+    "w": 3,
+    "surface": "Ἁερμὼν",
+    "suggest": "Ἑρμών",
+    "note": "Nonstandard spelling of Hermon.",
+    "batchId": "027_b0014"
   }
 ]

@@ -4102,5 +4102,284 @@
     "suggest": "τοῦ",
     "note": "Missing circumflex on genitive article.",
     "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1496,
+    "chapterLabel": "33",
+    "w": 3,
+    "surface": "Μἰγύπτιοι",
+    "suggest": "Αἰγύπτιοι",
+    "note": "Corrupted initial letters.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1506,
+    "chapterLabel": "33",
+    "w": 9,
+    "surface": "ἐρυθρόν",
+    "suggest": "ἐρυθράν",
+    "note": "Adjective should agree with θάλασσαν.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1516,
+    "chapterLabel": "33",
+    "w": 3,
+    "surface": "Ῥαμμὼν",
+    "suggest": "Ῥεμμὼν",
+    "note": "Place name differs from preceding occurrence.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1519,
+    "chapterLabel": "33",
+    "w": 4,
+    "surface": "ακελλὰθ",
+    "suggest": "Μακελλὰθ",
+    "note": "Missing initial letter.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1519,
+    "chapterLabel": "33",
+    "w": 6,
+    "surface": "παρενέ",
+    "suggest": "παρενέβαλον",
+    "note": "Verb split across sentence boundary.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1536,
+    "chapterLabel": "33",
+    "w": 14,
+    "surface": "τεσσερακοστῳ",
+    "suggest": "τεσσερακοστῷ",
+    "note": "Missing accent.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1536,
+    "chapterLabel": "33",
+    "w": 23,
+    "surface": "λἰγύπτου",
+    "suggest": "Αἰγύπτου",
+    "note": "Corrupted initial letters.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1537,
+    "chapterLabel": "33",
+    "w": 3,
+    "surface": "ἢν",
+    "suggest": "ἦν",
+    "note": "Imperfect of εἰμί requires circumflex.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1537,
+    "chapterLabel": "33",
+    "w": 10,
+    "surface": "ἀπέθνησκεν",
+    "suggest": "ἀπέθνῃσκεν",
+    "note": "Missing iota subscript in present stem.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1548,
+    "chapterLabel": "33",
+    "w": 30,
+    "surface": "οἱοῖς",
+    "suggest": "υἱοῖς",
+    "note": "Corrupted spelling of υἱοῖς.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1548,
+    "chapterLabel": "33",
+    "w": 36,
+    "surface": "Υμεῖς",
+    "suggest": "Ὑμεῖς",
+    "note": "Missing rough breathing.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1555,
+    "chapterLabel": "33",
+    "w": 4,
+    "surface": "άπολέσητε",
+    "suggest": "ἀπολέσητε",
+    "note": "Incorrect breathing on initial vowel.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1565,
+    "chapterLabel": "34",
+    "w": 7,
+    "surface": "ὐμῖν",
+    "suggest": "ὑμῖν",
+    "note": "Missing initial rough breathing.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1573,
+    "chapterLabel": "34",
+    "w": 12,
+    "surface": "κατακληρο",
+    "suggest": "κατακληρονομήσετε",
+    "note": "Word split at next token.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1577,
+    "chapterLabel": "34",
+    "w": 7,
+    "surface": "κατακληρονοὑμῖν",
+    "suggest": "κατακληρονομεῖν",
+    "note": "Corrupted infinitive.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1579,
+    "chapterLabel": "34",
+    "w": 2,
+    "surface": "φῦ",
+    "suggest": "φυλῆς",
+    "note": "Word split at next sentence boundary.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1584,
+    "chapterLabel": "34",
+    "w": 5,
+    "surface": "ανασσή",
+    "suggest": "Μανασσή",
+    "note": "Missing initial Μ.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1585,
+    "chapterLabel": "34",
+    "w": 1,
+    "surface": "τὴς",
+    "suggest": "τῆς",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1586,
+    "chapterLabel": "34",
+    "w": 1,
+    "surface": "τὴς",
+    "suggest": "τῆς",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1594,
+    "chapterLabel": "35",
+    "w": 31,
+    "surface": "πμὸς",
+    "suggest": "πρὸς",
+    "note": "Corrupted consonant.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1595,
+    "chapterLabel": "35",
+    "w": 22,
+    "surface": "φυγαδευ",
+    "suggest": "φυγαδευτηρίων",
+    "note": "Word split at next token.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1596,
+    "chapterLabel": "35",
+    "w": 15,
+    "surface": "π",
+    "suggest": "προάστια",
+    "note": "Word split at next token.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1599,
+    "chapterLabel": "35",
+    "w": 21,
+    "surface": "χανάαν",
+    "suggest": "Χανάαν",
+    "note": "Proper name requires initial capital.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1605,
+    "chapterLabel": "35",
+    "w": 4,
+    "surface": "π",
+    "suggest": "προσηλύτῳ",
+    "note": "Word split at next token.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1610,
+    "chapterLabel": "35",
+    "w": 4,
+    "surface": "λίθω",
+    "suggest": "λίθῳ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1616,
+    "chapterLabel": "35",
+    "w": 4,
+    "surface": "ἔχιραμ",
+    "suggest": "ἔχθραν",
+    "note": "Corrupted form in δι’ ἔχθραν.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1618,
+    "chapterLabel": "35",
+    "w": 2,
+    "surface": "ἄγχι",
+    "suggest": "ἄγχιστεύων",
+    "note": "Word split at next sentence boundary.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1619,
+    "chapterLabel": "35",
+    "w": 10,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1620,
+    "chapterLabel": "35",
+    "w": 22,
+    "surface": "ὧ",
+    "suggest": "ᾧ",
+    "note": "Incorrect breathing and missing iota subscript.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1621,
+    "chapterLabel": "35",
+    "w": 4,
+    "surface": "σθμαγωγὴ",
+    "suggest": "συναγωγὴ",
+    "note": "Corrupted noun.",
+    "batchId": "004_b0011"
+  },
+  {
+    "sentenceId": 1622,
+    "chapterLabel": "35",
+    "w": 24,
+    "surface": "κατέ",
+    "suggest": "κατέφυγεν",
+    "note": "Word split at next token.",
+    "batchId": "004_b0011"
   }
 ]
