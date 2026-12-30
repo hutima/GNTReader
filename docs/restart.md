@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T19:09Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T19:53Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -213,23 +213,25 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
 
 ## State (2026-12-30; wave.py status is authoritative)
 - Waves through wave14 shipped. All 57 base texts ready. Syntax compiled for 55/57 books.
-- Syntax remaining: 049 053. Check tag-work and status first. Reuse prepared prompts and validate any saved answers before assigning work.
+- Syntax remaining: 049 053. For 049, b0000-b0008 are tagged and verified: do not retag or recheck them. b0009-b0014 have prompts and need workers.
+  053 needs `wave.py tagprep 053` (its text already passes the damage checks). Check tag-work and status first.
+  Tokens to record in the ledger with the 049 wave: b0000 230443, b0001 274600, b0002 281171, b0003 278791, b0004 269843, b0005 246702, b0006 267287, b0007 268111, b0008 285414. Reuse prepared prompts and validate any saved answers before assigning work.
   An answered batch counts as finished only if `tag_lint.py` shows drift under 5%; `drift-backup/` holds rejected first attempts, do not restore them.
-- Step B complete. Do not repeat review, base application or regeneration. Keep the 323 shipped-book patches deferred. No wave open, no worker running and 049 tag outputs in progress at the wave 14 checkpoint.
+- Step B complete. Do not repeat review, base application or regeneration. Keep the 323 shipped-book patches deferred. No wave open, no worker running and 049 tag outputs b0000-b0008 waiting on disk for the rest of the book.
 - For new books tag_compare.py checks against wave8 with no old tags. Link each answered file into swete-wave-backup/wave8/work for comparison. Read morphology warnings from tag_lint.py and check the word alignment.
 
 ## Next steps (tools in scripts/generate/swete_wave/)
 **User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
 
 C. Syntax for those books: `wave.py tagprep` -> workers -> checks -> `wave.py taginstall` -> README "New books" -> Ship (ledger kind `syntax`).
-   Remaining: 58,137 words across 30 batches, part of 049 already tagged. Order: 049 Jeremiah (15), then 053 Ezekiel (15).
+   Remaining: 39,902 words across 21 batches: 049 Jeremiah b0009-b0014 (6), then 053 Ezekiel (15).
 D. Done when `status` shows nothing open, 57/57 books are compiled, `verify.sh` is green and everything is pushed.
 
 Ship = bump `CORPUS_CACHE` in `src/sw.ts`, run `ledger.py`, run `verify.sh` (must end `ALL GREEN`), commit named files, push.
 Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, `__pycache__` or witness text dumps.
 
 ## Cost comes first
-- Tagging is almost the whole cost, about 80,000 worker tokens a batch. The text must be final before any batch is tagged.
+- Tagging is almost the whole cost, about 270,000 small-model tokens or 3% of a five-hour window a batch. The text must be final before any batch is tagged.
   `wave.py reuse` and `tagprep` refuse to run on damaged text: fix the text, do not override them.
 - Never repeat a finished step: no `review.py prep` or `finish` on these books, no second `wave.py reuse`, no retagging of a batch that passes.
 - Correct a few wrong sentences yourself with `splitclause.py` or `settag.py`. Do not send a batch back for them.
@@ -238,7 +240,7 @@ Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, `__pycache__` or witn
 ## Orchestration (details in the README)
 - You plan, run tools and check. Workers tag, on the cheapest model that passes the checks, with `tag-brief.md` and a short prompt.
 - At most 3 workers at once in total, none nested, ONE tag batch each on a small model (quality collapses after the first; see README). Do not poll them.
-- A worker's report is a claim, not proof. Run `wave.py check`, `tag_lint.py` and `tag_compare.py` on every batch and read what they flag.
+- A worker's report is a claim, not proof. Run `verify_batch.py D/BATCH` on every returned batch (`tag_compare.py` has nothing to compare for new books), read the flags and the sample, and fix sentences with `splitclause.py`.
 - Record the token counts your runtime reports with `ledger.py`. Never invent one; leave it out if there is none.
 
 ## Rules

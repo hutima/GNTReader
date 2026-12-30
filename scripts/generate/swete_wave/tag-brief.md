@@ -24,6 +24,7 @@ Keep these exact to the last sentence. Quality drops late in a batch, and tag_li
 - In a clause without a verb the prepositional phrase or adjective is the predicate: ἡ[1s] ἐξουσία[1s] αὐτοῦ[1s] εἰς[1p] γενεὰν[1p]. The possessive stays `s` (GENP).
 - Anyone addressed is `adv` in the clause of the verb, also in nominative form and with everything that belongs to it (VOC):
   Βασιλεῦ[1adv]   εὐλογεῖτε[1v] ὄρη[1adv] καὶ[1adv] βουνοί[1adv]   ἀκούσατέ[1v] μου[1o] οἱ[1adv] διώκοντες[1adv] τὸ[1adv] δίκαιον[1adv]. Only σύ and ὑμεῖς are `s`.
+- Τάδε[1o] λέγει[1v] Κύριος[1s]: `τάδε` is the object. The accusative subject of an infinitive is `s`: διὰ[1adv] τὸ[1adv] μὴ[1adv] ὑπάρχειν[1v] τόπον[1s].
 - "There is" is `v` and needs no `p`: οὐκ[1adv] ἔστιν[1v] ἄλλος[1s] πλὴν[1adv] ἐμοῦ[1adv]. `vc` is for "X is Y".
 - A flag is a reason to re-read the sentence. Never change one word's tag just to make a flag go away: a correct sentence may stay flagged.
 - `vc` is only for copulas such as εἰμί and γίνομαι (VC). Every other verb is `v`.

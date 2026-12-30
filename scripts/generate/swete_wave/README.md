@@ -8,7 +8,7 @@ Run everything from the repository root. All in-progress state is on disk under 
 
 **User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
 
-**Wave 14 checkpoint (2026-12-30)** — 55/57 compiled; 048 Isaiah shipped and 056 Daniel (Old Greek) corrected. Remaining: 049 Jeremiah (15 batches, partly tagged: see `wave.py status`) and 053 Ezekiel (15). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
+**Wave 14 checkpoint (2026-12-30, evening)** — 55/57 compiled; 048 Isaiah and 056 Daniel (Old Greek) shipped and corrected. 049 Jeremiah: batches b0000-b0008 are tagged and verified on disk, b0009-b0014 remain. Then 053 Ezekiel (15 batches). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
 
 ## Pick up where the last agent stopped
 
@@ -36,7 +36,7 @@ One lead agent plans, runs the tools and checks. Workers only tag or judge. This
   No two workers get the same batch. List the running workers before each launch.
 - The whole worker prompt is: the repository root, "read and follow" the brief, the directory D, the batch names in order, "no other agents, no git,
   no script may choose tags". The brief holds the rest. Do not paste Greek text, the README or project history into it.
-- When a worker returns: run the three checks, correct single sentences with `settag.py D/BATCH ID "1s*3 1v"`, note its token count,
+- When a worker returns: run `verify_batch.py D/BATCH` (new books; it renumbers clauses, runs check and lint and prints a sample to read) or the three checks, correct single sentences with `settag.py D/BATCH ID "1s*3 1v"`, note its token count,
   then give the next group to a new worker. Do not poll a running worker.
 - A runtime without workers does the same job one batch at a time, in a fresh context per group of batches if it can.
 - A runtime without file tools can be given `BATCH.prompt.txt` as the whole prompt. Save its JSON answer as `BATCH.out.json`.
@@ -94,8 +94,8 @@ Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render onl
 
 ## Avoid paying twice
 
-Tagging costs about 70,000-85,000 worker tokens per batch. Everything else is nearly free, so the text must be final first. Before launching workers,
-multiply the batches by 80,000 and compare that with what is left of the usage limit. Work in this order:
+Tagging costs about 270,000 small-model tokens per batch as measured in waves 13-14 (about 3% of a five-hour window, lead included; older notes say 80,000). Everything else is nearly free, so the text must be final first. Before launching workers,
+multiply the batches by that figure and compare that with what is left of the usage limit. Work in this order:
 
 1. Before `wave.py start`: `review.py finish`, `attest.py WORK`, `scan.py --plan WORK`, `doubles.py --plan WORK`. Read every line, including the
    verse as it will stand, against Wong. Edits not yet applied are removed from `WORK-resolved.json`, not undone later.

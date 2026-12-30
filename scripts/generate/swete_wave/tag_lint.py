@@ -43,7 +43,7 @@ for a in sys.argv[1:]:
         fin={}; sp=[(re.match(r'\d*',y)[0],re.sub(r'^\d+','',y)) for y in t]; drift=[]
         for j,(q,(c,r)) in enumerate(zip(W,sp)):
             g=q['parsing'] or ''; ptc='ptc' in g or 'part' in g or q.get('pos')=='participle'
-            if r in('v','vc') and re.search(r'\b(ind|subj|imp|opt|imper)\b',g): fin.setdefault(c,[]).append(q['surface'])
+            if r in('v','vc') and re.search(r'\b(ind|subj|opt|imperat)\b',g): fin.setdefault(c,[]).append(q['surface'])
             if r=='vc' and k({'surface':q.get('lemma') or ''}) not in('ειμι','γινομαι','υπαρχω','καθιστημι'): drift.append(f"VC {q['surface']}")
             if ptc and r=='adv' and not (re.search('nom|voc',g) and any(u==(c,'v') and re.search('imperat',z['parsing'] or '') for z,u in zip(W,sp))) and not any(z.get('pos')=='preposition' and u==(c,r) for z,u in zip(W[max(0,j-12):j],sp[max(0,j-12):j])): drift.append(f"PTC {q['surface']}")
             if j and r=='adv' and re.search(r'\bgen\b',g) and not re.search('nom|acc|dat',g) and sp[j-1][0]==c and sp[j-1][1] in('s','o','p','io') and W[j-1].get('pos') in('noun','propernoun','adjective'): drift.append(f"GEN {W[j-1]['surface']} {q['surface']}")

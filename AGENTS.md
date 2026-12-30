@@ -14,18 +14,18 @@ These instructions apply to every agent runtime. The user switches between Claud
 
 **User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
 
-**Wave 14 checkpoint (2026-12-30)** — 55/57 compiled; 048 Isaiah shipped and 056 Daniel (Old Greek) corrected. Remaining: 049 Jeremiah (15 batches, partly tagged: see `wave.py status`) and 053 Ezekiel (15). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
+**Wave 14 checkpoint (2026-12-30, evening)** — 55/57 compiled; 048 Isaiah and 056 Daniel (Old Greek) shipped and corrected. 049 Jeremiah: batches b0000-b0008 are tagged and verified on disk, b0009-b0014 remain. Then 053 Ezekiel (15 batches). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
 
 - **Resume:** run `python3 -B scripts/generate/swete_wave/wave.py status`, then follow `scripts/generate/swete_wave/README.md`.
 - **Details and history:** `docs/restart.md`, LXX section. Machine-readable progress: `scripts/generate/lxx-syntax-progress.json`.
 - **Limits:** one orchestrating agent, at most 3 workers in total, no nested workers.
-- **Cost:** the user has asked for no unnecessary rework. Tagging is nearly the whole cost (about 80,000 tokens a batch), so finish and check the text first,
+- **Cost:** the user has asked for no unnecessary rework. Tagging is nearly the whole cost (measured in waves 13-14: about 270,000 small-model tokens, or 3% of a five-hour window, a batch), so finish and check the text first,
   use the cheapest worker model that passes the checks, never repeat a finished step, and correct single sentences instead of redoing batches.
 - **Push:** the user has asked for each verified LXX wave to be committed and pushed to `origin/main`.
 - **Status below is generated** by `scripts/generate/swete_wave/ledger.py`. Do not edit it by hand.
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T19:09Z. 55/57 LXX books compiled (543,405 words).
+Updated 2026-12-30T19:53Z. 55/57 LXX books compiled (543,405 words).
 
 1. Compiled books still needing text fixes: none
 2. Base text, morphology and gloss fixes pending: none
