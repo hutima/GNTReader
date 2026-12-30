@@ -520,5 +520,59 @@
     "suggest": "Ἐτέχθη",
     "note": "Missing breathing.",
     "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 145,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "Εσρών",
+    "suggest": "Ἑσρών",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0003"
+  },
+  {
+    "sentenceId": 145,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "Εσρὼν",
+    "suggest": "Ἑσρὼν",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0003"
+  },
+  {
+    "sentenceId": 145,
+    "chapterLabel": "4",
+    "w": 31,
+    "surface": "βοὸς",
+    "suggest": "Βοὸς",
+    "note": "Proper name requires capitalization.",
+    "batchId": "010_b0003"
+  },
+  {
+    "sentenceId": 145,
+    "chapterLabel": "4",
+    "w": 34,
+    "surface": "Ωβήδ",
+    "suggest": "Ὠβήδ",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0003"
+  },
+  {
+    "sentenceId": 145,
+    "chapterLabel": "4",
+    "w": 39,
+    "surface": "Ιεσσαί",
+    "suggest": "Ἰεσσαί",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0003"
+  },
+  {
+    "sentenceId": 145,
+    "chapterLabel": "4",
+    "w": 41,
+    "surface": "Ιεσσαὶ",
+    "suggest": "Ἰεσσαὶ",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0003"
   }
 ]
