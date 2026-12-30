@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 225797,
-      "total_tokens": 29150350,
-      "input_tokens": 27345415,
-      "output_tokens": 1710406,
+      "words": 228774,
+      "total_tokens": 29919920,
+      "input_tokens": 28096027,
+      "output_tokens": 1729364,
       "unclassified": 94529,
-      "retries": 177,
-      "fallbacks": 64,
-      "ocr_flags": 7445,
+      "retries": 182,
+      "fallbacks": 67,
+      "ocr_flags": 7449,
       "slices": [
         [
           {
@@ -6841,10 +6841,60 @@
             "reasoning_output_tokens": 29,
             "total_tokens": 55751
           }
+        ],
+        [
+          {
+            "batchId": "040_b0000",
+            "work": "040",
+            "ok": true,
+            "sents": 30,
+            "words": 456,
+            "fallbacks": 0,
+            "retries": 1,
+            "ocr_flags": 0,
+            "input_tokens": 41675,
+            "cached_input_tokens": 27776,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1750,
+            "reasoning_output_tokens": 97,
+            "total_tokens": 43425
+          },
+          {
+            "batchId": "045_b0000",
+            "work": "045",
+            "ok": true,
+            "sents": 37,
+            "words": 948,
+            "fallbacks": 0,
+            "retries": 2,
+            "ocr_flags": 0,
+            "input_tokens": 72757,
+            "cached_input_tokens": 15104,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 4441,
+            "reasoning_output_tokens": 443,
+            "total_tokens": 77198
+          },
+          {
+            "batchId": "039_b0000",
+            "work": "039",
+            "ok": true,
+            "sents": 87,
+            "words": 1573,
+            "fallbacks": 3,
+            "retries": 2,
+            "ocr_flags": 4,
+            "input_tokens": 84183,
+            "cached_input_tokens": 12672,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 7008,
+            "reasoning_output_tokens": 60,
+            "total_tokens": 91191
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 44.57,
+      "tokens_per_word": 78.64,
       "ocr_tokens": 11371500,
       "ocr_flags_reviewed": 8627,
       "scan_words": 309657
@@ -7156,6 +7206,45 @@
       "fallbacks": 0,
       "ocr_flags": 7,
       "tokens_per_word": 43.08
+    },
+    "wave_040": {
+      "name": "Obadiah",
+      "est_batches": 1,
+      "batches_completed": 1,
+      "words": 456,
+      "total_tokens": 43425,
+      "input_tokens": 41675,
+      "output_tokens": 1750,
+      "retries": 1,
+      "fallbacks": 0,
+      "ocr_flags": 0,
+      "tokens_per_word": 95.23
+    },
+    "wave_045": {
+      "name": "Haggai",
+      "est_batches": 1,
+      "batches_completed": 1,
+      "words": 948,
+      "total_tokens": 77198,
+      "input_tokens": 72757,
+      "output_tokens": 4441,
+      "retries": 2,
+      "fallbacks": 0,
+      "ocr_flags": 0,
+      "tokens_per_word": 81.43
+    },
+    "wave_039": {
+      "name": "Joel",
+      "est_batches": 1,
+      "batches_completed": 1,
+      "words": 1573,
+      "total_tokens": 91191,
+      "input_tokens": 84183,
+      "output_tokens": 7008,
+      "retries": 2,
+      "fallbacks": 3,
+      "ocr_flags": 4,
+      "tokens_per_word": 57.97
     }
   },
   "current_session": {
@@ -7235,7 +7324,7 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 29150350,
+    "tokens_spent": 29919920,
     "status": "Swete comparison",
     "next_session_default_cap": null,
     "workers": {
@@ -7244,10 +7333,10 @@
     },
     "active_workers": [],
     "orchestrator": "codex-80759-44e55e",
-    "updated_utc": "2026-12-30T03:47:53+00:00",
+    "updated_utc": "2026-12-30T03:50:16+00:00",
     "stage": "Swete",
     "next_batches": {
-      "swete": "Tag 039, 040, 045. Check insertion integration for 012 and 027."
+      "swete": "Restore 012 and 027 using checked insertion parser and selective repack. Prepare 042–044, 046, 047 from aligned sources."
     },
     "in_progress_tokens": 0,
     "paused": false
@@ -7331,7 +7420,7 @@
       "037": 0,
       "011": 340,
       "038": 7,
-      "039": 0,
+      "039": 4,
       "040": 0,
       "045": 0
     },
@@ -8027,7 +8116,8 @@
         "review_counts": {
           "fix": 39,
           "keep": 6
-        }
+        },
+        "post_tag_flags": 4
       },
       "040": {
         "words": 456,
@@ -8035,7 +8125,8 @@
         "applied": 17,
         "verses": 11,
         "rejected": 0,
-        "review_counts": {}
+        "review_counts": {},
+        "post_tag_flags": 0
       },
       "045": {
         "words": 948,
@@ -8043,7 +8134,8 @@
         "applied": 38,
         "verses": 23,
         "rejected": 0,
-        "review_counts": {}
+        "review_counts": {},
+        "post_tag_flags": 0
       }
     },
     "pending_application_verses": {
@@ -8464,24 +8556,42 @@
       "words": 2342,
       "batches": 2,
       "ocr_review": "pending"
+    },
+    {
+      "work": "040",
+      "name": "Obadiah",
+      "words": 456,
+      "batches": 1,
+      "ocr_review": "reviewed"
+    },
+    {
+      "work": "045",
+      "name": "Haggai",
+      "words": 948,
+      "batches": 1,
+      "ocr_review": "reviewed"
+    },
+    {
+      "work": "039",
+      "name": "Joel",
+      "words": 1573,
+      "batches": 1,
+      "ocr_review": "pending"
     }
   ],
   "partial_works": {},
-  "pending_works_count": 20,
+  "pending_works_count": 17,
   "restart_waves": [
     {
       "works": [
-        "039",
-        "040",
         "042",
         "043",
         "044",
-        "045",
         "046",
         "047"
       ],
-      "est_batches": 10,
-      "est_words": 12581
+      "est_batches": 7,
+      "est_words": 9604
     },
     {
       "works": [
@@ -8678,10 +8788,43 @@
         "reasoning_output_tokens": 100,
         "total_tokens": 15977,
         "exit": 0
+      },
+      "040_b0000": {
+        "total_tokens": 43425,
+        "input_tokens": 41675,
+        "output_tokens": 1750,
+        "retries": 1,
+        "fallbacks": 0,
+        "ocr_flags": 0
+      },
+      "045_b0000": {
+        "total_tokens": 77198,
+        "input_tokens": 72757,
+        "output_tokens": 4441,
+        "retries": 2,
+        "fallbacks": 0,
+        "ocr_flags": 0
+      },
+      "039_b0000": {
+        "total_tokens": 91191,
+        "input_tokens": 84183,
+        "output_tokens": 7008,
+        "retries": 2,
+        "fallbacks": 3,
+        "ocr_flags": 4
+      },
+      "integrate": {
+        "input_tokens": 551997,
+        "cached_input_tokens": 514133,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5759,
+        "reasoning_output_tokens": 1557,
+        "total_tokens": 557756,
+        "exit": 0
       }
     },
-    "comparison": "Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 37/57 compiled, 469,676 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Resolve verse boundaries before inserting. Reordered 004/006 and 057 3:77 present. Reference policy — Bible Hub Swete is canonical for readings. Compare its Wong source locally, verify disputed boundaries against Bible Hub. Avoid PDF scans. Use Luna for checks. Preserve provenance and reader numbering.",
-    "next": "Tag 039, 040, 045. Check insertion integration for 012 and 027.",
+    "comparison": "Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs).",
+    "next": "Restore 012 and 027 using checked insertion parser and selective repack. Prepare 042–044, 046, 047 from aligned sources.",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -8791,6 +8934,10 @@
         "numberHandling": "Map Psalm 119:28–35 to reader 118:28–35, retaining verse numbers. No duplication or reconstruction. Boundary confidence high."
       }
     ],
-    "morphology": "All seven unannotated words in 039/040/045 supplied. Reviewed ὑπερχυθήσονται under existing ὑπερχέω."
+    "morphology": "All seven unannotated words in 039/040/045 supplied. Reviewed ὑπερχυθήσονται under existing ὑπερχέω.",
+    "inflight": {
+      "039_b0000": 72020,
+      "045_b0000": 59454
+    }
   }
 }
