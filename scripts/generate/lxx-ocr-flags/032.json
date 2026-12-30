@@ -2932,5 +2932,401 @@
     "w": 14,
     "surface": "Κύριων",
     "suggest": "Κύριον"
+  },
+  {
+    "sentenceId": 1213,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Disjunctive conjunction requires grave accent.",
+    "w": 7,
+    "surface": "ἡ",
+    "suggest": "ἢ"
+  },
+  {
+    "sentenceId": 1213,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Article before βραχίων.",
+    "w": 11,
+    "surface": "ἣ",
+    "suggest": "ἡ"
+  },
+  {
+    "sentenceId": 1213,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Unemphatic dative pronoun.",
+    "w": 13,
+    "surface": "σοί",
+    "suggest": "σοι"
+  },
+  {
+    "sentenceId": 1220,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Truncated infinitive following δύναται.",
+    "w": 7,
+    "surface": "σῶ",
+    "suggest": "σῶσαι"
+  },
+  {
+    "sentenceId": 1221,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Incorrect final vowel in interjection.",
+    "w": 1,
+    "surface": "ἰδοὸ",
+    "suggest": "ἰδοὺ"
+  },
+  {
+    "sentenceId": 1225,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Assimilation of ν before κ.",
+    "w": 7,
+    "surface": "ἐνκαταπαίζεσθαι",
+    "suggest": "ἐγκαταπαίζεσθαι"
+  },
+  {
+    "sentenceId": 1226,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Corrupted participial ending.",
+    "w": 1,
+    "surface": "ἐπελθὰλν",
+    "suggest": "ἐπελθὼν"
+  },
+  {
+    "sentenceId": 1232,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Corrupted spelling and accent of subjunctive.",
+    "w": 3,
+    "surface": "ασθηθῆ",
+    "suggest": "αἰσθηθῇ"
+  },
+  {
+    "sentenceId": 1232,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Final ν misread as υ.",
+    "w": 4,
+    "surface": "πέποιθευ",
+    "suggest": "πέποιθεν"
+  },
+  {
+    "sentenceId": 1233,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Incorrect breathing mark.",
+    "w": 9,
+    "surface": "ῤῖνα",
+    "suggest": "ῥῖνα"
+  },
+  {
+    "sentenceId": 1234,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Corrupted dative of ἄγκιστρον.",
+    "w": 5,
+    "surface": "ἀγκίστοῳ",
+    "suggest": "ἀγκίστρῳ"
+  },
+  {
+    "sentenceId": 1236,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Extraneous final sigma.",
+    "w": 13,
+    "surface": "αὐτοῦς",
+    "suggest": "αὐτοῦ"
+  },
+  {
+    "sentenceId": 1238,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Corrupted dative plural ending.",
+    "w": 12,
+    "surface": "παιδίῳς",
+    "suggest": "παιδίοις"
+  },
+  {
+    "sentenceId": 1239,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Corrupted subjunctive ending.",
+    "w": 7,
+    "surface": "ἐνέγκαοσιν",
+    "suggest": "ἐνέγκωσιν"
+  },
+  {
+    "sentenceId": 1239,
+    "chapterLabel": "40",
+    "batchId": "032_b0006",
+    "note": "Corrupted genitive plural and breathing.",
+    "w": 15,
+    "surface": "ἀλιέαων",
+    "suggest": "ἁλιέων"
+  },
+  {
+    "sentenceId": 1244,
+    "chapterLabel": "41",
+    "batchId": "032_b0006",
+    "note": "Corrupted genitive of ἔνδυσις.",
+    "w": 4,
+    "surface": "ἐνδύσεαος",
+    "suggest": "ἐνδύσεως"
+  },
+  {
+    "sentenceId": 1257,
+    "chapterLabel": "41",
+    "batchId": "032_b0006",
+    "note": "Misplaced breathing and missing accent.",
+    "w": 11,
+    "surface": "αὐλἰζεται",
+    "suggest": "αὐλίζεται"
+  },
+  {
+    "sentenceId": 1260,
+    "chapterLabel": "41",
+    "batchId": "032_b0006",
+    "note": "Misplaced breathing in place of accent.",
+    "w": 2,
+    "surface": "καρδἰα",
+    "suggest": "καρδία"
+  },
+  {
+    "sentenceId": 1263,
+    "chapterLabel": "41",
+    "batchId": "032_b0006",
+    "note": "Incorrect breathing of perfect ἡγέομαι.",
+    "w": 1,
+    "surface": "ἤγηται",
+    "suggest": "ἥγηται"
+  },
+  {
+    "sentenceId": 1263,
+    "chapterLabel": "41",
+    "batchId": "032_b0006",
+    "note": "Corrupted μέν particle.",
+    "w": 2,
+    "surface": "μὶν",
+    "suggest": "μὲν"
+  },
+  {
+    "sentenceId": 1272,
+    "chapterLabel": "41",
+    "batchId": "032_b0006",
+    "note": "Assimilation of ν before κ.",
+    "w": 10,
+    "surface": "ἐνκαταπαίζεσθαι",
+    "suggest": "ἐγκαταπαίζεσθαι"
+  },
+  {
+    "sentenceId": 1274,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Missing initial rough breathing.",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 1274,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Extraneous accented alpha.",
+    "w": 3,
+    "surface": "Ἰὰὼβ",
+    "suggest": "Ἰὼβ"
+  },
+  {
+    "sentenceId": 1274,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted first-person form of οἶδα.",
+    "w": 7,
+    "surface": "Οὐδα",
+    "suggest": "Οἶδα"
+  },
+  {
+    "sentenceId": 1275,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted present participle.",
+    "w": 5,
+    "surface": "κρύπταανν",
+    "suggest": "κρύπτων"
+  },
+  {
+    "sentenceId": 1277,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Breathing substituted for accent.",
+    "w": 1,
+    "surface": "τἰς",
+    "suggest": "τίς"
+  },
+  {
+    "sentenceId": 1277,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted initial breathing and extraneous final sigma.",
+    "w": 13,
+    "surface": "ἡπιστάμηνς",
+    "suggest": "ἠπιστάμην"
+  },
+  {
+    "sentenceId": 1278,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Breathing substituted for accent.",
+    "w": 6,
+    "surface": "δἰδαξον",
+    "suggest": "δίδαξον"
+  },
+  {
+    "sentenceId": 1282,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted second-person plural aorist.",
+    "w": 20,
+    "surface": "Ἰμαρτες",
+    "suggest": "ἡμάρτετε"
+  },
+  {
+    "sentenceId": 1298,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted nominative plural of ζεῦγος.",
+    "w": 11,
+    "surface": "ζεύγε",
+    "suggest": "ζεύγη"
+  },
+  {
+    "sentenceId": 1298,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted numeral agreeing with ὄνοι.",
+    "w": 17,
+    "surface": "χίλωι",
+    "suggest": "χίλιαι"
+  },
+  {
+    "sentenceId": 1299,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted nominative plural of υἱός.",
+    "w": 4,
+    "surface": "υἱρὶ",
+    "suggest": "υἱοὶ"
+  },
+  {
+    "sentenceId": 1299,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Duplicated π in numeral.",
+    "w": 5,
+    "surface": "ἑππὰ",
+    "suggest": "ἑπτὰ"
+  },
+  {
+    "sentenceId": 1300,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted μέν particle.",
+    "w": 4,
+    "surface": "ρέν",
+    "suggest": "μὲν"
+  },
+  {
+    "sentenceId": 1300,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted spelling of the daughter's name.",
+    "w": 6,
+    "surface": "Ἱμέραν",
+    "suggest": "Ἡμέραν"
+  },
+  {
+    "sentenceId": 1300,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Incorrect gender and case for the second daughter.",
+    "w": 9,
+    "surface": "δευτέρου",
+    "suggest": "δευτέραν"
+  },
+  {
+    "sentenceId": 1303,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "π substituted for τ.",
+    "w": 4,
+    "surface": "μεπὰ",
+    "suggest": "μετὰ"
+  },
+  {
+    "sentenceId": 1304,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Final ν misread as υ.",
+    "w": 14,
+    "surface": "γενεάυ",
+    "suggest": "γενεάν"
+  },
+  {
+    "sentenceId": 1306,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "ν misread as υ.",
+    "w": 4,
+    "surface": "ἀυαστήσεσθαι",
+    "suggest": "ἀναστήσεσθαι"
+  },
+  {
+    "sentenceId": 1310,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted μέν particle.",
+    "w": 5,
+    "surface": "μῖν",
+    "suggest": "μὲν"
+  },
+  {
+    "sentenceId": 1311,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "ι misread as ρ.",
+    "w": 4,
+    "surface": "βασρλεῖς",
+    "suggest": "βασιλεῖς"
+  },
+  {
+    "sentenceId": 1312,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Missing dative iota subscript.",
+    "w": 8,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 1316,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Corrupted proper name with missing final consonant.",
+    "w": 8,
+    "surface": "σαὸ",
+    "suggest": "Σαὼρ"
+  },
+  {
+    "sentenceId": 1316,
+    "chapterLabel": "42",
+    "batchId": "032_b0006",
+    "note": "Incorrect accent on genitive plural.",
+    "w": 9,
+    "surface": "υἱὼν",
+    "suggest": "υἱῶν"
   }
 ]

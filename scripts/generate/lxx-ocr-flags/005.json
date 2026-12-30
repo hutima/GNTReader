@@ -2563,5 +2563,428 @@
     "suggest": "αὐτῶν",
     "note": "Incorrect breathing placement.",
     "batchId": "005_b0006"
+  },
+  {
+    "sentenceId": 721,
+    "chapterLabel": "22",
+    "w": 7,
+    "surface": "χρόνοι",
+    "suggest": "χρόνους",
+    "note": "Accusative of duration after ἅπαντα.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 722,
+    "chapterLabel": "22",
+    "w": 10,
+    "surface": "ἀποει",
+    "suggest": "ἀποκαλύψει",
+    "note": "Apparently truncated verb in the prohibition.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 722,
+    "chapterLabel": "22",
+    "w": 11,
+    "surface": "συνκάλυμμα",
+    "suggest": "συγκάλυμμα",
+    "note": "Assimilated spelling of συγκάλυμμα.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 723,
+    "chapterLabel": "23",
+    "w": 3,
+    "surface": "θλαδίας",
+    "suggest": "θλαδίας",
+    "note": "",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 725,
+    "chapterLabel": "23",
+    "w": 43,
+    "surface": "Μεσοποταμίαις",
+    "suggest": "Μεσοποταμίας",
+    "note": "Genitive required after ἐκ.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 728,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "σού",
+    "suggest": "σού",
+    "note": "",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 735,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "ἐνπεριπατεῖ",
+    "suggest": "ἐμπεριπατεῖ",
+    "note": "Assimilation before π.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 736,
+    "chapterLabel": "23",
+    "w": 12,
+    "surface": "πρόγμοτος",
+    "suggest": "πράγματος",
+    "note": "Corrupted genitive of πρᾶγμα.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 739,
+    "chapterLabel": "23",
+    "w": 3,
+    "surface": "του",
+    "suggest": "οὗ",
+    "note": "Context suggests the relative expression οὗ ἐὰν ἀρέσῃ; possibly duplicated OCR text.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 740,
+    "chapterLabel": "23",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted future of εἰμί.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 741,
+    "chapterLabel": "23",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted future of εἰμί.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 741,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "θηατέρων",
+    "suggest": "θυγατέρων",
+    "note": "Corrupted genitive plural.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 741,
+    "chapterLabel": "23",
+    "w": 9,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted future of εἰμί.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 741,
+    "chapterLabel": "23",
+    "w": 10,
+    "surface": "τελισκόμενος",
+    "suggest": "τελισκόμενος",
+    "note": "",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 742,
+    "chapterLabel": "23",
+    "w": 19,
+    "surface": "βδέλυγμα",
+    "suggest": "βδέλυγμα",
+    "note": "Accent placement.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 744,
+    "chapterLabel": "23",
+    "w": 26,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 744,
+    "chapterLabel": "23",
+    "w": 29,
+    "surface": "ἀυτὴν",
+    "suggest": "αὐτὴν",
+    "note": "Incorrect breathing on diphthong.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 747,
+    "chapterLabel": "23",
+    "w": 18,
+    "surface": "τῳ",
+    "suggest": "τῷ",
+    "note": "Missing circumflex and iota subscript.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 748,
+    "chapterLabel": "23",
+    "w": 10,
+    "surface": "συλ",
+    "suggest": "συλλέξεις",
+    "note": "Split verb with following λέξεις.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 748,
+    "chapterLabel": "23",
+    "w": 11,
+    "surface": "λέξεις",
+    "suggest": "συλλέξεις",
+    "note": "Second part of split verb συλλέξεις.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 749,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "τὸν",
+    "suggest": "τὴν",
+    "note": "Article agreement with feminine σταφυλήν.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 752,
+    "chapterLabel": "24",
+    "w": 19,
+    "surface": "βδέλημά",
+    "suggest": "βδέλυγμά",
+    "note": "Corrupted noun βδέλυγμα.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 763,
+    "chapterLabel": "24",
+    "w": 8,
+    "surface": "δάνιόν",
+    "suggest": "δάνειόν",
+    "note": "Corrupted spelling of δάνειον.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 765,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "ἀπαδικήσεις",
+    "suggest": "ἀπαδικήσεις",
+    "note": "",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 766,
+    "chapterLabel": "24",
+    "w": 11,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing circumflex on dative.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 767,
+    "chapterLabel": "24",
+    "w": 7,
+    "surface": "ὦι",
+    "suggest": "ὦν",
+    "note": "Likely OCR corruption; context suggests ὧν or ὤν.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 767,
+    "chapterLabel": "24",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καί",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 768,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 771,
+    "chapterLabel": "24",
+    "w": 8,
+    "surface": "ἐλυτρώσατό",
+    "suggest": "ἐλυτρώσατό",
+    "note": "",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 775,
+    "chapterLabel": "24",
+    "w": 9,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted future of εἰμί.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 784,
+    "chapterLabel": "25",
+    "w": 3,
+    "surface": "τεσσεπάκοντα",
+    "suggest": "τεσσεράκοντα",
+    "note": "Corrupted numeral forty.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "25",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν",
+    "note": "Corrupted conditional conjunction.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "25",
+    "w": 38,
+    "surface": "Ἴ’",
+    "suggest": "ἵνα",
+    "note": "Apparently truncated ἵνα before οὐκ; uncertain clause boundary.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 792,
+    "chapterLabel": "25",
+    "w": 17,
+    "surface": "ἕλ’",
+    "suggest": "ἕλκει",
+    "note": "Apparently truncated verb of pulling the sandal.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "25",
+    "w": 11,
+    "surface": "ἁ",
+    "suggest": "ἀδελφοῦ",
+    "note": "Apparently truncated noun in μετὰ τοῦ ἀδελφοῦ αὐτοῦ.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 799,
+    "chapterLabel": "25",
+    "w": 51,
+    "surface": "ἀθρῶν",
+    "suggest": "ἐχθρῶν",
+    "note": "Corrupted genitive plural of ἐχθρός.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 799,
+    "chapterLabel": "25",
+    "w": 58,
+    "surface": "γῆ",
+    "suggest": "γῇ",
+    "note": "Dative after ἐν τῇ.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 799,
+    "chapterLabel": "25",
+    "w": 59,
+    "surface": "ἧ",
+    "suggest": "ᾗ",
+    "note": "Missing iota subscript on relative dative.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 801,
+    "chapterLabel": "26",
+    "w": 5,
+    "surface": "ἴε",
+    "suggest": "ἱερέα",
+    "note": "First part of split word.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 801,
+    "chapterLabel": "26",
+    "w": 6,
+    "surface": "ῥέα",
+    "suggest": "ἱερέα",
+    "note": "Second part of split word ἱερέα.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 802,
+    "chapterLabel": "26",
+    "w": 16,
+    "surface": "θυσιαοηηρίου",
+    "suggest": "θυσιαστηρίου",
+    "note": "OCR corruption of θυσιαστηρίου.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 817,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript on dative article.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 818,
+    "chapterLabel": "26",
+    "w": 1,
+    "surface": "ἦτόν",
+    "suggest": "εἶναι τὸν",
+    "note": "Apparently merged or corrupted words; syntax uncertain.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 819,
+    "chapterLabel": "26",
+    "w": 3,
+    "surface": "εἵλατό",
+    "suggest": "εἵλατό",
+    "note": "",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 820,
+    "chapterLabel": "26",
+    "w": 10,
+    "surface": "κ",
+    "suggest": "κυρίῳ",
+    "note": "Abbreviated or truncated divine name; reconstruction uncertain.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 820,
+    "chapterLabel": "26",
+    "w": 11,
+    "surface": "ν",
+    "suggest": "νῦν",
+    "note": "Isolated letter, likely OCR corruption; reading uncertain.",
+    "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 822,
+    "chapterLabel": "27",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted future of εἰμί.",
+    "batchId": "005_b0007"
   }
 ]
