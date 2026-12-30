@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T07:29Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T12:45Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -204,8 +204,9 @@ Finish it through the final syntax tagging. Everything below uses ordinary shell
 
 ## State when this prompt was last updated (2026-12-30; `wave.py status` is authoritative)
 - Pushed: waves 2-4 (`010`-`014`, `027`, `036`-`038`, `041`).
-- OPEN, uncommitted, on this Mac: `wave5` = `001 002 003 004 005 006 008`. Text applied and checked for losses. 19 of 42 tag batches are
-  answered and checked: all of `001` and `002`, and `003` b0, b1, b4. Still to tag: `003` b2-b3, `004` b0-b5, `005` b0-b5, `006` b0-b4, `008` b0-b3.
+- OPEN, uncommitted, on this Mac: `wave5` = `001 002 003 004 005 006 008`. Text applied and checked for losses. Tags are
+  answered and checked for all of `001` and `002`, and `003` b0, b1, b4. `wave.py reuse` has been run (`_r0000` batches hold reused tags).
+  Still to tag, 23 batches: `003` c0-c1, `004` c0-c5, `005` c0-c5, `006` c0-c4, `008` c0-c3.
   Batch folder: `.generate-cache/lxx-syntax/swete-wave-backup/wave5/work`. No workers were left running.
 - Edit reviews are answered for `015`-`026`, `028`-`035`, `043`-`046`, `048`-`059`. `015`-`035` and `043`-`059` were audited once and
   corrected; they still need `review.py finish`. `042` and `047` have a plan
@@ -214,7 +215,7 @@ Finish it through the final syntax tagging. Everything below uses ordinary shell
 ## Steps, in this order
 A. OPEN WAVE, if any: get missing tag batches answered, run `wave.py check`, `tag_lint.py` AND `tag_compare.py` on each, `wave.py finish`, then "Ship" below.
    Its text has already passed `losses.py`. Later text fixes go through `patch.py`, then `wave.py resume WAVE WORK...`; note that `resume`
-   can renumber batches, so do it before tagging, not after.
+   rewrites the `_b` batches, so finish all text fixes first and run `wave.py reuse` once, last, before tagging.
 B. Finish edit reviews that `status` lists as missing (`*_vs`, `*_vg`, `*_vNN`). Then for each book:
    `review.py audit` every batch and read each line, correct verdicts with `review.py fix` / `hand`, then `review.py finish`.
 C. Compiled books, as waves of about 3-7 books:
@@ -224,7 +225,7 @@ C. Compiled books, as waves of about 3-7 books:
    4. Catch-up: `010`-`014`, `027`, `036`-`038`, `041`. Run `review.py stray` on them, repair the damaged chapter openings
       listed under "Known follow-ups" in the README, and apply OCR flags the taggers raised if Wong confirms them.
       Also run `tag_lint.py` on the wave 2-4 retagged sentences and correct real mistakes (waves 2-4 shipped before that check existed).
-   Each wave: `wave.py start` -> `losses.py` (fix every real loss before tagging) -> workers tag -> `wave.py check` + `tag_lint.py` + `tag_compare.py` -> `wave.py finish` -> Ship.
+   Each wave: `wave.py start` -> `losses.py` (fix every real loss before tagging) -> `wave.py reuse` -> workers tag -> `wave.py check` + `tag_lint.py` + `tag_compare.py` -> `wave.py finish` -> Ship.
 D. Base text, morphology and glosses for every uncompiled book: `042 043 044 046 047 048 049 050 051 052 053 054 055 056 057 058 059`.
    Same review steps and `wave.py start`; no tagging happens yet. Ship all of them (ledger kind `base`) before step E.
 E. Syntax for those same books: `wave.py tagprep WORK...` (2,200-word batches) -> workers tag `.generate-cache/lxx-syntax/tag-work/`
@@ -250,9 +251,9 @@ Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, `__pycache__` or witn
 - When you correct tags by position, print word[tag] afterwards and read it: off-by-one edits still pass the count check.
 - A worker's report is a claim, not proof. One said no script made its tags when it had filled runs by code. Run the checks yourself.
 - Workers running together share a scratch folder: file names there must carry the full batch name, or one book's tags land in another's file.
-- OPEN QUESTION for the user (ask once, unless `AGENTS.md` records an answer): when only accents or capitals of a sentence changed, may its
-  old tags be kept if the letters and the grammar data given to the tagger are both unchanged? In wave 5 that is 1,430 of 4,402 changed
-  sentences, and in two spot-checked cases the old tags were better. Until answered, retag every changed sentence.
+- DECIDED by the user (2026-12-30): keep a sentence's old tags when only accents or capitals changed and its letters, punctuation and grammar
+  data are all the same; retag every other changed sentence. `wave.py reuse WAVE WORK...` does exactly this. Do not loosen the test: most
+  accent fixes also change the grammar data (`ὀγδόη` subject -> `ὀγδόῃ` dative). It saves about 5-10% of the words, not more.
 - Verse numbers differ between the TEI and Wong. A clause may sit in the neighbouring verse: never delete it unless `audit` shows it
   survives nearby, and never insert it twice (`DUP`). `losses.py` is the final guard, ignoring verse numbers.
 - Do not run `review.py prep` again on a book under review: it deletes that book's batches.

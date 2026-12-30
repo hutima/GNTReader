@@ -3,6 +3,8 @@
 
 start WAVE WORK...    back up, apply plan + resolved repairs, regenerate, write retag prompts
 resume WAVE WORK...   same, after a failed regeneration (repairs already applied)
+reuse WAVE WORK...    run once after the last start/resume, before tagging: keep old tags where only accents or capitals changed
+                      (batch _r0000, already answered) and repack the other untagged sentences as _cNNNN batches
 check BATCH_PATH...   validate worker output (D/BATCH.out.json)
 finish WAVE WORK...   merge tags, repack, compile, OCR flags, verify against the backup
                       (--reviewed-pilot-boundaries: 010/041 cuts whose flanking sentences were respelled, after checking them)
@@ -53,6 +55,36 @@ if cmd in('start','resume'):
             bs=W['pack_batches'](J(wd(wave)/f'retag-plan-{w}.json'))
             for b in bs: b['batchId']=b['batchId'].replace('_b',f'_{wave}_b')
             prompts(wd(wave)/'work',bs)
+elif cmd=='reuse':
+    import swete_retag as RT, unicodedata as ud
+    wave,*works=a; B=wd(wave); O=B/'.generate-cache/lxx-syntax'
+    letters=lambda t:''.join(c for c in ud.normalize('NFD',t.lower()) if c.isalpha()).replace('ς','σ')
+    key=lambda q:tuple((z['verseKey'],letters(z['surface'])) for z in q['words'])
+    def same(o,n):   # same punctuation and grammar data; a respelled word without grammar data is never safe
+        return all((x['after'],x['lemma'],x['pos'],x['parsing'])==(y['after'],y['lemma'],y['pos'],y['parsing']) and (x['surface']==y['surface'] or (y['lemma'] and y['pos'])) for x,y in zip(o['words'],n['words']))
+    for w in works:
+        if list((B/'work').glob(f'{w}_{wave}_r*.batch.json')): print(w,'already done'); continue
+        prior={key(q):(i,q) for i,q in RT.sentences(J(O/f'extracted/{w}.json')).items()}
+        rows={r['id']:r for f in (O/'chunks'/w).glob('*.json') for r in J(f)['sentences']}
+        todo=[f for f in sorted((B/'work').glob(f'{w}_{wave}_[bc]*.batch.json')) if check(f)[2]]
+        pend={i for f in todo for i in check(f)[0]}; plan=J(B/f'retag-plan-{w}.json'); keep=[]; tags=[]
+        for g in plan['paragraphs']:
+            hit=[]
+            for q in g['sentences']:
+                i,o=prior.get(key(q),(None,None))
+                if q['id'] in pend and i in rows and same(o,q): hit.append(q); tags.append({**{k:v for k,v in rows[i].items() if k in('tags','ocr')},'id':q['id']})
+            if hit: keep.append({**g,'sentences':hit})
+        done={r['id'] for r in tags}; rest=[{**g,'sentences':[q for q in g['sentences'] if q['id'] in pend-done]} for g in plan['paragraphs']]
+        n=lambda ps:sum(len(q['words']) for g in ps for q in g['sentences'])
+        print(w,'reused',len(tags),'sentences',n(keep),'words | still to tag',len(pend)-len(done),'sentences',n(rest),'words | old batches replaced',len(todo))
+        if not tags: continue
+        bid=f'{w}_{wave}_r0000'; f=B/'work'/f'{bid}.batch.json'; dump(f,{**plan,'batchId':bid,'wordCount':n(keep),'paragraphs':keep}); dump(B/'work'/f'{bid}.out.json',{'sentences':tags})
+        if check(f)[2]: e=check(f)[2]; f.unlink(); sys.exit(f'{w}: old tags do not validate: {e[:5]}')
+        bs=W['pack_batches']({**plan,'wordCount':n(rest),'paragraphs':[g for g in rest if g['sentences']]})
+        for b in bs: b['batchId']=b['batchId'].replace('_b',f'_{wave}_c')
+        prompts(B/'work',bs)
+        for f in todo:
+            f.unlink(); f.with_name(f.name.replace('.batch.json','.prompt.txt')).unlink(missing_ok=True)
 elif cmd=='check':
     bad=0
     for f in a:
