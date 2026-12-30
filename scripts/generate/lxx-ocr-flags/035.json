@@ -43,5 +43,23 @@
     "suggest": "ἄρᾳ",
     "note": "Likely corrupt noun in prepositional phrase; reading uncertain.",
     "batchId": "035_b0000"
+  },
+  {
+    "sentenceId": 167,
+    "chapterLabel": "8",
+    "w": 5,
+    "surface": "διηρπάζοσαν",
+    "suggest": "διήρπαζον",
+    "note": "Unusual imperfect ending.",
+    "batchId": "035_b0001"
+  },
+  {
+    "sentenceId": 304,
+    "chapterLabel": "16",
+    "w": 8,
+    "surface": "επιστροφην",
+    "suggest": "ἐπιστροφήν",
+    "note": "Missing breathing and accent.",
+    "batchId": "035_b0001"
   }
 ]
