@@ -2932,5 +2932,104 @@
     "w": 8,
     "surface": "μέχρι",
     "suggest": "μέχρι"
+  },
+  {
+    "sentenceId": 1521,
+    "chapterLabel": "47",
+    "batchId": "034_b0008",
+    "note": "Extraneous initial δ.",
+    "w": 10,
+    "surface": "δσυνήγαγες",
+    "suggest": "συνήγαγες"
+  },
+  {
+    "sentenceId": 1527,
+    "chapterLabel": "47",
+    "batchId": "034_b0008",
+    "note": "Corrupted genitive plural.",
+    "w": 6,
+    "surface": "πατέραων",
+    "suggest": "πατέρων"
+  },
+  {
+    "sentenceId": 1538,
+    "chapterLabel": "48",
+    "batchId": "034_b0008",
+    "note": "Corrupted genitive plural of ἵππος.",
+    "w": 8,
+    "surface": "ἵππαων",
+    "suggest": "ἵππων"
+  },
+  {
+    "sentenceId": 1582,
+    "chapterLabel": "50",
+    "batchId": "034_b0008",
+    "note": "Misread ν in the preposition ἐν.",
+    "w": 14,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1585,
+    "chapterLabel": "50",
+    "batchId": "034_b0008",
+    "note": "Incorrect nasal before π.",
+    "w": 11,
+    "surface": "ἐνπολιορκῆσαι",
+    "suggest": "ἐμπολιορκῆσαι"
+  },
+  {
+    "sentenceId": 1604,
+    "chapterLabel": "50",
+    "batchId": "034_b0008",
+    "note": "Incorrect nasal before π.",
+    "w": 18,
+    "surface": "ἐνπιστεῦσαι",
+    "suggest": "ἐμπιστεῦσαι"
+  },
+  {
+    "sentenceId": 1625,
+    "chapterLabel": "51",
+    "batchId": "034_b0008",
+    "note": "Likely misread ν as τ in the infinitive.",
+    "w": 6,
+    "surface": "πλατηθῆναί",
+    "suggest": "πλανηθῆναί"
+  },
+  {
+    "sentenceId": 1630,
+    "chapterLabel": "51",
+    "batchId": "034_b0008",
+    "note": "Final ν misread as ο; accusative object required.",
+    "w": 5,
+    "surface": "παιδείαο",
+    "suggest": "παιδείαν"
+  },
+  {
+    "sentenceId": 1642,
+    "chapterLabel": "51",
+    "batchId": "034_b0008",
+    "note": "Incorrect breathing and accent on the internal ι.",
+    "w": 6,
+    "surface": "αὐλἰσθητε",
+    "suggest": "αὐλίσθητε"
+  },
+  {
+    "sentenceId": 1648,
+    "chapterLabel": "51",
+    "batchId": "034_b0008",
+    "note": "Corrupted genitive ending.",
+    "w": 6,
+    "surface": "ἀργυρίομ",
+    "suggest": "ἀργυρίου"
+  },
+  {
+    "sentenceId": 1652,
+    "chapterLabel": "51",
+    "batchId": "034_b0008",
+    "note": "Preposition πρό requires genitive; likely corrupted ending.",
+    "w": 6,
+    "surface": "καιροί",
+    "suggest": "καιροῦ"
   }
 ]

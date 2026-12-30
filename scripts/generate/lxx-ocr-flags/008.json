@@ -727,5 +727,464 @@
     "suggest": "καὶ",
     "note": "Truncated conjunction.",
     "batchId": "008_b0002"
+  },
+  {
+    "sentenceId": 360,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "κ",
+    "suggest": "κατ’",
+    "note": "Abbreviated or corrupted preposition.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 361,
+    "chapterLabel": "8",
+    "w": 11,
+    "surface": "πρεσβυτέρων",
+    "suggest": "πρεσβυτέρων",
+    "note": "",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 364,
+    "chapterLabel": "8",
+    "w": 9,
+    "surface": "ὄνδρος",
+    "suggest": "ἄνδρας",
+    "note": "Accusative plural required.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 368,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "ἐζοκσονήκειτε",
+    "suggest": "ἐζωογονήκειτε",
+    "note": "Corrupted form of ζωογονέω.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 372,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 381,
+    "chapterLabel": "8",
+    "w": 20,
+    "surface": "στραηαλίδων",
+    "suggest": "στρεπτλιδῶν",
+    "note": "Corrupted ornament term.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 381,
+    "chapterLabel": "8",
+    "w": 34,
+    "surface": "αἰ",
+    "suggest": "ἃ",
+    "note": "Relative pronoun in context.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 381,
+    "chapterLabel": "8",
+    "w": 36,
+    "surface": "ὲν",
+    "suggest": "ἐν",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 385,
+    "chapterLabel": "8",
+    "w": 2,
+    "surface": "ἡσύ",
+    "suggest": "ἡσύχασεν",
+    "note": "Apparently truncated verb.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 389,
+    "chapterLabel": "8",
+    "w": 9,
+    "surface": "ἔτηκεν",
+    "suggest": "ἔθηκεν",
+    "note": "Corrupted verb in naming formula.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 391,
+    "chapterLabel": "8",
+    "w": 3,
+    "surface": "κ",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 391,
+    "chapterLabel": "8",
+    "w": 12,
+    "surface": "ἑ",
+    "suggest": "ὀπίσω",
+    "note": "Stray fragment before ὀπίσω.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 391,
+    "chapterLabel": "8",
+    "w": 19,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 394,
+    "chapterLabel": "9",
+    "w": 30,
+    "surface": "πόντων",
+    "suggest": "πάντων",
+    "note": "Vowel corruption.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 394,
+    "chapterLabel": "9",
+    "w": 37,
+    "surface": "κυρεῦσαι",
+    "suggest": "κυριεῦσαι",
+    "note": "Corrupted infinitive.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 395,
+    "chapterLabel": "9",
+    "w": 2,
+    "surface": "ἐλάησαν",
+    "suggest": "ἐλάλησαν",
+    "note": "Missing lambda.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 395,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "μπερὶ",
+    "suggest": "περὶ",
+    "note": "Extraneous mu.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 395,
+    "chapterLabel": "9",
+    "w": 13,
+    "surface": "πόντων",
+    "suggest": "πάντων",
+    "note": "Vowel corruption.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 396,
+    "chapterLabel": "9",
+    "w": 2,
+    "surface": "ἔκανεν",
+    "suggest": "ἔκλινεν",
+    "note": "Corrupted verb in expression with καρδία.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 396,
+    "chapterLabel": "9",
+    "w": 15,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 397,
+    "chapterLabel": "9",
+    "w": 4,
+    "surface": "Ἀβειμἑλεχ",
+    "suggest": "Ἀβειμέλεχ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 397,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 402,
+    "chapterLabel": "9",
+    "w": 14,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 406,
+    "chapterLabel": "9",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 412,
+    "chapterLabel": "9",
+    "w": 31,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 415,
+    "chapterLabel": "9",
+    "w": 12,
+    "surface": "ῥᾶς",
+    "suggest": "ἄνδρας",
+    "note": "Apparently corrupted accusative plural after ἄνδρας.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 415,
+    "chapterLabel": "9",
+    "w": 17,
+    "surface": "Βηθημααλλών",
+    "suggest": "Βηθμααλλών",
+    "note": "Extraneous eta.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 417,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "Ἀβειμἑλεχ",
+    "suggest": "Ἀβειμέλεχ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 418,
+    "chapterLabel": "9",
+    "w": 17,
+    "surface": "ἄΙδρ",
+    "suggest": "ἄδρως",
+    "note": "Corrupted text containing Latin-like capitals; reading uncertain.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 419,
+    "chapterLabel": "9",
+    "w": 6,
+    "surface": "ἑ",
+    "suggest": "οἴκου",
+    "note": "Stray fragment; expected genitive identifying the family.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 423,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 423,
+    "chapterLabel": "9",
+    "w": 14,
+    "surface": "ἐλλουλείμ",
+    "suggest": "ἐλλουλείμ",
+    "note": "",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 423,
+    "chapterLabel": "9",
+    "w": 15,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 424,
+    "chapterLabel": "9",
+    "w": 7,
+    "surface": "έστιν",
+    "suggest": "ἐστιν",
+    "note": "Missing breathing.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 424,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "Αβειμελεχ",
+    "suggest": "Ἀβειμέλεχ",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 426,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 428,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "τον",
+    "suggest": "τὸν",
+    "note": "Missing accent.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 428,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "Πηλήθυνον",
+    "suggest": "Πλήθυνον",
+    "note": "Extraneous eta in imperative.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 430,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "Ἂβειμέλεχ",
+    "suggest": "Ἀβειμέλεχ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 432,
+    "chapterLabel": "9",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted verbal form in future construction.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 432,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "ὁμὰ",
+    "suggest": "ἅμα",
+    "note": "Incorrect vowel and breathing.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 438,
+    "chapterLabel": "9",
+    "w": 6,
+    "surface": "Ταὶ",
+    "suggest": "Καὶ",
+    "note": "Likely initial consonant corruption.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 447,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel corruption.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 452,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "Αβειμελεχ",
+    "suggest": "Ἀβειμέλεχ",
+    "note": "Missing breathing and accent.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 452,
+    "chapterLabel": "9",
+    "w": 21,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing on iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 456,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 456,
+    "chapterLabel": "9",
+    "w": 23,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel corruption.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 462,
+    "chapterLabel": "9",
+    "w": 7,
+    "surface": "Ἀβειμἑλεχ",
+    "suggest": "Ἀβειμέλεχ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 464,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 464,
+    "chapterLabel": "9",
+    "w": 4,
+    "surface": "εὸς",
+    "suggest": "θεὸς",
+    "note": "Missing initial theta.",
+    "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 465,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "κεφάλὴν",
+    "suggest": "κεφαλὴν",
+    "note": "Extraneous accent.",
+    "batchId": "008_b0003"
   }
 ]
