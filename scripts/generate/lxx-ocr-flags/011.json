@@ -583,5 +583,311 @@
     "suggest": "ὁδῷ",
     "note": "Dative singular requires iota subscript.",
     "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 289,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "ἃς",
+    "suggest": "οὓς",
+    "note": "Relative pronoun agrees with masculine plural ἀμπελῶνας.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 291,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 292,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 293,
+    "chapterLabel": "8",
+    "w": 12,
+    "surface": "ἑν",
+    "suggest": "ἐν",
+    "note": "Incorrect breathing.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 293,
+    "chapterLabel": "8",
+    "w": 15,
+    "surface": "ξασθε",
+    "suggest": "ἐξελέξασθε",
+    "note": "Fragment of verbal form.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 295,
+    "chapterLabel": "8",
+    "w": 12,
+    "surface": "τὼν",
+    "suggest": "τῶν",
+    "note": "Incorrect accent.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 295,
+    "chapterLabel": "8",
+    "w": 13,
+    "surface": "πολεμον",
+    "suggest": "πολέμων",
+    "note": "Genitive plural required after τῶν.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 296,
+    "chapterLabel": "8",
+    "w": 2,
+    "surface": "ἥκουσεν",
+    "suggest": "ἤκουσεν",
+    "note": "Incorrect breathing.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 300,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "αὶ",
+    "suggest": "καὶ",
+    "note": "Missing initial κ.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 303,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "ἱν",
+    "suggest": "ἕνα",
+    "note": "Expected accusative numeral after λάβε σεαυτοῦ.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 308,
+    "chapterLabel": "9",
+    "w": 15,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 320,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "εἰσελθόν",
+    "suggest": "εἰσελθεῖν",
+    "note": "Infinitive expected after ἕως τοῦ.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 327,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 336,
+    "chapterLabel": "9",
+    "w": 18,
+    "surface": "οαρὰ",
+    "suggest": "παρὰ",
+    "note": "Initial π misread.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 338,
+    "chapterLabel": "9",
+    "w": 7,
+    "surface": "ὑπὁλιμμα",
+    "suggest": "ὑπόλιμμα",
+    "note": "Incorrect breathing and accentuation.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 338,
+    "chapterLabel": "9",
+    "w": 17,
+    "surface": "ἴ’",
+    "suggest": "ἵνα",
+    "note": "Fragment before σοι; exact restoration uncertain.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 338,
+    "chapterLabel": "9",
+    "w": 21,
+    "surface": "ἅλλους",
+    "suggest": "ἄλλους",
+    "note": "Incorrect breathing.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 345,
+    "chapterLabel": "9",
+    "w": 15,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 347,
+    "chapterLabel": "10",
+    "w": 1,
+    "surface": "Χἐπὶ",
+    "suggest": "ἐπὶ",
+    "note": "Extraneous initial Χ.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 347,
+    "chapterLabel": "10",
+    "w": 10,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 348,
+    "chapterLabel": "10",
+    "w": 5,
+    "surface": "λῆ",
+    "suggest": "τῇ",
+    "note": "Article after ἐν misrecognized.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 354,
+    "chapterLabel": "10",
+    "w": 1,
+    "surface": "κ",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 370,
+    "chapterLabel": "10",
+    "w": 4,
+    "surface": "εἶπεν",
+    "suggest": "υἱὸς",
+    "note": "Repeated εἶπεν is incompatible with the following genitive αὐτοῦ; likely corrupt.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 377,
+    "chapterLabel": "10",
+    "w": 4,
+    "surface": "εξουθενηκατε",
+    "suggest": "ἐξουθενήκατε",
+    "note": "Missing accents and breathing.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 377,
+    "chapterLabel": "10",
+    "w": 5,
+    "surface": "κοτε",
+    "suggest": "σήμερον",
+    "note": "Stray fragment; precise restoration uncertain.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 397,
+    "chapterLabel": "11",
+    "w": 7,
+    "surface": "Ἀμμανεἰτης",
+    "suggest": "Ἀμμανείτης",
+    "note": "Incorrect breathing within word.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 404,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 409,
+    "chapterLabel": "11",
+    "w": 9,
+    "surface": "ἀπαγγέλλουαιν",
+    "suggest": "ἀπαγγέλλουσιν",
+    "note": "σ misread as α.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 411,
+    "chapterLabel": "11",
+    "w": 22,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 412,
+    "chapterLabel": "11",
+    "w": 1,
+    "surface": "οι",
+    "suggest": "οἱ",
+    "note": "Missing breathing and accent.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 412,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "υπολελιμμενοι",
+    "suggest": "ὑπολελειμμένοι",
+    "note": "Missing breathing and accent; vowel omitted.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 412,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "οιεσπαρησαν",
+    "suggest": "διεσπάρησαν",
+    "note": "Initial letters misrecognized.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 412,
+    "chapterLabel": "11",
+    "w": 5,
+    "surface": "Αμανιτης",
+    "suggest": "Ἀμμανίτης",
+    "note": "Missing consonant and diacritics.",
+    "batchId": "011_b0002"
+  },
+  {
+    "sentenceId": 412,
+    "chapterLabel": "11",
+    "w": 14,
+    "surface": "Αμανιτην",
+    "suggest": "Ἀμμανίτην",
+    "note": "Missing consonant and diacritics.",
+    "batchId": "011_b0002"
   }
 ]
