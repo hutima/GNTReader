@@ -952,5 +952,374 @@
     "suggest": "θεῷ",
     "note": "Missing iota subscript.",
     "batchId": "005_b0002"
+  },
+  {
+    "sentenceId": 298,
+    "chapterLabel": "8",
+    "w": 9,
+    "surface": "φῦ",
+    "suggest": "ταύτας",
+    "note": "Corrupt resumptive demonstrative.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 298,
+    "chapterLabel": "8",
+    "w": 16,
+    "surface": "κληρονοτὴν",
+    "suggest": "κληρονομήσητε τὴν",
+    "note": "Merged and corrupted words.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 303,
+    "chapterLabel": "8",
+    "w": 20,
+    "surface": "σεῖ",
+    "suggest": "παιδεύσει",
+    "note": "Corrupted verb in the comparison with paternal discipline.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 304,
+    "chapterLabel": "8",
+    "w": 5,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Initial letter misread.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 311,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "οἰκοδομή",
+    "suggest": "οἰκοδομήσῃς",
+    "note": "Truncated verbal form.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 312,
+    "chapterLabel": "8",
+    "w": 22,
+    "surface": "πόντων",
+    "suggest": "πάντων",
+    "note": "Incorrect vowel.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 313,
+    "chapterLabel": "8",
+    "w": 15,
+    "surface": "υ",
+    "suggest": "Αἰγύπτου",
+    "note": "Fragmentary place name.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 319,
+    "chapterLabel": "8",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupted future verb.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 322,
+    "chapterLabel": "9",
+    "w": 13,
+    "surface": "ἡ",
+    "suggest": "ἢ",
+    "note": "Comparative conjunction requires grave accent.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 322,
+    "chapterLabel": "9",
+    "w": 15,
+    "surface": "μεγάλας",
+    "suggest": "πόλεις",
+    "note": "Apparent corruption in the phrase describing fortified cities.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 322,
+    "chapterLabel": "9",
+    "w": 35,
+    "surface": "ἀντὶ",
+    "suggest": "ἀντι-",
+    "note": "Part of a likely incorrectly divided verb.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 322,
+    "chapterLabel": "9",
+    "w": 36,
+    "surface": "τοι",
+    "suggest": "στήσεται",
+    "note": "Corrupted portion of ἀντιστήσεται.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 329,
+    "chapterLabel": "9",
+    "w": 9,
+    "surface": "νᾶς",
+    "suggest": "σου",
+    "note": "Corrupt possessive after δικαιοσύνας.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 330,
+    "chapterLabel": "9",
+    "w": 12,
+    "surface": "ἐρήμῳ",
+    "suggest": "ἐρήμῳ",
+    "note": "",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 334,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "ἔφαγου",
+    "suggest": "ἔφαγον",
+    "note": "Incorrect verbal ending.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 339,
+    "chapterLabel": "9",
+    "w": 17,
+    "surface": "καὶἰδοὺ",
+    "suggest": "καὶ ἰδοὺ",
+    "note": "Merged words.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 341,
+    "chapterLabel": "9",
+    "w": 7,
+    "surface": "καὶτὸ",
+    "suggest": "καὶ τὸ",
+    "note": "Merged words.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 342,
+    "chapterLabel": "9",
+    "w": 28,
+    "surface": "πλοκῶν",
+    "suggest": "πλακῶν",
+    "note": "Incorrect vowel in tablets.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 343,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "ἡ",
+    "suggest": "ἡμέρας",
+    "note": "Truncated temporal noun.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 345,
+    "chapterLabel": "9",
+    "w": 5,
+    "surface": "ὦν",
+    "suggest": "ὧν",
+    "note": "Incorrect breathing.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 351,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 351,
+    "chapterLabel": "9",
+    "w": 4,
+    "surface": "Ἐνπυρισμῷ",
+    "suggest": "ἐμπυρισμῷ",
+    "note": "Incorrect consonant assimilation.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 351,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "Πειρασμῷ",
+    "suggest": "πειρασμῷ",
+    "note": "Unwarranted capitalization.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 351,
+    "chapterLabel": "9",
+    "w": 12,
+    "surface": "Μνήμασιν",
+    "suggest": "μνήμασιν",
+    "note": "Unwarranted capitalization.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 351,
+    "chapterLabel": "9",
+    "w": 14,
+    "surface": "ἐπιθυμία",
+    "suggest": "ἐπιθυμίας",
+    "note": "Genitive required after τῆς.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 352,
+    "chapterLabel": "9",
+    "w": 28,
+    "surface": "ἔπι",
+    "suggest": "ἐπ-",
+    "note": "Corrupt split prefix of ἐπιστεύσατε, continued in S353.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 353,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "στεύσατε",
+    "suggest": "ἐπιστεύσατε",
+    "note": "Verb split across sentence boundary.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 355,
+    "chapterLabel": "9",
+    "w": 3,
+    "surface": "ἐναντίοι",
+    "suggest": "ἐναντίον",
+    "note": "Preposition requires invariant form.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 359,
+    "chapterLabel": "9",
+    "w": 33,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 360,
+    "chapterLabel": "9",
+    "w": 14,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 361,
+    "chapterLabel": "10",
+    "w": 9,
+    "surface": "Λἀξευσον",
+    "suggest": "Λάξευσον",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 362,
+    "chapterLabel": "10",
+    "w": 17,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 372,
+    "chapterLabel": "10",
+    "w": 1,
+    "surface": "Κύνριος",
+    "suggest": "Κύριος",
+    "note": "Intrusive ν.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 373,
+    "chapterLabel": "10",
+    "w": 8,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 375,
+    "chapterLabel": "10",
+    "w": 22,
+    "surface": "πά",
+    "suggest": "πά-",
+    "note": "Split word continued in σαῖς.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 375,
+    "chapterLabel": "10",
+    "w": 23,
+    "surface": "σαῖς",
+    "suggest": "πάσαις",
+    "note": "Second fragment of πάσαις.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 375,
+    "chapterLabel": "10",
+    "w": 31,
+    "surface": "λατρεύει",
+    "suggest": "λατρεύειν",
+    "note": "Infinitive ending truncated.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 375,
+    "chapterLabel": "10",
+    "w": 32,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 375,
+    "chapterLabel": "10",
+    "w": 33,
+    "surface": "θεὼ",
+    "suggest": "θεῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 375,
+    "chapterLabel": "10",
+    "w": 44,
+    "surface": "φυλάσσεθαι",
+    "suggest": "φυλάσσεσθαι",
+    "note": "Missing σ in infinitive.",
+    "batchId": "005_b0003"
+  },
+  {
+    "sentenceId": 396,
+    "chapterLabel": "11",
+    "w": 20,
+    "surface": "ῦσωρ",
+    "suggest": "ὕδωρ",
+    "note": "Corrupted letters and breathing.",
+    "batchId": "005_b0003"
   }
 ]

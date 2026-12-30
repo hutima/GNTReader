@@ -1339,5 +1339,311 @@
     "w": 3,
     "surface": "σοφία",
     "suggest": "σοφία"
+  },
+  {
+    "sentenceId": 375,
+    "chapterLabel": "13",
+    "batchId": "032_b0002",
+    "note": "Initial σ misread for π.",
+    "w": 10,
+    "surface": "σροσέχετε",
+    "suggest": "προσέχετε"
+  },
+  {
+    "sentenceId": 377,
+    "chapterLabel": "13",
+    "batchId": "032_b0002",
+    "note": "Initial vowel and breathing corrupted.",
+    "w": 2,
+    "surface": "ἡποστελεῖσθε",
+    "suggest": "ὑποστελεῖσθε"
+  },
+  {
+    "sentenceId": 390,
+    "chapterLabel": "13",
+    "batchId": "032_b0002",
+    "note": "Likely corrupted genitive dual of δύο.",
+    "w": 1,
+    "surface": "δυεῖν",
+    "suggest": "δυοῖν"
+  },
+  {
+    "sentenceId": 390,
+    "chapterLabel": "13",
+    "batchId": "032_b0002",
+    "note": "Likely ρ misread as υ.",
+    "w": 4,
+    "surface": "χυήσῃ",
+    "suggest": "χρήσῃ"
+  },
+  {
+    "sentenceId": 395,
+    "chapterLabel": "13",
+    "batchId": "032_b0002",
+    "note": "Incorrect breathing on interrogative.",
+    "w": 3,
+    "surface": "τἰνες",
+    "suggest": "τίνες"
+  },
+  {
+    "sentenceId": 400,
+    "chapterLabel": "13",
+    "batchId": "032_b0002",
+    "note": "Likely relative pronoun with incorrect accent and breathing.",
+    "w": 1,
+    "surface": "ὄ",
+    "suggest": "ὃ"
+  },
+  {
+    "sentenceId": 402,
+    "chapterLabel": "14",
+    "batchId": "032_b0002",
+    "note": "Infinitive missing ε.",
+    "w": 9,
+    "surface": "εἰσελθῖν",
+    "suggest": "εἰσελθεῖν"
+  },
+  {
+    "sentenceId": 403,
+    "chapterLabel": "14",
+    "batchId": "032_b0002",
+    "note": "Incorrect internal breathing.",
+    "w": 2,
+    "surface": "οὐθεἰς",
+    "suggest": "οὐθείς"
+  },
+  {
+    "sentenceId": 405,
+    "chapterLabel": "14",
+    "batchId": "032_b0002",
+    "note": "Incorrect accent on conjunction.",
+    "w": 4,
+    "surface": "ἳνα",
+    "suggest": "ἵνα"
+  },
+  {
+    "sentenceId": 405,
+    "chapterLabel": "14",
+    "batchId": "032_b0002",
+    "note": "Subjunctive requires iota subscript.",
+    "w": 7,
+    "surface": "εὐδοκήση",
+    "suggest": "εὐδοκήσῃ"
+  },
+  {
+    "sentenceId": 411,
+    "chapterLabel": "14",
+    "batchId": "032_b0002",
+    "note": "Assimilation of ν before ρ.",
+    "w": 13,
+    "surface": "συνραφῇ",
+    "suggest": "συρραφῇ"
+  },
+  {
+    "sentenceId": 426,
+    "chapterLabel": "14",
+    "batchId": "032_b0002",
+    "note": "Likely vowel misread in conditional conjunction.",
+    "w": 9,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 428,
+    "chapterLabel": "15",
+    "batchId": "032_b0002",
+    "note": "Initial γ misread for accented Υ.",
+    "w": 1,
+    "surface": "γπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 428,
+    "chapterLabel": "15",
+    "batchId": "032_b0002",
+    "note": "Missing accent.",
+    "w": 26,
+    "surface": "οὐδεν",
+    "suggest": "οὐδὲν"
+  },
+  {
+    "sentenceId": 441,
+    "chapterLabel": "15",
+    "batchId": "032_b0002",
+    "note": "Likely damaged adverbial or adjectival reading; accent uncertain.",
+    "w": 1,
+    "surface": "ἴα",
+    "suggest": "ἰὰ"
+  },
+  {
+    "sentenceId": 443,
+    "chapterLabel": "15",
+    "batchId": "032_b0002",
+    "note": "Relative pronoun requires rough breathing.",
+    "w": 1,
+    "surface": "ἂ",
+    "suggest": "ἃ"
+  },
+  {
+    "sentenceId": 446,
+    "chapterLabel": "15",
+    "batchId": "032_b0002",
+    "note": "Incorrect breathing on internal vowel.",
+    "w": 3,
+    "surface": "βἰος",
+    "suggest": "βίος"
+  },
+  {
+    "sentenceId": 450,
+    "chapterLabel": "15",
+    "batchId": "032_b0002",
+    "note": "Spurious breathing on conjunction.",
+    "w": 2,
+    "surface": "γἃρ",
+    "suggest": "γὰρ"
+  },
+  {
+    "sentenceId": 453,
+    "chapterLabel": "15",
+    "batchId": "032_b0002",
+    "note": "Incorrect accentuation.",
+    "w": 9,
+    "surface": "θλίψις",
+    "suggest": "θλῖψις"
+  },
+  {
+    "sentenceId": 458,
+    "chapterLabel": "15",
+    "batchId": "032_b0002",
+    "note": "Relative pronoun requires rough breathing.",
+    "w": 1,
+    "surface": "ἄ",
+    "suggest": "ἃ"
+  },
+  {
+    "sentenceId": 468,
+    "chapterLabel": "16",
+    "batchId": "032_b0002",
+    "note": "Initial γ misread for accented Υ.",
+    "w": 1,
+    "surface": "γπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 469,
+    "chapterLabel": "16",
+    "batchId": "032_b0002",
+    "note": "π misread for ρ.",
+    "w": 1,
+    "surface": "παρακλήτοπες",
+    "suggest": "παρακλήτορες"
+  },
+  {
+    "sentenceId": 471,
+    "chapterLabel": "16",
+    "batchId": "032_b0002",
+    "note": "Missing τ in copula.",
+    "w": 3,
+    "surface": "ἐσὶν",
+    "suggest": "ἐστὶν"
+  },
+  {
+    "sentenceId": 481,
+    "chapterLabel": "16",
+    "batchId": "032_b0002",
+    "note": "Final ν misread as υ.",
+    "w": 1,
+    "surface": "νῦυ",
+    "suggest": "νῦν"
+  },
+  {
+    "sentenceId": 490,
+    "chapterLabel": "16",
+    "batchId": "032_b0002",
+    "note": "Spurious breathing on internal vowel.",
+    "w": 1,
+    "surface": "λαβὠν",
+    "suggest": "λαβὼν"
+  },
+  {
+    "sentenceId": 510,
+    "chapterLabel": "17",
+    "batchId": "032_b0002",
+    "note": "Incorrect accent on final syllable.",
+    "w": 1,
+    "surface": "ἔθοῦ",
+    "suggest": "ἔθου"
+  },
+  {
+    "sentenceId": 524,
+    "chapterLabel": "18",
+    "batchId": "032_b0002",
+    "note": "Missing rough breathing on initial capital vowel.",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 540,
+    "chapterLabel": "18",
+    "batchId": "032_b0002",
+    "note": "Intrusive α in passive form.",
+    "w": 1,
+    "surface": "βραωθείησαν",
+    "suggest": "βρωθείησαν"
+  },
+  {
+    "sentenceId": 550,
+    "chapterLabel": "19",
+    "batchId": "032_b0002",
+    "note": "Breathing mark separated from initial capital.",
+    "w": 2,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν"
+  },
+  {
+    "sentenceId": 564,
+    "chapterLabel": "19",
+    "batchId": "032_b0002",
+    "note": "ν misread for assimilated γ.",
+    "w": 13,
+    "surface": "ἐνκάθετοι",
+    "suggest": "ἐγκάθετοι"
+  },
+  {
+    "sentenceId": 565,
+    "chapterLabel": "19",
+    "batchId": "032_b0002",
+    "note": "Missing elision apostrophe.",
+    "w": 1,
+    "surface": "ἀπ",
+    "suggest": "ἀπʼ"
+  },
+  {
+    "sentenceId": 565,
+    "chapterLabel": "19",
+    "batchId": "032_b0002",
+    "note": "Misplaced accent and breathing.",
+    "w": 9,
+    "surface": "ἐμἐ",
+    "suggest": "ἐμέ"
+  },
+  {
+    "sentenceId": 576,
+    "chapterLabel": "19",
+    "batchId": "032_b0002",
+    "note": "",
+    "w": 6,
+    "surface": "φίλου",
+    "suggest": "φίλου"
+  },
+  {
+    "sentenceId": 581,
+    "chapterLabel": "19",
+    "batchId": "032_b0002",
+    "note": "Incorrect accent on perfect form.",
+    "w": 1,
+    "surface": "οἴδα",
+    "suggest": "οἶδα"
   }
 ]
