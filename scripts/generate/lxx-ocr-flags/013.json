@@ -729,6 +729,15 @@
     "batchId": "013_b0004"
   },
   {
+    "sentenceId": 508,
+    "chapterLabel": "10",
+    "w": 11,
+    "surface": "δικαιοςύνῃ",
+    "suggest": "δικαιοσύνῃ",
+    "note": "word-medial final sigma (ς) where σ is expected",
+    "batchId": "013_b0004"
+  },
+  {
     "sentenceId": 523,
     "chapterLabel": "10",
     "w": 11,
@@ -1473,6 +1482,15 @@
     "surface": "ὁρθός",
     "suggest": "ὀρθός",
     "note": "rough breathing instead of smooth breathing (ὀρθός)",
+    "batchId": "013_b0009"
+  },
+  {
+    "sentenceId": 1083,
+    "chapterLabel": "21",
+    "w": 4,
+    "surface": "παιςὶν",
+    "suggest": "παισὶν",
+    "note": "word-medial final sigma (ς) where σ is expected",
     "batchId": "013_b0009"
   },
   {

@@ -229,9 +229,12 @@ class RealCorpusPlanTests(unittest.TestCase):
             self.assertEqual(plan["counts"]["auto_apply_pairs"], 0, msg=f"{w} unexpected auto_apply")
             self.assertTrue(plan["audit_stale"], msg=f"{w} should detect stale audit")
 
-        # 013 1:33 must detect the unspaced elision μεθ’ὑμῶν -> μεθ’ ὑμῶν
-        _, kgd3 = self._plan_for("013")
-        self.assertIn(["μεθ’ὑμῶν", "μεθ’ ὑμῶν"], kgd3["auto_apply"].get("1:33", []))
+        # 013/014 unspaced elisions are repaired in the reader text and no longer proposed.
+        for w in ("013", "014"):
+            export, plan = self._plan_for(w)
+            self.assertEqual(plan["counts"]["auto_apply_pairs"], 0, msg=f"{w} unexpected auto_apply")
+            if w == "013":
+                self.assertIn("μεθ’ ὑμῶν", export["base"]["1:33"])
 
     def test_known_non_gaps_and_030_quarantine(self):
         # 004 Numbers and 006 Joshua reordered labels recorded as non_gaps

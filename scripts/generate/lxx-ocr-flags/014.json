@@ -1035,6 +1035,15 @@
     "batchId": "014_b0006"
   },
   {
+    "sentenceId": 809,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "ἢλπισεν",
+    "suggest": "ἤλπισεν",
+    "note": "breathing/accent mis-OCR'd (ἢ on an aorist of ἐλπίζω)",
+    "batchId": "014_b0006"
+  },
+  {
     "sentenceId": 810,
     "chapterLabel": "18",
     "w": 5,
