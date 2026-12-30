@@ -1798,5 +1798,284 @@
     "suggest": "Σαοὺλ",
     "note": "Vowel misread in proper name.",
     "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 777,
+    "chapterLabel": "19",
+    "w": 11,
+    "surface": "οὐτοῖς",
+    "suggest": "αὐτοῖς",
+    "note": "Initial vowel corrupted.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 785,
+    "chapterLabel": "19",
+    "w": 4,
+    "surface": "ἀηέλους",
+    "suggest": "ἀγγέλους",
+    "note": "Corrupted consonants.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 787,
+    "chapterLabel": "19",
+    "w": 4,
+    "surface": "ἄηελοι",
+    "suggest": "ἄγγελοι",
+    "note": "Corrupted consonants.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 788,
+    "chapterLabel": "19",
+    "w": 22,
+    "surface": "Αὒτὸς",
+    "suggest": "Αὐτὸς",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 790,
+    "chapterLabel": "19",
+    "w": 7,
+    "surface": "παραπρὸς",
+    "suggest": "παρὰ",
+    "note": "Merged or corrupted preposition.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 794,
+    "chapterLabel": "19",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel corruption.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 797,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "ἀπροφήτευσαν",
+    "suggest": "ἐπροφήτευσαν",
+    "note": "Incorrect augment.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 798,
+    "chapterLabel": "19",
+    "w": 22,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing final iota and accent.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 803,
+    "chapterLabel": "20",
+    "w": 1,
+    "surface": "Ἰωανθὰν",
+    "suggest": "Ἰωναθὰν",
+    "note": "Transposed consonants in name.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 804,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 806,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "ποτήρ",
+    "suggest": "πατήρ",
+    "note": "Corrupted vowel.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 808,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ἰωανθὰν",
+    "suggest": "Ἰωναθὰν",
+    "note": "Transposed consonants in name.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 811,
+    "chapterLabel": "20",
+    "w": 22,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 811,
+    "chapterLabel": "20",
+    "w": 23,
+    "surface": "πεδίω",
+    "suggest": "πεδίῳ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "20",
+    "w": 4,
+    "surface": "όποκριθῇ",
+    "suggest": "ὑποκριθῇ",
+    "note": "Corrupted initial vowel and breathing.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 817,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "ἰνα",
+    "suggest": "ἵνα",
+    "note": "Missing rough breathing and accent.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 818,
+    "chapterLabel": "20",
+    "w": 31,
+    "surface": "ἀπαηέλλω",
+    "suggest": "ἀπαγγέλλω",
+    "note": "Corrupted consonants.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 819,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "Δαυλὶς",
+    "suggest": "Δαυὶδ",
+    "note": "Corrupted proper name.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 821,
+    "chapterLabel": "20",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 830,
+    "chapterLabel": "20",
+    "w": 7,
+    "surface": "ἐπισκεπήσῃ",
+    "suggest": "ἐπισκέψῃ",
+    "note": "Corrupted verb form.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 830,
+    "chapterLabel": "20",
+    "w": 9,
+    "surface": "ἐπισκεπήσεται",
+    "suggest": "ἐπισκέψεται",
+    "note": "Corrupted verb form.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 832,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "ἀοντίζων",
+    "suggest": "ἀκοντίζων",
+    "note": "Missing κ.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 834,
+    "chapterLabel": "20",
+    "w": 12,
+    "surface": "ὧαὶ",
+    "suggest": "ἆρον",
+    "note": "Corrupted imperative before λάβε; reading uncertain.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 839,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "ἐπὶτὴν",
+    "suggest": "ἐπὶ τὴν",
+    "note": "Merged preposition and article.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 843,
+    "chapterLabel": "20",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel corruption.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 852,
+    "chapterLabel": "20",
+    "w": 8,
+    "surface": "ἀγρον",
+    "suggest": "ἀγρὸν",
+    "note": "Missing accent.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 866,
+    "chapterLabel": "21",
+    "w": 17,
+    "surface": "ῥ’",
+    "suggest": "ῥῆμα",
+    "note": "Truncated word.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 872,
+    "chapterLabel": "21",
+    "w": 8,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 877,
+    "chapterLabel": "21",
+    "w": 4,
+    "surface": "ἕλ’",
+    "suggest": "εἷς",
+    "note": "Corrupted numeral before genitive plural; reading uncertain.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 879,
+    "chapterLabel": "21",
+    "w": 7,
+    "surface": "ία",
+    "suggest": "ἡ",
+    "note": "Corrupted article before proper name.",
+    "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 892,
+    "chapterLabel": "21",
+    "w": 5,
+    "surface": "εἰσαγιόχατε",
+    "suggest": "εἰσηγόχατε",
+    "note": "Corrupted perfect verb form.",
+    "batchId": "011_b0006"
   }
 ]
