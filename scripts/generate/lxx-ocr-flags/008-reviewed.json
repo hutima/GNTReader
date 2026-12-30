@@ -3518,7 +3518,9 @@
     "category": "diacritic_only",
     "surface": "Συριας",
     "suggest": "Συρίας",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "Συριας",
+    "printed": "Συρίας"
   },
   {
     "flagId": "008_S794_w13",
@@ -3528,7 +3530,9 @@
     "category": "diacritic_only",
     "surface": "αδελφοις",
     "suggest": "ἀδελφοῖς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "αδελφοις]",
+    "printed": "ἀδελφοῖς]"
   },
   {
     "flagId": "008_S794_w14",
@@ -3538,7 +3542,9 @@
     "category": "diacritic_only",
     "surface": "ελεγον",
     "suggest": "ἔλεγον",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ελεγον",
+    "printed": "ἔλεγον"
   },
   {
     "flagId": "008_S803_w3",
@@ -3548,7 +3554,9 @@
     "category": "diacritic_only",
     "surface": "ἐκεὶθεν",
     "suggest": "ἐκεῖθεν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἐκεὶθεν",
+    "printed": "ἐκεῖθεν"
   },
   {
     "flagId": "008_S838_w8",
@@ -3558,7 +3566,9 @@
     "category": "diacritic_only",
     "surface": "αύτῆς",
     "suggest": "αὐτῆς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "αύτῆς",
+    "printed": "αὐτῆς"
   },
   {
     "flagId": "008_S850_w17",
@@ -3568,7 +3578,9 @@
     "category": "diacritic_only",
     "surface": "σκήνωμά",
     "suggest": "σκήνωμά",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "σκήνωμά",
+    "printed": "σκήνωμά"
   },
   {
     "flagId": "008_S853_w2",
@@ -3578,7 +3590,9 @@
     "category": "diacritic_only",
     "surface": "ἢλθοσαν",
     "suggest": "ἤλθοσαν",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἢλθοσαν",
+    "printed": "ἤλθοσαν"
   },
   {
     "flagId": "008_S872_w31",
@@ -3588,7 +3602,7 @@
     "category": "diacritic_only",
     "surface": "Εξένεγκε",
     "suggest": "Ἐξένεγκε",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S888_w18",
@@ -3598,7 +3612,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S890_w6",
@@ -3608,7 +3622,9 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "᾿Iσραήλ,",
+    "printed": "᾿Ισραήλ,"
   },
   {
     "flagId": "008_S892_w10",
@@ -3618,7 +3634,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S893_w10",
@@ -3628,7 +3644,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S894_w11",
@@ -3638,7 +3654,7 @@
     "category": "diacritic_only",
     "surface": "πονηρία",
     "suggest": "πονηρία",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S898_w16",
@@ -3648,7 +3664,7 @@
     "category": "diacritic_only",
     "surface": "ζέμα",
     "suggest": "ζέμα",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S899_w5",
@@ -3658,7 +3674,7 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S903_w34",
@@ -3668,7 +3684,7 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S904_w5",
@@ -3678,7 +3694,7 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S905_w5",
@@ -3688,7 +3704,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S906_w18",
@@ -3698,7 +3714,7 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S907_w13",
@@ -3708,7 +3724,7 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S908_w8",
@@ -3718,7 +3734,7 @@
     "category": "diacritic_only",
     "surface": "πόλεων",
     "suggest": "πόλεων",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S908_w17",
@@ -3728,7 +3744,7 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S909_w12",
@@ -3738,7 +3754,7 @@
     "category": "diacritic_only",
     "surface": "πόλεων",
     "suggest": "πόλεων",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S911_w3",
@@ -3748,7 +3764,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S913_w10",
@@ -3758,7 +3774,9 @@
     "category": "diacritic_only",
     "surface": "τῶ",
     "suggest": "τῷ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τῶ",
+    "printed": "τῷ"
   },
   {
     "flagId": "008_S913_w11",
@@ -3768,7 +3786,9 @@
     "category": "diacritic_only",
     "surface": "θεῶ",
     "suggest": "θεῷ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "θεῶ,",
+    "printed": "θεῷ,"
   },
   {
     "flagId": "008_S913_w21",
@@ -3778,7 +3798,9 @@
     "category": "diacritic_only",
     "surface": "ἀρχῆ",
     "suggest": "ἀρχῇ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἀρχῆ",
+    "printed": "ἀρχῇ"
   },
   {
     "flagId": "008_S917_w12",
@@ -3788,7 +3810,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S918_w4",
@@ -3798,7 +3820,7 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S922_w5",
@@ -3808,7 +3830,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S923_w21",
@@ -3818,7 +3840,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S927_w5",
@@ -3828,7 +3850,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S929_w5",
@@ -3838,7 +3860,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S933_w4",
@@ -3848,7 +3870,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S936_w4",
@@ -3858,7 +3880,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S937_w10",
@@ -3868,7 +3890,7 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S939_w8",
@@ -3878,7 +3900,7 @@
     "category": "diacritic_only",
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S939_w18",
@@ -3888,7 +3910,9 @@
     "category": "diacritic_only",
     "surface": "τῆ",
     "suggest": "τῇ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τῆ",
+    "printed": "τῇ"
   },
   {
     "flagId": "008_S939_w20",
@@ -3898,7 +3922,9 @@
     "category": "diacritic_only",
     "surface": "ἐκείνη",
     "suggest": "ἐκείνῃ",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἐκείνη",
+    "printed": "ἐκείνῃ"
   },
   {
     "flagId": "008_S940_w5",
@@ -3908,7 +3934,9 @@
     "category": "diacritic_only",
     "surface": "ἔιδον",
     "suggest": "εἶδον",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "ἔιδον",
+    "printed": "εἶδον"
   },
   {
     "flagId": "008_S941_w3",
@@ -3918,7 +3946,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S949_w3",
@@ -3928,7 +3956,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S951_w6",
@@ -3938,7 +3966,7 @@
     "category": "diacritic_only",
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S965_w6",
@@ -3948,7 +3976,9 @@
     "category": "diacritic_only",
     "surface": "τὶς",
     "suggest": "τίς",
-    "verdict": "unreviewed"
+    "verdict": "fix",
+    "source": "τὶς",
+    "printed": "τίς"
   },
   {
     "flagId": "008_S968_w12",
@@ -3958,7 +3988,7 @@
     "category": "diacritic_only",
     "surface": "Εξεκόπη",
     "suggest": "Ἐξεκόπη",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   },
   {
     "flagId": "008_S971_w3",
@@ -3968,6 +3998,6 @@
     "category": "diacritic_only",
     "surface": "τίς",
     "suggest": "τίς",
-    "verdict": "unreviewed"
+    "verdict": "keep"
   }
 ]

@@ -133,5 +133,77 @@
     "suggest": "συμπεριφερόμενοι",
     "note": "Assimilation of ν to μ before π.",
     "batchId": "034_b0003"
+  },
+  {
+    "sentenceId": 877,
+    "chapterLabel": "27",
+    "w": 5,
+    "surface": "ἐνφραγμὸς",
+    "suggest": "ἐμφραγμὸς",
+    "note": "Nasal assimilation before φ.",
+    "batchId": "034_b0004"
+  },
+  {
+    "sentenceId": 907,
+    "chapterLabel": "28",
+    "w": 4,
+    "surface": "πλούτου",
+    "suggest": "πλοῦτον",
+    "note": "Accusative after κατά in parallel construction.",
+    "batchId": "034_b0004"
+  },
+  {
+    "sentenceId": 918,
+    "chapterLabel": "28",
+    "w": 6,
+    "surface": "ὁς",
+    "suggest": "ὃς",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "034_b0004"
+  },
+  {
+    "sentenceId": 930,
+    "chapterLabel": "29",
+    "w": 11,
+    "surface": "εὑρήκεις",
+    "suggest": "εὑρήσεις",
+    "note": "Future indicative expected in context.",
+    "batchId": "034_b0004"
+  },
+  {
+    "sentenceId": 931,
+    "chapterLabel": "29",
+    "w": 5,
+    "surface": "δάνος",
+    "suggest": "δάνειον",
+    "note": "Loan noun form is suspect.",
+    "batchId": "034_b0004"
+  },
+  {
+    "sentenceId": 934,
+    "chapterLabel": "29",
+    "w": 11,
+    "surface": "εἰρεμα",
+    "suggest": "ἠρέμα",
+    "note": "Adverb spelling appears corrupt.",
+    "batchId": "034_b0004"
+  },
+  {
+    "sentenceId": 953,
+    "chapterLabel": "29",
+    "w": 17,
+    "surface": "εἵ",
+    "suggest": "εἴ",
+    "note": "Conditional conjunction has smooth breathing.",
+    "batchId": "034_b0004"
+  },
+  {
+    "sentenceId": 968,
+    "chapterLabel": "30",
+    "w": 1,
+    "surface": "ἡλάσον",
+    "suggest": "ἥλασον",
+    "note": "Imperative accent appears suspect.",
+    "batchId": "034_b0004"
   }
 ]
