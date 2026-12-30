@@ -439,5 +439,68 @@
     "w": 7,
     "surface": "σής",
     "suggest": "σὴς"
+  },
+  {
+    "sentenceId": 137,
+    "chapterLabel": "7",
+    "batchId": "038_b0001",
+    "note": "Missing breathing and incorrect accent.",
+    "w": 5,
+    "surface": "είξουσιν",
+    "suggest": "εἴξουσιν"
+  },
+  {
+    "sentenceId": 138,
+    "chapterLabel": "7",
+    "batchId": "038_b0001",
+    "note": "Corrupted accent and breathing.",
+    "w": 4,
+    "surface": "γἡ",
+    "suggest": "γῆ"
+  },
+  {
+    "sentenceId": 139,
+    "chapterLabel": "7",
+    "batchId": "038_b0001",
+    "note": "OCR corruption of imperative.",
+    "w": 1,
+    "surface": "ΓΓΙοίμαινε",
+    "suggest": "Ποίμαινε"
+  },
+  {
+    "sentenceId": 139,
+    "chapterLabel": "7",
+    "batchId": "038_b0001",
+    "note": "Corrupted initial letter and breathing.",
+    "w": 5,
+    "surface": "ὸάβδῳ",
+    "suggest": "ῥάβδῳ"
+  },
+  {
+    "sentenceId": 139,
+    "chapterLabel": "7",
+    "batchId": "038_b0001",
+    "note": "Corrupted reflexive pronoun.",
+    "w": 12,
+    "surface": "θαυτοὺς",
+    "suggest": "ἑαυτοὺς"
+  },
+  {
+    "sentenceId": 140,
+    "chapterLabel": "7",
+    "batchId": "038_b0001",
+    "note": "Article and noun merged.",
+    "w": 8,
+    "surface": "αἱἡμέραι",
+    "suggest": "αἱ ἡμέραι"
+  },
+  {
+    "sentenceId": 144,
+    "chapterLabel": "7",
+    "batchId": "038_b0001",
+    "note": "Interrogative pronoun corrupted.",
+    "w": 1,
+    "surface": "Τός",
+    "suggest": "Τίς"
   }
 ]

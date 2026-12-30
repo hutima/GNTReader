@@ -1465,5 +1465,338 @@
     "suggest": "ἀνέστρεψεν",
     "note": "Omega misread for psi.",
     "batchId": "011_b0004"
+  },
+  {
+    "sentenceId": 638,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "ροσαγάγετέ",
+    "suggest": "προσαγάγετέ",
+    "note": "Missing initial π.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 642,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 647,
+    "chapterLabel": "16",
+    "w": 3,
+    "surface": "Ἠὼς",
+    "suggest": "Πῶς",
+    "note": "Context requires the interrogative πῶς.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 663,
+    "chapterLabel": "16",
+    "w": 2,
+    "surface": "παρῆγ’",
+    "suggest": "παρῆγεν",
+    "note": "Verb appears truncated.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 663,
+    "chapterLabel": "16",
+    "w": 3,
+    "surface": "ἂγ",
+    "suggest": "ἂν",
+    "note": "Final ν misread.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 663,
+    "chapterLabel": "16",
+    "w": 4,
+    "surface": "ἐν",
+    "suggest": "δὲ",
+    "note": "Context requires a connective before Ἰεσσαί.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 669,
+    "chapterLabel": "16",
+    "w": 21,
+    "surface": "είσήγαγεν",
+    "suggest": "εἰσήγαγεν",
+    "note": "Incorrect accent on initial diphthong.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 672,
+    "chapterLabel": "16",
+    "w": 9,
+    "surface": "ἔχριδεν",
+    "suggest": "ἔχρισεν",
+    "note": "Verb consonants misread.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 678,
+    "chapterLabel": "16",
+    "w": 19,
+    "surface": "ἱστᾶι",
+    "suggest": "ἵσταται",
+    "note": "Malformed verbal form.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 679,
+    "chapterLabel": "16",
+    "w": 6,
+    "surface": "παῖδος",
+    "suggest": "παῖδας",
+    "note": "Accusative plural required by πρός.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 681,
+    "chapterLabel": "16",
+    "w": 18,
+    "surface": "ποι",
+    "suggest": "ποιμνίῳ",
+    "note": "Truncated word.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 682,
+    "chapterLabel": "16",
+    "w": 9,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "17",
+    "w": 18,
+    "surface": "οκχὼθ",
+    "suggest": "Σοκχὼθ",
+    "note": "Missing initial Σ in place name.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 688,
+    "chapterLabel": "17",
+    "w": 3,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 693,
+    "chapterLabel": "17",
+    "w": 24,
+    "surface": "ἀσπὶς",
+    "suggest": "χαλκῆ",
+    "note": "Apparent duplicated noun before χαλκὴ.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 695,
+    "chapterLabel": "17",
+    "w": 2,
+    "surface": "καὶἡ",
+    "suggest": "καὶ ἡ",
+    "note": "Merged words.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 698,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "ὑμαῖς",
+    "suggest": "ὑμεῖς",
+    "note": "Incorrect vowel in nominative plural pronoun.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 711,
+    "chapterLabel": "17",
+    "w": 12,
+    "surface": "ὦσται",
+    "suggest": "ἔσται",
+    "note": "Malformed verb.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 711,
+    "chapterLabel": "17",
+    "w": 18,
+    "surface": "ἱν",
+    "suggest": "ἓν",
+    "note": "Malformed word in comparison.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 721,
+    "chapterLabel": "17",
+    "w": 2,
+    "surface": "λάβεν",
+    "suggest": "ἔλαβεν",
+    "note": "Missing augment.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 729,
+    "chapterLabel": "17",
+    "w": 20,
+    "surface": "πορεύομοι",
+    "suggest": "πορεύομαι",
+    "note": "Incorrect middle ending.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 729,
+    "chapterLabel": "17",
+    "w": 30,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Incorrect accent for relative pronoun.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 730,
+    "chapterLabel": "17",
+    "w": 23,
+    "surface": "κῶλά",
+    "suggest": "κῶλά",
+    "note": "Incorrect accent placement.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 731,
+    "chapterLabel": "17",
+    "w": 3,
+    "surface": "αἰ",
+    "suggest": "ἡ",
+    "note": "Article conflicts with πᾶσα ἡ γῆ.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 735,
+    "chapterLabel": "17",
+    "w": 23,
+    "surface": "μέ",
+    "suggest": "μέ",
+    "note": "Incorrect accent on accented pronoun.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 735,
+    "chapterLabel": "17",
+    "w": 24,
+    "surface": "πον",
+    "suggest": "τωπον",
+    "note": "Word split from preceding μέ to form μέτωπον.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 736,
+    "chapterLabel": "17",
+    "w": 17,
+    "surface": "ἀφεῖθεβ",
+    "suggest": "ἀφεῖλεν",
+    "note": "Malformed verb before τὴν κεφαλήν.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 740,
+    "chapterLabel": "17",
+    "w": 8,
+    "surface": "ὦν",
+    "suggest": "τῶν",
+    "note": "Missing initial τ in article.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 759,
+    "chapterLabel": "18",
+    "w": 19,
+    "surface": "εκδικῆτοῦ",
+    "suggest": "ἐκδίκησιν τοῦ",
+    "note": "Malformed merged expression.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 761,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 762,
+    "chapterLabel": "18",
+    "w": 36,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 764,
+    "chapterLabel": "19",
+    "w": 5,
+    "surface": "Ἲωναθὰν",
+    "suggest": "Ἰωναθὰν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 766,
+    "chapterLabel": "19",
+    "w": 3,
+    "surface": "Ἲωναθὰν",
+    "suggest": "Ἰωναθὰν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 767,
+    "chapterLabel": "19",
+    "w": 5,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 768,
+    "chapterLabel": "19",
+    "w": 5,
+    "surface": "στήσομοι",
+    "suggest": "στήσομαι",
+    "note": "Incorrect middle ending.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 769,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "ἀπαηελῶ",
+    "suggest": "ἀπαγγελῶ",
+    "note": "γγ misread as η.",
+    "batchId": "011_b0005"
+  },
+  {
+    "sentenceId": 773,
+    "chapterLabel": "19",
+    "w": 9,
+    "surface": "Σοοὺλ",
+    "suggest": "Σαοὺλ",
+    "note": "Vowel misread in proper name.",
+    "batchId": "011_b0005"
   }
 ]
