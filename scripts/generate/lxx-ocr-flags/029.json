@@ -394,5 +394,23 @@
     "w": 11,
     "surface": "παρανόμαων",
     "suggest": "παρανόμων"
+  },
+  {
+    "sentenceId": 508,
+    "chapterLabel": "16",
+    "batchId": "029_b0002",
+    "note": "Likely OCR substitution of ι for τ in εὑρετής.",
+    "w": 4,
+    "surface": "εὑρειὴς",
+    "suggest": "εὑρετὴς"
+  },
+  {
+    "sentenceId": 528,
+    "chapterLabel": "17",
+    "batchId": "029_b0002",
+    "note": "Missing γ in σπλαγχν-.",
+    "w": 3,
+    "surface": "ἐπισπλαχνιζόμενος",
+    "suggest": "ἐπισπλαγχνιζόμενος"
   }
 ]

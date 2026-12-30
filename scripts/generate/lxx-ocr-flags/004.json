@@ -898,5 +898,401 @@
     "suggest": "ᾗ",
     "note": "Relative dative requires iota subscript.",
     "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 391,
+    "chapterLabel": "8",
+    "w": 2,
+    "surface": "λήλψονται",
+    "suggest": "λήμψονται",
+    "note": "Missing μ in future form.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 391,
+    "chapterLabel": "8",
+    "w": 7,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 394,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Likely Κ misread as Τ.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 394,
+    "chapterLabel": "8",
+    "w": 12,
+    "surface": "Ἐσραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Incorrect initial vowel.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 394,
+    "chapterLabel": "8",
+    "w": 19,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Likely Κ misread as Τ.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 399,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 399,
+    "chapterLabel": "8",
+    "w": 2,
+    "surface": "απόδομα",
+    "suggest": "ἀπόδομα",
+    "note": "Missing breathing.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 401,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 404,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 408,
+    "chapterLabel": "8",
+    "w": 5,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 413,
+    "chapterLabel": "8",
+    "w": 7,
+    "surface": "εἰσελεύ",
+    "suggest": "εἰσελεύσονται",
+    "note": "Future verb split across words 7–8.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 413,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "σονται",
+    "suggest": "εἰσελεύσονται",
+    "note": "Suffix of split future verb.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 414,
+    "chapterLabel": "8",
+    "w": 16,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 416,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 418,
+    "chapterLabel": "9",
+    "w": 11,
+    "surface": "τεσσσαρεσκαιδεκάτῃ",
+    "suggest": "τεσσαρεσκαιδεκάτῃ",
+    "note": "Duplicated σ in numeral.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 418,
+    "chapterLabel": "9",
+    "w": 19,
+    "surface": "ἐρήμῳ",
+    "suggest": "Σεινά",
+    "note": "Repeated ἐρήμῳ appears to replace the place name Σινᾶ.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 423,
+    "chapterLabel": "9",
+    "w": 12,
+    "surface": "Ανθρωπος",
+    "suggest": "Ἄνθρωπος",
+    "note": "Missing breathing and accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 424,
+    "chapterLabel": "9",
+    "w": 8,
+    "surface": "τεσσαρε",
+    "suggest": "τεσσαρεσκαιδεκάτῃ",
+    "note": "Truncated ordinal; context indicates fourteenth.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 425,
+    "chapterLabel": "9",
+    "w": 4,
+    "surface": "πικρ",
+    "suggest": "πικρίδων",
+    "note": "Truncated word; likely πικρίδων in the Passover formula.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 427,
+    "chapterLabel": "9",
+    "w": 12,
+    "surface": "καὶ",
+    "suggest": "ὢν",
+    "note": "Likely corruption in οὐκ ὢν ἐν ὁδῷ μακρᾷ; word order may also be affected.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 429,
+    "chapterLabel": "9",
+    "w": 22,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 433,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "οὓτως",
+    "suggest": "οὕτως",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 435,
+    "chapterLabel": "9",
+    "w": 4,
+    "surface": "τόπω",
+    "suggest": "τόπῳ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 442,
+    "chapterLabel": "9",
+    "w": 2,
+    "surface": "λοῦσιν",
+    "suggest": "ἀπαροῦσιν",
+    "note": "Truncated or corrupted verb following ἡμέρας ἢ νυκτὸς ἢ μηνός.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 443,
+    "chapterLabel": "9",
+    "w": 1,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 445,
+    "chapterLabel": "10",
+    "w": 4,
+    "surface": "ἀνασυναγωγὴν",
+    "suggest": "εἰς",
+    "note": "Corrupted phrase; expected εἰς συναγωγὴν.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 457,
+    "chapterLabel": "10",
+    "w": 5,
+    "surface": "ἑὸς",
+    "suggest": "θεὸς",
+    "note": "Initial θ misread as breathing.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 479,
+    "chapterLabel": "10",
+    "w": 8,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 481,
+    "chapterLabel": "10",
+    "w": 7,
+    "surface": "εἳνεκεν",
+    "suggest": "εἵνεκεν",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 484,
+    "chapterLabel": "10",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 490,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "ἐκέκεραξεν",
+    "suggest": "ἐκέκραξεν",
+    "note": "Extra syllable in aorist of κράζω.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 492,
+    "chapterLabel": "11",
+    "w": 8,
+    "surface": "Ἐνπυρισμός",
+    "suggest": "Ἐμπυρισμός",
+    "note": "ν misread for μ.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 493,
+    "chapterLabel": "11",
+    "w": 8,
+    "surface": "ἑ",
+    "suggest": "ἐν",
+    "note": "Likely corrupted preposition in ἐν ἐπιθυμίαν.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 498,
+    "chapterLabel": "11",
+    "w": 27,
+    "surface": "ἐνκρυφίας",
+    "suggest": "ἐγκρυφίας",
+    "note": "ν likely misread for γ.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 499,
+    "chapterLabel": "11",
+    "w": 8,
+    "surface": "ἐνκρὶς",
+    "suggest": "ἐγκρὶς",
+    "note": "ν misread for γ.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 501,
+    "chapterLabel": "11",
+    "w": 4,
+    "surface": "κλαίοντων",
+    "suggest": "κλαίοντας",
+    "note": "Likely accusative plural participle agreeing with ἕκαστον.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 502,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "ἐθυὀργῇ",
+    "suggest": "ἐθυμώθη",
+    "note": "Corrupted and duplicated across words 2–4.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 504,
+    "chapterLabel": "11",
+    "w": 16,
+    "surface": "ἑ",
+    "suggest": "ἐμέ",
+    "note": "Pronoun split across words 16–17.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 504,
+    "chapterLabel": "11",
+    "w": 31,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 506,
+    "chapterLabel": "11",
+    "w": 1,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 514,
+    "chapterLabel": "11",
+    "w": 8,
+    "surface": "ψωκρέα",
+    "suggest": "ψωμιεῖ κρέα",
+    "note": "Merged and truncated words in τίς ἡμᾶς ψωμιεῖ κρέα.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 515,
+    "chapterLabel": "11",
+    "w": 1,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 518,
+    "chapterLabel": "11",
+    "w": 1,
+    "surface": "ἓως",
+    "suggest": "ἕως",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 520,
+    "chapterLabel": "11",
+    "w": 15,
+    "surface": "ἠμὶ",
+    "suggest": "ἡμῖν",
+    "note": "Corrupted pronoun; phrase ἵνα τί ἡμῖν ἐξήλθομεν or similar requires dative ἡμῖν.",
+    "batchId": "004_b0003"
   }
 ]
