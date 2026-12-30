@@ -128,11 +128,11 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-30T03:35:35+00:00. Supervisor codex-77287-7dbe79. Check processes, supervisor.lock, claims, local results and progress before dispatch. Maximum three Luna CLI workers. Never restart resume_luna.py unchanged.
-Active assignments — swete-audit, swete-inventory, swete-joel.
-Returns — engine 187275, source 1102091, validation 1510838, align 340154, wong 603554, morphology 14604, Tag_010_swete_s3_s4 15851. Cumulative Luna tokens 25,209,545.
-Ruth 1:2 repaired Κελαιών, ἤλθοσαν and omitted Μωὰβ. Regenerated morphology/glosses/extraction. Retagged S3/S4, retained 143 sentences in 4 pilot chunks. 37/57 compiled, 469,676 words. 57 exports, 030 has 3 duplicate labels. Jasinski and Wong cached. Whole-verse gaps under review.
-Next — Run retrospective source comparison for all works before further tagging. Reconcile Joel 38 pending pairs. Use agents for unresolved OCR only when comparison yields nothing.
+Updated 2026-12-30T03:39:16+00:00. Supervisor codex-78265-7d3779. Check processes, supervisor.lock, claims, local results and progress before dispatch. Maximum three Luna CLI workers. Never restart resume_luna.py unchanged.
+Active assignments — swete-gaps, swete-quality, swete-repairs.
+Returns — engine 187275, source 1102091, validation 1510838, align 340154, wong 603554, morphology 14604, Tag_010_swete_s3_s4 15851, joel 303669, inventory 524528, audit 392252. Cumulative Luna tokens 26,429,994.
+Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 37/57 compiled, 469,676 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 possible missing verse labels, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 pending. Retag backlog 013 (106) and 014 (187).
+Next — Resolve Joel and prepare 039_b0000. Check all 57 including compiled works. Prefer sensible source readings, no speculative OCR if comparison suffices. Consult print only if neither reading makes sense.
 Local coordinator and results in /Users/hutima/Documents/Codex/2026-12-29/continue-the-lxx-swete-transcription-correction/work. Reconcile any interrupted claims with events and outputs first.
 
 ### Last session (2026-12-29, Codex)
@@ -195,13 +195,13 @@ Read only these four files before taking action:
 - `scripts/generate/lxx-syntax-workflow.py`
 
 ## 2. Session and worker rules
-Updated 2026-12-30T03:35:35+00:00. Supervisor codex-77287-7dbe79. Check processes, supervisor.lock, claims, local results and progress before dispatch. Maximum three Luna CLI workers. Never restart resume_luna.py unchanged.
-Active assignments — swete-audit, swete-inventory, swete-joel.
-Returns — engine 187275, source 1102091, validation 1510838, align 340154, wong 603554, morphology 14604, Tag_010_swete_s3_s4 15851. Cumulative Luna tokens 25,209,545.
-Ruth 1:2 repaired Κελαιών, ἤλθοσαν and omitted Μωὰβ. Regenerated morphology/glosses/extraction. Retagged S3/S4, retained 143 sentences in 4 pilot chunks. 37/57 compiled, 469,676 words. 57 exports, 030 has 3 duplicate labels. Jasinski and Wong cached. Whole-verse gaps under review.
-Next — Run retrospective source comparison for all works before further tagging. Reconcile Joel 38 pending pairs. Use agents for unresolved OCR only when comparison yields nothing.
+Updated 2026-12-30T03:39:16+00:00. Supervisor codex-78265-7d3779. Check processes, supervisor.lock, claims, local results and progress before dispatch. Maximum three Luna CLI workers. Never restart resume_luna.py unchanged.
+Active assignments — swete-gaps, swete-quality, swete-repairs.
+Returns — engine 187275, source 1102091, validation 1510838, align 340154, wong 603554, morphology 14604, Tag_010_swete_s3_s4 15851, joel 303669, inventory 524528, audit 392252. Cumulative Luna tokens 26,429,994.
+Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 37/57 compiled, 469,676 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 possible missing verse labels, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 pending. Retag backlog 013 (106) and 014 (187).
+Next — Resolve Joel and prepare 039_b0000. Check all 57 including compiled works. Prefer sensible source readings, no speculative OCR if comparison suffices. Consult print only if neither reading makes sense.
 Local coordinator and results in /Users/hutima/Documents/Codex/2026-12-29/continue-the-lxx-swete-transcription-correction/work. Reconcile any interrupted claims with events and outputs first.
-Run `node --import tsx scripts/generate/swete-export.ts` from repo root to export all reader texts. See `scripts/generate/swete-sources.md` and `swete-wong.md` for pinned source identity and access. Verify with `SWETE_REPO=$PWD GNTREADER_ROOT=$PWD python3 -B -m unittest discover -s scripts/generate -p 'test_swete*.py'`. Compare all works, including previously corrected ones. Preserve order and quarantine ambiguous labels. Check print for disputes. Skip speculative OCR reviews when comparison answers the question.
+Run `node --import tsx scripts/generate/swete-export.ts` from repo root to export all reader texts. Run `python3 -B scripts/generate/swete_audit.py --root .` after export. Reports are local comparison data only. See `scripts/generate/swete-inventory.md`, `scripts/generate/swete-sources.md` and `swete-wong.md` for pinned source identity and access. Verify with `SWETE_REPO=$PWD GNTREADER_ROOT=$PWD python3 -B -m unittest discover -s scripts/generate -p 'test_swete*.py'`. Compare all works, including previously corrected ones. Preserve order and quarantine ambiguous labels. Prefer the sensible witness reading. Consult print if both are nonsensical. Skip speculative OCR reviews when comparison answers the question.
 Use the unchanged syntax workflow prompts, inline Greek and morphology, structured tool-free Luna output, 2,200-word batches, targeted retry and fallback. Preserve historical 010 and 041 pilot chunk boundaries. Back up affected inputs before changes. Apply validated corrections sequentially, regenerate book morphology, full gloss index and book extraction, and match complete sentence words with `swete_retag.py`. Validate replacements before compile. Ruth backups are under `.generate-cache/lxx-syntax/swete-backup/010`. The historical 010_S3_w14 review was superseded by the source-backed repair. Pending prior reviews and the 013/014 retag queues remain separate.
 Refresh this guide and progress JSON on every return. Aggregate flags and verify, commit and push each slice. Exclude cache, tsbuildinfo and unrelated files.
 

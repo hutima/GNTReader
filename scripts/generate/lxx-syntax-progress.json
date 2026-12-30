@@ -122,9 +122,9 @@
     },
     "session_2026_12_29_luna": {
       "words": 225797,
-      "total_tokens": 25209545,
-      "input_tokens": 23463258,
-      "output_tokens": 1651758,
+      "total_tokens": 26429994,
+      "input_tokens": 24663657,
+      "output_tokens": 1671808,
       "unclassified": 94529,
       "retries": 177,
       "fallbacks": 64,
@@ -7235,7 +7235,7 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 25209545,
+    "tokens_spent": 26429994,
     "status": "Swete comparison",
     "next_session_default_cap": null,
     "workers": {
@@ -7244,38 +7244,38 @@
     },
     "active_workers": [
       {
-        "worker": "audit",
-        "task": "Implement swete_audit.py and test_swete_audit.py full retrospective machine-readable report driver for all 57 .generate-cache/lxx-syntax/swete/NNN.json reader exports (base,duplicates,protectedVerses). Use swete_sources._read(root) for all 18 Jasinski (verse dict,issues), swete_inventory.load(root) for Wong dict work -> verse map in source order (being implemented, mock it or use partial for tests), swete_align.align(base,witness) from ../align for high confidence mappings. Record original mapping, unaligned gaps BOTH sides incl possible missing verses between anchors, typography vs substantive token-level edits incl omitted words, two-source consensus proposals preserving exact context and protected readings, classification and summary by work. No application, GPL Wong local only. Use normalized NFC tokens incl detached breathing and Greek punctuation. Efficient deterministic output to .generate-cache/lxx-syntax/swete-audit (separate dir). Provide run CLI. No large tool outputs.",
-        "batch": "swete-audit",
-        "owner": "codex-77287-7dbe79",
-        "started": "2026-12-30T03:35:35+00:00",
+        "worker": "gaps",
+        "task": "Implement swete_gaps.py and test_swete_gaps.py to classify and recover missing spans and unresolved coverage across 57 reader works deterministically from local .generate-cache/lxx-syntax/swete-audit/NNN.json reports (being populated). Distinguish missing verses versus splits/merges using high similarity concatenated windows between anchors, handle long gaps with conservative local alignment. Exclude ambiguous duplicates. Run on available reports. Report concise actual counts. Never infer Greek or apply changes.",
+        "batch": "swete-gaps",
+        "owner": "codex-78265-7d3779",
+        "started": "2026-12-30T03:39:16+00:00",
         "status": "running",
         "model": "gpt-6-luna"
       },
       {
-        "worker": "inventory",
-        "task": "Implement swete_inventory.py and test_swete_inventory.py for ALL 57 reader books. Use swete_wong._witness(root) returning ((bookCode,verseLabel)->text dict, ambiguous full label set) from ../wong/scripts/generate/swete_wong.py, pinned reader exports under .generate-cache/lxx-syntax/swete/NNN.json field base, inspect manifest and verify edition via Greek similarity. Provide function load(root) -> dict work -> dict original witness label -> diplomatic text IN ORIGINAL FILE ORDER, all compatible readers incl partials, alternate recensions never substituted. Do not filter for shared labels or protected verses. Document crosswalk, withheld/absent works and why. Test actual coverage, concise outputs.",
-        "batch": "swete-inventory",
-        "owner": "codex-77287-7dbe79",
-        "started": "2026-12-30T03:35:35+00:00",
+        "worker": "quality",
+        "task": "Implement swete_verify.py and test_swete_verify.py to validate end-to-end integrity after book regeneration against prior inputs/chunks, full verse/sentence/chunk/token positions, morphology, gloss availability, syntactic roles and compiled fingerprints for all works. Read-only CLI. Run on Ruth including backup in .generate-cache/lxx-syntax/swete-backup/010 and current data, and 013/014 where feasible. Flag gaps without fabricating data. Concise aggregate tool outputs.",
+        "batch": "swete-quality",
+        "owner": "codex-78265-7d3779",
+        "started": "2026-12-30T03:39:16+00:00",
         "status": "running",
         "model": "gpt-6-luna"
       },
       {
-        "worker": "joel",
-        "task": "Implement swete_review.py and test_swete_review.py to validate prior reviewed correction pairs sequentially against .generate-cache/lxx-syntax/swete/NNN.json base current reader and aligned Jasinski and Wong witness text. Run for Joel 039 and Ruth 010 from .generate-cache/lxx-syntax/ocr-review/NNN-corrections.json, swete_sources.load(root), swete_wong.load(root) in ../wong/scripts/generate. Detect ambiguous/stale/witness disagreements and remaining omissions, no automatic application. Produce reusable validated candidate data with provenance. Summarize exact results. Keep tool output minimal.",
-        "batch": "swete-joel",
-        "owner": "codex-77287-7dbe79",
-        "started": "2026-12-30T03:35:35+00:00",
+        "worker": "repairs",
+        "task": "Implement swete_repairs.py tests test_swete_repairs.py general deterministic generation of validated sequential manifest pairs from agreed Jasinski and Wong readings. Inputs: function plan(export, jasinski, wong, prior) returning tuple (pairs, unresolved), export = swete/NNN.json, jasinski and wong are reader verse->text dicts for aligned witnesses, prior is corrections dict from ocr-review/NNN-corrections.json. Preserve verified edits, typography, apostrophes, opening, punctuation. Validate prior fixes in order only when confirmed. Detect ALL remaining word differences (incl omissions) on prior results and repair unambiguous mutually supported word replacements incl accents and breathings with unique exact context. Use Jasinski as source CC BY-SA, Wong only comparison. Record rejected/ambiguous, never silently overwrite, test real Joel incl 1:15 (both forms ταλαιπωρία and ταλαιπωρίας printed confirmed, use unique contexts), and Obadiah. Do not send entire books to model. No root writes.",
+        "batch": "swete-repairs",
+        "owner": "codex-78265-7d3779",
+        "started": "2026-12-30T03:39:16+00:00",
         "status": "running",
         "model": "gpt-6-luna"
       }
     ],
-    "orchestrator": "codex-77287-7dbe79",
-    "updated_utc": "2026-12-30T03:35:35+00:00",
+    "orchestrator": "codex-78265-7d3779",
+    "updated_utc": "2026-12-30T03:39:16+00:00",
     "stage": "Swete",
     "next_batches": {
-      "swete": "Run retrospective source comparison for all works before further tagging. Reconcile Joel 38 pending pairs. Use agents for unresolved OCR only when comparison yields nothing."
+      "swete": "Resolve Joel and prepare 039_b0000. Check all 57 including compiled works. Prefer sensible source readings, no speculative OCR if comparison suffices. Consult print only if neither reading makes sense."
     },
     "in_progress_tokens": 0,
     "paused": false
@@ -8596,10 +8596,37 @@
         "output_tokens": 201,
         "reasoning_output_tokens": 87,
         "total_tokens": 15851
+      },
+      "joel": {
+        "input_tokens": 298857,
+        "cached_input_tokens": 278721,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4812,
+        "reasoning_output_tokens": 710,
+        "total_tokens": 303669,
+        "exit": 0
+      },
+      "inventory": {
+        "input_tokens": 516951,
+        "cached_input_tokens": 486929,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7577,
+        "reasoning_output_tokens": 2290,
+        "total_tokens": 524528,
+        "exit": 0
+      },
+      "audit": {
+        "input_tokens": 384591,
+        "cached_input_tokens": 356160,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7661,
+        "reasoning_output_tokens": 1576,
+        "total_tokens": 392252,
+        "exit": 0
       }
     },
-    "comparison": "Ruth 1:2 repaired Κελαιών, ἤλθοσαν and omitted Μωὰβ. Regenerated morphology/glosses/extraction. Retagged S3/S4, retained 143 sentences in 4 pilot chunks. 37/57 compiled, 469,676 words. 57 exports, 030 has 3 duplicate labels. Jasinski and Wong cached. Whole-verse gaps under review.",
-    "next": "Run retrospective source comparison for all works before further tagging. Reconcile Joel 38 pending pairs. Use agents for unresolved OCR only when comparison yields nothing.",
+    "comparison": "Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 37/57 compiled, 469,676 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 possible missing verse labels, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 pending. Retag backlog 013 (106) and 014 (187).",
+    "next": "Resolve Joel and prepare 039_b0000. Check all 57 including compiled works. Prefer sensible source readings, no speculative OCR if comparison suffices. Consult print only if neither reading makes sense.",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -8609,6 +8636,41 @@
       "fallbacks": 0,
       "retries": 0,
       "ocr_flags": 0
+    },
+    "first_audit": {
+      "consensus_edits": 881,
+      "protected": 1894,
+      "single_source_agreement": 1035,
+      "substantive_review": 13929,
+      "typography_only": 12930,
+      "unaligned_reader": 1839,
+      "wong_edit_accent_breathing": 10550,
+      "wong_edit_insertion": 1729,
+      "wong_edit_join": 432,
+      "wong_edit_omission": 800,
+      "wong_edit_split": 83,
+      "wong_edit_substitution": 8539,
+      "wong_edit_typography": 15729,
+      "wong_unaligned_reader": 1961,
+      "wong_unaligned_witness": 1803,
+      "reader": 29739,
+      "wong_works": 57,
+      "wong_mapped": 27775,
+      "wong_possible_missing_verses": 31,
+      "jasinski_edit_accent_breathing": 725,
+      "jasinski_edit_insertion": 37,
+      "jasinski_edit_join": 24,
+      "jasinski_edit_omission": 22,
+      "jasinski_edit_split": 7,
+      "jasinski_edit_substitution": 742,
+      "jasinski_edit_typography": 401,
+      "jasinski_unaligned_reader": 2032,
+      "jasinski_unaligned_witness": 253,
+      "jasinski_works": 18,
+      "jasinski_mapped": 2390,
+      "jasinski_possible_missing_verses": 0,
+      "agreement": 3,
+      "duplicate_reader": 3
     }
   }
 }
