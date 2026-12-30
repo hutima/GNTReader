@@ -1861,5 +1861,365 @@
     "suggest": "αἱ",
     "note": "Article should agree with feminine πόλεις.",
     "batchId": "006_b0004"
+  },
+  {
+    "sentenceId": 607,
+    "chapterLabel": "19",
+    "w": 1,
+    "surface": "αὓτη",
+    "suggest": "αὕτη",
+    "note": "Incorrect breathing/accent.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 609,
+    "chapterLabel": "19",
+    "w": 5,
+    "surface": "οὕτων",
+    "suggest": "αὐτῶν",
+    "note": "Possessive context suggests αὐτῶν.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 613,
+    "chapterLabel": "19",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupted conjunction.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 625,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "Θαμαρἥ",
+    "suggest": "Θαμαρ",
+    "note": "Apparent attached relative/punctuation fragment; exact restoration uncertain.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 629,
+    "chapterLabel": "20",
+    "w": 1,
+    "surface": "Καἰ",
+    "suggest": "Καὶ",
+    "note": "Incorrect accent/breathing on iota.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 629,
+    "chapterLabel": "20",
+    "w": 10,
+    "surface": "Ἴσραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Incorrect accent on initial vowel.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 631,
+    "chapterLabel": "20",
+    "w": 11,
+    "surface": "Φονευτὴς",
+    "suggest": "φονευτὴς",
+    "note": "Unexpected internal capitalization.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 632,
+    "chapterLabel": "20",
+    "w": 19,
+    "surface": "Εφράιμ",
+    "suggest": "Ἐφράιμ",
+    "note": "Missing initial breathing.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 632,
+    "chapterLabel": "20",
+    "w": 26,
+    "surface": "χεβρὼν",
+    "suggest": "Χεβρὼν",
+    "note": "Proper name capitalization.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 634,
+    "chapterLabel": "20",
+    "w": 21,
+    "surface": "ἀκουκαταστῇ",
+    "suggest": "ἀκουσίως καταστῇ",
+    "note": "Apparently merged and corrupted words; restoration uncertain.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 636,
+    "chapterLabel": "21",
+    "w": 1,
+    "surface": "ζὰρ",
+    "suggest": "ζάρ",
+    "note": "Continuation of preceding name Ἐλεάζαρ; sentence boundary splits the name.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 636,
+    "chapterLabel": "21",
+    "w": 9,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupted conjunction.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 637,
+    "chapterLabel": "21",
+    "w": 4,
+    "surface": "ὑῶί",
+    "suggest": "υἱοὶ",
+    "note": "Corrupted spelling of nominative plural υἱός.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 644,
+    "chapterLabel": "21",
+    "w": 14,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent on conjunction.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 645,
+    "chapterLabel": "21",
+    "w": 11,
+    "surface": "χεβρὼν",
+    "suggest": "Χεβρὼν",
+    "note": "Proper name capitalization.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 647,
+    "chapterLabel": "21",
+    "w": 45,
+    "surface": "ἁ",
+    "suggest": "τὰ",
+    "note": "Repeated formula τὰ αὐτῇ indicates corrupted article.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 649,
+    "chapterLabel": "21",
+    "w": 22,
+    "surface": "ρισμένα",
+    "suggest": "ἀφωρισμένα",
+    "note": "Missing initial letters in repeated formula.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 651,
+    "chapterLabel": "21",
+    "w": 11,
+    "surface": "τὧν",
+    "suggest": "τῶν",
+    "note": "Circumflex misplaced on article.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 652,
+    "chapterLabel": "21",
+    "w": 7,
+    "surface": "Φυγαδευτηρίου",
+    "suggest": "φυγαδευτηρίου",
+    "note": "Unexpected internal capitalization.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 652,
+    "chapterLabel": "21",
+    "w": 10,
+    "surface": "Φονεύσαντος",
+    "suggest": "φονεύσαντος",
+    "note": "Unexpected internal capitalization.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 652,
+    "chapterLabel": "21",
+    "w": 29,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupted conjunction.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 655,
+    "chapterLabel": "21",
+    "w": 6,
+    "surface": "ἀφωαὐτῇ",
+    "suggest": "ἀφωρισμένα αὐτῇ",
+    "note": "Merged and truncated repeated phrase.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 655,
+    "chapterLabel": "21",
+    "w": 15,
+    "surface": "ὑπολελιμ",
+    "suggest": "ὑπολελιμμένοις",
+    "note": "Truncated participle; proposed dative plural restoration.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 655,
+    "chapterLabel": "21",
+    "w": 26,
+    "surface": "ἡ",
+    "suggest": "αἱ",
+    "note": "Plural article expected with following cities.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 668,
+    "chapterLabel": "21",
+    "w": 1,
+    "surface": "και",
+    "suggest": "καὶ",
+    "note": "Missing accent.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 675,
+    "chapterLabel": "21",
+    "w": 19,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 682,
+    "chapterLabel": "22",
+    "w": 2,
+    "surface": "ἐνκαταλελοίπατε",
+    "suggest": "ἐγκαταλελοίπατε",
+    "note": "Incorrect consonant assimilation.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 686,
+    "chapterLabel": "22",
+    "w": 17,
+    "surface": "ὑμὶν",
+    "suggest": "ὑμῖν",
+    "note": "Incorrect accent on dative plural pronoun.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "22",
+    "w": 17,
+    "surface": "Τυρίου",
+    "suggest": "τοῦ κυρίου",
+    "note": "Apparent corruption of preceding phrase; exact restoration uncertain.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "22",
+    "w": 18,
+    "surface": "ἀγαπᾷν",
+    "suggest": "ἀγαπᾶν",
+    "note": "Present active infinitive of ἀγαπάω.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "22",
+    "w": 39,
+    "surface": "ὃλης",
+    "suggest": "ὅλης",
+    "note": "Incorrect accent on adjective.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "22",
+    "w": 43,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 691,
+    "chapterLabel": "22",
+    "w": 9,
+    "surface": "οὕτων",
+    "suggest": "αὐτῶν",
+    "note": "Possessive context suggests αὐτῶν.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 692,
+    "chapterLabel": "22",
+    "w": 15,
+    "surface": "δίει",
+    "suggest": "διείλαντο",
+    "note": "First fragment of split verb.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 700,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "εἶς",
+    "suggest": "εἷς",
+    "note": "Incorrect breathing; εἷς denotes one.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 701,
+    "chapterLabel": "22",
+    "w": 5,
+    "surface": "υἰοὺς",
+    "suggest": "υἱοὺς",
+    "note": "Incorrect breathing.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 707,
+    "chapterLabel": "22",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 707,
+    "chapterLabel": "22",
+    "w": 11,
+    "surface": "Κύρου",
+    "suggest": "κυρίου",
+    "note": "Likely missing ι and incorrect capitalization in reference to the Lord.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 708,
+    "chapterLabel": "22",
+    "w": 3,
+    "surface": "Ἀχἀρ",
+    "suggest": "Ἀχὰρ",
+    "note": "Incorrect breathing on medial vowel.",
+    "batchId": "006_b0005"
+  },
+  {
+    "sentenceId": 709,
+    "chapterLabel": "22",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "006_b0005"
   }
 ]

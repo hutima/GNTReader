@@ -34,5 +34,14 @@
     "suggest": "ὑπαντᾷ",
     "note": "Context requires third singular present.",
     "batchId": "033_b0000"
+  },
+  {
+    "sentenceId": 177,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "κἰσελθὼν",
+    "suggest": "καὶ εἰσελθὼν",
+    "note": "Merged conjunction and participle.",
+    "batchId": "033_b0001"
   }
 ]

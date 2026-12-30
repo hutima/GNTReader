@@ -1,0 +1,263 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "034_b0000",
+    "note": "Missing circumflex.",
+    "w": 1,
+    "surface": "Πασα",
+    "suggest": "Πᾶσα"
+  },
+  {
+    "sentenceId": 3,
+    "chapterLabel": "1",
+    "batchId": "034_b0000",
+    "note": "Corrupt genitive ending.",
+    "w": 9,
+    "surface": "σοφίαυ",
+    "suggest": "σοφίας"
+  },
+  {
+    "sentenceId": 4,
+    "chapterLabel": "1",
+    "batchId": "034_b0000",
+    "note": "Corrupt genitive ending.",
+    "w": 9,
+    "surface": "αἰῶνυς",
+    "suggest": "αἰῶνος"
+  },
+  {
+    "sentenceId": 28,
+    "chapterLabel": "1",
+    "batchId": "034_b0000",
+    "note": "Corrupt genitive spelling.",
+    "w": 6,
+    "surface": "Κυρίρυ",
+    "suggest": "Κυρίου"
+  },
+  {
+    "sentenceId": 30,
+    "chapterLabel": "1",
+    "batchId": "034_b0000",
+    "note": "Expected genitive plural.",
+    "w": 5,
+    "surface": "ἀνθρώπαν",
+    "suggest": "ἀνθρώπων"
+  },
+  {
+    "sentenceId": 38,
+    "chapterLabel": "2",
+    "batchId": "034_b0000",
+    "note": "Extra vowel in genitive ending.",
+    "w": 11,
+    "surface": "ταπεινώσεαως",
+    "suggest": "ταπεινώσεως"
+  },
+  {
+    "sentenceId": 41,
+    "chapterLabel": "2",
+    "batchId": "034_b0000",
+    "note": "Missing accent.",
+    "w": 11,
+    "surface": "ἐκκλινητε",
+    "suggest": "ἐκκλίνητε"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "2",
+    "batchId": "034_b0000",
+    "note": "Nu misread as upsilon.",
+    "w": 9,
+    "surface": "εὐφροσύυην",
+    "suggest": "εὐφροσύνην"
+  },
+  {
+    "sentenceId": 47,
+    "chapterLabel": "2",
+    "batchId": "034_b0000",
+    "note": "Nonstandard spelling of the adjective.",
+    "w": 2,
+    "surface": "οἰκτείρμων",
+    "suggest": "οἰκτίρμων"
+  },
+  {
+    "sentenceId": 47,
+    "chapterLabel": "2",
+    "batchId": "034_b0000",
+    "note": "Omicron misread as rho.",
+    "w": 6,
+    "surface": "κύριρς",
+    "suggest": "κύριος"
+  },
+  {
+    "sentenceId": 53,
+    "chapterLabel": "2",
+    "batchId": "034_b0000",
+    "note": "Final letters transposed.",
+    "w": 5,
+    "surface": "ἀπειθήσουσνι",
+    "suggest": "ἀπειθήσουσιν"
+  },
+  {
+    "sentenceId": 87,
+    "chapterLabel": "3",
+    "batchId": "034_b0000",
+    "note": "Omega misread as alpha-upsilon.",
+    "w": 7,
+    "surface": "ἁμαρταυλὸς",
+    "suggest": "ἁμαρτωλὸς"
+  },
+  {
+    "sentenceId": 91,
+    "chapterLabel": "3",
+    "batchId": "034_b0000",
+    "note": "Extra alpha in genitive ending.",
+    "w": 12,
+    "surface": "πτώσεαως",
+    "suggest": "πτώσεως"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "4",
+    "batchId": "034_b0000",
+    "note": "Extra alpha in the word.",
+    "w": 9,
+    "surface": "πρόσαωπόν",
+    "suggest": "πρόσωπόν"
+  },
+  {
+    "sentenceId": 97,
+    "chapterLabel": "4",
+    "batchId": "034_b0000",
+    "note": "Corrupt contracted participle.",
+    "w": 1,
+    "surface": "καταραωμένου",
+    "suggest": "καταρωμένου"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "4",
+    "batchId": "034_b0000",
+    "note": "Incorrect nasal before pi.",
+    "w": 23,
+    "surface": "ἐνπιστεύσῃ",
+    "suggest": "ἐμπιστεύσῃ"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "4",
+    "batchId": "034_b0000",
+    "note": "Missing dative iota.",
+    "w": 3,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "4",
+    "batchId": "034_b0000",
+    "note": "Missing dative iota.",
+    "w": 4,
+    "surface": "ἀληθεία",
+    "suggest": "ἀληθείᾳ"
+  },
+  {
+    "sentenceId": 123,
+    "chapterLabel": "4",
+    "batchId": "034_b0000",
+    "note": "Nu misread as upsilon.",
+    "w": 10,
+    "surface": "φαντασιοκοπῶυ",
+    "suggest": "φαντασιοκοπῶν"
+  },
+  {
+    "sentenceId": 133,
+    "chapterLabel": "5",
+    "batchId": "034_b0000",
+    "note": "Missing breathing.",
+    "w": 4,
+    "surface": "Ο",
+    "suggest": "Ὁ"
+  },
+  {
+    "sentenceId": 169,
+    "chapterLabel": "6",
+    "batchId": "034_b0000",
+    "note": "Expected education, as in lemma.",
+    "w": 6,
+    "surface": "παιδίαν",
+    "suggest": "παιδείαν"
+  },
+  {
+    "sentenceId": 169,
+    "chapterLabel": "6",
+    "batchId": "034_b0000",
+    "note": "Word split across indices 9–11.",
+    "w": 9,
+    "surface": "πο",
+    "suggest": "πολιῶν"
+  },
+  {
+    "sentenceId": 169,
+    "chapterLabel": "6",
+    "batchId": "034_b0000",
+    "note": "Fragment of split word.",
+    "w": 10,
+    "surface": "λιῶν",
+    "suggest": "πολιῶν"
+  },
+  {
+    "sentenceId": 169,
+    "chapterLabel": "6",
+    "batchId": "034_b0000",
+    "note": "Word split across indices 11–12.",
+    "w": 11,
+    "surface": "εὑρ",
+    "suggest": "εὑρήσεις"
+  },
+  {
+    "sentenceId": 169,
+    "chapterLabel": "6",
+    "batchId": "034_b0000",
+    "note": "Fragment of split verb.",
+    "w": 12,
+    "surface": "ήσεις",
+    "suggest": "εὑρήσεις"
+  },
+  {
+    "sentenceId": 169,
+    "chapterLabel": "6",
+    "batchId": "034_b0000",
+    "note": "Corrupt fragment across indices 13–14.",
+    "w": 13,
+    "surface": "σος",
+    "suggest": "σοφίαν"
+  },
+  {
+    "sentenceId": 169,
+    "chapterLabel": "6",
+    "batchId": "034_b0000",
+    "note": "Fragment of split noun.",
+    "w": 14,
+    "surface": "φίαν",
+    "suggest": "σοφίαν"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "6",
+    "batchId": "034_b0000",
+    "note": "Duplicated phi in place of omega.",
+    "w": 6,
+    "surface": "σπείρφφν",
+    "suggest": "σπείρων"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "6",
+    "batchId": "034_b0000",
+    "note": "Corrupt conditional conjunction.",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν"
+  }
+]
