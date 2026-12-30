@@ -2077,5 +2077,284 @@
     "suggest": "εἰσηγόχατε",
     "note": "Corrupted perfect verb form.",
     "batchId": "011_b0006"
+  },
+  {
+    "sentenceId": 902,
+    "chapterLabel": "22",
+    "w": 5,
+    "surface": "εηνωσται",
+    "suggest": "ἥνωται",
+    "note": "Malformed OCR verb; likely perfect passive of ἑνόω.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 903,
+    "chapterLabel": "22",
+    "w": 12,
+    "surface": "βᾶμά",
+    "suggest": "βᾶμα",
+    "note": "Incorrect final accent.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 903,
+    "chapterLabel": "22",
+    "w": 17,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 904,
+    "chapterLabel": "22",
+    "w": 6,
+    "surface": "παῖδος",
+    "suggest": "παῖδας",
+    "note": "Accusative plural required after πρός.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 907,
+    "chapterLabel": "22",
+    "w": 49,
+    "surface": "ἑ",
+    "suggest": "ἕνα",
+    "note": "Incomplete word after εἰς; likely numeral or pronoun corruption.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 909,
+    "chapterLabel": "22",
+    "w": 17,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript in dative.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 916,
+    "chapterLabel": "22",
+    "w": 7,
+    "surface": "Ταὶ",
+    "suggest": "Καὶ",
+    "note": "Likely initial consonant misrecognition.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 920,
+    "chapterLabel": "22",
+    "w": 6,
+    "surface": "Θονάτῳ",
+    "suggest": "Θανάτῳ",
+    "note": "Vowel corruption in θάνατος.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 928,
+    "chapterLabel": "22",
+    "w": 5,
+    "surface": "᾿",
+    "suggest": "Ἀβιαθάρ",
+    "note": "Detached breathing belonging to following proper name.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 928,
+    "chapterLabel": "22",
+    "w": 6,
+    "surface": "Αβιαθάρ",
+    "suggest": "Ἀβιαθάρ",
+    "note": "Missing initial breathing.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 940,
+    "chapterLabel": "23",
+    "w": 9,
+    "surface": "᾿",
+    "suggest": "Ἀνάστηθι",
+    "note": "Detached breathing belonging to following imperative.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 940,
+    "chapterLabel": "23",
+    "w": 10,
+    "surface": "Ανάστηθι",
+    "suggest": "Ἀνάστηθι",
+    "note": "Missing initial breathing.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 944,
+    "chapterLabel": "23",
+    "w": 18,
+    "surface": "ἄων",
+    "suggest": "ἔχων",
+    "note": "Likely corrupted participle before ἐν χειρὶ αὐτοῦ.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 944,
+    "chapterLabel": "23",
+    "w": 19,
+    "surface": "ἐντ’",
+    "suggest": "ἐν",
+    "note": "Extraneous consonant in preposition.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 947,
+    "chapterLabel": "23",
+    "w": 16,
+    "surface": "᾿",
+    "suggest": "Ἀβιαθάρ",
+    "note": "Detached breathing belonging to following proper name.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 947,
+    "chapterLabel": "23",
+    "w": 17,
+    "surface": "Αβιαθὰρ",
+    "suggest": "Ἀβιαθὰρ",
+    "note": "Missing initial breathing.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 971,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "ἔπι",
+    "suggest": "ἐπὶ",
+    "note": "Incorrect accent and breathing for preposition.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 972,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognition in conjunction.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 973,
+    "chapterLabel": "23",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 973,
+    "chapterLabel": "23",
+    "w": 13,
+    "surface": "σπέραν",
+    "suggest": "πέραν",
+    "note": "Likely corrupted spatial expression; reading uncertain.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 974,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "ἄν",
+    "suggest": "μετ’",
+    "note": "Likely corruption in phrase referring to Saul's companions.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 974,
+    "chapterLabel": "23",
+    "w": 9,
+    "surface": "ἁλόν",
+    "suggest": "αὐτόν",
+    "note": "Likely corruption of accusative pronoun after ζητεῖν.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 987,
+    "chapterLabel": "24",
+    "w": 11,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 997,
+    "chapterLabel": "24",
+    "w": 19,
+    "surface": "αἠτῷ",
+    "suggest": "αὐτῷ",
+    "note": "Corrupted dative pronoun.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 1001,
+    "chapterLabel": "24",
+    "w": 7,
+    "surface": "ἀπέκτανκά",
+    "suggest": "ἀπέκτονά",
+    "note": "Corrupted perfect-form verb; expected form of ἀποκτείνω.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 1004,
+    "chapterLabel": "24",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 1006,
+    "chapterLabel": "24",
+    "w": 7,
+    "surface": "βοσιλεῦ",
+    "suggest": "βασιλεῦ",
+    "note": "Vowel corruption in vocative βασιλεύς.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 1013,
+    "chapterLabel": "24",
+    "w": 5,
+    "surface": "Δουείδ",
+    "suggest": "Δαυεὶδ",
+    "note": "Vowel corruption in David's name.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "24",
+    "w": 6,
+    "surface": "ἁ",
+    "suggest": "ἃ",
+    "note": "Incorrect accent on relative pronoun.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "24",
+    "w": 18,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel corruption in conjunction.",
+    "batchId": "011_b0007"
+  },
+  {
+    "sentenceId": 1015,
+    "chapterLabel": "24",
+    "w": 19,
+    "surface": "ἀνταποτίσει",
+    "suggest": "ἀνταποδώσει",
+    "note": "Likely corrupted future of ἀνταποδίδωμι.",
+    "batchId": "011_b0007"
   }
 ]
