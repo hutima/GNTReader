@@ -412,5 +412,32 @@
     "w": 3,
     "surface": "ἐπισπλαχνιζόμενος",
     "suggest": "ἐπισπλαγχνιζόμενος"
+  },
+  {
+    "sentenceId": 587,
+    "chapterLabel": "19",
+    "batchId": "029_b0003",
+    "note": "Truncated Greek word; likely φυλήν.",
+    "w": 12,
+    "surface": "φυλ",
+    "suggest": "φυλήν"
+  },
+  {
+    "sentenceId": 612,
+    "chapterLabel": "20",
+    "batchId": "029_b0003",
+    "note": "Missing ι in the genitive of βασιλεύς.",
+    "w": 4,
+    "surface": "βασλέως",
+    "suggest": "βασιλέως"
+  },
+  {
+    "sentenceId": 741,
+    "chapterLabel": "23",
+    "batchId": "029_b0003",
+    "note": "OCR corruption of the preposition ἐν before οἴνοις.",
+    "w": 4,
+    "surface": "ἐο",
+    "suggest": "ἐν"
   }
 ]

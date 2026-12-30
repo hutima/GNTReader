@@ -214,5 +214,95 @@
     "suggest": "διάψαλμα",
     "note": "Normalize Greek accent encoding.",
     "batchId": "027_b0005"
+  },
+  {
+    "sentenceId": 1464,
+    "chapterLabel": "67",
+    "w": 1,
+    "surface": "ἴνα",
+    "suggest": "ἵνα",
+    "note": "Incorrect breathing.",
+    "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1467,
+    "chapterLabel": "67",
+    "w": 9,
+    "surface": "ἁγία",
+    "suggest": "ἁγίῳ",
+    "note": "Dative agreement required after ἐν τῷ.",
+    "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1519,
+    "chapterLabel": "68",
+    "w": 7,
+    "surface": "ἐνπαγῶ",
+    "suggest": "ἐμπαγῶ",
+    "note": "Assimilation before π.",
+    "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1521,
+    "chapterLabel": "68",
+    "w": 11,
+    "surface": "συνσχέτω",
+    "suggest": "συσχέτω",
+    "note": "Expected assimilated verbal form.",
+    "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1573,
+    "chapterLabel": "70",
+    "w": 2,
+    "surface": "ἀπορίψῃς",
+    "suggest": "ἀπορρίψῃς",
+    "note": "Missing doubled ρ.",
+    "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1574,
+    "chapterLabel": "70",
+    "w": 8,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς",
+    "note": "Incorrect nasal assimilation.",
+    "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1576,
+    "chapterLabel": "70",
+    "w": 14,
+    "surface": "ἐνκατέλιπεν",
+    "suggest": "ἐγκατέλιπεν",
+    "note": "Incorrect nasal assimilation.",
+    "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1587,
+    "chapterLabel": "70",
+    "w": 4,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς",
+    "note": "Incorrect nasal assimilation.",
+    "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1626,
+    "chapterLabel": "72",
+    "w": 1,
+    "surface": "δενοήθησαν",
+    "suggest": "διενοήθησαν",
+    "note": "Likely missing ι in διενοήθησαν.",
+    "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1631,
+    "chapterLabel": "72",
+    "w": 3,
+    "surface": "Ἀρα",
+    "suggest": "ἆρα",
+    "note": "Expected interrogative accent and breathing.",
+    "batchId": "027_b0007"
   }
 ]

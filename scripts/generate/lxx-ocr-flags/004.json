@@ -1294,5 +1294,383 @@
     "suggest": "ἡμῖν",
     "note": "Corrupted pronoun; phrase ἵνα τί ἡμῖν ἐξήλθομεν or similar requires dative ἡμῖν.",
     "batchId": "004_b0003"
+  },
+  {
+    "sentenceId": 521,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "μωυσῆς",
+    "suggest": "Μωυσῆς",
+    "note": "Proper name capitalization.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 521,
+    "chapterLabel": "11",
+    "w": 13,
+    "surface": "εἰμὶ",
+    "suggest": "εἰμι",
+    "note": "Incorrect accent on enclitic.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 521,
+    "chapterLabel": "11",
+    "w": 18,
+    "surface": "εἲπας",
+    "suggest": "εἶπας",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 522,
+    "chapterLabel": "11",
+    "w": 5,
+    "surface": "σφαγτήσονται",
+    "suggest": "σφαγήσονται",
+    "note": "Malformed future passive of σφάζω.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 524,
+    "chapterLabel": "11",
+    "w": 10,
+    "surface": "ἴ’",
+    "suggest": "ἴδ’",
+    "note": "Incomplete imperative of ἰδού / ἰδέ.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 529,
+    "chapterLabel": "11",
+    "w": 16,
+    "surface": "Μωδάδ",
+    "suggest": "Μωδάδ",
+    "note": "Name commonly attested as Μωδάδ; accent normalization.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 530,
+    "chapterLabel": "11",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 533,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "ιθεὶς",
+    "suggest": "ἐγερθεὶς",
+    "note": "Truncated participle; context suggests ἐγερθείς.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 534,
+    "chapterLabel": "11",
+    "w": 9,
+    "surface": "ἴ’",
+    "suggest": "ἴδε",
+    "note": "Truncated imperative.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 534,
+    "chapterLabel": "11",
+    "w": 18,
+    "surface": "ὃταν",
+    "suggest": "ὅταν",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 536,
+    "chapterLabel": "11",
+    "w": 11,
+    "surface": "ὁδὸ",
+    "suggest": "ὁδὸν",
+    "note": "Missing final nu.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 555,
+    "chapterLabel": "12",
+    "w": 3,
+    "surface": "π",
+    "suggest": "προφήτης",
+    "note": "Truncated word; context suggests προφήτης.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 557,
+    "chapterLabel": "12",
+    "w": 3,
+    "surface": "τ",
+    "suggest": "τῷ",
+    "note": "Truncated article.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 578,
+    "chapterLabel": "13",
+    "w": 6,
+    "surface": "Ζακχυρ",
+    "suggest": "Ζακχούρ",
+    "note": "Missing accent and probable vowel.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 580,
+    "chapterLabel": "13",
+    "w": 4,
+    "surface": "χαλὲβ",
+    "suggest": "Χαλὲβ",
+    "note": "Proper name capitalization.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 594,
+    "chapterLabel": "13",
+    "w": 11,
+    "surface": "ἐνκαθήμενον",
+    "suggest": "ἐγκαθήμενον",
+    "note": "Incorrect nasal assimilation.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 594,
+    "chapterLabel": "13",
+    "w": 15,
+    "surface": "ὀσχυρότερός",
+    "suggest": "ἰσχυρότερός",
+    "note": "Corrupted initial vowel.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 595,
+    "chapterLabel": "13",
+    "w": 8,
+    "surface": "ἐνκάθηνται",
+    "suggest": "ἐγκάθηνται",
+    "note": "Incorrect nasal assimilation.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 604,
+    "chapterLabel": "13",
+    "w": 21,
+    "surface": "ἀπότων",
+    "suggest": "ἀπὸ τῶν",
+    "note": "Preposition and article merged.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 607,
+    "chapterLabel": "13",
+    "w": 6,
+    "surface": "κ",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 613,
+    "chapterLabel": "13",
+    "w": 1,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 614,
+    "chapterLabel": "13",
+    "w": 7,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 614,
+    "chapterLabel": "13",
+    "w": 8,
+    "surface": "ντο",
+    "suggest": "κατεσκέψαντο",
+    "note": "Truncated verb; context suggests κατεσκέψαντο.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 624,
+    "chapterLabel": "14",
+    "w": 2,
+    "surface": "αἱρετίζει",
+    "suggest": "αἱρετίζει",
+    "note": "Unusual verb form; verify against edition.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 633,
+    "chapterLabel": "14",
+    "w": 8,
+    "surface": "Αἲγυπτος",
+    "suggest": "Αἴγυπτος",
+    "note": "Incorrect accent on proper name.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 634,
+    "chapterLabel": "14",
+    "w": 6,
+    "surface": "ἔπὶ",
+    "suggest": "ἐπὶ",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 636,
+    "chapterLabel": "14",
+    "w": 13,
+    "surface": "ὃσοι",
+    "suggest": "ὅσοι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 640,
+    "chapterLabel": "14",
+    "w": 8,
+    "surface": "εἰμὶ",
+    "suggest": "εἰμι",
+    "note": "Incorrect accent on enclitic.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 642,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 645,
+    "chapterLabel": "14",
+    "w": 6,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 647,
+    "chapterLabel": "14",
+    "w": 11,
+    "surface": "ἐρυθρόν",
+    "suggest": "ἐρυθρὰν",
+    "note": "Adjective should agree with θάλασσαν.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 652,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "ἦέν",
+    "suggest": "ἦ μὴν ἐν",
+    "note": "Apparently merged or truncated introductory words.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 653,
+    "chapterLabel": "14",
+    "w": 21,
+    "surface": "ἡ",
+    "suggest": "ἢ",
+    "note": "Conjunction requires grave accent.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 654,
+    "chapterLabel": "14",
+    "w": 7,
+    "surface": "διαρθαι",
+    "suggest": "διαρθῆναι",
+    "note": "Corrupt infinitive.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 660,
+    "chapterLabel": "14",
+    "w": 3,
+    "surface": "ἂνθρωποι",
+    "suggest": "ἄνθρωποι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 660,
+    "chapterLabel": "14",
+    "w": 27,
+    "surface": "ανθρωποι",
+    "suggest": "ἄνθρωποι",
+    "note": "Missing breathing and accent.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 661,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupted conjunction.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 664,
+    "chapterLabel": "14",
+    "w": 4,
+    "surface": "ὒ",
+    "suggest": "οὐ",
+    "note": "Corrupted negation.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 665,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "ὃτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 668,
+    "chapterLabel": "14",
+    "w": 13,
+    "surface": "παρ’",
+    "suggest": "παρ",
+    "note": "Unexpected split within παρεμβολή.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 668,
+    "chapterLabel": "14",
+    "w": 14,
+    "surface": "ἐμβολὴ",
+    "suggest": "εμβολῆς",
+    "note": "Split and malformed genitive of παρεμβολή.",
+    "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 668,
+    "chapterLabel": "14",
+    "w": 23,
+    "surface": "ἐνκαθήμενος",
+    "suggest": "ἐγκαθήμενος",
+    "note": "Incorrect nasal assimilation.",
+    "batchId": "004_b0004"
   }
 ]
