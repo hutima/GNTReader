@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 151158,
-      "total_tokens": 13665053,
-      "input_tokens": 12504665,
-      "output_tokens": 1065859,
+      "words": 153033,
+      "total_tokens": 13764610,
+      "input_tokens": 12593516,
+      "output_tokens": 1076565,
       "unclassified": 94529,
       "retries": 135,
       "fallbacks": 61,
-      "ocr_flags": 4557,
+      "ocr_flags": 4561,
       "slices": [
         [
           {
@@ -4251,12 +4251,62 @@
             "reasoning_output_tokens": 186,
             "total_tokens": 51616
           }
+        ],
+        [
+          {
+            "batchId": "030_ocr_b0000",
+            "work": "030",
+            "ok": true,
+            "total": 1,
+            "retries": 0,
+            "fix": 1,
+            "keep": 0,
+            "uncertain": 0,
+            "input_tokens": 14199,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 72,
+            "reasoning_output_tokens": 22,
+            "total_tokens": 14271
+          },
+          {
+            "batchId": "004_ocr_b0001",
+            "work": "004",
+            "ok": true,
+            "total": 100,
+            "retries": 0,
+            "fix": 88,
+            "keep": 3,
+            "uncertain": 9,
+            "input_tokens": 21632,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3367,
+            "reasoning_output_tokens": 34,
+            "total_tokens": 24999
+          },
+          {
+            "batchId": "028_b0000",
+            "work": "028",
+            "ok": true,
+            "sents": 192,
+            "words": 1875,
+            "fallbacks": 0,
+            "retries": 0,
+            "ocr_flags": 4,
+            "input_tokens": 53020,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 7267,
+            "reasoning_output_tokens": 31,
+            "total_tokens": 60287
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 46.59,
-      "ocr_tokens": 6622198,
-      "ocr_flags_reviewed": 5637,
+      "tokens_per_word": 46.42,
+      "ocr_tokens": 6661468,
+      "ocr_flags_reviewed": 5738,
       "scan_words": 179002
     },
     "wave_016": {
@@ -4423,6 +4473,19 @@
       "fallbacks": 1,
       "ocr_flags": 54,
       "tokens_per_word": 37.05
+    },
+    "wave_028": {
+      "name": "Odes",
+      "est_batches": 3,
+      "batches_completed": 1,
+      "words": 1875,
+      "total_tokens": 60287,
+      "input_tokens": 53020,
+      "output_tokens": 7267,
+      "retries": 0,
+      "fallbacks": 0,
+      "ocr_flags": 4,
+      "tokens_per_word": 32.15
     }
   },
   "current_session": {
@@ -4466,11 +4529,14 @@
       ],
       [
         "027"
+      ],
+      [
+        "028"
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 13665053,
-    "status": "Uncapped session, slice 92 (3 worker results recorded). Partial: none. Unstarted: 31. Next: 028_b0000, 028_b0001.",
+    "tokens_spent": 13764610,
+    "status": "Uncapped session, slice 93 (3 worker results recorded). Partial: 028 1/3. Unstarted: 30. Next: 028_b0001, 028_b0002.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -4478,17 +4544,17 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T01:00:55+00:00",
+    "updated_utc": "2026-12-30T01:03:29+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
-      "syntax-1": "028_b0000",
-      "ocr-first": "030_ocr_b0000",
-      "ocr-catchup": "004_ocr_b0001"
+      "syntax-1": "028_b0001",
+      "ocr-first": "prepare 030",
+      "ocr-catchup": "004_ocr_b0002"
     },
     "in_progress_tokens": {}
   },
   "ocr_review": {
-    "tokens_spent": 7111296,
+    "tokens_spent": 7150566,
     "books_reviewed": [
       "013",
       "014",
@@ -4510,9 +4576,10 @@
       "003",
       "028",
       "029",
-      "004"
+      "004",
+      "030"
     ],
-    "flags_reviewed": 6137,
+    "flags_reviewed": 6238,
     "corrections_applied": 1248,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -4535,10 +4602,10 @@
       "026": 0,
       "027": 54,
       "003": 0,
-      "028": 0,
-      "004": 394,
+      "028": 4,
+      "004": 294,
       "029": 0,
-      "030": 1
+      "030": 0
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -4629,8 +4696,13 @@
         "keep": 16
       },
       "004": {
-        "fix": 100,
-        "unreviewed": 394
+        "fix": 188,
+        "uncertain": 9,
+        "keep": 3,
+        "unreviewed": 294
+      },
+      "030": {
+        "fix": 1
       }
     },
     "prior_review_budget_cap": 500000,
@@ -4696,10 +4768,10 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 6622198,
+    "current_session_tokens": 6661468,
     "next_review": [
-      "030_ocr_b0000",
-      "004_ocr_b0001"
+      "prepare 030",
+      "004_ocr_b0002"
     ],
     "local_candidates": {
       "015": {
@@ -4783,7 +4855,11 @@
         "rejected": 0
       },
       "004": {
-        "verses": 86,
+        "verses": 161,
+        "rejected": 1
+      },
+      "030": {
+        "verses": 1,
         "rejected": 0
       }
     },
@@ -4908,7 +4984,8 @@
         "review_counts": {
           "fix": 65,
           "keep": 5
-        }
+        },
+        "post_tag_flags": 4
       },
       "029": {
         "words": 11060,
@@ -4939,7 +5016,8 @@
       "002": 368,
       "003": 198,
       "024": 7,
-      "004": 86
+      "004": 161,
+      "030": 1
     }
   },
   "completed_works": [
@@ -5126,7 +5204,21 @@
       "ocr_review": "pending"
     }
   ],
-  "partial_works": {},
+  "partial_works": {
+    "028": {
+      "name": "Odes",
+      "est_batches": 3,
+      "batches_completed": 1,
+      "words": 1875,
+      "total_tokens": 60287,
+      "input_tokens": 53020,
+      "output_tokens": 7267,
+      "retries": 0,
+      "fallbacks": 0,
+      "ocr_flags": 4,
+      "tokens_per_word": 32.15
+    }
+  },
   "pending_works_count": 31,
   "restart_waves": [
     {
