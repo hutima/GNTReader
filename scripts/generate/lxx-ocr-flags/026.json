@@ -1,65 +1,11 @@
 [
   {
-    "sentenceId": 111,
-    "chapterLabel": "5",
-    "w": 22,
-    "surface": "τοις",
-    "suggest": "τοῖς",
-    "note": "Missing circumflex on dative article.",
-    "batchId": "026_b0000"
-  },
-  {
-    "sentenceId": 111,
-    "chapterLabel": "5",
-    "w": 41,
-    "surface": "μιεροφαγῆσαι",
-    "suggest": "μιαροφαγῆσαι",
-    "note": "Spelling agrees with lemma μιαροφαγέω.",
-    "batchId": "026_b0000"
-  },
-  {
-    "sentenceId": 126,
-    "chapterLabel": "5",
-    "w": 8,
-    "surface": "μιεροφαγήσαιμεν",
-    "suggest": "μιαροφαγήσαιμεν",
-    "note": "Vowel spelling.",
-    "batchId": "026_b0001"
-  },
-  {
     "sentenceId": 132,
     "chapterLabel": "5",
     "w": 3,
     "surface": "μιεροφαγοῦμεν",
     "suggest": "μιαροφαγοῦμεν",
     "note": "Vowel spelling.",
-    "batchId": "026_b0001"
-  },
-  {
-    "sentenceId": 135,
-    "chapterLabel": "5",
-    "w": 15,
-    "surface": "μιεροφαγίᾳ",
-    "suggest": "μιαροφαγίᾳ",
-    "note": "Vowel spelling.",
-    "batchId": "026_b0001"
-  },
-  {
-    "sentenceId": 152,
-    "chapterLabel": "6",
-    "w": 14,
-    "surface": "ἐξανίσταυτο",
-    "suggest": "ἐξανίστατο",
-    "note": "Malformed imperfect middle form.",
-    "batchId": "026_b0001"
-  },
-  {
-    "sentenceId": 155,
-    "chapterLabel": "6",
-    "w": 12,
-    "surface": "συνπαθείᾳ",
-    "suggest": "συμπαθείᾳ",
-    "note": "Assimilated prefix spelling.",
     "batchId": "026_b0001"
   },
   {
@@ -72,24 +18,6 @@
     "batchId": "026_b0001"
   },
   {
-    "sentenceId": 236,
-    "chapterLabel": "9",
-    "w": 8,
-    "surface": "μμστισταί",
-    "suggest": "μαστισταί",
-    "note": "Malformed noun for scourgers.",
-    "batchId": "026_b0001"
-  },
-  {
-    "sentenceId": 236,
-    "chapterLabel": "9",
-    "w": 15,
-    "surface": "χεῦρας",
-    "suggest": "χεῖρας",
-    "note": "Accusative plural of χείρ.",
-    "batchId": "026_b0001"
-  },
-  {
     "sentenceId": 239,
     "chapterLabel": "9",
     "w": 9,
@@ -99,66 +27,12 @@
     "batchId": "026_b0001"
   },
   {
-    "sentenceId": 240,
-    "chapterLabel": "9",
-    "w": 8,
-    "surface": "ἀπαλλαγὴς",
-    "suggest": "ἀπαλλαγῇς",
-    "note": "Subjunctive passive after ὅπως.",
-    "batchId": "026_b0001"
-  },
-  {
-    "sentenceId": 255,
-    "chapterLabel": "9",
-    "w": 4,
-    "surface": "μιερώτατε",
-    "suggest": "μιαρώτατε",
-    "note": "Vowel substitution.",
-    "batchId": "026_b0002"
-  },
-  {
     "sentenceId": 265,
     "chapterLabel": "10",
     "w": 8,
     "surface": "μιερώτατε",
     "suggest": "μιαρώτατε",
     "note": "Vowel substitution.",
-    "batchId": "026_b0002"
-  },
-  {
-    "sentenceId": 276,
-    "chapterLabel": "10",
-    "w": 7,
-    "surface": "ἡρῶν",
-    "suggest": "ἡμῶν",
-    "note": "Likely misread μ as ρ.",
-    "batchId": "026_b0002"
-  },
-  {
-    "sentenceId": 277,
-    "chapterLabel": "10",
-    "w": 5,
-    "surface": "τ",
-    "suggest": "τὰ",
-    "note": "Truncated article.",
-    "batchId": "026_b0002"
-  },
-  {
-    "sentenceId": 286,
-    "chapterLabel": "11",
-    "w": 9,
-    "surface": "τὸυ",
-    "suggest": "τὸν",
-    "note": "Invalid article ending.",
-    "batchId": "026_b0002"
-  },
-  {
-    "sentenceId": 288,
-    "chapterLabel": "11",
-    "w": 3,
-    "surface": "ὁλος",
-    "suggest": "ὅλος",
-    "note": "Missing accent.",
     "batchId": "026_b0002"
   },
   {
@@ -180,15 +54,6 @@
     "batchId": "026_b0002"
   },
   {
-    "sentenceId": 318,
-    "chapterLabel": "12",
-    "w": 14,
-    "surface": "αἰ",
-    "suggest": "αἳ",
-    "note": "Relative pronoun requires breathing and accent.",
-    "batchId": "026_b0002"
-  },
-  {
     "sentenceId": 348,
     "chapterLabel": "13",
     "w": 57,
@@ -207,48 +72,12 @@
     "batchId": "026_b0002"
   },
   {
-    "sentenceId": 352,
-    "chapterLabel": "13",
-    "w": 32,
-    "surface": "θαυάτου",
-    "suggest": "θανάτου",
-    "note": "Likely υ misread for ν.",
-    "batchId": "026_b0002"
-  },
-  {
-    "sentenceId": 384,
-    "chapterLabel": "15",
-    "w": 10,
-    "surface": "συνπάθειαν",
-    "suggest": "συμπάθειαν",
-    "note": "Expected nasal assimilation.",
-    "batchId": "026_b0003"
-  },
-  {
-    "sentenceId": 402,
-    "chapterLabel": "15",
-    "w": 19,
-    "surface": "ῆὺο",
-    "suggest": "ἡγεμόνας",
-    "note": "OCR is visibly corrupt, possibly a word introducing the votes.",
-    "batchId": "026_b0003"
-  },
-  {
     "sentenceId": 428,
     "chapterLabel": "16",
     "w": 4,
     "surface": "ὀφίλετε",
     "suggest": "ὀφείλετε",
     "note": "Standard spelling of ὀφείλω.",
-    "batchId": "026_b0003"
-  },
-  {
-    "sentenceId": 456,
-    "chapterLabel": "17",
-    "w": 18,
-    "surface": "ὄι",
-    "suggest": "ἣν",
-    "note": "Corrupt article or relative form before ἣν.",
     "batchId": "026_b0003"
   },
   {

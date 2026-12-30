@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T13:09Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T13:38Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -141,14 +141,15 @@ Updated 2026-12-30T13:09Z. Maximum 3 simultaneous workers; nested subagents disa
 | Fixes wave3 | `010`, `036`, `037`, `038`, `041` | **Done** (2026-12-30) | 219 automatic + 15 resolved repairs, incl. restored clauses in Ruth 2:2 and 4:22; 176 sentences retagged |
 | Fixes wave4 | `011`, `012`, `027` | **Done** (2026-12-30) | 1,517 reviewed or automatic repairs incl. restored 1 Kingdoms 4:22 and clauses lost by the scan; 1,205 sentences retagged |
 | Fixes wave5 | `001`, `002`, `003`, `004`, `005`, `006`, `008` | **Done** (2026-12-30) | 4,688 reviewed repairs in the Pentateuch, Joshua and Judges; changed sentences retagged, accent-only sentences kept their old tags |
-| 1. Remaining compiled-book fixes | `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035` | **Pending** | Resolved on disk, awaiting apply: `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `028`, `029`, `030`, `031`, `035`, `015`, `016`, `032`, `033`, `034` |
+| Fixes wave6 | `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026` | **Done** (2026-12-30) | Chronicles to 4 Maccabees corrected against Wong; changed sentences retagged, accent-only sentences kept their old tags |
+| 1. Remaining compiled-book fixes | `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035` | **Pending** | Resolved on disk, awaiting apply: `028`, `029`, `030`, `031`, `035`, `032`, `033`, `034` |
 | 2. Remaining base text, morphology, glosses | `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059` | **Pending** | Must ship before step 3 |
 | 3. Remaining syntax tagging | `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059` | **Pending** | `batch_words=2200` |
 
-- **Totals:** 40/57 books compiled, **475,470** words.
-- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **8,623,229** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
+- **Totals:** 40/57 books compiled, **475,541** words.
+- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **10,355,995** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
 <!-- swete-ledger:end -->
-- **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive `flash` workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
+- **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
 
 ### Last session (2026-12-29, Codex)
 - `gpt-6-luna` via Codex CLI. Cumulative usage over 151 slices including any in-progress retries = **21,435,178** tokens (no session cap). 177 retries, 64 fallbacks, 7445 new OCR flags.
@@ -189,90 +190,71 @@ See the progress table under "Active LXX assignments" above, then run `python3 -
 
 ### Cold-session restart prompt (agent-agnostic)
 
-Copy and paste the block below into any AI agent session to resume cleanly from whatever chunks and commits are on disk:
+Paste the block below into any AI agent session. The older session notes above are history: a new session does not need to read them.
 
 ````markdown
 Continue the LXX Swete correction and syntax tagging project in the GNTReader repository
-(`/Users/hutima/.gemini/antigravity/scratch/GNTReader`, branch `main`, commit and push straight to `origin/main`).
-Finish it through the final syntax tagging. Everything below uses ordinary shell commands, so any agent can do it.
+(`/Users/hutima/.gemini/antigravity/scratch/GNTReader`, branch `main`; commit and push straight to `origin/main`).
+Everything uses ordinary shell commands, so any agent can do it. You are the only lead agent.
 
-## Start
-1. Read `AGENTS.md`, "Active LXX assignments" in `docs/restart.md`, and all of `scripts/generate/swete_wave/README.md`.
-2. Run `git status -sb`, `git log -n 5 --oneline`, `python3 -B scripts/generate/swete_wave/wave.py status`.
-   Files on disk are authoritative. Uncommitted text, morphology or gloss changes belong to the OPEN WAVE shown by `status`:
-   finish that wave first and never discard them. Work in flight is in `.generate-cache/` on this Mac only (not in git).
-   Never delete it, never restart `resume_luna.py`, and run one lead agent at a time.
+## Start (read only this much; do not explore the rest of the repository)
+1. Read `AGENTS.md` and all of `scripts/generate/swete_wave/README.md`.
+2. Run `git status -sb`, `git log -n 5 --oneline` and `python3 -B scripts/generate/swete_wave/wave.py status`.
+   Files on disk are authoritative. Uncommitted text, morphology or gloss changes are an open wave: finish it, never discard it.
+   Work in flight is in `.generate-cache/`, on this Mac only (not in git). Never delete it. Never run `resume_luna.py`.
 
-## State when this prompt was last updated (2026-12-30; `wave.py status` is authoritative)
-- Pushed: waves 2-4 (`010`-`014`, `027`, `036`-`038`, `041`).
-- OPEN, uncommitted, on this Mac: `wave5` = `001 002 003 004 005 006 008`. Text applied and checked for losses. Tags are
-  answered and checked for all of `001` and `002`, and `003` b0, b1, b4. `wave.py reuse` has been run (`_r0000` batches hold reused tags).
-  Still to tag, 23 batches: `003` c0-c1, `004` c0-c5, `005` c0-c5, `006` c0-c4, `008` c0-c3.
-  Batch folder: `.generate-cache/lxx-syntax/swete-wave-backup/wave5/work`. No workers were left running.
-- Edit reviews are answered for `015`-`026`, `028`-`035`, `043`-`046`, `048`-`059`. `015`-`035` and `043`-`059` were audited once and
-  corrected; they still need `review.py finish`. `042` and `047` have a plan
-  file but no review batches yet: run `review.py prep`, `gaps` and `stray` on them as the README describes.
+## State (2026-12-30; `wave.py status` is authoritative)
+- Pushed: waves 2-6 = `001`-`006`, `008`, `010`-`027`, `036`-`038`, `041`. 40/57 books compiled.
+- `028`-`035`: every edit is reviewed, `review.py finish` has run and the plans are cleaned. No wave started.
+- `042`-`044`, `046`-`059`: edits reviewed and `review.py finish` run. Nothing applied yet.
+- `.generate-cache/lxx-syntax/pending-patches.json` holds about 310 small ready fixes, most of them for shipped books.
 
-## Steps, in this order
-A. OPEN WAVE, if any: get missing tag batches answered, run `wave.py check`, `tag_lint.py` AND `tag_compare.py` on each, `wave.py finish`, then "Ship" below.
-   Its text has already passed `losses.py`. Later text fixes go through `patch.py`, then `wave.py resume WAVE WORK...`; note that `resume`
-   rewrites the `_b` batches, so finish all text fixes first and run `wave.py reuse` once, last, before tagging.
-B. Finish edit reviews that `status` lists as missing (`*_vs`, `*_vg`, `*_vNN`). Then for each book:
-   `review.py audit` every batch and read each line, correct verdicts with `review.py fix` / `hand`, then `review.py finish`.
-C. Compiled books, as waves of about 3-7 books:
-   1. `001 002 003 004 005 006 008`
-   2. `015`-`026`
-   3. `028`-`035`, with Wisdom (`033`) 3:4b-3:17 restored: correct 3:4 and add 3:5-3:17 through `verseInsertions`
-   4. Catch-up: `010`-`014`, `027`, `036`-`038`, `041`. Run `review.py stray` on them, repair the damaged chapter openings
-      listed under "Known follow-ups" in the README, and apply OCR flags the taggers raised if Wong confirms them.
-      Also run `tag_lint.py` on the wave 2-4 retagged sentences and correct real mistakes (waves 2-4 shipped before that check existed).
-   Each wave: `wave.py start` -> `losses.py` (fix every real loss before tagging) -> `wave.py reuse` -> workers tag -> `wave.py check` + `tag_lint.py` + `tag_compare.py` -> `wave.py finish` -> Ship.
-D. Base text, morphology and glosses for every uncompiled book: `042 043 044 046 047 048 049 050 051 052 053 054 055 056 057 058 059`.
-   Same review steps and `wave.py start`; no tagging happens yet. Ship all of them (ledger kind `base`) before step E.
-E. Syntax for those same books: `wave.py tagprep WORK...` (2,200-word batches) -> workers tag `.generate-cache/lxx-syntax/tag-work/`
-   -> `wave.py taginstall`, then compile and collect OCR flags as the README's "New books" section says -> Ship (ledger kind `syntax`).
-F. Done when `status` shows nothing open, the progress table shows 57/57 books compiled, `verify.sh` is green and everything is pushed.
+## Steps, in order (tools in `scripts/generate/swete_wave/`)
+A. Wave 7 = `028`-`035`:
+   1. `scan.py --plan` and `doubles.py --plan` on the eight books. Expect only damage that `pending-patches.json` already covers, and the
+      genuine refrain in `028` 14:20/14:24.
+   2. `wave.py start wave7 028 029 030 031 032 033 034 035`, then `npm run typecheck`.
+   3. Restore Wisdom 3:5-3:17, absent from our source. In the `033` entry of `src/io/lxxManifest.ts` add
+      `verseInsertions: [{ after: '3:4', before: '3:18', verses: [{ label: '5', text: '...' }, ...] }]`, as the `011` entry does for 4:22.
+      The text is Wong's: `wit.py 033/3:5` and so on. 3:4 itself is already corrected in the plan. Credit it in `docs/data-sources-and-licenses.md`.
+   4. `pending.py 028 029 030 031 032 033 034 035`, `patch.py --punct` per book, then ONE `wave.py resume wave7 ...`.
+   5. `losses.py`, `scan.py`, `doubles.py`. Fix every real loss now, not after tagging.
+   6. `wave.py reuse wave7 ...` once. Workers tag the `_c` batches. Check each one, then `wave.py finish wave7 ...` and Ship.
+B. Catch-up wave on shipped books: the README's "Known follow-ups". Mostly `pending.py` and `reuse`; retag only the sentences those lists name.
+C. Base text, morphology and glosses for `042 043 044 046`-`059`: `wave.py start`, `pending.py`, the text checks. No tagging. Ship (ledger kind `base`).
+D. Syntax for those books: `wave.py tagprep` -> workers -> checks -> `wave.py taginstall` -> README "New books" -> Ship (ledger kind `syntax`).
+   About 123,000 words in 2,200-word batches: roughly 56 batches, 4-5 million worker tokens. Spread it over several usage windows.
+E. Done when `status` shows nothing open, 57/57 books are compiled, `verify.sh` is green and everything is pushed.
 
-Ship: bump `CORPUS_CACHE` in `src/sw.ts`, run `ledger.py`, run `verify.sh` (must end `ALL GREEN`), commit named files, push.
+Ship = bump `CORPUS_CACHE` in `src/sw.ts`, run `ledger.py`, run `verify.sh` (must end `ALL GREEN`), commit named files, push.
 Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, `__pycache__` or witness text dumps.
 
-## Workers
-- Be a thin orchestrator. Use your runtime's inexpensive capable model with the briefs in `scripts/generate/swete_wave/`
-  (`review-brief.md`, `tag-brief.md`). At most 3 workers at once in total, no nested workers. Count running workers before each launch.
-- About 3 tag batches or 4 review batches per worker. A tagging worker takes about 15-20 minutes. Check its output yourself with `wave.py check`
-  (counts tags only) and `tag_lint.py` (finds predicates tagged as subjects), and read what the lint still lists: workers call real mistakes genuine.
-- Record tokens with `ledger.py` after each return. Never invent a number; omit it if your runtime gives none.
+## Cost comes first
+- Tagging is almost the whole cost, about 80,000 worker tokens a batch. The text must be final before any batch is tagged.
+  `wave.py reuse` and `tagprep` refuse to run on damaged text: fix the text, do not override them.
+- Never repeat a finished step: no `review.py prep` or `finish` on these books, no second `wave.py reuse`, no retagging of a batch that passes.
+- Correct a few wrong sentences yourself with `settag.py`. Do not send a batch back for them.
+- Keep tool output short. Do not read whole prompt files, data files or worker logs.
 
-## Lessons that cost time
-- Workers place words badly in free-form edits. Use the aligned `review.py` method, not `resolve.py`.
-- Workers reject too many insertions. Wong transcribes the same edition, so a word it has and we lack is normally a word our scan lost.
-  Wong also has its own misprints: use `review.py fix BATCH set N TEXT` to accept an edit with the typo corrected.
-- Tagging mistakes that pass `wave.py check`: the predicate of "these are the generations of X" tagged `s` instead of `p`, and
-  indirect objects tagged `adv`. `tag_compare.py` prints old and new tags side by side; `--restore` puts better old tags back.
-- When you correct tags by position, print word[tag] afterwards and read it: off-by-one edits still pass the count check.
-- A worker's report is a claim, not proof. One said no script made its tags when it had filled runs by code. Run the checks yourself.
-- Workers running together share a scratch folder: file names there must carry the full batch name, or one book's tags land in another's file.
-- DECIDED by the user (2026-12-30): keep a sentence's old tags when only accents or capitals changed and its letters, punctuation and grammar
-  data are all the same; retag every other changed sentence. `wave.py reuse WAVE WORK...` does exactly this. Do not loosen the test: most
-  accent fixes also change the grammar data (`ὀγδόη` subject -> `ὀγδόῃ` dative). It saves about 5-10% of the words, not more.
-- Verse numbers differ between the TEI and Wong. A clause may sit in the neighbouring verse: never delete it unless `audit` shows it
-  survives nearby, and never insert it twice (`DUP`). `losses.py` is the final guard, ignoring verse numbers.
-- Do not run `review.py prep` again on a book under review: it deletes that book's batches.
-- After `wave.py start`, run the type check at once. The manifest writer can misplace or repeat settings in entries that have `verseInsertions`.
-- Tests with hard-coded snippets of a corrected verse may need updating to the corrected text. Never weaken a test to pass it.
-- Psalm and ode titles already exist as headings in the TEI. Parenthesised numbers such as `(13)` are the edition's own numbering. Keep both.
-- Preserve the `010` Ruth 1:2 regression and the `010` (4 chunks) and `041` (2 chunks) pilot batch boundaries.
+## Orchestration (details in the README)
+- You plan, run tools and check. Workers tag, on the cheapest model that passes the checks, with `tag-brief.md` and a short prompt.
+- At most 3 workers at once in total, none nested, about 3 tag batches each. Do not poll them.
+- A worker's report is a claim, not proof. Run `wave.py check`, `tag_lint.py` and `tag_compare.py` on every batch and read what they flag.
+- Record the token counts your runtime reports with `ledger.py`. Never invent one; leave it out if there is none.
 
-## Sources
-Wong first, Jasinski second. Third source: only when those two cannot settle an uncertain reading, check another online LXX text or an
-English translation as a tiebreaker between readings that fit the damaged Swete text, and name it in the commit. Never replace a sound
-Swete reading with another edition's. Credit restored verses in `docs/data-sources-and-licenses.md`. Skip PDF scans and separate OCR review.
+## Rules
+- Decided by the user: keep old tags only when just accents or capitals changed and letters, punctuation and grammar data all match
+  (`wave.py reuse` does this). Retag every other changed sentence.
+- Wong first, Jasinski second. Another online LXX or an English translation only to break a tie those two cannot settle; name it in the
+  commit. Never replace a sound Swete reading. Credit restored verses in `docs/data-sources-and-licenses.md`.
+- A word Wong has and we lack is normally one our scan lost, but Wong has misprints too. Verse numbers can differ: check the
+  neighbouring verses before deleting or inserting.
+- Never weaken a test to make it pass. Preserve the `010` Ruth 1:2 regression and the `010` (4 chunks) and `041` (2 chunks) batch boundaries.
 
 ## Budget and handover
-Watch your usage limit if your runtime shows it. Near 80%, start only workers that will finish before 90%. At about 90%, start nothing new,
-let running workers finish or stop them (answered batches are kept), record tokens, update the docs, commit only a finished and green wave,
-and leave any open wave on disk. Keep `AGENTS.md` and `docs/restart.md` current and free of runtime-specific instructions,
-because the user switches between Claude, ChatGPT and Gemini. Then give the user this prompt again with the current state filled in.
+Check the usage limit before each launch, if your runtime shows it. Near 80%, start only workers that will finish before 90%. At about 90%,
+start nothing new, record tokens, update `AGENTS.md` and `docs/restart.md`, commit only a finished and green wave, leave any open wave on disk,
+and give the user this prompt again with the current state filled in. Keep all notes free of instructions tied to one AI tool.
 ````
 
 ## Open issues

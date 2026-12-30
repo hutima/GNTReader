@@ -9,30 +9,12 @@
     "batchId": "024_b0000"
   },
   {
-    "sentenceId": 63,
-    "chapterLabel": "2",
-    "w": 42,
-    "surface": "ὡφέλειαν",
-    "suggest": "ὠφέλειαν",
-    "note": "Incorrect initial breathing.",
-    "batchId": "024_b0000"
-  },
-  {
     "sentenceId": 68,
     "chapterLabel": "2",
     "w": 13,
     "surface": "ἐνκαινίζειν",
     "suggest": "ἐγκαινίζειν",
     "note": "Incorrect prefix spelling.",
-    "batchId": "024_b0000"
-  },
-  {
-    "sentenceId": 73,
-    "chapterLabel": "3",
-    "w": 16,
-    "surface": "Ὀνείον",
-    "suggest": "Ὀνείου",
-    "note": "Genitive of Ὀνίας required by context.",
     "batchId": "024_b0000"
   },
   {
@@ -63,39 +45,12 @@
     "batchId": "024_b0001"
   },
   {
-    "sentenceId": 205,
-    "chapterLabel": "6",
-    "w": 7,
-    "surface": "κώμαον",
-    "suggest": "κώμων",
-    "note": "Likely corruption of the genitive plural coordinated with ἀσωτίας.",
-    "batchId": "024_b0001"
-  },
-  {
-    "sentenceId": 215,
-    "chapterLabel": "6",
-    "w": 22,
-    "surface": "παιδίαν",
-    "suggest": "παιδείαν",
-    "note": "Context requires instruction or discipline.",
-    "batchId": "024_b0002"
-  },
-  {
     "sentenceId": 220,
     "chapterLabel": "6",
     "w": 6,
     "surface": "ἐνκαταλείπει",
     "suggest": "ἐγκαταλείπει",
     "note": "Assimilation before κ.",
-    "batchId": "024_b0002"
-  },
-  {
-    "sentenceId": 237,
-    "chapterLabel": "7",
-    "w": 11,
-    "surface": "ἔνπνουν",
-    "suggest": "ἔμπνουν",
-    "note": "Assimilated spelling of ἔμπνους.",
     "batchId": "024_b0002"
   },
   {
@@ -106,33 +61,6 @@
     "suggest": "συγκλειόμενοι",
     "note": "Assimilation before κ.",
     "batchId": "024_b0002"
-  },
-  {
-    "sentenceId": 324,
-    "chapterLabel": "9",
-    "w": 5,
-    "surface": "Πολυάνδροιν",
-    "suggest": "πολυάνδρου",
-    "note": "Likely corrupt form of the predicate adjective describing Jerusalem.",
-    "batchId": "024_b0003"
-  },
-  {
-    "sentenceId": 346,
-    "chapterLabel": "9",
-    "w": 7,
-    "surface": "συωσταθένται",
-    "suggest": "συσταθέντα",
-    "note": "Likely corrupt participial form.",
-    "batchId": "024_b0003"
-  },
-  {
-    "sentenceId": 353,
-    "chapterLabel": "10",
-    "w": 53,
-    "surface": "οὐτοῦ",
-    "suggest": "αὐτοῦ",
-    "note": "Likely misread initial breathing/vowel in the demonstrative phrase.",
-    "batchId": "024_b0003"
   },
   {
     "sentenceId": 361,
@@ -150,15 +78,6 @@
     "surface": "εὐγενναίσας",
     "suggest": "εὐγενίσας",
     "note": "Unusual form and accentuation; possible OCR corruption.",
-    "batchId": "024_b0003"
-  },
-  {
-    "sentenceId": 365,
-    "chapterLabel": "10",
-    "w": 5,
-    "surface": "ἐνκρατεῖς",
-    "suggest": "ἐγκρατεῖς",
-    "note": "Expected assimilated spelling.",
     "batchId": "024_b0003"
   },
   {

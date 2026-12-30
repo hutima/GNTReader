@@ -15,13 +15,15 @@ These instructions apply to every agent runtime. The user switches between Claud
 - **Resume:** run `python3 -B scripts/generate/swete_wave/wave.py status`, then follow `scripts/generate/swete_wave/README.md`.
 - **Details and history:** `docs/restart.md`, LXX section. Machine-readable progress: `scripts/generate/lxx-syntax-progress.json`.
 - **Limits:** one orchestrating agent, at most 3 workers in total, no nested workers.
+- **Cost:** the user has asked for no unnecessary rework. Tagging is nearly the whole cost (about 80,000 tokens a batch), so finish and check the text first,
+  use the cheapest worker model that passes the checks, never repeat a finished step, and correct single sentences instead of redoing batches.
 - **Push:** the user has asked for each verified LXX wave to be committed and pushed to `origin/main`.
 - **Status below is generated** by `scripts/generate/swete_wave/ledger.py`. Do not edit it by hand.
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T13:09Z. 40/57 LXX books compiled (475,470 words).
+Updated 2026-12-30T13:38Z. 40/57 LXX books compiled (475,541 words).
 
-1. Compiled books still needing text fixes: `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035`
+1. Compiled books still needing text fixes: `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035`
 2. Base text, morphology and gloss fixes pending: `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059`
 3. Syntax tagging pending: `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059`
 <!-- swete-ledger:end -->

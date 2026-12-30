@@ -7325,7 +7325,7 @@
     ],
     "token_cap": null,
     "tokens_spent": 30406955,
-    "status": "40/57 books compiled (475,470 words). Next: (1) fix compiled works 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 028, 029, 030, 031, 032, 033, 034, 035; (2) base text/morph/glosses for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059; (3) syntax tagging for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059",
+    "status": "40/57 books compiled (475,541 words). Next: (1) fix compiled works 028, 029, 030, 031, 032, 033, 034, 035; (2) base text/morph/glosses for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059; (3) syntax tagging for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -7333,7 +7333,7 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-30T13:09Z",
+    "updated_utc": "2026-12-30T13:38Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
       "swete": "See swete.next and swete.waves."
@@ -8392,63 +8392,63 @@
     {
       "work": "015",
       "name": "1 Chronicles",
-      "words": 15943,
+      "words": 15960,
       "batches": 8,
       "ocr_review": "reviewed"
     },
     {
       "work": "016",
       "name": "2 Chronicles",
-      "words": 21047,
+      "words": 21058,
       "batches": 11,
       "ocr_review": "reviewed"
     },
     {
       "work": "017",
       "name": "1 Esdras",
-      "words": 8807,
+      "words": 8799,
       "batches": 5,
       "ocr_review": "reviewed"
     },
     {
       "work": "018",
       "name": "2 Esdras",
-      "words": 12666,
+      "words": 12668,
       "batches": 7,
       "ocr_review": "reviewed"
     },
     {
       "work": "019",
       "name": "Esther",
-      "words": 5832,
+      "words": 5833,
       "batches": 3,
       "ocr_review": "reviewed"
     },
     {
       "work": "020",
       "name": "Judith",
-      "words": 9078,
+      "words": 9097,
       "batches": 5,
       "ocr_review": "reviewed"
     },
     {
       "work": "021",
       "name": "Tobit",
-      "words": 5448,
+      "words": 5449,
       "batches": 3,
       "ocr_review": "reviewed"
     },
     {
       "work": "022",
       "name": "Tobit (Sinaiticus)",
-      "words": 7230,
+      "words": 7232,
       "batches": 4,
       "ocr_review": "reviewed"
     },
     {
       "work": "023",
       "name": "1 Maccabees",
-      "words": 18295,
+      "words": 18294,
       "batches": 9,
       "ocr_review": "reviewed"
     },
@@ -8462,14 +8462,14 @@
     {
       "work": "025",
       "name": "3 Maccabees",
-      "words": 5060,
+      "words": 5071,
       "batches": 3,
       "ocr_review": "reviewed"
     },
     {
       "work": "026",
       "name": "4 Maccabees",
-      "words": 7878,
+      "words": 7894,
       "batches": 4,
       "ocr_review": "reviewed"
     },
@@ -8847,7 +8847,7 @@
       }
     },
     "comparison": "012 (23:30) and 027 (118:28-35 + relabels 118:131/118:133) inserted, regenerated, selectively retagged (1+12 sentences, 1111+3310 reused), repacked, compiled and verified (40/57 compiled, 472,745 words). Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging. Bible Hub checks covered six target references across six pages, not full collation. Haggai 2:1 date spans a different boundary in Bible Hub. Preserve reader numbering. Joel had three fallback sentences. All three new books passed tests. Local insert.py and target.py are unrun drafts. Review first, including source attribution, actual HTML reftext markers and tests. Keep insertions pending until validated.",
-    "next": "(1) fix compiled works 015, 016, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 028, 029, 030, 031, 032, 033, 034, 035; (2) base text/morph/glosses for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059; (3) syntax tagging for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059",
+    "next": "(1) fix compiled works 028, 029, 030, 031, 032, 033, 034, 035; (2) base text/morph/glosses for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059; (3) syntax tagging for 042, 043, 044, 046, 047, 048, 049, 050, 051, 052, 053, 054, 055, 056, 057, 058, 059",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -9344,23 +9344,11 @@
     },
     "workflow_tokens_total": 2819982,
     "resolved_ready_works": [
-      "017",
-      "018",
-      "019",
-      "020",
-      "021",
-      "022",
-      "023",
-      "024",
-      "025",
-      "026",
       "028",
       "029",
       "030",
       "031",
       "035",
-      "015",
-      "016",
       "032",
       "033",
       "034"
@@ -9383,6 +9371,18 @@
       "012",
       "013",
       "014",
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024",
+      "025",
+      "026",
       "027",
       "036",
       "037",
@@ -9517,6 +9517,76 @@
             "batches": 9
           }
         }
+      },
+      {
+        "wave": "wave6",
+        "kind": "fix",
+        "works": [
+          "015",
+          "016",
+          "017",
+          "018",
+          "019",
+          "020",
+          "021",
+          "022",
+          "023",
+          "024",
+          "025",
+          "026"
+        ],
+        "note": "Chronicles to 4 Maccabees corrected against Wong; changed sentences retagged, accent-only sentences kept their old tags",
+        "completed_utc": "2026-12-30T13:37Z",
+        "stats": {
+          "015": {
+            "words": 15960,
+            "batches": 8
+          },
+          "016": {
+            "words": 21058,
+            "batches": 11
+          },
+          "017": {
+            "words": 8799,
+            "batches": 5
+          },
+          "018": {
+            "words": 12668,
+            "batches": 7
+          },
+          "019": {
+            "words": 5833,
+            "batches": 3
+          },
+          "020": {
+            "words": 9097,
+            "batches": 5
+          },
+          "021": {
+            "words": 5449,
+            "batches": 3
+          },
+          "022": {
+            "words": 7232,
+            "batches": 4
+          },
+          "023": {
+            "words": 18294,
+            "batches": 9
+          },
+          "024": {
+            "words": 11850,
+            "batches": 6
+          },
+          "025": {
+            "words": 5071,
+            "batches": 3
+          },
+          "026": {
+            "words": 7894,
+            "batches": 4
+          }
+        }
       }
     ],
     "worker_tokens": {
@@ -9560,7 +9630,15 @@
       "tag_wave5_006_c0_c2": 254292,
       "tag_wave5_005_c3_c5": 231307,
       "tag_wave5_006_c3_c4_008_c0": 193016,
-      "tag_wave5_008_c1_c2": 191884
+      "tag_wave5_008_c1_c2": 191884,
+      "tag_wave6_015_c0_c2": 256105,
+      "tag_wave6_015_c3_016_c0_c1": 258388,
+      "tag_wave6_016_c2_c4": 237137,
+      "tag_wave6_021_022_023_c0": 170040,
+      "tag_wave6_017_c0_018_c0_c1": 215214,
+      "tag_wave6_019_c0_020_c0_c1": 235938,
+      "tag_wave6_026_c0": 158379,
+      "tag_wave6_023_c1_024_c0_025_c0": 201565
     }
   }
 }

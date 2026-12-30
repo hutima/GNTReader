@@ -10,6 +10,7 @@ finish WAVE WORK...   merge tags, repack, compile, OCR flags, verify against the
                       (--reviewed-pilot-boundaries: 010/041 cuts whose flanking sentences were respelled, after checking them)
 tagprep WORK...       write prompts for untagged batches of new books (.generate-cache/lxx-syntax/tag-work)
 taginstall WORK...    install validated outputs as checkpoints, compile, flags, verify
+                      (reuse and tagprep first run scan.py and doubles.py and stop on damage; --text-checked overrides after reading the list)
 status                report unfinished waves and batches from disk
 """
 import json,subprocess,sys,shutil,re
@@ -40,8 +41,16 @@ def regen(works,wave):
     if wave: print(run('python3','-B',str(S/'reanchor.py'),wave,*works))
     print(run('npm','run','-s','generate:lxx','--',*works)); print(run('npm','run','-s','generate:lxx-glosses').splitlines()[-1])
     run('npm','run','-s','generate:lxx-syntax:extract','--',*works)
+def gate(works):
+    """Tagging is the expensive step: refuse to write tag work while the text still has known kinds of damage."""
+    sys.path.insert(0,str(S)); av=sys.argv; sys.argv=['x']; import scan,doubles; sys.argv=av; bad=[]
+    for w in works:
+        d=J(C/'swete'/f'{w}.json'); bad+=[f'{w} {v} {n}: {c}' for v,n,c in scan.blocking(d['base'])]; dl=doubles.doubles(d,d['base'])
+        bad+=[f'{w} {x[0]} repeats {x[1]}' for x in dl if doubles.lettered(x) or x[2]>=60]
+        pend=C/'pending-patches.json'; bad+=[f'{w} {x[1]} waits in pending-patches.json' for x in (J(pend) if pend.exists() else []) if x[0]==w]
+    if bad and not checked: print(*bad,sep='\n'); sys.exit(f'{len(bad)} text problems. Fix them (patch.py, pending.py), resume, and try again; add --text-checked only after reading every line above.')
 def wd(w): return C/'swete-wave-backup'/w
-reviewed='--reviewed-pilot-boundaries' in sys.argv; cmd,*a=[x for x in sys.argv[1:] if x!='--reviewed-pilot-boundaries']
+reviewed='--reviewed-pilot-boundaries' in sys.argv; checked='--text-checked' in sys.argv; cmd,*a=[x for x in sys.argv[1:] if x not in('--reviewed-pilot-boundaries','--text-checked')]
 if cmd in('start','resume'):
     wave,*works=a
     if cmd=='start': s=json.loads(run('python3','-B',str(S/'apply_wave.py'),'--wave',wave,'--works',*works))
@@ -57,7 +66,7 @@ if cmd in('start','resume'):
             prompts(wd(wave)/'work',bs)
 elif cmd=='reuse':
     import swete_retag as RT, unicodedata as ud
-    wave,*works=a; B=wd(wave); O=B/'.generate-cache/lxx-syntax'
+    wave,*works=a; B=wd(wave); O=B/'.generate-cache/lxx-syntax'; gate(works)
     letters=lambda t:''.join(c for c in ud.normalize('NFD',t.lower()) if c.isalpha()).replace('ς','σ')
     key=lambda q:tuple((z['verseKey'],letters(z['surface'])) for z in q['words'])
     def same(o,n):   # same punctuation and grammar data; a respelled word without grammar data is never safe
@@ -126,6 +135,7 @@ elif cmd=='status':
             by.setdefault(b[:3],[]).append((b,(d/f'{b}.out.json').exists()))
         for w,x in by.items(): print(label,w,'done',sum(o for _,o in x),'of',len(x),'| missing:',*([b for b,o in x if not o] or [{'REVIEW':'none, run review.py finish','RESOLVE':'none, run resolve.py finish','TAG':'none, run taginstall'}[label]]))
 elif cmd=='tagprep':
+    gate(a)
     for w in a: prompts(C/'tag-work',[b for b in W['pack_batches'](J(C/'extracted'/f'{w}.json')) if not (C/'chunks'/w/f"{b['batchId']}.json").exists()])
 elif cmd=='taginstall':
     for w in a:

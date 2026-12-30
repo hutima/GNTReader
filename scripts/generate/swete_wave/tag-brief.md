@@ -11,6 +11,10 @@ You were given a directory D and a list of batches. For each batch B, in order:
 
 Common mistake: the predicate of a "to be" or verbless clause is `p`, never `s`. Only what the clause is about is `s`.
   Αὗται[1s] δὲ[-] αἱ[1p] γενέσεις[1p] Ἠσαύ[1p]      ἐσμεν[1vc] οἰκέται[1p]      Ἐλιφάς[1s] υἱὸς[1p] Ἀδὰ[1p]
+In a question the question word is `p`: τίς[1p] ὁ[1s] Δαυείδ[1s]      τί[1p] τοῦτο[1s]      A name given to someone is `p`: ὄνομα[1s] αὐτῷ[1io] Ἰὼβ[1p]
+In a genealogy the heading is `s` and the names are `p`: υἱοὶ[1s] Λευεί[1s] Γεδσών[1p] Καὰθ[1p] καὶ[1p] Μαραρεί[1p]. A list of names alone, its heading in the sentence before, is all `s`.
+A clause without a verb still has a predicate when it says something about its subject: ἡ[1s] χεὶρ[1s] μου[1s] μετὰ[1p] σοῦ[1p]
+An accusative is never `s` unless it is the subject of an infinitive. In a list whose verb is left out it is `o`: κριοὺς[1o] πέντε[1o]
 A dative of the person something is given, said or belongs to is `io`, not `adv`.
 
 Other workers run at the same time. If you save scratch parts, put the FULL batch name (e.g. 002_wave5_b0003) in every

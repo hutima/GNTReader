@@ -18,16 +18,27 @@ python3 -B scripts/generate/swete_wave/wave.py status
 Uncommitted changes in `src/io/lxxManifest.ts` or `public/lxx-morph/` belong to the open wave. Do not discard them:
 finish that wave. Run only one orchestrating agent at a time, and at most 3 workers in total, with no nested workers.
 
-## Workers
+## Orchestration
 
-Give a worker the brief and its batch names. Use an inexpensive capable model.
+One lead agent plans, runs the tools and checks. Workers only tag or judge. This works the same in every runtime.
 
-- Text differences: `review-brief.md`, batches such as `012_v00` (up to 4 per worker). Code aligns each verse with Wong and
-  places the edits. The worker only accepts or rejects them. (`resolve.py` / `resolve-brief.md` is the older free-form
-  method. Workers misplaced words with it, so do not start new books with it.)
-- Syntax tags: `tag-brief.md`, a directory D and batches such as `010_wave3_b0000` (about 2-4 per worker).
+- The lead stays thin. It never tags a whole batch itself and never reads whole batches, prompt files or worker logs: it reads what
+  `wave.py check`, `tag_lint.py` and `tag_compare.py` print, cut to a few hundred characters a line.
+- Workers use the cheapest model that passes those checks. Do not use the lead's own model for tagging if a cheaper one is available.
+- At most 3 workers in total, none nested. Give each about 3 tag batches or 4 review batches: start-up cost is paid once per worker.
+  No two workers get the same batch. List the running workers before each launch.
+- The whole worker prompt is: the repository root, "read and follow" the brief, the directory D, the batch names in order, "no other agents, no git,
+  no script may choose tags". The brief holds the rest. Do not paste Greek text, the README or project history into it.
+- When a worker returns: run the three checks, correct single sentences with `settag.py D/BATCH ID "1s*3 1v"`, note its token count,
+  then give the next group to a new worker. Do not poll a running worker.
+- A runtime without workers does the same job one batch at a time, in a fresh context per group of batches if it can.
+- A runtime without file tools can be given `BATCH.prompt.txt` as the whole prompt. Save its JSON answer as `BATCH.out.json`.
 
-A runtime without file tools can be given `BATCH.prompt.txt` as the whole prompt. Save its JSON answer as `BATCH.out.json`.
+Briefs: `review-brief.md` for text differences (batches such as `012_v00`; code aligns each verse with Wong and places the edits, the worker only
+accepts or rejects), `tag-brief.md` for syntax tags (a directory D and batches such as `010_wave3_c0000`). `resolve.py` / `resolve-brief.md` is the
+older free-form method. Workers misplaced words with it, so do not start new books with it.
+
+Helpers: `wit.py WORK/VERSE` prints a verse beside both witnesses, `show.py D WORK REGEX` prints tagged sentences, `settag.py` corrects one.
 
 ## A text-fix wave (compiled books)
 
@@ -74,6 +85,23 @@ Tests with hard-coded snippets of a corrected verse may need the full source ver
 Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render only, and
 `'{"resolved":["012"],"tokens":{...}}'` after resolving a book. Stage named files only, commit, and push to `origin/main`.
 
+## Avoid paying twice
+
+Tagging costs about 70,000-85,000 worker tokens per batch. Everything else is nearly free, so the text must be final first. Before launching workers,
+multiply the batches by 80,000 and compare that with what is left of the usage limit. Work in this order:
+
+1. Before `wave.py start`: `review.py finish`, `attest.py WORK`, `scan.py --plan WORK`, `doubles.py --plan WORK`. Read every line, including the
+   verse as it will stand, against Wong. Edits not yet applied are removed from `WORK-resolved.json`, not undone later.
+2. After `start`: `pending.py WORK...`, `patch.py`, one `resume`, then `losses.py`, `scan.py`, `doubles.py` again.
+3. `wave.py reuse` (or `tagprep`) runs `scan.py` and `doubles.py` itself and refuses to write tag work while damage remains.
+4. Workers get batches only after that. Read `tag_lint.py` on each returned batch and correct single sentences yourself. Do not
+   send a batch back for a handful of mistakes, and never have a whole batch redone that agrees 85% or more with the old tags.
+5. Text damage found after tagging goes to `pending-patches.json` for the next wave with that book, unless it changes words.
+6. Wong prints lettered verses (36:4a) inside the main verse. If our text has the lettered verse, reject the insertion.
+7. Run a tool on one book before running it on twelve, and copy `swete-plans/` before any `finish`.
+8. Do not redo finished steps. `review.py finish` has been run for every remaining book, `wave.py reuse` runs once per wave, and an answered
+   batch that prints OK is never tagged again. `wave.py status` shows what is really missing.
+
 ## New books
 
 1. Base text: `review.py`, then `wave.py start` (no tagging happens for books without checkpoints), ledger kind `base`.
@@ -89,14 +117,20 @@ Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render onl
 
 ## Known follow-ups
 
+- Catch-up wave, tags: `old_tag_audit.py` finds sentences whose old tags are implausible although their text never changed (about 600 of 28,490 on
+  2026-12-30, mostly `024`-`026`, `033`, parts of `001`, `002`, `016`). Retag only those sentences, never whole books. Also correct the
+  clear mistakes `tag_lint.py` shows in the wave 3-4 tags (`τίς ὁ Δαυείδ` all `s`, `ὄνομα τῷ ἑνὶ Βαανά` all `s`).
+- Catch-up wave, text: about 290 fixes for shipped books wait in `pending-patches.json`; they include the damaged chapter openings of
+  `011`, `013` and `014`. By hand: add `011` 8:22 from Wong with `verseInsertions` (it was fused into 8:21, which its patch cuts back);
+  `013` 14:1 holds only the chapter numeral `XIV` (Swete has no 14:1-20 there).
+
 - `.generate-cache/lxx-syntax/pending-patches.json` lists `[work, verse, before, after]` fixes found while checking reviewed books.
   Apply each with `patch.py` right after `wave.py start` for that book, then `wave.py resume`.
 - Mechanical scan damage left in waves 2-5, for the catch-up wave: capitals inside words (`ἸωσὴΦ`), final sigma inside words (`προςώπου`),
   medial sigma at word end (`ὄροσ`), doubled punctuation (`,.`). No letters change, so `wave.py reuse` keeps the tags.
 - A work without `morphologyRevision` is cached on readers' devices as `v2`. `apply_wave.py` therefore starts at 3. Never set 1 or 2 by hand on such a work.
 
-- Catch-up wave for works applied before `stray` existed: `010`-`014`, `027`, `036`-`038`, `041`. Run `stray` on them and repair
-  the damaged chapter openings: `011` 8:21 and doubled punctuation in 4:21; `013` 5:17-6:1, 14:1, 14:31, 15:34, 16:1; `014` 7:1, 19:1, 22:20-23:1, 23:37-24:1, 24:20-25:1.
+- Catch-up wave for works applied before `stray` existed: run `review.py stray` on `010`-`014`, `027`, `036`-`038`, `041`.
 - `033` 3:4b-3:17 is absent from the TEI: correct 3:4 and add 3:5-3:17 from Wong with `verseInsertions`, as `011` 4:22 does.
 - Restore the earlier, better tags for `011` 30:27 (S1250, dative list is `io`) and `012` 4:2 (S149): only accents had changed there.
   The old tags are in `swete-wave-backup/wave4/.generate-cache/lxx-syntax/chunks/`.
