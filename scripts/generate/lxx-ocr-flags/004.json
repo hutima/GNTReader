@@ -1672,5 +1672,401 @@
     "suggest": "ἐγκαθήμενος",
     "note": "Incorrect nasal assimilation.",
     "batchId": "004_b0004"
+  },
+  {
+    "sentenceId": 670,
+    "chapterLabel": "15",
+    "w": 29,
+    "surface": "ὀλοκάρπωμα",
+    "suggest": "ὁλοκάρπωμα",
+    "note": "Missing rough breathing.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 671,
+    "chapterLabel": "15",
+    "w": 13,
+    "surface": "οἰφί",
+    "suggest": "οἰφί",
+    "note": "",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 671,
+    "chapterLabel": "15",
+    "w": 20,
+    "surface": "εἵν",
+    "suggest": "ἵν",
+    "note": "Unit name normally ἵν.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 672,
+    "chapterLabel": "15",
+    "w": 8,
+    "surface": "εἳν",
+    "suggest": "ἵν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 673,
+    "chapterLabel": "15",
+    "w": 3,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 674,
+    "chapterLabel": "15",
+    "w": 31,
+    "surface": "εἳν",
+    "suggest": "ἵν",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 675,
+    "chapterLabel": "15",
+    "w": 8,
+    "surface": "ὁλοἢ",
+    "suggest": "ὁλο",
+    "note": "Spurious accent in split word.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 675,
+    "chapterLabel": "15",
+    "w": 9,
+    "surface": "καύτωμα",
+    "suggest": "καύτωμα",
+    "note": "Continuation of ὁλοκαύτωμα.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 676,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "οὓτως",
+    "suggest": "οὕτως",
+    "note": "Incorrect accent.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 680,
+    "chapterLabel": "15",
+    "w": 3,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Iota subscript required.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 682,
+    "chapterLabel": "15",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 682,
+    "chapterLabel": "15",
+    "w": 6,
+    "surface": "ἱν",
+    "suggest": "ἓν",
+    "note": "Expected ἓν agreeing with δικαίωμα.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 682,
+    "chapterLabel": "15",
+    "w": 14,
+    "surface": "ὺμῖν",
+    "suggest": "ὑμῖν",
+    "note": "Incorrect initial diacritic.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 683,
+    "chapterLabel": "15",
+    "w": 41,
+    "surface": "Τυρίῳ",
+    "suggest": "τῷ",
+    "note": "Likely corruption of τῷ before Lord.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 686,
+    "chapterLabel": "15",
+    "w": 3,
+    "surface": "Τυρίῳ",
+    "suggest": "Κυρίῳ",
+    "note": "Latin-like initial substitution for Κυρίῳ.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "15",
+    "w": 17,
+    "surface": "συνέταξενύριος",
+    "suggest": "συνέταξεν Κύριος",
+    "note": "Merged words with missing initial Κ.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 688,
+    "chapterLabel": "15",
+    "w": 10,
+    "surface": "ἐπέεἰς",
+    "suggest": "εἰς",
+    "note": "Extraneous corrupted prefix.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 691,
+    "chapterLabel": "15",
+    "w": 2,
+    "surface": "ἀκούσιόν",
+    "suggest": "ἀκούσιόν",
+    "note": "Accent adjustment before ἐστιν.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 695,
+    "chapterLabel": "15",
+    "w": 1,
+    "surface": "κία",
+    "suggest": "καὶ",
+    "note": "Corrupted conjunction.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 695,
+    "chapterLabel": "15",
+    "w": 15,
+    "surface": "ἐξιλάσασθ",
+    "suggest": "ἐξιλάσασθαι",
+    "note": "Truncated infinitive.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 702,
+    "chapterLabel": "15",
+    "w": 10,
+    "surface": "ἡμέρα",
+    "suggest": "ἡμέρᾳ",
+    "note": "Dative required after τῇ.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 710,
+    "chapterLabel": "15",
+    "w": 25,
+    "surface": "διανοιων",
+    "suggest": "διανοιῶν",
+    "note": "Missing accent.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 714,
+    "chapterLabel": "16",
+    "w": 7,
+    "surface": "καάθ",
+    "suggest": "Καάθ",
+    "note": "Proper name capitalization.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 717,
+    "chapterLabel": "16",
+    "w": 8,
+    "surface": "Κύρου",
+    "suggest": "Κόρε",
+    "note": "Name of Korah corrupted.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 718,
+    "chapterLabel": "16",
+    "w": 10,
+    "surface": "κέ",
+    "suggest": "Κόρε",
+    "note": "Corrupted name.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 718,
+    "chapterLabel": "16",
+    "w": 31,
+    "surface": "ροσηγάγετο",
+    "suggest": "προσηγάγετο",
+    "note": "Split word.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 718,
+    "chapterLabel": "16",
+    "w": 39,
+    "surface": "ροσηγάγετο",
+    "suggest": "προσηγάγετο",
+    "note": "Split word.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 721,
+    "chapterLabel": "16",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Iota subscript required.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 745,
+    "chapterLabel": "16",
+    "w": 7,
+    "surface": "Αάλησον",
+    "suggest": "Λάλησον",
+    "note": "Initial letter misread.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 746,
+    "chapterLabel": "16",
+    "w": 5,
+    "surface": "ἐποπρὸς",
+    "suggest": "ἐπορεύθη πρὸς",
+    "note": "Merged and corrupted words; exact restoration uncertain.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 759,
+    "chapterLabel": "16",
+    "w": 12,
+    "surface": "ὅσαπροσήνεγκαν",
+    "suggest": "ὅσα προσήνεγκαν",
+    "note": "Merged words.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 759,
+    "chapterLabel": "16",
+    "w": 47,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 761,
+    "chapterLabel": "16",
+    "w": 13,
+    "surface": "Υμεῖς",
+    "suggest": "Ὑμεῖς",
+    "note": "Missing breathing.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 761,
+    "chapterLabel": "16",
+    "w": 15,
+    "surface": "κτάνκ",
+    "suggest": "ἀπεκτάν",
+    "note": "Corrupt middle of ἀπεκτάνατε.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 775,
+    "chapterLabel": "17",
+    "w": 18,
+    "surface": "ἀυτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Incorrect breathing.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 775,
+    "chapterLabel": "17",
+    "w": 22,
+    "surface": "ἀυτῶν",
+    "suggest": "αὐτῶν",
+    "note": "Incorrect breathing.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 780,
+    "chapterLabel": "17",
+    "w": 2,
+    "surface": "ἔστα",
+    "suggest": "ἔσται",
+    "note": "Truncated future copula.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 780,
+    "chapterLabel": "17",
+    "w": 6,
+    "surface": "ἰὰν",
+    "suggest": "ἐὰν",
+    "note": "Incorrect initial vowel.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 782,
+    "chapterLabel": "17",
+    "w": 9,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 782,
+    "chapterLabel": "17",
+    "w": 17,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 783,
+    "chapterLabel": "17",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel substitution in conjunction.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 785,
+    "chapterLabel": "17",
+    "w": 5,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 785,
+    "chapterLabel": "17",
+    "w": 27,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 789,
+    "chapterLabel": "17",
+    "w": 8,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0005"
   }
 ]

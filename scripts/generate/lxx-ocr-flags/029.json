@@ -439,5 +439,68 @@
     "w": 4,
     "surface": "ἐο",
     "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 806,
+    "chapterLabel": "24",
+    "batchId": "029_b0004",
+    "note": "Missing final rho in the nominative of ἀνήρ.",
+    "w": 3,
+    "surface": "ἀνὴ",
+    "suggest": "ἀνὴρ"
+  },
+  {
+    "sentenceId": 827,
+    "chapterLabel": "24",
+    "batchId": "029_b0004",
+    "note": "Assimilation of ἐν- to ἐμ- before π.",
+    "w": 13,
+    "surface": "ἐνπεριπατῶν",
+    "suggest": "ἐμπεριπατῶν"
+  },
+  {
+    "sentenceId": 832,
+    "chapterLabel": "24",
+    "batchId": "029_b0004",
+    "note": "Two words merged without a space.",
+    "w": 6,
+    "surface": "θεοῦβασιλέως",
+    "suggest": "θεοῦ βασιλέως"
+  },
+  {
+    "sentenceId": 906,
+    "chapterLabel": "26",
+    "batchId": "029_b0004",
+    "note": "Assimilation of ἐν- to ἐγ- before κ.",
+    "w": 6,
+    "surface": "ἐνκαλύπτει",
+    "suggest": "ἐγκαλύπτει"
+  },
+  {
+    "sentenceId": 940,
+    "chapterLabel": "27",
+    "batchId": "029_b0004",
+    "note": "Likely misspelling of the adjective meaning mountainous or hill-grown.",
+    "w": 13,
+    "surface": "ὀρινόν",
+    "suggest": "ὀρεινόν"
+  },
+  {
+    "sentenceId": 951,
+    "chapterLabel": "28",
+    "batchId": "029_b0004",
+    "note": "Merged and corrupted words; likely μὲν πλείονας in the comparison.",
+    "w": 9,
+    "surface": "μῶνπλεονασ",
+    "suggest": "μὲν πλείονας"
+  },
+  {
+    "sentenceId": 968,
+    "chapterLabel": "28",
+    "batchId": "029_b0004",
+    "note": "Incorrect rough breathing on the form of ὁράω.",
+    "w": 4,
+    "surface": "ἱδοὺς",
+    "suggest": "ἰδοὺς"
   }
 ]

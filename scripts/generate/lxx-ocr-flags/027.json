@@ -304,5 +304,14 @@
     "suggest": "ἆρα",
     "note": "Expected interrogative accent and breathing.",
     "batchId": "027_b0007"
+  },
+  {
+    "sentenceId": 1827,
+    "chapterLabel": "78",
+    "w": 3,
+    "surface": "εἵπωσιν",
+    "suggest": "εἴπωσιν",
+    "note": "Aorist subjunctive of λέγω has smooth breathing.",
+    "batchId": "027_b0008"
   }
 ]
