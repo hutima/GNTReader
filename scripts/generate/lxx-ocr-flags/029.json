@@ -502,5 +502,23 @@
     "w": 4,
     "surface": "ἱδοὺς",
     "suggest": "ἰδοὺς"
+  },
+  {
+    "sentenceId": 995,
+    "chapterLabel": "29",
+    "batchId": "029_b0005",
+    "note": "OCR β for δ.",
+    "w": 2,
+    "surface": "ἴβῃς",
+    "suggest": "ἴδῃς"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "29",
+    "batchId": "029_b0005",
+    "note": "Corrupted initial letters of εὔχρηστον.",
+    "w": 6,
+    "surface": "εδχρηστον",
+    "suggest": "εὔχρηστον"
   }
 ]

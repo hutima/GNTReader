@@ -2068,5 +2068,392 @@
     "suggest": "καὶ",
     "note": "Truncated conjunction.",
     "batchId": "004_b0005"
+  },
+  {
+    "sentenceId": 795,
+    "chapterLabel": "18",
+    "w": 21,
+    "surface": "αγιων",
+    "suggest": "ἁγίων",
+    "note": "Missing breathing and accent.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 796,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 800,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "προσελεύσονεαν",
+    "suggest": "προσελεύσονται",
+    "note": "Corrupted future verb ending.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 800,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "τᾶι",
+    "suggest": "καὶ",
+    "note": "Likely corrupted conjunction.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 802,
+    "chapterLabel": "18",
+    "w": 5,
+    "surface": "τῷν",
+    "suggest": "τῶν",
+    "note": "Incorrect iota subscript.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 804,
+    "chapterLabel": "18",
+    "w": 13,
+    "surface": "κότα",
+    "suggest": "κατὰ",
+    "note": "Corrupted preposition.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 804,
+    "chapterLabel": "18",
+    "w": 29,
+    "surface": "ἱερατίας",
+    "suggest": "ἱερατείας",
+    "note": "Incorrect spelling of ἱερατεία.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 813,
+    "chapterLabel": "18",
+    "w": 8,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupted conjunction.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 816,
+    "chapterLabel": "18",
+    "w": 14,
+    "surface": "ἔσταθ",
+    "suggest": "ἔσται",
+    "note": "Corrupted future form of εἰμί.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 820,
+    "chapterLabel": "18",
+    "w": 1,
+    "surface": "ἁλλ’",
+    "suggest": "ἀλλ’",
+    "note": "Incorrect breathing on ἀλλά.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 828,
+    "chapterLabel": "18",
+    "w": 6,
+    "surface": "Τυρίου",
+    "suggest": "ἁλὸς",
+    "note": "Context requires a salt covenant; the proper-name reading is corrupt.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 829,
+    "chapterLabel": "18",
+    "w": 27,
+    "surface": "μέσῳτῶν",
+    "suggest": "μέσῳ τῶν",
+    "note": "Two words merged.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 830,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "κλήρῳ",
+    "suggest": "κλήρῳ",
+    "note": "Orthographic accent normalization.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 836,
+    "chapterLabel": "18",
+    "w": 40,
+    "surface": "λογισθήεται",
+    "suggest": "λογισθήσεται",
+    "note": "Missing sigma in future passive.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 837,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "ἐπιδεκάτων",
+    "suggest": "ἐπιδεκάτων",
+    "note": "",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 839,
+    "chapterLabel": "18",
+    "w": 12,
+    "surface": "λογὶς",
+    "suggest": "λογισθήσεται",
+    "note": "Corrupted or duplicated beginning of λογισθήσεται.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 839,
+    "chapterLabel": "18",
+    "w": 20,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 840,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "ἴδεσθε",
+    "suggest": "ἔδεσθε",
+    "note": "Likely corrupted form in the instruction to eat.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 850,
+    "chapterLabel": "19",
+    "w": 20,
+    "surface": "βολήν",
+    "suggest": "παρεμβολήν",
+    "note": "Likely truncated παρεμβολήν, camp.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 858,
+    "chapterLabel": "19",
+    "w": 1,
+    "surface": "Ὀ",
+    "suggest": "Ὁ",
+    "note": "Incorrect breathing on the article.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 861,
+    "chapterLabel": "19",
+    "w": 11,
+    "surface": "περιεραωτίσθη",
+    "suggest": "περιερραντίσθη",
+    "note": "Corrupted sprinkling verb.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 864,
+    "chapterLabel": "19",
+    "w": 8,
+    "surface": "ο",
+    "suggest": "ὁ",
+    "note": "Missing breathing.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 869,
+    "chapterLabel": "19",
+    "w": 18,
+    "surface": "ἑβδόμη",
+    "suggest": "ἑβδόμῃ",
+    "note": "Dative adjective must agree with ἡμέρᾳ.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 870,
+    "chapterLabel": "19",
+    "w": 11,
+    "surface": "ὦσται",
+    "suggest": "ἔσται",
+    "note": "Corrupted future copula.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 871,
+    "chapterLabel": "19",
+    "w": 19,
+    "surface": "ἅρα",
+    "suggest": "ἅγια",
+    "note": "Likely corrupted substantivized ἅγια, holy things.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 875,
+    "chapterLabel": "19",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupted conjunction.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 875,
+    "chapterLabel": "19",
+    "w": 19,
+    "surface": "εσπερας",
+    "suggest": "ἑσπέρας",
+    "note": "Missing breathing and accent.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 876,
+    "chapterLabel": "20",
+    "w": 23,
+    "surface": "καδής",
+    "suggest": "Καδής",
+    "note": "Proper name requires capitalization.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 878,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "ᾖ",
+    "suggest": "ᾗ",
+    "note": "Relative pronoun with incorrect accent.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 879,
+    "chapterLabel": "20",
+    "w": 2,
+    "surface": "ἐλοιὁ",
+    "suggest": "ἐλοι ὁ",
+    "note": "Merged words; verb also appears corrupted.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 884,
+    "chapterLabel": "20",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Corrupted conjunction.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 888,
+    "chapterLabel": "20",
+    "w": 10,
+    "surface": "πέτρος",
+    "suggest": "πέτρας",
+    "note": "Genitive πέτρας required after ἀπέναντι τῆς.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 888,
+    "chapterLabel": "20",
+    "w": 15,
+    "surface": "Ἀκούσατέ",
+    "suggest": "Ἀκούσατέ",
+    "note": "",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 893,
+    "chapterLabel": "20",
+    "w": 6,
+    "surface": "καδὰς",
+    "suggest": "Καδὴς",
+    "note": "Corrupted place name Κάδης.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 893,
+    "chapterLabel": "20",
+    "w": 18,
+    "surface": "ἐπίστη",
+    "suggest": "ἐπίστασαι",
+    "note": "Likely corrupted second singular of ἐπίσταμαι.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 895,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "καδής",
+    "suggest": "Καδής",
+    "note": "Proper name requires capitalization.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 898,
+    "chapterLabel": "20",
+    "w": 11,
+    "surface": "ἀν’",
+    "suggest": "ἂν",
+    "note": "Conditional particle in ἕως ἂν.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 905,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "Εδὼμ",
+    "suggest": "Ἐδὼμ",
+    "note": "Missing breathing on the proper name.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 910,
+    "chapterLabel": "20",
+    "w": 7,
+    "surface": "Ωρ",
+    "suggest": "Ὢρ",
+    "note": "Missing breathing and accent.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 910,
+    "chapterLabel": "20",
+    "w": 16,
+    "surface": "Προστε",
+    "suggest": "Πρόσθες",
+    "note": "Corrupted imperative; context concerns bringing Aaron near.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 921,
+    "chapterLabel": "21",
+    "w": 5,
+    "surface": "Τυρίῳ",
+    "suggest": "κυρίῳ",
+    "note": "Context requires the Lord as recipient of the vow.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 922,
+    "chapterLabel": "21",
+    "w": 2,
+    "surface": "εἰσἠκουσεν",
+    "suggest": "εἰσήκουσεν",
+    "note": "Incorrect internal breathing.",
+    "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 923,
+    "chapterLabel": "21",
+    "w": 2,
+    "surface": "ἀνεθεμάτισεν",
+    "suggest": "ἀνεθεμάτισεν",
+    "note": "",
+    "batchId": "004_b0006"
   }
 ]
