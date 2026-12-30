@@ -122,9 +122,9 @@
     },
     "session_2026_12_29_luna": {
       "words": 172878,
-      "total_tokens": 15790352,
-      "input_tokens": 14470554,
-      "output_tokens": 1225269,
+      "total_tokens": 15837389,
+      "input_tokens": 14511676,
+      "output_tokens": 1231184,
       "unclassified": 94529,
       "retries": 143,
       "fallbacks": 61,
@@ -4950,12 +4950,46 @@
             "reasoning_output_tokens": 29,
             "total_tokens": 24494
           }
+        ],
+        [
+          {
+            "batchId": "032_ocr_b0003",
+            "work": "032",
+            "ok": true,
+            "total": 70,
+            "retries": 0,
+            "fix": 58,
+            "keep": 12,
+            "uncertain": 0,
+            "input_tokens": 19505,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2227,
+            "reasoning_output_tokens": 41,
+            "total_tokens": 21732
+          },
+          {
+            "batchId": "005_ocr_b0000",
+            "work": "005",
+            "ok": true,
+            "total": 100,
+            "retries": 0,
+            "fix": 90,
+            "keep": 0,
+            "uncertain": 10,
+            "input_tokens": 21617,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3688,
+            "reasoning_output_tokens": 31,
+            "total_tokens": 25305
+          }
         ]
       ],
       "model": "gpt-6-luna",
       "tokens_per_word": 45.57,
-      "ocr_tokens": 7913137,
-      "ocr_flags_reviewed": 6432,
+      "ocr_tokens": 7960174,
+      "ocr_flags_reviewed": 6602,
       "scan_words": 216786
     },
     "wave_016": {
@@ -5232,8 +5266,8 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 15790352,
-    "status": "Uncapped session, slice 107 (2 worker results recorded). Partial: none. Unstarted: 27. Next: 032_b0000, 032_b0001.",
+    "tokens_spent": 15837389,
+    "status": "Uncapped session, slice 108 (2 worker results recorded). Partial: none. Unstarted: 27. Next: 032_b0000, 032_b0001.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -5241,17 +5275,17 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T01:36:12+00:00",
+    "updated_utc": "2026-12-30T01:37:39+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
       "syntax-1": "waiting for OCR 032",
-      "ocr-first": "032_ocr_b0003",
-      "ocr-catchup": "005_ocr_b0000"
+      "ocr-first": "prepare 032",
+      "ocr-catchup": "005_ocr_b0001"
     },
     "in_progress_tokens": {}
   },
   "ocr_review": {
-    "tokens_spent": 8402235,
+    "tokens_spent": 8449272,
     "books_reviewed": [
       "013",
       "014",
@@ -5276,9 +5310,10 @@
       "004",
       "030",
       "031",
-      "032"
+      "032",
+      "005"
     ],
-    "flags_reviewed": 6932,
+    "flags_reviewed": 7102,
     "corrections_applied": 1288,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -5306,8 +5341,8 @@
       "029": 2,
       "030": 6,
       "031": 0,
-      "005": 442,
-      "032": 70
+      "005": 342,
+      "032": 0
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -5413,10 +5448,14 @@
         "fix": 1
       },
       "032": {
-        "fix": 266,
+        "fix": 324,
         "uncertain": 9,
-        "keep": 25,
-        "unreviewed": 70
+        "keep": 37
+      },
+      "005": {
+        "fix": 90,
+        "uncertain": 10,
+        "unreviewed": 342
       }
     },
     "prior_review_budget_cap": 500000,
@@ -5482,10 +5521,10 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 7913137,
+    "current_session_tokens": 7960174,
     "next_review": [
-      "032_ocr_b0003",
-      "005_ocr_b0000"
+      "prepare 032",
+      "005_ocr_b0001"
     ],
     "local_candidates": {
       "015": {
@@ -5581,7 +5620,11 @@
         "rejected": 0
       },
       "032": {
-        "verses": 202,
+        "verses": 242,
+        "rejected": 4
+      },
+      "005": {
+        "verses": 76,
         "rejected": 2
       }
     },
@@ -5780,7 +5823,8 @@
       "028": 1,
       "024": 7,
       "004": 326,
-      "032": 202
+      "032": 242,
+      "005": 76
     }
   },
   "completed_works": [
@@ -5817,7 +5861,7 @@
       "name": "Deuteronomy",
       "words": 22303,
       "batches": 11,
-      "ocr_review": "flagged"
+      "ocr_review": "partial"
     },
     {
       "work": "006",
