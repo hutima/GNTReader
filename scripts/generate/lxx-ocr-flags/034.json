@@ -1222,5 +1222,509 @@
     "w": 4,
     "surface": "συναγίοχας",
     "suggest": "συνήγαγες"
+  },
+  {
+    "sentenceId": 817,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Corrupted initial alpha.",
+    "w": 1,
+    "surface": "Μνθρωπος",
+    "suggest": "ἄνθρωπος"
+  },
+  {
+    "sentenceId": 817,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Likely corrupted genitive plural referring to living children.",
+    "w": 5,
+    "surface": "ζῶυ",
+    "suggest": "ζώντων"
+  },
+  {
+    "sentenceId": 818,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Missing rough breathing.",
+    "w": 7,
+    "surface": "ὸς",
+    "suggest": "ὃς"
+  },
+  {
+    "sentenceId": 818,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Missing accent.",
+    "w": 9,
+    "surface": "γλωσσῃ",
+    "suggest": "γλώσσῃ"
+  },
+  {
+    "sentenceId": 818,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Likely missing initial augment.",
+    "w": 11,
+    "surface": "λίσθησεν",
+    "suggest": "ὠλίσθησεν"
+  },
+  {
+    "sentenceId": 819,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Incorrect breathing on relative pronoun.",
+    "w": 2,
+    "surface": "ὁς",
+    "suggest": "ὃς"
+  },
+  {
+    "sentenceId": 820,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Corrupted opening comparison.",
+    "w": 1,
+    "surface": "ὁὡι",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 821,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Final nu misread as upsilon.",
+    "w": 7,
+    "surface": "κρατῶυ",
+    "suggest": "κρατῶν"
+  },
+  {
+    "sentenceId": 822,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Initial pi misread.",
+    "w": 1,
+    "surface": "Ιᾶσαν",
+    "suggest": "πᾶσαν"
+  },
+  {
+    "sentenceId": 824,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Corrupted initial pi.",
+    "w": 1,
+    "surface": "ετᾶσαν",
+    "suggest": "πᾶσαν"
+  },
+  {
+    "sentenceId": 831,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Corrupted ending and stray characters; dative adjective agreeing with ἀνδρὶ.",
+    "w": 10,
+    "surface": "ἡσύχᾳῃλ",
+    "suggest": "ἡσυχίῳ"
+  },
+  {
+    "sentenceId": 832,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Extraneous initial pi.",
+    "w": 7,
+    "surface": "πγυνὴ",
+    "suggest": "γυνὴ"
+  },
+  {
+    "sentenceId": 837,
+    "chapterLabel": "25",
+    "batchId": "034_b0004",
+    "note": "Missing breathing and accent.",
+    "w": 3,
+    "surface": "υδατι",
+    "suggest": "ὕδατι"
+  },
+  {
+    "sentenceId": 841,
+    "chapterLabel": "26",
+    "batchId": "034_b0004",
+    "note": "Expected genitive Κυρίου after φοβουμένων.",
+    "w": 8,
+    "surface": "Κύρον",
+    "suggest": "Κυρίου"
+  },
+  {
+    "sentenceId": 842,
+    "chapterLabel": "26",
+    "batchId": "034_b0004",
+    "note": "Initial pi misread as tau.",
+    "w": 1,
+    "surface": "τλουσίου",
+    "suggest": "πλουσίου"
+  },
+  {
+    "sentenceId": 843,
+    "chapterLabel": "26",
+    "batchId": "034_b0004",
+    "note": "Two words merged.",
+    "w": 12,
+    "surface": "ἐδεήθηνδιαβολὴν",
+    "suggest": "ἐδεήθην διαβολὴν"
+  },
+  {
+    "sentenceId": 846,
+    "chapterLabel": "26",
+    "batchId": "034_b0004",
+    "note": "Incorrect nasal assimilation.",
+    "w": 9,
+    "surface": "συνκαλύψει",
+    "suggest": "συγκαλύψει"
+  },
+  {
+    "sentenceId": 848,
+    "chapterLabel": "26",
+    "batchId": "034_b0004",
+    "note": "Preposition incorrectly split across words 1–2.",
+    "w": 1,
+    "surface": "ἐπ",
+    "suggest": "ἐπὶ"
+  },
+  {
+    "sentenceId": 850,
+    "chapterLabel": "26",
+    "batchId": "034_b0004",
+    "note": "Missing initial omega in comparison.",
+    "w": 1,
+    "surface": "ς",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 858,
+    "chapterLabel": "26",
+    "batchId": "034_b0004",
+    "note": "Missing initial breathing.",
+    "w": 1,
+    "surface": "Επὶ",
+    "suggest": "Ἐπὶ"
+  },
+  {
+    "sentenceId": 859,
+    "chapterLabel": "26",
+    "batchId": "034_b0004",
+    "note": "Missing initial epsilon and diacritics.",
+    "w": 5,
+    "surface": "νδειαν",
+    "suggest": "ἔνδειαν"
+  },
+  {
+    "sentenceId": 862,
+    "chapterLabel": "26",
+    "batchId": "034_b0004",
+    "note": "Pi misread as sigma.",
+    "w": 5,
+    "surface": "ἀσὸ",
+    "suggest": "ἀπὸ"
+  },
+  {
+    "sentenceId": 867,
+    "chapterLabel": "27",
+    "batchId": "034_b0004",
+    "note": "Nu misread as upsilon.",
+    "w": 8,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 875,
+    "chapterLabel": "27",
+    "batchId": "034_b0004",
+    "note": "Spurious alpha in μωρῶν.",
+    "w": 2,
+    "surface": "μαορῶν",
+    "suggest": "μωρῶν"
+  },
+  {
+    "sentenceId": 877,
+    "chapterLabel": "27",
+    "batchId": "034_b0004",
+    "note": "Incorrect nasal assimilation.",
+    "w": 5,
+    "surface": "ἐνφραγμὸς",
+    "suggest": "ἐμφραγμὸς"
+  },
+  {
+    "sentenceId": 878,
+    "chapterLabel": "27",
+    "batchId": "034_b0004",
+    "note": "Incorrect rough breathing.",
+    "w": 1,
+    "surface": "ἕκχυσις",
+    "suggest": "ἔκχυσις"
+  },
+  {
+    "sentenceId": 881,
+    "chapterLabel": "27",
+    "batchId": "034_b0004",
+    "note": "Conditional conjunction corrupted.",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 889,
+    "chapterLabel": "27",
+    "batchId": "034_b0004",
+    "note": "Incorrect breathing in augmented verb.",
+    "w": 5,
+    "surface": "ὀμοίωσα",
+    "suggest": "ὡμοίωσα"
+  },
+  {
+    "sentenceId": 890,
+    "chapterLabel": "27",
+    "batchId": "034_b0004",
+    "note": "Duplicated initial beta.",
+    "w": 2,
+    "surface": "ββάλλων",
+    "suggest": "βάλλων"
+  },
+  {
+    "sentenceId": 898,
+    "chapterLabel": "28",
+    "batchId": "034_b0004",
+    "note": "Incomplete preposition before ἄνθρωπον.",
+    "w": 10,
+    "surface": "ἐπ",
+    "suggest": "ἐπὶ"
+  },
+  {
+    "sentenceId": 904,
+    "chapterLabel": "28",
+    "batchId": "034_b0004",
+    "note": "Corrupted initial alpha.",
+    "w": 1,
+    "surface": "Μνθρωπος",
+    "suggest": "ἄνθρωπος"
+  },
+  {
+    "sentenceId": 915,
+    "chapterLabel": "28",
+    "batchId": "034_b0004",
+    "note": "Incorrect nasal assimilation.",
+    "w": 8,
+    "surface": "συνκλάσει",
+    "suggest": "συγκλάσει"
+  },
+  {
+    "sentenceId": 931,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Corrupted initial letters.",
+    "w": 1,
+    "surface": "εςολλοὶ",
+    "suggest": "πολλοὶ"
+  },
+  {
+    "sentenceId": 931,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Likely corrupted loan noun.",
+    "w": 5,
+    "surface": "δάνος",
+    "suggest": "δάνειον"
+  },
+  {
+    "sentenceId": 933,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Corrupted conjunction.",
+    "w": 1,
+    "surface": "κρὶ",
+    "suggest": "καὶ"
+  },
+  {
+    "sentenceId": 934,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Likely corrupted noun meaning a lucky find.",
+    "w": 11,
+    "surface": "εἰρεμα",
+    "suggest": "ἕρμαιον"
+  },
+  {
+    "sentenceId": 938,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Opening word appears fragmented.",
+    "w": 1,
+    "surface": "χ",
+    "suggest": "χείρα"
+  },
+  {
+    "sentenceId": 938,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Merged words and likely corrupted pronoun ending.",
+    "w": 10,
+    "surface": "αὐτόνχάριν",
+    "suggest": "αὐτῷ χάριν"
+  },
+  {
+    "sentenceId": 941,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Corrupted genitive ending.",
+    "w": 13,
+    "surface": "κακώσεαος",
+    "suggest": "κακώσεως"
+  },
+  {
+    "sentenceId": 947,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Missing accent on augmented verb.",
+    "w": 3,
+    "surface": "ἀπᾠκισεν",
+    "suggest": "ἀπῴκισεν"
+  },
+  {
+    "sentenceId": 948,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Extraneous alpha in participle.",
+    "w": 6,
+    "surface": "διώκαων",
+    "suggest": "διώκων"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Two words merged; accent requires checking.",
+    "w": 6,
+    "surface": "ἔχεζωὴ",
+    "suggest": "ἔχε ζωή"
+  },
+  {
+    "sentenceId": 953,
+    "chapterLabel": "29",
+    "batchId": "034_b0004",
+    "note": "Initial pi misread as tau.",
+    "w": 12,
+    "surface": "Τάρελθε",
+    "suggest": "πάρελθε"
+  },
+  {
+    "sentenceId": 960,
+    "chapterLabel": "30",
+    "batchId": "034_b0004",
+    "note": "Incorrect accent on comparative adverb.",
+    "w": 6,
+    "surface": "ὥς",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 964,
+    "chapterLabel": "30",
+    "batchId": "034_b0004",
+    "note": "Corrupted and split noun.",
+    "w": 1,
+    "surface": "ἵπτ",
+    "suggest": "ἵππος"
+  },
+  {
+    "sentenceId": 965,
+    "chapterLabel": "30",
+    "batchId": "034_b0004",
+    "note": "Incorrect nasal assimilation.",
+    "w": 6,
+    "surface": "σύνπαιξον",
+    "suggest": "σύμπαιξον"
+  },
+  {
+    "sentenceId": 966,
+    "chapterLabel": "30",
+    "batchId": "034_b0004",
+    "note": "Incorrect nasal assimilation.",
+    "w": 2,
+    "surface": "συνγελάσῃς",
+    "suggest": "συγγελάσῃς"
+  },
+  {
+    "sentenceId": 971,
+    "chapterLabel": "30",
+    "batchId": "034_b0004",
+    "note": "Corrupted vowel sequence in adjective.",
+    "w": 9,
+    "surface": "εἰρωστον",
+    "suggest": "εὔρωστον"
+  },
+  {
+    "sentenceId": 972,
+    "chapterLabel": "30",
+    "batchId": "034_b0004",
+    "note": "Corrupted rho and breathing.",
+    "w": 1,
+    "surface": "Πεπἰ",
+    "suggest": "Περὶ"
+  },
+  {
+    "sentenceId": 976,
+    "chapterLabel": "30",
+    "batchId": "034_b0004",
+    "note": "Incorrect dative plural ending.",
+    "w": 4,
+    "surface": "εἰδώλῳς",
+    "suggest": "εἰδώλοις"
+  },
+  {
+    "sentenceId": 976,
+    "chapterLabel": "30",
+    "batchId": "034_b0004",
+    "note": "Delta inserted into conjunction.",
+    "w": 8,
+    "surface": "οδτε",
+    "suggest": "οὔτε"
+  },
+  {
+    "sentenceId": 982,
+    "chapterLabel": "30",
+    "batchId": "034_b0004",
+    "note": "Initial pi misread as phi.",
+    "w": 1,
+    "surface": "Φολλοὺς",
+    "suggest": "πολλοὺς"
+  },
+  {
+    "sentenceId": 986,
+    "chapterLabel": "31",
+    "batchId": "034_b0004",
+    "note": "Indicative third singular ending corrupted.",
+    "w": 9,
+    "surface": "ἀφιστῷ",
+    "suggest": "ἀφιστᾷ"
+  },
+  {
+    "sentenceId": 987,
+    "chapterLabel": "31",
+    "batchId": "034_b0004",
+    "note": "Misplaced breathing and missing accent.",
+    "w": 1,
+    "surface": "μἐριμνα",
+    "suggest": "μέριμνα"
+  },
+  {
+    "sentenceId": 988,
+    "chapterLabel": "31",
+    "batchId": "034_b0004",
+    "note": "Nu misread as upsilon.",
+    "w": 7,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 996,
+    "chapterLabel": "31",
+    "batchId": "034_b0004",
+    "note": "Incorrect breathing and accent.",
+    "w": 1,
+    "surface": "τἰς",
+    "suggest": "τίς"
   }
 ]
