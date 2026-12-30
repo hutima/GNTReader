@@ -277,5 +277,311 @@
     "suggest": "καὶ",
     "note": "Corrupt conjunction before υἱοὶ αὐτοῦ.",
     "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 151,
+    "chapterLabel": "4",
+    "w": 15,
+    "surface": "ἀλλό",
+    "suggest": "ἀλλό",
+    "note": "Normalize accent.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 155,
+    "chapterLabel": "4",
+    "w": 17,
+    "surface": "θρῶν",
+    "suggest": "θλιβόντων",
+    "note": "Apparent corruption in the phrase ἐκ θλιβόντων ἡμᾶς; exact reading uncertain.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "4",
+    "w": 2,
+    "surface": "ἐγεννήθη",
+    "suggest": "ἐγενήθη",
+    "note": "Extra ν in form of γίνομαι.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "4",
+    "w": 9,
+    "surface": "ἀπέθανον",
+    "suggest": "ἀπέθανον",
+    "note": "Form is valid as written; parsing should be 3rd plural.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 171,
+    "chapterLabel": "4",
+    "w": 21,
+    "surface": "Ἴ’",
+    "suggest": "ἴ",
+    "note": "Stray OCR fragment.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 173,
+    "chapterLabel": "4",
+    "w": 8,
+    "surface": "ἀπαγγεὶλαι",
+    "suggest": "ἀπαγγεῖλαι",
+    "note": "Incorrect accent on infinitive.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 188,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 188,
+    "chapterLabel": "4",
+    "w": 16,
+    "surface": "ὕπερ",
+    "suggest": "ὑπὲρ",
+    "note": "Incorrect accent and breathing placement.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 188,
+    "chapterLabel": "4",
+    "w": 17,
+    "surface": "του",
+    "suggest": "τοῦ",
+    "note": "Missing circumflex.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 192,
+    "chapterLabel": "5",
+    "w": 10,
+    "surface": "ἔιδον",
+    "suggest": "εἶδον",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 197,
+    "chapterLabel": "5",
+    "w": 6,
+    "surface": "ἴε",
+    "suggest": "οἱ",
+    "note": "Corrupted article before ἱερεῖς.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "5",
+    "w": 7,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 204,
+    "chapterLabel": "5",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 220,
+    "chapterLabel": "6",
+    "w": 3,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 225,
+    "chapterLabel": "6",
+    "w": 17,
+    "surface": "αἴῃ",
+    "suggest": "ἄρῃ",
+    "note": "Likely misread verb; compare the instruction to lift the cart.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 225,
+    "chapterLabel": "6",
+    "w": 26,
+    "surface": "ἔ’",
+    "suggest": "ἐκεῖ",
+    "note": "Fragmentary OCR; exact reading uncertain.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 225,
+    "chapterLabel": "6",
+    "w": 33,
+    "surface": "κ",
+    "suggest": "καὶ",
+    "note": "Stray incomplete conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 226,
+    "chapterLabel": "6",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 226,
+    "chapterLabel": "6",
+    "w": 13,
+    "surface": "συνπτωμα",
+    "suggest": "σύμπτωμα",
+    "note": "Incorrect spelling and missing accent.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 227,
+    "chapterLabel": "6",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 231,
+    "chapterLabel": "6",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 231,
+    "chapterLabel": "6",
+    "w": 21,
+    "surface": "ἀπάντη",
+    "suggest": "ἀπάντη",
+    "note": "Normalize combining accents; word split before following fragment.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 240,
+    "chapterLabel": "6",
+    "w": 12,
+    "surface": "εἶδαν",
+    "suggest": "εἶδον",
+    "note": "Likely vowel misread in aorist of ὁράω.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 241,
+    "chapterLabel": "6",
+    "w": 8,
+    "surface": "ιλιάδας",
+    "suggest": "χιλιάδας",
+    "note": "Initial χ misread as Latin-like ι; accent normalization.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 245,
+    "chapterLabel": "6",
+    "w": 7,
+    "surface": "ΟΚαρισθαιρεὶμ",
+    "suggest": "Καριαθιαρείμ",
+    "note": "Corrupted place name, with apparent prefixed article Ο.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 257,
+    "chapterLabel": "7",
+    "w": 17,
+    "surface": "ΠΜασσηφάθ",
+    "suggest": "Μασσηφάθ",
+    "note": "Extraneous initial Π.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 258,
+    "chapterLabel": "7",
+    "w": 18,
+    "surface": "πάρασιωπήσῃς",
+    "suggest": "παρασιωπήσῃς",
+    "note": "Incorrect accent placement.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 258,
+    "chapterLabel": "7",
+    "w": 30,
+    "surface": "εἶρός",
+    "suggest": "χειρὸς",
+    "note": "Initial χ omitted in χειρός.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 262,
+    "chapterLabel": "7",
+    "w": 14,
+    "surface": "συνεχύκαὶ",
+    "suggest": "συνεχύ",
+    "note": "Merged word and conjunction; split before καὶ, with verb reading uncertain.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 268,
+    "chapterLabel": "7",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "7",
+    "w": 9,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "7",
+    "w": 7,
+    "surface": "ῷκοδόμησεν",
+    "suggest": "ᾠκοδόμησεν",
+    "note": "Incorrect initial breathing and accent combination.",
+    "batchId": "011_b0001"
+  },
+  {
+    "sentenceId": 276,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "ὁδῶ",
+    "suggest": "ὁδῷ",
+    "note": "Dative singular requires iota subscript.",
+    "batchId": "011_b0001"
   }
 ]
