@@ -3040,5 +3040,77 @@
     "suggest": "Βενιαμεὶν",
     "note": "Vowel substitution in Benjamin.",
     "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 965,
+    "chapterLabel": "21",
+    "w": 6,
+    "surface": "τὶς",
+    "suggest": "τίς",
+    "note": "Interrogative requires acute accent.",
+    "batchId": "008_b0008"
+  },
+  {
+    "sentenceId": 967,
+    "chapterLabel": "21",
+    "w": 2,
+    "surface": "ἢν",
+    "suggest": "ἦν",
+    "note": "Imperfect of εἰμί requires circumflex.",
+    "batchId": "008_b0008"
+  },
+  {
+    "sentenceId": 968,
+    "chapterLabel": "21",
+    "w": 12,
+    "surface": "Εξεκόπη",
+    "suggest": "Ἐξεκόπη",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0008"
+  },
+  {
+    "sentenceId": 971,
+    "chapterLabel": "21",
+    "w": 3,
+    "surface": "τίς",
+    "suggest": "τίς",
+    "note": "Accent normalization only; surface is acceptable.",
+    "batchId": "008_b0008"
+  },
+  {
+    "sentenceId": 972,
+    "chapterLabel": "21",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "OCR substitution of ο for α.",
+    "batchId": "008_b0008"
+  },
+  {
+    "sentenceId": 983,
+    "chapterLabel": "21",
+    "w": 8,
+    "surface": "ποιητοῖς",
+    "suggest": "ποιήσωμεν τοῖς",
+    "note": "Likely merged or omitted text; interrogative τί ποιήσωμεν τοῖς περισσοῖς fits context.",
+    "batchId": "008_b0008"
+  },
+  {
+    "sentenceId": 987,
+    "chapterLabel": "21",
+    "w": 18,
+    "surface": "Επικατάτατος",
+    "suggest": "Ἐπικατάρατος",
+    "note": "Likely OCR corruption of ἐπικατάρατος, cursed.",
+    "batchId": "008_b0008"
+  },
+  {
+    "sentenceId": 993,
+    "chapterLabel": "21",
+    "w": 6,
+    "surface": "Βεωιαμείν",
+    "suggest": "Βενιαμείν",
+    "note": "OCR corruption of Benjamin's name.",
+    "batchId": "008_b0008"
   }
 ]
