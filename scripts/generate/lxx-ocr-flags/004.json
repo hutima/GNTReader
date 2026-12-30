@@ -610,5 +610,293 @@
     "suggest": "ποιήσει",
     "note": "Truncated verb.",
     "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 248,
+    "chapterLabel": "6",
+    "w": 29,
+    "surface": "ἁγνιἀπὸ",
+    "suggest": "ἁγνὶ ἀπὸ",
+    "note": "Merged OCR text; first element requires checking against the edition.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "6",
+    "w": 5,
+    "surface": "ἐξά",
+    "suggest": "ἐξάπινα",
+    "note": "Apparently truncated adverb meaning suddenly.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 256,
+    "chapterLabel": "6",
+    "w": 4,
+    "surface": "ἑ",
+    "suggest": "ᾗ",
+    "note": "Relative dative agreeing with ἡμέρᾳ.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 259,
+    "chapterLabel": "6",
+    "w": 4,
+    "surface": "ἁμ",
+    "suggest": "ἀμφότεραι",
+    "note": "First part of split word.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 261,
+    "chapterLabel": "6",
+    "w": 1,
+    "surface": "ἧ",
+    "suggest": "ᾗ",
+    "note": "Relative dative requires iota subscript.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 262,
+    "chapterLabel": "6",
+    "w": 6,
+    "surface": "Τυρίῳ",
+    "suggest": "Κυρίῳ",
+    "note": "Context requires Lord, not Tyrian.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 263,
+    "chapterLabel": "6",
+    "w": 6,
+    "surface": "Τυρίου",
+    "suggest": "Κυρίου",
+    "note": "Context requires Lord.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 268,
+    "chapterLabel": "6",
+    "w": 7,
+    "surface": "στηθυνίου",
+    "suggest": "στηθυνίου",
+    "note": "Form appears unusual; verify spelling in edition.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "6",
+    "w": 17,
+    "surface": "ων",
+    "suggest": "ὧν",
+    "note": "Relative pronoun requires breathing and circumflex.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 270,
+    "chapterLabel": "6",
+    "w": 29,
+    "surface": "ἀν’",
+    "suggest": "ἂν",
+    "note": "Conditional particle misread as preposition.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 271,
+    "chapterLabel": "6",
+    "w": 1,
+    "surface": "αὶ",
+    "suggest": "Καὶ",
+    "note": "Missing initial kappa.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "6",
+    "w": 9,
+    "surface": "ἠ’",
+    "suggest": "Ἰ",
+    "note": "Corrupt prefix before Ἰσραήλ; likely stray OCR.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 275,
+    "chapterLabel": "7",
+    "w": 3,
+    "surface": "ἧ",
+    "suggest": "ᾗ",
+    "note": "Relative dative agreeing with ἡμέρᾳ.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 275,
+    "chapterLabel": "7",
+    "w": 21,
+    "surface": "ἀυτῆς",
+    "suggest": "αὐτῆς",
+    "note": "Misplaced breathing.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 275,
+    "chapterLabel": "7",
+    "w": 22,
+    "surface": "κὰ",
+    "suggest": "καὶ",
+    "note": "Missing iota.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 275,
+    "chapterLabel": "7",
+    "w": 32,
+    "surface": "ἀυτὰ",
+    "suggest": "αὐτὰ",
+    "note": "Misplaced breathing.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 278,
+    "chapterLabel": "7",
+    "w": 9,
+    "surface": "ἁμάξας",
+    "suggest": "ἁμάξων",
+    "note": "Genitive expected after ἐξ; verify edition.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 282,
+    "chapterLabel": "7",
+    "w": 37,
+    "surface": "ἴε",
+    "suggest": "ἱερέως",
+    "note": "Apparently split or duplicated beginning of ἱερέως.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 283,
+    "chapterLabel": "7",
+    "w": 3,
+    "surface": "υἰοῖς",
+    "suggest": "υἱοῖς",
+    "note": "Incorrect breathing.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 283,
+    "chapterLabel": "7",
+    "w": 4,
+    "surface": "καὰθ",
+    "suggest": "Καάθ",
+    "note": "Proper name capitalization and accent.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 283,
+    "chapterLabel": "7",
+    "w": 12,
+    "surface": "ἔ",
+    "suggest": "ἔχουσιν",
+    "note": "First part of split verb.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 286,
+    "chapterLabel": "7",
+    "w": 13,
+    "surface": "ἧ",
+    "suggest": "ᾗ",
+    "note": "Relative dative requires iota subscript.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 291,
+    "chapterLabel": "7",
+    "w": 7,
+    "surface": "ἔνα",
+    "suggest": "ἕνα",
+    "note": "Incorrect breathing.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 292,
+    "chapterLabel": "7",
+    "w": 2,
+    "surface": "ἑ",
+    "suggest": "ἕνα",
+    "note": "Apparently truncated numeral.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 303,
+    "chapterLabel": "7",
+    "w": 7,
+    "surface": "τριάτεσσαρας",
+    "suggest": "τριάκοντα",
+    "note": "Corrupt numeral, corresponding to τριάκοντα in repeated formula.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 307,
+    "chapterLabel": "7",
+    "w": 3,
+    "surface": "ἐνιαυσίας",
+    "suggest": "ἐνιαυσίας",
+    "note": "Accent normalization only; context may reflect preceding verse.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 326,
+    "chapterLabel": "7",
+    "w": 5,
+    "surface": "ἵνα",
+    "suggest": "ἕνα",
+    "note": "Numeral one required by repeated formula.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 330,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "ἔν",
+    "suggest": "ἕν",
+    "note": "Numeral one, with rough breathing, expected.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 332,
+    "chapterLabel": "7",
+    "w": 7,
+    "surface": "αμνον",
+    "suggest": "ἀμνὸν",
+    "note": "Missing breathing and accent.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 336,
+    "chapterLabel": "7",
+    "w": 4,
+    "surface": "ὀγδόῃ",
+    "suggest": "ὀγδόῃ",
+    "note": "Accent normalization only.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 349,
+    "chapterLabel": "7",
+    "w": 4,
+    "surface": "ῥίου",
+    "suggest": "σωτηρίου",
+    "note": "Truncated word in recurring phrase θυσίαν σωτηρίου.",
+    "batchId": "004_b0002"
+  },
+  {
+    "sentenceId": 372,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "ἧ",
+    "suggest": "ᾗ",
+    "note": "Relative dative requires iota subscript.",
+    "batchId": "004_b0002"
   }
 ]

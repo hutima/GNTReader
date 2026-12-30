@@ -304,5 +304,95 @@
     "w": 2,
     "surface": "ἐνπαραγίνεταί",
     "suggest": "ἐμπαραγίνεταί"
+  },
+  {
+    "sentenceId": 176,
+    "chapterLabel": "6",
+    "batchId": "029_b0001",
+    "note": "Expected nasal assimilation in ἐγκλοιόω.",
+    "w": 10,
+    "surface": "ἐνκλοίωσαι",
+    "suggest": "ἐγκλοίωσαι"
+  },
+  {
+    "sentenceId": 204,
+    "chapterLabel": "7",
+    "batchId": "029_b0001",
+    "note": "Instrumental dative with τέτακα.",
+    "w": 1,
+    "surface": "κειρία",
+    "suggest": "κειρίᾳ"
+  },
+  {
+    "sentenceId": 207,
+    "chapterLabel": "7",
+    "batchId": "029_b0001",
+    "note": "Corrupted elided preposition διά.",
+    "w": 19,
+    "surface": "δἰ",
+    "suggest": "διʼ"
+  },
+  {
+    "sentenceId": 226,
+    "chapterLabel": "8",
+    "batchId": "029_b0001",
+    "note": "Missing initial π in πᾶν δὲ τίμιον.",
+    "w": 6,
+    "surface": "ᾶν",
+    "suggest": "πᾶν"
+  },
+  {
+    "sentenceId": 233,
+    "chapterLabel": "8",
+    "batchId": "029_b0001",
+    "note": "Corrupted elided preposition διά.",
+    "w": 1,
+    "surface": "δἰ",
+    "suggest": "διʼ"
+  },
+  {
+    "sentenceId": 234,
+    "chapterLabel": "8",
+    "batchId": "029_b0001",
+    "note": "Corrupted elided preposition διά.",
+    "w": 7,
+    "surface": "δἰ",
+    "suggest": "διʼ"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "9",
+    "batchId": "029_b0001",
+    "note": "Corrupted elided preposition διά.",
+    "w": 3,
+    "surface": "δἱ",
+    "suggest": "διʼ"
+  },
+  {
+    "sentenceId": 276,
+    "chapterLabel": "9",
+    "batchId": "029_b0001",
+    "note": "Article has an acute instead of a rough breathing.",
+    "w": 1,
+    "surface": "ό",
+    "suggest": "ὁ"
+  },
+  {
+    "sentenceId": 277,
+    "chapterLabel": "9",
+    "batchId": "029_b0001",
+    "note": "Corrupted negative conjunction μηδέ.",
+    "w": 7,
+    "surface": "αηδὲ",
+    "suggest": "μηδὲ"
+  },
+  {
+    "sentenceId": 346,
+    "chapterLabel": "11",
+    "batchId": "029_b0001",
+    "note": "Extra α in genitive plural ending.",
+    "w": 11,
+    "surface": "παρανόμαων",
+    "suggest": "παρανόμων"
   }
 ]

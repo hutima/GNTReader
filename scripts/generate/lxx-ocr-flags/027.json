@@ -178,5 +178,41 @@
     "suggest": "ἐγκατέλιπέν",
     "note": "Expected nasal assimilation in ἐγκαταλείπω.",
     "batchId": "027_b0004"
+  },
+  {
+    "sentenceId": 1030,
+    "chapterLabel": "47",
+    "w": 6,
+    "surface": "ἤλθοσαν",
+    "suggest": "ἦλθον",
+    "note": "Standard aorist plural of ἔρχομαι.",
+    "batchId": "027_b0005"
+  },
+  {
+    "sentenceId": 1120,
+    "chapterLabel": "50",
+    "w": 11,
+    "surface": "ἐνκαίνισον",
+    "suggest": "ἐγκαίνισον",
+    "note": "Assimilation in the imperative of ἐγκαινίζω.",
+    "batchId": "027_b0005"
+  },
+  {
+    "sentenceId": 1135,
+    "chapterLabel": "51",
+    "w": 2,
+    "surface": "ἐνκαυχᾷ",
+    "suggest": "ἐγκαυχᾷ",
+    "note": "Assimilation in ἐγκαυχάομαι.",
+    "batchId": "027_b0005"
+  },
+  {
+    "sentenceId": 1142,
+    "chapterLabel": "51",
+    "w": 1,
+    "surface": "διάψαλμα",
+    "suggest": "διάψαλμα",
+    "note": "Normalize Greek accent encoding.",
+    "batchId": "027_b0005"
   }
 ]
