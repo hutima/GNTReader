@@ -254,8 +254,27 @@ workers only the changed sentences, with at most the sentence before and after a
 online LXX (even one with a different text base), then an English translation, only to choose between readings that fit the damaged Swete text.
 Fix the 106 spacing-breathing words first, then decide on the other missing morphology from a sample.
 
+6. **Combined lexicon pass (user, 2026-12-30; after the QC, if the budget allows).** In search, merge duplicate Greek entries (Aaron appears twice); when
+   one of the duplicates has a Strong's number, that entry is the primary one and supplies the displayed headword. In the English gloss list, ignore a
+   leading article ("a (something)") for dictionary order. Code: `src/search/lexemes.ts`.
+
+**Releases (user, 2026-12-30).** Steps 1-6 together are v1.1. Ship all of them before starting v1.2.
+
+**v1.2: LXX glosses that follow the morphology.** A large, separate task. The user wants a rough, mechanical rule set keyed on lexeme plus parsing,
+for example a dative noun shows "in X". Generate it by code, with no per-word model calls. The user expects the app to be feature complete across
+Greek NT, LXX and Hebrew after this. Open points to settle at the start: a noun governed by a preposition must not repeat it (`ἐν` + dative should
+not read "in in X"), datives of persons usually read "to X", and an article or adjective in the same phrase should not carry the case word again.
+
 **Budget (user, 2026-12-30): start nothing new at 75% of the five-hour limit, then wind down.** Count running workers: about 3% a batch. Commit each step separately with `verify.sh` green. A push can cancel a Pages deployment
 that is still queued, so check `gh run list` and confirm the last push deployed.
+
+## Pending browser checks (shipped without one, user's decision 2026-12-30)
+
+The user was away and asked to push on green automated checks alone. Check these in a real browser at the next chance, and hotfix what fails:
+
+- **Hidden alternate verse numbers (fcae9c5).** Open Sirach 1, Judith 5, 1 Esdras 1 and 5:60, 3 Kingdoms 5-6 and 14:1. No `(3)`, `()`, `¹¹` or Roman
+  numeral should show; the real verse labels stay; no doubled or missing spaces; tapping a word that follows a hidden number selects the right word and
+  clause; headings and copied text are clean. 3 Kingdoms 14:1 is expected to be empty (Swete has no 14:1-20 there). Code: `src/ui/lxxEditorial.ts`.
 
 ## Post-release fixes
 
