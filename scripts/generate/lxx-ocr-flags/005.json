@@ -2986,5 +2986,320 @@
     "suggest": "ἔσται",
     "note": "Corrupted future of εἰμί.",
     "batchId": "005_b0007"
+  },
+  {
+    "sentenceId": 826,
+    "chapterLabel": "27",
+    "w": 4,
+    "surface": "ἥσεις",
+    "suggest": "εἰς",
+    "note": "Likely corruption of the preposition before θυσιαστήριον.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 826,
+    "chapterLabel": "27",
+    "w": 5,
+    "surface": "θυσιαατήριον",
+    "suggest": "θυσιαστήριον",
+    "note": "Duplicated vowel and missing sigma.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 826,
+    "chapterLabel": "27",
+    "w": 8,
+    "surface": "θεῶ",
+    "suggest": "θεῷ",
+    "note": "Missing iota subscript in the dative.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 830,
+    "chapterLabel": "27",
+    "w": 8,
+    "surface": "Τυρίῳ",
+    "suggest": "Κυρίῳ",
+    "note": "Likely initial-letter confusion in the divine title.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 830,
+    "chapterLabel": "27",
+    "w": 9,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 830,
+    "chapterLabel": "27",
+    "w": 10,
+    "surface": "θεῶ",
+    "suggest": "θεῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 836,
+    "chapterLabel": "27",
+    "w": 15,
+    "surface": "κα",
+    "suggest": "ἢ",
+    "note": "Corrupted disjunction between γλυπτὸν and χωνευτόν.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 844,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "Ἐπικατάπατος",
+    "suggest": "Ἐπικατάρατος",
+    "note": "Pi appears in place of rho.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 846,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "Ἐπικατάπατος",
+    "suggest": "Ἐπικατάρατος",
+    "note": "Pi appears in place of rho.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 846,
+    "chapterLabel": "27",
+    "w": 11,
+    "surface": "συνκάλυμμα",
+    "suggest": "συγκάλυμμα",
+    "note": "Likely nasal-letter confusion; compare the supplied lemma.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 850,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "Ἐπικατάπατος",
+    "suggest": "Ἐπικατάρατος",
+    "note": "Pi appears in place of rho.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 852,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "Ἐπικατάπατος",
+    "suggest": "Ἐπικατάρατος",
+    "note": "Pi appears in place of rho.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 856,
+    "chapterLabel": "27",
+    "w": 1,
+    "surface": "Ἐπικατάπατος",
+    "suggest": "Ἐπικατάρατος",
+    "note": "Pi appears in place of rho.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 861,
+    "chapterLabel": "27",
+    "w": 5,
+    "surface": "λᾶος",
+    "suggest": "λαός",
+    "note": "Incorrect accentuation for λαός.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 862,
+    "chapterLabel": "28",
+    "w": 35,
+    "surface": "ἔθην",
+    "suggest": "ἔθνη",
+    "note": "Transposed letters in the plural of ἔθνος.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 863,
+    "chapterLabel": "28",
+    "w": 14,
+    "surface": "ἀκούσης",
+    "suggest": "ἀκούσῃς",
+    "note": "Missing iota subscript in the second-person subjunctive.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 864,
+    "chapterLabel": "28",
+    "w": 6,
+    "surface": "εὑλογημένος",
+    "suggest": "εὐλογημένος",
+    "note": "Incorrect rough breathing.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 866,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "ἐνκαταλίμματά",
+    "suggest": "ἐγκαταλίμματά",
+    "note": "Nasal-letter confusion; compare the supplied lemma.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 867,
+    "chapterLabel": "28",
+    "w": 8,
+    "surface": "εὐλσγημένος",
+    "suggest": "εὐλογημένος",
+    "note": "Sigma appears in place of omicron.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 876,
+    "chapterLabel": "28",
+    "w": 22,
+    "surface": "ἁ",
+    "suggest": "ἀκούσῃς",
+    "note": "Apparently truncated verb after ἐὰν; compare ἀκούσῃς in S871.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 878,
+    "chapterLabel": "28",
+    "w": 27,
+    "surface": "ἁ",
+    "suggest": "αἱ",
+    "note": "Likely corrupted feminine plural article.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 883,
+    "chapterLabel": "28",
+    "w": 13,
+    "surface": "ἐμ",
+    "suggest": "ἐν",
+    "note": "Likely final consonant confusion before πάντα.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 883,
+    "chapterLabel": "28",
+    "w": 16,
+    "surface": "ἀν’",
+    "suggest": "ἂν",
+    "note": "Incorrect accent and apostrophe on the modal particle.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 892,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "ἑ",
+    "suggest": "ἐκστάσει",
+    "note": "Apparently truncated word; the context suggests ἐκστάσει διανοίας.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 895,
+    "chapterLabel": "28",
+    "w": 1,
+    "surface": "γυναὶκα",
+    "suggest": "γυναῖκα",
+    "note": "Incorrect accentuation of the accusative singular.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 899,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Omicron appears in place of alpha.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 921,
+    "chapterLabel": "28",
+    "w": 23,
+    "surface": "στις",
+    "suggest": "ὅστις",
+    "note": "Missing initial syllable of the relative pronoun.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 926,
+    "chapterLabel": "28",
+    "w": 25,
+    "surface": "δφθαλμῷ",
+    "suggest": "ὀφθαλμῷ",
+    "note": "Delta appears in place of omicron with breathing.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 931,
+    "chapterLabel": "28",
+    "w": 11,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 934,
+    "chapterLabel": "28",
+    "w": 9,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Relative pronoun requires rough breathing.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 938,
+    "chapterLabel": "28",
+    "w": 19,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 940,
+    "chapterLabel": "28",
+    "w": 8,
+    "surface": "Ρ",
+    "suggest": "τὸ",
+    "note": "Stray capital rho; context suggests the article in τὸ πρωί.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 941,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "αἰ",
+    "suggest": "ᾧ",
+    "note": "Likely corrupted connective or particle before φοβηθήσῃ; reading uncertain.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "29",
+    "w": 2,
+    "surface": "ἐπατά",
+    "suggest": "ἐπατάξαμεν",
+    "note": "Split verb; join with following fragment.",
+    "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "29",
+    "w": 3,
+    "surface": "ξαμεν",
+    "suggest": "ἐπατάξαμεν",
+    "note": "Second fragment of the split verb.",
+    "batchId": "005_b0008"
   }
 ]
