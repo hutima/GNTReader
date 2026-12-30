@@ -1,0 +1,3485 @@
+[
+  {
+    "sentenceId": 3,
+    "chapterLabel": "1",
+    "batchId": "027_b0000",
+    "note": "Malformed accent and breathing.",
+    "w": 9,
+    "surface": "τἀς",
+    "suggest": "τὰς"
+  },
+  {
+    "sentenceId": 15,
+    "chapterLabel": "2",
+    "batchId": "027_b0000",
+    "note": "Context requires son.",
+    "w": 5,
+    "surface": "ἰός",
+    "suggest": "υἱός"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "2",
+    "batchId": "027_b0000",
+    "note": "Normalize accent encoding.",
+    "w": 10,
+    "surface": "τρόμῳ",
+    "suggest": "τρόμῳ"
+  },
+  {
+    "sentenceId": 24,
+    "chapterLabel": "3",
+    "batchId": "027_b0000",
+    "note": "Incorrect breathing and accent.",
+    "w": 5,
+    "surface": "θλἰβοντές",
+    "suggest": "θλίβοντές"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "4",
+    "batchId": "027_b0000",
+    "note": "Malformed breathing and accent.",
+    "w": 1,
+    "surface": "διἁψαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 54,
+    "chapterLabel": "4",
+    "batchId": "027_b0000",
+    "note": "Corrupted form of κατοικίζω.",
+    "w": 8,
+    "surface": "κσυῴκισάς",
+    "suggest": "κατῴκισάς"
+  },
+  {
+    "sentenceId": 55,
+    "chapterLabel": "5",
+    "batchId": "027_b0000",
+    "note": "Missing rough breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "5",
+    "batchId": "027_b0000",
+    "note": "Likely ν for υ.",
+    "w": 11,
+    "surface": "μον",
+    "suggest": "μου"
+  },
+  {
+    "sentenceId": 75,
+    "chapterLabel": "5",
+    "batchId": "027_b0000",
+    "note": "Incorrect accent placement.",
+    "w": 7,
+    "surface": "αὺτοῖς",
+    "suggest": "αὐτοῖς"
+  },
+  {
+    "sentenceId": 79,
+    "chapterLabel": "6",
+    "batchId": "027_b0000",
+    "note": "Incorrect breathing in name.",
+    "w": 3,
+    "surface": "Δαυεἰδ",
+    "suggest": "Δαυείδ"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "7",
+    "batchId": "027_b0000",
+    "note": "Missing rough breathing.",
+    "w": 8,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "7",
+    "batchId": "027_b0000",
+    "note": "Incorrect breathing and accent.",
+    "w": 12,
+    "surface": "υίοῦ",
+    "suggest": "υἱοῦ"
+  },
+  {
+    "sentenceId": 115,
+    "chapterLabel": "7",
+    "batchId": "027_b0000",
+    "note": "Likely ν for μ in compound.",
+    "w": 7,
+    "surface": "ἐνπεσεῖται",
+    "suggest": "ἐμπεσεῖται"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "8",
+    "batchId": "027_b0000",
+    "note": "Missing accent.",
+    "w": 4,
+    "surface": "ὑπερ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 143,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Incorrect nasal in compound.",
+    "w": 12,
+    "surface": "ἐνκατέλιπες",
+    "suggest": "ἐγκατέλιπες"
+  },
+  {
+    "sentenceId": 151,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Likely φ for ψ.",
+    "w": 2,
+    "surface": "διαφάλματος",
+    "suggest": "διαψάλματος"
+  },
+  {
+    "sentenceId": 159,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Likely ν for μ in compound.",
+    "w": 6,
+    "surface": "ἐνπυρίζεται",
+    "suggest": "ἐμπυρίζεται"
+  },
+  {
+    "sentenceId": 160,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Assimilation in compound.",
+    "w": 1,
+    "surface": "συνλαμβάνονται",
+    "suggest": "συλλαμβάνονται"
+  },
+  {
+    "sentenceId": 165,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Corrupted initial letter.",
+    "w": 1,
+    "surface": "κἶπεν",
+    "suggest": "εἶπεν"
+  },
+  {
+    "sentenceId": 167,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Likely ν for γ before κ.",
+    "w": 1,
+    "surface": "ἐνκάθηται",
+    "suggest": "ἐγκάθηται"
+  },
+  {
+    "sentenceId": 179,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Incorrect nasal in compound.",
+    "w": 3,
+    "surface": "ἐνκαταλέλειπται",
+    "suggest": "ἐγκαταλέλειπται"
+  },
+  {
+    "sentenceId": 179,
+    "chapterLabel": "9",
+    "batchId": "027_b0000",
+    "note": "Corrupted imperfect of εἰμί.",
+    "w": 8,
+    "surface": "ὖσθα",
+    "suggest": "ἦσθα"
+  },
+  {
+    "sentenceId": 227,
+    "chapterLabel": "13",
+    "batchId": "027_b0000",
+    "note": "Likely φ for ψ.",
+    "w": 1,
+    "surface": "φαλμὸς",
+    "suggest": "ψαλμὸς"
+  },
+  {
+    "sentenceId": 239,
+    "chapterLabel": "13",
+    "batchId": "027_b0001",
+    "note": "Imperfect of εἰμί requires smooth breathing and circumflex.",
+    "w": 6,
+    "surface": "ἣν",
+    "suggest": "ἦν"
+  },
+  {
+    "sentenceId": 264,
+    "chapterLabel": "15",
+    "batchId": "027_b0001",
+    "note": "The prefix ἐν- assimilates to ἐγ- before κ.",
+    "w": 3,
+    "surface": "ἐνκαταλείψεις",
+    "suggest": "ἐγκαταλείψεις"
+  },
+  {
+    "sentenceId": 276,
+    "chapterLabel": "16",
+    "batchId": "027_b0001",
+    "note": "Likely OCR confusion of ν with υ in the imperative κλῖνον.",
+    "w": 1,
+    "surface": "κλῖυον",
+    "suggest": "κλῖνον"
+  },
+  {
+    "sentenceId": 276,
+    "chapterLabel": "16",
+    "batchId": "027_b0001",
+    "note": "Missing accent.",
+    "w": 9,
+    "surface": "ῥηματων",
+    "suggest": "ῥημάτων"
+  },
+  {
+    "sentenceId": 288,
+    "chapterLabel": "17",
+    "batchId": "027_b0001",
+    "note": "Incorrect breathing and accent in the proper name.",
+    "w": 5,
+    "surface": "Δαυεἰδ",
+    "suggest": "Δαυείδ"
+  },
+  {
+    "sentenceId": 306,
+    "chapterLabel": "17",
+    "batchId": "027_b0001",
+    "note": "The prefix ἐν- assimilates to ἐμ- before π.",
+    "w": 18,
+    "surface": "ἐνπνεύσεως",
+    "suggest": "ἐμπνεύσεως"
+  },
+  {
+    "sentenceId": 306,
+    "chapterLabel": "17",
+    "batchId": "027_b0001",
+    "note": "Genitive of ὀργή is expected in πνεύματος ὀργῆς σου.",
+    "w": 20,
+    "surface": "ἀργῆς",
+    "suggest": "ὀργῆς"
+  },
+  {
+    "sentenceId": 330,
+    "chapterLabel": "17",
+    "batchId": "027_b0001",
+    "note": "Missing accent in the aorist indicative.",
+    "w": 9,
+    "surface": "ἠσθενησαν",
+    "suggest": "ἠσθένησαν"
+  },
+  {
+    "sentenceId": 346,
+    "chapterLabel": "18",
+    "batchId": "027_b0001",
+    "note": "Missing initial ε in the preposition εἰς.",
+    "w": 1,
+    "surface": "ἰς",
+    "suggest": "Εἰς"
+  },
+  {
+    "sentenceId": 347,
+    "chapterLabel": "18",
+    "batchId": "027_b0001",
+    "note": "Likely OCR insertion of ε in the proper name.",
+    "w": 3,
+    "surface": "Δαυείδ",
+    "suggest": "Δαυίδ"
+  },
+  {
+    "sentenceId": 369,
+    "chapterLabel": "19",
+    "batchId": "027_b0001",
+    "note": "Likely OCR insertion of ε in the proper name.",
+    "w": 3,
+    "surface": "Δαυείδ",
+    "suggest": "Δαυίδ"
+  },
+  {
+    "sentenceId": 383,
+    "chapterLabel": "20",
+    "batchId": "027_b0001",
+    "note": "Likely OCR insertion of ε in the proper name.",
+    "w": 3,
+    "surface": "Δαυείδ",
+    "suggest": "Δαυίδ"
+  },
+  {
+    "sentenceId": 390,
+    "chapterLabel": "20",
+    "batchId": "027_b0001",
+    "note": "Missing accent on the accusative pronoun.",
+    "w": 14,
+    "surface": "αὐτον",
+    "suggest": "αὐτόν"
+  },
+  {
+    "sentenceId": 403,
+    "chapterLabel": "21",
+    "batchId": "027_b0002",
+    "note": "Incorrect breathing and accent.",
+    "w": 1,
+    "surface": "ἳνα",
+    "suggest": "ἵνα"
+  },
+  {
+    "sentenceId": 411,
+    "chapterLabel": "21",
+    "batchId": "027_b0002",
+    "note": "Missing θ in passive form.",
+    "w": 3,
+    "surface": "ἐπερίφην",
+    "suggest": "ἐπερίφθην"
+  },
+  {
+    "sentenceId": 438,
+    "chapterLabel": "21",
+    "batchId": "027_b0002",
+    "note": "Missing θ in future passive form.",
+    "w": 1,
+    "surface": "ἀναγγελήσεται",
+    "suggest": "ἀναγγελθήσεται"
+  },
+  {
+    "sentenceId": 466,
+    "chapterLabel": "24",
+    "batchId": "027_b0002",
+    "note": "Accusative plural modifier required by ὁδούς.",
+    "w": 1,
+    "surface": "πὰς",
+    "suggest": "πάσας"
+  },
+  {
+    "sentenceId": 469,
+    "chapterLabel": "24",
+    "batchId": "027_b0002",
+    "note": "Missing breathing on εἰσιν.",
+    "w": 13,
+    "surface": "είσιν",
+    "suggest": "εἰσιν"
+  },
+  {
+    "sentenceId": 498,
+    "chapterLabel": "25",
+    "batchId": "027_b0002",
+    "note": "Accusative τόπον in parallel with εὐπρεπίαν.",
+    "w": 7,
+    "surface": "τόπαν",
+    "suggest": "τόπον"
+  },
+  {
+    "sentenceId": 562,
+    "chapterLabel": "29",
+    "batchId": "027_b0002",
+    "note": "Nasal assimilation before κ.",
+    "w": 4,
+    "surface": "ἐνκαινισμοῦ",
+    "suggest": "ἐγκαινισμοῦ"
+  },
+  {
+    "sentenceId": 583,
+    "chapterLabel": "30",
+    "batchId": "027_b0002",
+    "note": "Corrupt spelling of ear.",
+    "w": 5,
+    "surface": "οδς",
+    "suggest": "οὖς"
+  },
+  {
+    "sentenceId": 595,
+    "chapterLabel": "30",
+    "batchId": "027_b0002",
+    "note": "Misplaced breathing and accent.",
+    "w": 3,
+    "surface": "θλἰβομαι",
+    "suggest": "θλίβομαι"
+  },
+  {
+    "sentenceId": 627,
+    "chapterLabel": "31",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 16,
+    "surface": "ἐνπαγῆναι",
+    "suggest": "ἐμπαγῆναι"
+  },
+  {
+    "sentenceId": 637,
+    "chapterLabel": "31",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 4,
+    "surface": "συνβιβῶ",
+    "suggest": "συμβιβῶ"
+  },
+  {
+    "sentenceId": 666,
+    "chapterLabel": "33",
+    "batchId": "027_b0003",
+    "note": "Incorrect initial breathing and accent.",
+    "w": 4,
+    "surface": "ήλλοίωσεν",
+    "suggest": "ἠλλοίωσεν"
+  },
+  {
+    "sentenceId": 687,
+    "chapterLabel": "33",
+    "batchId": "027_b0003",
+    "note": "Corrupted form in context: καὶ τοὺς ταπεινοὺς τῷ πνεύματι σώσει.",
+    "w": 12,
+    "surface": "σώκεο",
+    "suggest": "σώσει"
+  },
+  {
+    "sentenceId": 694,
+    "chapterLabel": "34",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 4,
+    "surface": "σύνκλεισον",
+    "suggest": "σύγκλεισον"
+  },
+  {
+    "sentenceId": 707,
+    "chapterLabel": "34",
+    "batchId": "027_b0003",
+    "note": "Dative of νηστεία requires ει and subscript iota.",
+    "w": 13,
+    "surface": "νηστία",
+    "suggest": "νηστείᾳ"
+  },
+  {
+    "sentenceId": 726,
+    "chapterLabel": "34",
+    "batchId": "027_b0003",
+    "note": "Duplicated ending.",
+    "w": 8,
+    "surface": "κακοῖςκοῖς",
+    "suggest": "κακοῖς"
+  },
+  {
+    "sentenceId": 756,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 5,
+    "surface": "ἐνκατάλιπε",
+    "suggest": "ἐγκατάλιπε"
+  },
+  {
+    "sentenceId": 757,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect breathing and accent.",
+    "w": 3,
+    "surface": "ὤστε",
+    "suggest": "ὥστε"
+  },
+  {
+    "sentenceId": 774,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 10,
+    "surface": "ἐνκαταλελιμμένον",
+    "suggest": "ἐγκαταλελιμμένον"
+  },
+  {
+    "sentenceId": 777,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 7,
+    "surface": "ἐνκαταλείψει",
+    "suggest": "ἐγκαταλείψει"
+  },
+  {
+    "sentenceId": 783,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 6,
+    "surface": "ἐνκαταλίπῃ",
+    "suggest": "ἐγκαταλίπῃ"
+  },
+  {
+    "sentenceId": 788,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 8,
+    "surface": "ἐνκατάλιμμα",
+    "suggest": "ἐγκατάλιμμα"
+  },
+  {
+    "sentenceId": 789,
+    "chapterLabel": "36",
+    "batchId": "027_b0003",
+    "note": "Incorrect nasal assimilation.",
+    "w": 9,
+    "surface": "ἐνκαταλίμματα",
+    "suggest": "ἐγκαταλίμματα"
+  },
+  {
+    "sentenceId": 803,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Incorrect consonant assimilation.",
+    "w": 6,
+    "surface": "ἐνπαιγμῶν",
+    "suggest": "ἐμπαιγμῶν"
+  },
+  {
+    "sentenceId": 806,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Incorrect consonant assimilation.",
+    "w": 5,
+    "surface": "ἐνκατέλιπέν",
+    "suggest": "ἐγκατέλιπέν"
+  },
+  {
+    "sentenceId": 812,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Corrupted conjunction.",
+    "w": 1,
+    "surface": "ἰτι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 814,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Missing accent and doubled rho.",
+    "w": 18,
+    "surface": "ἐμεγαλορημονησαν",
+    "suggest": "ἐμεγαλορρημόνησαν"
+  },
+  {
+    "sentenceId": 819,
+    "chapterLabel": "37",
+    "batchId": "027_b0004",
+    "note": "Incorrect consonant assimilation.",
+    "w": 2,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς"
+  },
+  {
+    "sentenceId": 823,
+    "chapterLabel": "38",
+    "batchId": "027_b0004",
+    "note": "Misplaced breathing.",
+    "w": 3,
+    "surface": "τἔλος",
+    "suggest": "τέλος"
+  },
+  {
+    "sentenceId": 871,
+    "chapterLabel": "39",
+    "batchId": "027_b0004",
+    "note": "Incorrect consonant assimilation.",
+    "w": 12,
+    "surface": "ἐνκατέλιπέν",
+    "suggest": "ἐγκατέλιπέν"
+  },
+  {
+    "sentenceId": 894,
+    "chapterLabel": "40",
+    "batchId": "027_b0004",
+    "note": "Incorrect accent.",
+    "w": 1,
+    "surface": "σῦ",
+    "suggest": "σὺ"
+  },
+  {
+    "sentenceId": 900,
+    "chapterLabel": "41",
+    "batchId": "027_b0004",
+    "note": "Corrupted relative pronoun in ὃν τρόπον.",
+    "w": 1,
+    "surface": "Ὃυ",
+    "suggest": "Ὃν"
+  },
+  {
+    "sentenceId": 905,
+    "chapterLabel": "41",
+    "batchId": "027_b0004",
+    "note": "Missing accent.",
+    "w": 18,
+    "surface": "ἑορταζοντων",
+    "suggest": "ἑορταζόντων"
+  },
+  {
+    "sentenceId": 908,
+    "chapterLabel": "41",
+    "batchId": "027_b0004",
+    "note": "Extraneous alpha.",
+    "w": 1,
+    "surface": "σαωτήριον",
+    "suggest": "σωτήριον"
+  },
+  {
+    "sentenceId": 922,
+    "chapterLabel": "42",
+    "batchId": "027_b0004",
+    "note": "Missing accent.",
+    "w": 4,
+    "surface": "και",
+    "suggest": "καὶ"
+  },
+  {
+    "sentenceId": 956,
+    "chapterLabel": "43",
+    "batchId": "027_b0004",
+    "note": "Incorrect breathing.",
+    "w": 1,
+    "surface": "ὄτι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 975,
+    "chapterLabel": "44",
+    "batchId": "027_b0004",
+    "note": "Misplaced breathing and missing accent.",
+    "w": 4,
+    "surface": "ἐμἱσησας",
+    "suggest": "ἐμίσησας"
+  },
+  {
+    "sentenceId": 1005,
+    "chapterLabel": "45",
+    "batchId": "027_b0005",
+    "note": "Relative pronoun requires a rough breathing.",
+    "w": 6,
+    "surface": "ἂ",
+    "suggest": "ἃ"
+  },
+  {
+    "sentenceId": 1007,
+    "chapterLabel": "45",
+    "batchId": "027_b0005",
+    "note": "Expected assimilated spelling.",
+    "w": 4,
+    "surface": "συνκλάσει",
+    "suggest": "συγκλάσει"
+  },
+  {
+    "sentenceId": 1012,
+    "chapterLabel": "46",
+    "batchId": "027_b0005",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "ὑπερ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1013,
+    "chapterLabel": "46",
+    "batchId": "027_b0005",
+    "note": "OCR misread initial Π.",
+    "w": 1,
+    "surface": "ΙΙάντα",
+    "suggest": "Πάντα"
+  },
+  {
+    "sentenceId": 1026,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Incorrect breathing.",
+    "w": 2,
+    "surface": "ᾡδῆς",
+    "suggest": "ᾠδῆς"
+  },
+  {
+    "sentenceId": 1026,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Malformed dative plural.",
+    "w": 4,
+    "surface": "υἱοῖα",
+    "suggest": "υἱοῖς"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Likely corrupt reading of the phrase describing Mount Zion; exact restoration uncertain.",
+    "w": 14,
+    "surface": "εὐρίζῳ",
+    "suggest": "εὖ ῥιζῳ"
+  },
+  {
+    "sentenceId": 1040,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Proper name normally has acute accent.",
+    "w": 4,
+    "surface": "Σιῶν",
+    "suggest": "Σιών"
+  },
+  {
+    "sentenceId": 1042,
+    "chapterLabel": "47",
+    "batchId": "027_b0005",
+    "note": "Corrupt imperative of τίθημι.",
+    "w": 1,
+    "surface": "θέοθε",
+    "suggest": "θέσθε"
+  },
+  {
+    "sentenceId": 1046,
+    "chapterLabel": "48",
+    "batchId": "027_b0005",
+    "note": "OCR substitution in imperative.",
+    "w": 6,
+    "surface": "ἐυωτίσασθε",
+    "suggest": "ἐνωτίσασθε"
+  },
+  {
+    "sentenceId": 1046,
+    "chapterLabel": "48",
+    "batchId": "027_b0005",
+    "note": "Incorrect breathing/accent combination.",
+    "w": 12,
+    "surface": "οἴ",
+    "suggest": "οἵ"
+  },
+  {
+    "sentenceId": 1053,
+    "chapterLabel": "48",
+    "batchId": "027_b0005",
+    "note": "Missing ν in participial accusative plural.",
+    "w": 17,
+    "surface": "ἀποθνήσκουτας",
+    "suggest": "ἀποθνήσκοντας"
+  },
+  {
+    "sentenceId": 1067,
+    "chapterLabel": "48",
+    "batchId": "027_b0005",
+    "note": "Incorrect accent.",
+    "w": 1,
+    "surface": "ὅτὶ",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 1082,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Unemphatic possessive pronoun normally unaccented.",
+    "w": 5,
+    "surface": "σού",
+    "suggest": "σου"
+  },
+  {
+    "sentenceId": 1089,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Incorrect breathing.",
+    "w": 6,
+    "surface": "εἵπω",
+    "suggest": "εἴπω"
+  },
+  {
+    "sentenceId": 1098,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Incorrect accent on pronoun.",
+    "w": 1,
+    "surface": "σῦ",
+    "suggest": "σὺ"
+  },
+  {
+    "sentenceId": 1098,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Expected word for discipline.",
+    "w": 4,
+    "surface": "παιδίαν",
+    "suggest": "παιδείαν"
+  },
+  {
+    "sentenceId": 1100,
+    "chapterLabel": "49",
+    "batchId": "027_b0005",
+    "note": "Missing accent.",
+    "w": 11,
+    "surface": "δολιοτητα",
+    "suggest": "δολιότητα"
+  },
+  {
+    "sentenceId": 1120,
+    "chapterLabel": "50",
+    "batchId": "027_b0005",
+    "note": "Expected assimilated spelling.",
+    "w": 11,
+    "surface": "ἐνκαίνισον",
+    "suggest": "ἐγκαίνισον"
+  },
+  {
+    "sentenceId": 1129,
+    "chapterLabel": "50",
+    "batchId": "027_b0005",
+    "note": "Missing breathing and accent.",
+    "w": 14,
+    "surface": "ουθενώσει",
+    "suggest": "οὐθενώσει"
+  },
+  {
+    "sentenceId": 1134,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Missing ν.",
+    "w": 1,
+    "surface": "συέσεως",
+    "suggest": "συνέσεως"
+  },
+  {
+    "sentenceId": 1134,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Corrupt infinitive ending.",
+    "w": 15,
+    "surface": "εἰπεῖὰ",
+    "suggest": "εἰπεῖν"
+  },
+  {
+    "sentenceId": 1135,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Expected assimilated spelling.",
+    "w": 2,
+    "surface": "ἐνκαυχᾷ",
+    "suggest": "ἐγκαυχᾷ"
+  },
+  {
+    "sentenceId": 1135,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Extraneous final sigma.",
+    "w": 10,
+    "surface": "ἡμέρανς",
+    "suggest": "ἡμέραν"
+  },
+  {
+    "sentenceId": 1141,
+    "chapterLabel": "51",
+    "batchId": "027_b0005",
+    "note": "Incorrect breathing on initial rho.",
+    "w": 10,
+    "surface": "ῤίζωμά",
+    "suggest": "ῥίζωμά"
+  },
+  {
+    "sentenceId": 1155,
+    "chapterLabel": "52",
+    "batchId": "027_b0005",
+    "note": "Corrupt plural verbal ending.",
+    "w": 4,
+    "surface": "ἐπεκαλέσαυτο",
+    "suggest": "ἐπεκαλέσαντο"
+  },
+  {
+    "sentenceId": 1167,
+    "chapterLabel": "53",
+    "batchId": "027_b0005",
+    "note": "OCR substitution of φ for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1175,
+    "chapterLabel": "54",
+    "batchId": "027_b0005",
+    "note": "Incorrect diacritic on initial vowel.",
+    "w": 5,
+    "surface": "ϋμνοις",
+    "suggest": "ὕμνοις"
+  },
+  {
+    "sentenceId": 1179,
+    "chapterLabel": "54",
+    "batchId": "027_b0005",
+    "note": "Likely vowel misreading in ἐν ὀργῇ.",
+    "w": 8,
+    "surface": "ἀργῇ",
+    "suggest": "ὀργῇ"
+  },
+  {
+    "sentenceId": 1225,
+    "chapterLabel": "56",
+    "batchId": "027_b0005",
+    "note": "Corrupted or merged word; following word also contains misplaced Σαούλ.",
+    "w": 4,
+    "surface": "στηλοΣαούλ",
+    "suggest": "στηλογραφίαν"
+  },
+  {
+    "sentenceId": 1225,
+    "chapterLabel": "56",
+    "batchId": "027_b0005",
+    "note": "Likely displaced portion of preceding word and name.",
+    "w": 5,
+    "surface": "γραφίαν",
+    "suggest": "Σαούλ"
+  },
+  {
+    "sentenceId": 1225,
+    "chapterLabel": "56",
+    "batchId": "027_b0005",
+    "note": "Missing breathing.",
+    "w": 6,
+    "surface": "εν",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1227,
+    "chapterLabel": "56",
+    "batchId": "027_b0006",
+    "note": "Dative singular of σκιά.",
+    "w": 11,
+    "surface": "σκιῷ",
+    "suggest": "σκιᾷ"
+  },
+  {
+    "sentenceId": 1236,
+    "chapterLabel": "56",
+    "batchId": "027_b0006",
+    "note": "Corrupt form of ἐμπίπτω in context.",
+    "w": 7,
+    "surface": "ἐυέπεσαν",
+    "suggest": "ἐνέπεσαν"
+  },
+  {
+    "sentenceId": 1237,
+    "chapterLabel": "56",
+    "batchId": "027_b0006",
+    "note": "Incorrect initial breathing and accent.",
+    "w": 1,
+    "surface": "έτοίμη",
+    "suggest": "ἑτοίμη"
+  },
+  {
+    "sentenceId": 1253,
+    "chapterLabel": "57",
+    "batchId": "027_b0006",
+    "note": "Expected assimilation of ν before π.",
+    "w": 14,
+    "surface": "συνπλέκουσιν",
+    "suggest": "συμπλέκουσιν"
+  },
+  {
+    "sentenceId": 1266,
+    "chapterLabel": "58",
+    "batchId": "027_b0006",
+    "note": "First part of incorrectly split word.",
+    "w": 4,
+    "surface": "στηλο",
+    "suggest": "στηλογραφίαν"
+  },
+  {
+    "sentenceId": 1266,
+    "chapterLabel": "58",
+    "batchId": "027_b0006",
+    "note": "Second part of incorrectly split word.",
+    "w": 5,
+    "surface": "γραφίαν",
+    "suggest": "στηλογραφίαν"
+  },
+  {
+    "sentenceId": 1299,
+    "chapterLabel": "59",
+    "batchId": "027_b0006",
+    "note": "Extraneous ξ in verb.",
+    "w": 1,
+    "surface": "ἔδξδωκας",
+    "suggest": "ἔδωκας"
+  },
+  {
+    "sentenceId": 1299,
+    "chapterLabel": "59",
+    "batchId": "027_b0006",
+    "note": "Incorrect vowel in genitive of πρόσωπον.",
+    "w": 9,
+    "surface": "προσάπου",
+    "suggest": "προσώπου"
+  },
+  {
+    "sentenceId": 1312,
+    "chapterLabel": "60",
+    "batchId": "027_b0006",
+    "note": "Incorrect breathing on ὕμνος.",
+    "w": 5,
+    "surface": "ὔμνοις",
+    "suggest": "ὕμνοις"
+  },
+  {
+    "sentenceId": 1324,
+    "chapterLabel": "60",
+    "batchId": "027_b0006",
+    "note": "Expected dative of ὄνομα with article τῷ.",
+    "w": 11,
+    "surface": "ἀνόματί",
+    "suggest": "ὀνόματί"
+  },
+  {
+    "sentenceId": 1325,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Missing rough breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1327,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Merged noun and pronoun with corrupt breathing.",
+    "w": 6,
+    "surface": "ψυχἠμου",
+    "suggest": "ψυχὴ μου"
+  },
+  {
+    "sentenceId": 1335,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Extraneous α in σωτήρ.",
+    "w": 6,
+    "surface": "σαωτήρ",
+    "suggest": "σωτήρ"
+  },
+  {
+    "sentenceId": 1338,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Corrupt liturgical marker.",
+    "w": 1,
+    "surface": "διάγαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1344,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Extraneous α in genitive plural.",
+    "w": 11,
+    "surface": "ἀνθρώπαων",
+    "suggest": "ἀνθρώπων"
+  },
+  {
+    "sentenceId": 1348,
+    "chapterLabel": "61",
+    "batchId": "027_b0006",
+    "note": "Incorrect vowel sequence in pronoun.",
+    "w": 25,
+    "surface": "αὐτυῦ",
+    "suggest": "αὐτοῦ"
+  },
+  {
+    "sentenceId": 1359,
+    "chapterLabel": "62",
+    "batchId": "027_b0006",
+    "note": "Incorrect initial breathing and accent.",
+    "w": 1,
+    "surface": "ὼσεὶ",
+    "suggest": "ὡσεὶ"
+  },
+  {
+    "sentenceId": 1367,
+    "chapterLabel": "63",
+    "batchId": "027_b0006",
+    "note": "Initial Β misrecognized for Ε.",
+    "w": 1,
+    "surface": "Βἰς",
+    "suggest": "Εἰς"
+  },
+  {
+    "sentenceId": 1373,
+    "chapterLabel": "63",
+    "batchId": "027_b0006",
+    "note": "Incorrect breathing in interrogative pronoun.",
+    "w": 2,
+    "surface": "Τἰς",
+    "suggest": "Τίς"
+  },
+  {
+    "sentenceId": 1385,
+    "chapterLabel": "64",
+    "batchId": "027_b0006",
+    "note": "Expected circumflex in feminine nominative singular.",
+    "w": 6,
+    "surface": "πᾱσα",
+    "suggest": "πᾶσα"
+  },
+  {
+    "sentenceId": 1393,
+    "chapterLabel": "64",
+    "batchId": "027_b0006",
+    "note": "Expected dative after ἐν.",
+    "w": 3,
+    "surface": "δυναστία",
+    "suggest": "δυναστείᾳ"
+  },
+  {
+    "sentenceId": 1412,
+    "chapterLabel": "65",
+    "batchId": "027_b0006",
+    "note": "φ misrecognized for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1414,
+    "chapterLabel": "65",
+    "batchId": "027_b0006",
+    "note": "τς misrecognized for τα in ποταμῷ.",
+    "w": 8,
+    "surface": "ποτσμῷ",
+    "suggest": "ποταμῷ"
+  },
+  {
+    "sentenceId": 1421,
+    "chapterLabel": "65",
+    "batchId": "027_b0006",
+    "note": "Missing ο in future middle form.",
+    "w": 11,
+    "surface": "εἰσελεύσμαι",
+    "suggest": "εἰσελεύσομαι"
+  },
+  {
+    "sentenceId": 1421,
+    "chapterLabel": "65",
+    "batchId": "027_b0006",
+    "note": "θ misrecognized for υ in ὁλοκαύτωμα.",
+    "w": 17,
+    "surface": "ὁλοκαθτώμασιν",
+    "suggest": "ὁλοκαυτώμασιν"
+  },
+  {
+    "sentenceId": 1429,
+    "chapterLabel": "66",
+    "batchId": "027_b0006",
+    "note": "Initial δ misrecognized for ὕ.",
+    "w": 5,
+    "surface": "δμνοις",
+    "suggest": "ὕμνοις"
+  },
+  {
+    "sentenceId": 1433,
+    "chapterLabel": "66",
+    "batchId": "027_b0006",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "διαψαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1453,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Spelling of ἀνδρεία.",
+    "w": 10,
+    "surface": "ἀνδρίᾳ",
+    "suggest": "ἀνδρείᾳ"
+  },
+  {
+    "sentenceId": 1461,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "διαψαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1470,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Likely OCR substitution in σωτηρίων.",
+    "w": 7,
+    "surface": "σαντηρίων",
+    "suggest": "σωτηρίων"
+  },
+  {
+    "sentenceId": 1472,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Missing accent.",
+    "w": 14,
+    "surface": "θανατου",
+    "suggest": "θανάτου"
+  },
+  {
+    "sentenceId": 1479,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Final μ appears missing from the proper name.",
+    "w": 13,
+    "surface": "Νεφθαλεί",
+    "suggest": "Νεφθαλείμ"
+  },
+  {
+    "sentenceId": 1480,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Likely υ/ν OCR confusion.",
+    "w": 1,
+    "surface": "ἔυτειλαι",
+    "suggest": "ἔντειλαι"
+  },
+  {
+    "sentenceId": 1480,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Corrupted imperative of δυναμόω.",
+    "w": 6,
+    "surface": "δυνάμαοσον",
+    "suggest": "δυνάμωσον"
+  },
+  {
+    "sentenceId": 1488,
+    "chapterLabel": "67",
+    "batchId": "027_b0007",
+    "note": "Duplicated α and misplaced accent.",
+    "w": 1,
+    "surface": "διαάψαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1498,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Likely ο/ω confusion in the plural verb form.",
+    "w": 6,
+    "surface": "εἰσήλθοσαν",
+    "suggest": "εἰσήλθωσαν"
+  },
+  {
+    "sentenceId": 1521,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Likely incorrect consonant sequence in the imperative of συνέχω.",
+    "w": 11,
+    "surface": "συνσχέτω",
+    "suggest": "συσχέτω"
+  },
+  {
+    "sentenceId": 1523,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Corrupted conjunction preceding θλίβομαι.",
+    "w": 10,
+    "surface": "ξτὶ",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 1532,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Likely υ/ν confusion in νῶτον.",
+    "w": 3,
+    "surface": "υῶτον",
+    "suggest": "νῶτον"
+  },
+  {
+    "sentenceId": 1532,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Assimilated prefix of συγκάμπτω.",
+    "w": 7,
+    "surface": "σύνκαμψον",
+    "suggest": "σύγκαμψον"
+  },
+  {
+    "sentenceId": 1540,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Extra α in σωτηρία.",
+    "w": 8,
+    "surface": "σαωτηρία",
+    "suggest": "σωτηρία"
+  },
+  {
+    "sentenceId": 1540,
+    "chapterLabel": "68",
+    "batchId": "027_b0007",
+    "note": "Duplicated α and misplaced accent.",
+    "w": 12,
+    "surface": "ἀντελαάβετό",
+    "suggest": "ἀντελάβετό"
+  },
+  {
+    "sentenceId": 1548,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Incorrect breathing and accent.",
+    "w": 1,
+    "surface": "Είς",
+    "suggest": "Εἰς"
+  },
+  {
+    "sentenceId": 1549,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Likely γ/ν confusion in ἀνάμνησιν.",
+    "w": 4,
+    "surface": "ἀγάμνησιν",
+    "suggest": "ἀνάμνησιν"
+  },
+  {
+    "sentenceId": 1552,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "First part of a split participle.",
+    "w": 8,
+    "surface": "βουλό",
+    "suggest": "βουλόμενοί"
+  },
+  {
+    "sentenceId": 1552,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Second part of split βουλόμενοί; combine with preceding word.",
+    "w": 9,
+    "surface": "μενοί",
+    "suggest": "βουλόμενοί"
+  },
+  {
+    "sentenceId": 1553,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Missing circumflex on the interjection.",
+    "w": 7,
+    "surface": "Εὐγε",
+    "suggest": "Εὖγε"
+  },
+  {
+    "sentenceId": 1554,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "First part of split participle.",
+    "w": 8,
+    "surface": "ζη",
+    "suggest": "ζητοῦντες"
+  },
+  {
+    "sentenceId": 1554,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Second part of split participle; combine with preceding word.",
+    "w": 9,
+    "surface": "τοῦντές",
+    "suggest": "ζητοῦντες"
+  },
+  {
+    "sentenceId": 1554,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "First part of split participle.",
+    "w": 19,
+    "surface": "ἀγα",
+    "suggest": "ἀγαπῶντες"
+  },
+  {
+    "sentenceId": 1554,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Second part of split participle; combine with preceding word.",
+    "w": 20,
+    "surface": "πῶντες",
+    "suggest": "ἀγαπῶντες"
+  },
+  {
+    "sentenceId": 1555,
+    "chapterLabel": "69",
+    "batchId": "027_b0007",
+    "note": "Corrupted first-person pronoun.",
+    "w": 1,
+    "surface": "ἐγὰ",
+    "suggest": "ἐγὼ"
+  },
+  {
+    "sentenceId": 1574,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Incorrect prefix consonant before κ.",
+    "w": 8,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς"
+  },
+  {
+    "sentenceId": 1576,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Incorrect prefix consonant before κ.",
+    "w": 14,
+    "surface": "ἐνκατέλιπεν",
+    "suggest": "ἐγκατέλιπεν"
+  },
+  {
+    "sentenceId": 1582,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "OCR corruption of σωτηρίαν.",
+    "w": 12,
+    "surface": "σαοτηρίαν",
+    "suggest": "σωτηρίαν"
+  },
+  {
+    "sentenceId": 1584,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Extra initial η.",
+    "w": 1,
+    "surface": "ηἰσελεύσομαι",
+    "suggest": "εἰσελεύσομαι"
+  },
+  {
+    "sentenceId": 1586,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Duplicated α in θαυμάσιά.",
+    "w": 13,
+    "surface": "θαυμαάσιά",
+    "suggest": "θαυμάσιά"
+  },
+  {
+    "sentenceId": 1587,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "Incorrect prefix consonant before κ.",
+    "w": 4,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς"
+  },
+  {
+    "sentenceId": 1594,
+    "chapterLabel": "70",
+    "batchId": "027_b0007",
+    "note": "OCR corruption of δικαιοσύνην.",
+    "w": 12,
+    "surface": "δικαιοσύυην",
+    "suggest": "δικαιοσύνην"
+  },
+  {
+    "sentenceId": 1595,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Likely ω misread as αο.",
+    "w": 25,
+    "surface": "πταοχούς",
+    "suggest": "πτωχούς"
+  },
+  {
+    "sentenceId": 1597,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Extra α in genitive plural.",
+    "w": 6,
+    "surface": "πενήταων",
+    "suggest": "πενήτων"
+  },
+  {
+    "sentenceId": 1598,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Incorrect nasal assimilation and accent.",
+    "w": 2,
+    "surface": "συνπαραμενεί",
+    "suggest": "συμπαραμενεῖ"
+  },
+  {
+    "sentenceId": 1606,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Two merged words.",
+    "w": 12,
+    "surface": "βοηθόςφείσεται",
+    "suggest": "βοηθός φείσεται"
+  },
+  {
+    "sentenceId": 1618,
+    "chapterLabel": "71",
+    "batchId": "027_b0007",
+    "note": "Corrupted initial letters of ὕμνοι.",
+    "w": 3,
+    "surface": "δμνοι",
+    "suggest": "ὕμνοι"
+  },
+  {
+    "sentenceId": 1626,
+    "chapterLabel": "72",
+    "batchId": "027_b0007",
+    "note": "Likely missing augment ἐ.",
+    "w": 1,
+    "surface": "δενοήθησαν",
+    "suggest": "ἐδενοήθησαν"
+  },
+  {
+    "sentenceId": 1633,
+    "chapterLabel": "72",
+    "batchId": "027_b0007",
+    "note": "OCR corruption of the dative of γενεά.",
+    "w": 7,
+    "surface": "γεωεᾷ",
+    "suggest": "γενεᾷ"
+  },
+  {
+    "sentenceId": 1639,
+    "chapterLabel": "72",
+    "batchId": "027_b0007",
+    "note": "Incorrect accent within the verb.",
+    "w": 10,
+    "surface": "ἠλλοιὼθησαν",
+    "suggest": "ἠλλοιώθησαν"
+  },
+  {
+    "sentenceId": 1660,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Final ν misread as υ.",
+    "w": 7,
+    "surface": "ἔστιυ",
+    "suggest": "ἔστιν"
+  },
+  {
+    "sentenceId": 1663,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Intrusive χ.",
+    "w": 10,
+    "surface": "μέσχῳ",
+    "suggest": "μέσῳ"
+  },
+  {
+    "sentenceId": 1666,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Incorrect breathing and accent on article.",
+    "w": 13,
+    "surface": "ἧ",
+    "suggest": "ἡ"
+  },
+  {
+    "sentenceId": 1666,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Two words merged.",
+    "w": 14,
+    "surface": "νύξσὺ",
+    "suggest": "νύξ σὺ"
+  },
+  {
+    "sentenceId": 1672,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Corrupted first part of split participle.",
+    "w": 5,
+    "surface": "κατηησ",
+    "suggest": "κατησχυμμένος"
+  },
+  {
+    "sentenceId": 1673,
+    "chapterLabel": "73",
+    "batchId": "027_b0008",
+    "note": "Intrusive α.",
+    "w": 1,
+    "surface": "πταωχὸς",
+    "suggest": "πτωχὸς"
+  },
+  {
+    "sentenceId": 1683,
+    "chapterLabel": "74",
+    "batchId": "027_b0008",
+    "note": "Article requires rough breathing without accent.",
+    "w": 2,
+    "surface": "ή",
+    "suggest": "ἡ"
+  },
+  {
+    "sentenceId": 1690,
+    "chapterLabel": "74",
+    "batchId": "027_b0008",
+    "note": "ρ misread for ο.",
+    "w": 2,
+    "surface": "ποτήριρν",
+    "suggest": "ποτήριον"
+  },
+  {
+    "sentenceId": 1698,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Missing iota subscript.",
+    "w": 3,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 1698,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Incorrect breathing on ι.",
+    "w": 4,
+    "surface": "Ἰουδαἰᾳ",
+    "suggest": "Ἰουδαίᾳ"
+  },
+  {
+    "sentenceId": 1702,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "φ misread for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1707,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Spurious final σ in possessive pronoun.",
+    "w": 11,
+    "surface": "σους",
+    "suggest": "σου"
+  },
+  {
+    "sentenceId": 1709,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Nasal assimilation requires γ before κ.",
+    "w": 7,
+    "surface": "ἐνκατάλιμμα",
+    "suggest": "ἐγκατάλιμμα"
+  },
+  {
+    "sentenceId": 1710,
+    "chapterLabel": "75",
+    "batchId": "027_b0008",
+    "note": "Corrupted initial letters and accent.",
+    "w": 1,
+    "surface": "εδξασθε",
+    "suggest": "εὔξασθε"
+  },
+  {
+    "sentenceId": 1712,
+    "chapterLabel": "76",
+    "batchId": "027_b0008",
+    "note": "Missing rough breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1731,
+    "chapterLabel": "76",
+    "batchId": "027_b0008",
+    "note": "Breathing misplaced on medial vowel.",
+    "w": 5,
+    "surface": "ἁγἰῳ",
+    "suggest": "ἁγίῳ"
+  },
+  {
+    "sentenceId": 1731,
+    "chapterLabel": "76",
+    "batchId": "027_b0008",
+    "note": "Two words merged.",
+    "w": 8,
+    "surface": "σουοὐ",
+    "suggest": "σου οὐ"
+  },
+  {
+    "sentenceId": 1734,
+    "chapterLabel": "76",
+    "batchId": "027_b0008",
+    "note": "Word split across tokens 14–15.",
+    "w": 14,
+    "surface": "π",
+    "suggest": "πλῆθος"
+  },
+  {
+    "sentenceId": 1754,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Missing rough breathing and incorrect accent.",
+    "w": 3,
+    "surface": "ὔδωρ",
+    "suggest": "ὕδωρ"
+  },
+  {
+    "sentenceId": 1758,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "ν misread as υ.",
+    "w": 13,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 1766,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Extraneous initial article-like character.",
+    "w": 21,
+    "surface": "ὁὡσεὶ",
+    "suggest": "ὡσεὶ"
+  },
+  {
+    "sentenceId": 1773,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Corrupted temporal conjunction.",
+    "w": 1,
+    "surface": "ἄταν",
+    "suggest": "ὅταν"
+  },
+  {
+    "sentenceId": 1775,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Corrupted merged phrase, confirmed by context.",
+    "w": 8,
+    "surface": "καὶσσῃ",
+    "suggest": "καὶ τῇ γλώσσῃ"
+  },
+  {
+    "sentenceId": 1776,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Initial vowel corrupted in possessive pronoun.",
+    "w": 14,
+    "surface": "εὐτοῦ",
+    "suggest": "αὐτοῦ"
+  },
+  {
+    "sentenceId": 1782,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "δ misread for β.",
+    "w": 12,
+    "surface": "θλίδοντος",
+    "suggest": "θλίβοντος"
+  },
+  {
+    "sentenceId": 1799,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "Intrusive α.",
+    "w": 6,
+    "surface": "σκήναωμα",
+    "suggest": "σκήνωμα"
+  },
+  {
+    "sentenceId": 1813,
+    "chapterLabel": "77",
+    "batchId": "027_b0008",
+    "note": "τ misread as ν.",
+    "w": 5,
+    "surface": "νῇ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 1829,
+    "chapterLabel": "78",
+    "batchId": "027_b0008",
+    "note": "Corrupted medial letters and accent.",
+    "w": 1,
+    "surface": "εἰοηλθάτω",
+    "suggest": "εἰσελθάτω"
+  },
+  {
+    "sentenceId": 1829,
+    "chapterLabel": "78",
+    "batchId": "027_b0008",
+    "note": "Intrusive α.",
+    "w": 7,
+    "surface": "πεπεδημέναων",
+    "suggest": "πεπεδημένων"
+  },
+  {
+    "sentenceId": 1829,
+    "chapterLabel": "78",
+    "batchId": "027_b0008",
+    "note": "Corrupted participial ending.",
+    "w": 18,
+    "surface": "τεθαναταομέναων",
+    "suggest": "τεθανατωμένων"
+  },
+  {
+    "sentenceId": 1833,
+    "chapterLabel": "79",
+    "batchId": "027_b0008",
+    "note": "Missing rough breathing and accent.",
+    "w": 1,
+    "surface": "ὐπερ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1833,
+    "chapterLabel": "79",
+    "batchId": "027_b0008",
+    "note": "Future passive participle σ misread as τ.",
+    "w": 3,
+    "surface": "Ἀλλοιωθητομένων",
+    "suggest": "Ἀλλοιωθησομένων"
+  },
+  {
+    "sentenceId": 1834,
+    "chapterLabel": "79",
+    "batchId": "027_b0008",
+    "note": "Word split across sentences 1834–1835.",
+    "w": 1,
+    "surface": "μαρτύ",
+    "suggest": "μαρτύριον"
+  },
+  {
+    "sentenceId": 1835,
+    "chapterLabel": "79",
+    "batchId": "027_b0008",
+    "note": "Missing rough breathing and accent.",
+    "w": 5,
+    "surface": "ὐπερ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1842,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Extra α in future passive form.",
+    "w": 14,
+    "surface": "σαωθησόμεθα",
+    "suggest": "σωθησόμεθα"
+  },
+  {
+    "sentenceId": 1852,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Corrupted noun for wild boar.",
+    "w": 7,
+    "surface": "ὄυος",
+    "suggest": "ὗς"
+  },
+  {
+    "sentenceId": 1853,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Corrupted imperative of ἐπιβλέπω.",
+    "w": 7,
+    "surface": "ἐπίύκβλεψον",
+    "suggest": "ἐπίβλεψον"
+  },
+  {
+    "sentenceId": 1857,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Missing breathing and accent on relative pronoun.",
+    "w": 13,
+    "surface": "ὁν",
+    "suggest": "ὃν"
+  },
+  {
+    "sentenceId": 1857,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "Corrupted aorist form.",
+    "w": 14,
+    "surface": "ἐκραταίαοσας",
+    "suggest": "ἐκραταίωσας"
+  },
+  {
+    "sentenceId": 1860,
+    "chapterLabel": "79",
+    "batchId": "027_b0009",
+    "note": "OCR corruption of πρόσωπον.",
+    "w": 11,
+    "surface": "πρόσαοπόν",
+    "suggest": "πρόσωπόν"
+  },
+  {
+    "sentenceId": 1861,
+    "chapterLabel": "80",
+    "batchId": "027_b0009",
+    "note": "Missing accent.",
+    "w": 3,
+    "surface": "τελος",
+    "suggest": "τέλος"
+  },
+  {
+    "sentenceId": 1861,
+    "chapterLabel": "80",
+    "batchId": "027_b0009",
+    "note": "Incorrect breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1877,
+    "chapterLabel": "80",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent on genitive plural.",
+    "w": 8,
+    "surface": "καρδιών",
+    "suggest": "καρδιῶν"
+  },
+  {
+    "sentenceId": 1879,
+    "chapterLabel": "80",
+    "batchId": "027_b0009",
+    "note": "Accusative singular required after εἰς τὸν.",
+    "w": 13,
+    "surface": "αἰῶναι",
+    "suggest": "αἰῶνα"
+  },
+  {
+    "sentenceId": 1884,
+    "chapterLabel": "81",
+    "batchId": "027_b0009",
+    "note": "OCR substitution in accusative of πένης.",
+    "w": 7,
+    "surface": "πέυητα",
+    "suggest": "πένητα"
+  },
+  {
+    "sentenceId": 1888,
+    "chapterLabel": "81",
+    "batchId": "027_b0009",
+    "note": "Missing τ in future passive ending.",
+    "w": 1,
+    "surface": "σαλευθήσοναι",
+    "suggest": "σαλευθήσονται"
+  },
+  {
+    "sentenceId": 1889,
+    "chapterLabel": "81",
+    "batchId": "027_b0009",
+    "note": "Misplaced breathing and accent.",
+    "w": 7,
+    "surface": "Υψἰστου",
+    "suggest": "Ὑψίστου"
+  },
+  {
+    "sentenceId": 1904,
+    "chapterLabel": "82",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent on genitive.",
+    "w": 4,
+    "surface": "πρόσωπου",
+    "suggest": "προσώπου"
+  },
+  {
+    "sentenceId": 1910,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Incorrect breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1919,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Standard spelling without μ before ψ.",
+    "w": 6,
+    "surface": "ἀντίλημψις",
+    "suggest": "ἀντίληψις"
+  },
+  {
+    "sentenceId": 1923,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Corrupted genitive plural.",
+    "w": 5,
+    "surface": "δυνάμεαον",
+    "suggest": "δυνάμεων"
+  },
+  {
+    "sentenceId": 1924,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "φ misread for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 1925,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Extra α in πρόσωπον.",
+    "w": 10,
+    "surface": "πρόσαωπον",
+    "suggest": "πρόσωπον"
+  },
+  {
+    "sentenceId": 1928,
+    "chapterLabel": "83",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent and breathing on conjunction.",
+    "w": 1,
+    "surface": "ὄτι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 1960,
+    "chapterLabel": "85",
+    "batchId": "027_b0009",
+    "note": "Incorrect breathing and accent on participle.",
+    "w": 6,
+    "surface": "ποιὥν",
+    "suggest": "ποιῶν"
+  },
+  {
+    "sentenceId": 1971,
+    "chapterLabel": "86",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent on contracted verb.",
+    "w": 1,
+    "surface": "ἀγαπᾄ",
+    "suggest": "ἀγαπᾷ"
+  },
+  {
+    "sentenceId": 1978,
+    "chapterLabel": "86",
+    "batchId": "027_b0009",
+    "note": "Extra α in perfect participle genitive plural.",
+    "w": 10,
+    "surface": "γεγενημέναων",
+    "suggest": "γεγενημένων"
+  },
+  {
+    "sentenceId": 1982,
+    "chapterLabel": "87",
+    "batchId": "027_b0009",
+    "note": "Incorrect breathing.",
+    "w": 4,
+    "surface": "ὐπὲρ",
+    "suggest": "ὑπὲρ"
+  },
+  {
+    "sentenceId": 1993,
+    "chapterLabel": "87",
+    "batchId": "027_b0009",
+    "note": "Corrupted vowel sequence in noun.",
+    "w": 10,
+    "surface": "μετεαορισμοὺς",
+    "suggest": "μετεωρισμοὺς"
+  },
+  {
+    "sentenceId": 2011,
+    "chapterLabel": "87",
+    "batchId": "027_b0009",
+    "note": "Extra α in ταλαιπωρίας.",
+    "w": 10,
+    "surface": "ταλαιπαωρίας",
+    "suggest": "ταλαιπωρίας"
+  },
+  {
+    "sentenceId": 2018,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "φ misread for ψ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 2021,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "Incorrect accent on genitive singular.",
+    "w": 8,
+    "surface": "θεοὺ",
+    "suggest": "θεοῦ"
+  },
+  {
+    "sentenceId": 2023,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "Expected adverbial dative meaning around.",
+    "w": 7,
+    "surface": "περικυκλῶ",
+    "suggest": "περικύκλῳ"
+  },
+  {
+    "sentenceId": 2024,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "Dative pronoun expected with ὅμοιος.",
+    "w": 8,
+    "surface": "σος",
+    "suggest": "σοι"
+  },
+  {
+    "sentenceId": 2029,
+    "chapterLabel": "88",
+    "batchId": "027_b0009",
+    "note": "Extra α in πλήρωμα.",
+    "w": 5,
+    "surface": "πλήραωμα",
+    "suggest": "πλήρωμα"
+  },
+  {
+    "sentenceId": 2045,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "Initial Π misrecognized as ΙΙ.",
+    "w": 4,
+    "surface": "ΙΙατὴρ",
+    "suggest": "Πατὴρ"
+  },
+  {
+    "sentenceId": 2052,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "Incorrect breathing on οὐδέ.",
+    "w": 17,
+    "surface": "οὑδὲ",
+    "suggest": "οὐδὲ"
+  },
+  {
+    "sentenceId": 2069,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "ν misrecognized as υ.",
+    "w": 9,
+    "surface": "ἀυθρώπων",
+    "suggest": "ἀνθρώπων"
+  },
+  {
+    "sentenceId": 2070,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "Corrupted genitive of ᾅδης.",
+    "w": 7,
+    "surface": "ἅδαυ",
+    "suggest": "ᾅδου"
+  },
+  {
+    "sentenceId": 2071,
+    "chapterLabel": "88",
+    "batchId": "027_b0010",
+    "note": "ψ misrecognized as φ.",
+    "w": 1,
+    "surface": "διάφαλμα",
+    "suggest": "διάψαλμα"
+  },
+  {
+    "sentenceId": 2084,
+    "chapterLabel": "89",
+    "batchId": "027_b0010",
+    "note": "Incorrect circumflex on final diphthong.",
+    "w": 1,
+    "surface": "ἔθοῦ",
+    "suggest": "ἔθου"
+  },
+  {
+    "sentenceId": 2087,
+    "chapterLabel": "89",
+    "batchId": "027_b0010",
+    "note": "Vowel misrecognition in conditional conjunction.",
+    "w": 10,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 2089,
+    "chapterLabel": "89",
+    "batchId": "027_b0010",
+    "note": "Initial vowel misrecognized in genitive of ὀργή.",
+    "w": 6,
+    "surface": "ἀργῆς",
+    "suggest": "ὀργῆς"
+  },
+  {
+    "sentenceId": 2102,
+    "chapterLabel": "90",
+    "batchId": "027_b0010",
+    "note": "ν misrecognized as υ.",
+    "w": 1,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 2120,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Incorrect accent on preposition.",
+    "w": 3,
+    "surface": "εὶς",
+    "suggest": "εἰς"
+  },
+  {
+    "sentenceId": 2120,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Accusative article required before ἡμέραν; final ν misrecognized.",
+    "w": 4,
+    "surface": "τὴς",
+    "suggest": "τὴν"
+  },
+  {
+    "sentenceId": 2120,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Incorrect breathing on ἡμέραν.",
+    "w": 5,
+    "surface": "ἠμέραν",
+    "suggest": "ἡμέραν"
+  },
+  {
+    "sentenceId": 2120,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Corrupted spelling and ending of genitive σαββάτου.",
+    "w": 7,
+    "surface": "ασββάτον",
+    "suggest": "σαββάτου"
+  },
+  {
+    "sentenceId": 2128,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Extraneous accent on final vowel.",
+    "w": 1,
+    "surface": "ὅτὶ",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 2128,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Truncated noun split across words 13–14.",
+    "w": 13,
+    "surface": "ἀνο",
+    "suggest": "ἀνομίαν"
+  },
+  {
+    "sentenceId": 2128,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Continuation of split noun ἀνομίαν.",
+    "w": 14,
+    "surface": "μίαν",
+    "suggest": "ἀνομίαν"
+  },
+  {
+    "sentenceId": 2135,
+    "chapterLabel": "91",
+    "batchId": "027_b0010",
+    "note": "Corrupted adverb before πληθυνθήσονται.",
+    "w": 1,
+    "surface": "γότε",
+    "suggest": "ἔτι"
+  },
+  {
+    "sentenceId": 2139,
+    "chapterLabel": "92",
+    "batchId": "027_b0010",
+    "note": "ν misrecognized as υ.",
+    "w": 1,
+    "surface": "ἐυεδύσατο",
+    "suggest": "ἐνεδύσατο"
+  },
+  {
+    "sentenceId": 2141,
+    "chapterLabel": "92",
+    "batchId": "027_b0010",
+    "note": "Final ν misrecognized as υ.",
+    "w": 4,
+    "surface": "πολλῶυ",
+    "suggest": "πολλῶν"
+  },
+  {
+    "sentenceId": 2147,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "Corrupted third-person plural future ending.",
+    "w": 8,
+    "surface": "καυχήσοσται",
+    "suggest": "καυχήσονται"
+  },
+  {
+    "sentenceId": 2149,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "σ misrecognized for ν in κληρονομίαν.",
+    "w": 8,
+    "surface": "κληροσομίαν",
+    "suggest": "κληρονομίαν"
+  },
+  {
+    "sentenceId": 2150,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "ν misrecognized as ο.",
+    "w": 7,
+    "surface": "ἐφόοευσαν",
+    "suggest": "ἐφόνευσαν"
+  },
+  {
+    "sentenceId": 2160,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "Likely initial ὅ lost from conjunction ὅτι.",
+    "w": 1,
+    "surface": "τι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 2163,
+    "chapterLabel": "93",
+    "batchId": "027_b0010",
+    "note": "Corrupted conditional conjunction before ἔλεγον.",
+    "w": 1,
+    "surface": "τ",
+    "suggest": "εἰ"
+  },
+  {
+    "sentenceId": 2195,
+    "chapterLabel": "95",
+    "batchId": "027_b0010",
+    "note": "Extraneous α in πλήρωμα.",
+    "w": 13,
+    "surface": "πλήραωμα",
+    "suggest": "πλήρωμα"
+  },
+  {
+    "sentenceId": 2200,
+    "chapterLabel": "96",
+    "batchId": "027_b0010",
+    "note": "ο misrecognized as υ in genitive θρόνου.",
+    "w": 11,
+    "surface": "θρόνυυ",
+    "suggest": "θρόνου"
+  },
+  {
+    "sentenceId": 2231,
+    "chapterLabel": "98",
+    "batchId": "027_b0011",
+    "note": "Missing ι in genitive of βασιλεύς.",
+    "w": 3,
+    "surface": "βασλέως",
+    "suggest": "βασιλέως"
+  },
+  {
+    "sentenceId": 2264,
+    "chapterLabel": "101",
+    "batchId": "027_b0011",
+    "note": "Relative dative feminine after ἐν.",
+    "w": 2,
+    "surface": "ἦ",
+    "suggest": "ᾗ"
+  },
+  {
+    "sentenceId": 2264,
+    "chapterLabel": "101",
+    "batchId": "027_b0011",
+    "note": "Relative dative feminine after ἐν.",
+    "w": 13,
+    "surface": "ἦ",
+    "suggest": "ᾗ"
+  },
+  {
+    "sentenceId": 2272,
+    "chapterLabel": "101",
+    "batchId": "027_b0011",
+    "note": "Internal breathing and accent misplaced.",
+    "w": 4,
+    "surface": "ὠνεἰδιζόν",
+    "suggest": "ὠνείδιζόν"
+  },
+  {
+    "sentenceId": 2274,
+    "chapterLabel": "101",
+    "batchId": "027_b0011",
+    "note": "Missing ο in σποδός.",
+    "w": 2,
+    "surface": "σπδὸν",
+    "suggest": "σποδὸν"
+  },
+  {
+    "sentenceId": 2308,
+    "chapterLabel": "102",
+    "batchId": "027_b0011",
+    "note": "Standard adjective has -τίρ-.",
+    "w": 1,
+    "surface": "οἰκτείρμων",
+    "suggest": "οἰκτίρμων"
+  },
+  {
+    "sentenceId": 2311,
+    "chapterLabel": "102",
+    "batchId": "027_b0011",
+    "note": "Height of heaven requires ὕψος.",
+    "w": 4,
+    "surface": "ὄψος",
+    "suggest": "ὕψος"
+  },
+  {
+    "sentenceId": 2331,
+    "chapterLabel": "103",
+    "batchId": "027_b0011",
+    "note": "Accusative of ἀσφάλεια.",
+    "w": 6,
+    "surface": "ἀσφαλίαν",
+    "suggest": "ἀσφάλειαν"
+  },
+  {
+    "sentenceId": 2341,
+    "chapterLabel": "103",
+    "batchId": "027_b0011",
+    "note": "Missing final ι in indicative.",
+    "w": 3,
+    "surface": "εὐφραίνε",
+    "suggest": "εὐφραίνει"
+  },
+  {
+    "sentenceId": 2341,
+    "chapterLabel": "103",
+    "batchId": "027_b0011",
+    "note": "Missing δ in καρδίαν.",
+    "w": 4,
+    "surface": "καρίαν",
+    "suggest": "καρδίαν"
+  },
+  {
+    "sentenceId": 2371,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Genitive of στόμα.",
+    "w": 14,
+    "surface": "στύματος",
+    "suggest": "στόματος"
+  },
+  {
+    "sentenceId": 2393,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Missing accent.",
+    "w": 12,
+    "surface": "ἐχθρους",
+    "suggest": "ἐχθρούς"
+  },
+  {
+    "sentenceId": 2397,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "OCR corruption of ἐξαπέστειλεν.",
+    "w": 1,
+    "surface": "ἐξρπέστειλεν",
+    "suggest": "ἐξαπέστειλεν"
+  },
+  {
+    "sentenceId": 2407,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Extraneous ᾳ in dative χρυσίῳ.",
+    "w": 7,
+    "surface": "χρυσίᾳῳ",
+    "suggest": "χρυσίῳ"
+  },
+  {
+    "sentenceId": 2409,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "διεπετασεν",
+    "suggest": "διεπέτασεν"
+  },
+  {
+    "sentenceId": 2410,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Missing iota subscript in aorist of αἰτέω.",
+    "w": 1,
+    "surface": "ἤτησαν",
+    "suggest": "ᾔτησαν"
+  },
+  {
+    "sentenceId": 2413,
+    "chapterLabel": "104",
+    "batchId": "027_b0011",
+    "note": "Incorrect smooth breathing on conjunction.",
+    "w": 1,
+    "surface": "ὄτι",
+    "suggest": "ὅτι"
+  },
+  {
+    "sentenceId": 2419,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "Missing breathing and accent.",
+    "w": 28,
+    "surface": "εν",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 2424,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "Gender agreement with θαλάσσῃ.",
+    "w": 4,
+    "surface": "ἐρυθρῷ",
+    "suggest": "ἐρυθρᾷ"
+  },
+  {
+    "sentenceId": 2450,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "",
+    "w": 4,
+    "surface": "Χανάαν",
+    "suggest": "Χανάαν"
+  },
+  {
+    "sentenceId": 2453,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "Missing initial vowel and breathing.",
+    "w": 2,
+    "surface": "ργίσθη",
+    "suggest": "ὠργίσθη"
+  },
+  {
+    "sentenceId": 2461,
+    "chapterLabel": "105",
+    "batchId": "027_b0012",
+    "note": "Incorrect nasal spelling.",
+    "w": 2,
+    "surface": "ἐνκαυχᾶσθαι",
+    "suggest": "ἐγκαυχᾶσθαι"
+  },
+  {
+    "sentenceId": 2476,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Final ν misread for υ in genitive.",
+    "w": 9,
+    "surface": "θανάτον",
+    "suggest": "θανάτου"
+  },
+  {
+    "sentenceId": 2482,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Accent placement.",
+    "w": 14,
+    "surface": "εἶδοσαν",
+    "suggest": "εἴδοσαν"
+  },
+  {
+    "sentenceId": 2486,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Corrupt consonants in infinitive.",
+    "w": 7,
+    "surface": "θλίκδεσθαι",
+    "suggest": "θλίβεσθαι"
+  },
+  {
+    "sentenceId": 2490,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Extraneous accent.",
+    "w": 1,
+    "surface": "ἔθέτο",
+    "suggest": "ἔθετο"
+  },
+  {
+    "sentenceId": 2492,
+    "chapterLabel": "106",
+    "batchId": "027_b0012",
+    "note": "Extraneous accent.",
+    "w": 1,
+    "surface": "ἔθέτο",
+    "suggest": "ἔθετο"
+  },
+  {
+    "sentenceId": 2499,
+    "chapterLabel": "107",
+    "batchId": "027_b0012",
+    "note": "Likely vowel spelling error.",
+    "w": 4,
+    "surface": "Δαυείδ",
+    "suggest": "Δαυίδ"
+  },
+  {
+    "sentenceId": 2520,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Normalize accent character.",
+    "w": 12,
+    "surface": "ἀγαπήσεώς",
+    "suggest": "ἀγαπήσεώς"
+  },
+  {
+    "sentenceId": 2523,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Incorrect accent on preposition.",
+    "w": 6,
+    "surface": "εἶς",
+    "suggest": "εἰς"
+  },
+  {
+    "sentenceId": 2531,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Final vowel misread; genitive required after ἔναντι.",
+    "w": 8,
+    "surface": "Κυρίοι",
+    "suggest": "Κυρίου"
+  },
+  {
+    "sentenceId": 2533,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "ν misread as υ.",
+    "w": 1,
+    "surface": "ἀυθʼ",
+    "suggest": "ἀνθʼ"
+  },
+  {
+    "sentenceId": 2536,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Missing ι in noun.",
+    "w": 5,
+    "surface": "ἱμάτον",
+    "suggest": "ἱμάτιον"
+  },
+  {
+    "sentenceId": 2540,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Split word with following token.",
+    "w": 11,
+    "surface": "ὀνό",
+    "suggest": "ὀνόματος"
+  },
+  {
+    "sentenceId": 2540,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Continuation of split word.",
+    "w": 12,
+    "surface": "μάτος",
+    "suggest": "ὀνόματος"
+  },
+  {
+    "sentenceId": 2543,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Likely π misread for τ.",
+    "w": 1,
+    "surface": "πὰ",
+    "suggest": "τὰ"
+  },
+  {
+    "sentenceId": 2543,
+    "chapterLabel": "108",
+    "batchId": "027_b0012",
+    "note": "Missing ε and accent.",
+    "w": 6,
+    "surface": "νηστιας",
+    "suggest": "νηστείας"
+  },
+  {
+    "sentenceId": 2555,
+    "chapterLabel": "109",
+    "batchId": "027_b0012",
+    "note": "Normalize accent character.",
+    "w": 7,
+    "surface": "δυνάμεώς",
+    "suggest": "δυνάμεώς"
+  },
+  {
+    "sentenceId": 2557,
+    "chapterLabel": "109",
+    "batchId": "027_b0012",
+    "note": "Incorrect iota subscript.",
+    "w": 5,
+    "surface": "ἐξεγέννῃσά",
+    "suggest": "ἐξεγέννησά"
+  },
+  {
+    "sentenceId": 2559,
+    "chapterLabel": "109",
+    "batchId": "027_b0012",
+    "note": "Apparently truncated word.",
+    "w": 10,
+    "surface": "βασι",
+    "suggest": "βασιλεῖς"
+  },
+  {
+    "sentenceId": 2563,
+    "chapterLabel": "110",
+    "batchId": "027_b0012",
+    "note": "Invalid dative pronoun spelling.",
+    "w": 2,
+    "surface": "συι",
+    "suggest": "σοι"
+  },
+  {
+    "sentenceId": 2564,
+    "chapterLabel": "110",
+    "batchId": "027_b0012",
+    "note": "Normalize accent character.",
+    "w": 3,
+    "surface": "εὐθείων",
+    "suggest": "εὐθείων"
+  },
+  {
+    "sentenceId": 2580,
+    "chapterLabel": "111",
+    "batchId": "027_b0012",
+    "note": "Normalize accent character.",
+    "w": 10,
+    "surface": "εὐθείων",
+    "suggest": "εὐθείων"
+  },
+  {
+    "sentenceId": 2632,
+    "chapterLabel": "114",
+    "batchId": "027_b0013",
+    "note": "Incorrect accent on final syllable.",
+    "w": 9,
+    "surface": "δεήσεὼς",
+    "suggest": "δεήσεως"
+  },
+  {
+    "sentenceId": 2635,
+    "chapterLabel": "114",
+    "batchId": "027_b0013",
+    "note": "Missing ν.",
+    "w": 3,
+    "surface": "ὄομα",
+    "suggest": "ὄνομα"
+  },
+  {
+    "sentenceId": 2647,
+    "chapterLabel": "115",
+    "batchId": "027_b0013",
+    "note": "OCR substitution of υ for ν.",
+    "w": 5,
+    "surface": "θάυατος",
+    "suggest": "θάνατος"
+  },
+  {
+    "sentenceId": 2654,
+    "chapterLabel": "116",
+    "batchId": "027_b0013",
+    "note": "Final ν misread as υ.",
+    "w": 8,
+    "surface": "αὐτὸυ",
+    "suggest": "αὐτὸν"
+  },
+  {
+    "sentenceId": 2690,
+    "chapterLabel": "117",
+    "batchId": "027_b0013",
+    "note": "Extraneous χ.",
+    "w": 3,
+    "surface": "κυρίχῳ",
+    "suggest": "κυρίῳ"
+  },
+  {
+    "sentenceId": 2698,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Expected assimilated prefix ἐγ-.",
+    "w": 7,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς"
+  },
+  {
+    "sentenceId": 2701,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Initial κ misread as ὅ.",
+    "w": 2,
+    "surface": "ὅαρδίᾳ",
+    "suggest": "καρδίᾳ"
+  },
+  {
+    "sentenceId": 2703,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "ν misread for ο.",
+    "w": 1,
+    "surface": "εὐλνγητὸς",
+    "suggest": "εὐλογητὸς"
+  },
+  {
+    "sentenceId": 2718,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "σ misread for ο.",
+    "w": 12,
+    "surface": "μσυ",
+    "suggest": "μου"
+  },
+  {
+    "sentenceId": 2739,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Expected assimilated prefix ἐγ-.",
+    "w": 7,
+    "surface": "ἐνκαταλιμπανόντων",
+    "suggest": "ἐγκαταλιμπανόντων"
+  },
+  {
+    "sentenceId": 2740,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Likely σὰ modifying δικαιώματα, or omission of the copula ἐστιν in OCR.",
+    "w": 2,
+    "surface": "σάν",
+    "suggest": "σὰ"
+  },
+  {
+    "sentenceId": 2759,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Expected παιδείαν, instruction.",
+    "w": 3,
+    "surface": "παιδίαν",
+    "suggest": "παιδείαν"
+  },
+  {
+    "sentenceId": 2769,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Parallel dative with δικαιοσύνῃ.",
+    "w": 6,
+    "surface": "ἀληθεία",
+    "suggest": "ἀληθείᾳ"
+  },
+  {
+    "sentenceId": 2777,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Initial Π misread as ΙΙ; accent normalized.",
+    "w": 10,
+    "surface": "ΙΙαρεκάλεσάν",
+    "suggest": "παρεκάλεσάν"
+  },
+  {
+    "sentenceId": 2780,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Acute normalization.",
+    "w": 1,
+    "surface": "πόσαι",
+    "suggest": "πόσαι"
+  },
+  {
+    "sentenceId": 2780,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Missing rough breathing.",
+    "w": 2,
+    "surface": "όσαι",
+    "suggest": "ὅσαι"
+  },
+  {
+    "sentenceId": 2786,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "ο misread for ρ.",
+    "w": 2,
+    "surface": "βοαχὺ",
+    "suggest": "βραχὺ"
+  },
+  {
+    "sentenceId": 2786,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Missing accented vowel.",
+    "w": 3,
+    "surface": "συνετλεσάν",
+    "suggest": "συνετέλεσάν"
+  },
+  {
+    "sentenceId": 2787,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Expected assimilated prefix ἐγ-.",
+    "w": 4,
+    "surface": "ἐνκατέλειπον",
+    "suggest": "ἐγκατέλειπον"
+  },
+  {
+    "sentenceId": 2794,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Acute normalization.",
+    "w": 15,
+    "surface": "Κύριε",
+    "suggest": "Κύριε"
+  },
+  {
+    "sentenceId": 2822,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Corrupted ending; following σοῦ supplies the possessive.",
+    "w": 7,
+    "surface": "δικαιωμάπαου",
+    "suggest": "δικαιώματά"
+  },
+  {
+    "sentenceId": 2822,
+    "chapterLabel": "118",
+    "batchId": "027_b0013",
+    "note": "Unemphatic possessive accent.",
+    "w": 8,
+    "surface": "σοῦ",
+    "suggest": "σου"
+  },
+  {
+    "sentenceId": 2845,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "OCR substitution of υ for ν.",
+    "w": 1,
+    "surface": "ἐυετείλω",
+    "suggest": "ἐνετείλω"
+  },
+  {
+    "sentenceId": 2856,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "Incorrect vowel in δικαίωμα.",
+    "w": 2,
+    "surface": "δικαιάματά",
+    "suggest": "δικαιώματά"
+  },
+  {
+    "sentenceId": 2869,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "Corrupt form before κρίσιν; imperative of κρίνω.",
+    "w": 1,
+    "surface": "κρῖὴν",
+    "suggest": "κρῖνον"
+  },
+  {
+    "sentenceId": 2876,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "Merged and corrupted words.",
+    "w": 1,
+    "surface": "εἶυνθετοῦντας",
+    "suggest": "εἶδον ἀσυνετοῦντας"
+  },
+  {
+    "sentenceId": 2887,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "OCR substitution of υ for ν.",
+    "w": 14,
+    "surface": "ἐυαντίον",
+    "suggest": "ἐναντίον"
+  },
+  {
+    "sentenceId": 2893,
+    "chapterLabel": "118",
+    "batchId": "027_b0014",
+    "note": "Duplicated final vowel.",
+    "w": 5,
+    "surface": "δικαιώματαά",
+    "suggest": "δικαιώματά"
+  },
+  {
+    "sentenceId": 2903,
+    "chapterLabel": "119",
+    "batchId": "027_b0014",
+    "note": "Article should agree with plural βέλη.",
+    "w": 1,
+    "surface": "τὸ",
+    "suggest": "τὰ"
+  },
+  {
+    "sentenceId": 2904,
+    "chapterLabel": "119",
+    "batchId": "027_b0014",
+    "note": "Transposed letters in the verb.",
+    "w": 7,
+    "surface": "κατεσκήωνσα",
+    "suggest": "κατεσκήνωσα"
+  },
+  {
+    "sentenceId": 2904,
+    "chapterLabel": "119",
+    "batchId": "027_b0014",
+    "note": "Transposed letters.",
+    "w": 10,
+    "surface": "σκηωνμάτων",
+    "suggest": "σκηνωμάτων"
+  },
+  {
+    "sentenceId": 2916,
+    "chapterLabel": "121",
+    "batchId": "027_b0014",
+    "note": "Missing initial vowel.",
+    "w": 1,
+    "surface": "ὐφράνθην",
+    "suggest": "ηὐφράνθην"
+  },
+  {
+    "sentenceId": 2926,
+    "chapterLabel": "122",
+    "batchId": "027_b0014",
+    "note": "Incorrect breathing and accent for comparative conjunction.",
+    "w": 10,
+    "surface": "ὣς",
+    "suggest": "ὡς"
+  },
+  {
+    "sentenceId": 2936,
+    "chapterLabel": "123",
+    "batchId": "027_b0014",
+    "note": "OCR corruption in passive verb.",
+    "w": 3,
+    "surface": "συνετερἴβη",
+    "suggest": "συνετρίβη"
+  },
+  {
+    "sentenceId": 2952,
+    "chapterLabel": "125",
+    "batchId": "027_b0014",
+    "note": "Check accentuation of accusative plural.",
+    "w": 6,
+    "surface": "χειμάρρους",
+    "suggest": "χείμαρρους"
+  },
+  {
+    "sentenceId": 2955,
+    "chapterLabel": "125",
+    "batchId": "027_b0014",
+    "note": "OCR substitution of υ for ν.",
+    "w": 4,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 2957,
+    "chapterLabel": "126",
+    "batchId": "027_b0014",
+    "note": "First part of split participle.",
+    "w": 10,
+    "surface": "φυ",
+    "suggest": "φυλάσσων"
+  },
+  {
+    "sentenceId": 2957,
+    "chapterLabel": "126",
+    "batchId": "027_b0014",
+    "note": "Second part of split and corrupted participle.",
+    "w": 11,
+    "surface": "λάσσαων",
+    "suggest": "φυλάσσων"
+  },
+  {
+    "sentenceId": 2959,
+    "chapterLabel": "126",
+    "batchId": "027_b0014",
+    "note": "Truncated introductory particle.",
+    "w": 1,
+    "surface": "δοῦ",
+    "suggest": "ἰδοὺ"
+  },
+  {
+    "sentenceId": 2961,
+    "chapterLabel": "126",
+    "batchId": "027_b0014",
+    "note": "OCR substitution in noun.",
+    "w": 5,
+    "surface": "ἐπιθυρίαν",
+    "suggest": "ἐπιθυμίαν"
+  },
+  {
+    "sentenceId": 2973,
+    "chapterLabel": "128",
+    "batchId": "027_b0014",
+    "note": "Incorrect initial vowel in augmented verb.",
+    "w": 8,
+    "surface": "ἀμάκρυναν",
+    "suggest": "ἐμάκρυναν"
+  },
+  {
+    "sentenceId": 2983,
+    "chapterLabel": "129",
+    "batchId": "027_b0014",
+    "note": "Duplicated final sigma.",
+    "w": 2,
+    "surface": "ἀνομίαςς",
+    "suggest": "ἀνομίας"
+  },
+  {
+    "sentenceId": 3007,
+    "chapterLabel": "131",
+    "batchId": "027_b0014",
+    "note": "Intrusive μ in Κύριος.",
+    "w": 3,
+    "surface": "Κύρμιος",
+    "suggest": "Κύριος"
+  },
+  {
+    "sentenceId": 3014,
+    "chapterLabel": "132",
+    "batchId": "027_b0014",
+    "note": "Disjunctive conjunction required before infinitival phrase.",
+    "w": 8,
+    "surface": "ἡ",
+    "suggest": "ἢ"
+  },
+  {
+    "sentenceId": 3016,
+    "chapterLabel": "132",
+    "batchId": "027_b0014",
+    "note": "Incorrect initial breathing.",
+    "w": 3,
+    "surface": "Ἁερμὼν",
+    "suggest": "Ἁερμών"
+  },
+  {
+    "sentenceId": 3037,
+    "chapterLabel": "134",
+    "batchId": "027_b0014",
+    "note": "Article should agree with plural εἴδωλα.",
+    "w": 1,
+    "surface": "τὸ",
+    "suggest": "τὰ"
+  },
+  {
+    "sentenceId": 3067,
+    "chapterLabel": "136",
+    "batchId": "027_b0015",
+    "note": "Article requires rough breathing.",
+    "w": 11,
+    "surface": "οἰ",
+    "suggest": "οἱ"
+  },
+  {
+    "sentenceId": 3069,
+    "chapterLabel": "136",
+    "batchId": "027_b0015",
+    "note": "Missing iota in the expected form of ἐπιλανθάνομαι.",
+    "w": 2,
+    "surface": "ἐπλάθωμαί",
+    "suggest": "ἐπιλάθωμαί"
+  },
+  {
+    "sentenceId": 3090,
+    "chapterLabel": "138",
+    "batchId": "027_b0015",
+    "note": "Duplicated final upsilon.",
+    "w": 22,
+    "surface": "μουυ",
+    "suggest": "μου"
+  },
+  {
+    "sentenceId": 3112,
+    "chapterLabel": "138",
+    "batchId": "027_b0015",
+    "note": "Expected conditional conjunction before the subjunctive.",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν"
+  },
+  {
+    "sentenceId": 3117,
+    "chapterLabel": "138",
+    "batchId": "027_b0015",
+    "note": "Initial chi appears to be a misreading of tau.",
+    "w": 1,
+    "surface": "χέλειον",
+    "suggest": "τέλειον"
+  },
+  {
+    "sentenceId": 3124,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Corrupted relative pronoun.",
+    "w": 1,
+    "surface": "οἵταες",
+    "suggest": "οἵτινες"
+  },
+  {
+    "sentenceId": 3125,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Missing rough breathing and misplaced accent.",
+    "w": 4,
+    "surface": "ῶσεὶ",
+    "suggest": "ὡσεὶ"
+  },
+  {
+    "sentenceId": 3133,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Phi misread for theta.",
+    "w": 4,
+    "surface": "Φεός",
+    "suggest": "θεός"
+  },
+  {
+    "sentenceId": 3133,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Initial sigma appears omitted; the expression is θεός μου εἶ σύ.",
+    "w": 7,
+    "surface": "ού",
+    "suggest": "σὺ"
+  },
+  {
+    "sentenceId": 3137,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Malformed verb; likely corruption of διηργίσαντο.",
+    "w": 1,
+    "surface": "διελργίσαντο",
+    "suggest": "διηργίσαντο"
+  },
+  {
+    "sentenceId": 3143,
+    "chapterLabel": "139",
+    "batchId": "027_b0015",
+    "note": "Upsilon appears to be a misread nu.",
+    "w": 1,
+    "surface": "ἄυδρα",
+    "suggest": "ἄνδρα"
+  },
+  {
+    "sentenceId": 3151,
+    "chapterLabel": "140",
+    "batchId": "027_b0015",
+    "note": "Preposition ἐν requires smooth breathing.",
+    "w": 4,
+    "surface": "ἑν",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 3160,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Grave incorrectly placed on initial diphthong.",
+    "w": 7,
+    "surface": "αὺτὸν",
+    "suggest": "αὐτὸν"
+  },
+  {
+    "sentenceId": 3160,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Corrupted word in the phrase ἐν τῷ θλίβεσθαί/θλίψει μου; compare the psalm's distress phrase.",
+    "w": 10,
+    "surface": "Φμνῇ",
+    "suggest": "θλίψει"
+  },
+  {
+    "sentenceId": 3161,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Expected accusative θλῖψιν, agreeing with τὴν.",
+    "w": 8,
+    "surface": "θλίψια",
+    "suggest": "θλῖψιν"
+  },
+  {
+    "sentenceId": 3165,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Corrupted possessive genitive.",
+    "w": 12,
+    "surface": "μοσ",
+    "suggest": "μου"
+  },
+  {
+    "sentenceId": 3166,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Corrupted accusative of Κύριος after πρός.",
+    "w": 3,
+    "surface": "Κύρω",
+    "suggest": "Κύριον"
+  },
+  {
+    "sentenceId": 3169,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Final tau misread for nu.",
+    "w": 5,
+    "surface": "ψυχήτ",
+    "suggest": "ψυχήν"
+  },
+  {
+    "sentenceId": 3171,
+    "chapterLabel": "141",
+    "batchId": "027_b0015",
+    "note": "Corrupted verb; expected ὑμνοῦσιν.",
+    "w": 2,
+    "surface": "ὑτνομενοῦσιν",
+    "suggest": "ὑμνοῦσιν"
+  },
+  {
+    "sentenceId": 3172,
+    "chapterLabel": "142",
+    "batchId": "027_b0015",
+    "note": "Grave accent incorrectly used within the word.",
+    "w": 6,
+    "surface": "ἐνὼτισαι",
+    "suggest": "ἐνώτισαι"
+  },
+  {
+    "sentenceId": 3211,
+    "chapterLabel": "144",
+    "batchId": "027_b0015",
+    "note": "Extraneous alpha in the expected third-person plural verb.",
+    "w": 12,
+    "surface": "ἀπαγγελοῦσιαν",
+    "suggest": "ἀπαγγελοῦσιν"
+  },
+  {
+    "sentenceId": 3219,
+    "chapterLabel": "144",
+    "batchId": "027_b0015",
+    "note": "Final iota incorrectly bears a breathing.",
+    "w": 10,
+    "surface": "ὅσιοἰ",
+    "suggest": "ὅσιοι"
+  },
+  {
+    "sentenceId": 3227,
+    "chapterLabel": "144",
+    "batchId": "027_b0015",
+    "note": "Final nu appears misread as upsilon.",
+    "w": 10,
+    "surface": "αὐτὸυ",
+    "suggest": "αὐτὸν"
+  },
+  {
+    "sentenceId": 3227,
+    "chapterLabel": "144",
+    "batchId": "027_b0015",
+    "note": "Dative after ἐν requires iota subscript.",
+    "w": 12,
+    "surface": "ἀληθεία",
+    "suggest": "ἀληθείᾳ"
+  },
+  {
+    "sentenceId": 3232,
+    "chapterLabel": "145",
+    "batchId": "027_b0016",
+    "note": "OCR corruption of future of αἰνέω.",
+    "w": 1,
+    "surface": "αἰὰέσω",
+    "suggest": "αἰνέσω"
+  },
+  {
+    "sentenceId": 3240,
+    "chapterLabel": "145",
+    "batchId": "027_b0016",
+    "note": "Context requires Κύριος, parallel to adjacent verses.",
+    "w": 1,
+    "surface": "Κύρος",
+    "suggest": "Κύριος"
+  },
+  {
+    "sentenceId": 3256,
+    "chapterLabel": "146",
+    "batchId": "027_b0016",
+    "note": "Young ravens; OCR omits letters.",
+    "w": 31,
+    "surface": "νοσοῖς",
+    "suggest": "νεοσσοῖς"
+  },
+  {
+    "sentenceId": 3259,
+    "chapterLabel": "147",
+    "batchId": "027_b0016",
+    "note": "Imperative of αἰνέω in parallel with Ἐπαίνει.",
+    "w": 5,
+    "surface": "αὔει",
+    "suggest": "αἴνει"
+  },
+  {
+    "sentenceId": 3272,
+    "chapterLabel": "148",
+    "batchId": "027_b0016",
+    "note": "Corrupted imperative of αἰνέω.",
+    "w": 1,
+    "surface": "αφωῖτε",
+    "suggest": "αἰνεῖτε"
+  },
+  {
+    "sentenceId": 3274,
+    "chapterLabel": "148",
+    "batchId": "027_b0016",
+    "note": "Corrupted imperative of αἰνέω.",
+    "w": 1,
+    "surface": "αἰοτεῖτε",
+    "suggest": "αἰνεῖτε"
+  },
+  {
+    "sentenceId": 3274,
+    "chapterLabel": "148",
+    "batchId": "027_b0016",
+    "note": "Corrupted third person plural imperative of αἰνέω.",
+    "w": 7,
+    "surface": "αγεσάτωσαν",
+    "suggest": "αἰνεσάτωσαν"
+  },
+  {
+    "sentenceId": 3281,
+    "chapterLabel": "148",
+    "batchId": "027_b0016",
+    "note": "Snow in the sequence of weather phenomena.",
+    "w": 1,
+    "surface": "χάν",
+    "suggest": "χιών"
+  },
+  {
+    "sentenceId": 3302,
+    "chapterLabel": "150",
+    "batchId": "027_b0016",
+    "note": "Feminine nominative of πᾶς.",
+    "w": 1,
+    "surface": "τᾶσα",
+    "suggest": "πᾶσα"
+  },
+  {
+    "sentenceId": 3310,
+    "chapterLabel": "151",
+    "batchId": "027_b0016",
+    "note": "Incorrect breathing in the aorist of αἴρω.",
+    "w": 7,
+    "surface": "ἤρέν",
+    "suggest": "ἦρέν"
+  },
+  {
+    "sentenceId": 3313,
+    "chapterLabel": "151",
+    "batchId": "027_b0016",
+    "note": "Incorrect breathing in the aorist first person of αἴρω.",
+    "w": 11,
+    "surface": "ἤρα",
+    "suggest": "ἦρα"
+  }
+]
