@@ -1429,5 +1429,302 @@
     "suggest": "ἂν",
     "note": "Incorrect accent and apostrophe.",
     "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 620,
+    "chapterLabel": "14",
+    "w": 30,
+    "surface": "υλιστείμ",
+    "suggest": "ἀλλοφύλων",
+    "note": "Malformed name in context; the parallel phrase identifies the Philistines.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 622,
+    "chapterLabel": "14",
+    "w": 14,
+    "surface": "ἱν",
+    "suggest": "ἐστὶν",
+    "note": "Corrupted copula in the predicate.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 623,
+    "chapterLabel": "14",
+    "w": 21,
+    "surface": "ν",
+    "suggest": "ἀλλοφύλων",
+    "note": "Truncated final word after the genitive article.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 624,
+    "chapterLabel": "14",
+    "w": 9,
+    "surface": "ἐν",
+    "suggest": "Ἰσραήλ",
+    "note": "Context requires the object of κυριεύοντες ἐν; apparent truncation before the next clause.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 628,
+    "chapterLabel": "14",
+    "w": 11,
+    "surface": "ὂ",
+    "suggest": "ὃ",
+    "note": "Grave accent before the following word.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 639,
+    "chapterLabel": "14",
+    "w": 14,
+    "surface": "ἀλλασσόμενος",
+    "suggest": "ἀλλασσομένας",
+    "note": "Accusative feminine plural expected with στολὰς.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 645,
+    "chapterLabel": "14",
+    "w": 13,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Conjunction vowel misrecognized.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 646,
+    "chapterLabel": "14",
+    "w": 9,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 646,
+    "chapterLabel": "14",
+    "w": 16,
+    "surface": "ἀπαγγείλν",
+    "suggest": "ἀπαγγεῖλαι",
+    "note": "Corrupted infinitive ending.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 649,
+    "chapterLabel": "14",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 655,
+    "chapterLabel": "14",
+    "w": 8,
+    "surface": "φλῶν",
+    "suggest": "φίλων",
+    "note": "Missing letters in the genitive plural of φίλος.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 660,
+    "chapterLabel": "15",
+    "w": 5,
+    "surface": "αὔης",
+    "suggest": "αὐτῆς",
+    "note": "Missing consonant and incorrect accent in the pronoun.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 662,
+    "chapterLabel": "15",
+    "w": 3,
+    "surface": "Σαμὼν",
+    "suggest": "Σαμψὼν",
+    "note": "Missing ψ in Samson's name.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 663,
+    "chapterLabel": "15",
+    "w": 8,
+    "surface": "ἑ",
+    "suggest": "ἑν",
+    "note": "Truncated or stray character before ἐν; likely duplicated text.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 672,
+    "chapterLabel": "15",
+    "w": 9,
+    "surface": "ἡμὰς",
+    "suggest": "ἡμᾶς",
+    "note": "Incorrect accent on accusative plural pronoun.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 683,
+    "chapterLabel": "15",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Conjunction vowel misrecognized.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 683,
+    "chapterLabel": "15",
+    "w": 17,
+    "surface": "οὐτῇ",
+    "suggest": "αὐτῇ",
+    "note": "Pronoun corrupted by initial vowel substitution.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 684,
+    "chapterLabel": "15",
+    "w": 12,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 686,
+    "chapterLabel": "15",
+    "w": 21,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Conjunction vowel misrecognized.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 686,
+    "chapterLabel": "15",
+    "w": 31,
+    "surface": "ἀπεριαὶ",
+    "suggest": "ἀπεριτμήτων",
+    "note": "Corrupted word preceding a repeated adjective; likely OCR duplication.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 700,
+    "chapterLabel": "16",
+    "w": 6,
+    "surface": "Απάγγειλον",
+    "suggest": "Ἀπάγγειλον",
+    "note": "Missing breathing on initial capital alpha.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 706,
+    "chapterLabel": "16",
+    "w": 5,
+    "surface": "ν",
+    "suggest": "ἐὰν",
+    "note": "Truncated conditional conjunction before δεσμεύοντες.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 708,
+    "chapterLabel": "16",
+    "w": 2,
+    "surface": "διέσπαοεν",
+    "suggest": "διέσπασεν",
+    "note": "Omicron misrecognized for sigma.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 709,
+    "chapterLabel": "16",
+    "w": 6,
+    "surface": "Ιδοὺ",
+    "suggest": "Ἰδοὺ",
+    "note": "Missing breathing on initial capital iota.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 711,
+    "chapterLabel": "16",
+    "w": 17,
+    "surface": "ἐνκρούσῃς",
+    "suggest": "ἐγκρούσῃς",
+    "note": "Nasal assimilation in ἐγκρούω.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 712,
+    "chapterLabel": "16",
+    "w": 20,
+    "surface": "δοάσματι",
+    "suggest": "διάσματι",
+    "note": "Vowel misrecognized in the word for weaving.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 713,
+    "chapterLabel": "16",
+    "w": 7,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Conjunction vowel misrecognized.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 716,
+    "chapterLabel": "16",
+    "w": 3,
+    "surface": "ἐς",
+    "suggest": "ἐστίν",
+    "note": "Truncated copula in the expression τοῦτο τρίτον ἐστίν.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 718,
+    "chapterLabel": "16",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Conjunction vowel misrecognized.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 718,
+    "chapterLabel": "16",
+    "w": 3,
+    "surface": "οὐτῇ",
+    "suggest": "αὐτῇ",
+    "note": "Initial vowel corrupted in the dative pronoun.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 727,
+    "chapterLabel": "16",
+    "w": 19,
+    "surface": "χαλ",
+    "suggest": "χαλκοῖς",
+    "note": "Truncated adjective following πέδαις.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 728,
+    "chapterLabel": "16",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Conjunction vowel misrecognized.",
+    "batchId": "008_b0005"
+  },
+  {
+    "sentenceId": 739,
+    "chapterLabel": "16",
+    "w": 3,
+    "surface": "Σσμψών",
+    "suggest": "Σαμψών",
+    "note": "Alpha misrecognized as sigma in Samson's name.",
+    "batchId": "008_b0005"
   }
 ]
