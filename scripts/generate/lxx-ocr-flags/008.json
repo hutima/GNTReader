@@ -90,16 +90,7 @@
     "batchId": "008_b0002"
   },
   {
-    "sentenceId": 421,
-    "chapterLabel": "9",
-    "w": 16,
-    "surface": "᾿",
-    "suggest": "(merge with 17: ᾿Αβειμέλεχ)",
-    "note": "stray breathing mark split off as a word",
-    "batchId": "008_b0003"
-  },
-  {
-    "sentenceId": 434,
+    "sentenceId": 433,
     "chapterLabel": "9",
     "w": 32,
     "surface": "ἂνεὕρῃ",
@@ -108,7 +99,7 @@
     "batchId": "008_b0003"
   },
   {
-    "sentenceId": 477,
+    "sentenceId": 476,
     "chapterLabel": "10",
     "w": 2,
     "surface": "ἐνκατέλιπον",
@@ -117,7 +108,7 @@
     "batchId": "008_b0004"
   },
   {
-    "sentenceId": 482,
+    "sentenceId": 481,
     "chapterLabel": "10",
     "w": 12,
     "surface": "ἐνκατελίπομεν",
@@ -126,7 +117,7 @@
     "batchId": "008_b0004"
   },
   {
-    "sentenceId": 502,
+    "sentenceId": 501,
     "chapterLabel": "11",
     "w": 20,
     "surface": "καἱ",
@@ -135,7 +126,7 @@
     "batchId": "008_b0004"
   },
   {
-    "sentenceId": 614,
+    "sentenceId": 612,
     "chapterLabel": "13",
     "w": 3,
     "surface": "Μανωε",
@@ -144,7 +135,7 @@
     "batchId": "008_b0005"
   },
   {
-    "sentenceId": 684,
+    "sentenceId": 682,
     "chapterLabel": "15",
     "w": 12,
     "surface": "τῆ",
@@ -153,7 +144,7 @@
     "batchId": "008_b0005"
   },
   {
-    "sentenceId": 708,
+    "sentenceId": 706,
     "chapterLabel": "16",
     "w": 6,
     "surface": "Ιδοὺ",
@@ -162,7 +153,7 @@
     "batchId": "008_b0005"
   },
   {
-    "sentenceId": 710,
+    "sentenceId": 708,
     "chapterLabel": "16",
     "w": 17,
     "surface": "ἐνκρούσῃς",
@@ -171,7 +162,7 @@
     "batchId": "008_b0005"
   },
   {
-    "sentenceId": 756,
+    "sentenceId": 754,
     "chapterLabel": "17",
     "w": 3,
     "surface": "νεανίας",
@@ -180,7 +171,7 @@
     "batchId": "008_b0006"
   },
   {
-    "sentenceId": 758,
+    "sentenceId": 756,
     "chapterLabel": "17",
     "w": 15,
     "surface": "τόπῳ",
@@ -189,7 +180,7 @@
     "batchId": "008_b0006"
   },
   {
-    "sentenceId": 760,
+    "sentenceId": 758,
     "chapterLabel": "17",
     "w": 8,
     "surface": "Βαιθλέεμ",
@@ -198,7 +189,7 @@
     "batchId": "008_b0006"
   },
   {
-    "sentenceId": 760,
+    "sentenceId": 758,
     "chapterLabel": "17",
     "w": 18,
     "surface": "τόπῳ",
@@ -207,16 +198,7 @@
     "batchId": "008_b0006"
   },
   {
-    "sentenceId": 767,
-    "chapterLabel": "18",
-    "w": 1,
-    "surface": "Εν",
-    "suggest": "Ἐν",
-    "note": "missing breathing",
-    "batchId": "008_b0006"
-  },
-  {
-    "sentenceId": 773,
+    "sentenceId": 771,
     "chapterLabel": "18",
     "w": 6,
     "surface": "τῶ",
@@ -225,7 +207,7 @@
     "batchId": "008_b0006"
   },
   {
-    "sentenceId": 775,
+    "sentenceId": 773,
     "chapterLabel": "18",
     "w": 12,
     "surface": "ἐμισθώσατό",
@@ -234,7 +216,7 @@
     "batchId": "008_b0006"
   },
   {
-    "sentenceId": 841,
+    "sentenceId": 839,
     "chapterLabel": "19",
     "w": 2,
     "surface": "ἢλθοσαν",
@@ -243,7 +225,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 876,
+    "sentenceId": 874,
     "chapterLabel": "19",
     "w": 18,
     "surface": "Ισραὴλ",
@@ -252,25 +234,25 @@
     "batchId": "008_b0007"
   },
   {
+    "sentenceId": 877,
+    "chapterLabel": "20",
+    "w": 10,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 878,
+    "chapterLabel": "20",
+    "w": 10,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
     "sentenceId": 879,
-    "chapterLabel": "20",
-    "w": 10,
-    "surface": "Ισραὴλ",
-    "suggest": "Ἰσραὴλ",
-    "note": "Missing initial breathing.",
-    "batchId": "008_b0007"
-  },
-  {
-    "sentenceId": 880,
-    "chapterLabel": "20",
-    "w": 10,
-    "surface": "Ισραὴλ",
-    "suggest": "Ἰσραὴλ",
-    "note": "Missing initial breathing.",
-    "batchId": "008_b0007"
-  },
-  {
-    "sentenceId": 881,
     "chapterLabel": "20",
     "w": 11,
     "surface": "πονηρία",
@@ -279,7 +261,16 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 886,
+    "sentenceId": 884,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 889,
     "chapterLabel": "20",
     "w": 5,
     "surface": "Ισραήλ",
@@ -290,7 +281,7 @@
   {
     "sentenceId": 891,
     "chapterLabel": "20",
-    "w": 5,
+    "w": 18,
     "surface": "Ισραήλ",
     "suggest": "Ἰσραήλ",
     "note": "Missing initial breathing.",
@@ -299,15 +290,6 @@
   {
     "sentenceId": 893,
     "chapterLabel": "20",
-    "w": 18,
-    "surface": "Ισραήλ",
-    "suggest": "Ἰσραήλ",
-    "note": "Missing initial breathing.",
-    "batchId": "008_b0007"
-  },
-  {
-    "sentenceId": 895,
-    "chapterLabel": "20",
     "w": 8,
     "surface": "πόλεων",
     "suggest": "πόλεων",
@@ -315,7 +297,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 895,
+    "sentenceId": 893,
     "chapterLabel": "20",
     "w": 17,
     "surface": "Ισραήλ",
@@ -324,7 +306,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 896,
+    "sentenceId": 894,
     "chapterLabel": "20",
     "w": 12,
     "surface": "πόλεων",
@@ -333,7 +315,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 898,
+    "sentenceId": 896,
     "chapterLabel": "20",
     "w": 3,
     "surface": "Ισραὴλ",
@@ -342,7 +324,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 904,
+    "sentenceId": 902,
     "chapterLabel": "20",
     "w": 12,
     "surface": "Ισραὴλ",
@@ -351,7 +333,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 905,
+    "sentenceId": 903,
     "chapterLabel": "20",
     "w": 4,
     "surface": "Ισραήλ",
@@ -360,7 +342,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 909,
+    "sentenceId": 906,
     "chapterLabel": "20",
     "w": 5,
     "surface": "Ισραὴλ",
@@ -369,7 +351,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 910,
+    "sentenceId": 907,
     "chapterLabel": "20",
     "w": 21,
     "surface": "Ισραὴλ",
@@ -378,7 +360,16 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 914,
+    "sentenceId": 910,
+    "chapterLabel": "20",
+    "w": 5,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "008_b0007"
+  },
+  {
+    "sentenceId": 912,
     "chapterLabel": "20",
     "w": 5,
     "surface": "Ισραὴλ",
@@ -389,14 +380,14 @@
   {
     "sentenceId": 916,
     "chapterLabel": "20",
-    "w": 5,
+    "w": 4,
     "surface": "Ισραὴλ",
     "suggest": "Ἰσραὴλ",
     "note": "Missing initial breathing.",
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 920,
+    "sentenceId": 919,
     "chapterLabel": "20",
     "w": 4,
     "surface": "Ισραὴλ",
@@ -405,16 +396,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 923,
-    "chapterLabel": "20",
-    "w": 4,
-    "surface": "Ισραὴλ",
-    "suggest": "Ἰσραὴλ",
-    "note": "Missing initial breathing.",
-    "batchId": "008_b0007"
-  },
-  {
-    "sentenceId": 923,
+    "sentenceId": 919,
     "chapterLabel": "20",
     "w": 11,
     "surface": "Μαρααγάβε",
@@ -423,7 +405,7 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 936,
+    "sentenceId": 932,
     "chapterLabel": "20",
     "w": 3,
     "surface": "Ισραὴλ",
@@ -432,21 +414,12 @@
     "batchId": "008_b0007"
   },
   {
-    "sentenceId": 952,
+    "sentenceId": 948,
     "chapterLabel": "21",
     "w": 6,
     "surface": "τὶς",
     "suggest": "τίς",
     "note": "Interrogative requires acute accent.",
-    "batchId": "008_b0008"
-  },
-  {
-    "sentenceId": 955,
-    "chapterLabel": "21",
-    "w": 12,
-    "surface": "Εξεκόπη",
-    "suggest": "Ἐξεκόπη",
-    "note": "Missing initial breathing.",
     "batchId": "008_b0008"
   }
 ]

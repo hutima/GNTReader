@@ -36,24 +36,6 @@
     "batchId": "005_b0001"
   },
   {
-    "sentenceId": 195,
-    "chapterLabel": "5",
-    "w": 23,
-    "surface": "τῶ",
-    "suggest": "τῷ",
-    "note": "Dative article requires iota subscript.",
-    "batchId": "005_b0001"
-  },
-  {
-    "sentenceId": 195,
-    "chapterLabel": "5",
-    "w": 44,
-    "surface": "Εγώ",
-    "suggest": "Ἐγώ",
-    "note": "Missing breathing on initial capital epsilon.",
-    "batchId": "005_b0001"
-  },
-  {
     "sentenceId": 220,
     "chapterLabel": "5",
     "w": 19,
@@ -306,7 +288,7 @@
     "batchId": "005_b0010"
   },
   {
-    "sentenceId": 1059,
+    "sentenceId": 1058,
     "chapterLabel": "32",
     "w": 2,
     "surface": "ἐνκατέλιπεν",
@@ -315,7 +297,7 @@
     "batchId": "005_b0010"
   },
   {
-    "sentenceId": 1063,
+    "sentenceId": 1062,
     "chapterLabel": "32",
     "w": 5,
     "surface": "ἐνκατέλιπες",
@@ -324,7 +306,7 @@
     "batchId": "005_b0010"
   },
   {
-    "sentenceId": 1070,
+    "sentenceId": 1069,
     "chapterLabel": "32",
     "w": 7,
     "surface": "ὀπισθότονος",
@@ -333,7 +315,7 @@
     "batchId": "005_b0010"
   },
   {
-    "sentenceId": 1123,
+    "sentenceId": 1122,
     "chapterLabel": "33",
     "w": 2,
     "surface": "τῶ",
@@ -342,7 +324,7 @@
     "batchId": "005_b0011"
   },
   {
-    "sentenceId": 1127,
+    "sentenceId": 1126,
     "chapterLabel": "33",
     "w": 2,
     "surface": "τῶ",
@@ -351,7 +333,7 @@
     "batchId": "005_b0011"
   },
   {
-    "sentenceId": 1134,
+    "sentenceId": 1133,
     "chapterLabel": "33",
     "w": 2,
     "surface": "τῶ",

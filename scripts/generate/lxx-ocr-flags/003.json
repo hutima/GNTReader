@@ -9,7 +9,7 @@
     "batchId": "003_b0000"
   },
   {
-    "sentenceId": 210,
+    "sentenceId": 209,
     "chapterLabel": "7",
     "w": 11,
     "surface": "Πᾶν’",
@@ -18,7 +18,7 @@
     "batchId": "003_b0001"
   },
   {
-    "sentenceId": 260,
+    "sentenceId": 259,
     "chapterLabel": "8",
     "w": 1,
     "surface": "κάρπωμά",
@@ -27,7 +27,7 @@
     "batchId": "003_b0002"
   },
   {
-    "sentenceId": 319,
+    "sentenceId": 318,
     "chapterLabel": "10",
     "w": 3,
     "surface": "ἐντέταλταί",
@@ -36,7 +36,7 @@
     "batchId": "003_b0002"
   },
   {
-    "sentenceId": 324,
+    "sentenceId": 323,
     "chapterLabel": "10",
     "w": 13,
     "surface": "ἐνπεπύριστο",
@@ -45,7 +45,7 @@
     "batchId": "003_b0002"
   },
   {
-    "sentenceId": 329,
+    "sentenceId": 328,
     "chapterLabel": "10",
     "w": 9,
     "surface": "προσαγιόχασιν",
@@ -54,7 +54,7 @@
     "batchId": "003_b0002"
   },
   {
-    "sentenceId": 437,
+    "sentenceId": 436,
     "chapterLabel": "13",
     "w": 29,
     "surface": "ἐνκοιλοτέρα",
@@ -63,7 +63,7 @@
     "batchId": "003_b0003"
   },
   {
-    "sentenceId": 439,
+    "sentenceId": 438,
     "chapterLabel": "13",
     "w": 15,
     "surface": "ἐνκοιλοτέρα",
@@ -72,7 +72,7 @@
     "batchId": "003_b0003"
   },
   {
-    "sentenceId": 465,
+    "sentenceId": 464,
     "chapterLabel": "13",
     "w": 14,
     "surface": "τῆ",
@@ -81,7 +81,7 @@
     "batchId": "003_b0004"
   },
   {
-    "sentenceId": 497,
+    "sentenceId": 496,
     "chapterLabel": "14",
     "w": 7,
     "surface": "ὀγδόῃ",
@@ -90,7 +90,7 @@
     "batchId": "003_b0004"
   },
   {
-    "sentenceId": 500,
+    "sentenceId": 499,
     "chapterLabel": "14",
     "w": 4,
     "surface": "ἐλαίου",
@@ -99,7 +99,7 @@
     "batchId": "003_b0004"
   },
   {
-    "sentenceId": 501,
+    "sentenceId": 500,
     "chapterLabel": "14",
     "w": 14,
     "surface": "τῆ",
@@ -108,7 +108,7 @@
     "batchId": "003_b0004"
   },
   {
-    "sentenceId": 602,
+    "sentenceId": 601,
     "chapterLabel": "16",
     "w": 5,
     "surface": "ἑβδόμῳ",
@@ -117,7 +117,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 607,
+    "sentenceId": 606,
     "chapterLabel": "16",
     "w": 10,
     "surface": "ἃν",
@@ -126,7 +126,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 614,
+    "sentenceId": 613,
     "chapterLabel": "17",
     "w": 36,
     "surface": "αὐτά",
@@ -135,7 +135,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 628,
+    "sentenceId": 627,
     "chapterLabel": "18",
     "w": 9,
     "surface": "υἱοῖς’",
@@ -144,7 +144,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 639,
+    "sentenceId": 638,
     "chapterLabel": "18",
     "w": 3,
     "surface": "σού",
@@ -153,7 +153,7 @@
     "batchId": "003_b0005"
   },
   {
-    "sentenceId": 679,
+    "sentenceId": 678,
     "chapterLabel": "19",
     "w": 8,
     "surface": "τῆ",
@@ -162,7 +162,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 692,
+    "sentenceId": 691,
     "chapterLabel": "19",
     "w": 1,
     "surface": "τῶ",
@@ -171,7 +171,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 706,
+    "sentenceId": 705,
     "chapterLabel": "19",
     "w": 6,
     "surface": "τῆ",
@@ -180,7 +180,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 718,
+    "sentenceId": 717,
     "chapterLabel": "19",
     "w": 2,
     "surface": "τῶ",
@@ -189,7 +189,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 718,
+    "sentenceId": 717,
     "chapterLabel": "19",
     "w": 4,
     "surface": "τῶ",
@@ -198,7 +198,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 733,
+    "sentenceId": 732,
     "chapterLabel": "19",
     "w": 4,
     "surface": "προσέλθῃ",
@@ -207,7 +207,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 735,
+    "sentenceId": 734,
     "chapterLabel": "19",
     "w": 2,
     "surface": "προσήλυτοι",
@@ -216,7 +216,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 740,
+    "sentenceId": 739,
     "chapterLabel": "19",
     "w": 3,
     "surface": "πάντα",
@@ -225,7 +225,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 821,
+    "sentenceId": 820,
     "chapterLabel": "22",
     "w": 3,
     "surface": "βεβηλώσουσιν",
@@ -234,7 +234,7 @@
     "batchId": "003_b0006"
   },
   {
-    "sentenceId": 976,
+    "sentenceId": 975,
     "chapterLabel": "25",
     "w": 1,
     "surface": "Εὰν",
@@ -243,7 +243,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 981,
+    "sentenceId": 980,
     "chapterLabel": "25",
     "w": 5,
     "surface": "Λευειτῶν",
@@ -252,7 +252,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 981,
+    "sentenceId": 980,
     "chapterLabel": "25",
     "w": 16,
     "surface": "Λευείταις",
@@ -261,7 +261,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 982,
+    "sentenceId": 981,
     "chapterLabel": "25",
     "w": 7,
     "surface": "Λευειτῶν",
@@ -270,7 +270,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 982,
+    "sentenceId": 981,
     "chapterLabel": "25",
     "w": 25,
     "surface": "Λευειτῶν",
@@ -279,7 +279,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 1010,
+    "sentenceId": 1009,
     "chapterLabel": "25",
     "w": 9,
     "surface": "τῶ",
@@ -288,7 +288,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 1026,
+    "sentenceId": 1025,
     "chapterLabel": "26",
     "w": 2,
     "surface": "ἐνπεριπατήσω",
@@ -297,7 +297,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 1040,
+    "sentenceId": 1039,
     "chapterLabel": "26",
     "w": 1,
     "surface": "Εὰν",
@@ -306,7 +306,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 1060,
+    "sentenceId": 1059,
     "chapterLabel": "26",
     "w": 4,
     "surface": "ἐνκαταλειφθήσεται",
@@ -315,7 +315,7 @@
     "batchId": "003_b0008"
   },
   {
-    "sentenceId": 1073,
+    "sentenceId": 1072,
     "chapterLabel": "27",
     "w": 1,
     "surface": "Εὰν",

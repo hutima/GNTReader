@@ -1,128 +1,11 @@
 [
   {
-    "sentenceId": 37,
-    "chapterLabel": "1",
-    "w": 4,
-    "surface": "πονηρον",
-    "suggest": "πονηρὸν",
-    "note": "missing grave accent on oxytone",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 37,
-    "chapterLabel": "1",
-    "w": 9,
-    "surface": "ὠς",
-    "suggest": "ὡς",
-    "note": "smooth breathing instead of rough breathing",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 42,
-    "chapterLabel": "2",
-    "w": 6,
-    "surface": "Ἰδοῦ",
-    "suggest": "Ἰδού",
-    "note": "circumflex instead of acute accent on Ἰδού",
-    "batchId": "014_b0000"
-  },
-  {
     "sentenceId": 45,
     "chapterLabel": "2",
     "w": 18,
     "surface": "ὄτι",
     "suggest": "ὅτι",
     "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 53,
-    "chapterLabel": "2",
-    "w": 8,
-    "surface": "ἠ",
-    "suggest": "ἡ",
-    "note": "smooth breathing instead of rough breathing on article ἡ",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 65,
-    "chapterLabel": "2",
-    "w": 3,
-    "surface": "ἄρμα",
-    "suggest": "ἅρμα",
-    "note": "smooth breathing instead of rough breathing on ἅρμα",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 65,
-    "chapterLabel": "2",
-    "w": 6,
-    "surface": "ἴππος",
-    "suggest": "ἵππος",
-    "note": "smooth breathing instead of rough breathing on ἵππος",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 71,
-    "chapterLabel": "2",
-    "w": 6,
-    "surface": "ἢ",
-    "suggest": "ἣ",
-    "note": "relative pronoun ἣ misread/misparsed as conjunction ἤ",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 77,
-    "chapterLabel": "2",
-    "w": 26,
-    "surface": "ἔνα",
-    "suggest": "ἕνα",
-    "note": "smooth breathing instead of rough breathing on ἕνα",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 84,
-    "chapterLabel": "2",
-    "w": 3,
-    "surface": "Ἐλεισαῖν",
-    "suggest": "Ἐλεισαῖε",
-    "note": "final ε misread as ν in proper name Ἐλεισαῖε",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 84,
-    "chapterLabel": "2",
-    "w": 11,
-    "surface": "ἄλα",
-    "suggest": "ἅλα",
-    "note": "smooth breathing instead of rough breathing on ἅλα",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 95,
-    "chapterLabel": "3",
-    "w": 17,
-    "surface": "ἢ",
-    "suggest": "ἡ",
-    "note": "definite article ἡ misread/misparsed as conjunction ἤ",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 96,
-    "chapterLabel": "3",
-    "w": 8,
-    "surface": "ὄς",
-    "suggest": "ὅς",
-    "note": "smooth breathing instead of rough breathing on relative pronoun ὅς (misparsed as Ναβάτ)",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 107,
-    "chapterLabel": "3",
-    "w": 3,
-    "surface": "ἢν",
-    "suggest": "ἦν",
-    "note": "grave accent instead of circumflex on ἦν",
     "batchId": "014_b0000"
   },
   {
@@ -142,87 +25,6 @@
     "suggest": "ὅτι",
     "note": "smooth breathing instead of rough breathing on ὅτι",
     "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 115,
-    "chapterLabel": "3",
-    "w": 8,
-    "surface": "ᾦ",
-    "suggest": "ᾧ",
-    "note": "smooth breathing instead of rough breathing on relative pronoun ᾧ",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 118,
-    "chapterLabel": "3",
-    "w": 12,
-    "surface": "ὄτι",
-    "suggest": "ὅτι",
-    "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 118,
-    "chapterLabel": "3",
-    "w": 26,
-    "surface": "οὖτος",
-    "suggest": "οὗτος",
-    "note": "smooth breathing instead of rough breathing on οὗτος",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 121,
-    "chapterLabel": "3",
-    "w": 11,
-    "surface": "ἥρχοντο",
-    "suggest": "ἤρχοντο",
-    "note": "rough breathing instead of smooth breathing on ἤρχοντο (from ἔρχομαι)",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 122,
-    "chapterLabel": "3",
-    "w": 9,
-    "surface": "Ὥ",
-    "suggest": "Ὦ",
-    "note": "rough breathing instead of smooth breathing on interjection Ὦ/Ὤ",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 143,
-    "chapterLabel": "4",
-    "w": 9,
-    "surface": "ὄτι",
-    "suggest": "ὅτι",
-    "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 143,
-    "chapterLabel": "4",
-    "w": 10,
-    "surface": "ἁλλ’",
-    "suggest": "ἀλλ’",
-    "note": "rough breathing instead of smooth breathing on ἀλλ’",
-    "batchId": "014_b0000"
-  },
-  {
-    "sentenceId": 155,
-    "chapterLabel": "4",
-    "w": 16,
-    "surface": "ἄγιος",
-    "suggest": "ἅγιος",
-    "note": "smooth breathing instead of rough breathing on ἅγιος",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 177,
-    "chapterLabel": "4",
-    "w": 11,
-    "surface": "ἔν",
-    "suggest": "ἓν",
-    "note": "numeral ἓν misread/misparsed as preposition ἐν",
-    "batchId": "014_b0001"
   },
   {
     "sentenceId": 190,
@@ -261,15 +63,6 @@
     "batchId": "014_b0001"
   },
   {
-    "sentenceId": 236,
-    "chapterLabel": "5",
-    "w": 23,
-    "surface": "οὖτος",
-    "suggest": "οὗτος",
-    "note": "smooth breathing instead of rough breathing on οὗτος",
-    "batchId": "014_b0001"
-  },
-  {
     "sentenceId": 238,
     "chapterLabel": "5",
     "w": 6,
@@ -297,33 +90,6 @@
     "batchId": "014_b0001"
   },
   {
-    "sentenceId": 240,
-    "chapterLabel": "5",
-    "w": 5,
-    "surface": "ἴππῳ",
-    "suggest": "ἵππῳ",
-    "note": "smooth breathing instead of rough breathing on ἵππῳ",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 240,
-    "chapterLabel": "5",
-    "w": 7,
-    "surface": "ἄρματι",
-    "suggest": "ἅρματι",
-    "note": "smooth breathing instead of rough breathing on ἅρματι",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 243,
-    "chapterLabel": "5",
-    "w": 11,
-    "surface": "ὔδατα",
-    "suggest": "ὕδατα",
-    "note": "smooth breathing instead of rough breathing on ὕδατα",
-    "batchId": "014_b0001"
-  },
-  {
     "sentenceId": 250,
     "chapterLabel": "5",
     "w": 19,
@@ -339,15 +105,6 @@
     "surface": "ὄτι",
     "suggest": "ὅτι",
     "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 252,
-    "chapterLabel": "5",
-    "w": 6,
-    "surface": "ᾦ",
-    "suggest": "ᾧ",
-    "note": "smooth breathing instead of rough breathing on relative pronoun ᾧ",
     "batchId": "014_b0001"
   },
   {
@@ -387,105 +144,6 @@
     "batchId": "014_b0001"
   },
   {
-    "sentenceId": 297,
-    "chapterLabel": "6",
-    "w": 3,
-    "surface": "ἐκεὶ",
-    "suggest": "ἐκεῖ",
-    "note": "grave accent instead of circumflex on ἐκεῖ",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 297,
-    "chapterLabel": "6",
-    "w": 4,
-    "surface": "ἴππον",
-    "suggest": "ἵππον",
-    "note": "smooth breathing instead of rough breathing on ἵππον",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 298,
-    "chapterLabel": "6",
-    "w": 16,
-    "surface": "ἴππος",
-    "suggest": "ἵππος",
-    "note": "smooth breathing instead of rough breathing on ἵππος",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 298,
-    "chapterLabel": "6",
-    "w": 18,
-    "surface": "ἄρμα",
-    "suggest": "ἅρμα",
-    "note": "smooth breathing instead of rough breathing on ἅρμα",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 299,
-    "chapterLabel": "6",
-    "w": 7,
-    "surface": "Ὥ",
-    "suggest": "Ὦ",
-    "note": "rough breathing instead of smooth breathing on interjection Ὦ/Ὤ",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 315,
-    "chapterLabel": "6",
-    "w": 3,
-    "surface": "Οὑ",
-    "suggest": "Οὐ",
-    "note": "rough breathing instead of smooth breathing on Οὐ",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 315,
-    "chapterLabel": "6",
-    "w": 7,
-    "surface": "οὑς",
-    "suggest": "οὓς",
-    "note": "missing grave accent on relative pronoun οὓς",
-    "batchId": "014_b0001"
-  },
-  {
-    "sentenceId": 338,
-    "chapterLabel": "7",
-    "w": 13,
-    "surface": "αὔτη",
-    "suggest": "αὕτη",
-    "note": "smooth breathing instead of rough breathing on αὕτη",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 354,
-    "chapterLabel": "7",
-    "w": 6,
-    "surface": "ἔως",
-    "suggest": "ἕως",
-    "note": "smooth breathing instead of rough breathing on ἕως",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 360,
-    "chapterLabel": "7",
-    "w": 28,
-    "surface": "ὄτι",
-    "suggest": "ὅτι",
-    "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 360,
-    "chapterLabel": "7",
-    "w": 31,
-    "surface": "ἴππος",
-    "suggest": "ἵππος",
-    "note": "smooth breathing instead of rough breathing on ἵππος",
-    "batchId": "014_b0002"
-  },
-  {
     "sentenceId": 363,
     "chapterLabel": "7",
     "w": 2,
@@ -495,93 +153,12 @@
     "batchId": "014_b0002"
   },
   {
-    "sentenceId": 366,
-    "chapterLabel": "7",
-    "w": 17,
-    "surface": "ὦν",
-    "suggest": "ὧν",
-    "note": "smooth breathing instead of rough breathing on ὧν",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 370,
-    "chapterLabel": "7",
-    "w": 8,
-    "surface": "ὄν",
-    "suggest": "ὅν",
-    "note": "smooth breathing instead of rough breathing on ὅν; morph tag misparses as εἰμί participle",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 370,
-    "chapterLabel": "7",
-    "w": 34,
-    "surface": "ὄς",
-    "suggest": "ὅς",
-    "note": "smooth breathing instead of rough breathing on ὅς",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 375,
-    "chapterLabel": "8",
-    "w": 7,
-    "surface": "ἦς",
-    "suggest": "ἧς",
-    "note": "smooth breathing instead of rough breathing on ἧς; morph tag misparses as εἰμί",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 375,
-    "chapterLabel": "8",
-    "w": 18,
-    "surface": "οἰκός",
-    "suggest": "οἶκός",
-    "note": "wrong accentuation on οἶκος",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 375,
-    "chapterLabel": "8",
-    "w": 25,
-    "surface": "ὄτι",
-    "suggest": "ὅτι",
-    "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 379,
-    "chapterLabel": "8",
-    "w": 14,
-    "surface": "ὄν",
-    "suggest": "ὅν",
-    "note": "smooth breathing instead of rough breathing on ὅν; morph tag misparses as εἰμί participle",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 381,
-    "chapterLabel": "8",
-    "w": 19,
-    "surface": "ἦς",
-    "suggest": "ἧς",
-    "note": "smooth breathing instead of rough breathing on ἧς; morph tag misparses as εἰμί",
-    "batchId": "014_b0002"
-  },
-  {
     "sentenceId": 392,
     "chapterLabel": "8",
     "w": 5,
     "surface": "ὄτι",
     "suggest": "ὅτι",
     "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 393,
-    "chapterLabel": "8",
-    "w": 5,
-    "surface": "ὄσα",
-    "suggest": "ὅσα",
-    "note": "smooth breathing instead of rough breathing on ὅσα",
     "batchId": "014_b0002"
   },
   {
@@ -603,48 +180,12 @@
     "batchId": "014_b0002"
   },
   {
-    "sentenceId": 415,
-    "chapterLabel": "8",
-    "w": 1,
-    "surface": "Ἑν",
-    "suggest": "Ἐν",
-    "note": "rough breathing instead of smooth breathing on Ἐν",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 416,
-    "chapterLabel": "8",
-    "w": 13,
-    "surface": "ἔνα",
-    "suggest": "ἕνα",
-    "note": "smooth breathing instead of rough breathing on ἕνα",
-    "batchId": "014_b0002"
-  },
-  {
-    "sentenceId": 421,
-    "chapterLabel": "9",
-    "w": 6,
-    "surface": "ἔνα",
-    "suggest": "ἕνα",
-    "note": "smooth breathing instead of rough breathing on ἕνα",
-    "batchId": "014_b0003"
-  },
-  {
     "sentenceId": 422,
     "chapterLabel": "9",
     "w": 6,
     "surface": "ἐκει",
     "suggest": "ἐκεῖ",
     "note": "missing circumflex accent on ἐκεῖ",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 430,
-    "chapterLabel": "9",
-    "w": 34,
-    "surface": "ὄλου",
-    "suggest": "ὅλου",
-    "note": "smooth breathing instead of rough breathing on ὅλου",
     "batchId": "014_b0003"
   },
   {
@@ -657,30 +198,12 @@
     "batchId": "014_b0003"
   },
   {
-    "sentenceId": 443,
-    "chapterLabel": "9",
-    "w": 12,
-    "surface": "ὦν",
-    "suggest": "ὧν",
-    "note": "smooth breathing instead of rough breathing on ὧν",
-    "batchId": "014_b0003"
-  },
-  {
     "sentenceId": 444,
     "chapterLabel": "9",
     "w": 58,
     "surface": "ὄτι",
     "suggest": "ὅτι",
     "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 448,
-    "chapterLabel": "9",
-    "w": 14,
-    "surface": "Ἧ",
-    "suggest": "Ἦ",
-    "note": "rough breathing instead of smooth breathing on interrogative particle Ἦ",
     "batchId": "014_b0003"
   },
   {
@@ -693,15 +216,6 @@
     "batchId": "014_b0003"
   },
   {
-    "sentenceId": 451,
-    "chapterLabel": "9",
-    "w": 29,
-    "surface": "Ἧ",
-    "suggest": "Ἦ",
-    "note": "rough breathing instead of smooth breathing on interrogative particle Ἦ",
-    "batchId": "014_b0003"
-  },
-  {
     "sentenceId": 455,
     "chapterLabel": "9",
     "w": 9,
@@ -709,222 +223,6 @@
     "suggest": "ὅτι",
     "note": "smooth breathing instead of rough breathing on ὅτι",
     "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 483,
-    "chapterLabel": "9",
-    "w": 32,
-    "surface": "ὄν",
-    "suggest": "ὅν",
-    "note": "smooth breathing instead of rough breathing on ὅν; morph tag misparses as εἰμί participle",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 486,
-    "chapterLabel": "10",
-    "w": 34,
-    "surface": "μεΘ'",
-    "suggest": "μεθ'",
-    "note": "uppercase Θ inside lowercase μεθ'",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 486,
-    "chapterLabel": "10",
-    "w": 53,
-    "surface": "ὄπλα",
-    "suggest": "ὅπλα",
-    "note": "smooth breathing instead of rough breathing on ὅπλα",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 488,
-    "chapterLabel": "10",
-    "w": 43,
-    "surface": "ὄσα",
-    "suggest": "ὅσα",
-    "note": "smooth breathing instead of rough breathing on ὅσα",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 500,
-    "chapterLabel": "10",
-    "w": 4,
-    "surface": "ὄσα",
-    "suggest": "ὅσα",
-    "note": "smooth breathing instead of rough breathing on ὅσα",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 502,
-    "chapterLabel": "10",
-    "w": 20,
-    "surface": "ὁχοζείου",
-    "suggest": "Ὀχοζείου",
-    "note": "lowercase ὁ instead of capital Ὀ on proper name Ὀχοζείου",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 508,
-    "chapterLabel": "10",
-    "w": 4,
-    "surface": "Ἕστιν",
-    "suggest": "Ἔστιν",
-    "note": "rough breathing instead of smooth breathing on Ἔστιν",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 511,
-    "chapterLabel": "10",
-    "w": 8,
-    "surface": "ἄρμα",
-    "suggest": "ἅρμα",
-    "note": "smooth breathing instead of rough breathing on ἅρμα",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 520,
-    "chapterLabel": "10",
-    "w": 26,
-    "surface": "ὄτι",
-    "suggest": "ὅτι",
-    "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 521,
-    "chapterLabel": "10",
-    "w": 1,
-    "surface": "ὄς",
-    "suggest": "ὅς",
-    "note": "smooth breathing instead of rough breathing on ὅς",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 529,
-    "chapterLabel": "10",
-    "w": 17,
-    "surface": "ὦν",
-    "suggest": "ὧν",
-    "note": "smooth breathing instead of rough breathing on ὧν",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 535,
-    "chapterLabel": "10",
-    "w": 6,
-    "surface": "ὄς",
-    "suggest": "ὅς",
-    "note": "smooth breathing instead of rough breathing on ὅς",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 536,
-    "chapterLabel": "10",
-    "w": 8,
-    "surface": "ὄσα",
-    "suggest": "ὅσα",
-    "note": "smooth breathing instead of rough breathing on ὅσα",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 536,
-    "chapterLabel": "10",
-    "w": 18,
-    "surface": "ὄσα",
-    "suggest": "ὅσα",
-    "note": "smooth breathing instead of rough breathing on ὅσα",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 538,
-    "chapterLabel": "10",
-    "w": 39,
-    "surface": "ἤ",
-    "suggest": "ἥ",
-    "note": "smooth breathing instead of rough breathing on relative pronoun ἥ; morph tag misparses as conjunction ἤ",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 542,
-    "chapterLabel": "10",
-    "w": 4,
-    "surface": "ἄς",
-    "suggest": "ἅς",
-    "note": "smooth breathing instead of rough breathing on ἅς",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 544,
-    "chapterLabel": "11",
-    "w": 26,
-    "surface": "αὐτὸν",
-    "suggest": "(delete duplicate phrase w26-32)",
-    "note": "OCR duplication of words 26-32 (αὐτὸν καὶ τὴν τροφὸν αὐτοῦ ἐν τῷ) before words 33-39",
-    "batchId": "014_b0003"
-  },
-  {
-    "sentenceId": 554,
-    "chapterLabel": "11",
-    "w": 6,
-    "surface": "ὄσα",
-    "suggest": "ὅσα",
-    "note": "smooth breathing instead of rough breathing on ὅσα",
-    "batchId": "014_b0004"
-  },
-  {
-    "sentenceId": 570,
-    "chapterLabel": "11",
-    "w": 3,
-    "surface": "τοὐς",
-    "suggest": "τοὺς",
-    "note": "Impossible Greek breathing on ου; should be grave accent without breathing",
-    "batchId": "014_b0004"
-  },
-  {
-    "sentenceId": 594,
-    "chapterLabel": "12",
-    "w": 8,
-    "surface": "ἄγια",
-    "suggest": "ἅγια",
-    "note": "Wrong breathing (smooth instead of rough) on ἅγια",
-    "batchId": "014_b0004"
-  },
-  {
-    "sentenceId": 607,
-    "chapterLabel": "13",
-    "w": 32,
-    "surface": "αὐτοῦς",
-    "suggest": "αὐτοὺς",
-    "note": "Wrong accent (circumflex instead of grave/acute) on accusative plural pronoun",
-    "batchId": "014_b0004"
-  },
-  {
-    "sentenceId": 640,
-    "chapterLabel": "14",
-    "w": 7,
-    "surface": "ἢν",
-    "suggest": "ἦν",
-    "note": "Wrong accent (grave instead of circumflex) on 3sg imperfect ἦν",
-    "batchId": "014_b0004"
-  },
-  {
-    "sentenceId": 647,
-    "chapterLabel": "14",
-    "w": 14,
-    "surface": "τῳ",
-    "suggest": "τῷ",
-    "note": "Missing circumflex and iota subscript on dative singular article τῷ",
-    "batchId": "014_b0004"
-  },
-  {
-    "sentenceId": 669,
-    "chapterLabel": "14",
-    "w": 20,
-    "surface": "ἔν",
-    "suggest": "ἕν",
-    "note": "Wrong breathing (smooth instead of rough) for neuter numeral ἕν (\"forty and one year\"), causing mis-lemmatization as preposition ἐν",
-    "batchId": "014_b0005"
   },
   {
     "sentenceId": 673,
@@ -936,52 +234,7 @@
     "batchId": "014_b0005"
   },
   {
-    "sentenceId": 675,
-    "chapterLabel": "14",
-    "w": 53,
-    "surface": "του",
-    "suggest": "τοῦ",
-    "note": "Missing circumflex accent on τοῦ",
-    "batchId": "014_b0005"
-  },
-  {
-    "sentenceId": 675,
-    "chapterLabel": "14",
-    "w": 54,
-    "surface": "πατρος",
-    "suggest": "πατρὸς",
-    "note": "Missing grave accent on πατρὸς",
-    "batchId": "014_b0005"
-  },
-  {
-    "sentenceId": 675,
-    "chapterLabel": "14",
-    "w": 55,
-    "surface": "αυτου",
-    "suggest": "αὐτοῦ",
-    "note": "Missing smooth breathing and circumflex on αὐτοῦ",
-    "batchId": "014_b0005"
-  },
-  {
-    "sentenceId": 706,
-    "chapterLabel": "15",
-    "w": 9,
-    "surface": "ὄσα",
-    "suggest": "ὅσα",
-    "note": "Wrong breathing (smooth instead of rough) on ὅσα",
-    "batchId": "014_b0005"
-  },
-  {
-    "sentenceId": 718,
-    "chapterLabel": "15",
-    "w": 24,
-    "surface": "υἱῴ",
-    "suggest": "υἱῷ",
-    "note": "Wrong accent (acute instead of circumflex) on dative singular υἱῷ",
-    "batchId": "014_b0005"
-  },
-  {
-    "sentenceId": 735,
+    "sentenceId": 736,
     "chapterLabel": "16",
     "w": 6,
     "surface": "Ραασσὼν",
@@ -990,115 +243,7 @@
     "batchId": "014_b0005"
   },
   {
-    "sentenceId": 748,
-    "chapterLabel": "16",
-    "w": 8,
-    "surface": "ὄσα",
-    "suggest": "ὅσα",
-    "note": "Wrong breathing (smooth instead of rough) on ὅσα",
-    "batchId": "014_b0005"
-  },
-  {
-    "sentenceId": 778,
-    "chapterLabel": "17",
-    "w": 11,
-    "surface": "ἑποίησεν",
-    "suggest": "ἐποίησεν",
-    "note": "rough breathing instead of smooth breathing on augment",
-    "batchId": "014_b0005"
-  },
-  {
-    "sentenceId": 783,
-    "chapterLabel": "17",
-    "w": 17,
-    "surface": "τοὐς",
-    "suggest": "τοὺς",
-    "note": "smooth breathing on internal upsilon instead of grave accent",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 790,
-    "chapterLabel": "17",
-    "w": 25,
-    "surface": "ᾖ",
-    "suggest": "ᾗ",
-    "note": "smooth breathing instead of rough breathing on dative relative pronoun",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 796,
-    "chapterLabel": "17",
-    "w": 6,
-    "surface": "ὂς",
-    "suggest": "ὃς",
-    "note": "smooth breathing instead of rough breathing on relative pronoun",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 809,
-    "chapterLabel": "18",
-    "w": 5,
-    "surface": "ἢλπισεν",
-    "suggest": "ἤλπισεν",
-    "note": "breathing/accent mis-OCR'd (ἢ on an aorist of ἐλπίζω)",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 810,
-    "chapterLabel": "18",
-    "w": 5,
-    "surface": "οὑκ",
-    "suggest": "οὐκ",
-    "note": "rough breathing instead of smooth breathing on οὐκ",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 817,
-    "chapterLabel": "18",
-    "w": 24,
-    "surface": "οὑκ",
-    "suggest": "οὐκ",
-    "note": "rough breathing instead of smooth breathing on οὐκ",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 817,
-    "chapterLabel": "18",
-    "w": 25,
-    "surface": "ἥκουσαν",
-    "suggest": "ἤκουσαν",
-    "note": "rough breathing instead of smooth breathing on ἀκούω aorist",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 826,
-    "chapterLabel": "18",
-    "w": 12,
-    "surface": "ὀ",
-    "suggest": "ὁ",
-    "note": "smooth breathing instead of rough breathing on article",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 826,
-    "chapterLabel": "18",
-    "w": 14,
-    "surface": "ὀ",
-    "suggest": "ὁ",
-    "note": "smooth breathing instead of rough breathing on article",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 843,
-    "chapterLabel": "18",
-    "w": 16,
-    "surface": "πιεὶν",
-    "suggest": "πιεῖν",
-    "note": "grave accent instead of circumflex on 2nd aorist infinitive",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 855,
+    "sentenceId": 856,
     "chapterLabel": "18",
     "w": 16,
     "surface": "ὄτι",
@@ -1107,165 +252,12 @@
     "batchId": "014_b0006"
   },
   {
-    "sentenceId": 859,
-    "chapterLabel": "19",
-    "w": 38,
-    "surface": "αὔτη",
-    "suggest": "αὕτη",
-    "note": "smooth breathing instead of rough breathing on feminine demonstrative αὕτη",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 859,
-    "chapterLabel": "19",
-    "w": 39,
-    "surface": "ὄτι",
-    "suggest": "ὅτι",
-    "note": "smooth breathing instead of rough breathing on ὅτι",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 859,
-    "chapterLabel": "19",
-    "w": 42,
-    "surface": "ἔως",
-    "suggest": "ἕως",
-    "note": "smooth breathing instead of rough breathing on preposition ἕως",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 866,
-    "chapterLabel": "19",
-    "w": 22,
-    "surface": "Οὑ",
-    "suggest": "Οὐ",
-    "note": "rough breathing instead of smooth breathing on Οὐ",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 878,
-    "chapterLabel": "19",
-    "w": 4,
-    "surface": "ὀ",
-    "suggest": "ὁ",
-    "note": "smooth breathing instead of rough breathing on article",
-    "batchId": "014_b0006"
-  },
-  {
-    "sentenceId": 897,
+    "sentenceId": 898,
     "chapterLabel": "19",
     "w": 1,
     "surface": "ὄτι",
     "suggest": "ὅτι",
     "note": "smooth breathing instead of rough breathing on ὅτι",
     "batchId": "014_b0007"
-  },
-  {
-    "sentenceId": 926,
-    "chapterLabel": "20",
-    "w": 2,
-    "surface": "ἧν",
-    "suggest": "ἦν",
-    "note": "rough breathing instead of smooth breathing on ἦν",
-    "batchId": "014_b0007"
-  },
-  {
-    "sentenceId": 937,
-    "chapterLabel": "20",
-    "w": 34,
-    "surface": "ἡμερὼν",
-    "suggest": "ἡμερῶν",
-    "note": "grave accent instead of circumflex on 1st-declension genitive plural",
-    "batchId": "014_b0007"
-  },
-  {
-    "sentenceId": 1002,
-    "chapterLabel": "23",
-    "w": 5,
-    "surface": "οὑς",
-    "suggest": "οὕς",
-    "note": "Wrong smooth breathing instead of rough breathing for relative pronoun ὅς (masc acc pl)",
-    "batchId": "014_b0008"
-  },
-  {
-    "sentenceId": 1004,
-    "chapterLabel": "23",
-    "w": 22,
-    "surface": "ταίς",
-    "suggest": "ταῖς",
-    "note": "Wrong acute accent instead of circumflex on feminine dative plural article",
-    "batchId": "014_b0008"
-  },
-  {
-    "sentenceId": 1005,
-    "chapterLabel": "23",
-    "w": 15,
-    "surface": "ὄν",
-    "suggest": "ὅν",
-    "note": "Wrong smooth breathing instead of rough breathing for relative pronoun ὅς (masc acc sg), misparsed as εἰμί participle",
-    "batchId": "014_b0008"
-  },
-  {
-    "sentenceId": 1008,
-    "chapterLabel": "23",
-    "w": 24,
-    "surface": "το",
-    "suggest": "τὸ",
-    "note": "Missing grave accent on neuter accusative singular article",
-    "batchId": "014_b0008"
-  },
-  {
-    "sentenceId": 1008,
-    "chapterLabel": "23",
-    "w": 30,
-    "surface": "το",
-    "suggest": "τὸ",
-    "note": "Missing grave accent on neuter accusative singular article",
-    "batchId": "014_b0008"
-  },
-  {
-    "sentenceId": 1010,
-    "chapterLabel": "23",
-    "w": 21,
-    "surface": "οὑς",
-    "suggest": "οὕς",
-    "note": "Wrong smooth breathing instead of rough breathing for relative pronoun ὅς (masc acc pl)",
-    "batchId": "014_b0008"
-  },
-  {
-    "sentenceId": 1019,
-    "chapterLabel": "23",
-    "w": 1,
-    "surface": "ὄμοιος",
-    "suggest": "ὅμοιος",
-    "note": "Wrong smooth breathing instead of rough breathing on ὅμοιος",
-    "batchId": "014_b0008"
-  },
-  {
-    "sentenceId": 1020,
-    "chapterLabel": "23",
-    "w": 14,
-    "surface": "ὁργῇ",
-    "suggest": "ὀργῇ",
-    "note": "Wrong rough breathing instead of smooth breathing on ὀργή",
-    "batchId": "014_b0008"
-  },
-  {
-    "sentenceId": 1021,
-    "chapterLabel": "23",
-    "w": 22,
-    "surface": "ἢν",
-    "suggest": "ἥν",
-    "note": "Wrong smooth breathing instead of rough breathing for relative pronoun ὅς (fem acc sg)",
-    "batchId": "014_b0008"
-  },
-  {
-    "sentenceId": 1075,
-    "chapterLabel": "25",
-    "w": 14,
-    "surface": "οἱ",
-    "suggest": "οἳ",
-    "note": "Missing accent and misparsed as article instead of relative pronoun ὅς (masc nom pl)",
-    "batchId": "014_b0008"
   }
 ]

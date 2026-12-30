@@ -135,15 +135,6 @@
     "batchId": "001_b0005"
   },
   {
-    "sentenceId": 845,
-    "chapterLabel": "22",
-    "w": 5,
-    "surface": "Ρεβέκκαν",
-    "suggest": "Ῥεβέκκαν",
-    "note": "Initial breathing missing.",
-    "batchId": "001_b0005"
-  },
-  {
     "sentenceId": 861,
     "chapterLabel": "23",
     "w": 29,
@@ -378,7 +369,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1850,
+    "sentenceId": 1849,
     "chapterLabel": "41",
     "w": 1,
     "surface": "ἂλλαι",
@@ -387,7 +378,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1855,
+    "sentenceId": 1854,
     "chapterLabel": "41",
     "w": 9,
     "surface": "ἀνεμόΦΘοροι",
@@ -396,7 +387,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1880,
+    "sentenceId": 1878,
     "chapterLabel": "41",
     "w": 1,
     "surface": "ἂλλοι",
@@ -405,7 +396,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1880,
+    "sentenceId": 1878,
     "chapterLabel": "41",
     "w": 7,
     "surface": "ἀνεμόΦθοροι",
@@ -414,7 +405,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1881,
+    "sentenceId": 1879,
     "chapterLabel": "41",
     "w": 9,
     "surface": "ἀνεμόΦθοροι",
@@ -423,7 +414,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1889,
+    "sentenceId": 1887,
     "chapterLabel": "41",
     "w": 1,
     "surface": "ὃσα",
@@ -432,7 +423,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1891,
+    "sentenceId": 1889,
     "chapterLabel": "41",
     "w": 13,
     "surface": "ὃλῃ",
@@ -441,7 +432,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1898,
+    "sentenceId": 1896,
     "chapterLabel": "41",
     "w": 1,
     "surface": "Ἢρεσεν",
@@ -450,7 +441,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1911,
+    "sentenceId": 1909,
     "chapterLabel": "41",
     "w": 7,
     "surface": "ἒστη",
@@ -459,7 +450,7 @@
     "batchId": "001_b0012"
   },
   {
-    "sentenceId": 1933,
+    "sentenceId": 1931,
     "chapterLabel": "42",
     "w": 5,
     "surface": "ἸωσὴΦ",
@@ -468,7 +459,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 1936,
+    "sentenceId": 1934,
     "chapterLabel": "42",
     "w": 9,
     "surface": "ἐρχομένων",
@@ -477,7 +468,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 1938,
+    "sentenceId": 1936,
     "chapterLabel": "42",
     "w": 1,
     "surface": "ἸωσὴΦ",
@@ -486,7 +477,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 1942,
+    "sentenceId": 1940,
     "chapterLabel": "42",
     "w": 3,
     "surface": "ἸωσὴΦ",
@@ -495,7 +486,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 1942,
+    "sentenceId": 1940,
     "chapterLabel": "42",
     "w": 10,
     "surface": "ἐπέγνωςαν",
@@ -504,7 +495,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 1978,
+    "sentenceId": 1976,
     "chapterLabel": "42",
     "w": 1,
     "surface": "εἲπαμεν",
@@ -513,7 +504,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 1986,
+    "sentenceId": 1984,
     "chapterLabel": "42",
     "w": 2,
     "surface": "ἴδον",
@@ -522,7 +513,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2029,
+    "sentenceId": 2027,
     "chapterLabel": "43",
     "w": 10,
     "surface": "ἒδωκεν",
@@ -531,7 +522,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2029,
+    "sentenceId": 2027,
     "chapterLabel": "43",
     "w": 22,
     "surface": "ἀπέχω",
@@ -540,7 +531,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2035,
+    "sentenceId": 2033,
     "chapterLabel": "43",
     "w": 12,
     "surface": "εἲπατε",
@@ -549,7 +540,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2036,
+    "sentenceId": 2034,
     "chapterLabel": "43",
     "w": 1,
     "surface": "ἒτι",
@@ -558,7 +549,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2054,
+    "sentenceId": 2052,
     "chapterLabel": "44",
     "w": 6,
     "surface": "ἸωσὴΦ",
@@ -567,7 +558,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2057,
+    "sentenceId": 2055,
     "chapterLabel": "44",
     "w": 1,
     "surface": "ἳνα",
@@ -576,7 +567,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2069,
+    "sentenceId": 2067,
     "chapterLabel": "44",
     "w": 2,
     "surface": "ἒσπευσαν",
@@ -585,7 +576,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2072,
+    "sentenceId": 2070,
     "chapterLabel": "44",
     "w": 9,
     "surface": "ἸωσήΦ",
@@ -594,7 +585,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2072,
+    "sentenceId": 2070,
     "chapterLabel": "44",
     "w": 10,
     "surface": "ἒτι",
@@ -603,7 +594,7 @@
     "batchId": "001_b0013"
   },
   {
-    "sentenceId": 2086,
+    "sentenceId": 2083,
     "chapterLabel": "44",
     "w": 11,
     "surface": "νεώτερον",
@@ -612,7 +603,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2106,
+    "sentenceId": 2103,
     "chapterLabel": "45",
     "w": 4,
     "surface": "ἸωσὴΦ",
@@ -621,7 +612,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2107,
+    "sentenceId": 2104,
     "chapterLabel": "45",
     "w": 10,
     "surface": "ἸωσὴΦ",
@@ -630,7 +621,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2107,
+    "sentenceId": 2104,
     "chapterLabel": "45",
     "w": 12,
     "surface": "ἀδελΦοῖς",
@@ -639,7 +630,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2110,
+    "sentenceId": 2107,
     "chapterLabel": "45",
     "w": 3,
     "surface": "ἸωσὴΦ",
@@ -648,7 +639,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2110,
+    "sentenceId": 2107,
     "chapterLabel": "45",
     "w": 10,
     "surface": "ἸωσὴΦ",
@@ -657,7 +648,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2114,
+    "sentenceId": 2111,
     "chapterLabel": "45",
     "w": 5,
     "surface": "ἸωσὴΦ",
@@ -666,7 +657,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2129,
+    "sentenceId": 2126,
     "chapterLabel": "45",
     "w": 13,
     "surface": "ἸωσήΦ",
@@ -675,7 +666,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2131,
+    "sentenceId": 2128,
     "chapterLabel": "45",
     "w": 5,
     "surface": "ἸωσήΦ",
@@ -684,7 +675,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2137,
+    "sentenceId": 2134,
     "chapterLabel": "45",
     "w": 3,
     "surface": "ἸωσὴΦ",
@@ -693,7 +684,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2142,
+    "sentenceId": 2139,
     "chapterLabel": "45",
     "w": 23,
     "surface": "ἸωσὴΦ",
@@ -702,7 +693,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2154,
+    "sentenceId": 2151,
     "chapterLabel": "46",
     "w": 2,
     "surface": "ἸωσὴΦ",
@@ -711,7 +702,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2166,
+    "sentenceId": 2163,
     "chapterLabel": "46",
     "w": 2,
     "surface": "καὰθ",
@@ -720,7 +711,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2217,
+    "sentenceId": 2214,
     "chapterLabel": "47",
     "w": 8,
     "surface": "Ο",
@@ -729,16 +720,7 @@
     "batchId": "001_b0014"
   },
   {
-    "sentenceId": 2268,
-    "chapterLabel": "47",
-    "w": 1,
-    "surface": "Επέζησεν",
-    "suggest": "Ἐπέζησεν",
-    "note": "Missing breathing on initial vowel.",
-    "batchId": "001_b0015"
-  },
-  {
-    "sentenceId": 2383,
+    "sentenceId": 2380,
     "chapterLabel": "50",
     "w": 11,
     "surface": "εἰμί’",

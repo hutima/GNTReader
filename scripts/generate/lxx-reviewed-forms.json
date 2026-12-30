@@ -1343,5 +1343,75 @@
     "οἰκτίρμων",
     "masc nom sg",
     "adjective"
+  ],
+  "Ῥεβέκκαν": [
+    "Ῥεβέκκα",
+    "fem acc sg",
+    "propernoun"
+  ],
+  "Ἰσραηλείτην": [
+    "Ἰσραηλίτης",
+    "masc acc sg",
+    "propernoun"
+  ],
+  "Ἰσραηλείτου": [
+    "Ἰσραηλίτης",
+    "masc gen sg",
+    "propernoun"
+  ],
+  "Ἐφραθαῖοι": [
+    "Ἐφραθαῖος",
+    "masc nom pl",
+    "propernoun"
+  ],
+  "Ἰερειχώ": [
+    "Ἰεριχώ",
+    "indeclinable",
+    "propernoun"
+  ],
+  "Ἰαβείς": [
+    "Ἰαβείς",
+    "indeclinable",
+    "propernoun"
+  ],
+  "Ἰαμείν": [
+    "Ἰαμείν",
+    "indeclinable",
+    "propernoun"
+  ],
+  "Ἀβειμέλεχ": [
+    "Ἀβιμέλεχ",
+    "indeclinable",
+    "propernoun"
+  ],
+  "Ὀρφά": [
+    "Ὀρφά",
+    "indeclinable",
+    "propernoun"
+  ],
+  "Ῥούθ": [
+    "Ῥούθ",
+    "indeclinable",
+    "propernoun"
+  ],
+  "Ἑσρών": [
+    "Ἑσρών",
+    "indeclinable",
+    "propernoun"
+  ],
+  "Ἀμειναδάβ": [
+    "Ἀμειναδάβ",
+    "indeclinable",
+    "propernoun"
+  ],
+  "Ὁφνεί": [
+    "Ὁφνεί",
+    "indeclinable",
+    "propernoun"
+  ],
+  "Ἠλεί": [
+    "Ἠλί",
+    "indeclinable",
+    "propernoun"
   ]
 }

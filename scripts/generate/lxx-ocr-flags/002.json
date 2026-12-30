@@ -81,15 +81,6 @@
     "batchId": "002_b0002"
   },
   {
-    "sentenceId": 351,
-    "chapterLabel": "9",
-    "w": 5,
-    "surface": "Ως",
-    "suggest": "Ὡς",
-    "note": "Missing breathing on initial omega.",
-    "batchId": "002_b0002"
-  },
-  {
     "sentenceId": 403,
     "chapterLabel": "10",
     "w": 27,
@@ -207,7 +198,7 @@
     "batchId": "002_b0005"
   },
   {
-    "sentenceId": 880,
+    "sentenceId": 879,
     "chapterLabel": "22",
     "w": 3,
     "surface": "περιποιήσετε",
@@ -216,7 +207,7 @@
     "batchId": "002_b0006"
   },
   {
-    "sentenceId": 1211,
+    "sentenceId": 1210,
     "chapterLabel": "29",
     "w": 1,
     "surface": "κάρπωμά",
@@ -225,7 +216,7 @@
     "batchId": "002_b0008"
   },
   {
-    "sentenceId": 1234,
+    "sentenceId": 1233,
     "chapterLabel": "29",
     "w": 11,
     "surface": "εἵν",
@@ -234,7 +225,7 @@
     "batchId": "002_b0008"
   },
   {
-    "sentenceId": 1234,
+    "sentenceId": 1233,
     "chapterLabel": "29",
     "w": 17,
     "surface": "εἳν",
@@ -243,7 +234,7 @@
     "batchId": "002_b0008"
   },
   {
-    "sentenceId": 1250,
+    "sentenceId": 1249,
     "chapterLabel": "30",
     "w": 2,
     "surface": "ἐπισκευάσῃ",
@@ -252,7 +243,7 @@
     "batchId": "002_b0008"
   },
   {
-    "sentenceId": 1270,
+    "sentenceId": 1269,
     "chapterLabel": "30",
     "w": 23,
     "surface": "σν΄",
@@ -261,7 +252,7 @@
     "batchId": "002_b0008"
   },
   {
-    "sentenceId": 1270,
+    "sentenceId": 1269,
     "chapterLabel": "30",
     "w": 39,
     "surface": "εἵν",
@@ -270,7 +261,7 @@
     "batchId": "002_b0008"
   },
   {
-    "sentenceId": 1320,
+    "sentenceId": 1318,
     "chapterLabel": "32",
     "w": 1,
     "surface": "μή",
@@ -279,7 +270,7 @@
     "batchId": "002_b0009"
   },
   {
-    "sentenceId": 1351,
+    "sentenceId": 1349,
     "chapterLabel": "32",
     "w": 11,
     "surface": "Χρυσοῦς",
@@ -288,7 +279,7 @@
     "batchId": "002_b0009"
   },
   {
-    "sentenceId": 1372,
+    "sentenceId": 1370,
     "chapterLabel": "33",
     "w": 23,
     "surface": "Μωσῇ",
@@ -297,7 +288,7 @@
     "batchId": "002_b0009"
   },
   {
-    "sentenceId": 1375,
+    "sentenceId": 1373,
     "chapterLabel": "33",
     "w": 6,
     "surface": "ἐνώπιος",
@@ -306,7 +297,7 @@
     "batchId": "002_b0009"
   },
   {
-    "sentenceId": 1375,
+    "sentenceId": 1373,
     "chapterLabel": "33",
     "w": 7,
     "surface": "ἐνωπίῳ",
@@ -315,7 +306,7 @@
     "batchId": "002_b0009"
   },
   {
-    "sentenceId": 1486,
+    "sentenceId": 1484,
     "chapterLabel": "36",
     "w": 11,
     "surface": "συνπεπλεγμένα",

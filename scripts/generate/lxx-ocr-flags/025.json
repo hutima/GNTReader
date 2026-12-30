@@ -79,14 +79,5 @@
     "suggest": "διεσκεδάσθαι",
     "note": "Unicode accent normalization.",
     "batchId": "025_b0001"
-  },
-  {
-    "sentenceId": 152,
-    "chapterLabel": "5",
-    "w": 59,
-    "surface": "πρή",
-    "suggest": "πρήσαντα",
-    "note": "one participle split across words 59-62 (πρή σα ν τα)",
-    "batchId": "025_b0001"
   }
 ]

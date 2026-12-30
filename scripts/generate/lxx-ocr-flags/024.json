@@ -1,6 +1,6 @@
 [
   {
-    "sentenceId": 7,
+    "sentenceId": 6,
     "chapterLabel": "1",
     "w": 14,
     "surface": "θλίψει",
@@ -9,7 +9,7 @@
     "batchId": "024_b0000"
   },
   {
-    "sentenceId": 68,
+    "sentenceId": 67,
     "chapterLabel": "2",
     "w": 13,
     "surface": "ἐνκαινίζειν",
@@ -18,7 +18,7 @@
     "batchId": "024_b0000"
   },
   {
-    "sentenceId": 80,
+    "sentenceId": 79,
     "chapterLabel": "3",
     "w": 10,
     "surface": "ἐνφάσει",
@@ -27,7 +27,7 @@
     "batchId": "024_b0000"
   },
   {
-    "sentenceId": 184,
+    "sentenceId": 179,
     "chapterLabel": "5",
     "w": 8,
     "surface": "ἐνπίπτοντας",
@@ -36,7 +36,7 @@
     "batchId": "024_b0001"
   },
   {
-    "sentenceId": 203,
+    "sentenceId": 198,
     "chapterLabel": "6",
     "w": 7,
     "surface": "νεὼ",
@@ -45,7 +45,7 @@
     "batchId": "024_b0001"
   },
   {
-    "sentenceId": 220,
+    "sentenceId": 215,
     "chapterLabel": "6",
     "w": 6,
     "surface": "ἐνκαταλείπει",
@@ -54,7 +54,7 @@
     "batchId": "024_b0002"
   },
   {
-    "sentenceId": 305,
+    "sentenceId": 300,
     "chapterLabel": "8",
     "w": 20,
     "surface": "συνκλειόμενοι",
@@ -63,7 +63,7 @@
     "batchId": "024_b0002"
   },
   {
-    "sentenceId": 361,
+    "sentenceId": 356,
     "chapterLabel": "10",
     "w": 33,
     "surface": "εὐγενναίσας",
@@ -72,7 +72,7 @@
     "batchId": "024_b0003"
   },
   {
-    "sentenceId": 361,
+    "sentenceId": 356,
     "chapterLabel": "10",
     "w": 33,
     "surface": "εὐγενναίσας",
@@ -81,7 +81,7 @@
     "batchId": "024_b0003"
   },
   {
-    "sentenceId": 372,
+    "sentenceId": 367,
     "chapterLabel": "10",
     "w": 12,
     "surface": "πανπληθεῖς",
@@ -90,7 +90,7 @@
     "batchId": "024_b0003"
   },
   {
-    "sentenceId": 527,
+    "sentenceId": 522,
     "chapterLabel": "14",
     "w": 10,
     "surface": "ποτε",
@@ -99,7 +99,7 @@
     "batchId": "024_b0004"
   },
   {
-    "sentenceId": 527,
+    "sentenceId": 522,
     "chapterLabel": "14",
     "w": 14,
     "surface": "ἐφνιδίως",

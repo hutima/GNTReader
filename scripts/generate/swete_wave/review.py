@@ -47,11 +47,13 @@ def witnesses():
         _w=(*swete_inventory.inspect(R),swete_sources.load(R))
     return _w
 def state(w):
-    """Reader text after the not-yet-applied plan. Pairs already in the text are skipped."""
+    """Reader text after the not-yet-applied plan. Pairs an earlier wave shipped (they stand in the manifest) are skipped."""
     ex=J(C/'swete'/f'{w}.json'); b=dict(ex['base']); plan=J(P/f'{w}.json'); rf=P/f'{w}-resolved.json'
     pairs=[(v,x) for v,ps in plan['auto_apply'].items() for x in ps]+[(i['verse'],i['pair']) for i in (J(rf)['accepted'] if rf.exists() else [])]
-    miss=0
+    import apply_wave as aw
+    have={v:aw.normalize_correction_pairs(p) for v,p in aw.run_tsx_manifest_info(R,[w])[w]['textCorrections'].items()}; miss=0
     for v,(x,y) in pairs:
+        if [x,y] in have.get(v,[]): continue
         if b[v].count(x)==1: b[v]=b[v].replace(x,y,1)
         else: miss+=1
     if miss: print(w,'pairs not applicable to current text:',miss)

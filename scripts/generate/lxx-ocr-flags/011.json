@@ -1,33 +1,6 @@
 [
   {
-    "sentenceId": 25,
-    "chapterLabel": "1",
-    "w": 6,
-    "surface": "Ηλεί",
-    "suggest": "Ἠλεί",
-    "note": "Missing initial breathing.",
-    "batchId": "011_b0000"
-  },
-  {
-    "sentenceId": 29,
-    "chapterLabel": "1",
-    "w": 8,
-    "surface": "λοίμην",
-    "suggest": "λοιμήν",
-    "note": "Accent misplaced on the nominative-looking OCR form; accusative λοιμήν is required.",
-    "batchId": "011_b0000"
-  },
-  {
-    "sentenceId": 81,
-    "chapterLabel": "2",
-    "w": 3,
-    "surface": "ἢν",
-    "suggest": "ἦν",
-    "note": "Incorrect accent for the imperfect of εἰμί.",
-    "batchId": "011_b0000"
-  },
-  {
-    "sentenceId": 93,
+    "sentenceId": 92,
     "chapterLabel": "2",
     "w": 7,
     "surface": "ἀγαθὸν",
@@ -36,43 +9,7 @@
     "batchId": "011_b0000"
   },
   {
-    "sentenceId": 171,
-    "chapterLabel": "4",
-    "w": 9,
-    "surface": "ἀπέθανον",
-    "suggest": "ἀπέθανον",
-    "note": "Form is valid as written; parsing should be 3rd plural.",
-    "batchId": "011_b0001"
-  },
-  {
-    "sentenceId": 297,
-    "chapterLabel": "8",
-    "w": 2,
-    "surface": "ἥκουσεν",
-    "suggest": "ἤκουσεν",
-    "note": "Incorrect breathing.",
-    "batchId": "011_b0002"
-  },
-  {
-    "sentenceId": 301,
-    "chapterLabel": "8",
-    "w": 1,
-    "surface": "αὶ",
-    "suggest": "καὶ",
-    "note": "Missing initial κ.",
-    "batchId": "011_b0002"
-  },
-  {
-    "sentenceId": 431,
-    "chapterLabel": "12",
-    "w": 14,
-    "surface": "ἰαβεὶς",
-    "suggest": "Ἰαβίς",
-    "note": "Proper name appears corrupt in the reference to Jabin.",
-    "batchId": "011_b0003"
-  },
-  {
-    "sentenceId": 451,
+    "sentenceId": 448,
     "chapterLabel": "12",
     "w": 8,
     "surface": "ἀνιέναι",
@@ -81,34 +18,7 @@
     "batchId": "011_b0003"
   },
   {
-    "sentenceId": 466,
-    "chapterLabel": "13",
-    "w": 4,
-    "surface": "ἢν",
-    "suggest": "ἦν",
-    "note": "Incorrect accent on the imperfect of εἰμί.",
-    "batchId": "011_b0003"
-  },
-  {
-    "sentenceId": 512,
-    "chapterLabel": "14",
-    "w": 7,
-    "surface": "ἢν",
-    "suggest": "ἣν",
-    "note": "Incorrect accent on relative pronoun.",
-    "batchId": "011_b0004"
-  },
-  {
-    "sentenceId": 721,
-    "chapterLabel": "17",
-    "w": 2,
-    "surface": "λάβεν",
-    "suggest": "ἔλαβεν",
-    "note": "Missing augment.",
-    "batchId": "011_b0005"
-  },
-  {
-    "sentenceId": 730,
+    "sentenceId": 726,
     "chapterLabel": "17",
     "w": 23,
     "surface": "κῶλά",
@@ -117,25 +27,7 @@
     "batchId": "011_b0005"
   },
   {
-    "sentenceId": 764,
-    "chapterLabel": "19",
-    "w": 5,
-    "surface": "Ἲωναθὰν",
-    "suggest": "Ἰωναθὰν",
-    "note": "Incorrect breathing and accent.",
-    "batchId": "011_b0005"
-  },
-  {
-    "sentenceId": 766,
-    "chapterLabel": "19",
-    "w": 3,
-    "surface": "Ἲωναθὰν",
-    "suggest": "Ἰωναθὰν",
-    "note": "Incorrect breathing and accent.",
-    "batchId": "011_b0005"
-  },
-  {
-    "sentenceId": 830,
+    "sentenceId": 826,
     "chapterLabel": "20",
     "w": 7,
     "surface": "ἐπισκεπήσῃ",
@@ -144,7 +36,7 @@
     "batchId": "011_b0006"
   },
   {
-    "sentenceId": 830,
+    "sentenceId": 826,
     "chapterLabel": "20",
     "w": 9,
     "surface": "ἐπισκεπήσεται",
@@ -153,7 +45,7 @@
     "batchId": "011_b0006"
   },
   {
-    "sentenceId": 928,
+    "sentenceId": 924,
     "chapterLabel": "22",
     "w": 5,
     "surface": "᾿",
@@ -162,7 +54,7 @@
     "batchId": "011_b0007"
   },
   {
-    "sentenceId": 928,
+    "sentenceId": 924,
     "chapterLabel": "22",
     "w": 6,
     "surface": "Αβιαθάρ",
@@ -171,7 +63,7 @@
     "batchId": "011_b0007"
   },
   {
-    "sentenceId": 946,
+    "sentenceId": 942,
     "chapterLabel": "23",
     "w": 16,
     "surface": "᾿",
@@ -180,7 +72,7 @@
     "batchId": "011_b0007"
   },
   {
-    "sentenceId": 946,
+    "sentenceId": 942,
     "chapterLabel": "23",
     "w": 17,
     "surface": "Αβιαθὰρ",
@@ -189,7 +81,7 @@
     "batchId": "011_b0007"
   },
   {
-    "sentenceId": 1000,
+    "sentenceId": 996,
     "chapterLabel": "24",
     "w": 7,
     "surface": "ἀπέκτανκά",
@@ -198,16 +90,7 @@
     "batchId": "011_b0007"
   },
   {
-    "sentenceId": 1014,
-    "chapterLabel": "24",
-    "w": 6,
-    "surface": "ἁ",
-    "suggest": "ἃ",
-    "note": "stray fragment, probably the relative pronoun ἃ (neut acc pl) cut off",
-    "batchId": "011_b0007"
-  },
-  {
-    "sentenceId": 1015,
+    "sentenceId": 1011,
     "chapterLabel": "24",
     "w": 19,
     "surface": "ἀνταποτίσει",
@@ -216,16 +99,7 @@
     "batchId": "011_b0007"
   },
   {
-    "sentenceId": 1022,
-    "chapterLabel": "25",
-    "w": 2,
-    "surface": "ἢν",
-    "suggest": "ἦν",
-    "note": "Incorrect accent on imperfect of εἰμί.",
-    "batchId": "011_b0008"
-  },
-  {
-    "sentenceId": 1023,
+    "sentenceId": 1019,
     "chapterLabel": "25",
     "w": 4,
     "surface": "μέγας",
@@ -234,16 +108,7 @@
     "batchId": "011_b0008"
   },
   {
-    "sentenceId": 1026,
-    "chapterLabel": "25",
-    "w": 2,
-    "surface": "ἢ",
-    "suggest": "ἡ",
-    "note": "Article incorrectly accented as conjunction.",
-    "batchId": "011_b0008"
-  },
-  {
-    "sentenceId": 1074,
+    "sentenceId": 1070,
     "chapterLabel": "25",
     "w": 12,
     "surface": "πρωί",
@@ -252,7 +117,7 @@
     "batchId": "011_b0008"
   },
   {
-    "sentenceId": 1093,
+    "sentenceId": 1089,
     "chapterLabel": "26",
     "w": 22,
     "surface": "ἐνπεπηγὸς",
@@ -261,7 +126,7 @@
     "batchId": "011_b0008"
   },
   {
-    "sentenceId": 1109,
+    "sentenceId": 1105,
     "chapterLabel": "26",
     "w": 4,
     "surface": "ἑκ",
@@ -270,16 +135,7 @@
     "batchId": "011_b0008"
   },
   {
-    "sentenceId": 1119,
-    "chapterLabel": "26",
-    "w": 5,
-    "surface": "ἑπικατάρατοι",
-    "suggest": "ἐπικατάρατοι",
-    "note": "Incorrect rough breathing on prefix.",
-    "batchId": "011_b0008"
-  },
-  {
-    "sentenceId": 1136,
+    "sentenceId": 1132,
     "chapterLabel": "27",
     "w": 29,
     "surface": "Αβειγαία",
@@ -288,7 +144,7 @@
     "batchId": "011_b0008"
   },
   {
-    "sentenceId": 1139,
+    "sentenceId": 1135,
     "chapterLabel": "27",
     "w": 6,
     "surface": "Αγχούς",
@@ -297,7 +153,7 @@
     "batchId": "011_b0008"
   },
   {
-    "sentenceId": 1139,
+    "sentenceId": 1135,
     "chapterLabel": "27",
     "w": 24,
     "surface": "πόλεων",
@@ -306,7 +162,7 @@
     "batchId": "011_b0008"
   },
   {
-    "sentenceId": 1155,
+    "sentenceId": 1151,
     "chapterLabel": "28",
     "w": 4,
     "surface": "Αγχοὺς",
@@ -315,16 +171,7 @@
     "batchId": "011_b0009"
   },
   {
-    "sentenceId": 1156,
-    "chapterLabel": "28",
-    "w": 9,
-    "surface": "ἁ",
-    "suggest": "ἃ",
-    "note": "stray fragment, probably the relative pronoun ἃ (neut acc pl) cut off",
-    "batchId": "011_b0009"
-  },
-  {
-    "sentenceId": 1157,
+    "sentenceId": 1153,
     "chapterLabel": "28",
     "w": 4,
     "surface": "Αγχοὺς",
@@ -333,7 +180,7 @@
     "batchId": "011_b0009"
   },
   {
-    "sentenceId": 1199,
+    "sentenceId": 1195,
     "chapterLabel": "29",
     "w": 4,
     "surface": "Αγχοὺς",
@@ -342,30 +189,12 @@
     "batchId": "011_b0009"
   },
   {
-    "sentenceId": 1232,
+    "sentenceId": 1228,
     "chapterLabel": "30",
     "w": 6,
     "surface": "Αἰγύπτιον",
     "suggest": "Αἰγύπτιον",
     "note": "",
-    "batchId": "011_b0009"
-  },
-  {
-    "sentenceId": 1238,
-    "chapterLabel": "30",
-    "w": 9,
-    "surface": "Αμαληκεῖται",
-    "suggest": "Ἀμαληκεῖται",
-    "note": "Missing breathing",
-    "batchId": "011_b0009"
-  },
-  {
-    "sentenceId": 1238,
-    "chapterLabel": "30",
-    "w": 12,
-    "surface": "τἀς",
-    "suggest": "τὰς",
-    "note": "Incorrect accent and breathing",
     "batchId": "011_b0009"
   }
 ]

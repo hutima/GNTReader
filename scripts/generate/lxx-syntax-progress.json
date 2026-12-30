@@ -7325,7 +7325,7 @@
     ],
     "token_cap": null,
     "tokens_spent": 30406955,
-    "status": "57/57 books compiled (601,542 words). Next: (1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for none",
+    "status": "57/57 books compiled (601,596 words). Next: (1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for none",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -7333,7 +7333,7 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-30T21:11Z",
+    "updated_utc": "2026-12-30T23:57Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
       "swete": "See swete.next and swete.waves."
@@ -8308,7 +8308,7 @@
     {
       "work": "002",
       "name": "Exodus",
-      "words": 24646,
+      "words": 24647,
       "batches": 12,
       "ocr_review": "reviewed"
     },
@@ -8322,7 +8322,7 @@
     {
       "work": "004",
       "name": "Numbers",
-      "words": 24976,
+      "words": 24975,
       "batches": 13,
       "ocr_review": "reviewed"
     },
@@ -8357,28 +8357,28 @@
     {
       "work": "011",
       "name": "1 Kingdoms",
-      "words": 20073,
+      "words": 20070,
       "batches": 10,
       "ocr_review": "flagged"
     },
     {
       "work": "012",
       "name": "2 Kingdoms",
-      "words": 17904,
+      "words": 17918,
       "batches": 10,
       "ocr_review": "pending"
     },
     {
       "work": "013",
       "name": "3 Kingdoms",
-      "words": 20415,
+      "words": 20453,
       "batches": 11,
       "ocr_review": "reviewed"
     },
     {
       "work": "014",
       "name": "4 Kingdoms",
-      "words": 18624,
+      "words": 18620,
       "batches": 10,
       "ocr_review": "reviewed"
     },
@@ -8392,14 +8392,14 @@
     {
       "work": "015",
       "name": "1 Chronicles",
-      "words": 15960,
+      "words": 15968,
       "batches": 8,
       "ocr_review": "reviewed"
     },
     {
       "work": "016",
       "name": "2 Chronicles",
-      "words": 21058,
+      "words": 21060,
       "batches": 11,
       "ocr_review": "reviewed"
     },
@@ -8413,14 +8413,14 @@
     {
       "work": "018",
       "name": "2 Esdras",
-      "words": 12668,
+      "words": 12669,
       "batches": 7,
       "ocr_review": "reviewed"
     },
     {
       "work": "019",
       "name": "Esther",
-      "words": 5833,
+      "words": 5832,
       "batches": 3,
       "ocr_review": "reviewed"
     },
@@ -8462,7 +8462,7 @@
     {
       "work": "025",
       "name": "3 Maccabees",
-      "words": 5071,
+      "words": 5070,
       "batches": 3,
       "ocr_review": "reviewed"
     },
@@ -9508,7 +9508,8 @@
       "039",
       "040",
       "041",
-      "045"
+      "045",
+      "048"
     ],
     "waves": [
       {
@@ -9998,6 +9999,166 @@
             "batches": 15
           }
         }
+      },
+      {
+        "wave": "wave17",
+        "kind": "fix",
+        "works": [
+          "001",
+          "002",
+          "003",
+          "004",
+          "005",
+          "006",
+          "008",
+          "010",
+          "011",
+          "012",
+          "013",
+          "014",
+          "015",
+          "016",
+          "017",
+          "018",
+          "019",
+          "020",
+          "021",
+          "023",
+          "024",
+          "025",
+          "026",
+          "036",
+          "037",
+          "038",
+          "039",
+          "041",
+          "045",
+          "048"
+        ],
+        "note": "QC pass outside Psalms: full stops that were misread commas, queued text patches and stray marks corrected against Wong, 3 Kingdoms 1:49 and 18:9 and 1 Kingdoms 8:22 restored, 303 detached breathings joined to their names. 1,046 sentences retagged, 440 kept.",
+        "completed_utc": "2026-12-30T23:57Z",
+        "stats": {
+          "001": {
+            "words": 32636,
+            "batches": 17
+          },
+          "002": {
+            "words": 24647,
+            "batches": 12
+          },
+          "003": {
+            "words": 19043,
+            "batches": 10
+          },
+          "004": {
+            "words": 24975,
+            "batches": 13
+          },
+          "005": {
+            "words": 22501,
+            "batches": 12
+          },
+          "006": {
+            "words": 14843,
+            "batches": 8
+          },
+          "008": {
+            "words": 15577,
+            "batches": 9
+          },
+          "010": {
+            "words": 2056,
+            "batches": 4
+          },
+          "011": {
+            "words": 20070,
+            "batches": 10
+          },
+          "012": {
+            "words": 17918,
+            "batches": 10
+          },
+          "013": {
+            "words": 20453,
+            "batches": 11
+          },
+          "014": {
+            "words": 18620,
+            "batches": 10
+          },
+          "015": {
+            "words": 15968,
+            "batches": 8
+          },
+          "016": {
+            "words": 21060,
+            "batches": 11
+          },
+          "017": {
+            "words": 8799,
+            "batches": 5
+          },
+          "018": {
+            "words": 12669,
+            "batches": 7
+          },
+          "019": {
+            "words": 5832,
+            "batches": 3
+          },
+          "020": {
+            "words": 9097,
+            "batches": 5
+          },
+          "021": {
+            "words": 5449,
+            "batches": 3
+          },
+          "023": {
+            "words": 18294,
+            "batches": 9
+          },
+          "024": {
+            "words": 11850,
+            "batches": 6
+          },
+          "025": {
+            "words": 5070,
+            "batches": 3
+          },
+          "026": {
+            "words": 7894,
+            "batches": 4
+          },
+          "036": {
+            "words": 3915,
+            "batches": 2
+          },
+          "037": {
+            "words": 3200,
+            "batches": 2
+          },
+          "038": {
+            "words": 2342,
+            "batches": 2
+          },
+          "039": {
+            "words": 1573,
+            "batches": 1
+          },
+          "041": {
+            "words": 1080,
+            "batches": 2
+          },
+          "045": {
+            "words": 948,
+            "batches": 1
+          },
+          "048": {
+            "words": 26929,
+            "batches": 13
+          }
+        }
       }
     ],
     "worker_tokens": {
@@ -10098,7 +10259,18 @@
       "053_b0011": 5476393,
       "053_b0012": 4884944,
       "053_b0013": 1967799,
-      "053_b0014": 1756988
+      "053_b0014": 1756988,
+      "wave17 pilot 010 001 002 003": 208258,
+      "wave17 011": 261325,
+      "wave17 012": 248508,
+      "wave17 013 c0000": 283397,
+      "wave17 013 c0001": 265307,
+      "wave17 014 c0000": 249989,
+      "wave17 014 c0001": 291502,
+      "wave17 008 015": 233511,
+      "wave17 006 013 014 012 rest": 238398,
+      "wave17 004 005 019": 263745,
+      "wave17 small books": 74507
     },
     "uncompiled_works_base_shipped": [
       "042",

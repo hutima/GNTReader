@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T21:11Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T23:57Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -152,12 +152,13 @@ Updated 2026-12-30T21:11Z. Maximum 3 simultaneous workers; nested subagents disa
 | Syntax wave14 | `048` | **Done** (2026-12-30) | Compiled Isaiah, 1749 sentences in 13 batches, no fallbacks. Also corrected vocatives, existential clauses and clause numbering in Daniel (Old Greek). |
 | Syntax wave15 | `049` | **Done** (2026-12-30) | Jeremiah, 1,515 sentences, 15 batches, zero fallbacks. Reviewed the sole drift warning in b0014 (1/14, 7.1% raw). S1508 δακτύλων τεσσάρων is a predicate of measure, retained as p. |
 | Syntax wave16 | `053` | **Done** (2026-12-30) | Ezekiel, 15 batches. Initial automated syntax pass complete for all 57 works. Punctuation and QC remain. |
+| Fixes wave17 | `001`, `002`, `003`, `004`, `005`, `006`, `008`, `010`, `011`, `012`, `013`, `014`, `015`, `016`, `017`, `018`, `019`, `020`, `021`, `023`, `024`, `025`, `026`, `036`, `037`, `038`, `039`, `041`, `045`, `048` | **Done** (2026-12-30) | QC pass outside Psalms: full stops that were misread commas, queued text patches and stray marks corrected against Wong, 3 Kingdoms 1:49 and 18:9 and 1 Kingdoms 8:22 restored, 303 detached breathings joined to their names. 1,046 sentences retagged, 440 kept. |
 | 1. Remaining compiled-book fixes | none | **Done** | Resolved on disk, awaiting apply: none |
 | 2. Remaining base text, morphology, glosses | none | **Done** | Must ship before step 3 |
 | 3. Remaining syntax tagging | none | **Done** | `batch_words=2200` |
 
-- **Totals:** 57/57 books compiled, **601,542** words.
-- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **73,409,502** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
+- **Totals:** 57/57 books compiled, **601,596** words.
+- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **76,027,949** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
 <!-- swete-ledger:end -->
 - **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
 

@@ -24,6 +24,10 @@ class ConsensusTests(unittest.TestCase):
             text = text.replace(before, after, 1)
         self.assertIn('Μααλὼν καὶ Κελαιών', text)
         self.assertIn('ἤλθοσαν εἰς ἀγρὸν Μωὰβ καὶ ἦσαν ἐκεῖ', text)
+        # Wave 17 also joined breathing marks that stood apart from their capital (᾿Α to Ἀ).
+        for before, after in (('\u1fbf\u0391', '\u1f08'), ('\u1fbf\u0395', '\u1f18')):
+            self.assertEqual(text.count(before), 1)
+            text = text.replace(before, after)
         self.assertEqual(text, export['base']['1:2'])
         self.assertEqual(propose(export, witness, check), {})
         with self.assertRaises(ValueError):

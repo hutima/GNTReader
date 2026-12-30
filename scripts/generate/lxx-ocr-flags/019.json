@@ -45,15 +45,6 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 46,
-    "chapterLabel": "2",
-    "w": 14,
-    "surface": "Ἐσθήρ",
-    "suggest": "Ἐσθήρ",
-    "note": "",
-    "batchId": "019_b0000"
-  },
-  {
     "sentenceId": 52,
     "chapterLabel": "2",
     "w": 4,
@@ -63,7 +54,7 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 65,
+    "sentenceId": 64,
     "chapterLabel": "2",
     "w": 6,
     "surface": "τῆ",
@@ -72,7 +63,7 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 72,
+    "sentenceId": 70,
     "chapterLabel": "2",
     "w": 4,
     "surface": "ἤτασεν",
@@ -81,7 +72,7 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 73,
+    "sentenceId": 71,
     "chapterLabel": "2",
     "w": 17,
     "surface": "ἐγκωμίῳ",
@@ -90,7 +81,7 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 91,
+    "sentenceId": 89,
     "chapterLabel": "3",
     "w": 24,
     "surface": "ἀποδεδιγμένος",
@@ -99,7 +90,7 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 93,
+    "sentenceId": 91,
     "chapterLabel": "3",
     "w": 71,
     "surface": "πρά",
@@ -108,7 +99,7 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 93,
+    "sentenceId": 91,
     "chapterLabel": "3",
     "w": 72,
     "surface": "γματα",
@@ -117,7 +108,7 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 143,
+    "sentenceId": 141,
     "chapterLabel": "4",
     "w": 6,
     "surface": "παραδιγμάτισον",
@@ -126,7 +117,7 @@
     "batchId": "019_b0001"
   },
   {
-    "sentenceId": 157,
+    "sentenceId": 155,
     "chapterLabel": "4",
     "w": 21,
     "surface": "λίθων",
@@ -135,7 +126,7 @@
     "batchId": "019_b0001"
   },
   {
-    "sentenceId": 221,
+    "sentenceId": 219,
     "chapterLabel": "7",
     "w": 5,
     "surface": "Ὡστε",
@@ -144,7 +135,7 @@
     "batchId": "019_b0001"
   },
   {
-    "sentenceId": 238,
+    "sentenceId": 235,
     "chapterLabel": "8",
     "w": 22,
     "surface": "εἲκοσι",
@@ -153,7 +144,7 @@
     "batchId": "019_b0002"
   },
   {
-    "sentenceId": 238,
+    "sentenceId": 235,
     "chapterLabel": "8",
     "w": 38,
     "surface": "εἲκοσι",
@@ -162,7 +153,7 @@
     "batchId": "019_b0002"
   },
   {
-    "sentenceId": 252,
+    "sentenceId": 249,
     "chapterLabel": "8",
     "w": 10,
     "surface": "σημον",
@@ -171,7 +162,7 @@
     "batchId": "019_b0002"
   },
   {
-    "sentenceId": 283,
+    "sentenceId": 280,
     "chapterLabel": "9",
     "w": 9,
     "surface": "ε'",
@@ -180,7 +171,7 @@
     "batchId": "019_b0002"
   },
   {
-    "sentenceId": 283,
+    "sentenceId": 280,
     "chapterLabel": "9",
     "w": 11,
     "surface": "ι'",

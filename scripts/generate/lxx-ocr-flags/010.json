@@ -1,32 +1,5 @@
 [
   {
-    "sentenceId": 11,
-    "chapterLabel": "1",
-    "w": 20,
-    "surface": "Επέσκεπται",
-    "suggest": "ἐπέσκεπται",
-    "note": "Missing initial breathing.",
-    "batchId": "010_b0000"
-  },
-  {
-    "sentenceId": 20,
-    "chapterLabel": "1",
-    "w": 4,
-    "surface": "Επιστράφητε",
-    "suggest": "ἐπιστράφητε",
-    "note": "Missing initial breathing.",
-    "batchId": "010_b0000"
-  },
-  {
-    "sentenceId": 35,
-    "chapterLabel": "1",
-    "w": 17,
-    "surface": "Επορεύθησαν",
-    "suggest": "ἐπορεύθησαν",
-    "note": "Missing initial breathing.",
-    "batchId": "010_b0000"
-  },
-  {
     "sentenceId": 64,
     "chapterLabel": "2",
     "w": 8,
@@ -34,23 +7,5 @@
     "suggest": "φαγεῖν",
     "note": "Unexpected capitalization.",
     "batchId": "010_b0001"
-  },
-  {
-    "sentenceId": 115,
-    "chapterLabel": "4",
-    "w": 6,
-    "surface": "Εκκλίνας",
-    "suggest": "Ἐκκλίνας",
-    "note": "Missing breathing.",
-    "batchId": "010_b0002"
-  },
-  {
-    "sentenceId": 122,
-    "chapterLabel": "4",
-    "w": 4,
-    "surface": "Εγώ",
-    "suggest": "Ἐγώ",
-    "note": "Missing breathing.",
-    "batchId": "010_b0002"
   }
 ]

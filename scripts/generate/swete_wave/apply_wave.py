@@ -488,7 +488,10 @@ def apply_wave(repo_root: Path, wave: str, works: list[str]) -> dict[str, Any]:
 
             # 2. Replay new auto_apply pairs, then resolved accepted pairs sequentially.
             verse_added = 0
+            shipped = list(verse_pairs)   # applied by an earlier wave: a second replay would double text in place
             for before, after in auto_apply.get(v, []):
+                if [before, after] in shipped:
+                    continue
                 auto_attempted += 1
                 if disp.count(before) != 1:
                     conflicts.append({'verse': v, 'source': 'auto_apply', 'pair': [before, after]})
@@ -499,6 +502,8 @@ def apply_wave(repo_root: Path, wave: str, works: list[str]) -> dict[str, Any]:
                 verse_added += 1
 
             for before, after in resolved_by_verse.get(v, []):
+                if [before, after] in shipped:
+                    continue
                 res_attempted += 1
                 if disp.count(before) != 1:
                     conflicts.append({'verse': v, 'source': 'resolved', 'pair': [before, after]})

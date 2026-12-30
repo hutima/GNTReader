@@ -27,7 +27,7 @@
     "batchId": "020_b0001"
   },
   {
-    "sentenceId": 108,
+    "sentenceId": 107,
     "chapterLabel": "6",
     "w": 3,
     "surface": "ἴδαν",
@@ -36,7 +36,7 @@
     "batchId": "020_b0001"
   },
   {
-    "sentenceId": 123,
+    "sentenceId": 121,
     "chapterLabel": "7",
     "w": 6,
     "surface": "ἴδον",
@@ -45,7 +45,7 @@
     "batchId": "020_b0001"
   },
   {
-    "sentenceId": 123,
+    "sentenceId": 121,
     "chapterLabel": "7",
     "w": 36,
     "surface": "οὕτε",
@@ -54,7 +54,7 @@
     "batchId": "020_b0001"
   },
   {
-    "sentenceId": 188,
+    "sentenceId": 186,
     "chapterLabel": "8",
     "w": 1,
     "surface": "ὃτὶ",
@@ -63,7 +63,7 @@
     "batchId": "020_b0002"
   },
   {
-    "sentenceId": 248,
+    "sentenceId": 244,
     "chapterLabel": "11",
     "w": 9,
     "surface": "ὀρινήν",
@@ -72,7 +72,7 @@
     "batchId": "020_b0003"
   },
   {
-    "sentenceId": 271,
+    "sentenceId": 266,
     "chapterLabel": "11",
     "w": 1,
     "surface": "ὅτὶ",
@@ -81,7 +81,7 @@
     "batchId": "020_b0003"
   },
   {
-    "sentenceId": 319,
+    "sentenceId": 314,
     "chapterLabel": "13",
     "w": 15,
     "surface": "ἤλθοσαν",
@@ -90,7 +90,7 @@
     "batchId": "020_b0003"
   },
   {
-    "sentenceId": 330,
+    "sentenceId": 325,
     "chapterLabel": "13",
     "w": 7,
     "surface": "καἰ",
@@ -99,7 +99,7 @@
     "batchId": "020_b0003"
   },
   {
-    "sentenceId": 350,
+    "sentenceId": 345,
     "chapterLabel": "14",
     "w": 23,
     "surface": "ἐξήλθοσαν",
@@ -108,7 +108,7 @@
     "batchId": "020_b0004"
   },
   {
-    "sentenceId": 414,
+    "sentenceId": 404,
     "chapterLabel": "16",
     "w": 3,
     "surface": "ἤλθοσαν",

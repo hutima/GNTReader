@@ -1,0 +1,24 @@
+[
+  {
+    "ref": "17:7",
+    "index": 20,
+    "word": "Ἱαμεὶν",
+    "annotation": [
+      "Ἰαμείν",
+      "indeclinable",
+      "propernoun"
+    ],
+    "note": "Name aligned to a neighbouring word of the source; reviewed against Swete."
+  },
+  {
+    "ref": "24:11",
+    "index": 15,
+    "word": "Ἰερειχώ",
+    "annotation": [
+      "Ἰεριχώ",
+      "indeclinable",
+      "propernoun"
+    ],
+    "note": "Name aligned to a neighbouring word of the source; reviewed against Swete."
+  }
+]
