@@ -122,13 +122,13 @@
     },
     "session_2026_12_29_luna": {
       "words": 225797,
-      "total_tokens": 21355531,
-      "input_tokens": 19644526,
-      "output_tokens": 1616476,
+      "total_tokens": 21435178,
+      "input_tokens": 19720205,
+      "output_tokens": 1620444,
       "unclassified": 94529,
       "retries": 177,
       "fallbacks": 64,
-      "ocr_flags": 7404,
+      "ocr_flags": 7445,
       "slices": [
         [
           {
@@ -6808,13 +6808,46 @@
             "reasoning_output_tokens": 36,
             "total_tokens": 56993
           }
+        ],
+        [
+          {
+            "batchId": "039_ocr_b0000",
+            "work": "039",
+            "ok": true,
+            "total": 45,
+            "retries": 0,
+            "fix": 39,
+            "keep": 6,
+            "uncertain": 0,
+            "input_tokens": 22458,
+            "cached_input_tokens": 12544,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1438,
+            "reasoning_output_tokens": 23,
+            "total_tokens": 23896
+          },
+          {
+            "work": "011",
+            "batchId": "011_b0009",
+            "scan": true,
+            "pre": false,
+            "scan_words": 2112,
+            "ocr_flags": 41,
+            "retries": 0,
+            "input_tokens": 53221,
+            "cached_input_tokens": 8832,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2530,
+            "reasoning_output_tokens": 29,
+            "total_tokens": 55751
+          }
         ]
       ],
       "model": "gpt-6-luna",
       "tokens_per_word": 44.57,
-      "ocr_tokens": 11291853,
-      "ocr_flags_reviewed": 8582,
-      "scan_words": 307545
+      "ocr_tokens": 11371500,
+      "ocr_flags_reviewed": 8627,
+      "scan_words": 309657
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -7202,8 +7235,8 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 21355531,
-    "status": "Uncapped session, slice 150 (3 worker results recorded). Partial: none. Unstarted: 20. Next: 039_b0000, 040_b0000.",
+    "tokens_spent": 21435178,
+    "status": "Paused after slice 151. No workers or claims. Compare Swete texts for omissions before resuming syntax. Do not launch the old supervisor unchanged. Uncapped session, slice 151 (2 worker results recorded). Partial: none. Unstarted: 20. Next: 039_b0000, 040_b0000.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -7211,17 +7244,18 @@
     },
     "active_workers": [],
     "orchestrator": "codex-66947-0eded0",
-    "updated_utc": "2026-12-30T03:24:40+00:00",
-    "stage": "OCR before syntax from 024",
+    "updated_utc": "2026-12-30T03:26:22+00:00",
+    "stage": "Paused for verse comparison before syntax",
     "next_batches": {
       "syntax-1": "waiting for OCR 039",
-      "ocr-first": "039_ocr_b0000",
-      "ocr-catchup": "011_b0009"
+      "ocr-first": "prepare 039",
+      "ocr-catchup": "011_ocr_b0000"
     },
-    "in_progress_tokens": {}
+    "in_progress_tokens": {},
+    "paused": true
   },
   "ocr_review": {
-    "tokens_spent": 11780951,
+    "tokens_spent": 11860598,
     "books_reviewed": [
       "013",
       "014",
@@ -7256,9 +7290,10 @@
       "036",
       "010",
       "037",
-      "038"
+      "038",
+      "039"
     ],
-    "flags_reviewed": 9082,
+    "flags_reviewed": 9127,
     "corrections_applied": 2353,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -7296,9 +7331,9 @@
       "010": 0,
       "036": 0,
       "037": 0,
-      "011": 299,
+      "011": 340,
       "038": 7,
-      "039": 45
+      "039": 0
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -7455,6 +7490,10 @@
       },
       "037": {
         "fix": 4
+      },
+      "039": {
+        "fix": 39,
+        "keep": 6
       }
     },
     "prior_review_budget_cap": 500000,
@@ -7520,10 +7559,10 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 11291853,
+    "current_session_tokens": 11371500,
     "next_review": [
-      "039_ocr_b0000",
-      "011_b0009"
+      "prepare 039",
+      "011_ocr_b0000"
     ],
     "local_candidates": {
       "015": {
@@ -7661,6 +7700,10 @@
       "038": {
         "verses": 34,
         "rejected": 0
+      },
+      "039": {
+        "verses": 28,
+        "rejected": 0
       }
     },
     "older_scans": {
@@ -7705,9 +7748,9 @@
         "flags": 64
       },
       "011": {
-        "batches_completed": 9,
+        "batches_completed": 10,
         "est_batches": 10,
-        "flags": 299
+        "flags": 340
       }
     },
     "pre_syntax_scans": {
@@ -8013,7 +8056,8 @@
       "035": 5,
       "036": 1,
       "010": 31,
-      "037": 4
+      "037": 4,
+      "039": 28
     },
     "jasinski_comparison": {
       "editor": "Christoph Jasinski",
@@ -8118,7 +8162,28 @@
             "destination_only": 40
           },
           "check_verses": []
+        },
+        "039": {
+          "counts": {
+            "destination_only": 38
+          },
+          "check_verses": []
         }
+      }
+    },
+    "comparison_priority": {
+      "010 1:2": {
+        "status": "pending validation, application and retagging of S3 and S4",
+        "flag": "010_S3_w14",
+        "readings": [
+          "Κελαιών",
+          "ἤλθοσαν",
+          "ἀγρὸν Μωὰβ"
+        ],
+        "references": [
+          "https://www.biblehub.com/sepd/ruth/1.htm",
+          "https://sleeptillseven.github.io/LXX-Swete/10.Ruth"
+        ]
       }
     }
   },

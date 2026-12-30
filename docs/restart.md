@@ -128,7 +128,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-30T03:24:40+00:00 by codex-66947-0eded0. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
+Updated 2026-12-30T03:26:22+00:00 by codex-66947-0eded0. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
 
 | Orchestrator | Worker | Task | Batch | Started (UTC) | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -137,10 +137,10 @@ Updated 2026-12-30T03:24:40+00:00 by codex-66947-0eded0. Check local claims in `
 **Workflow** From 024 onward, screen the extracted Greek, triage and review flags, validate correction candidates, regenerate affected morphology and glosses, and re-extract before syntax tagging. One worker handles older OCR. Never overwrite cached syntax or reassign a live claim.
 
 ### Last session (2026-12-29, Codex)
-- `gpt-6-luna` via Codex CLI. Cumulative usage over 150 slices including any in-progress retries = **21,355,531** tokens (no session cap). 177 retries, 64 fallbacks, 7404 new OCR flags.
-- OCR used 11,291,853 tokens for 8,582 reviewed flags, plus 307,545 words screened. Review decisions are tracked. Older correction candidates await application and retagging.
-- Cross-check against [Christoph Jasinski’s edited Swete](https://github.com/sleeptillseven/LXX-Swete/tree/b54817435e4de153d045fd418385843b1bc716fa) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), derived from First1KGreek. Aligned verse comparisons found 227 proposed forms alone and 26 original forms alone. Check the latter against print before further changes. 27 ambiguous and 302 unmatched. See ocr_review.jasinski_comparison for verse keys. Coverage is partial.
-- Uncapped session, slice 150 (3 worker results recorded). Partial: none. Unstarted: 20. Next: 039_b0000, 040_b0000.
+- `gpt-6-luna` via Codex CLI. Cumulative usage over 151 slices including any in-progress retries = **21,435,178** tokens (no session cap). 177 retries, 64 fallbacks, 7445 new OCR flags.
+- OCR used 11,371,500 tokens for 8,627 reviewed flags, plus 309,657 words screened. Review decisions are tracked. Older correction candidates await application and retagging.
+- Cross-check against [Christoph Jasinski’s edited Swete](https://github.com/sleeptillseven/LXX-Swete/tree/b54817435e4de153d045fd418385843b1bc716fa) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), derived from First1KGreek. Aligned verse comparisons found 265 proposed forms alone and 26 original forms alone. Check the latter against print before further changes. 27 ambiguous and 302 unmatched. See ocr_review.jasinski_comparison for verse keys. Coverage is partial.
+- Paused after slice 151. No workers or claims. Compare Swete texts for omissions before resuming syntax. Do not launch the old supervisor unchanged. Uncapped session, slice 151 (2 worker results recorded). Partial: none. Unstarted: 20. Next: 039_b0000, 040_b0000.
 - Completion rate 469,675 / 598,228 words (78.5%), 37/57 books.
 
 ### Previous session (2026-12-29, Flash)
@@ -171,12 +171,12 @@ Updated 2026-12-30T03:24:40+00:00 by codex-66947-0eded0. Check local claims in `
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **Current or next by lane** syntax-1 waiting for OCR 039, ocr-first 039_ocr_b0000, ocr-catchup 011_b0009. Check claims first.
-- **Pending correction application** Candidate verses by work, excluding already applied sets — 001 (585), 002 (368), 003 (198), 004 (326), 005 (269), 006 (180), 008 (170), 010 (31), 015 (249), 016 (221), 017 (54), 018 (53), 019 (51), 020 (78), 021 (23), 022 (2), 023 (109), 024 (7), 025 (4), 026 (10), 027 (46), 028 (1), 029 (1), 032 (22), 033 (6), 034 (24), 035 (5), 036 (1), 037 (4). Retagging is tracked separately below.
-- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4, 027 17/17, 028 3/3, 029 6/6, 030 3/3, 031 1/1, 032 7/7, 033 4/4, 034 9/9, 035 3/3, 036 2/2, 037 2/2, 038 2/2, 039 1/1. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied), 027 (308 applied), 028 (64 applied), 029 (43 applied), 030 (1 applied), 031 (39 applied), 032 (319 applied), 033 (161 applied), 034 (297 applied), 035 (163 applied), 036 (20 applied), 037 (59 applied), 038 (46 applied). Older scans 001 17/17, 002 12/12, 003 10/10, 004 13/13, 005 11/11, 006 7/7, 008 9/9, 010 4/4, 011 9/10. Unscanned older works 012, 041. Check active claims before assigning the next missing batch.
+- **Current or next by lane** syntax-1 waiting for OCR 039, ocr-first prepare 039, ocr-catchup 011_ocr_b0000. Check claims first.
+- **Pending correction application** Candidate verses by work, excluding already applied sets — 001 (585), 002 (368), 003 (198), 004 (326), 005 (269), 006 (180), 008 (170), 010 (31), 015 (249), 016 (221), 017 (54), 018 (53), 019 (51), 020 (78), 021 (23), 022 (2), 023 (109), 024 (7), 025 (4), 026 (10), 027 (46), 028 (1), 029 (1), 032 (22), 033 (6), 034 (24), 035 (5), 036 (1), 037 (4), 039 (28). Retagging is tracked separately below.
+- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4, 027 17/17, 028 3/3, 029 6/6, 030 3/3, 031 1/1, 032 7/7, 033 4/4, 034 9/9, 035 3/3, 036 2/2, 037 2/2, 038 2/2, 039 1/1. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied), 027 (308 applied), 028 (64 applied), 029 (43 applied), 030 (1 applied), 031 (39 applied), 032 (319 applied), 033 (161 applied), 034 (297 applied), 035 (163 applied), 036 (20 applied), 037 (59 applied), 038 (46 applied). Older scans 001 17/17, 002 12/12, 003 10/10, 004 13/13, 005 11/11, 006 7/7, 008 9/9, 010 4/4, 011 10/10. Unscanned older works 012, 041. Check active claims before assigning the next missing batch.
 - **Partial** none. Resume 039_b0000, 040_b0000. A fresh clone starts partial books at b0000.
 - **Pending** 20 books including 20 unstarted, 128,553 words in total. Local cache leaves 74 batches / 128,553 words to tag.
-- **OCR backlog** 351 unreviewed flags across 011 (299), 038 (7), 039 (45). Partial books have raw flag counts. Retag queue has 106 sentences for 013 and 187 for 014.
+- **OCR backlog** 347 unreviewed flags across 011 (340), 038 (7). Partial books have raw flag counts. Retag queue has 106 sentences for 013 and 187 for 014.
 - **Pre-packed restart schedule** 6 waves in `scripts/generate/lxx-syntax-progress.json`.
 
 ### Cold-session restart prompt (agent-agnostic)
@@ -196,7 +196,9 @@ Read only these four files before taking action:
 - `scripts/generate/lxx-syntax-workflow.py`
 
 ## 2. Session and worker rules
-Continue until stopped or runtime exhaustion. No session cap. Cumulative Luna spend 21,355,531. Current or next assignments — syntax-1 waiting for OCR 039, ocr-first 039_ocr_b0000, ocr-catchup 011_b0009.
+Paused after slice 151. No workers or claims. Compare Swete texts for omissions before resuming syntax. Do not launch the old supervisor unchanged.
+Use local verse and word alignment first, including missing spans and whole verses. Use [Bible Hub Swete](https://www.biblehub.com/sepd/ruth/1.htm) and [Jasinski’s edited First1KGreek](https://sleeptillseven.github.io/LXX-Swete/) as comparators. Record source coverage, provenance and conflicts. Send only unresolved differences with short Greek context and morphology to reviewers. Verify disagreements against print. Test Ruth 1:2 first. Both comparators support Κελαιών, ἤλθοσαν and ἀγρὸν Μωὰβ. The original uncertain suggestion for 010_S3_w14 misses the name. Repair and retag S3–4 are still pending. Keep all existing checkpoints.
+No session cap once resumed. Cumulative Luna spend 21,435,178. Current or next assignments — syntax-1 waiting for OCR 039, ocr-first prepare 039, ocr-catchup 011_ocr_b0000.
 Inspect claims, cached chunks, scan stats and live processes before resuming. Local supervisor at /Users/hutima/Documents/Codex/2026-12-29/continue-lxx-syntax-tagging-and-or/work/resume_luna.py uses the adjacent scan receipts and an exclusive supervisor.lock. Run from repo root only when idle. Never duplicate active or complete work.
 Use up to three gpt-6-luna Codex CLI workers, one per lane. Supply inline Greek and morphology, unchanged workflow instructions and structured JSON with no tools. Preserve 2,200-word packing, validation, targeted retries and fallback. Retrospective scans of Ruth and Jonah follow the original four and two pilot chunks respectively.
 From 024 onward scan, triage, review, validate and apply corrections, regenerate morphology, glosses and extraction before tagging. Preserve prior chunks and review additional flags. Continue older OCR in order. Track application and retagging separately.

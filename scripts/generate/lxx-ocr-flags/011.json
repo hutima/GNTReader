@@ -2689,5 +2689,374 @@
     "suggest": "τῷ",
     "note": "Missing iota subscript.",
     "batchId": "011_b0008"
+  },
+  {
+    "sentenceId": 1155,
+    "chapterLabel": "28",
+    "w": 4,
+    "surface": "Αγχοὺς",
+    "suggest": "Ἀγχοὺς",
+    "note": "Missing breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1156,
+    "chapterLabel": "28",
+    "w": 10,
+    "surface": "ποιήσει",
+    "suggest": "ποιήσει",
+    "note": "",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1157,
+    "chapterLabel": "28",
+    "w": 4,
+    "surface": "Αγχοὺς",
+    "suggest": "Ἀγχοὺς",
+    "note": "Missing breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1158,
+    "chapterLabel": "28",
+    "w": 10,
+    "surface": "σιν",
+    "suggest": "ἔθαψαν",
+    "note": "Fragment of ἔθαψαν; restore by consulting the edition",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1161,
+    "chapterLabel": "28",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1162,
+    "chapterLabel": "28",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1162,
+    "chapterLabel": "28",
+    "w": 13,
+    "surface": "ἐνυων",
+    "suggest": "ἐνυπνίοις",
+    "note": "Truncated word before πνίοις",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1162,
+    "chapterLabel": "28",
+    "w": 15,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1163,
+    "chapterLabel": "28",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1168,
+    "chapterLabel": "28",
+    "w": 9,
+    "surface": "ἴ’",
+    "suggest": "ἔσται",
+    "note": "Corrupted form in oath formula; compare edition",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1172,
+    "chapterLabel": "28",
+    "w": 7,
+    "surface": "Ινα",
+    "suggest": "Ἵνα",
+    "note": "Missing breathing and accent",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1182,
+    "chapterLabel": "28",
+    "w": 3,
+    "surface": "Ινα",
+    "suggest": "Ἵνα",
+    "note": "Missing breathing and accent",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1185,
+    "chapterLabel": "28",
+    "w": 22,
+    "surface": "ἢν",
+    "suggest": "καὶ",
+    "note": "Likely corrupted conjunction before Ἰσραὴλ; check edition",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1189,
+    "chapterLabel": "28",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1193,
+    "chapterLabel": "28",
+    "w": 2,
+    "surface": "ζοντο",
+    "suggest": "ἐβιάζοντο",
+    "note": "Truncated verb; compare edition",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1200,
+    "chapterLabel": "29",
+    "w": 4,
+    "surface": "Αγχοὺς",
+    "suggest": "Ἀγχοὺς",
+    "note": "Missing breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1202,
+    "chapterLabel": "29",
+    "w": 11,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Dative requires iota subscript",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1206,
+    "chapterLabel": "29",
+    "w": 4,
+    "surface": "Αγχοὺς",
+    "suggest": "Ἀγχοὺς",
+    "note": "Missing breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1209,
+    "chapterLabel": "29",
+    "w": 6,
+    "surface": "Αγχούς",
+    "suggest": "Ἀγχούς",
+    "note": "Missing breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1209,
+    "chapterLabel": "29",
+    "w": 10,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1210,
+    "chapterLabel": "29",
+    "w": 4,
+    "surface": "Αγχοὺς",
+    "suggest": "Ἀγχοὺς",
+    "note": "Missing breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1217,
+    "chapterLabel": "30",
+    "w": 24,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1218,
+    "chapterLabel": "30",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1219,
+    "chapterLabel": "30",
+    "w": 6,
+    "surface": "ᾐχμα",
+    "suggest": "ᾐχμαλωτεύθησαν",
+    "note": "Truncated verb; compare edition",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1220,
+    "chapterLabel": "30",
+    "w": 10,
+    "surface": "βολῆνσαι",
+    "suggest": "βολῆσαι",
+    "note": "Split word with intrusive ν; combined form λιθοβολῆσαι",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1226,
+    "chapterLabel": "30",
+    "w": 3,
+    "surface": "περισσοὸ",
+    "suggest": "περισσοὶ",
+    "note": "Incorrect ending",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1227,
+    "chapterLabel": "30",
+    "w": 6,
+    "surface": "τετρακοσί",
+    "suggest": "τετρακοσίοις",
+    "note": "Truncated numeral",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1229,
+    "chapterLabel": "30",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect accent/breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1232,
+    "chapterLabel": "30",
+    "w": 6,
+    "surface": "Αἰγύπτιον",
+    "suggest": "Αἰγύπτιον",
+    "note": "",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1235,
+    "chapterLabel": "30",
+    "w": 21,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1238,
+    "chapterLabel": "30",
+    "w": 9,
+    "surface": "Αμαληκεῖται",
+    "suggest": "Ἀμαληκεῖται",
+    "note": "Missing breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1238,
+    "chapterLabel": "30",
+    "w": 12,
+    "surface": "τἀς",
+    "suggest": "τὰς",
+    "note": "Incorrect accent and breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1239,
+    "chapterLabel": "30",
+    "w": 21,
+    "surface": "ὄι",
+    "suggest": "οἷς",
+    "note": "Corrupted relative pronoun; compare edition",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1251,
+    "chapterLabel": "31",
+    "w": 10,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing breathing",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1259,
+    "chapterLabel": "31",
+    "w": 18,
+    "surface": "ὄτι",
+    "suggest": "ὅτι",
+    "note": "Incorrect breathing and accent",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1261,
+    "chapterLabel": "31",
+    "w": 3,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1262,
+    "chapterLabel": "31",
+    "w": 12,
+    "surface": "δρῆ",
+    "suggest": "ὄρη",
+    "note": "Corrupted word for mountains",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1263,
+    "chapterLabel": "31",
+    "w": 10,
+    "surface": "ἀποστέλ",
+    "suggest": "ἀποστέλλουσιν",
+    "note": "First part of split verb",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1265,
+    "chapterLabel": "31",
+    "w": 28,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1265,
+    "chapterLabel": "31",
+    "w": 31,
+    "surface": "Ἴ’",
+    "suggest": "Ἰωναθὰν",
+    "note": "Truncated proper name; compare edition",
+    "batchId": "011_b0009"
+  },
+  {
+    "sentenceId": 1266,
+    "chapterLabel": "31",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction",
+    "batchId": "011_b0009"
   }
 ]
