@@ -51,7 +51,8 @@ python3 -B $T/review.py finish 012           # appends accepted edits to swete-p
 python3 -B $T/attest.py 012                  # review every flagged edit against the full verse
 python3 -B $T/wave.py start wave4 012        # new wave name each time
 python3 -B $T/losses.py wave4 012            # before tagging: text lost or doubled across the whole book. Fix any real loss
-#   in both lxxManifest.ts and swete-plans/012-resolved.json, then `wave.py resume wave4 012` and check again.
+#   or repeat with patch.py (it updates the manifest and the resolved file), also run `patch.py --punct 012`,
+#   then `wave.py resume wave4 012` and check again.
 #   workers tag .generate-cache/lxx-syntax/swete-wave-backup/wave4/work/*, then:
 python3 -B $T/wave.py finish wave4 012       # must print errors {}
 ```
@@ -89,5 +90,5 @@ Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render onl
 ## Known follow-ups
 
 - Catch-up wave for works applied before `stray` existed: `010`-`014`, `027`, `036`-`038`, `041`. Run `stray` on them and repair
-  the damaged chapter openings: `011` 8:21; `013` 5:17-6:1, 14:1, 14:31, 15:34, 16:1; `014` 7:1, 19:1, 22:20-23:1, 23:37-24:1, 24:20-25:1.
+  the damaged chapter openings: `011` 8:21 and doubled punctuation in 4:21; `013` 5:17-6:1, 14:1, 14:31, 15:34, 16:1; `014` 7:1, 19:1, 22:20-23:1, 23:37-24:1, 24:20-25:1.
 - `033` 3:4b-3:17 is absent from the TEI: correct 3:4 and add 3:5-3:17 from Wong with `verseInsertions`, as `011` 4:22 does.

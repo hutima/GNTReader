@@ -671,6 +671,13 @@ def build_retag_plans(
         unmodified_mismatches = [
             k for k in old_verses if k not in touched_verses and old_verses[k] != new_verses[k]
         ]
+        # A correction may move a phrase boundary into the neighbouring verse: same words, different chunkCount.
+        order = list(old_verses)
+        unmodified_mismatches = [
+            k for k in unmodified_mismatches
+            if old_verses[k]['fingerprint'] != new_verses[k]['fingerprint']
+            or not touched_verses & set(order[max(0, order.index(k) - 1):order.index(k) + 2])
+        ]
         if unmodified_mismatches:
             raise ValueError(
                 f'{w}: unmodified verses changed fingerprint/chunkCount: {unmodified_mismatches[:10]}'

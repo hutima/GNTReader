@@ -12,6 +12,7 @@ for w in works:
     raw=f.read_text(); c=json.loads(raw); old=J(R/'.generate-cache/lxx-syntax/swete-wave-backup'/wave/C/f'{w}.json')['base']; new=J(R/C/f'{w}.json')['base']; n=0
     for x in c:
         a=old[x['ref']].split(); b=new[x['ref']].split(); i=x['index']-1
+        if (i>=len(a) or plain(a[i])!=plain(x['word'])) and i<len(b) and plain(b[i])==plain(x['word']): continue   # moved by an earlier run
         if plain(a[i])!=plain(x['word']): print(w,x['ref'],x['index'],x['word'],'TOKENIZATION?',a[i]); bad=1; continue
         if a==b: continue
         m={}
