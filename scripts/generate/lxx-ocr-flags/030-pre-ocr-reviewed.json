@@ -1,0 +1,14 @@
+[
+  {
+    "flagId": "030_S1_w1",
+    "verseKey": "1:1",
+    "sentenceId": 1,
+    "w": 1,
+    "category": "diacritic_only",
+    "surface": "Ρηματα",
+    "suggest": "Ῥήματα",
+    "verdict": "fix",
+    "source": "Ρηματα",
+    "printed": "Ῥήματα"
+  }
+]

@@ -1305,7 +1305,11 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
     swetePath: 'public/lxx/tlg0527.tlg030.openlxx-grc1.xml',
     state: 'staged',
     note: 'Swete transcription sourced from Open LXX (CC0-1.0, gsb.sqlite). Accessible in reader.',
-    reader: { bookNum: 21, chapters: 12 },
+    reader: {
+      textCorrections: {
+        '1:1': ["Ρηματα", "Ῥήματα"],
+      },
+      morphologyRevision: 1, bookNum: 21, chapters: 12 },
   }),
   entry({ work: '031', name: 'Song of Songs', abbr: 'Song', annotations: 'song-of-solomon', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 22, chapters: 8 } }),
   entry({ work: '032', name: 'Job', abbr: 'Job', annotations: 'job-lxx', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 18, chapters: 42 } }),
