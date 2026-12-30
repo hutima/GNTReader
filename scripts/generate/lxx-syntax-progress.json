@@ -7325,7 +7325,7 @@
     ],
     "token_cap": null,
     "tokens_spent": 30406955,
-    "status": "56/57 books compiled (572,181 words). Next: (1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for 053",
+    "status": "57/57 books compiled (601,542 words). Next: (1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for none",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -7333,7 +7333,7 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-30T20:41Z",
+    "updated_utc": "2026-12-30T21:11Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
       "swete": "See swete.next and swete.waves."
@@ -8689,10 +8689,17 @@
       "ocr_review": "flagged",
       "words": 28776,
       "batches": 15
+    },
+    {
+      "work": "053",
+      "name": "Ezekiel",
+      "ocr_review": "flagged",
+      "words": 29361,
+      "batches": 15
     }
   ],
   "partial_works": {},
-  "pending_works_count": 1,
+  "pending_works_count": 0,
   "restart_waves": [
     {
       "works": [
@@ -8959,7 +8966,7 @@
       }
     },
     "comparison": "012 (23:30) and 027 (118:28-35 + relabels 118:131/118:133) inserted, regenerated, selectively retagged (1+12 sentences, 1111+3310 reused), repacked, compiled and verified (40/57 compiled, 472,745 words). Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging. Bible Hub checks covered six target references across six pages, not full collation. Haggai 2:1 date spans a different boundary in Bible Hub. Preserve reader numbering. Joel had three fallback sentences. All three new books passed tests. Local insert.py and target.py are unrun drafts. Review first, including source attribution, actual HTML reftext markers and tests. Keep insertions pending until validated.",
-    "next": "(1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for 053",
+    "next": "(1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for none",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -9976,6 +9983,21 @@
             "batches": 15
           }
         }
+      },
+      {
+        "wave": "wave16",
+        "kind": "syntax",
+        "works": [
+          "053"
+        ],
+        "note": "Ezekiel, 15 batches. Initial automated syntax pass complete for all 57 works. Punctuation and QC remain.",
+        "completed_utc": "2026-12-30T21:11Z",
+        "stats": {
+          "053": {
+            "words": 29361,
+            "batches": 15
+          }
+        }
       }
     ],
     "worker_tokens": {
@@ -10061,7 +10083,22 @@
       "049_b0011": 1325346,
       "049_b0012": 2225589,
       "049_b0013": 2126062,
-      "049_b0014": 521813
+      "049_b0014": 521813,
+      "053_b0000": 2110408,
+      "053_b0001": 2996478,
+      "053_b0002": 4178106,
+      "053_b0003": 4895478,
+      "053_b0004": 1788923,
+      "053_b0005": 1866171,
+      "053_b0006": 2489675,
+      "053_b0007": 2400281,
+      "053_b0008": 2674352,
+      "053_b0009": 2191154,
+      "053_b0010": 2171812,
+      "053_b0011": 5476393,
+      "053_b0012": 4884944,
+      "053_b0013": 1967799,
+      "053_b0014": 1756988
     },
     "uncompiled_works_base_shipped": [
       "042",

@@ -25,11 +25,11 @@ These instructions apply to every agent runtime. The user switches between Claud
 - **Status below is generated** by `scripts/generate/swete_wave/ledger.py`. Do not edit it by hand.
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T20:41Z. 56/57 LXX books compiled (572,181 words).
+Updated 2026-12-30T21:11Z. 57/57 LXX books compiled (601,542 words).
 
 1. Compiled books still needing text fixes: none
 2. Base text, morphology and gloss fixes pending: none
-3. Syntax tagging pending: `053`
+3. Syntax tagging pending: none
 <!-- swete-ledger:end -->
 
 **Tag reuse (user decision, 2026-12-30):** keep a sentence's old syntax tags when only accents or capitals changed and its letters, punctuation and grammar data all match (`wave.py reuse`); retag every other changed sentence.
