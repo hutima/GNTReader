@@ -862,5 +862,293 @@
     "w": 3,
     "surface": "εὺρίσκεται",
     "suggest": "εὑρίσκεται"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "8",
+    "batchId": "033_b0001",
+    "note": "Incorrect breathing.",
+    "w": 1,
+    "surface": "ἕκρινα",
+    "suggest": "ἔκρινα"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "8",
+    "batchId": "033_b0001",
+    "note": "Final ν misread as υ.",
+    "w": 3,
+    "surface": "ταύτηυ",
+    "suggest": "ταύτην"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "8",
+    "batchId": "033_b0001",
+    "note": "Corrupted ω.",
+    "w": 6,
+    "surface": "συμβίαοσιν",
+    "suggest": "συμβίωσιν"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "8",
+    "batchId": "033_b0001",
+    "note": "Spurious letters.",
+    "w": 15,
+    "surface": "φροντίδαωων",
+    "suggest": "φροντίδων"
+  },
+  {
+    "sentenceId": 179,
+    "chapterLabel": "8",
+    "batchId": "033_b0001",
+    "note": "Incorrect dative ending.",
+    "w": 38,
+    "surface": "κοινωνίῷ",
+    "suggest": "κοινωνίᾳ"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "9",
+    "batchId": "033_b0001",
+    "note": "Final ν misread as υ.",
+    "w": 12,
+    "surface": "ἐυ",
+    "suggest": "ἐν"
+  },
+  {
+    "sentenceId": 185,
+    "chapterLabel": "9",
+    "batchId": "033_b0001",
+    "note": "Final ν misread as υ.",
+    "w": 5,
+    "surface": "σῶυ",
+    "suggest": "σῶν"
+  },
+  {
+    "sentenceId": 186,
+    "chapterLabel": "9",
+    "batchId": "033_b0001",
+    "note": "Spurious α.",
+    "w": 15,
+    "surface": "ἐλάσσαων",
+    "suggest": "ἐλάσσων"
+  },
+  {
+    "sentenceId": 186,
+    "chapterLabel": "9",
+    "batchId": "033_b0001",
+    "note": "Spurious α.",
+    "w": 18,
+    "surface": "κρίσεαως",
+    "suggest": "κρίσεως"
+  },
+  {
+    "sentenceId": 187,
+    "chapterLabel": "9",
+    "batchId": "033_b0001",
+    "note": "Corrupted participle.",
+    "w": 13,
+    "surface": "ἀπδὐισης",
+    "suggest": "ἀπούσης"
+  },
+  {
+    "sentenceId": 193,
+    "chapterLabel": "9",
+    "batchId": "033_b0001",
+    "note": "Missing iota subscript.",
+    "w": 5,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 202,
+    "chapterLabel": "9",
+    "batchId": "033_b0001",
+    "note": "Missing breathing and spurious α.",
+    "w": 18,
+    "surface": "ὐψίσταων",
+    "suggest": "ὑψίστων"
+  },
+  {
+    "sentenceId": 202,
+    "chapterLabel": "9",
+    "batchId": "033_b0001",
+    "note": "Corrupted vowel.",
+    "w": 23,
+    "surface": "τρὰβοι",
+    "suggest": "τρίβοι"
+  },
+  {
+    "sentenceId": 206,
+    "chapterLabel": "10",
+    "batchId": "033_b0001",
+    "note": "Missing elision mark.",
+    "w": 1,
+    "surface": "δι",
+    "suggest": "δι᾿"
+  },
+  {
+    "sentenceId": 206,
+    "chapterLabel": "10",
+    "batchId": "033_b0001",
+    "note": "Missing elision mark.",
+    "w": 8,
+    "surface": "δι",
+    "suggest": "δι᾿"
+  },
+  {
+    "sentenceId": 210,
+    "chapterLabel": "10",
+    "batchId": "033_b0001",
+    "note": "π misread as η.",
+    "w": 16,
+    "surface": "ἀπέλιηον",
+    "suggest": "ἀπέλιπον"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "10",
+    "batchId": "033_b0001",
+    "note": "Missing ι.",
+    "w": 1,
+    "surface": "δεφύλαξεν",
+    "suggest": "διεφύλαξεν"
+  },
+  {
+    "sentenceId": 220,
+    "chapterLabel": "10",
+    "batchId": "033_b0001",
+    "note": "Missing ι in verbal stem.",
+    "w": 3,
+    "surface": "ἔδεξεν",
+    "suggest": "ἔδειξεν"
+  },
+  {
+    "sentenceId": 221,
+    "chapterLabel": "10",
+    "batchId": "033_b0001",
+    "note": "Missing ι.",
+    "w": 10,
+    "surface": "θλβόντων",
+    "suggest": "θλιβόντων"
+  },
+  {
+    "sentenceId": 222,
+    "chapterLabel": "10",
+    "batchId": "033_b0001",
+    "note": "Incorrect breathing and accent.",
+    "w": 10,
+    "surface": "ὀν",
+    "suggest": "ὃν"
+  },
+  {
+    "sentenceId": 249,
+    "chapterLabel": "11",
+    "batchId": "033_b0001",
+    "note": "Missing ι and accent.",
+    "w": 10,
+    "surface": "ἐποησας",
+    "suggest": "ἐποίησας"
+  },
+  {
+    "sentenceId": 261,
+    "chapterLabel": "12",
+    "batchId": "033_b0001",
+    "note": "Word split after ἀν.",
+    "w": 11,
+    "surface": "θρώπων",
+    "suggest": "ἀνθρώπων"
+  },
+  {
+    "sentenceId": 264,
+    "chapterLabel": "12",
+    "batchId": "033_b0001",
+    "note": "Corrupted participle.",
+    "w": 15,
+    "surface": "ἡυούμενος",
+    "suggest": "ἡττούμενος"
+  },
+  {
+    "sentenceId": 269,
+    "chapterLabel": "12",
+    "batchId": "033_b0001",
+    "note": "Spurious α before ω.",
+    "w": 15,
+    "surface": "φιλάνθραωπον",
+    "suggest": "φιλάνθρωπον"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "12",
+    "batchId": "033_b0001",
+    "note": "Corrupted dative plural of μάστιξ.",
+    "w": 9,
+    "surface": "μάστγοῖς",
+    "suggest": "μάστιξι"
+  },
+  {
+    "sentenceId": 272,
+    "chapterLabel": "12",
+    "batchId": "033_b0001",
+    "note": "Spurious π.",
+    "w": 18,
+    "surface": "προσδοκπῶμεν",
+    "suggest": "προσδοκῶμεν"
+  },
+  {
+    "sentenceId": 277,
+    "chapterLabel": "12",
+    "batchId": "033_b0001",
+    "note": "Missing final ν.",
+    "w": 21,
+    "surface": "ἐπέγνωσα",
+    "suggest": "ἐπέγνωσαν"
+  },
+  {
+    "sentenceId": 279,
+    "chapterLabel": "13",
+    "batchId": "033_b0001",
+    "note": "Spurious α.",
+    "w": 14,
+    "surface": "ὁραωμένων",
+    "suggest": "ὁρωμένων"
+  },
+  {
+    "sentenceId": 280,
+    "chapterLabel": "13",
+    "batchId": "033_b0001",
+    "note": "Missing elision mark.",
+    "w": 1,
+    "surface": "ἀλλ",
+    "suggest": "ἀλλʼ"
+  },
+  {
+    "sentenceId": 283,
+    "chapterLabel": "13",
+    "batchId": "033_b0001",
+    "note": "Word split across indices 14–15.",
+    "w": 14,
+    "surface": "δυνα",
+    "suggest": "δυνατώτερός"
+  },
+  {
+    "sentenceId": 283,
+    "chapterLabel": "13",
+    "batchId": "033_b0001",
+    "note": "Continuation of preceding word.",
+    "w": 15,
+    "surface": "τώτερός",
+    "suggest": "δυνατώτερός"
+  },
+  {
+    "sentenceId": 289,
+    "chapterLabel": "13",
+    "batchId": "033_b0001",
+    "note": "Spurious ο.",
+    "w": 14,
+    "surface": "ἀνθρώπωον",
+    "suggest": "ἀνθρώπων"
   }
 ]

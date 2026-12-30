@@ -88,5 +88,68 @@
     "suggest": "ᾅδης",
     "note": "Likely ᾅδης, Hades, modifying οἶκος.",
     "batchId": "032_b0002"
+  },
+  {
+    "sentenceId": 606,
+    "chapterLabel": "20",
+    "w": 3,
+    "surface": "ἴμελξιν",
+    "suggest": "ἄμελξιν",
+    "note": "Likely corruption of ἄμελξιν, milking.",
+    "batchId": "032_b0003"
+  },
+  {
+    "sentenceId": 621,
+    "chapterLabel": "21",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν",
+    "note": "Missing rough breathing.",
+    "batchId": "032_b0003"
+  },
+  {
+    "sentenceId": 635,
+    "chapterLabel": "21",
+    "w": 3,
+    "surface": "ὠφελία",
+    "suggest": "ὠφέλεια",
+    "note": "Expected noun ὠφέλεια.",
+    "batchId": "032_b0003"
+  },
+  {
+    "sentenceId": 661,
+    "chapterLabel": "22",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν",
+    "note": "Missing rough breathing.",
+    "batchId": "032_b0003"
+  },
+  {
+    "sentenceId": 663,
+    "chapterLabel": "22",
+    "w": 2,
+    "surface": "ὠφελία",
+    "suggest": "ὠφέλεια",
+    "note": "Expected noun ὠφέλεια.",
+    "batchId": "032_b0003"
+  },
+  {
+    "sentenceId": 695,
+    "chapterLabel": "23",
+    "w": 1,
+    "surface": "Υπολαβὼν",
+    "suggest": "Ὑπολαβὼν",
+    "note": "Missing rough breathing.",
+    "batchId": "032_b0003"
+  },
+  {
+    "sentenceId": 779,
+    "chapterLabel": "27",
+    "w": 6,
+    "surface": "προῶμα",
+    "suggest": "προῶμαι",
+    "note": "Likely first-person middle form with missing iota.",
+    "batchId": "032_b0003"
   }
 ]
