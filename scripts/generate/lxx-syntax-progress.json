@@ -122,13 +122,13 @@
     },
     "session_2026_12_29_luna": {
       "words": 193095,
-      "total_tokens": 17829122,
-      "input_tokens": 16357842,
-      "output_tokens": 1376751,
+      "total_tokens": 17926411,
+      "input_tokens": 16450318,
+      "output_tokens": 1381564,
       "unclassified": 94529,
       "retries": 156,
       "fallbacks": 62,
-      "ocr_flags": 6127,
+      "ocr_flags": 6205,
       "slices": [
         [
           {
@@ -5620,13 +5620,45 @@
             "reasoning_output_tokens": 28,
             "total_tokens": 56203
           }
+        ],
+        [
+          {
+            "work": "008",
+            "batchId": "008_b0000",
+            "scan": true,
+            "pre": false,
+            "scan_words": 1502,
+            "ocr_flags": 25,
+            "retries": 0,
+            "input_tokens": 42767,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1681,
+            "reasoning_output_tokens": 18,
+            "total_tokens": 44448
+          },
+          {
+            "work": "034",
+            "batchId": "034_b0005",
+            "scan": true,
+            "pre": true,
+            "scan_words": 1859,
+            "ocr_flags": 53,
+            "retries": 0,
+            "input_tokens": 49709,
+            "cached_input_tokens": 12544,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3132,
+            "reasoning_output_tokens": 30,
+            "total_tokens": 52841
+          }
         ]
       ],
       "model": "gpt-6-luna",
       "tokens_per_word": 44.98,
-      "ocr_tokens": 9143598,
+      "ocr_tokens": 9240887,
       "ocr_flags_reviewed": 7455,
-      "scan_words": 248588
+      "scan_words": 251949
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -5934,8 +5966,8 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 17829122,
-    "status": "Uncapped session, slice 122 (2 worker results recorded). Partial: none. Unstarted: 25. Next: 034_b0000, 034_b0001.",
+    "tokens_spent": 17926411,
+    "status": "Uncapped session, slice 123 (2 worker results recorded). Partial: none. Unstarted: 25. Next: 034_b0000, 034_b0001.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -5943,17 +5975,17 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T02:11:34+00:00",
+    "updated_utc": "2026-12-30T02:12:54+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
       "syntax-1": "waiting for OCR 034",
-      "ocr-first": "034_b0005",
-      "ocr-catchup": "008_b0000"
+      "ocr-first": "034_b0006",
+      "ocr-catchup": "008_b0001"
     },
     "in_progress_tokens": {}
   },
   "ocr_review": {
-    "tokens_spent": 9632696,
+    "tokens_spent": 9729985,
     "books_reviewed": [
       "013",
       "014",
@@ -6015,7 +6047,8 @@
       "032": 0,
       "033": 9,
       "006": 0,
-      "034": 192
+      "034": 245,
+      "008": 25
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -6206,10 +6239,10 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 9143598,
+    "current_session_tokens": 9240887,
     "next_review": [
-      "034_b0005",
-      "008_b0000"
+      "034_b0006",
+      "008_b0001"
     ],
     "local_candidates": {
       "015": {
@@ -6351,6 +6384,11 @@
         "batches_completed": 7,
         "est_batches": 7,
         "flags": 289
+      },
+      "008": {
+        "batches_completed": 1,
+        "est_batches": 9,
+        "flags": 25
       }
     },
     "pre_syntax_scans": {
@@ -6405,9 +6443,9 @@
         "flags": 178
       },
       "034": {
-        "batches_completed": 5,
+        "batches_completed": 6,
         "est_batches": 9,
-        "flags": 192
+        "flags": 245
       }
     },
     "pre_syntax_ready": {
@@ -6611,7 +6649,7 @@
       "name": "Judges (Alexandrinus)",
       "words": 15547,
       "batches": 9,
-      "ocr_review": "pending"
+      "ocr_review": "flagged"
     },
     {
       "work": "010",

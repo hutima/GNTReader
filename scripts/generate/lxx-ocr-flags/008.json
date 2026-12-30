@@ -1,0 +1,227 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "Και",
+    "suggest": "Καὶ",
+    "note": "Missing accent.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 9,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "Ἑβδομηκοντα",
+    "suggest": "Ἑβδομήκοντα",
+    "note": "Missing accent.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 15,
+    "chapterLabel": "1",
+    "w": 8,
+    "surface": "Καριαρβοξέφερ",
+    "suggest": "Καριαρβοκσέφερ",
+    "note": "Possible corruption of the place name Καριαρβοκσέφερ (Kirjath-sepher).",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 17,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "ἢν",
+    "suggest": "ἦν",
+    "note": "Incorrect accent on imperfect of εἰμί.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 28,
+    "chapterLabel": "1",
+    "w": 16,
+    "surface": "δρία",
+    "suggest": "ὅρια",
+    "note": "Likely OCR corruption of ὅρια, boundaries.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 35,
+    "chapterLabel": "1",
+    "w": 5,
+    "surface": "Ἰωδὴφ",
+    "suggest": "Ἰωσήφ",
+    "note": "Likely misreading of the name Joseph.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 46,
+    "chapterLabel": "1",
+    "w": 12,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "OCR substitution of ο for α.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "1",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 50,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "OCR substitution of ο for α.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 51,
+    "chapterLabel": "1",
+    "w": 23,
+    "surface": "κατοικοῦντος",
+    "suggest": "κατοικοῦντας",
+    "note": "Accusative plural expected with τοὺς.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 51,
+    "chapterLabel": "1",
+    "w": 27,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "OCR substitution of ο for α.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 59,
+    "chapterLabel": "2",
+    "w": 24,
+    "surface": "Κύος",
+    "suggest": "Κύριος",
+    "note": "Likely abbreviation misread for Κύριος.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 59,
+    "chapterLabel": "2",
+    "w": 29,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "OCR substitution of ο for α.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 61,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "διαθήσεσθε",
+    "suggest": "διαθήσεσθε",
+    "note": "The following ν completes the verb.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "τἀς",
+    "suggest": "τὰς",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "2",
+    "w": 29,
+    "surface": "ἅσα",
+    "suggest": "ἃ",
+    "note": "Relative pronoun expected before ἐποίησεν; surface may reflect conflation.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 72,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "ἕτε",
+    "suggest": "ἑτέρα",
+    "note": "Adjective appears split or corrupted.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 73,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "ἐποίησον",
+    "suggest": "ἐποίησαν",
+    "note": "Third-person plural expected with οἱ υἱοί.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 75,
+    "chapterLabel": "2",
+    "w": 6,
+    "surface": "ἐγκατέλιπον",
+    "suggest": "ἐγκατέλιπον",
+    "note": "Parsing should be third-person plural in context.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 78,
+    "chapterLabel": "2",
+    "w": 7,
+    "surface": "εἰς",
+    "suggest": "οὓς",
+    "note": "Likely corruption before ἐλάλησεν; uncertain reading.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 85,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "ἀπέστρεχαν",
+    "suggest": "ἀπέστρεφαν",
+    "note": "Likely χ misread for φ.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 85,
+    "chapterLabel": "2",
+    "w": 18,
+    "surface": "θεῶ",
+    "suggest": "θεῶν",
+    "note": "Missing final ν in genitive plural.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "μάτα",
+    "suggest": "σώματα",
+    "note": "Apparently truncated word.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "2",
+    "w": 10,
+    "surface": "τἀς",
+    "suggest": "τὰς",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "008_b0000"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "2",
+    "w": 11,
+    "surface": "σκληρός",
+    "suggest": "σκληρὰς",
+    "note": "Feminine accusative plural expected with ὁδούς.",
+    "batchId": "008_b0000"
+  }
+]
