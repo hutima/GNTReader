@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 137702,
-      "total_tokens": 12597362,
-      "input_tokens": 11516623,
-      "output_tokens": 986210,
+      "words": 139815,
+      "total_tokens": 12754832,
+      "input_tokens": 11661707,
+      "output_tokens": 998596,
       "unclassified": 94529,
-      "retries": 128,
+      "retries": 129,
       "fallbacks": 61,
-      "ocr_flags": 4316,
+      "ocr_flags": 4341,
       "slices": [
         [
           {
@@ -3910,13 +3910,62 @@
             "reasoning_output_tokens": 669,
             "total_tokens": 95548
           }
+        ],
+        [
+          {
+            "batchId": "029_ocr_b0000",
+            "work": "029",
+            "ok": true,
+            "total": 58,
+            "retries": 0,
+            "fix": 43,
+            "keep": 10,
+            "uncertain": 5,
+            "input_tokens": 18581,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1921,
+            "reasoning_output_tokens": 23,
+            "total_tokens": 20502
+          },
+          {
+            "work": "004",
+            "batchId": "004_b0007",
+            "scan": true,
+            "pre": false,
+            "scan_words": 2189,
+            "ocr_flags": 25,
+            "retries": 0,
+            "input_tokens": 55868,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 2263,
+            "reasoning_output_tokens": 19,
+            "total_tokens": 58131
+          },
+          {
+            "batchId": "027_b0010",
+            "work": "027",
+            "ok": true,
+            "sents": 193,
+            "words": 2113,
+            "fallbacks": 0,
+            "retries": 1,
+            "ocr_flags": 0,
+            "input_tokens": 70635,
+            "cached_input_tokens": 17664,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 8202,
+            "reasoning_output_tokens": 107,
+            "total_tokens": 78837
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 47.26,
-      "ocr_tokens": 6089615,
-      "ocr_flags_reviewed": 5419,
-      "scan_words": 164256
+      "tokens_per_word": 47.11,
+      "ocr_tokens": 6168248,
+      "ocr_flags_reviewed": 5477,
+      "scan_words": 166445
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -4073,15 +4122,15 @@
     "wave_027": {
       "name": "Psalms",
       "est_batches": 17,
-      "batches_completed": 10,
-      "words": 20780,
-      "total_tokens": 733190,
-      "input_tokens": 649525,
-      "output_tokens": 83665,
-      "retries": 7,
+      "batches_completed": 11,
+      "words": 22893,
+      "total_tokens": 812027,
+      "input_tokens": 720160,
+      "output_tokens": 91867,
+      "retries": 8,
       "fallbacks": 1,
       "ocr_flags": 35,
-      "tokens_per_word": 35.28
+      "tokens_per_word": 35.47
     }
   },
   "current_session": {
@@ -4128,8 +4177,8 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 12597362,
-    "status": "Uncapped session, slice 85 (3 worker results recorded). Partial: 027 10/17. Unstarted: 31. Next: 027_b0010, 027_b0011.",
+    "tokens_spent": 12754832,
+    "status": "Uncapped session, slice 86 (3 worker results recorded). Partial: 027 11/17. Unstarted: 31. Next: 027_b0011, 027_b0012.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -4137,17 +4186,17 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T00:40:52+00:00",
+    "updated_utc": "2026-12-30T00:43:49+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
-      "syntax-1": "027_b0010",
-      "ocr-first": "029_ocr_b0000",
-      "ocr-catchup": "004_b0007"
+      "syntax-1": "027_b0011",
+      "ocr-first": "prepare 029",
+      "ocr-catchup": "004_b0008"
     },
     "in_progress_tokens": {}
   },
   "ocr_review": {
-    "tokens_spent": 6578713,
+    "tokens_spent": 6657346,
     "books_reviewed": [
       "013",
       "014",
@@ -4167,9 +4216,10 @@
       "002",
       "027",
       "003",
-      "028"
+      "028",
+      "029"
     ],
-    "flags_reviewed": 5919,
+    "flags_reviewed": 5977,
     "corrections_applied": 1205,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -4193,8 +4243,8 @@
       "027": 35,
       "003": 0,
       "028": 0,
-      "004": 273,
-      "029": 58
+      "004": 298,
+      "029": 0
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -4268,6 +4318,11 @@
         "fix": 256,
         "uncertain": 17,
         "keep": 35
+      },
+      "029": {
+        "fix": 43,
+        "uncertain": 5,
+        "keep": 10
       }
     },
     "prior_review_budget_cap": 500000,
@@ -4333,10 +4388,10 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 6089615,
+    "current_session_tokens": 6168248,
     "next_review": [
-      "029_ocr_b0000",
-      "004_b0007"
+      "prepare 029",
+      "004_b0008"
     ],
     "local_candidates": {
       "015": {
@@ -4410,6 +4465,10 @@
       "028": {
         "verses": 55,
         "rejected": 0
+      },
+      "029": {
+        "verses": 40,
+        "rejected": 0
       }
     },
     "older_scans": {
@@ -4429,9 +4488,9 @@
         "flags": 308
       },
       "004": {
-        "batches_completed": 7,
+        "batches_completed": 8,
         "est_batches": 13,
-        "flags": 273
+        "flags": 298
       }
     },
     "pre_syntax_scans": {
@@ -4543,7 +4602,8 @@
       "001": 585,
       "023": 109,
       "002": 368,
-      "003": 198
+      "003": 198,
+      "029": 40
     }
   },
   "completed_works": [
@@ -4727,15 +4787,15 @@
     "027": {
       "name": "Psalms",
       "est_batches": 17,
-      "batches_completed": 10,
-      "words": 20780,
-      "total_tokens": 733190,
-      "input_tokens": 649525,
-      "output_tokens": 83665,
-      "retries": 7,
+      "batches_completed": 11,
+      "words": 22893,
+      "total_tokens": 812027,
+      "input_tokens": 720160,
+      "output_tokens": 91867,
+      "retries": 8,
       "fallbacks": 1,
       "ocr_flags": 35,
-      "tokens_per_word": 35.28
+      "tokens_per_word": 35.47
     }
   },
   "pending_works_count": 32,

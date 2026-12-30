@@ -2455,5 +2455,230 @@
     "suggest": "ἀνεθεμάτισεν",
     "note": "",
     "batchId": "004_b0006"
+  },
+  {
+    "sentenceId": 952,
+    "chapterLabel": "21",
+    "w": 8,
+    "surface": "Ἀμορεἰρηνικοῖς",
+    "suggest": "Ἀμορραίων",
+    "note": "Merged words and corrupted letters.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 960,
+    "chapterLabel": "21",
+    "w": 5,
+    "surface": "τἀς",
+    "suggest": "τὰς",
+    "note": "Incorrect breathing and accent on article.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 964,
+    "chapterLabel": "21",
+    "w": 1,
+    "surface": "δία",
+    "suggest": "διὰ",
+    "note": "Incorrect accent in διὰ τοῦτο.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 975,
+    "chapterLabel": "21",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 978,
+    "chapterLabel": "22",
+    "w": 13,
+    "surface": "ἁ",
+    "suggest": "Ἱερίχως",
+    "note": "Stray accented character before the place name; likely corrupted place-name text.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 979,
+    "chapterLabel": "22",
+    "w": 10,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript on dative article.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 985,
+    "chapterLabel": "22",
+    "w": 4,
+    "surface": "ἄρασαί",
+    "suggest": "ἄρασαί",
+    "note": "Incorrect final accent encoding.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 988,
+    "chapterLabel": "22",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1005,
+    "chapterLabel": "22",
+    "w": 11,
+    "surface": "καλέοαι",
+    "suggest": "καλέσαι",
+    "note": "Corrupted sigma in aorist infinitive.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1007,
+    "chapterLabel": "22",
+    "w": 6,
+    "surface": "ἐπέσαξεν",
+    "suggest": "ἐπέσαξεν",
+    "note": "",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1014,
+    "chapterLabel": "22",
+    "w": 16,
+    "surface": "ἢν",
+    "suggest": "ἦν",
+    "note": "Incorrect accent on imperfect of εἰμί.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1015,
+    "chapterLabel": "22",
+    "w": 8,
+    "surface": "συνεκάθιδεν",
+    "suggest": "συνεκάθισεν",
+    "note": "Likely corrupted aorist form.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1023,
+    "chapterLabel": "22",
+    "w": 28,
+    "surface": "πω",
+    "suggest": "πῶ",
+    "note": "Likely missing accent on πῶς fragment or corrupted word for feet.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1026,
+    "chapterLabel": "22",
+    "w": 1,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing on iota.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1027,
+    "chapterLabel": "22",
+    "w": 4,
+    "surface": "ἑξέκλινεν",
+    "suggest": "ἐξέκλινεν",
+    "note": "Incorrect rough breathing and accent placement.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1028,
+    "chapterLabel": "22",
+    "w": 19,
+    "surface": "συνόντησιν",
+    "suggest": "συνάντησιν",
+    "note": "Corrupted vowel in συνάντησιν.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1032,
+    "chapterLabel": "22",
+    "w": 7,
+    "surface": "Βακλακ",
+    "suggest": "Βαλάκ",
+    "note": "Duplicated kappa in proper name.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1037,
+    "chapterLabel": "22",
+    "w": 7,
+    "surface": "ῆκω",
+    "suggest": "ἥκω",
+    "note": "Missing breathing and incorrect accent.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1042,
+    "chapterLabel": "22",
+    "w": 18,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript on dative pronoun.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1045,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "Βαλέκ",
+    "suggest": "Βαλάκ",
+    "note": "Likely vowel misread in proper name.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1065,
+    "chapterLabel": "23",
+    "w": 24,
+    "surface": "ὄψη",
+    "suggest": "ὄψῃ",
+    "note": "Missing iota subscript in second-person future middle.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1079,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "ἁποστρέψω",
+    "suggest": "ἀποστρέψω",
+    "note": "Incorrect rough breathing on initial alpha.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1082,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "Αὐγύπτου",
+    "suggest": "Αἰγύπτου",
+    "note": "Vowel misread in place name.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1089,
+    "chapterLabel": "23",
+    "w": 5,
+    "surface": "τῳ",
+    "suggest": "τῷ",
+    "note": "Missing accent and iota subscript formatting.",
+    "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1093,
+    "chapterLabel": "23",
+    "w": 6,
+    "surface": "αὐτ",
+    "suggest": "αὐτῷ",
+    "note": "Truncated dative pronoun.",
+    "batchId": "004_b0007"
   }
 ]
