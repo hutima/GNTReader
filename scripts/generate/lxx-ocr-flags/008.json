@@ -1186,5 +1186,248 @@
     "suggest": "κεφαλὴν",
     "note": "Extraneous accent.",
     "batchId": "008_b0003"
+  },
+  {
+    "sentenceId": 475,
+    "chapterLabel": "10",
+    "w": 2,
+    "surface": "ἐνκατέλιπον",
+    "suggest": "ἐγκατέλιπον",
+    "note": "Nasal assimilation.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 476,
+    "chapterLabel": "10",
+    "w": 6,
+    "surface": "Ἰαραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing σ.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 480,
+    "chapterLabel": "10",
+    "w": 12,
+    "surface": "ἐνκατελίπομεν",
+    "suggest": "ἐγκατελίπομεν",
+    "note": "Nasal assimilation.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 481,
+    "chapterLabel": "10",
+    "w": 36,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 484,
+    "chapterLabel": "10",
+    "w": 1,
+    "surface": "προεύεσθε",
+    "suggest": "πορεύεσθε",
+    "note": "Corrupted imperative form.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 491,
+    "chapterLabel": "10",
+    "w": 17,
+    "surface": "ἅλ’",
+    "suggest": "ἂν",
+    "note": "Corrupted particle before subjunctive.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 495,
+    "chapterLabel": "11",
+    "w": 14,
+    "surface": "Οὑ",
+    "suggest": "Οὐ",
+    "note": "Incorrect breathing.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 497,
+    "chapterLabel": "11",
+    "w": 2,
+    "surface": "συνεστραφησαν",
+    "suggest": "συνεστράφησαν",
+    "note": "Missing accent.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 499,
+    "chapterLabel": "11",
+    "w": 8,
+    "surface": "ἡμὶν",
+    "suggest": "ἡμῖν",
+    "note": "Incorrect accent.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 500,
+    "chapterLabel": "11",
+    "w": 20,
+    "surface": "καἱ",
+    "suggest": "καὶ",
+    "note": "Incorrect breathing and accent.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 506,
+    "chapterLabel": "11",
+    "w": 19,
+    "surface": "ἀπχηγόν",
+    "suggest": "ἀρχηγόν",
+    "note": "ρ misread as π.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 510,
+    "chapterLabel": "11",
+    "w": 4,
+    "surface": "ἀυτὰς",
+    "suggest": "αὐτὰς",
+    "note": "Misplaced breathing.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 516,
+    "chapterLabel": "11",
+    "w": 12,
+    "surface": "ἐκύκλωκαὶ",
+    "suggest": "ἐκύκλωσεν",
+    "note": "Corrupted verb ending.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 518,
+    "chapterLabel": "11",
+    "w": 3,
+    "surface": "ἀλλέλους",
+    "suggest": "ἀγγέλους",
+    "note": "Likely misread messengers.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 522,
+    "chapterLabel": "11",
+    "w": 10,
+    "surface": "ὀπὸ",
+    "suggest": "ἀπὸ",
+    "note": "Incorrect initial vowel.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 531,
+    "chapterLabel": "11",
+    "w": 46,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 534,
+    "chapterLabel": "11",
+    "w": 7,
+    "surface": "θεῖν",
+    "suggest": "Σεφίν",
+    "note": "Corrupted place name.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 534,
+    "chapterLabel": "11",
+    "w": 13,
+    "surface": "κοσι",
+    "suggest": "εἴκοσι",
+    "note": "Truncated numeral.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 558,
+    "chapterLabel": "12",
+    "w": 10,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 559,
+    "chapterLabel": "12",
+    "w": 13,
+    "surface": "γμεῖς",
+    "suggest": "ἡμεῖς",
+    "note": "Corrupted pronoun.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 583,
+    "chapterLabel": "13",
+    "w": 22,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 583,
+    "chapterLabel": "13",
+    "w": 24,
+    "surface": "ὐκ",
+    "suggest": "οὐκ",
+    "note": "Missing ο.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 585,
+    "chapterLabel": "13",
+    "w": 10,
+    "surface": "Ἄντρωπος",
+    "suggest": "Ἄνθρωπος",
+    "note": "θ misread as τ.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 588,
+    "chapterLabel": "13",
+    "w": 6,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 591,
+    "chapterLabel": "13",
+    "w": 14,
+    "surface": "αὖ",
+    "suggest": "αὐτῆς",
+    "note": "Likely truncated pronoun after μετ’.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 613,
+    "chapterLabel": "13",
+    "w": 3,
+    "surface": "Μανωε",
+    "suggest": "Μανῶε",
+    "note": "Missing circumflex.",
+    "batchId": "008_b0004"
+  },
+  {
+    "sentenceId": 614,
+    "chapterLabel": "13",
+    "w": 14,
+    "surface": "ἀν’",
+    "suggest": "ἂν",
+    "note": "Incorrect accent and apostrophe.",
+    "batchId": "008_b0004"
   }
 ]
