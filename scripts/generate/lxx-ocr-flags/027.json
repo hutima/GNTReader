@@ -349,5 +349,41 @@
     "suggest": "βασιλείων",
     "note": "Expected genitive plural of βασίλειον, royal palace.",
     "batchId": "027_b0011"
+  },
+  {
+    "sentenceId": 2460,
+    "chapterLabel": "105",
+    "w": 2,
+    "surface": "ἐνκαυχᾶσθαι",
+    "suggest": "ἐγκαυχᾶσθαι",
+    "note": "Assimilation of ἐν- before κ.",
+    "batchId": "027_b0012"
+  },
+  {
+    "sentenceId": 2526,
+    "chapterLabel": "108",
+    "w": 2,
+    "surface": "ἐξεραυνησάτω",
+    "suggest": "ἐξερευνησάτω",
+    "note": "Expected form of ἐξερευνάω.",
+    "batchId": "027_b0012"
+  },
+  {
+    "sentenceId": 2535,
+    "chapterLabel": "108",
+    "w": 12,
+    "surface": "ἔνκατα",
+    "suggest": "ἔγκατα",
+    "note": "Expected spelling of ἔγκατα.",
+    "batchId": "027_b0012"
+  },
+  {
+    "sentenceId": 2558,
+    "chapterLabel": "109",
+    "w": 10,
+    "surface": "βασι",
+    "suggest": "βασιλεῖς",
+    "note": "Truncated word for kings, accusative plural.",
+    "batchId": "027_b0012"
   }
 ]
