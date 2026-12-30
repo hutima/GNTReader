@@ -12,9 +12,9 @@ A reading-focused PWA for the Greek NT, Hebrew OT, and Septuagint (LXX) (Vite + 
 
 These instructions apply to every agent runtime. The user switches between Claude, ChatGPT and Gemini, so leave all state on disk and keep this file and `docs/restart.md` current.
 
-**User priority (2026-12-30)** — Finish all 57 syntax books first. Once the initial pass is ready for merge, investigate and correct verified comma/full-stop errors in a separate wave, including necessary retagging. Other catch-up work stays separate. At about 80% five-hour usage launch nothing new and update the handover.
+Next, review suspected commas read as full stops, then run targeted syntax QC. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging. Start no new work near 80% of the five-hour allowance.
 
-**Wave 15 checkpoint (2026-12-30)** — 56/57 LXX books compiled, 572,181 words. Jeremiah compiled. Ezekiel (053) prompts prepared. Check wave.py status and validate saved answers before assigning missing batches.
+Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. See docs/restart.md for the next session.
 
 - **Resume:** run `python3 -B scripts/generate/swete_wave/wave.py status`, then follow `scripts/generate/swete_wave/README.md`.
 - **Details and history:** `docs/restart.md`, LXX section. Machine-readable progress: `scripts/generate/lxx-syntax-progress.json`.

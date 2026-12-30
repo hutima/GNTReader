@@ -27,7 +27,7 @@ is included, and none may be added except BSB or ASV (see ADR-0001).
 
 ## Greek OT chapter switching
 
-The preview uses Swete's chapter and verse labels. The chapter-opening crosswalk
+The LXX reader uses Swete's chapter and verse labels. The chapter-opening crosswalk
 in `src/io/lxxBooks.ts` draws on the [OpenScriptorium MT–LXX verse pairings](https://github.com/OpenScriptorium/lxx-morph/blob/c91f6b1e8fb3ba37df701e6ae31f675ace71a2b2/db/seeds/mt_alignment/README.md)
 (CC BY 4.0, based partly on STEPBible.org / Tyndale House Cambridge TVTMS, also
 CC BY 4.0) with edition-specific checks against Swete, including Jeremiah's
@@ -387,3 +387,8 @@ Provenance notes:
 - Explicitly NOT included: NIV, ESV, NASB, NRSV, NET or any other
   copyright-restricted translation; the 21 MB parallel-English alignment data
   from the reference app.
+
+
+## LXX syntax coverage
+
+Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. See [correction and verification instructions](restart.md#active-lxx-assignments).

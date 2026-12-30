@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-30 (56/57 LXX books compiled, 572,181 words)
+Last updated 2026-12-30. Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional.
 
 ## What this project is
 
@@ -80,7 +80,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `src/io/lxx.ts`, `src/io/sources.ts`, `src/domain/schema.ts` — parallel lazy loading of `public/lxx-syntax/<work>.json` (`LXX_TOKENIZATION_REVISION = 'lxx-syntax-2'`, `'lxx-syntax-1'` and `'lxx-corpus-2'` retained for offline upgrades) + `lxxExtraSyntax` so even un-lemmatized Swete words participate in clause highlighting.
   - `src/sw.ts` (`CORPUS_CACHE in src/sw.ts`), `vite.config.ts` (`lxx-syntax/**` in `globIgnores`) — runtime-cached on demand, never precached.
   - `src/ui/VerseView.tsx` & `src/ui/DetailPanel.tsx` & `src/ui/syntax.ts` — colored tap-to-highlight clause tinting (`.syn-*`, identical to GNT / Hebrew OT) and `Automated · provisional` provenance label in `DetailPanel`.
-- **Completed & compiled books (`public/lxx-syntax/*.json` — historical subset, see progress JSON for all 37 compiled works):**
+- **Completed & compiled books (`public/lxx-syntax/*.json` — historical subset, see progress JSON for all 57 compiled works):**
   - `001` Genesis (32,211 words, 17 batches, 265,033 bytes, 88.5% roled, 965 OCR flags, 965 reviewed)
   - `002` Exodus (24,390 words, 12 batches, 199,677 bytes, 89.7% roled, 663 OCR flags, 663 reviewed)
   - `003` Leviticus (18,906 words, 10 batches, 151,356 bytes, 90.2% roled, 308 OCR flags, 308 reviewed)
@@ -161,7 +161,7 @@ Updated 2026-12-30T21:11Z. Maximum 3 simultaneous workers; nested subagents disa
 <!-- swete-ledger:end -->
 - **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
 
-### Last session (2026-12-29, Codex)
+### Historical session (2026-12-29, Codex)
 - `gpt-6-luna` via Codex CLI. Cumulative usage over 151 slices including any in-progress retries = **21,435,178** tokens (no session cap). 177 retries, 64 fallbacks, 7445 new OCR flags.
 - OCR used 11,371,500 tokens for 8,627 reviewed flags, plus 309,657 words screened. Review decisions are tracked. Older correction candidates await application and retagging.
 - Cross-check against [Christoph Jasinski’s edited Swete](https://github.com/sleeptillseven/LXX-Swete/tree/b54817435e4de153d045fd418385843b1bc716fa) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), derived from First1KGreek. Aligned verse comparisons found 265 proposed forms alone and 26 original forms alone. Check the latter against print before further changes. 27 ambiguous and 302 unmatched. See ocr_review.jasinski_comparison for verse keys. Coverage is partial.
@@ -213,21 +213,16 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
    Files on disk are authoritative. Uncommitted text, morphology or gloss changes are an open wave: finish it, never discard it.
    Work in flight is in `.generate-cache/`, on this Mac only (not in git). Never delete it. Never run `resume_luna.py`.
 
-## State (2026-12-30; wave.py status is authoritative)
-- Waves through wave15 shipped. All 57 base texts ready. Syntax compiled for 56/57 books.
-- Syntax remaining: 053 Ezekiel. All 15 batches prepared. Use wave.py status and verify_batch.py on new returns. Do not rerun tagprep or retag verified answers.
-- Preserve the predicate of measure in Jeremiah S1508 (see wave15). Steps A and B complete. Defer unrelated pending patches. The user approved investigating and correcting comma/full-stop cases once the initial syntax pass is ready to merge.
-- For new books tag_compare.py checks against wave8 with no old tags. Link each answered file into swete-wave-backup/wave8/work for comparison. Read morphology warnings from tag_lint.py and check the word alignment.
+Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional.
+Next, review suspected commas read as full stops, then run targeted syntax QC. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging.
 
-## Next steps (tools in scripts/generate/swete_wave/)
-**User priority (2026-12-30)** — Finish all 57 syntax books first. Once the initial pass is ready for merge, investigate and correct verified comma/full-stop errors in a separate wave, including necessary retagging. Other catch-up work stays separate. At about 80% five-hour usage launch nothing new and update the handover.
+## Post-release fixes
 
-C. Syntax for those books: `wave.py tagprep` -> workers -> checks -> `wave.py taginstall` -> README "New books" -> Ship (ledger kind `syntax`).
-   Remaining: 053 Ezekiel (29,361 words in 15 prepared batches).
-D. Done when `status` shows nothing open, 57/57 books are compiled, `verify.sh` is green and everything is pushed.
-
-Ship = bump `CORPUS_CACHE` in `src/sw.ts`, run `ledger.py`, run `verify.sh` (must end `ALL GREEN`), commit named files, push.
-Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, `__pycache__` or witness text dumps.
+1. Verify main and the local cache first. Check wave.py status, swete.waves, pending-patches.json and the existing plans and chunks. A clean clone lacks the ignored cache. Resume an open wave before starting another. No initial tag batches remain.
+2. Set T=scripts/generate/swete_wave. Start with python3 -B $T/stops.py 027 without --queue. Previous estimates were about 380 candidates including 244 in Psalms. Recount and inspect each in context with wit.py against Wong and Jasinski. A difference alone does not establish a scan error. Preserve sound Swete punctuation.
+3. Isolate confirmed changes from unrelated queued patches. Back up plans and checkpoints. Follow the README text-fix procedure with a fresh wave name (wave17 if free). Do not automatically apply every queued patch. Apply reviewed changes with patch.py, resume and check losses, scan, carry and doubles. Preserve verse boundaries. Run reuse once after text is final. A joined sentence needs fresh tags. Never rerun resume after reuse.
+4. Validate returned work with wave.py check, tag_lint.py and tag_compare.py. Inspect word alignment including tokens without morphology. Finish, verify fingerprints, bump CORPUS_CACHE, update ledger (kind fix), run verify.sh to ALL GREEN, then commit named files and push. Keep other QC in separate commits.
+5. Follow with old_tag_audit.py and targeted checks of merged verbs, vocatives, predicates, genitives and alignment. Review earlier pending repairs separately. Jeremiah S1508 has a reviewed predicate of measure (one warning in 14 sentences). Keep valid readings. Record unresolved cases and usage in this handover.
 
 ## Cost comes first
 - Tagging is almost the whole cost, about 270,000 small-model tokens or 3% of a five-hour window a batch. The text must be final before any batch is tagged.
@@ -265,7 +260,7 @@ and give the user this prompt again with the current state filled in. Keep all n
 
 ## Next command
 
-None — MVP shipped. For follow-ups: branch from this branch, keep the
+For LXX fixes use the post-release instructions above. For follow-ups: branch from this branch, keep the
 verification suite green, follow `.claude/skills/project-change-control`.
 
 ## Known traps

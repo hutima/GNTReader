@@ -6,9 +6,9 @@ The scripts write prompt files and validate answer files. The agent you are usin
 Run everything from the repository root. All in-progress state is on disk under `.generate-cache/lxx-syntax/`
 (git-ignored, on this machine only), so one agent can stop and another can continue.
 
-**User priority (2026-12-30)** — Finish all 57 syntax books first. Once the initial pass is ready for merge, investigate and correct verified comma/full-stop errors in a separate wave, including necessary retagging. Other catch-up work stays separate. At about 80% five-hour usage launch nothing new and update the handover.
+Next, review suspected commas read as full stops, then run targeted syntax QC. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging. Start no new work near 80% of the five-hour allowance.
 
-**Wave 15 checkpoint (2026-12-30)** — 56/57 LXX books compiled, 572,181 words. Jeremiah compiled. Ezekiel (053) prompts prepared. Check wave.py status and validate saved answers before assigning missing batches.
+Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. See docs/restart.md for the next session.
 
 ## Pick up where the last agent stopped
 
@@ -130,7 +130,7 @@ multiply the batches by that figure and compare that with what is left of the us
 - Catch-up wave, tags: `old_tag_audit.py` finds sentences whose old tags are implausible although their text never changed (about 600 of 28,490 on
   2026-12-30, mostly `024`-`026`, `033`, parts of `001`, `002`, `016`). Retag only those sentences, never whole books. Also correct the
   clear mistakes `tag_lint.py` shows in the wave 3-4 tags (`τίς ὁ Δαυείδ` all `s`, `ὄνομα τῷ ἑνὶ Βαανά` all `s`).
-- Catch-up wave, text: about 290 fixes for shipped books wait in `pending-patches.json`; they include the damaged chapter openings of
+- Catch-up wave, text: previously recorded fixes for shipped books wait in `pending-patches.json`; they include the damaged chapter openings of
   `011`, `013` and `014`. By hand: add `011` 8:22 from Wong with `verseInsertions` (it was fused into 8:21, which its patch cuts back);
   `013` 14:1 holds only the chapter numeral `XIV` (Swete has no 14:1-20 there).
 
