@@ -94,3 +94,6 @@ Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render onl
 - `033` 3:4b-3:17 is absent from the TEI: correct 3:4 and add 3:5-3:17 from Wong with `verseInsertions`, as `011` 4:22 does.
 - Restore the earlier, better tags for `011` 30:27 (S1250, dative list is `io`) and `012` 4:2 (S149): only accents had changed there.
   The old tags are in `swete-wave-backup/wave4/.generate-cache/lxx-syntax/chunks/`.
+- `tag_lint.py D/BATCH...` finds tags that pass the word count but call a predicate a subject. Run it on every returned batch
+  before `wave.py finish`; send flagged sentences back when a batch is well above 5%. Waves 2-4 were shipped without it:
+  lint their retagged sentences in the catch-up wave.
