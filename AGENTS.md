@@ -12,7 +12,7 @@ A reading-focused PWA for the Greek NT, Hebrew OT, and Septuagint (LXX) (Vite + 
 
 These instructions apply to every agent runtime. The user switches between Claude, ChatGPT and Gemini, so leave all state on disk and keep this file and `docs/restart.md` current.
 
-Next, review suspected commas read as full stops, then run targeted syntax QC. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging. Start no new work near 80% of the five-hour allowance.
+Next, follow the five-step "QC plan" in `docs/restart.md`: hide stray numbers such as `(3)`, fix punctuation and queued text patches in one wave, retag only changed sentences, then targeted syntax QC and missing morphology. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging. Start no new work at 75% of the five-hour allowance.
 
 Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. See docs/restart.md for the next session.
 

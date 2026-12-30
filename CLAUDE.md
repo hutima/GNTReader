@@ -1,6 +1,6 @@
 # GNT Reader — working notes for AI sessions
 
-Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. Next, review suspected commas read as full stops, then run targeted syntax QC. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging. See [restart instructions](docs/restart.md#active-lxx-assignments).
+Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. Next, follow the five-step "QC plan" in `docs/restart.md`; start nothing new at 75% of the five-hour limit. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging. See [restart instructions](docs/restart.md#active-lxx-assignments).
 
 See `AGENTS.md` for the agent-agnostic overview and `docs/restart.md` for cold-session continuation.
 

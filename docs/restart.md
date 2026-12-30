@@ -224,6 +224,33 @@ The hotfix passed the production build, lint, typecheck, 73 Python and 289 Vites
 2. Confirm a previously cached chapter still opens offline. A fallback is not evidence of the new release. Reconnect and restart to retry an incomplete download. Use Clear cache & reload only online as a last resort. It also removes normalized chapters.
 3. Keep the FL-009 tests. Rebuild after changing files. Bump the tokenization revision for parser or alignment changes that leave data files unchanged. Preserve the waiting-worker policy.
 
+## QC plan (2026-12-30, measured on 3de835b; work in this order)
+
+1. **Hide stray numbers such as `(3)`.** They are the alternate verse numbers printed in Swete, 432 in 22 books (Sirach 248, 1 Esdras 46,
+   Judith 47, Tobit 30; also `(??)` and empty `()`). Fix the display only: extend the local
+   `stripLxxEditorialMarks` in `src/ui/VerseView.tsx`, which already hides `¶` and `§`, and
+   keep every space-separated chunk in place so word positions still match. The syntax extraction does not contain these numbers, so
+   no retagging is needed. Do not delete them from the source text. Cover plain, superscript, glued and standalone forms (`(17)κυρίῳ`,
+   `(10) Εἶπεν`, `¹¹καὶ`, `(⁵)κατὰ`, `⁽)καὶ`, `οἶκον(64)πρὸς`), keep the real verse label, and check headings, search and copied text.
+   Also hide leftover Roman chapter numerals (17, in `011`, `013`, `014`, `027`). Add tests, check Sirach 1 and Judith 5 in a browser, ship alone.
+2. **Fix the text once, in one wave (`wave17`).** Combine the 390 suspected commas read as full stops (375 verses, 233 of them in Psalms) with
+   the 318 live entries in `pending-patches.json`. Review each against Wong and Jasinski; drop the 5 stale entries. Follow the punctuation steps below.
+   In the same wave, before any tagging: run `review.py stray` on `010`-`014`, `027`, `036`-`038` and `041`; restore `011` 8:22 from Wong
+   with `verseInsertions` (it was fused into 8:21); clear what `scan.py` still reports (capitals or sigma forms inside words, doubled
+   punctuation). `013` 14:1 holds only the numeral `XIV`; Swete has no 14:1-20 there, so do not supply text.
+   If the whole wave will not fit the budget, split it by book: smaller books first, Psalms (`027`) as its own wave.
+3. **Retag only what changed.** Upper bound for the comma cases is 881 sentences, 7,777 words, about 4 batches (roughly 3% of a
+   five-hour window each). Run `wave.py reuse` once, after the text is final. Letter-case and accent fixes keep their tags.
+4. **Targeted syntax QC.** `old_tag_audit.py` flags 643 of 38,801 sentences (1.7%), mostly an accusative tagged as subject. Start with
+   `001`, `024`, `002`, `034`, `032`. Many flags are valid neuter subjects or wrongly parsed words, so read each one and fix with `settag.py`.
+   Also run `tag_lint.py` on the sentences retagged in waves 2-4, which shipped without it, and restore the earlier tags of
+   `011` 30:27 (S1250) and `012` 4:2 (S149) from the wave 4 backup.
+5. **Ruth 1:3 and missing morphology.** 3,807 Greek words have no morphology entry; 106 of them start with a spacing breathing mark
+   (`᾿Αβειμέλεχ`), as in Ruth 1:3. Treat those 106 first. Judge the rest from a sample before doing more.
+
+**Budget (user, 2026-12-30): start nothing new at 75% of the five-hour limit, then wind down.** Count running workers: about 3% a batch. Commit each step separately with `verify.sh` green. A push can cancel a Pages deployment
+that is still queued, so check `gh run list` and confirm the last push deployed.
+
 ## Post-release fixes
 
 ### Ruth 1:3 (010) — reported regression, investigate before bulk punctuation edits
@@ -264,7 +291,7 @@ The hotfix passed the production build, lint, typecheck, 73 Python and 289 Vites
 - Never weaken a test to make it pass. Preserve the `010` Ruth 1:2 regression and the `010` (4 chunks) and `041` (2 chunks) batch boundaries.
 
 ## Budget and handover
-Check the usage limit before each launch, if your runtime shows it. At about 80%,
+Check the usage limit before each launch, if your runtime shows it. At 75%,
 start nothing new, record tokens, update `AGENTS.md` and `docs/restart.md`, commit only a finished and green wave, leave any open wave on disk,
 and give the user this prompt again with the current state filled in. Keep all notes free of instructions tied to one AI tool.
 ````
