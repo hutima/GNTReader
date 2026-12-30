@@ -259,5 +259,266 @@
     "suggest": "καὶ",
     "note": "Vowel corruption.",
     "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 81,
+    "chapterLabel": "3",
+    "w": 1,
+    "surface": "Ειπεν",
+    "suggest": "Εἶπεν",
+    "note": "Missing breathing and accent.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 84,
+    "chapterLabel": "3",
+    "w": 7,
+    "surface": "περιθησεις",
+    "suggest": "περιθήσεις",
+    "note": "Missing accent.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 85,
+    "chapterLabel": "3",
+    "w": 4,
+    "surface": "ὶ",
+    "suggest": "συντελεσθῆναι",
+    "note": "Isolated accent-bearing iota indicates damaged text. Correction uncertain.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "3",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾶναι",
+    "note": "Malformed infinitive.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "3",
+    "w": 4,
+    "surface": "τὼ",
+    "suggest": "τῷ",
+    "note": "Incorrect accent and iota subscript.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "3",
+    "w": 5,
+    "surface": "ι",
+    "suggest": "αὐτῷ",
+    "note": "Isolated iota indicates damaged text. Correction uncertain.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 86,
+    "chapterLabel": "3",
+    "w": 28,
+    "surface": "αἰ",
+    "suggest": "ἃ",
+    "note": "Relative pronoun required before ποιήσεις.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 92,
+    "chapterLabel": "3",
+    "w": 1,
+    "surface": "εἰπεν",
+    "suggest": "εἶπεν",
+    "note": "Incorrect accentuation.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 93,
+    "chapterLabel": "3",
+    "w": 4,
+    "surface": "Εγώ",
+    "suggest": "Ἐγώ",
+    "note": "Missing breathing.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 99,
+    "chapterLabel": "3",
+    "w": 5,
+    "surface": "ὦσται",
+    "suggest": "ἕως",
+    "note": "Corrupt form in temporal expression.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 99,
+    "chapterLabel": "3",
+    "w": 9,
+    "surface": "ἀγχιστε΄πυσῃ",
+    "suggest": "ἀγχιστεύσῃ",
+    "note": "Stray accent mark and erroneous letters.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 111,
+    "chapterLabel": "3",
+    "w": 3,
+    "surface": "οὐτῇ",
+    "suggest": "αὐτῇ",
+    "note": "Likely corruption of pronoun following εἶπεν.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 115,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "Εκκλίνας",
+    "suggest": "Ἐκκλίνας",
+    "note": "Missing breathing.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 116,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "OCR substitution in conjunction.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 119,
+    "chapterLabel": "4",
+    "w": 3,
+    "surface": "Βόοε",
+    "suggest": "Βόος",
+    "note": "Likely corrupted proper name.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 119,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 119,
+    "chapterLabel": "4",
+    "w": 25,
+    "surface": "Αποκαλύψω",
+    "suggest": "Ἀποκαλύψω",
+    "note": "Missing breathing.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 122,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "Εγώ",
+    "suggest": "Ἐγώ",
+    "note": "Missing breathing.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 125,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "ἀχγιστείαν",
+    "suggest": "ἀγχιστείαν",
+    "note": "Transposed consonants.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 128,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "Ισραήλ",
+    "suggest": "Ἰσραήλ",
+    "note": "Missing breathing.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 130,
+    "chapterLabel": "4",
+    "w": 6,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "OCR substitution in conjunction.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 131,
+    "chapterLabel": "4",
+    "w": 10,
+    "surface": "Μάρτυρρς",
+    "suggest": "Μάρτυρες",
+    "note": "Corrupted vowel in plural noun.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 131,
+    "chapterLabel": "4",
+    "w": 29,
+    "surface": "ωεμείν",
+    "suggest": "Νωεμείν",
+    "note": "Missing initial letter in proper name.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 134,
+    "chapterLabel": "4",
+    "w": 10,
+    "surface": "Μάρτθρες",
+    "suggest": "Μάρτυρες",
+    "note": "OCR substitution in noun.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 135,
+    "chapterLabel": "4",
+    "w": 20,
+    "surface": "λείαν",
+    "suggest": "Λείαν",
+    "note": "Proper name requires capitalization and accent.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 138,
+    "chapterLabel": "4",
+    "w": 11,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 139,
+    "chapterLabel": "4",
+    "w": 19,
+    "surface": "ὄνομάσου",
+    "suggest": "ὄνομά σου",
+    "note": "Merged words.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 140,
+    "chapterLabel": "4",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Incorrect iota representation and accent.",
+    "batchId": "010_b0002"
+  },
+  {
+    "sentenceId": 142,
+    "chapterLabel": "4",
+    "w": 8,
+    "surface": "Ετέχθη",
+    "suggest": "Ἐτέχθη",
+    "note": "Missing breathing.",
+    "batchId": "010_b0002"
   }
 ]

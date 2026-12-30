@@ -322,5 +322,14 @@
     "suggest": "ἄχυρον",
     "note": "Uncertain reading; surface retained.",
     "batchId": "034_b0006"
+  },
+  {
+    "sentenceId": 1604,
+    "chapterLabel": "50",
+    "w": 18,
+    "surface": "ἐνπιστεῦσαι",
+    "suggest": "ἐμπιστεῦσαι",
+    "note": "Assimilation of ἐν- before π.",
+    "batchId": "034_b0008"
   }
 ]
