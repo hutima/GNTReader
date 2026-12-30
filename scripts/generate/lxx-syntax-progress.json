@@ -4709,12 +4709,12 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T01:11:09+00:00",
+    "updated_utc": "2026-12-30T01:11:33+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
-      "syntax-1": "029_b0001",
-      "ocr-first": "prepare 031",
-      "ocr-catchup": "005_b0000"
+      "ocr-first": "028_ocr_b0000",
+      "ocr-catchup": "005_b0000",
+      "syntax-1": "029_b0001"
     },
     "in_progress_tokens": {}
   },
@@ -4746,7 +4746,7 @@
       "031"
     ],
     "flags_reviewed": 6628,
-    "corrections_applied": 1249,
+    "corrections_applied": 1288,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
     "remaining_unreviewed_flags": {
@@ -4778,7 +4778,7 @@
       "013": 106,
       "014": 187
     },
-    "status": "Candidate verses pending application tracked separately from post-OCR retagging. Pre-syntax corrections applied through 030.",
+    "status": "Candidate verses pending application tracked separately from post-OCR retagging. Pre-syntax corrections applied through 031.",
     "review_counts": {
       "015": {
         "fix": 330,
@@ -4871,10 +4871,6 @@
         "fix": 47,
         "keep": 6,
         "uncertain": 1
-      },
-      "031": {
-        "fix": 39,
-        "keep": 3
       }
     },
     "prior_review_budget_cap": 500000,
@@ -4942,7 +4938,7 @@
     ],
     "current_session_tokens": 6834801,
     "next_review": [
-      "prepare 031",
+      "028_ocr_b0000",
       "005_b0000"
     ],
     "local_candidates": {
@@ -5190,6 +5186,17 @@
         "review_counts": {
           "fix": 1
         }
+      },
+      "031": {
+        "words": 1988,
+        "batches": 1,
+        "applied": 39,
+        "verses": 30,
+        "rejected": 0,
+        "review_counts": {
+          "fix": 39,
+          "keep": 3
+        }
       }
     },
     "pending_application_verses": {
@@ -5209,8 +5216,7 @@
       "027": 46,
       "003": 198,
       "024": 7,
-      "004": 326,
-      "031": 30
+      "004": 326
     }
   },
   "completed_works": [
