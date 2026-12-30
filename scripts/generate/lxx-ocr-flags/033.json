@@ -1555,5 +1555,50 @@
     "w": 10,
     "surface": "ἐνερἀλλὰ",
     "suggest": "ἐνεργείας ἀλλὰ"
+  },
+  {
+    "sentenceId": 439,
+    "chapterLabel": "20",
+    "batchId": "033_b0003",
+    "note": "Final υ misread for ν; accusative feminine participle.",
+    "w": 17,
+    "surface": "λείπουσαυ",
+    "suggest": "λείπουσαν"
+  },
+  {
+    "sentenceId": 439,
+    "chapterLabel": "20",
+    "batchId": "033_b0003",
+    "note": "Corrupted subjunctive verb ending.",
+    "w": 20,
+    "surface": "προσαναπληρῶσαωσιν",
+    "suggest": "προσαναπληρώσωσιν"
+  },
+  {
+    "sentenceId": 441,
+    "chapterLabel": "20",
+    "batchId": "033_b0003",
+    "note": "Missing diaeresis in the compound participle.",
+    "w": 8,
+    "surface": "προυφεστῶτος",
+    "suggest": "προϋφεστῶτος"
+  },
+  {
+    "sentenceId": 442,
+    "chapterLabel": "20",
+    "batchId": "033_b0003",
+    "note": "Relative pronoun requires rough breathing.",
+    "w": 2,
+    "surface": "οὖ",
+    "suggest": "οὗ"
+  },
+  {
+    "sentenceId": 449,
+    "chapterLabel": "20",
+    "batchId": "033_b0003",
+    "note": "Missing accent.",
+    "w": 12,
+    "surface": "ξενους",
+    "suggest": "ξένους"
   }
 ]

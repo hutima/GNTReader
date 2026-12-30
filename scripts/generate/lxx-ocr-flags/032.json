@@ -169,5 +169,68 @@
     "suggest": "ἐν",
     "note": "Missing initial epsilon.",
     "batchId": "032_b0004"
+  },
+  {
+    "sentenceId": 1051,
+    "chapterLabel": "34",
+    "w": 8,
+    "surface": "δήματα",
+    "suggest": "ῥήματα",
+    "note": "Likely misrecognized initial letters.",
+    "batchId": "032_b0005"
+  },
+  {
+    "sentenceId": 1082,
+    "chapterLabel": "36",
+    "w": 6,
+    "surface": "δι",
+    "suggest": "δι᾽",
+    "note": "Elision mark before vowel.",
+    "batchId": "032_b0005"
+  },
+  {
+    "sentenceId": 1137,
+    "chapterLabel": "38",
+    "w": 27,
+    "surface": "καρδία",
+    "suggest": "καρδίᾳ",
+    "note": "Dative after ἐν.",
+    "batchId": "032_b0005"
+  },
+  {
+    "sentenceId": 1140,
+    "chapterLabel": "38",
+    "w": 2,
+    "surface": "ἧς",
+    "suggest": "ἦς",
+    "note": "Likely interrogative construction ποῦ ἦς.",
+    "batchId": "032_b0005"
+  },
+  {
+    "sentenceId": 1150,
+    "chapterLabel": "38",
+    "w": 10,
+    "surface": "ἀλλ",
+    "suggest": "ἀλλ᾽",
+    "note": "Missing elision mark.",
+    "batchId": "032_b0005"
+  },
+  {
+    "sentenceId": 1172,
+    "chapterLabel": "38",
+    "w": 5,
+    "surface": "ἔκλαενς",
+    "suggest": "ἔκλαιες",
+    "note": "Malformed verb; likely imperfect second singular.",
+    "batchId": "032_b0005"
+  },
+  {
+    "sentenceId": 1196,
+    "chapterLabel": "39",
+    "w": 9,
+    "surface": "καταγελῶ",
+    "suggest": "καταγελᾷ",
+    "note": "Context requires third singular.",
+    "batchId": "032_b0005"
   }
 ]

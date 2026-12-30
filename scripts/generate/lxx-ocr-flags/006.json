@@ -196,5 +196,347 @@
     "suggest": "καὶ",
     "note": "Incomplete conjunction.",
     "batchId": "006_b0000"
+  },
+  {
+    "sentenceId": 107,
+    "chapterLabel": "5",
+    "w": 4,
+    "surface": "περιεκόθαρεν",
+    "suggest": "περιεκάθαρεν",
+    "note": "Likely vowel misreading in the compound verb.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "5",
+    "w": 5,
+    "surface": "ἴτη",
+    "suggest": "ἔτη",
+    "note": "Expected plural of ἔτος.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "5",
+    "w": 12,
+    "surface": "Μαδβαρείτιδι",
+    "suggest": "Μαδβαρίτιδι",
+    "note": "Likely spelling corruption of the wilderness name.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 112,
+    "chapterLabel": "5",
+    "w": 11,
+    "surface": "ὑγιόσθησαν",
+    "suggest": "ὑγιάσθησαν",
+    "note": "Expected aorist passive of ὑγιάζω.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 115,
+    "chapterLabel": "5",
+    "w": 9,
+    "surface": "τεσσαρεσκαιἡμέρᾳ",
+    "suggest": "τεσσαρεσκαιδεκάτῃ",
+    "note": "Corrupted expression for the fourteenth day.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "5",
+    "w": 8,
+    "surface": "τὼ",
+    "suggest": "τῷ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "5",
+    "w": 9,
+    "surface": "ἐνιαυτῶ",
+    "suggest": "ἐνιαυτῷ",
+    "note": "Dative ending requires iota subscript.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "5",
+    "w": 10,
+    "surface": "ἐκείνω",
+    "suggest": "ἐκείνῳ",
+    "note": "Dative ending requires iota subscript.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 119,
+    "chapterLabel": "5",
+    "w": 15,
+    "surface": "ἐσπασμένη",
+    "suggest": "ἐσπασμένην",
+    "note": "Participle agrees with accusative ἄνθρωπον.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 121,
+    "chapterLabel": "5",
+    "w": 6,
+    "surface": "ἀρχιστράτηυος",
+    "suggest": "ἀρχιστράτηγος",
+    "note": "Likely γ misread as υ.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 122,
+    "chapterLabel": "5",
+    "w": 15,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 133,
+    "chapterLabel": "6",
+    "w": 19,
+    "surface": "ἀναβοῆσαι",
+    "suggest": "ἀναβοήσῃ",
+    "note": "Expected finite subjunctive after ἕως ἄν with αὐτός as subject.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 138,
+    "chapterLabel": "6",
+    "w": 3,
+    "surface": "ἴε",
+    "suggest": "ἱερεῖς",
+    "note": "Word split across tokens 3–4.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 138,
+    "chapterLabel": "6",
+    "w": 4,
+    "surface": "ρεῖς",
+    "suggest": "ἱερεῖς",
+    "note": "Continuation of split word at token 3.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 151,
+    "chapterLabel": "6",
+    "w": 27,
+    "surface": "ῥομφαίας",
+    "suggest": "ῥομφαίᾳ",
+    "note": "Likely dative singular after ἐν.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 154,
+    "chapterLabel": "6",
+    "w": 5,
+    "surface": "ἐνπυρισμῷ",
+    "suggest": "ἐμπυρισμῷ",
+    "note": "Expected assimilation of ν before π.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "6",
+    "w": 3,
+    "surface": "Ιησοῦς",
+    "suggest": "Ἰησοῦς",
+    "note": "Initial capital iota lacks breathing.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 162,
+    "chapterLabel": "6",
+    "w": 7,
+    "surface": "ἢν",
+    "suggest": "ἦν",
+    "note": "Imperfect of εἰμί requires circumflex.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 164,
+    "chapterLabel": "7",
+    "w": 7,
+    "surface": "ὶ",
+    "suggest": "καὶ",
+    "note": "Likely missing initial κα in the conjunction.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 176,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Initial capital iota lacks breathing.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 177,
+    "chapterLabel": "7",
+    "w": 13,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 200,
+    "chapterLabel": "7",
+    "w": 1,
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "note": "Expected augment form of ὁράω.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 201,
+    "chapterLabel": "7",
+    "w": 4,
+    "surface": "ἐνκέκρυπται",
+    "suggest": "ἐγκέκρυπται",
+    "note": "Expected nasal assimilation.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 201,
+    "chapterLabel": "7",
+    "w": 6,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 203,
+    "chapterLabel": "7",
+    "w": 4,
+    "surface": "ἐνκεκρυμμένα",
+    "suggest": "ἐγκεκρυμμένα",
+    "note": "Expected nasal assimilation.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "7",
+    "w": 8,
+    "surface": "ἐπέαὐτῷ",
+    "suggest": "ἐπ’ αὐτῷ",
+    "note": "Merged preposition and pronoun.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 212,
+    "chapterLabel": "8",
+    "w": 9,
+    "surface": "δειλιασῃς",
+    "suggest": "δειλιάσῃς",
+    "note": "Missing accent.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 215,
+    "chapterLabel": "8",
+    "w": 19,
+    "surface": "προνομεύσεισ",
+    "suggest": "προνομεύσεις",
+    "note": "Final sigma should be ς.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 216,
+    "chapterLabel": "8",
+    "w": 5,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 218,
+    "chapterLabel": "8",
+    "w": 1,
+    "surface": "ἐπλεξεν",
+    "suggest": "ἔπλεξεν",
+    "note": "Missing accent.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 221,
+    "chapterLabel": "8",
+    "w": 14,
+    "surface": "ὼς",
+    "suggest": "ὡς",
+    "note": "Incorrect accent on conjunction.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 231,
+    "chapterLabel": "8",
+    "w": 10,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 232,
+    "chapterLabel": "8",
+    "w": 11,
+    "surface": "συνάναυτου",
+    "suggest": "συνάντησιν",
+    "note": "Likely corruption in the phrase εἰς συνάντησιν.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 232,
+    "chapterLabel": "8",
+    "w": 12,
+    "surface": "τῇσιν",
+    "suggest": "συνάντησιν",
+    "note": "Likely continuation of the corrupted preceding word.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 234,
+    "chapterLabel": "8",
+    "w": 10,
+    "surface": "α",
+    "suggest": "αὐτῶν",
+    "note": "Apparently truncated pronoun after προσώπου.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 237,
+    "chapterLabel": "8",
+    "w": 19,
+    "surface": "εῖς",
+    "suggest": "εἰς",
+    "note": "Incorrect accent and breathing.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 250,
+    "chapterLabel": "8",
+    "w": 15,
+    "surface": "πάντας",
+    "suggest": "πᾶσαι",
+    "note": "Likely corruption in the numerical expression with χιλιάδες; exact reading uncertain.",
+    "batchId": "006_b0001"
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "8",
+    "w": 21,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "006_b0001"
   }
 ]
