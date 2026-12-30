@@ -268,5 +268,347 @@
     "suggest": "καὶ",
     "note": "Corrupted conjunction.",
     "batchId": "004_b0000"
+  },
+  {
+    "sentenceId": 151,
+    "chapterLabel": "3",
+    "w": 11,
+    "surface": "ἀν’",
+    "suggest": "ἑκὰ",
+    "note": "Likely corruption in the distributive expression ἑκὰς / ἀνὰ.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "3",
+    "w": 9,
+    "surface": "κοντα",
+    "suggest": "ἑβδομήκοντα",
+    "note": "Truncated numeral following τρεῖς καὶ.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 159,
+    "chapterLabel": "3",
+    "w": 25,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Missing iota and accent; conjunction.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 161,
+    "chapterLabel": "3",
+    "w": 7,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized in conjunction.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 166,
+    "chapterLabel": "3",
+    "w": 8,
+    "surface": "λάρων",
+    "suggest": "ἑξήκοντα",
+    "note": "Corrupt word in the expression identifying the excess firstborn.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "4",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "4",
+    "w": 21,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Dative requires iota subscript.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 170,
+    "chapterLabel": "4",
+    "w": 25,
+    "surface": "μμρτυρίου",
+    "suggest": "μαρτυρίου",
+    "note": "Initial vowel misrecognized.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 171,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "αὐτὸκάλυμμα",
+    "suggest": "αὐτὸ κάλυμμα",
+    "note": "Merged words.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 171,
+    "chapterLabel": "4",
+    "w": 16,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized in conjunction.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 175,
+    "chapterLabel": "4",
+    "w": 16,
+    "surface": "λαβί",
+    "suggest": "λαβίδας",
+    "note": "Truncated accusative plural noun.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 177,
+    "chapterLabel": "4",
+    "w": 7,
+    "surface": "ἐπι",
+    "suggest": "ἐπὶ",
+    "note": "Missing accent.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 183,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "ἀναθορεῖς",
+    "suggest": "ἀναφορεῖς",
+    "note": "Theta misrecognized for phi.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 184,
+    "chapterLabel": "4",
+    "w": 2,
+    "surface": "συντελέσουσιν’",
+    "suggest": "συντελέσουσιν",
+    "note": "Extraneous apostrophe.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 186,
+    "chapterLabel": "4",
+    "w": 7,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 190,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 196,
+    "chapterLabel": "4",
+    "w": 14,
+    "surface": "κά",
+    "suggest": "κάλυμμα",
+    "note": "First fragment of split noun.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 198,
+    "chapterLabel": "4",
+    "w": 8,
+    "surface": "ἄρτα",
+    "suggest": "ἄρτι",
+    "note": "Uncertain OCR reading in the closing phrase.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 202,
+    "chapterLabel": "4",
+    "w": 15,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 203,
+    "chapterLabel": "4",
+    "w": 5,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Incomplete conjunction.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 207,
+    "chapterLabel": "4",
+    "w": 15,
+    "surface": "ἔπε’",
+    "suggest": "ἐπεσκέψατο",
+    "note": "First fragment of split verb.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "ἐπίσκειψις",
+    "suggest": "ἐπίσκεψις",
+    "note": "Extra iota in noun.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 210,
+    "chapterLabel": "4",
+    "w": 10,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 211,
+    "chapterLabel": "4",
+    "w": 1,
+    "surface": "Ἐπεσκέπησαν",
+    "suggest": "Ἐπεσκέφθησαν",
+    "note": "Likely corruption of passive aorist.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 211,
+    "chapterLabel": "4",
+    "w": 17,
+    "surface": "εἰκο",
+    "suggest": "εἰκοσαετοῦς",
+    "note": "First fragment of split adjective.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 214,
+    "chapterLabel": "4",
+    "w": 4,
+    "surface": "οὑς",
+    "suggest": "οὓς",
+    "note": "Relative pronoun requires acute or grave accent.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 214,
+    "chapterLabel": "4",
+    "w": 24,
+    "surface": "εἰκοσσαετοῦς",
+    "suggest": "εἰκοσαετοῦς",
+    "note": "Doubled sigma.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 214,
+    "chapterLabel": "4",
+    "w": 27,
+    "surface": "Ἴως",
+    "suggest": "ἕως",
+    "note": "Vowel and breathing misrecognized.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 218,
+    "chapterLabel": "5",
+    "w": 7,
+    "surface": "Ηρόσταξον",
+    "suggest": "Πρόσταξον",
+    "note": "Initial pi misrecognized.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 218,
+    "chapterLabel": "5",
+    "w": 10,
+    "surface": "αἰ",
+    "suggest": "καὶ",
+    "note": "Likely lost initial kappa in conjunction.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 218,
+    "chapterLabel": "5",
+    "w": 21,
+    "surface": "πόντα",
+    "suggest": "πάντα",
+    "note": "Vowel misrecognized.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 223,
+    "chapterLabel": "5",
+    "w": 23,
+    "surface": "ἱστᾶι",
+    "suggest": "ἱστᾷ",
+    "note": "Incorrect iota notation.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 226,
+    "chapterLabel": "5",
+    "w": 14,
+    "surface": "Αάλησον",
+    "suggest": "Λάλησον",
+    "note": "Initial lambda misrecognized.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 226,
+    "chapterLabel": "5",
+    "w": 22,
+    "surface": "Ἀνδρος",
+    "suggest": "Ἀνδρὸς",
+    "note": "Missing accent.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 228,
+    "chapterLabel": "5",
+    "w": 11,
+    "surface": "ἴε",
+    "suggest": "ἱερέα",
+    "note": "First fragment of split noun.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 231,
+    "chapterLabel": "5",
+    "w": 10,
+    "surface": "ἀηίῳ",
+    "suggest": "ἀγγείῳ",
+    "note": "Corrupt noun before ὀστρακίνῳ.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 245,
+    "chapterLabel": "5",
+    "w": 17,
+    "surface": "ὧ",
+    "suggest": "ᾧ",
+    "note": "Dative relative pronoun requires iota subscript.",
+    "batchId": "004_b0001"
+  },
+  {
+    "sentenceId": 246,
+    "chapterLabel": "5",
+    "w": 9,
+    "surface": "ποι",
+    "suggest": "ποιήσει",
+    "note": "Truncated verb.",
+    "batchId": "004_b0001"
   }
 ]

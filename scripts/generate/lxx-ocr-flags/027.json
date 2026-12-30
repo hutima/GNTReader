@@ -142,5 +142,41 @@
     "suggest": "ἐγκαταλίμματα",
     "note": "Assimilation of ἐν- before κ.",
     "batchId": "027_b0003"
+  },
+  {
+    "sentenceId": 803,
+    "chapterLabel": "37",
+    "w": 6,
+    "surface": "ἐνπαιγμῶν",
+    "suggest": "ἐμπαιγμῶν",
+    "note": "Likely OCR substitution in the prefix.",
+    "batchId": "027_b0004"
+  },
+  {
+    "sentenceId": 806,
+    "chapterLabel": "37",
+    "w": 5,
+    "surface": "ἐνκατέλιπέν",
+    "suggest": "ἐγκατέλιπέν",
+    "note": "Expected nasal assimilation in ἐγκαταλείπω.",
+    "batchId": "027_b0004"
+  },
+  {
+    "sentenceId": 819,
+    "chapterLabel": "37",
+    "w": 2,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς",
+    "note": "Expected nasal assimilation in ἐγκαταλείπω.",
+    "batchId": "027_b0004"
+  },
+  {
+    "sentenceId": 871,
+    "chapterLabel": "39",
+    "w": 12,
+    "surface": "ἐνκατέλιπέν",
+    "suggest": "ἐγκατέλιπέν",
+    "note": "Expected nasal assimilation in ἐγκαταλείπω.",
+    "batchId": "027_b0004"
   }
 ]

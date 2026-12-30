@@ -1,0 +1,308 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "Παροιμιαι",
+    "suggest": "Παροιμίαι"
+  },
+  {
+    "sentenceId": 2,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Incorrect breathing.",
+    "w": 1,
+    "surface": "ἴνα",
+    "suggest": "ἵνα"
+  },
+  {
+    "sentenceId": 5,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Expected infinitive in this expression.",
+    "w": 1,
+    "surface": "εὐσεβέα",
+    "suggest": "εὐσεβεῖν"
+  },
+  {
+    "sentenceId": 7,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Extraneous final iota.",
+    "w": 12,
+    "surface": "τραχήλῳι",
+    "suggest": "τραχήλῳ"
+  },
+  {
+    "sentenceId": 13,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Duplicated final nu.",
+    "w": 13,
+    "surface": "παρανόμωνν",
+    "suggest": "παρανόμων"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Incorrect initial vowel.",
+    "w": 1,
+    "surface": "ηὗται",
+    "suggest": "αὗται"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Corrupted genitive plural.",
+    "w": 5,
+    "surface": "πάνταον",
+    "suggest": "πάντων"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Duplicated final nu.",
+    "w": 7,
+    "surface": "συντελούτωνν",
+    "suggest": "συντελούντων"
+  },
+  {
+    "sentenceId": 17,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Corrupted preposition before ἄκρων.",
+    "w": 1,
+    "surface": "ἐη᾿",
+    "suggest": "ἐπʼ"
+  },
+  {
+    "sentenceId": 17,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Corrupted verbal ending.",
+    "w": 25,
+    "surface": "αἰσχυνθήοἱ",
+    "suggest": "αἰσχυνθήσονται"
+  },
+  {
+    "sentenceId": 22,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Accent on long penult.",
+    "w": 5,
+    "surface": "θλίψις",
+    "suggest": "θλῖψις"
+  },
+  {
+    "sentenceId": 23,
+    "chapterLabel": "1",
+    "batchId": "029_b0000",
+    "note": "Incorrect breathing.",
+    "w": 1,
+    "surface": "ἕσται",
+    "suggest": "ἔσται"
+  },
+  {
+    "sentenceId": 32,
+    "chapterLabel": "2",
+    "batchId": "029_b0000",
+    "note": "Initial pi likely misread for tau in the apodosis.",
+    "w": 19,
+    "surface": "πότε",
+    "suggest": "τότε"
+  },
+  {
+    "sentenceId": 33,
+    "chapterLabel": "2",
+    "batchId": "029_b0000",
+    "note": "Omicron misread for sigma.",
+    "w": 11,
+    "surface": "αἴοθησις",
+    "suggest": "αἴσθησις"
+  },
+  {
+    "sentenceId": 45,
+    "chapterLabel": "3",
+    "batchId": "029_b0000",
+    "note": "Incorrect breathing placement.",
+    "w": 1,
+    "surface": "Υἰέ",
+    "suggest": "Υἱέ"
+  },
+  {
+    "sentenceId": 53,
+    "chapterLabel": "3",
+    "batchId": "029_b0000",
+    "note": "Merged article and noun.",
+    "w": 2,
+    "surface": "τὸκύριον",
+    "suggest": "τὸ κύριον"
+  },
+  {
+    "sentenceId": 56,
+    "chapterLabel": "3",
+    "batchId": "029_b0000",
+    "note": "Indicative form expected with Κύριος.",
+    "w": 3,
+    "surface": "ἀγαπῷ",
+    "suggest": "ἀγαπᾷ"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "3",
+    "batchId": "029_b0000",
+    "note": "Dative iota subscript missing.",
+    "w": 8,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "3",
+    "batchId": "029_b0000",
+    "note": "Expected feminine dative.",
+    "w": 9,
+    "surface": "δεξιῷ",
+    "suggest": "δεξιᾷ"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "3",
+    "batchId": "029_b0000",
+    "note": "Dative iota subscript missing.",
+    "w": 13,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "3",
+    "batchId": "029_b0000",
+    "note": "Expected feminine dative.",
+    "w": 14,
+    "surface": "ἀριστερῷ",
+    "suggest": "ἀριστερᾷ"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "3",
+    "batchId": "029_b0000",
+    "note": "Dative iota subscript missing.",
+    "w": 3,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 91,
+    "chapterLabel": "4",
+    "batchId": "029_b0000",
+    "note": "Nu likely misread for tau.",
+    "w": 19,
+    "surface": "ἡμένερος",
+    "suggest": "ἡμέτερος"
+  },
+  {
+    "sentenceId": 95,
+    "chapterLabel": "4",
+    "batchId": "029_b0000",
+    "note": "Extraneous alpha before omega.",
+    "w": 1,
+    "surface": "περιχαράκαωσον",
+    "suggest": "περιχαράκωσον"
+  },
+  {
+    "sentenceId": 102,
+    "chapterLabel": "4",
+    "batchId": "029_b0000",
+    "note": "Missing iota in verbal stem.",
+    "w": 1,
+    "surface": "ἐμββάζω",
+    "suggest": "ἐμβιβάζω"
+  },
+  {
+    "sentenceId": 103,
+    "chapterLabel": "4",
+    "batchId": "029_b0000",
+    "note": "Nasal assimilation in compound.",
+    "w": 5,
+    "surface": "συνκλεισθήσεταί",
+    "suggest": "συγκλεισθήσεταί"
+  },
+  {
+    "sentenceId": 108,
+    "chapterLabel": "4",
+    "batchId": "029_b0000",
+    "note": "Missing circumflex.",
+    "w": 8,
+    "surface": "ἐκει",
+    "suggest": "ἐκεῖ"
+  },
+  {
+    "sentenceId": 129,
+    "chapterLabel": "5",
+    "batchId": "029_b0000",
+    "note": "Corrupted contracted participle of χράομαι.",
+    "w": 8,
+    "surface": "χραομένους",
+    "suggest": "χρωμένους"
+  },
+  {
+    "sentenceId": 129,
+    "chapterLabel": "5",
+    "batchId": "029_b0000",
+    "note": "Incorrect accent and breathing.",
+    "w": 14,
+    "surface": "ἄδήν",
+    "suggest": "ᾅδην"
+  },
+  {
+    "sentenceId": 132,
+    "chapterLabel": "5",
+    "batchId": "029_b0000",
+    "note": "Acute accent normalization.",
+    "w": 5,
+    "surface": "ζωήν",
+    "suggest": "ζωήν"
+  },
+  {
+    "sentenceId": 144,
+    "chapterLabel": "5",
+    "batchId": "029_b0000",
+    "note": "Assimilation in σύν compound.",
+    "w": 25,
+    "surface": "συνπεριφερόμενος",
+    "suggest": "συμπεριφερόμενος"
+  },
+  {
+    "sentenceId": 148,
+    "chapterLabel": "5",
+    "batchId": "029_b0000",
+    "note": "Passive aorist suffix lacks theta.",
+    "w": 21,
+    "surface": "ἐξερίφη",
+    "suggest": "ἐξερίφθη"
+  },
+  {
+    "sentenceId": 156,
+    "chapterLabel": "6",
+    "batchId": "029_b0000",
+    "note": "Extraneous omicron in imperative.",
+    "w": 1,
+    "surface": "Ἴοθι",
+    "suggest": "Ἴθι"
+  },
+  {
+    "sentenceId": 163,
+    "chapterLabel": "6",
+    "batchId": "029_b0000",
+    "note": "Nasal assimilation in compound.",
+    "w": 2,
+    "surface": "ἐνπαραγίνεταί",
+    "suggest": "ἐμπαραγίνεταί"
+  }
+]
