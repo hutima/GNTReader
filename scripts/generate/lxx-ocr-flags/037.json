@@ -385,5 +385,176 @@
     "w": 2,
     "surface": "ἐκθλί",
     "suggest": "ἐκθλίψουσιν"
+  },
+  {
+    "sentenceId": 125,
+    "chapterLabel": "7",
+    "batchId": "037_b0001",
+    "note": "Initial rho misrecognized.",
+    "w": 19,
+    "surface": "όομφαίᾳ",
+    "suggest": "ῥομφαίᾳ"
+  },
+  {
+    "sentenceId": 126,
+    "chapterLabel": "7",
+    "batchId": "037_b0001",
+    "note": "Incorrect rough breathing.",
+    "w": 19,
+    "surface": "οἵκου",
+    "suggest": "οἴκου"
+  },
+  {
+    "sentenceId": 128,
+    "chapterLabel": "7",
+    "batchId": "037_b0001",
+    "note": "Initial rho misrecognized.",
+    "w": 6,
+    "surface": "όομφαίᾳ",
+    "suggest": "ῥομφαίᾳ"
+  },
+  {
+    "sentenceId": 136,
+    "chapterLabel": "8",
+    "batchId": "037_b0001",
+    "note": "Initial sigma apparently lost; second-person pronoun.",
+    "w": 4,
+    "surface": "οὺ",
+    "suggest": "σὺ"
+  },
+  {
+    "sentenceId": 147,
+    "chapterLabel": "8",
+    "batchId": "037_b0001",
+    "note": "Incorrect accent placement.",
+    "w": 18,
+    "surface": "Κύριου",
+    "suggest": "Κυρίου"
+  },
+  {
+    "sentenceId": 148,
+    "chapterLabel": "8",
+    "batchId": "037_b0001",
+    "note": "Eta misrecognized with breathing instead of accent.",
+    "w": 2,
+    "surface": "σαλευθἡσονται",
+    "suggest": "σαλευθήσονται"
+  },
+  {
+    "sentenceId": 148,
+    "chapterLabel": "8",
+    "batchId": "037_b0001",
+    "note": "Likely OCR corruption of the subjunctive of εὑρίσκω.",
+    "w": 19,
+    "surface": "εἰρωσιν",
+    "suggest": "εὕρωσιν"
+  },
+  {
+    "sentenceId": 149,
+    "chapterLabel": "8",
+    "batchId": "037_b0001",
+    "note": "Likely corruption of the place name Beersheba.",
+    "w": 34,
+    "surface": "δηρσάβεε",
+    "suggest": "Βηρσαβεέ"
+  },
+  {
+    "sentenceId": 151,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Extraneous accented eta.",
+    "w": 1,
+    "surface": "Εἶῇδον",
+    "suggest": "Εἶδον"
+  },
+  {
+    "sentenceId": 152,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Initial rho misrecognized.",
+    "w": 6,
+    "surface": "όομφαίᾳ",
+    "suggest": "ῥομφαίᾳ"
+  },
+  {
+    "sentenceId": 158,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Initial rho misrecognized.",
+    "w": 14,
+    "surface": "όομφαίᾳ",
+    "suggest": "ῥομφαίᾳ"
+  },
+  {
+    "sentenceId": 160,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Missing accent.",
+    "w": 3,
+    "surface": "Κυριος",
+    "suggest": "Κύριος"
+  },
+  {
+    "sentenceId": 161,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Latin-style accent substituted for rough breathing.",
+    "w": 1,
+    "surface": "ό",
+    "suggest": "ὁ"
+  },
+  {
+    "sentenceId": 162,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Initial pi misrecognized as iota.",
+    "w": 2,
+    "surface": "Ιαντοκράτωρ",
+    "suggest": "Παντοκράτωρ"
+  },
+  {
+    "sentenceId": 169,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Initial rho misrecognized.",
+    "w": 2,
+    "surface": "όομφαίᾳ",
+    "suggest": "ῥομφαίᾳ"
+  },
+  {
+    "sentenceId": 171,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Interjection vowel misrecognized.",
+    "w": 1,
+    "surface": "ἔδοὺ",
+    "suggest": "ἰδοὺ"
+  },
+  {
+    "sentenceId": 172,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Nu misrecognized as upsilon.",
+    "w": 21,
+    "surface": "οἶυον",
+    "suggest": "οἶνον"
+  },
+  {
+    "sentenceId": 172,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Initial alpha misrecognized.",
+    "w": 22,
+    "surface": "οὐτῶν",
+    "suggest": "αὐτῶν"
+  },
+  {
+    "sentenceId": 173,
+    "chapterLabel": "9",
+    "batchId": "037_b0001",
+    "note": "Misrecognized letters in παντοκράτωρ.",
+    "w": 24,
+    "surface": "παντοκοάταωρ",
+    "suggest": "παντοκράτωρ"
   }
 ]

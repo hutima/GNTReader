@@ -1,0 +1,281 @@
+[
+  {
+    "sentenceId": 3,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing dative iota subscript.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 3,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "Ἅννα",
+    "suggest": "Ἅννᾳ",
+    "note": "Dative required by the naming construction.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 7,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "κὰγ",
+    "suggest": "καὶ ἔδωκεν",
+    "note": "Corrupt conjunction, likely καὶ with crasis from καὶ ἔδωκεν.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 13,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "Ιδοὺ",
+    "suggest": "Ἰδοὺ",
+    "note": "Missing breathing on the initial iota.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "w": 5,
+    "surface": "ἐσθ’",
+    "suggest": "ἐσθίεις",
+    "note": "Word appears truncated and split across words 5–7.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "ἴε",
+    "suggest": "ἐσθίεις",
+    "note": "Fragment of the preceding verb.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "ἲς",
+    "suggest": "ἐσθίεις",
+    "note": "Fragment of the preceding verb.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 25,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "Ηλεί",
+    "suggest": "Ἠλεί",
+    "note": "Missing initial breathing.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 29,
+    "chapterLabel": "1",
+    "w": 8,
+    "surface": "λοίμην",
+    "suggest": "λοιμήν",
+    "note": "Accent misplaced on the nominative-looking OCR form; accusative λοιμήν is required.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 38,
+    "chapterLabel": "1",
+    "w": 13,
+    "surface": "Σηλὼμτὴν",
+    "suggest": "Σηλώμ τὴν",
+    "note": "Place name and article merged.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 58,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "ετεκεν",
+    "suggest": "ἔτεκεν",
+    "note": "Missing breathing and accent.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 58,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "ἔπτα",
+    "suggest": "ἑπτά",
+    "note": "Incorrect breathing and accent in the numeral seven.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "w": 1,
+    "surface": "ἁλλ’",
+    "suggest": "ἀλλ’",
+    "note": "Incorrect rough breathing on ἀλλά.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 72,
+    "chapterLabel": "2",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 79,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "λήμψομ",
+    "suggest": "λήμψομαι",
+    "note": "Incomplete future middle verb form.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 80,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "ἢν",
+    "suggest": "ἦν",
+    "note": "Incorrect accent for the imperfect of εἰμί.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 87,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "Ινα",
+    "suggest": "ἵνα",
+    "note": "Missing breathing and accent.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 88,
+    "chapterLabel": "2",
+    "w": 14,
+    "surface": "δουλεύει",
+    "suggest": "δουλεύειν",
+    "note": "Infinitive requires final nu after τοῦ μή.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 92,
+    "chapterLabel": "2",
+    "w": 7,
+    "surface": "ἀγαθὸν",
+    "suggest": "ἀγαθὸς",
+    "note": "Nominative adjective expected with Samuel as subject.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 94,
+    "chapterLabel": "2",
+    "w": 20,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 100,
+    "chapterLabel": "2",
+    "w": 17,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Expected future of εἰμί in οὐκ ἔσται.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 103,
+    "chapterLabel": "2",
+    "w": 14,
+    "surface": "οφνεὶ",
+    "suggest": "Οφνεὶ",
+    "note": "Proper name requires initial capitalization.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "3",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized in conjunction.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "3",
+    "w": 20,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized in conjunction.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 110,
+    "chapterLabel": "3",
+    "w": 16,
+    "surface": "κί’",
+    "suggest": "κιβωτὸς",
+    "note": "Apparently truncated noun in the phrase ἡ κιβωτὸς τοῦ θεοῦ.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 110,
+    "chapterLabel": "3",
+    "w": 17,
+    "surface": "του",
+    "suggest": "τοῦ",
+    "note": "Missing circumflex.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 112,
+    "chapterLabel": "3",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized in conjunction.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 118,
+    "chapterLabel": "3",
+    "w": 12,
+    "surface": "κέ",
+    "suggest": "κέκληκάς",
+    "note": "Duplicated initial syllable before κέκληκάς.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 123,
+    "chapterLabel": "3",
+    "w": 3,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognized in conjunction.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 132,
+    "chapterLabel": "3",
+    "w": 1,
+    "surface": "ἢν",
+    "suggest": "ᾗ",
+    "note": "Likely corrupt relative temporal expression ᾗ ἡμέρᾳ.",
+    "batchId": "011_b0000"
+  },
+  {
+    "sentenceId": 133,
+    "chapterLabel": "3",
+    "w": 16,
+    "surface": "κω",
+    "suggest": "καὶ",
+    "note": "Corrupt conjunction before υἱοὶ αὐτοῦ.",
+    "batchId": "011_b0000"
+  }
+]

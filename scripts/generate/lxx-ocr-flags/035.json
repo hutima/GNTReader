@@ -61,5 +61,23 @@
     "suggest": "ἐπιστροφήν",
     "note": "Missing breathing and accent.",
     "batchId": "035_b0001"
+  },
+  {
+    "sentenceId": 326,
+    "chapterLabel": "17",
+    "w": 7,
+    "surface": "ὑπερηφανία",
+    "suggest": "ὑπερηφανίᾳ",
+    "note": "Dative after ἐν requires iota subscript.",
+    "batchId": "035_b0002"
+  },
+  {
+    "sentenceId": 344,
+    "chapterLabel": "17",
+    "w": 27,
+    "surface": "οδ",
+    "suggest": "ὃ δὲ",
+    "note": "Latin-like unaccented sequence appears corrupt; precise restoration uncertain.",
+    "batchId": "035_b0002"
   }
 ]
