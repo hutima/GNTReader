@@ -30,6 +30,10 @@ for a in sys.argv[1:]:
                 pos in ('noun', 'article', 'preposition', 'conjunction', 'propernoun') and verbal
             ):
                 hint.append(f"CHECK {q['surface']}[{y}] ({pos})")
+            if pos == 'article' and j + 1 < len(W) and W[j + 1].get('pos') in (
+                'noun', 'propernoun', 'adjective'
+            ) and y != t[j + 1]:
+                hint.append(f"CHECK {q['surface']} {W[j + 1]['surface']} (article)")
             if k(q) in('τις','τι') and y==c+'s' and not {'v','p'}&set(r) and len(r)>1: hint.append('QUESTION WORD IS p')
             if k(q)=='ονομα' and y==c+'s' and not {'v','p'}&set(r) and len(r)>2: hint.append('THE NAME IS p')
         bad+=hint[:4]

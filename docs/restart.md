@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T14:19Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T14:22Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -145,11 +145,12 @@ Updated 2026-12-30T14:19Z. Maximum 3 simultaneous workers; nested subagents disa
 | Fixes wave7 | `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035` | **Done** (2026-12-30) | Odes to Psalms of Solomon corrected against Wong; Wisdom 3:5-3:17 restored; misread full stops repaired before tagging |
 | Base text wave8 | `042`, `043`, `044`, `046`, `047`, `048`, `049`, `050`, `051`, `052`, `053`, `054`, `055`, `056`, `057`, `058`, `059` | **Done** (2026-12-30) | Corrected all 17 remaining base texts, regenerated morphology and glosses, and checked verse boundaries. Syntax pending. |
 | Syntax wave9 | `042`, `043`, `044`, `047`, `052`, `058`, `059` | **Done** (2026-12-30) | Compiled seven books with no fallbacks. Checked verbal tag alignment against morphology and reviewed lint flags. |
+| Syntax wave10 | `054`, `055` | **Done** (2026-12-30) | Compiled both versions of Susanna with zero fallbacks. Checked article and verb alignment. |
 | 1. Remaining compiled-book fixes | none | **Done** | Resolved on disk, awaiting apply: none |
 | 2. Remaining base text, morphology, glosses | none | **Done** | Must ship before step 3 |
-| 3. Remaining syntax tagging | `046`, `048`, `049`, `050`, `051`, `053`, `054`, `055`, `056`, `057` | **Pending** | `batch_words=2200` |
+| 3. Remaining syntax tagging | `046`, `048`, `049`, `050`, `051`, `053`, `056`, `057` | **Pending** | `batch_words=2200` |
 
-- **Totals:** 47/57 books compiled, **483,404** words.
+- **Totals:** 49/57 books compiled, **485,426** words.
 - **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **10,931,762** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
 <!-- swete-ledger:end -->
 - **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
@@ -207,8 +208,8 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
    Work in flight is in `.generate-cache/`, on this Mac only (not in git). Never delete it. Never run `resume_luna.py`.
 
 ## State (2026-12-30; wave.py status is authoritative)
-- Waves through wave9 shipped. All 57 base texts ready. Syntax compiled for 47/57 books.
-- Syntax remaining: 046 048 049 050 051 053 054 055 056 057. Check tag-work and status first. Reuse prepared prompts and validate any saved answers before assigning work.
+- Waves through wave10 shipped. All 57 base texts ready. Syntax compiled for 49/57 books.
+- Syntax remaining: 046 048 049 050 051 053 056 057. Check tag-work and status first. Reuse prepared prompts and validate any saved answers before assigning work.
 - Step B complete. Do not repeat review, base application or regeneration. Keep the 323 shipped-book patches deferred.
 - For new books tag_compare.py checks against wave8 with no old tags. Link each answered file into swete-wave-backup/wave8/work for comparison. Read morphology warnings from tag_lint.py and check the word alignment.
 

@@ -7325,7 +7325,7 @@
     ],
     "token_cap": null,
     "tokens_spent": 30406955,
-    "status": "47/57 books compiled (483,404 words). Next: (1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for 046, 048, 049, 050, 051, 053, 054, 055, 056, 057",
+    "status": "49/57 books compiled (485,426 words). Next: (1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for 046, 048, 049, 050, 051, 053, 056, 057",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -7333,7 +7333,7 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-30T14:19Z",
+    "updated_utc": "2026-12-30T14:22Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
       "swete": "See swete.next and swete.waves."
@@ -8626,10 +8626,24 @@
       "ocr_review": "flagged",
       "words": 761,
       "batches": 1
+    },
+    {
+      "work": "054",
+      "name": "Susanna (Old Greek)",
+      "ocr_review": "flagged",
+      "words": 888,
+      "batches": 1
+    },
+    {
+      "work": "055",
+      "name": "Susanna (Theodotion)",
+      "ocr_review": "flagged",
+      "words": 1134,
+      "batches": 1
     }
   ],
   "partial_works": {},
-  "pending_works_count": 10,
+  "pending_works_count": 8,
   "restart_waves": [
     {
       "works": [
@@ -8896,7 +8910,7 @@
       }
     },
     "comparison": "012 (23:30) and 027 (118:28-35 + relabels 118:131/118:133) inserted, regenerated, selectively retagged (1+12 sentences, 1111+3310 reused), repacked, compiled and verified (40/57 compiled, 472,745 words). Ruth 1:2 complete, 3 repairs including Μωὰβ, regenerated and retagged S3/S4 only, 143 unchanged. 40/57 compiled, 472,653 words. First audit cached in .generate-cache/lxx-syntax/swete-audit. All 57 works examined. 29,739 unique labels, 27,775 Wong matches across 57 works, 2,390 Jasinski matches across 18. 1839 unaligned, 3 duplicate labels in 030. 881 matching proposals before filtering typography and validating. 1729 Wong insertion spans, 31 initially flagged labels, now narrowed to 8 spans (23 labels) with possible missing verses, not confirmed losses. Joel 36 prior pairs corroborated, 2 overlapping forms confirmed in print p. 39. All 38 applied with additional comparator repairs. Retag backlog 013 (106) and 014 (187). Confirmed XML label gaps in Psalm 118:28–35 and 2 Kingdoms 23:30. Bible Hub supersedes printed gap at 012 23:30. Luna verified insertion before existing 31, omit internal [31] from tokens. Vol II p.377 confirms eight missing Psalm verses. Reordered 004/006 and 057 3:77 present. Regenerated works — 039 (67 pairs), 040 (17 pairs), 045 (38 pairs). Use pinned Wong as primary comparator and Jasinski where available. Skip routine Bible Hub checks, PDF scans and separate OCR reviews. Delegate checks to Luna. Apply supported repairs before tagging. Bible Hub checks covered six target references across six pages, not full collation. Haggai 2:1 date spans a different boundary in Bible Hub. Preserve reader numbering. Joel had three fallback sentences. All three new books passed tests. Local insert.py and target.py are unrun drafts. Review first, including source attribution, actual HTML reftext markers and tests. Keep insertions pending until validated.",
-    "next": "(1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for 046, 048, 049, 050, 051, 053, 054, 055, 056, 057",
+    "next": "(1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for 046, 048, 049, 050, 051, 053, 056, 057",
     "ruth": {
       "batchId": "010_swete_s3_s4",
       "work": "010",
@@ -9805,6 +9819,26 @@
           },
           "059": {
             "words": 761,
+            "batches": 1
+          }
+        }
+      },
+      {
+        "wave": "wave10",
+        "kind": "syntax",
+        "works": [
+          "054",
+          "055"
+        ],
+        "note": "Compiled both versions of Susanna with zero fallbacks. Checked article and verb alignment.",
+        "completed_utc": "2026-12-30T14:22Z",
+        "stats": {
+          "054": {
+            "words": 888,
+            "batches": 1
+          },
+          "055": {
+            "words": 1134,
             "batches": 1
           }
         }
