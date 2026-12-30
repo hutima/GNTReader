@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-30 (LXX syntax 37/57 books compiled / 78.5% corpus; next 039_b0000, 040_b0000)
+Last updated: 2026-12-30 (LXX syntax 37/57 books compiled / 78.5% corpus; Swete comparison before 039_b0000)
 
 ## What this project is
 
@@ -80,7 +80,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `src/io/lxx.ts`, `src/io/sources.ts`, `src/domain/schema.ts` — parallel lazy loading of `public/lxx-syntax/<work>.json` (`LXX_TOKENIZATION_REVISION = 'lxx-syntax-2'`, `'lxx-syntax-1'` and `'lxx-corpus-2'` retained for offline upgrades) + `lxxExtraSyntax` so even un-lemmatized Swete words participate in clause highlighting.
   - `src/sw.ts` (`CORPUS_CACHE = 'corpus-v11'`), `vite.config.ts` (`lxx-syntax/**` in `globIgnores`) — runtime-cached on demand, never precached.
   - `src/ui/VerseView.tsx` & `src/ui/DetailPanel.tsx` & `src/ui/syntax.ts` — colored tap-to-highlight clause tinting (`.syn-*`, identical to GNT / Hebrew OT) and `Automated · provisional` provenance label in `DetailPanel`.
-- **Completed & compiled books (`public/lxx-syntax/*.json` — 25 of 57 works, 360,800 words, 193 batches, 89.3% roled):**
+- **Completed & compiled books (`public/lxx-syntax/*.json` — historical subset, see progress JSON for all 37 compiled works):**
   - `001` Genesis (32,211 words, 17 batches, 265,033 bytes, 88.5% roled, 965 OCR flags, 965 reviewed)
   - `002` Exodus (24,390 words, 12 batches, 199,677 bytes, 89.7% roled, 663 OCR flags, 663 reviewed)
   - `003` Leviticus (18,906 words, 10 batches, 151,356 bytes, 90.2% roled, 308 OCR flags, 308 reviewed)
@@ -88,7 +88,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
   - `005` Deuteronomy (22,303 words, 11 batches, 180,452 bytes, 91.0% roled, 0 OCR flags)
   - `006` Joshua (14,601 words, 7 batches, 116,364 bytes, 91.1% roled, 0 OCR flags)
   - `008` Judges (Alexandrinus) (15,547 words, 9 batches, 121,559 bytes, 87.2% roled, 0 OCR flags)
-  - `010` Ruth (2,027 words, 4 batches, 15,161 bytes, 86.3% roled, 0 OCR flags)
+  - `010` Ruth (2,028 words, 4 batches, 15,162 bytes, 86.3% roled, 63 current OCR flags)
   - `011` 1 Kingdoms (19,697 words, 10 batches, 156,638 bytes, 86.6% roled, 0 OCR flags)
   - `012` 2 Kingdoms (17,659 words, 10 batches, 138,779 bytes, 88.0% roled, 0 OCR flags)
   - `013` 3 Kingdoms (20,230 words, 11 batches, 159,881 bytes, 88.9% roled, 1,025 OCR flags, 1,025 reviewed)
@@ -128,13 +128,12 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-30T03:26:22+00:00 by codex-66947-0eded0. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
-
-| Orchestrator | Worker | Task | Batch | Started (UTC) | Status |
-| --- | --- | --- | --- | --- | --- |
-| — | — | — | — | — | No active assignments |
-
-**Workflow** From 024 onward, screen the extracted Greek, triage and review flags, validate correction candidates, regenerate affected morphology and glosses, and re-extract before syntax tagging. One worker handles older OCR. Never overwrite cached syntax or reassign a live claim.
+Updated 2026-12-30T03:35:35+00:00. Supervisor codex-77287-7dbe79. Check processes, supervisor.lock, claims, local results and progress before dispatch. Maximum three Luna CLI workers. Never restart resume_luna.py unchanged.
+Active assignments — swete-audit, swete-inventory, swete-joel.
+Returns — engine 187275, source 1102091, validation 1510838, align 340154, wong 603554, morphology 14604, Tag_010_swete_s3_s4 15851. Cumulative Luna tokens 25,209,545.
+Ruth 1:2 repaired Κελαιών, ἤλθοσαν and omitted Μωὰβ. Regenerated morphology/glosses/extraction. Retagged S3/S4, retained 143 sentences in 4 pilot chunks. 37/57 compiled, 469,676 words. 57 exports, 030 has 3 duplicate labels. Jasinski and Wong cached. Whole-verse gaps under review.
+Next — Run retrospective source comparison for all works before further tagging. Reconcile Joel 38 pending pairs. Use agents for unresolved OCR only when comparison yields nothing.
+Local coordinator and results in /Users/hutima/Documents/Codex/2026-12-29/continue-the-lxx-swete-transcription-correction/work. Reconcile any interrupted claims with events and outputs first.
 
 ### Last session (2026-12-29, Codex)
 - `gpt-6-luna` via Codex CLI. Cumulative usage over 151 slices including any in-progress retries = **21,435,178** tokens (no session cap). 177 retries, 64 fallbacks, 7445 new OCR flags.
@@ -171,7 +170,7 @@ Updated 2026-12-30T03:26:22+00:00 by codex-66947-0eded0. Check local claims in `
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **Current or next by lane** syntax-1 waiting for OCR 039, ocr-first prepare 039, ocr-catchup 011_ocr_b0000. Check claims first.
+- See active Swete assignments above for current tasks.
 - **Pending correction application** Candidate verses by work, excluding already applied sets — 001 (585), 002 (368), 003 (198), 004 (326), 005 (269), 006 (180), 008 (170), 010 (31), 015 (249), 016 (221), 017 (54), 018 (53), 019 (51), 020 (78), 021 (23), 022 (2), 023 (109), 024 (7), 025 (4), 026 (10), 027 (46), 028 (1), 029 (1), 032 (22), 033 (6), 034 (24), 035 (5), 036 (1), 037 (4), 039 (28). Retagging is tracked separately below.
 - **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4, 027 17/17, 028 3/3, 029 6/6, 030 3/3, 031 1/1, 032 7/7, 033 4/4, 034 9/9, 035 3/3, 036 2/2, 037 2/2, 038 2/2, 039 1/1. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied), 027 (308 applied), 028 (64 applied), 029 (43 applied), 030 (1 applied), 031 (39 applied), 032 (319 applied), 033 (161 applied), 034 (297 applied), 035 (163 applied), 036 (20 applied), 037 (59 applied), 038 (46 applied). Older scans 001 17/17, 002 12/12, 003 10/10, 004 13/13, 005 11/11, 006 7/7, 008 9/9, 010 4/4, 011 10/10. Unscanned older works 012, 041. Check active claims before assigning the next missing batch.
 - **Partial** none. Resume 039_b0000, 040_b0000. A fresh clone starts partial books at b0000.
@@ -186,7 +185,7 @@ Copy and paste the block below into any AI agent session to resume cleanly from 
 ````markdown
 Resume LXX syntax tagging for `hutima/GNTReader` (`/Users/hutima/.gemini/antigravity/scratch/GNTReader`, branch `main`).
 
-Act as orchestrator, be ready for a surprise token budget end, and orchestrate one tagging agent and two OCR agents, including one assigned to backlog.
+Resolve Swete text before syntax. See active assignments above.
 
 ## 1. Read First (do not re-explore the whole repo)
 Read only these four files before taking action:
@@ -196,13 +195,14 @@ Read only these four files before taking action:
 - `scripts/generate/lxx-syntax-workflow.py`
 
 ## 2. Session and worker rules
-Paused after slice 151. No workers or claims. Compare Swete texts for omissions before resuming syntax. Do not launch the old supervisor unchanged.
-Use local verse and word alignment first, including missing spans and whole verses. Use [Bible Hub Swete](https://www.biblehub.com/sepd/ruth/1.htm) and [Jasinski’s edited First1KGreek](https://sleeptillseven.github.io/LXX-Swete/) as comparators. Record source coverage, provenance and conflicts. Send only unresolved differences with short Greek context and morphology to reviewers. Verify disagreements against print. Test Ruth 1:2 first. Both comparators support Κελαιών, ἤλθοσαν and ἀγρὸν Μωὰβ. The original uncertain suggestion for 010_S3_w14 misses the name. Repair and retag S3–4 are still pending. Keep all existing checkpoints.
-No session cap once resumed. Cumulative Luna spend 21,435,178. Current or next assignments — syntax-1 waiting for OCR 039, ocr-first prepare 039, ocr-catchup 011_ocr_b0000.
-Inspect claims, cached chunks, scan stats and live processes before resuming. Local supervisor at /Users/hutima/Documents/Codex/2026-12-29/continue-lxx-syntax-tagging-and-or/work/resume_luna.py uses the adjacent scan receipts and an exclusive supervisor.lock. Run from repo root only when idle. Never duplicate active or complete work.
-Use up to three gpt-6-luna Codex CLI workers, one per lane. Supply inline Greek and morphology, unchanged workflow instructions and structured JSON with no tools. Preserve 2,200-word packing, validation, targeted retries and fallback. Retrospective scans of Ruth and Jonah follow the original four and two pilot chunks respectively.
-From 024 onward scan, triage, review, validate and apply corrections, regenerate morphology, glosses and extraction before tagging. Preserve prior chunks and review additional flags. Continue older OCR in order. Track application and retagging separately.
-Use aligned verses from the pinned Jasinski texts/DONE cache as supplementary OCR review data. Shared transcription ancestry means disagreements still need checking against print. Preserve attribution and CC BY-SA 4.0.
+Updated 2026-12-30T03:35:35+00:00. Supervisor codex-77287-7dbe79. Check processes, supervisor.lock, claims, local results and progress before dispatch. Maximum three Luna CLI workers. Never restart resume_luna.py unchanged.
+Active assignments — swete-audit, swete-inventory, swete-joel.
+Returns — engine 187275, source 1102091, validation 1510838, align 340154, wong 603554, morphology 14604, Tag_010_swete_s3_s4 15851. Cumulative Luna tokens 25,209,545.
+Ruth 1:2 repaired Κελαιών, ἤλθοσαν and omitted Μωὰβ. Regenerated morphology/glosses/extraction. Retagged S3/S4, retained 143 sentences in 4 pilot chunks. 37/57 compiled, 469,676 words. 57 exports, 030 has 3 duplicate labels. Jasinski and Wong cached. Whole-verse gaps under review.
+Next — Run retrospective source comparison for all works before further tagging. Reconcile Joel 38 pending pairs. Use agents for unresolved OCR only when comparison yields nothing.
+Local coordinator and results in /Users/hutima/Documents/Codex/2026-12-29/continue-the-lxx-swete-transcription-correction/work. Reconcile any interrupted claims with events and outputs first.
+Run `node --import tsx scripts/generate/swete-export.ts` from repo root to export all reader texts. See `scripts/generate/swete-sources.md` and `swete-wong.md` for pinned source identity and access. Verify with `SWETE_REPO=$PWD GNTREADER_ROOT=$PWD python3 -B -m unittest discover -s scripts/generate -p 'test_swete*.py'`. Compare all works, including previously corrected ones. Preserve order and quarantine ambiguous labels. Check print for disputes. Skip speculative OCR reviews when comparison answers the question.
+Use the unchanged syntax workflow prompts, inline Greek and morphology, structured tool-free Luna output, 2,200-word batches, targeted retry and fallback. Preserve historical 010 and 041 pilot chunk boundaries. Back up affected inputs before changes. Apply validated corrections sequentially, regenerate book morphology, full gloss index and book extraction, and match complete sentence words with `swete_retag.py`. Validate replacements before compile. Ruth backups are under `.generate-cache/lxx-syntax/swete-backup/010`. The historical 010_S3_w14 review was superseded by the source-backed repair. Pending prior reviews and the 013/014 retag queues remain separate.
 Refresh this guide and progress JSON on every return. Aggregate flags and verify, commit and push each slice. Exclude cache, tsbuildinfo and unrelated files.
 
 ## 3. Execution Steps

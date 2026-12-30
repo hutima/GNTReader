@@ -1,0 +1,32 @@
+import json
+import os
+from pathlib import Path
+import unittest
+
+from swete_consensus import propose
+from swete_sources import load
+
+
+class ConsensusTests(unittest.TestCase):
+    @unittest.skipUnless(os.environ.get('SWETE_REPO'), 'requires pinned local reader exports')
+    def test_real_ruth(self):
+        root = Path(os.environ['SWETE_REPO'])
+        export = json.loads((root / '.generate-cache/lxx-syntax/swete/010.json').read_text())
+        check = json.loads(Path(__file__).with_name('swete-evidence.json').read_text())
+        witness = load(root)['010']
+        baseline = dict(export, base=export['original'], protectedVerses=[])
+        repairs = propose(baseline, witness, check)
+        self.assertEqual(list(repairs), ['1:2'])
+        self.assertEqual(len(repairs['1:2']), 3)
+        text = baseline['base']['1:2']
+        for before, after in repairs['1:2']:
+            self.assertEqual(text.count(before), 1)
+            text = text.replace(before, after, 1)
+        self.assertIn('Μααλὼν καὶ Κελαιών', text)
+        self.assertIn('ἤλθοσαν εἰς ἀγρὸν Μωὰβ καὶ ἦσαν ἐκεῖ', text)
+        self.assertEqual(text, export['base']['1:2'])
+        self.assertEqual(propose(export, witness, check), {})
+        with self.assertRaises(ValueError):
+            propose(dict(baseline, protectedVerses=['1:2']), witness, check)
+        with self.assertRaises(ValueError):
+            propose(baseline, {'1:2': witness['1:2'].replace('Κελαιών', 'ἦσαν')}, check)

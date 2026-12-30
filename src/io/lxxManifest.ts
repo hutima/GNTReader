@@ -194,7 +194,16 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
   entry({
     work: '010', name: 'Ruth', abbr: 'Ruth', annotations: 'ruth', state: 'staged', holdback: true,
     note: 'Validation holdback (narrative). Accessible in reader (partially reviewed).',
-    reader: { bookNum: 8, chapters: 4 },
+    reader: {
+      bookNum: 8, chapters: 4, morphologyRevision: 1,
+      textCorrections: {
+        '1:2': [
+          ["ἀγρὸν καὶ", "ἀγρὸν Μωὰβ καὶ"],
+          ["καὶ ἥλθοσαν εἰς", "καὶ ἤλθοσαν εἰς"],
+          ["καὶ ών, ᾿Εφραθαῖοι", "καὶ Κελαιών, ᾿Εφραθαῖοι"],
+        ],
+      },
+    },
   }),
   entry({ work: '011', name: '1 Kingdoms', abbr: '1Kgd', annotations: '1-samuel', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 9, chapters: 31, title: { name: '1 Kingdoms', abbr: '1Kgd' } } }),
   entry({ work: '012', name: '2 Kingdoms', abbr: '2Kgd', annotations: '2-samuel', state: 'staged', note: 'Accessible in reader (partially reviewed).', reader: { bookNum: 10, chapters: 24, title: { name: '2 Kingdoms', abbr: '2Kgd' } } }),

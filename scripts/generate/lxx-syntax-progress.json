@@ -122,9 +122,9 @@
     },
     "session_2026_12_29_luna": {
       "words": 225797,
-      "total_tokens": 21435178,
-      "input_tokens": 19720205,
-      "output_tokens": 1620444,
+      "total_tokens": 25209545,
+      "input_tokens": 23463258,
+      "output_tokens": 1651758,
       "unclassified": 94529,
       "retries": 177,
       "fallbacks": 64,
@@ -7235,24 +7235,50 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 21435178,
-    "status": "Paused after slice 151. No workers or claims. Compare Swete texts for omissions before resuming syntax. Do not launch the old supervisor unchanged. Uncapped session, slice 151 (2 worker results recorded). Partial: none. Unstarted: 20. Next: 039_b0000, 040_b0000.",
+    "tokens_spent": 25209545,
+    "status": "Swete comparison",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
       "ocr": 2
     },
-    "active_workers": [],
-    "orchestrator": "codex-66947-0eded0",
-    "updated_utc": "2026-12-30T03:26:22+00:00",
-    "stage": "Paused for verse comparison before syntax",
+    "active_workers": [
+      {
+        "worker": "audit",
+        "task": "Implement swete_audit.py and test_swete_audit.py full retrospective machine-readable report driver for all 57 .generate-cache/lxx-syntax/swete/NNN.json reader exports (base,duplicates,protectedVerses). Use swete_sources._read(root) for all 18 Jasinski (verse dict,issues), swete_inventory.load(root) for Wong dict work -> verse map in source order (being implemented, mock it or use partial for tests), swete_align.align(base,witness) from ../align for high confidence mappings. Record original mapping, unaligned gaps BOTH sides incl possible missing verses between anchors, typography vs substantive token-level edits incl omitted words, two-source consensus proposals preserving exact context and protected readings, classification and summary by work. No application, GPL Wong local only. Use normalized NFC tokens incl detached breathing and Greek punctuation. Efficient deterministic output to .generate-cache/lxx-syntax/swete-audit (separate dir). Provide run CLI. No large tool outputs.",
+        "batch": "swete-audit",
+        "owner": "codex-77287-7dbe79",
+        "started": "2026-12-30T03:35:35+00:00",
+        "status": "running",
+        "model": "gpt-6-luna"
+      },
+      {
+        "worker": "inventory",
+        "task": "Implement swete_inventory.py and test_swete_inventory.py for ALL 57 reader books. Use swete_wong._witness(root) returning ((bookCode,verseLabel)->text dict, ambiguous full label set) from ../wong/scripts/generate/swete_wong.py, pinned reader exports under .generate-cache/lxx-syntax/swete/NNN.json field base, inspect manifest and verify edition via Greek similarity. Provide function load(root) -> dict work -> dict original witness label -> diplomatic text IN ORIGINAL FILE ORDER, all compatible readers incl partials, alternate recensions never substituted. Do not filter for shared labels or protected verses. Document crosswalk, withheld/absent works and why. Test actual coverage, concise outputs.",
+        "batch": "swete-inventory",
+        "owner": "codex-77287-7dbe79",
+        "started": "2026-12-30T03:35:35+00:00",
+        "status": "running",
+        "model": "gpt-6-luna"
+      },
+      {
+        "worker": "joel",
+        "task": "Implement swete_review.py and test_swete_review.py to validate prior reviewed correction pairs sequentially against .generate-cache/lxx-syntax/swete/NNN.json base current reader and aligned Jasinski and Wong witness text. Run for Joel 039 and Ruth 010 from .generate-cache/lxx-syntax/ocr-review/NNN-corrections.json, swete_sources.load(root), swete_wong.load(root) in ../wong/scripts/generate. Detect ambiguous/stale/witness disagreements and remaining omissions, no automatic application. Produce reusable validated candidate data with provenance. Summarize exact results. Keep tool output minimal.",
+        "batch": "swete-joel",
+        "owner": "codex-77287-7dbe79",
+        "started": "2026-12-30T03:35:35+00:00",
+        "status": "running",
+        "model": "gpt-6-luna"
+      }
+    ],
+    "orchestrator": "codex-77287-7dbe79",
+    "updated_utc": "2026-12-30T03:35:35+00:00",
+    "stage": "Swete",
     "next_batches": {
-      "syntax-1": "waiting for OCR 039",
-      "ocr-first": "prepare 039",
-      "ocr-catchup": "011_ocr_b0000"
+      "swete": "Run retrospective source comparison for all works before further tagging. Reconcile Joel 38 pending pairs. Use agents for unresolved OCR only when comparison yields nothing."
     },
-    "in_progress_tokens": {},
-    "paused": true
+    "in_progress_tokens": 0,
+    "paused": false
   },
   "ocr_review": {
     "tokens_spent": 11860598,
@@ -7294,7 +7320,7 @@
       "039"
     ],
     "flags_reviewed": 9127,
-    "corrections_applied": 2353,
+    "corrections_applied": 2356,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
     "remaining_unreviewed_flags": {
@@ -8173,7 +8199,7 @@
     },
     "comparison_priority": {
       "010 1:2": {
-        "status": "pending validation, application and retagging of S3 and S4",
+        "status": "applied, regenerated, S3 and S4 retagged, compiled",
         "flag": "010_S3_w14",
         "readings": [
           "Κελαιών",
@@ -8240,7 +8266,7 @@
     {
       "work": "010",
       "name": "Ruth",
-      "words": 2027,
+      "words": 2028,
       "batches": 4,
       "ocr_review": "reviewed"
     },
@@ -8507,5 +8533,82 @@
       "est_batches": 15,
       "est_words": 23867
     }
-  ]
+  ],
+  "swete": {
+    "returns": {
+      "engine": {
+        "input_tokens": 183654,
+        "cached_input_tokens": 162922,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3621,
+        "reasoning_output_tokens": 315,
+        "total_tokens": 187275,
+        "exit": 0
+      },
+      "source": {
+        "input_tokens": 1095333,
+        "cached_input_tokens": 1011319,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6758,
+        "reasoning_output_tokens": 1391,
+        "total_tokens": 1102091,
+        "exit": 0
+      },
+      "validation": {
+        "input_tokens": 1501347,
+        "cached_input_tokens": 1441714,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 9491,
+        "reasoning_output_tokens": 2084,
+        "total_tokens": 1510838,
+        "exit": 0
+      },
+      "align": {
+        "input_tokens": 336377,
+        "cached_input_tokens": 315128,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3777,
+        "reasoning_output_tokens": 391,
+        "total_tokens": 340154,
+        "exit": 0
+      },
+      "wong": {
+        "input_tokens": 596236,
+        "cached_input_tokens": 563191,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7318,
+        "reasoning_output_tokens": 1283,
+        "total_tokens": 603554,
+        "exit": 0
+      },
+      "morphology": {
+        "input_tokens": 14456,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 148,
+        "reasoning_output_tokens": 25,
+        "total_tokens": 14604
+      },
+      "Tag_010_swete_s3_s4": {
+        "input_tokens": 15650,
+        "cached_input_tokens": 5376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 201,
+        "reasoning_output_tokens": 87,
+        "total_tokens": 15851
+      }
+    },
+    "comparison": "Ruth 1:2 repaired Κελαιών, ἤλθοσαν and omitted Μωὰβ. Regenerated morphology/glosses/extraction. Retagged S3/S4, retained 143 sentences in 4 pilot chunks. 37/57 compiled, 469,676 words. 57 exports, 030 has 3 duplicate labels. Jasinski and Wong cached. Whole-verse gaps under review.",
+    "next": "Run retrospective source comparison for all works before further tagging. Reconcile Joel 38 pending pairs. Use agents for unresolved OCR only when comparison yields nothing.",
+    "ruth": {
+      "batchId": "010_swete_s3_s4",
+      "work": "010",
+      "ok": true,
+      "sents": 2,
+      "words": 27,
+      "fallbacks": 0,
+      "retries": 0,
+      "ocr_flags": 0
+    }
+  }
 }
