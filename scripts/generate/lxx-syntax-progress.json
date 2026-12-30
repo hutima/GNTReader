@@ -7333,7 +7333,7 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-30T05:38Z",
+    "updated_utc": "2026-12-30T06:29Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
       "swete": "See swete.next and swete.waves."
@@ -9451,7 +9451,20 @@
       "resolve_027_r00_r02": 154258,
       "retag_wave3": 306370,
       "resolve_001_r00_r03_superseded": 240783,
-      "resolve_001_r04_r07_superseded": 237407
+      "resolve_001_r04_r07_superseded": 237407,
+      "review_005": 162002,
+      "review_011_012": 166039,
+      "review_027_004": 211368,
+      "review_001": 238100,
+      "review_002": 172946,
+      "review_003_006": 221673,
+      "review_008": 169530,
+      "review_leftovers_and_gaps": 271626,
+      "review_043_050": 179588,
+      "review_051_059": 177936,
+      "tag_wave4_011_b0_b2": 129241,
+      "tag_wave4_011_b3_b4_027_b0": 228302,
+      "tag_wave4_012_b0_b2": 261080
     }
   }
 }

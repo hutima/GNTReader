@@ -59,6 +59,7 @@ for (const w of works) {
     bookNum: entry.reader.bookNum,
     morphologyRevision: entry.reader.morphologyRevision ?? null,
     textCorrections: entry.reader.textCorrections ?? {},
+    verseInsertions: entry.reader.verseInsertions ?? [],
     firstKey,
     openingText,
   };
@@ -658,7 +659,13 @@ def build_retag_plans(
         touched_verses = set(applied_summary['works'][w]['new_verses'])
         old_verses = old_ext['verses']
         new_verses = new_ext['verses']
-        if set(old_verses) != set(new_verses):
+        inserted = {
+            f"{ins['before'].split(':')[0]}:{verse['label']}"
+            for ins in run_tsx_manifest_info(repo_root, [w])[w]['verseInsertions']
+            for verse in ins['verses']
+        }
+        # Whole verses may be added only through the manifest's verseInsertions.
+        if set(old_verses) - set(new_verses) or set(new_verses) - set(old_verses) - inserted:
             diff_keys = sorted(set(old_verses) ^ set(new_verses))
             raise ValueError(f'{w}: verse key set changed: {diff_keys[:10]}')
         unmodified_mismatches = [

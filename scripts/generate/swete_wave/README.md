@@ -34,11 +34,23 @@ A runtime without file tools can be given `BATCH.prompt.txt` as the whole prompt
 ```bash
 T=scripts/generate/swete_wave
 python3 -B $T/review.py prep 012             # writes .generate-cache/lxx-syntax/swete-plans/review-work/012_v*.prompt.txt
+python3 -B $T/review.py gaps 012             # extra batch 012_vg: verses our XML files under a neighbour's number.
+#   Lines marked ABSENT are missing from our text: restore them with verseInsertions in src/io/lxxManifest.ts.
 #   workers answer each batch, then:
-python3 -B $T/review.py check 012_v00
+python3 -B $T/review.py check 012_v00 012_vg
+python3 -B $T/review.py audit 012_v00        # read every line. "DEL[n% also in V]" = n% of the deleted text survives at V;
+#   a low figure means real text would be lost (verses in 012_vg are decided there instead). "DUP" = the inserted passage
+#   already stands in that verse or a neighbour: reject it unless it is a formula the text really repeats.
+python3 -B $T/review.py fix 012_v00 accept 20 35   # change a verdict (accept|reject)
+python3 -B $T/review.py fix 012_v00 set 20 'TEXT'   # accept with corrected wording when the witness has a typo
+python3 -B $T/review.py stray 012            # verses the planner skipped (lettered, renumbered, accent-only slips). Code accepts the
+#   obvious ones (012_va). Workers answer 012_vs if it exists; then audit it too.
+python3 -B $T/review.py hand 012 14:27 'FULL VERSE'   # badly damaged or empty verses, e.g. ones holding only a chapter numeral
 python3 -B $T/review.py finish 012           # appends accepted edits to swete-plans/012-resolved.json
 python3 -B $T/attest.py 012                  # review every flagged edit against the full verse
 python3 -B $T/wave.py start wave4 012        # new wave name each time
+python3 -B $T/losses.py wave4 012            # before tagging: text lost or doubled across the whole book. Fix any real loss
+#   in both lxxManifest.ts and swete-plans/012-resolved.json, then `wave.py resume wave4 012` and check again.
 #   workers tag .generate-cache/lxx-syntax/swete-wave-backup/wave4/work/*, then:
 python3 -B $T/wave.py finish wave4 012       # must print errors {}
 ```
@@ -68,6 +80,13 @@ Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render onl
 
 ## Standards
 
-- Wong first, Jasinski second. Never supply a reading from Rahlfs, Brenton, the MT or memory.
+- Wong first, Jasinski second. Never supply a reading from memory.
+- Third source: only when Wong and Jasinski cannot settle an uncertain reading (for example both are missing, garbled or disagree), check another online LXX text or an English translation, and use it only as a tiebreaker between readings that fit the damaged Swete text. Name the source in the commit or wave note. Never replace a sound Swete reading with another edition's.
 - Do not commit Wong text dumps, plans or anything under `.generate-cache/`.
 - Worker reports are not proof. Read the `attest.py` flags and sample the tags before finishing a wave.
+
+## Known follow-ups
+
+- Catch-up wave for works applied before `stray` existed: `010`-`014`, `027`, `036`-`038`, `041`. Run `stray` on them and repair
+  the damaged chapter openings: `011` 8:21; `013` 5:17-6:1, 14:1, 14:31, 15:34, 16:1; `014` 7:1, 19:1, 22:20-23:1, 23:37-24:1, 24:20-25:1.
+- `033` 3:4b-3:17 is absent from the TEI: correct 3:4 and add 3:5-3:17 from Wong with `verseInsertions`, as `011` 4:22 does.
