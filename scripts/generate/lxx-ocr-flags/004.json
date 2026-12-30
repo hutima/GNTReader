@@ -3616,5 +3616,491 @@
     "suggest": "καὶ",
     "note": "Truncated conjunction.",
     "batchId": "004_b0009"
+  },
+  {
+    "sentenceId": 1402,
+    "chapterLabel": "31",
+    "w": 7,
+    "surface": "Εκδίκει",
+    "suggest": "Ἐκδίκει",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1402,
+    "chapterLabel": "31",
+    "w": 11,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1402,
+    "chapterLabel": "31",
+    "w": 14,
+    "surface": "Μαδιανειτῶν",
+    "suggest": "Μαδιανιτῶν",
+    "note": "Likely intrusive epsilon.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1403,
+    "chapterLabel": "31",
+    "w": 7,
+    "surface": "λἐγων",
+    "suggest": "λέγων",
+    "note": "Misplaced breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1403,
+    "chapterLabel": "31",
+    "w": 8,
+    "surface": "Εξοπλίσατε",
+    "suggest": "Ἐξοπλίσατε",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1403,
+    "chapterLabel": "31",
+    "w": 22,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1408,
+    "chapterLabel": "31",
+    "w": 17,
+    "surface": "Ελεαζὰρ",
+    "suggest": "Ἐλεαζὰρ",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1408,
+    "chapterLabel": "31",
+    "w": 19,
+    "surface": "Ααρὼν",
+    "suggest": "Ἀαρὼν",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1410,
+    "chapterLabel": "31",
+    "w": 27,
+    "surface": "Μαδιάμ",
+    "suggest": "Μαδιάν",
+    "note": "Likely final mu for nu.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1412,
+    "chapterLabel": "31",
+    "w": 17,
+    "surface": "ἔνκτητα",
+    "suggest": "ἔγκτητα",
+    "note": "Incorrect nasal before kappa.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1415,
+    "chapterLabel": "31",
+    "w": 14,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1415,
+    "chapterLabel": "31",
+    "w": 32,
+    "surface": "Ιορδάνου",
+    "suggest": "Ἰορδάνου",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1415,
+    "chapterLabel": "31",
+    "w": 34,
+    "surface": "Ιερειχώ",
+    "suggest": "Ἰεριχώ",
+    "note": "Missing breathing and likely intrusive epsilon.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1417,
+    "chapterLabel": "31",
+    "w": 10,
+    "surface": "τάρχοις",
+    "suggest": "ταξιάρχοις",
+    "note": "Likely truncated military title.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1419,
+    "chapterLabel": "31",
+    "w": 6,
+    "surface": "Ισραὴλ",
+    "suggest": "Ἰσραὴλ",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1423,
+    "chapterLabel": "31",
+    "w": 10,
+    "surface": "συήσεται",
+    "suggest": "ἁγνισθήσεται",
+    "note": "Second fragment appears corrupted; expected future passive of ἁγνίζω.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1423,
+    "chapterLabel": "31",
+    "w": 11,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1424,
+    "chapterLabel": "31",
+    "w": 12,
+    "surface": "αἰγίας",
+    "suggest": "αἰγείας",
+    "note": "Expected adjective meaning of goat hair or skin.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1426,
+    "chapterLabel": "31",
+    "w": 24,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Dative article requires iota subscript.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1428,
+    "chapterLabel": "31",
+    "w": 6,
+    "surface": "ἡ",
+    "suggest": "ἡμέρᾳ",
+    "note": "Likely truncated temporal noun between articles.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1430,
+    "chapterLabel": "31",
+    "w": 14,
+    "surface": "ἁ",
+    "suggest": "ἀνθρώπου",
+    "note": "Truncated word in ἀπὸ ἀνθρώπου ἕως κτήνους.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1431,
+    "chapterLabel": "31",
+    "w": 44,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognition in conjunction.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1437,
+    "chapterLabel": "31",
+    "w": 21,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1438,
+    "chapterLabel": "31",
+    "w": 18,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1440,
+    "chapterLabel": "31",
+    "w": 3,
+    "surface": "ἲξ",
+    "suggest": "ἓξ",
+    "note": "Incorrect vowel and breathing in numeral six.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1440,
+    "chapterLabel": "31",
+    "w": 12,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1446,
+    "chapterLabel": "31",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misrecognition in conjunction.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1449,
+    "chapterLabel": "31",
+    "w": 3,
+    "surface": "Μωυσης",
+    "suggest": "Μωυσῆς",
+    "note": "Missing accent and incorrect final vowel accentuation.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1449,
+    "chapterLabel": "31",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1452,
+    "chapterLabel": "31",
+    "w": 3,
+    "surface": "Μωυσῆ",
+    "suggest": "Μωυσῆς",
+    "note": "Missing nominative final sigma.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1453,
+    "chapterLabel": "32",
+    "w": 2,
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "note": "Likely vowel misrecognition in aorist of ὁράω.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1454,
+    "chapterLabel": "32",
+    "w": 31,
+    "surface": "Νασμβρὰ",
+    "suggest": "Νασβρὰ",
+    "note": "Possible intrusive mu in place-name.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1454,
+    "chapterLabel": "32",
+    "w": 41,
+    "surface": "βαιάν",
+    "suggest": "Βαιάν",
+    "note": "Place-name capitalization.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1465,
+    "chapterLabel": "32",
+    "w": 13,
+    "surface": "ἀνοεἰς",
+    "suggest": "ἀνοεῖς",
+    "note": "Malformed accentuation; possibly merged καὶ νοεῖς, requiring contextual verification.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1466,
+    "chapterLabel": "32",
+    "w": 5,
+    "surface": "ἔλεγον᾿Επαύλεις",
+    "suggest": "ἔλεγον Ἐπαύλεις",
+    "note": "Merged words with misplaced breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1467,
+    "chapterLabel": "32",
+    "w": 8,
+    "surface": "τετειχι",
+    "suggest": "τετειχισμέναις",
+    "note": "First fragment of split participle.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1467,
+    "chapterLabel": "32",
+    "w": 9,
+    "surface": "σμέναις",
+    "suggest": "τετειχισμέναις",
+    "note": "Second fragment of split participle.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1470,
+    "chapterLabel": "32",
+    "w": 6,
+    "surface": "Εὰν",
+    "suggest": "Ἐὰν",
+    "note": "Missing initial breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1470,
+    "chapterLabel": "32",
+    "w": 25,
+    "surface": "ἄναντι",
+    "suggest": "ἔναντι",
+    "note": "Incorrect initial vowel and breathing.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1472,
+    "chapterLabel": "32",
+    "w": 6,
+    "surface": "ἁμαρτησεσθε",
+    "suggest": "ἁμαρτήσεσθε",
+    "note": "Missing accent.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1472,
+    "chapterLabel": "32",
+    "w": 15,
+    "surface": "ύμας",
+    "suggest": "ὑμᾶς",
+    "note": "Missing rough breathing and incorrect accent.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1476,
+    "chapterLabel": "32",
+    "w": 1,
+    "surface": "ἱο",
+    "suggest": "οἱ",
+    "note": "Corrupted article before παῖδές.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1476,
+    "chapterLabel": "32",
+    "w": 15,
+    "surface": "δν",
+    "suggest": "ὃν",
+    "note": "Delta misrecognized for accented omicron.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1477,
+    "chapterLabel": "32",
+    "w": 4,
+    "surface": "Μωυσῦς",
+    "suggest": "Μωυσῆς",
+    "note": "Upsilon misrecognized for eta.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1477,
+    "chapterLabel": "32",
+    "w": 7,
+    "surface": "ἴε",
+    "suggest": "ἱερέα",
+    "note": "Fragment of ἱερέα.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1477,
+    "chapterLabel": "32",
+    "w": 8,
+    "surface": "ῥέα",
+    "suggest": "ἱερέα",
+    "note": "Second fragment of ἱερέα.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1481,
+    "chapterLabel": "32",
+    "w": 1,
+    "surface": "σχέσιν",
+    "suggest": "κατάσχεσιν",
+    "note": "Continuation of preceding sentence's κατά, forming κατάσχεσιν.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1486,
+    "chapterLabel": "32",
+    "w": 10,
+    "surface": "πόλεων",
+    "suggest": "πόλεων",
+    "note": "Incorrect accent for genitive plural πόλεων.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1488,
+    "chapterLabel": "32",
+    "w": 3,
+    "surface": "ἢν",
+    "suggest": "ἣν",
+    "note": "Grave accent required before following word.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1489,
+    "chapterLabel": "32",
+    "w": 7,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1489,
+    "chapterLabel": "32",
+    "w": 12,
+    "surface": "ἆσεν",
+    "suggest": "καὶ ὠνόμασεν",
+    "note": "Likely severely truncated naming verb; context introduces the name.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1490,
+    "chapterLabel": "32",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1490,
+    "chapterLabel": "32",
+    "w": 14,
+    "surface": "Νάβωθ",
+    "suggest": "Νάβωθ",
+    "note": "Acute accent required on penultimate syllable.",
+    "batchId": "004_b0010"
+  },
+  {
+    "sentenceId": 1490,
+    "chapterLabel": "32",
+    "w": 15,
+    "surface": "του",
+    "suggest": "τοῦ",
+    "note": "Missing circumflex on genitive article.",
+    "batchId": "004_b0010"
   }
 ]

@@ -385,5 +385,50 @@
     "suggest": "βασιλεῖς",
     "note": "Truncated word for kings, accusative plural.",
     "batchId": "027_b0012"
+  },
+  {
+    "sentenceId": 2612,
+    "chapterLabel": "113",
+    "w": 1,
+    "surface": "τὸ",
+    "suggest": "τὰ",
+    "note": "Article should agree with plural εἴδωλα.",
+    "batchId": "027_b0013"
+  },
+  {
+    "sentenceId": 2697,
+    "chapterLabel": "118",
+    "w": 7,
+    "surface": "ἐνκαταλίπῃς",
+    "suggest": "ἐγκαταλίπῃς",
+    "note": "Nasal assimilation in ἐγκαταλείπω.",
+    "batchId": "027_b0013"
+  },
+  {
+    "sentenceId": 2710,
+    "chapterLabel": "118",
+    "w": 5,
+    "surface": "γῆ",
+    "suggest": "γῇ",
+    "note": "Dative required after ἐν τῇ.",
+    "batchId": "027_b0013"
+  },
+  {
+    "sentenceId": 2739,
+    "chapterLabel": "118",
+    "w": 2,
+    "surface": "σάν",
+    "suggest": "σὰν",
+    "note": "Possessive σός accusative feminine plural, agreeing with δικαιώματα; likely σὰν or σὰ with the phrase ψαλτὰ ἦσαν.",
+    "batchId": "027_b0013"
+  },
+  {
+    "sentenceId": 2786,
+    "chapterLabel": "118",
+    "w": 4,
+    "surface": "ἐνκατέλειπον",
+    "suggest": "ἐγκατέλειπον",
+    "note": "Nasal assimilation in ἐγκαταλείπω.",
+    "batchId": "027_b0013"
   }
 ]
