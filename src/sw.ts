@@ -25,7 +25,7 @@ cleanupOutdatedCaches();
  * of MB). Bump this name in the same commit as any change to the URL scheme
  * or shape of the cached data (docs/config.md).
  */
-export const CORPUS_CACHE = 'corpus-v25';
+export const CORPUS_CACHE = 'corpus-v26';
 
 function isSupplementalLexiconRequest(url: URL): boolean {
   if (url.hostname !== 'raw.githubusercontent.com') return false;
