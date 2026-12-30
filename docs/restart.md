@@ -128,14 +128,13 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-30T04:08Z. Active: Worker 2 (`swete_wong_plan.py` corpus-wide Wong planner) running; Slice 1 (`012` 23:30 + `027` 118:28–35/relabels + `swete_repack.py`) verified and shipped. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-30T04:14Z. Stage 2 complete (`swete_wong_plan.py` generated 57 plans: 4,173 `auto_apply` pairs + 8,307 `unresolved` exceptions; 71/71 `test_swete*.py` passed). Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 - **Slice 1 completed (`012` & `027`):** Anchored `verseInsertions` and `verseRelabels` integrated in `src/io/lxx.ts` and `src/io/lxxManifest.ts`; `CORPUS_CACHE` bumped to `corpus-v31` in `src/sw.ts`; `docs/data-sources-and-licenses.md` updated; `tests/swete-insert.test.ts` added; `scripts/generate/swete_repack.py` + `test_swete_repack.py` integrated. `012` (1,112 sents, 17,666 words, 10 batches, 1 retagged, 1,111 reused, 0 OCR flags) and `027` (3,322 sents, 34,321 words, 17 batches, 12 retagged, 3,310 reused, 54 OCR flags) compiled and passed `swete_verify.py` (`errors {}`), `test_swete*.py` (63/63), and full `typecheck && lint && build && test` (42/42 files, 287/287 tests).
 - **Totals & cumulative tokens:** 40/57 books compiled, **472,745** words. Historical recorded Luna tokens prior to Antigravity session: **30,406,955** (Antigravity `flash` worker token breakdown is not emitted by subagent tool returns; do not invent missing figures).
 - **Execution order (user directive):**
-  1. Ship `swete_wong_plan.py` once Worker 2 completes.
-  2. Apply, verify, commit, and push all Wong-first corrections across the **40 compiled books** first (starting with `013`/`014` + their 106/187 Bucket B retag backlogs).
-  3. Apply, verify, commit, and push all base text, morphology, and gloss fixes for the **17 uncompiled books (`042`–`059`)** BEFORE finalizing syntax tagging.
-  4. Finalize syntax tagging for `042`–`059` starting at `042_b0000`.
+  1. Apply, verify, commit, and push all Wong-first corrections across the **40 compiled books** first (2,778 `auto_apply` pairs + resolved `unresolved` items; starting with `013`/`014` + their 106/187 Bucket B retag backlogs).
+  2. Apply, verify, commit, and push all base text, morphology, and gloss fixes for the **17 uncompiled books (`042`–`059`)** (1,395 `auto_apply` pairs + resolved `unresolved` items) BEFORE finalizing syntax tagging.
+  3. Finalize syntax tagging for `042`–`059` starting at `042_b0000`.
 - **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive `flash` workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
 
 ### Last session (2026-12-29, Codex)

@@ -7325,7 +7325,7 @@
     ],
     "token_cap": null,
     "tokens_spent": 30406955,
-    "status": "Slice 1 complete: integrated anchored missing passages (012 23:30, 027 118:28-35 + 118:131/118:133 relabels), retagged 13 sentences, repacked/compiled/verified 012 & 027. Next: commit & push swete_wong_plan.py, apply current fixes across all 40 compiled books, then apply base text fixes for 042-059 before finalizing syntax tagging.",
+    "status": "Stage 2 complete: swete_wong_plan.py generated 57 plans (4173 auto_apply pairs, 8307 unresolved; compiled 40 works: 2778 auto / 7477 unresolved; uncompiled 17 works: 1395 auto / 830 unresolved). Next: apply & ship all compiled-book fixes (starting with 013/014 + Bucket B backlogs) before base-text fixes for 042-059 and final syntax tagging.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -9245,6 +9245,26 @@
         "words": 34321,
         "batches": 17
       }
+    },
+    "wong_plans": {
+      "total_works": 57,
+      "total_auto_apply_pairs": 4173,
+      "total_unresolved": 8307,
+      "compiled_40_works": {
+        "auto_apply_pairs": 2778,
+        "unresolved": 7477
+      },
+      "uncompiled_17_works": {
+        "auto_apply_pairs": 1395,
+        "unresolved": 830
+      },
+      "stale_audits": [
+        "012",
+        "027",
+        "039",
+        "040",
+        "045"
+      ]
     }
   }
 }
