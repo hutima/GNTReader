@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-30 (LXX syntax 40/57 compiled, 472,745 words; 012/027 missing passages restored)
+Last updated: 2026-12-30 (LXX syntax 40/57 compiled, 473,227 words; 012/027/013/014 fixed & compiled)
 
 ## What this project is
 
@@ -128,13 +128,22 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-30T04:14Z. Stage 2 complete (`swete_wong_plan.py` generated 57 plans: 4,173 `auto_apply` pairs + 8,307 `unresolved` exceptions; 71/71 `test_swete*.py` passed). Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
-- **Slice 1 completed (`012` & `027`):** Anchored `verseInsertions` and `verseRelabels` integrated in `src/io/lxx.ts` and `src/io/lxxManifest.ts`; `CORPUS_CACHE` bumped to `corpus-v31` in `src/sw.ts`; `docs/data-sources-and-licenses.md` updated; `tests/swete-insert.test.ts` added; `scripts/generate/swete_repack.py` + `test_swete_repack.py` integrated. `012` (1,112 sents, 17,666 words, 10 batches, 1 retagged, 1,111 reused, 0 OCR flags) and `027` (3,322 sents, 34,321 words, 17 batches, 12 retagged, 3,310 reused, 54 OCR flags) compiled and passed `swete_verify.py` (`errors {}`), `test_swete*.py` (63/63), and full `typecheck && lint && build && test` (42/42 files, 287/287 tests).
-- **Totals & cumulative tokens:** 40/57 books compiled, **472,745** words. Historical recorded Luna tokens prior to Antigravity session: **30,406,955** (Antigravity `flash` worker token breakdown is not emitted by subagent tool returns; do not invent missing figures).
-- **Execution order (user directive):**
-  1. Apply, verify, commit, and push all Wong-first corrections across the **40 compiled books** first (2,778 `auto_apply` pairs + resolved `unresolved` items; starting with `013`/`014` + their 106/187 Bucket B retag backlogs).
-  2. Apply, verify, commit, and push all base text, morphology, and gloss fixes for the **17 uncompiled books (`042`–`059`)** (1,395 `auto_apply` pairs + resolved `unresolved` items) BEFORE finalizing syntax tagging.
-  3. Finalize syntax tagging for `042`–`059` starting at `042_b0000`.
+Updated 2026-12-30T04:58Z. **Paused cleanly at user request. Zero active workers, zero active claims (`.generate-cache/lxx-syntax/claims/` empty).** Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+
+#### Swete Correction & Syntax Progress
+| Stage / Slice | Works | Status | Notes |
+| --- | --- | --- | --- |
+| Stage 1 — Missing passages + repack | `012`, `027`, `swete_repack.py` | **Done (`ee2a00e`)** | `012` `23:30` + `027` `118:28–35` & `118:131`/`133` relabels; `test_swete_repack.py` integrated |
+| Stage 2 — Wong-first planner | All 57 works (`swete_wong_plan.py`) | **Done (`0523c82`)** | `4,173` `auto_apply` + `8,307` `unresolved`; `71/71` Python tests green |
+| Stage 3 Wave 1 — Compiled fixes + Bucket B | `013`, `014` | **Done (this checkpoint)** | `013` (`638` pairs, `20,392w`, `436` retagged, `781` reused, `0` fb, `177` OCR flags) & `014` (`804` pairs, `18,614w`, `496` retagged, `604` reused, `0` fb, `140` OCR flags); Bucket B `106`/`187` cleared; `swete_verify.py` `errors {}` |
+| Stage 3 Clean compiled works | `039`, `040`, `045` | **Clean (0 fixes)** | Verified `0` `auto_apply` and `0` actionable `unresolved` |
+| Stage 3 Waves 2–5 — Resolved, awaiting apply/retag | `010`, `036–038`, `017–022`, `023–026`, `028–031`, `035`, `015–016`, `032–034` | **Resolved on disk** | `24` works resolved (`0` rejected) in `.generate-cache/lxx-syntax/swete-plans/*-resolved.json`; ready for `/scratch/apply_wave.py` + `retag_wave.py` (preserve `010`/`041` pilot boundaries) |
+| Stage 3 Remaining compiled waves | `041` (`auto=14, unres=0`); `011`, `012`, `027`, `001–008` | **Pending** | `task-277` (`011/012/027`) cancelled early (`011` partially cached in task log only, no `*-resolved.json` written yet); all 40 compiled works must ship fixes BEFORE new books |
+| Stage 4 — New-book base text + morph + glosses | `042`–`059` (17 books) | **Pending (`0%` started)** | `1,395` `auto_apply` + `830` `unresolved` planned; apply, regenerate morph/glosses/extracted, commit & push BEFORE finalizing syntax |
+| Stage 5 — Finalize syntax tagging | `042`–`059` (17 books) | **Pending (`0%` started)** | Resumes at `042_b0000` ONLY after Stage 4 ships |
+
+- **Active claims (`.generate-cache/lxx-syntax/claims/`):** None (empty).
+- **Totals & cumulative tokens:** 40/57 books compiled, **473,227** words. Historical recorded Luna tokens prior to current session: **30,406,955**. Observed workflow tokens this session: **2,819,982** (`518,616` `013`/`014` resolution + `287,433` Waves 2–3 resolution + `375,168` Wave 4 resolution + `564,826` Wave 5 resolution + `1,073,939` `013`/`014` targeted retagging; standalone subagent calls do not emit raw token figures and none are invented).
 - **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive `flash` workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
 
 ### Last session (2026-12-29, Codex)
@@ -185,37 +194,41 @@ Updated 2026-12-30T04:14Z. Stage 2 complete (`swete_wong_plan.py` generated 57 p
 Copy and paste the block below into any AI agent session to resume cleanly from whatever chunks and commits are on disk:
 
 ````markdown
-Resume LXX syntax tagging for `hutima/GNTReader` (`/Users/hutima/.gemini/antigravity/scratch/GNTReader`, branch `main`).
+Continue the LXX Swete transcription correction and syntax tagging project for `hutima/GNTReader` (`/Users/hutima/.gemini/antigravity/scratch/GNTReader`, branch `main`).
 
-Resolve Swete text before syntax. See active assignments above.
-
-## 1. Read First (do not re-explore the whole repo)
-Read only these four files before taking action:
+## 1. Read First & Check Disk State
+Read only these files before dispatching work:
 - `AGENTS.md`
 - `docs/restart.md` (section: "LXX Syntax Tagging — Cold-Session Restart Guide")
 - `scripts/generate/lxx-syntax-progress.json`
 - `scripts/generate/lxx-syntax-workflow.py`
+- `scripts/generate/swete_wong_plan.py`, `scripts/generate/swete_retag.py`, `scripts/generate/swete_repack.py`, `scripts/generate/swete_verify.py`
 
-## 2. Session and worker rules
-- Check running processes, `.generate-cache/lxx-syntax/claims/`, `scripts/generate/lxx-syntax-progress.json`, and local caches before dispatching workers. Never restart old Codex/Luna supervisors (`resume_luna.py`) unchanged.
-- Maximum 3 simultaneous inexpensive workers (`flash` or equivalent); disable nested subagents in workers. Keep the orchestrator thin and use deterministic scripts for bulk checks.
-- Current state: 40/57 books compiled (**472,745** words). `012` (23:30) and `027` (118:28–35 + `118:131`/`118:133` relabels) restored, selectively retagged, repacked, compiled, and verified. Prior recorded Luna tokens: **30,406,955** (record any newly observed token counts without inventing missing figures).
-- Order of operations: (1) apply & ship Wong-first fixes across the 40 compiled books first (starting with `013`/`014` + their 106/187 Bucket B backlogs); (2) apply & ship base text, morphology, and gloss fixes for the 17 uncompiled books (`042`–`059`) next; (3) finalize syntax tagging for `042`–`059` last (expected first new batch `042_b0000`).
-- Use pinned Wong (`.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates.
-- Verify Swete scripts with `SWETE_REPO=$PWD GNTREADER_ROOT=$PWD python3 -B -m unittest discover -s scripts/generate -p 'test_swete*.py'` and `python3 -B scripts/generate/swete_verify.py --root . <works>`.
-- Preserve historical `010` Ruth (1:2 regression + 4 pilot chunks) and `041` Jonah (2 pilot chunks) boundaries; use `swete_retag.py` + `swete_repack.py` for exact fingerprint reuse and 2,200-word packing elsewhere.
-- Refresh `docs/restart.md` and `scripts/generate/lxx-syntax-progress.json` on every worker return, and verify, commit, and push each slice (excluding `.generate-cache/` and `tsconfig.*.tsbuildinfo`).
+Before launching workers, inspect:
+- `git status -sb` and `git log -n 5 --oneline`
+- Active processes and `.generate-cache/lxx-syntax/claims/` (reconcile or clear stale claims before starting; never restart old `resume_luna.py` supervisors unchanged)
+- `.generate-cache/lxx-syntax/swete-plans/` (`<work>.json`, `<work>-resolved.json`, `summary.json`) and `.generate-cache/lxx-syntax/swete-wave-backup/`
+Treat actual repo files, `lxx-syntax-progress.json`, and local caches as authoritative.
 
-## 3. Execution Steps
-Check all 57 extracted inputs and compare cached batch IDs against the current plan. Compile only complete books.
-4. Compile all newly completed books:
-   `npm run generate:lxx-syntax:compile -- <work1> <work2> ...`
-   And aggregate optional OCR flags (emitted from wave `013` on; `012` and earlier have none):
-   `npm run generate:lxx-syntax:ocr-flags -- <work1> <work2> ...`
-5. Update `scripts/generate/lxx-syntax-progress.json` (move completed works into `completed_works`, update `pending_works_count`, remove consumed `restart_waves`, update `current_session`, use the current worker split) and `docs/restart.md` with newly completed books, remaining `restart_waves`, current status, and actual token spend.
-6. Verify everything passes:
-   `npm run typecheck && npm run lint && npm run build && NODE_OPTIONS=--no-experimental-webstorage npm test`
-7. Report books compiled, retry/fallback counts, OCR flags collected, cumulative tokens spent (uncapped), and commit & push only the intended files (`public/lxx-syntax/*.json`, `scripts/generate/lxx-ocr-flags/*.json`, `scripts/generate/lxx-ocr-flags.mjs`, `package.json` if changed, `scripts/generate/lxx-syntax-progress.json`, `scripts/generate/lxx-syntax-workflow.py` if changed, `docs/restart.md`, `AGENTS.md` if changed — excluding `tsconfig.*.tsbuildinfo` and `.generate-cache/`) directly to `origin/main`.
+## 2. Role, Workers & Strategy
+- Act strictly as a thin orchestrator; keep context small. Delegate routine editing, linguistic resolution, retagging, syntax tagging, and validation to inexpensive capable workers (e.g. `flash` tier).
+- Maximum 3 simultaneous workers across the entire project (including retries and workflow concurrency). Disable nested subagents in workers.
+- Primary comparator: pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`); supplementary: pinned Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`). Do NOT substitute Rahlfs, Brenton, or MT. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates.
+- Preserve `010` Ruth 1:2 regression and historical `010` (4 chunks) / `041` (2 chunks) pilot boundaries. Use `swete_retag.py` + `swete_repack.py` for exact fingerprint reuse and 2,200-word packing elsewhere.
+
+## 3. Strict Order of Operations
+Check the progress table in `docs/restart.md` and `lxx-syntax-progress.json`, and continue in this exact order:
+1. **Finish all remaining fixes on the 40 compiled books first** (applying `auto_apply` + resolved `unresolved` pairs in `src/io/lxxManifest.ts`, bumping `morphologyRevision`, regenerating `public/lxx-morph/`, `src/io/lxx-glosses/`, and `extracted/`, retagging only changed/backlogged sentences with byte-identical `lxx-syntax-workflow.py` prompts, repacking, compiling, aggregating OCR flags, bumping `CORPUS_CACHE` in `src/sw.ts`, verifying, committing, and pushing each wave).
+2. **Apply & ship base text, morphology, and gloss fixes for all 17 uncompiled books (`042`–`059`)** — verify, commit, and push them to `origin/main` BEFORE finalizing syntax tagging.
+3. **Finalize syntax tagging for `042`–`059`** using `scripts/generate/lxx-syntax-workflow.py` (`batch_words=2200`, concurrency <= 3), compiling, aggregating OCR flags, verifying, updating docs, committing, and pushing after each wave.
+
+## 4. Verification, Docs & Commit Hygiene
+- Update BOTH `docs/restart.md` (progress table, active assignments, token counts, and this cold-start prompt) and `scripts/generate/lxx-syntax-progress.json` after every worker return. Never invent missing token numbers.
+- After each meaningful slice, run:
+  - `SWETE_REPO=$PWD GNTREADER_ROOT=$PWD python3 -B -m unittest discover -s scripts/generate -p 'test_swete*.py'`
+  - `python3 -B scripts/generate/swete_verify.py --root . <works>`
+  - `npm run typecheck && npm run lint && npm run build && NODE_OPTIONS=--no-experimental-webstorage npm test`
+- Commit and push intended files to `origin/main`. Never commit `.generate-cache/`, `tsconfig.*.tsbuildinfo`, temporary scratch scripts, or raw Wong comparison dumps.
 ````
 
 ## Open issues
