@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 157320,
-      "total_tokens": 14134949,
-      "input_tokens": 12930495,
-      "output_tokens": 1109925,
+      "words": 159507,
+      "total_tokens": 14286271,
+      "input_tokens": 13070925,
+      "output_tokens": 1120817,
       "unclassified": 94529,
-      "retries": 138,
+      "retries": 139,
       "fallbacks": 61,
-      "ocr_flags": 4604,
+      "ocr_flags": 4630,
       "slices": [
         [
           {
@@ -4450,13 +4450,62 @@
             "reasoning_output_tokens": 684,
             "total_tokens": 98808
           }
+        ],
+        [
+          {
+            "batchId": "028_ocr_b0000",
+            "work": "028",
+            "ok": true,
+            "total": 4,
+            "retries": 0,
+            "fix": 1,
+            "keep": 1,
+            "uncertain": 2,
+            "input_tokens": 14433,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 273,
+            "reasoning_output_tokens": 113,
+            "total_tokens": 14706
+          },
+          {
+            "work": "005",
+            "batchId": "005_b0000",
+            "scan": true,
+            "pre": false,
+            "scan_words": 1810,
+            "ocr_flags": 26,
+            "retries": 0,
+            "input_tokens": 49025,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 1802,
+            "reasoning_output_tokens": 36,
+            "total_tokens": 50827
+          },
+          {
+            "batchId": "029_b0001",
+            "work": "029",
+            "ok": true,
+            "sents": 206,
+            "words": 2187,
+            "fallbacks": 0,
+            "retries": 1,
+            "ocr_flags": 0,
+            "input_tokens": 76972,
+            "cached_input_tokens": 12672,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 8817,
+            "reasoning_output_tokens": 551,
+            "total_tokens": 85789
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 46.4,
-      "ocr_tokens": 6834801,
-      "ocr_flags_reviewed": 6128,
-      "scan_words": 180990
+      "tokens_per_word": 46.3,
+      "ocr_tokens": 6900334,
+      "ocr_flags_reviewed": 6132,
+      "scan_words": 182800
     },
     "wave_016": {
       "name": "2 Chronicles",
@@ -4639,15 +4688,15 @@
     "wave_029": {
       "name": "Proverbs",
       "est_batches": 6,
-      "batches_completed": 1,
-      "words": 2007,
-      "total_tokens": 98808,
-      "input_tokens": 90332,
-      "output_tokens": 8476,
-      "retries": 2,
+      "batches_completed": 2,
+      "words": 4194,
+      "total_tokens": 184597,
+      "input_tokens": 167304,
+      "output_tokens": 17293,
+      "retries": 3,
       "fallbacks": 0,
       "ocr_flags": 1,
-      "tokens_per_word": 49.23
+      "tokens_per_word": 44.01
     }
   },
   "current_session": {
@@ -4700,8 +4749,8 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 14134949,
-    "status": "Uncapped session, slice 96 (3 worker results recorded). Partial: 029 1/6. Unstarted: 29. Next: 029_b0001, 029_b0002.",
+    "tokens_spent": 14286271,
+    "status": "Uncapped session, slice 97 (3 worker results recorded). Partial: 029 2/6. Unstarted: 29. Next: 029_b0002, 029_b0003.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -4709,17 +4758,17 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T01:11:33+00:00",
+    "updated_utc": "2026-12-30T01:14:37+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
-      "ocr-first": "028_ocr_b0000",
-      "ocr-catchup": "005_b0000",
-      "syntax-1": "029_b0001"
+      "syntax-1": "029_b0002",
+      "ocr-first": "032_b0000",
+      "ocr-catchup": "005_b0001"
     },
     "in_progress_tokens": {}
   },
   "ocr_review": {
-    "tokens_spent": 7323899,
+    "tokens_spent": 7389432,
     "books_reviewed": [
       "013",
       "014",
@@ -4745,7 +4794,7 @@
       "030",
       "031"
     ],
-    "flags_reviewed": 6628,
+    "flags_reviewed": 6632,
     "corrections_applied": 1288,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -4768,11 +4817,12 @@
       "026": 0,
       "027": 0,
       "003": 0,
-      "028": 4,
+      "028": 0,
       "004": 0,
       "029": 1,
       "030": 0,
-      "031": 0
+      "031": 0,
+      "005": 26
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -4871,6 +4921,11 @@
         "fix": 47,
         "keep": 6,
         "uncertain": 1
+      },
+      "028": {
+        "uncertain": 2,
+        "keep": 1,
+        "fix": 1
       }
     },
     "prior_review_budget_cap": 500000,
@@ -4936,10 +4991,10 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 6834801,
+    "current_session_tokens": 6900334,
     "next_review": [
-      "028_ocr_b0000",
-      "005_b0000"
+      "032_b0000",
+      "005_b0001"
     ],
     "local_candidates": {
       "015": {
@@ -5011,7 +5066,7 @@
         "rejected": 3
       },
       "028": {
-        "verses": 55,
+        "verses": 1,
         "rejected": 0
       },
       "029": {
@@ -5055,6 +5110,11 @@
         "batches_completed": 13,
         "est_batches": 13,
         "flags": 494
+      },
+      "005": {
+        "batches_completed": 1,
+        "est_batches": 11,
+        "flags": 26
       }
     },
     "pre_syntax_scans": {
@@ -5215,6 +5275,7 @@
       "002": 368,
       "027": 46,
       "003": 198,
+      "028": 1,
       "024": 7,
       "004": 326
     }
@@ -5253,7 +5314,7 @@
       "name": "Deuteronomy",
       "words": 22303,
       "batches": 11,
-      "ocr_review": "pending"
+      "ocr_review": "flagged"
     },
     {
       "work": "006",
@@ -5407,22 +5468,22 @@
       "name": "Odes",
       "words": 4155,
       "batches": 3,
-      "ocr_review": "pending"
+      "ocr_review": "reviewed"
     }
   ],
   "partial_works": {
     "029": {
       "name": "Proverbs",
       "est_batches": 6,
-      "batches_completed": 1,
-      "words": 2007,
-      "total_tokens": 98808,
-      "input_tokens": 90332,
-      "output_tokens": 8476,
-      "retries": 2,
+      "batches_completed": 2,
+      "words": 4194,
+      "total_tokens": 184597,
+      "input_tokens": 167304,
+      "output_tokens": 17293,
+      "retries": 3,
       "fallbacks": 0,
       "ocr_flags": 1,
-      "tokens_per_word": 49.23
+      "tokens_per_word": 44.01
     }
   },
   "pending_works_count": 30,

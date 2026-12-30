@@ -1,0 +1,236 @@
+[
+  {
+    "sentenceId": 3,
+    "chapterLabel": "1",
+    "w": 38,
+    "surface": "καὶὪγ",
+    "suggest": "καὶ Ὢγ",
+    "note": "Merged words.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 4,
+    "chapterLabel": "1",
+    "w": 15,
+    "surface": "Ἄραβά",
+    "suggest": "Ἀραβὰ",
+    "note": "Incorrect accent.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 9,
+    "chapterLabel": "1",
+    "w": 15,
+    "surface": "καθοτ",
+    "suggest": "καθότι",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 11,
+    "chapterLabel": "1",
+    "w": 17,
+    "surface": "μῶν",
+    "suggest": "ὑμῶν",
+    "note": "Missing initial syllable.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 13,
+    "chapterLabel": "1",
+    "w": 20,
+    "surface": "γραμματοεισαγωτοῖς",
+    "suggest": "γραμματοεισαγωγεῖς",
+    "note": "Corrupt noun form.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 14,
+    "chapterLabel": "1",
+    "w": 8,
+    "surface": "νὼ",
+    "suggest": "νῷ",
+    "note": "Incorrect dative accent.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 17,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "ᾐ",
+    "suggest": "ᾖ",
+    "note": "Missing circumflex.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 18,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "καἴ",
+    "suggest": "καί",
+    "note": "Incorrect breathing.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "Ἤλθατε",
+    "suggest": "Ἤλθετε",
+    "note": "Incorrect aorist ending.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 24,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "εἴπατε᾿",
+    "suggest": "εἴπατε",
+    "note": "Stray elision mark.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 24,
+    "chapterLabel": "1",
+    "w": 13,
+    "surface": "ἡμὶν",
+    "suggest": "ἡμῖν",
+    "note": "Incorrect accent.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 24,
+    "chapterLabel": "1",
+    "w": 17,
+    "surface": "άοαγγεθκάτωσαν",
+    "suggest": "ἀπαγγειλάτωσαν",
+    "note": "Corrupt imperative.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 25,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "ῥῆ",
+    "suggest": "ῥῆμα",
+    "note": "Word split across tokens 6–7.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 27,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "ἐλάσον",
+    "suggest": "ἔλαβον",
+    "note": "Corrupt verb in context.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 44,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "Ημάρτομεν",
+    "suggest": "Ἡμάρτομεν",
+    "note": "Missing breathing.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 48,
+    "chapterLabel": "1",
+    "w": 1,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 54,
+    "chapterLabel": "2",
+    "w": 9,
+    "surface": "ἐρυάν",
+    "suggest": "ἐρυθράν",
+    "note": "Corrupt adjective modifying θάλασσαν.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 56,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "λῆ",
+    "suggest": "Λὼτ",
+    "note": "Corrupt name in context.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 60,
+    "chapterLabel": "2",
+    "w": 6,
+    "surface": "σε",
+    "suggest": "εὐλόγηκέν σε",
+    "note": "Missing verbal predicate before σε.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 63,
+    "chapterLabel": "2",
+    "w": 9,
+    "surface": "κατοι",
+    "suggest": "κατοικοῦντας",
+    "note": "Word split across tokens 9–10.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 68,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "Ομμεὶν",
+    "suggest": "Ὀμμεὶν",
+    "note": "Missing breathing.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 70,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "ἐπο",
+    "suggest": "ἐπονομάζουσιν",
+    "note": "Word split across tokens 4–5.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 78,
+    "chapterLabel": "2",
+    "w": 21,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 85,
+    "chapterLabel": "2",
+    "w": 2,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 89,
+    "chapterLabel": "2",
+    "w": 11,
+    "surface": "Ησαὺ",
+    "suggest": "Ἠσαὺ",
+    "note": "Missing breathing.",
+    "batchId": "005_b0000"
+  },
+  {
+    "sentenceId": 94,
+    "chapterLabel": "2",
+    "w": 18,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0000"
+  }
+]
