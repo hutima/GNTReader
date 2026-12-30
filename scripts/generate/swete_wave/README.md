@@ -6,9 +6,9 @@ The scripts write prompt files and validate answer files. The agent you are usin
 Run everything from the repository root. All in-progress state is on disk under `.generate-cache/lxx-syntax/`
 (git-ignored, on this machine only), so one agent can stop and another can continue.
 
-**User priority (2026-12-30)** — Ship usable syntax for all 57 books first. Wave 8 completed the remaining base texts, morphology and glosses. Continue with the uncompiled books in the ledger. Defer the catch-up wave on shipped books, including the roughly 380 misread full stops, until a later version. Ask before spending tokens on those stops. Keep checking new books before tagging. At about 80% of the five-hour usage limit, launch nothing new and update the handover.
+**User priority (2026-12-30)** — Finish all 57 syntax books first. Once the initial pass is ready for merge, investigate and correct verified comma/full-stop errors in a separate wave, including necessary retagging. Other catch-up work stays separate. At about 80% five-hour usage launch nothing new and update the handover.
 
-**Wave 14 checkpoint (2026-12-30, evening)** — 55/57 compiled; 048 Isaiah and 056 Daniel (Old Greek) shipped and corrected. 049 Jeremiah: batches b0000-b0008 are tagged and verified on disk, b0009-b0014 remain. Then 053 Ezekiel (15 batches). Keep the shipped-book catch-up deferred. Use the cold-session prompt in docs/restart.md for handover.
+**Wave 15 checkpoint (2026-12-30)** — 56/57 LXX books compiled, 572,181 words. Jeremiah compiled. Ezekiel (053) prompts prepared. Check wave.py status and validate saved answers before assigning missing batches.
 
 ## Pick up where the last agent stopped
 
@@ -142,7 +142,7 @@ multiply the batches by that figure and compare that with what is left of the us
 
 - Catch-up wave for works applied before `stray` existed: run `review.py stray` on `010`-`014`, `027`, `036`-`038`, `041`.
 - `stops.py` found about 380 misread full stops in shipped books, 244 of them in the Psalms (`027`), not queued. Each fix joins two sentences, which must then be
-  retagged (roughly 6-8 batches in all). Fix them in the catch-up wave only if the user agrees to that cost. Those of `042`-`059` are queued: they cost nothing extra.
+  retagged (roughly 6-8 batches in all). Fix them after the initial syntax pass (approved 2026-12-30). Those of `042`-`059` are queued: they cost nothing extra.
 - Restore the earlier, better tags for `011` 30:27 (S1250, dative list is `io`) and `012` 4:2 (S149): only accents had changed there.
   The old tags are in `swete-wave-backup/wave4/.generate-cache/lxx-syntax/chunks/`.
 - `tag_lint.py D/BATCH...` finds tags that pass the word count but call a predicate a subject. Run it on every returned batch
