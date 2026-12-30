@@ -97,5 +97,104 @@
     "w": 1,
     "surface": "Αἵγυπτον",
     "suggest": "Αἴγυπτον"
+  },
+  {
+    "sentenceId": 138,
+    "chapterLabel": "8",
+    "batchId": "036_b0001",
+    "note": "Intrusive ι.",
+    "w": 6,
+    "surface": "σοιυ",
+    "suggest": "σου"
+  },
+  {
+    "sentenceId": 164,
+    "chapterLabel": "9",
+    "batchId": "036_b0001",
+    "note": "Incorrect initial breathing and accent.",
+    "w": 3,
+    "surface": "ήμέραι",
+    "suggest": "ἡμέραι"
+  },
+  {
+    "sentenceId": 165,
+    "chapterLabel": "9",
+    "batchId": "036_b0001",
+    "note": "Vowel misread in genitive plural of ἀδικία.",
+    "w": 5,
+    "surface": "ἀδεκιῶν",
+    "suggest": "ἀδικιῶν"
+  },
+  {
+    "sentenceId": 174,
+    "chapterLabel": "9",
+    "batchId": "036_b0001",
+    "note": "Intrusive α in genitive plural.",
+    "w": 10,
+    "surface": "ἀνθρώπαων",
+    "suggest": "ἀνθρώπων"
+  },
+  {
+    "sentenceId": 190,
+    "chapterLabel": "10",
+    "batchId": "036_b0001",
+    "note": "Final ν misread as υ.",
+    "w": 4,
+    "surface": "νῦυ",
+    "suggest": "νῦν"
+  },
+  {
+    "sentenceId": 200,
+    "chapterLabel": "10",
+    "batchId": "036_b0001",
+    "note": "Relative pronoun requires rough breathing and circumflex.",
+    "w": 4,
+    "surface": "Ὤν",
+    "suggest": "ὧν"
+  },
+  {
+    "sentenceId": 209,
+    "chapterLabel": "10",
+    "batchId": "036_b0001",
+    "note": "ν misread as υ.",
+    "w": 1,
+    "surface": "ἵυα",
+    "suggest": "ἵνα"
+  },
+  {
+    "sentenceId": 241,
+    "chapterLabel": "12",
+    "batchId": "036_b0001",
+    "note": "Incorrect rough breathing in Αἴγυπτος.",
+    "w": 13,
+    "surface": "Αἵγυπτον",
+    "suggest": "Αἴγυπτον"
+  },
+  {
+    "sentenceId": 244,
+    "chapterLabel": "12",
+    "batchId": "036_b0001",
+    "note": "Grave accent expected in continuous text.",
+    "w": 8,
+    "surface": "Ὢν",
+    "suggest": "ὢν"
+  },
+  {
+    "sentenceId": 266,
+    "chapterLabel": "13",
+    "batchId": "036_b0001",
+    "note": "Second μ misread for ν.",
+    "w": 4,
+    "surface": "πλησμομήν",
+    "suggest": "πλησμονήν"
+  },
+  {
+    "sentenceId": 274,
+    "chapterLabel": "13",
+    "batchId": "036_b0001",
+    "note": "Assimilated prefix ἐγ- before κ.",
+    "w": 4,
+    "surface": "ἐνκεκρυμμένη",
+    "suggest": "ἐγκεκρυμμένη"
   }
 ]

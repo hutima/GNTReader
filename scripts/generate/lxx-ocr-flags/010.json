@@ -124,5 +124,140 @@
     "suggest": "αὐτῷ",
     "note": "Dative pronoun lacks iota subscript.",
     "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 49,
+    "chapterLabel": "2",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel corruption.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 58,
+    "chapterLabel": "2",
+    "w": 7,
+    "surface": "ἅψασθαὶ",
+    "suggest": "ἅψασθαι",
+    "note": "Incorrect final accent on infinitive.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 60,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "ἑ",
+    "suggest": "ἐ",
+    "note": "First fragment of incorrectly split ἐπὶ.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 61,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "Βόοσ",
+    "suggest": "Βόος",
+    "note": "Incorrect word-final sigma.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 61,
+    "chapterLabel": "2",
+    "w": 7,
+    "surface": "Απαγγελίᾳ",
+    "suggest": "Ἀπαγγελίᾳ",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 64,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "Φαγεῖν",
+    "suggest": "φαγεῖν",
+    "note": "Unexpected capitalization.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 67,
+    "chapterLabel": "2",
+    "w": 3,
+    "surface": "βοὸς",
+    "suggest": "Βόος",
+    "note": "Proper name Boos requires nominative spelling.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 72,
+    "chapterLabel": "2",
+    "w": 6,
+    "surface": "ἁ",
+    "suggest": "ἃ",
+    "note": "Missing grave accent.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 75,
+    "chapterLabel": "2",
+    "w": 4,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 76,
+    "chapterLabel": "2",
+    "w": 13,
+    "surface": "ἐνκατέλιπεν",
+    "suggest": "ἐγκατέλιπεν",
+    "note": "Incorrect nasal assimilation.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 76,
+    "chapterLabel": "2",
+    "w": 27,
+    "surface": "Εγγίζει",
+    "suggest": "Ἐγγίζει",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 77,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Misplaced breathing and accent.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 78,
+    "chapterLabel": "2",
+    "w": 8,
+    "surface": "Αγαθόν",
+    "suggest": "Ἀγαθόν",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 78,
+    "chapterLabel": "2",
+    "w": 11,
+    "surface": "ἑ",
+    "suggest": "μετὰ",
+    "note": "Extraneous fragment before μετὰ; likely corruption of ἅμα or duplicated preposition. Verify edition.",
+    "batchId": "010_b0001"
+  },
+  {
+    "sentenceId": 80,
+    "chapterLabel": "2",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel corruption.",
+    "batchId": "010_b0001"
   }
 ]
