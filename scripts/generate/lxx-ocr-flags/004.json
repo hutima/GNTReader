@@ -2680,5 +2680,428 @@
     "suggest": "αὐτῷ",
     "note": "Truncated dative pronoun.",
     "batchId": "004_b0007"
+  },
+  {
+    "sentenceId": 1103,
+    "chapterLabel": "24",
+    "w": 9,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτοῦ",
+    "note": "Incorrect ending for possessive genitive.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1112,
+    "chapterLabel": "24",
+    "w": 21,
+    "surface": "πλήρη",
+    "suggest": "πλήρη",
+    "note": "",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1113,
+    "chapterLabel": "24",
+    "w": 1,
+    "surface": "ὃσα",
+    "suggest": "ὅσα",
+    "note": "Incorrect accentuation.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1116,
+    "chapterLabel": "24",
+    "w": 23,
+    "surface": "Υψίστου",
+    "suggest": "Ὑψίστου",
+    "note": "Missing breathing.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1119,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "ἱστᾶι",
+    "suggest": "ἵσταται",
+    "note": "Malformed verb; likely ἔσται in this context.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1121,
+    "chapterLabel": "24",
+    "w": 2,
+    "surface": "έξεγερθήσεται",
+    "suggest": "ἐξεγερθήσεται",
+    "note": "Incorrect initial breathing.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1122,
+    "chapterLabel": "24",
+    "w": 13,
+    "surface": "Αμαλήκ",
+    "suggest": "Ἀμαλήκ",
+    "note": "Missing breathing.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1131,
+    "chapterLabel": "25",
+    "w": 11,
+    "surface": "ἔψαγεν",
+    "suggest": "ἔφαγεν",
+    "note": "Likely OCR substitution of ψ for φ.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1133,
+    "chapterLabel": "25",
+    "w": 12,
+    "surface": "παρααὐτοὺς",
+    "suggest": "παράδειξον αὐτοὺς",
+    "note": "Likely merged or omitted text; check edition.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1134,
+    "chapterLabel": "25",
+    "w": 7,
+    "surface": "Αποκτείνατε",
+    "suggest": "Ἀποκτείνατε",
+    "note": "Missing breathing.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1140,
+    "chapterLabel": "25",
+    "w": 11,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript in dative.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1140,
+    "chapterLabel": "25",
+    "w": 13,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1140,
+    "chapterLabel": "25",
+    "w": 19,
+    "surface": "ἱερατίας",
+    "suggest": "ἱερατείας",
+    "note": "Likely missing ε in ἱερατεία.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1141,
+    "chapterLabel": "25",
+    "w": 14,
+    "surface": "Ζαμβρεί",
+    "suggest": "Ζαμβρί",
+    "note": "Unusual spelling of Zimri; possible OCR variation.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1142,
+    "chapterLabel": "25",
+    "w": 6,
+    "surface": "είτιδι",
+    "suggest": "Μαδιανίτιδι",
+    "note": "Apparently truncated word referring to the Midianite woman.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1144,
+    "chapterLabel": "25",
+    "w": 12,
+    "surface": "Εχθραίνετε",
+    "suggest": "Ἐχθραίνετε",
+    "note": "Missing breathing.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1145,
+    "chapterLabel": "25",
+    "w": 5,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1146,
+    "chapterLabel": "26",
+    "w": 6,
+    "surface": "και",
+    "suggest": "καὶ",
+    "note": "Missing accent.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1146,
+    "chapterLabel": "26",
+    "w": 7,
+    "surface": "ελάλησεν",
+    "suggest": "ἐλάλησεν",
+    "note": "Missing breathing.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1146,
+    "chapterLabel": "26",
+    "w": 22,
+    "surface": "υιῶν",
+    "suggest": "υἱῶν",
+    "note": "Missing breathing.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1147,
+    "chapterLabel": "26",
+    "w": 17,
+    "surface": "Απὸ'",
+    "suggest": "Ἀπὸ",
+    "note": "Missing breathing and stray apostrophe.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1155,
+    "chapterLabel": "26",
+    "w": 3,
+    "surface": "ἢ",
+    "suggest": "ἡ",
+    "note": "Article requires rough breathing and no accent here.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1160,
+    "chapterLabel": "26",
+    "w": 16,
+    "surface": "κόρε",
+    "suggest": "Κόρε",
+    "note": "Proper name capitalization.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1162,
+    "chapterLabel": "26",
+    "w": 7,
+    "surface": "νον",
+    "suggest": "null",
+    "note": "Stray duplicated ending after ἀπέθανον.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1169,
+    "chapterLabel": "26",
+    "w": 11,
+    "surface": "χιλιάδεσ",
+    "suggest": "χιλιάδες",
+    "note": "Final sigma should be ς.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1172,
+    "chapterLabel": "26",
+    "w": 1,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1172,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "ἁ",
+    "suggest": "οἱ",
+    "note": "Article expected before the coordinated names.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1180,
+    "chapterLabel": "26",
+    "w": 12,
+    "surface": "χι",
+    "suggest": "χιλιάδες",
+    "note": "Word split across tokens 12–13.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1180,
+    "chapterLabel": "26",
+    "w": 13,
+    "surface": "λιάδες",
+    "suggest": "χιλιάδες",
+    "note": "Continuation of split word.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1186,
+    "chapterLabel": "26",
+    "w": 6,
+    "surface": "ἐξῆκον",
+    "suggest": "ἑξήκοντα",
+    "note": "Truncated numeral.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1188,
+    "chapterLabel": "26",
+    "w": 2,
+    "surface": "αρεδεί",
+    "suggest": "Ἀρεδεί",
+    "note": "Missing capitalization and breathing.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1190,
+    "chapterLabel": "26",
+    "w": 6,
+    "surface": "Σ",
+    "suggest": "Σάρεδ",
+    "note": "Apparently truncated proper name.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1195,
+    "chapterLabel": "26",
+    "w": 1,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1205,
+    "chapterLabel": "26",
+    "w": 5,
+    "surface": "τῶ",
+    "suggest": "τῷ",
+    "note": "Missing iota subscript.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1206,
+    "chapterLabel": "26",
+    "w": 4,
+    "surface": "θυγα",
+    "suggest": "θυγατρός",
+    "note": "Apparently truncated word; verify against edition.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1207,
+    "chapterLabel": "26",
+    "w": 7,
+    "surface": "εσσεράκοντα",
+    "suggest": "τεσσεράκοντα",
+    "note": "Missing initial τ.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1222,
+    "chapterLabel": "26",
+    "w": 7,
+    "surface": "Σαλπαἀδ",
+    "suggest": "Σαλπαάδ",
+    "note": "Incorrect breathing in proper name.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1251,
+    "chapterLabel": "26",
+    "w": 6,
+    "surface": "νομίαν",
+    "suggest": "null",
+    "note": "Stray ending following κληρονομίαν.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1260,
+    "chapterLabel": "26",
+    "w": 9,
+    "surface": "κόρε",
+    "suggest": "Κόρε",
+    "note": "Proper name capitalization.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1269,
+    "chapterLabel": "26",
+    "w": 8,
+    "surface": "ἔπε’",
+    "suggest": "ἐπὶ",
+    "note": "Likely corrupted preposition; verify edition.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1272,
+    "chapterLabel": "27",
+    "w": 2,
+    "surface": "π",
+    "suggest": "προσελθοῦσαι",
+    "note": "Word split across tokens 2–3.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1272,
+    "chapterLabel": "27",
+    "w": 3,
+    "surface": "ροσελθοῦσαι",
+    "suggest": "προσελθοῦσαι",
+    "note": "Continuation of split word.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1274,
+    "chapterLabel": "27",
+    "w": 48,
+    "surface": "κόρε",
+    "suggest": "Κόρε",
+    "note": "Proper name capitalization.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1277,
+    "chapterLabel": "27",
+    "w": 3,
+    "surface": "κατάσῳ",
+    "suggest": "κατὰ σῶμα",
+    "note": "Malformed word; likely corruption. Verify against edition.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1280,
+    "chapterLabel": "27",
+    "w": 11,
+    "surface": "περ",
+    "suggest": "περι",
+    "note": "Truncated prefix of περιθήσεις.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1280,
+    "chapterLabel": "27",
+    "w": 12,
+    "surface": "θήσεις",
+    "suggest": "περιθήσεις",
+    "note": "Continuation of split verb.",
+    "batchId": "004_b0008"
+  },
+  {
+    "sentenceId": 1284,
+    "chapterLabel": "27",
+    "w": 15,
+    "surface": "ἔγγιοτα",
+    "suggest": "ἔγγιστα",
+    "note": "Likely ο misread for σ.",
+    "batchId": "004_b0008"
   }
 ]

@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated: 2026-12-30 (LXX syntax 25/57 books compiled / 60.3% corpus; next 027_b0011, 027_b0012)
+Last updated: 2026-12-30 (LXX syntax 25/57 books compiled / 60.3% corpus; next 027_b0012, 027_b0013)
 
 ## What this project is
 
@@ -128,7 +128,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-30T00:44:12+00:00 by codex-44707-2458da. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
+Updated 2026-12-30T00:47:01+00:00 by codex-44707-2458da. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
 
 | Orchestrator | Worker | Task | Batch | Started (UTC) | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -137,9 +137,9 @@ Updated 2026-12-30T00:44:12+00:00 by codex-44707-2458da. Check local claims in `
 **Workflow** From 024 onward, screen the extracted Greek, triage and review flags, validate correction candidates, regenerate affected morphology and glosses, and re-extract before syntax tagging. One worker handles older OCR. Never overwrite cached syntax or reassign a live claim.
 
 ### Last session (2026-12-29, Codex)
-- `gpt-6-luna` via Codex CLI. Cumulative usage over 86 slices including any in-progress retries = **12,754,832** tokens (no session cap). 129 retries, 61 fallbacks, 4341 new OCR flags.
-- OCR used 6,168,248 tokens for 5,477 reviewed flags, plus 166,445 words screened. Review decisions are tracked. Older correction candidates await application and retagging.
-- Uncapped session, slice 86 (3 worker results recorded). Partial: 027 11/17. Unstarted: 31. Next: 027_b0011, 027_b0012.
+- `gpt-6-luna` via Codex CLI. Cumulative usage over 87 slices including any in-progress retries = **12,905,433** tokens (no session cap). 130 retries, 61 fallbacks, 4392 new OCR flags.
+- OCR used 6,241,825 tokens for 5,497 reviewed flags, plus 168,431 words screened. Review decisions are tracked. Older correction candidates await application and retagging.
+- Uncapped session, slice 87 (3 worker results recorded). Partial: 027 12/17. Unstarted: 31. Next: 027_b0012, 027_b0013.
 - Completion rate 360,800 / 598,227 words (60.3%), 25/57 books.
 
 ### Previous session (2026-12-29, Flash)
@@ -170,12 +170,12 @@ Updated 2026-12-30T00:44:12+00:00 by codex-44707-2458da. Check local claims in `
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **Current or next by lane** ocr-first 024_ocr_b0000, ocr-catchup 004_b0008, syntax-1 027_b0011. Check claims first.
-- **Pending correction application** Candidate verses by work, excluding already applied sets — 001 (585), 002 (368), 003 (198), 015 (249), 016 (221), 017 (54), 018 (53), 019 (51), 020 (78), 021 (23), 022 (2), 023 (109). Retagging is tracked separately below.
-- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4, 027 17/17, 028 3/3, 029 6/6. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied), 027 (308 applied), 028 (64 applied), 029 (43 applied). Older scans 001 17/17, 002 12/12, 003 10/10, 004 8/13. Unscanned older works 005, 006, 008, 010, 011, 012, 041. Check active claims before assigning the next missing batch.
-- **Partial** 027 11/17. Resume 027_b0011, 027_b0012. A fresh clone starts partial books at b0000.
-- **Pending** 32 books including 31 unstarted, 237,427 words in total. Local cache leaves 122 batches / 214,534 words to tag.
-- **OCR backlog** 393 unreviewed flags across 024 (20), 025 (11), 026 (29), 027 (35), 004 (298). Partial books have raw flag counts. Retag queue has 106 sentences for 013 and 187 for 014.
+- **Current or next by lane** syntax-1 027_b0012, ocr-first 025_ocr_b0000, ocr-catchup 004_b0009. Check claims first.
+- **Pending correction application** Candidate verses by work, excluding already applied sets — 001 (585), 002 (368), 003 (198), 015 (249), 016 (221), 017 (54), 018 (53), 019 (51), 020 (78), 021 (23), 022 (2), 023 (109), 024 (7). Retagging is tracked separately below.
+- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4, 027 17/17, 028 3/3, 029 6/6. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied), 027 (308 applied), 028 (64 applied), 029 (43 applied). Older scans 001 17/17, 002 12/12, 003 10/10, 004 9/13. Unscanned older works 005, 006, 008, 010, 011, 012, 041. Check active claims before assigning the next missing batch.
+- **Partial** 027 12/17. Resume 027_b0012, 027_b0013. A fresh clone starts partial books at b0000.
+- **Pending** 32 books including 31 unstarted, 237,427 words in total. Local cache leaves 121 batches / 212,582 words to tag.
+- **OCR backlog** 424 unreviewed flags across 025 (11), 026 (29), 027 (39), 004 (345). Partial books have raw flag counts. Retag queue has 106 sentences for 013 and 187 for 014.
 - **Pre-packed restart schedule** 10 waves in `scripts/generate/lxx-syntax-progress.json`.
 
 ### Cold-session restart prompt (agent-agnostic)
@@ -195,7 +195,7 @@ Read only these four files before taking action:
 - `scripts/generate/lxx-syntax-workflow.py`
 
 ## 2. Session and worker rules
-Continue until stopped or runtime exhaustion. No session cap. Cumulative Luna spend 12,754,832. Current or next assignments — ocr-first 024_ocr_b0000, ocr-catchup 004_b0008, syntax-1 027_b0011.
+Continue until stopped or runtime exhaustion. No session cap. Cumulative Luna spend 12,905,433. Current or next assignments — syntax-1 027_b0012, ocr-first 025_ocr_b0000, ocr-catchup 004_b0009.
 Inspect claims, cached chunks, scan stats and live processes before resuming. Local supervisor at /Users/hutima/Documents/Codex/2026-12-29/continue-lxx-syntax-tagging-and-or/work/resume_luna.py uses the adjacent scan receipts and an exclusive supervisor.lock. Run from repo root only when idle. Never duplicate active or complete work.
 Use up to three gpt-6-luna Codex CLI workers, one per lane. Supply inline Greek and morphology, unchanged workflow instructions and structured JSON with no tools. Preserve 2,200-word packing, validation, targeted retries and fallback.
 From 024 onward scan, triage, review, validate and apply corrections, regenerate morphology, glosses and extraction before tagging. Preserve prior chunks and review additional flags. Continue older OCR in order. Track application and retagging separately.

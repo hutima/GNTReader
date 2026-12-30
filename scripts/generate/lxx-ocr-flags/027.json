@@ -313,5 +313,41 @@
     "suggest": "εἴπωσιν",
     "note": "Aorist subjunctive of λέγω has smooth breathing.",
     "batchId": "027_b0008"
+  },
+  {
+    "sentenceId": 2263,
+    "chapterLabel": "101",
+    "w": 13,
+    "surface": "ἦ",
+    "suggest": "ᾗ",
+    "note": "Relative dative with ἡμέρᾳ.",
+    "batchId": "027_b0011"
+  },
+  {
+    "sentenceId": 2330,
+    "chapterLabel": "103",
+    "w": 6,
+    "surface": "ἀσφαλίαν",
+    "suggest": "ἀσφάλειαν",
+    "note": "Expected accusative of ἀσφάλεια.",
+    "batchId": "027_b0011"
+  },
+  {
+    "sentenceId": 2340,
+    "chapterLabel": "103",
+    "w": 4,
+    "surface": "καρίαν",
+    "suggest": "καρδίαν",
+    "note": "Accusative of καρδία, heart.",
+    "batchId": "027_b0011"
+  },
+  {
+    "sentenceId": 2399,
+    "chapterLabel": "104",
+    "w": 5,
+    "surface": "βασιλειῶν",
+    "suggest": "βασιλείων",
+    "note": "Expected genitive plural of βασίλειον, royal palace.",
+    "batchId": "027_b0011"
   }
 ]
