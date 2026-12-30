@@ -466,5 +466,23 @@
     "suggest": "συνδυάσω",
     "note": "Spelling of συνδυάζω.",
     "batchId": "027_b0015"
+  },
+  {
+    "sentenceId": 3294,
+    "chapterLabel": "149",
+    "w": 9,
+    "surface": "ῥομφαὶαι",
+    "suggest": "ῥομφαῖαι",
+    "note": "Incorrect accent on the diphthong.",
+    "batchId": "027_b0016"
+  },
+  {
+    "sentenceId": 3294,
+    "chapterLabel": "149",
+    "w": 39,
+    "surface": "ποῦ",
+    "suggest": "τοῦ",
+    "note": "Context requires the articular infinitive τοῦ ποιῆσαι.",
+    "batchId": "027_b0016"
   }
 ]
