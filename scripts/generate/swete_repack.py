@@ -26,9 +26,11 @@ def plan(old, new, chunks, retag):
     return retag.rebuild(old, new, chunks, {})
 
 
-def pilot_batches(old, new, chunks, rows, retag):
+def pilot_batches(old, new, chunks, rows, retag, reviewed_boundaries=False):
     # Transfer each historical cut only when its two flanking sentences survive
-    # uniquely and remain adjacent. Ambiguous cuts need separate review.
+    # uniquely and remain adjacent. Ambiguous cuts need separate review. After that
+    # review, reviewed_boundaries maps a cut by position, provided the sentence count
+    # is unchanged and both flanking sentences still cover the same verses.
     before = retag.sentences(old)
     after = retag.sentences(new)
     old_ids, new_ids = list(before), list(after)
@@ -50,7 +52,11 @@ def pilot_batches(old, new, chunks, rows, retag):
         left = index.get(retag.signature(before[old_ids[offset - 1]]), [])
         right = index.get(retag.signature(before[old_ids[offset]]), [])
         if len(left) != 1 or len(right) != 1 or left[0] + 1 != right[0]:
-            raise ValueError('Ambiguous historical pilot boundary')
+            verses = lambda s: [w['verseKey'] for w in (s['words'][0], s['words'][-1])]
+            if not (reviewed_boundaries and len(old_ids) == len(new_ids) and all(
+                    verses(before[old_ids[i]]) == verses(after[new_ids[i]]) for i in (offset - 1, offset))):
+                raise ValueError('Ambiguous historical pilot boundary')
+            right = [offset]
         cuts.append(right[0])
     cuts.append(len(new_ids))
     if any(a >= b for a, b in zip(cuts, cuts[1:])):
@@ -59,7 +65,7 @@ def pilot_batches(old, new, chunks, rows, retag):
             for bid, a, b in zip(expected, cuts, cuts[1:])]
 
 
-def build(old, new, chunks, replacements, retag, scripts):
+def build(old, new, chunks, replacements, retag, scripts, reviewed_boundaries=False):
     _, pending = plan(old, new, chunks, retag)
     if set(replacements) != set(pending):
         raise ValueError(f'Replacement IDs must equal pending IDs: {pending}')
@@ -67,7 +73,7 @@ def build(old, new, chunks, replacements, retag, scripts):
     if missing:
         raise ValueError('Incomplete replacements')
     if new['work'] in PILOTS:
-        return pilot_batches(old, new, chunks, rows, retag)
+        return pilot_batches(old, new, chunks, rows, retag, reviewed_boundaries)
     by_id = {r['id']: r for r in rows}
     return [dict(work=new['work'], batchId=b['batchId'],
                  sentences=[by_id[s['id']] for p in b['paragraphs'] for s in p['sentences']])

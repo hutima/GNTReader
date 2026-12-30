@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { LXX_BOOKS, LXX_REVISION, LXX_SOURCE, counterpartStart, lxxBookUrl } from '@/io/lxxBooks';
+import { LXX_BOOKS, LXX_REVISION, LXX_SOURCE, LXX_WORKS, counterpartStart, lxxBookUrl } from '@/io/lxxBooks';
 import { lxxOpeningText, sweteBookInfoFromDocument, sweteXmlToChapters } from '@/io/lxx';
 import { parseXml } from '@/io/lowfat';
 import { lxxVerseFingerprint, lxxWordParts, LXX_MORPH_REVISION } from '@/io/lxxMorphology';
@@ -67,7 +67,7 @@ describe('Swete reading edition', () => {
     expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v2-lxx-syntax-2/1/1`);
     expect(chapterCacheKey(LXX_SOURCE, 1, 1, 'lxx-corpus-2')).toBe(`${LXX_SOURCE}-v2-lxx-corpus-2/1/1`);
     expect(chapterCacheKey(LXX_SOURCE, 1, 1, 'elision-2')).toBe(`${LXX_SOURCE}-v2-elision-2/1/1`);
-    expect(chapterCacheKey(LXX_SOURCE, 32, 2, null)).toBe(`${LXX_SOURCE}-v3/32/2`);
+    expect(chapterCacheKey(LXX_SOURCE, 32, 2, null)).toBe(`${LXX_SOURCE}-v${LXX_WORKS.find((work) => work.bookNum === 32)!.morphologyRevision}/32/2`);
   });
 
   it('requires a complete, ordered set of chapters', () => {
@@ -105,7 +105,8 @@ describe('Swete reading edition', () => {
 
   it('keeps native Jonah references and fingerprints while displaying print corrections', () => {
     const book = LXX_BOOKS.find((entry) => entry.num === 32)!;
-    const source = ['ΚΑΙ ἐγένετο', 'τὸν λαὸν τὸν ἅγιόν', 'καὶ', 'ἐν σκιῷ'];
+    const verse = '⁵καὶ ἐγώ εἶπα Ἀπῶσμαι ἐξ ὀφθαλμῶν σου· ἆρα προσθήσω τοῦ ἐπιβλέψαι πρὸς τὸν λαὸν τὸν ἅγιόν σου;';
+    const source = ['ΚΑΙ ἐγένετο', verse, 'καὶ', 'ἐν σκιῷ'];
     const labels = [1, 5, 1, 5];
     const xml = `<root>${source.map((line, i) =>
       `<div subtype="chapter" n="${i + 1}"><div subtype="verse" n="${labels[i]}"><p>${line}</p></div></div>`,
@@ -115,7 +116,7 @@ describe('Swete reading edition', () => {
       'Jonah 1:1', 'Jonah 2:5', 'Jonah 3:1', 'Jonah 4:5',
     ]);
     expect(chapters[1]!.verses[0]!.editionText).toMatchObject({
-      text: 'τὸν λαὸν τὸν ἅγιόν', display: 'τὸν ναὸν τὸν ἅγιόν',
+      text: verse, display: 'καὶ ἐγώ εἶπα Ἀπῶσμαι ἐξ ὀφθαλμῶν σου· ἄρα προσθήσω τοῦ ἐπιβλέψαι πρὸς τὸν ναὸν τὸν ἅγιόν σου;',
     });
     for (const chapter of chapters) {
       expect(counterpartStart(32, chapter.chapter, 'lxx')).toEqual({ chapter: chapter.chapter });

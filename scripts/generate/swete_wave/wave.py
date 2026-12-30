@@ -5,6 +5,7 @@ start WAVE WORK...    back up, apply plan + resolved repairs, regenerate, write 
 resume WAVE WORK...   same, after a failed regeneration (repairs already applied)
 check BATCH_PATH...   validate worker output (D/BATCH.out.json)
 finish WAVE WORK...   merge tags, repack, compile, OCR flags, verify against the backup
+                      (--reviewed-pilot-boundaries: 010/041 cuts whose flanking sentences were respelled, after checking them)
 tagprep WORK...       write prompts for untagged batches of new books (.generate-cache/lxx-syntax/tag-work)
 taginstall WORK...    install validated outputs as checkpoints, compile, flags, verify
 status                report unfinished waves and batches from disk
@@ -38,7 +39,7 @@ def regen(works,wave):
     print(run('npm','run','-s','generate:lxx','--',*works)); print(run('npm','run','-s','generate:lxx-glosses').splitlines()[-1])
     run('npm','run','-s','generate:lxx-syntax:extract','--',*works)
 def wd(w): return C/'swete-wave-backup'/w
-cmd,*a=sys.argv[1:]
+reviewed='--reviewed-pilot-boundaries' in sys.argv; cmd,*a=[x for x in sys.argv[1:] if x!='--reviewed-pilot-boundaries']
 if cmd in('start','resume'):
     wave,*works=a
     if cmd=='start': s=json.loads(run('python3','-B',str(S/'apply_wave.py'),'--wave',wave,'--works',*works))
@@ -70,7 +71,7 @@ elif cmd=='finish':
             exp,v,e,ocr=check(bf)
             if e: sys.exit(f'{bf.name}: {e[:5]}')
             for sid in v: rep[sid]={'id':sid,'tags':v[sid],**({'ocr':ocr[sid]} if sid in ocr else {}),'wordFingerprint':RT.fingerprint(sents[sid])}
-        staged[w]=RP.build(old,new,chunks,rep,RT,R/'scripts/generate')
+        staged[w]=RP.build(old,new,chunks,rep,RT,R/'scripts/generate',reviewed)
         dump(B/f'retag-result-{w}.json',{'work':w,'wave':wave,'sentences':[{k:x for k,x in r.items() if k!='wordFingerprint'} for r in rep.values()]})
     for w,bs in staged.items():
         d=C/'chunks'/w; shutil.rmtree(d); d.mkdir()

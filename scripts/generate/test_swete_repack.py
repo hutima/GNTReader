@@ -37,9 +37,13 @@ class RepackTests(unittest.TestCase):
     def test_ruth_backup_to_current(self):
         backup = CACHE / 'swete-backup/010/.generate-cache/lxx-syntax'
         old = pack.read(backup / 'extracted/010.json')
-        new = pack.read(CACHE / 'extracted/010.json')
+        # State right after the Ruth 1:2 repair. Wave 3 later changed other verses.
+        after = CACHE / 'swete-wave-backup/wave3/.generate-cache/lxx-syntax'
+        if not after.is_dir():
+            after = CACHE
+        new = pack.read(after / 'extracted/010.json')
         original = chunks(backup, '010')
-        current = chunks(CACHE, '010')
+        current = chunks(after, '010')
         rows, pending = pack.plan(old, new, original, retag)
         self.assertEqual(pending, [3, 4])
         self.assertEqual(len(rows), 143)
@@ -52,6 +56,12 @@ class RepackTests(unittest.TestCase):
         rep[3]['wordFingerprint'] = 'stale'
         with self.assertRaisesRegex(ValueError, 'Stale'):
             pack.build(old, new, original, rep, retag, SCRIPTS)
+
+    def test_live_pilot_boundaries(self):
+        for work, starts in (('010', ['1:1', '2:4', '3:1', '4:18']), ('041', ['1:1', '4:1'])):
+            sents = retag.sentences(pack.read(CACHE / f'extracted/{work}.json'))
+            live = chunks(CACHE, work)
+            self.assertEqual([sents[c['sentences'][0]['id']]['words'][0]['verseKey'] for c in live], starts)
 
     def test_jonah_pilot_identity(self):
         old = pack.read(CACHE / 'extracted/041.json')
@@ -136,6 +146,15 @@ class PortableRepackTests(unittest.TestCase):
         _, pending = pack.plan(old, new, original, retag)
         with self.assertRaisesRegex(ValueError, 'boundary'):
             pack.build(old, new, original, replacements(new, pending), retag, SCRIPTS)
+
+        # Reviewed opt-in maps the cut by position while the verses still match.
+        rep = replacements(new, pending)
+        result = pack.build(old, new, original, rep, retag, SCRIPTS, reviewed_boundaries=True)
+        self.assertEqual([[r['id'] for r in c['sentences']] for c in result], [[1, 2], [3, 4]])
+        moved = copy.deepcopy(new)
+        moved['paragraphs'][0]['sentences'][2]['words'][0]['verseKey'] = '1:9'
+        with self.assertRaisesRegex(ValueError, 'boundary'):
+            pack.build(old, moved, original, replacements(moved, pending), retag, SCRIPTS, reviewed_boundaries=True)
 
 
 def pack_batches_ids(work):

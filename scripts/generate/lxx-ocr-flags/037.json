@@ -1,14 +1,5 @@
 [
   {
-    "sentenceId": 5,
-    "chapterLabel": "1",
-    "w": 16,
-    "surface": "Χάρράν",
-    "suggest": "Χαρράν",
-    "note": "Misplaced accent.",
-    "batchId": "037_b0000"
-  },
-  {
     "sentenceId": 14,
     "chapterLabel": "1",
     "w": 27,
@@ -16,23 +7,5 @@
     "suggest": "ἐμπλατύνωσιν",
     "note": "Assimilation of prefix before π.",
     "batchId": "037_b0000"
-  },
-  {
-    "sentenceId": 60,
-    "chapterLabel": "4",
-    "w": 31,
-    "surface": "οἱδ’",
-    "suggest": "οὐδ’",
-    "note": "Context requires οὐδ’ ὣς, meaning not even so.",
-    "batchId": "037_b0000"
-  },
-  {
-    "sentenceId": 170,
-    "chapterLabel": "9",
-    "w": 2,
-    "surface": "τῆ",
-    "suggest": "τῇ",
-    "note": "Dative article requires iota subscript and circumflex.",
-    "batchId": "037_b0001"
   }
 ]
