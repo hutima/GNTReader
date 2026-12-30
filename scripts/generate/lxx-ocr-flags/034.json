@@ -277,5 +277,50 @@
     "suggest": "Πᾶν",
     "note": "Likely initial letter misrecognition",
     "batchId": "034_b0005"
+  },
+  {
+    "sentenceId": 1177,
+    "chapterLabel": "37",
+    "w": 1,
+    "surface": "Τᾶς",
+    "suggest": "Τίς",
+    "note": "Likely corrupted interrogative.",
+    "batchId": "034_b0006"
+  },
+  {
+    "sentenceId": 1181,
+    "chapterLabel": "37",
+    "w": 5,
+    "surface": "τῆ",
+    "suggest": "τῇ",
+    "note": "Missing iota subscript.",
+    "batchId": "034_b0006"
+  },
+  {
+    "sentenceId": 1268,
+    "chapterLabel": "39",
+    "w": 3,
+    "surface": "υἱὰρὶ",
+    "suggest": "υἱοὶ",
+    "note": "Corrupted vocative plural form.",
+    "batchId": "034_b0006"
+  },
+  {
+    "sentenceId": 1282,
+    "chapterLabel": "39",
+    "w": 2,
+    "surface": "ὀδοὶ",
+    "suggest": "ὁδοὶ",
+    "note": "Missing rough breathing.",
+    "batchId": "034_b0006"
+  },
+  {
+    "sentenceId": 1312,
+    "chapterLabel": "40",
+    "w": 1,
+    "surface": "ἄχει",
+    "suggest": "ἄχυρον",
+    "note": "Uncertain reading; surface retained.",
+    "batchId": "034_b0006"
   }
 ]

@@ -1,0 +1,128 @@
+[
+  {
+    "sentenceId": 3,
+    "chapterLabel": "1",
+    "w": 14,
+    "surface": "ών",
+    "suggest": "ἦσαν",
+    "note": "Likely corrupted verbal form.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 11,
+    "chapterLabel": "1",
+    "w": 20,
+    "surface": "Επέσκεπται",
+    "suggest": "ἐπέσκεπται",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 20,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "Επιστράφητε",
+    "suggest": "ἐπιστράφητε",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "ἑ",
+    "suggest": "ἐμέ",
+    "note": "Likely truncated pronoun before μοῦ; context requires μετ’ ἐμοῦ.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 21,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "μοῦ",
+    "suggest": "μου",
+    "note": "Likely split or duplicated pronoun; expected μετ’ ἐμοῦ.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 31,
+    "chapterLabel": "1",
+    "w": 20,
+    "surface": "καἰ",
+    "suggest": "καὶ",
+    "note": "Misplaced breathing on conjunction.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 35,
+    "chapterLabel": "1",
+    "w": 17,
+    "surface": "Επορεύθησαν",
+    "suggest": "ἐπορεύθησαν",
+    "note": "Missing initial breathing.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 36,
+    "chapterLabel": "1",
+    "w": 8,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 38,
+    "chapterLabel": "1",
+    "w": 4,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 38,
+    "chapterLabel": "1",
+    "w": 6,
+    "surface": "ἀπέ",
+    "suggest": "ἀπέστρεψέν",
+    "note": "Verb split across words 6–7.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 38,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "στρεψέν",
+    "suggest": "ἀπέστρεψέν",
+    "note": "Continuation of split verb.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 40,
+    "chapterLabel": "1",
+    "w": 2,
+    "surface": "ἐπέ",
+    "suggest": "εἶπεν",
+    "note": "Incomplete verb before the subject Νωεμείν.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 41,
+    "chapterLabel": "1",
+    "w": 7,
+    "surface": "ἁρχῇ",
+    "suggest": "ἀρχῇ",
+    "note": "Incorrect initial breathing.",
+    "batchId": "010_b0000"
+  },
+  {
+    "sentenceId": 43,
+    "chapterLabel": "2",
+    "w": 11,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Dative pronoun lacks iota subscript.",
+    "batchId": "010_b0000"
+  }
+]

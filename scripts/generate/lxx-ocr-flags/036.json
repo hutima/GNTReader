@@ -1,0 +1,101 @@
+[
+  {
+    "sentenceId": 1,
+    "chapterLabel": "1",
+    "batchId": "036_b0000",
+    "note": "Missing accent.",
+    "w": 1,
+    "surface": "Λογος",
+    "suggest": "Λόγος"
+  },
+  {
+    "sentenceId": 2,
+    "chapterLabel": "1",
+    "batchId": "036_b0000",
+    "note": "Corrupted spelling of Hosea.",
+    "w": 5,
+    "surface": "Ὡσκῆε",
+    "suggest": "Ὡσηέ"
+  },
+  {
+    "sentenceId": 15,
+    "chapterLabel": "2",
+    "batchId": "036_b0000",
+    "note": "Dative article requires iota subscript.",
+    "w": 2,
+    "surface": "τῆ",
+    "suggest": "τῇ"
+  },
+  {
+    "sentenceId": 36,
+    "chapterLabel": "2",
+    "batchId": "036_b0000",
+    "note": "Word split across tokens 15–16.",
+    "w": 15,
+    "surface": "ἐλπ",
+    "suggest": "ἐλπίδι"
+  },
+  {
+    "sentenceId": 88,
+    "chapterLabel": "5",
+    "batchId": "036_b0000",
+    "note": "Incorrect accentuation of the personal pronoun.",
+    "w": 2,
+    "surface": "ἐγῶ",
+    "suggest": "ἐγώ"
+  },
+  {
+    "sentenceId": 106,
+    "chapterLabel": "7",
+    "batchId": "036_b0000",
+    "note": "Final ν misread as υ.",
+    "w": 18,
+    "surface": "αὐτῶυ",
+    "suggest": "αὐτῶν"
+  },
+  {
+    "sentenceId": 109,
+    "chapterLabel": "7",
+    "batchId": "036_b0000",
+    "note": "Final ν misread as υ.",
+    "w": 4,
+    "surface": "αὐτῶυ",
+    "suggest": "αὐτῶν"
+  },
+  {
+    "sentenceId": 111,
+    "chapterLabel": "7",
+    "batchId": "036_b0000",
+    "note": "Final ν misread as υ.",
+    "w": 2,
+    "surface": "τῶυ",
+    "suggest": "τῶν"
+  },
+  {
+    "sentenceId": 112,
+    "chapterLabel": "7",
+    "batchId": "036_b0000",
+    "note": "Two words merged.",
+    "w": 17,
+    "surface": "ἐνεπλήσθηπρωὶ",
+    "suggest": "ἐνεπλήσθη πρωὶ"
+  },
+  {
+    "sentenceId": 115,
+    "chapterLabel": "7",
+    "batchId": "036_b0000",
+    "note": "Nasal assimilation before κ.",
+    "w": 9,
+    "surface": "ἐνκρυφίας",
+    "suggest": "ἐγκρυφίας"
+  },
+  {
+    "sentenceId": 119,
+    "chapterLabel": "7",
+    "batchId": "036_b0000",
+    "note": "Incorrect breathing in Egypt.",
+    "w": 1,
+    "surface": "Αἵγυπτον",
+    "suggest": "Αἴγυπτον"
+  }
+]
