@@ -3301,5 +3301,221 @@
     "suggest": "ἐπατάξαμεν",
     "note": "Second fragment of the split verb.",
     "batchId": "005_b0008"
+  },
+  {
+    "sentenceId": 955,
+    "chapterLabel": "29",
+    "w": 18,
+    "surface": "ξυλοπλοινοις",
+    "suggest": "ξυλοπρίστου",
+    "note": "Corrupt form in the expression ἀπὸ ξυλοπρίστου κόπου.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 955,
+    "chapterLabel": "29",
+    "w": 36,
+    "surface": "ἀρίς",
+    "suggest": "ἀραῖς",
+    "note": "Dative plural of ἀρά, parallel to διαθήκῃ.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 957,
+    "chapterLabel": "29",
+    "w": 39,
+    "surface": "γῆ",
+    "suggest": "γῇ",
+    "note": "Dative after ἐν.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 959,
+    "chapterLabel": "29",
+    "w": 11,
+    "surface": "ἠ’",
+    "suggest": "ἢ",
+    "note": "Disjunction with incorrect accent and apostrophe.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 962,
+    "chapterLabel": "29",
+    "w": 7,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript in dative.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 962,
+    "chapterLabel": "29",
+    "w": 25,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript in dative.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 964,
+    "chapterLabel": "29",
+    "w": 14,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 964,
+    "chapterLabel": "29",
+    "w": 53,
+    "surface": "όναβῇ",
+    "suggest": "ἀναβῇ",
+    "note": "Corrupt initial letters of the verb.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 973,
+    "chapterLabel": "30",
+    "w": 13,
+    "surface": "δίε",
+    "suggest": "διὰ",
+    "note": "Preposition required before σέ.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 977,
+    "chapterLabel": "30",
+    "w": 6,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 985,
+    "chapterLabel": "30",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 986,
+    "chapterLabel": "30",
+    "w": 1,
+    "surface": "Ἰδοὐ",
+    "suggest": "Ἰδοὺ",
+    "note": "Incorrect accent placement.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 991,
+    "chapterLabel": "30",
+    "w": 13,
+    "surface": "Τύριον",
+    "suggest": "Κύριον",
+    "note": "Initial Τ misread for Κ in Κύριον τὸν θεόν σου.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1003,
+    "chapterLabel": "31",
+    "w": 19,
+    "surface": "ἐνκαταλίπῃ",
+    "suggest": "ἐγκαταλίπῃ",
+    "note": "Assimilated prefix in ἐγκαταλείπω.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1004,
+    "chapterLabel": "31",
+    "w": 8,
+    "surface": "αὐτῶ",
+    "suggest": "αὐτῷ",
+    "note": "Missing iota subscript in dative.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1006,
+    "chapterLabel": "31",
+    "w": 13,
+    "surface": "ἐνκαταλίπῃ",
+    "suggest": "ἐγκαταλίπῃ",
+    "note": "Assimilated prefix in ἐγκαταλείπω.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1009,
+    "chapterLabel": "31",
+    "w": 26,
+    "surface": "Τύριον",
+    "suggest": "Κύριον",
+    "note": "Initial Τ misread for Κ in Κύριον τὸν θεόν.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1013,
+    "chapterLabel": "31",
+    "w": 4,
+    "surface": "κα",
+    "suggest": "καὶ",
+    "note": "Truncated conjunction.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1013,
+    "chapterLabel": "31",
+    "w": 11,
+    "surface": "κοὶ",
+    "suggest": "καὶ",
+    "note": "Vowel misread in conjunction.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1017,
+    "chapterLabel": "31",
+    "w": 20,
+    "surface": "ἱστᾶι",
+    "suggest": "ἔσται",
+    "note": "Corrupt form in καὶ τὸ πρόσωπόν μου ἀπ’ αὐτῶν καὶ ἔσται κατάβρωμα.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1039,
+    "chapterLabel": "32",
+    "w": 10,
+    "surface": "ὄτι",
+    "suggest": "ὅτι",
+    "note": "Missing rough breathing in conjunction.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1041,
+    "chapterLabel": "32",
+    "w": 1,
+    "surface": "θεὸ",
+    "suggest": "θεὸς",
+    "note": "Missing final sigma in nominative.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1050,
+    "chapterLabel": "32",
+    "w": 11,
+    "surface": "δρία",
+    "suggest": "ὅρια",
+    "note": "Corrupt spelling of ὅρια, boundaries.",
+    "batchId": "005_b0009"
+  },
+  {
+    "sentenceId": 1051,
+    "chapterLabel": "32",
+    "w": 4,
+    "surface": "Τυρίου",
+    "suggest": "κυρίου",
+    "note": "Initial Τ misread for κ in μερὶς κυρίου.",
+    "batchId": "005_b0009"
   }
 ]
