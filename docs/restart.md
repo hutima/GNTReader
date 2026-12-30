@@ -131,7 +131,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 
 ### Active LXX assignments
 
-Updated 2026-12-30T00:15:07+00:00 by codex-25946-a41518. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
+Updated 2026-12-30T00:15:33+00:00 by codex-25946-a41518. Check local claims in `.generate-cache/lxx-syntax/claims/` before dispatch. The table is a snapshot. Coordinate shared writes with the active supervisor.
 
 | Orchestrator | Worker | Task | Batch | Started (UTC) | Status |
 | --- | --- | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ Updated 2026-12-30T00:15:07+00:00 by codex-25946-a41518. Check local claims in `
 - `gpt-6-luna` via Codex CLI. Slice spends 177,630 + 220,011 + 171,112 + 195,650 + 177,576 + 188,191 + 189,517 + 191,553 + 124,872 + 83,600 + 108,991 + 116,151 + 114,157 + 145,244 + 137,882 + 147,968 + 105,882 + 151,782 + 142,906 + 133,201 + 152,157 + 152,278 + 131,384 + 206,645 + 185,868 + 113,426 + 128,882 + 223,007 + 161,875 + 194,819 + 207,200 + 177,251 + 162,033 + 166,822 + 126,844 + 213,080 + 241,601 + 175,486 + 172,927 + 141,353 + 116,385 + 236,506 + 235,076 + 222,544 + 20,552 + 182,099 + 223,004 + 175,101 + 210,976 + 205,998 + 161,807 + 76,421 + 82,696 + 73,527 + 202,559 + 187,854 + 205,190 + 159,403 + 79,619 + 81,734 + 78,507 + 82,205 + 93,819 + 85,042 + 114,013 + 109,402 + 112,323 + 109,533 + 111,298 + 114,981 + 87,286 + 83,275 + 79,945 + 41,176 + 45,745 + 143,627 + 150,962 + 112,372 + 140,086 = **11,493,462** tokens (no session cap). 123 retries, 60 fallbacks, 3996 new OCR flags.
 - OCR used 5,443,276 tokens for 5,419 reviewed flags, plus 140,857 words screened. Review decisions are tracked. Older correction candidates await application and retagging.
 - Uncapped session, slice 79 (3 worker results recorded). Partial: 027 4/17. Unstarted: 31. Next: 027_b0004, 027_b0005. Next-session default cap = 9,194,769.
-- Completion rate 360,800 / 598,229 words (60.3%), 25/57 books.
+- Completion rate 360,800 / 598,224 words (60.3%), 25/57 books.
 
 ### Previous session (2026-12-29, Flash)
 - **Syntax session spend:** `1,928,627 / 2,000,000` tokens (`96.4%` of cap; `014` complete `1,143,677` + `015` slices 1–3 `b0000`–`b0005`: `255,104 + 257,370 + 272,476` = `784,950` [`418,659` in / `366,291` out], `4` retries, `0` fallbacks, `288` OCR flags). Stopped cleanly before `015` `b0006`–`b0007` (`71,373` remaining < `135k` per-batch estimate).
@@ -173,9 +173,9 @@ Updated 2026-12-30T00:15:07+00:00 by codex-25946-a41518. Check local claims in `
 - **Checkpoints:** committed and pushed after each compiled wave; if a session dies mid-wave, chunk files in `.generate-cache/lxx-syntax/chunks/` survive locally — rerun the same wave to resume.
 
 ### Remaining work & exact restart steps
-- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4, 027 17/17, 028 3/3. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied), 027 (308 applied). Older scans 001 17/17, 002 12/12, 003 10/10, 004 1/13. Unscanned older works 005, 006, 008, 010, 011, 012, 041. Check active claims before assigning the next missing batch.
+- **OCR restart** Pre-syntax scans 024 6/6, 025 3/3, 026 4/4, 027 17/17, 028 3/3. Prepared 024 (91 applied), 025 (25 applied), 026 (259 applied), 027 (308 applied), 028 (64 applied). Older scans 001 17/17, 002 12/12, 003 10/10, 004 1/13. Unscanned older works 005, 006, 008, 010, 011, 012, 041. Check active claims before assigning the next missing batch.
 - **Partial** 027 4/17. Resume 027_b0004, 027_b0005. A fresh clone starts partial books at b0000.
-- **Pending** 32 books including 31 unstarted, 237,429 words in total. Local cache leaves 129 batches / 229,217 words to tag.
+- **Pending** 32 books including 31 unstarted, 237,424 words in total. Local cache leaves 129 batches / 229,212 words to tag.
 - **OCR backlog** 107 unreviewed flags across 024 (21), 025 (11), 026 (29), 027 (16), 004 (30). Partial books have raw flag counts. Retag queue has 106 sentences for 013 and 187 for 014.
 - **Pre-packed restart schedule** 10 waves in `scripts/generate/lxx-syntax-progress.json`.
 
