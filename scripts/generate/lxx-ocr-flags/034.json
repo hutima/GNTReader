@@ -34,5 +34,32 @@
     "suggest": "ὦμόν",
     "note": "Accusative of ὦμος, shoulder.",
     "batchId": "034_b0000"
+  },
+  {
+    "sentenceId": 202,
+    "chapterLabel": "7",
+    "w": 12,
+    "surface": "προσενέγκαι",
+    "suggest": "προσενεγκεῖν",
+    "note": "Expected aorist infinitive form.",
+    "batchId": "034_b0001"
+  },
+  {
+    "sentenceId": 255,
+    "chapterLabel": "8",
+    "w": 8,
+    "surface": "ἐνκαθίσῃ",
+    "suggest": "ἐγκαθίσῃ",
+    "note": "Assimilated prefix before κ.",
+    "batchId": "034_b0001"
+  },
+  {
+    "sentenceId": 384,
+    "chapterLabel": "12",
+    "w": 1,
+    "surface": "ἐὸν",
+    "suggest": "ἐὰν",
+    "note": "Conditional conjunction with subjunctive ποιῆς.",
+    "batchId": "034_b0001"
   }
 ]
