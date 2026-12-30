@@ -43,5 +43,23 @@
     "suggest": "ὑποίσομεν",
     "note": "Word split across indices 11–12.",
     "batchId": "032_b0000"
+  },
+  {
+    "sentenceId": 151,
+    "chapterLabel": "6",
+    "w": 19,
+    "surface": "λαλεῖνἵκεντοῦσί",
+    "suggest": "λαλεῖν ἵκεντοῦσί",
+    "note": "Merged words; latter portion appears corrupt.",
+    "batchId": "032_b0001"
+  },
+  {
+    "sentenceId": 231,
+    "chapterLabel": "8",
+    "w": 4,
+    "surface": "θερωρθῆ",
+    "suggest": "θερισθῇ",
+    "note": "Corrupt verbal form.",
+    "batchId": "032_b0001"
   }
 ]

@@ -121,14 +121,14 @@
       "tokens_per_word": 60.38
     },
     "session_2026_12_29_luna": {
-      "words": 174758,
-      "total_tokens": 15955478,
-      "input_tokens": 14618793,
-      "output_tokens": 1242156,
+      "words": 176878,
+      "total_tokens": 16076875,
+      "input_tokens": 14728573,
+      "output_tokens": 1253773,
       "unclassified": 94529,
-      "retries": 144,
+      "retries": 145,
       "fallbacks": 61,
-      "ocr_flags": 5428,
+      "ocr_flags": 5430,
       "slices": [
         [
           {
@@ -5034,12 +5034,62 @@
             "reasoning_output_tokens": 151,
             "total_tokens": 73331
           }
+        ],
+        [
+          {
+            "batchId": "030_ocr_b0000",
+            "work": "030",
+            "ok": true,
+            "total": 6,
+            "retries": 0,
+            "fix": 0,
+            "keep": 6,
+            "uncertain": 0,
+            "input_tokens": 14614,
+            "cached_input_tokens": 12544,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 193,
+            "reasoning_output_tokens": 28,
+            "total_tokens": 14807
+          },
+          {
+            "batchId": "005_ocr_b0002",
+            "work": "005",
+            "ok": true,
+            "total": 100,
+            "retries": 0,
+            "fix": 75,
+            "keep": 18,
+            "uncertain": 7,
+            "input_tokens": 22013,
+            "cached_input_tokens": 0,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 3154,
+            "reasoning_output_tokens": 36,
+            "total_tokens": 25167
+          },
+          {
+            "batchId": "032_b0001",
+            "work": "032",
+            "ok": true,
+            "sents": 222,
+            "words": 2120,
+            "fallbacks": 0,
+            "retries": 1,
+            "ocr_flags": 2,
+            "input_tokens": 73153,
+            "cached_input_tokens": 27776,
+            "cache_write_input_tokens": 0,
+            "output_tokens": 8270,
+            "reasoning_output_tokens": 153,
+            "total_tokens": 81423
+          }
         ]
       ],
       "model": "gpt-6-luna",
-      "tokens_per_word": 45.49,
-      "ocr_tokens": 8004932,
-      "ocr_flags_reviewed": 6704,
+      "tokens_per_word": 45.41,
+      "ocr_tokens": 8044906,
+      "ocr_flags_reviewed": 6810,
       "scan_words": 216786
     },
     "wave_016": {
@@ -5262,15 +5312,15 @@
     "wave_032": {
       "name": "Job",
       "est_batches": 7,
-      "batches_completed": 1,
-      "words": 1880,
-      "total_tokens": 73331,
-      "input_tokens": 66161,
-      "output_tokens": 7170,
-      "retries": 1,
+      "batches_completed": 2,
+      "words": 4000,
+      "total_tokens": 154754,
+      "input_tokens": 139314,
+      "output_tokens": 15440,
+      "retries": 2,
       "fallbacks": 0,
-      "ocr_flags": 5,
-      "tokens_per_word": 39.01
+      "ocr_flags": 7,
+      "tokens_per_word": 38.69
     }
   },
   "current_session": {
@@ -5332,8 +5382,8 @@
       ]
     ],
     "token_cap": null,
-    "tokens_spent": 15955478,
-    "status": "Uncapped session, slice 109 (3 worker results recorded). Partial: 032 1/7. Unstarted: 26. Next: 032_b0001, 032_b0002.",
+    "tokens_spent": 16076875,
+    "status": "Uncapped session, slice 110 (3 worker results recorded). Partial: 032 2/7. Unstarted: 26. Next: 032_b0002, 032_b0003.",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -5341,17 +5391,17 @@
     },
     "active_workers": [],
     "orchestrator": "codex-44707-2458da",
-    "updated_utc": "2026-12-30T01:40:35+00:00",
+    "updated_utc": "2026-12-30T01:43:32+00:00",
     "stage": "OCR before syntax from 024",
     "next_batches": {
-      "syntax-1": "032_b0001",
-      "ocr-first": "030_ocr_b0000",
-      "ocr-catchup": "005_ocr_b0002"
+      "syntax-1": "032_b0002",
+      "ocr-first": "033_b0000",
+      "ocr-catchup": "005_ocr_b0003"
     },
     "in_progress_tokens": {}
   },
   "ocr_review": {
-    "tokens_spent": 8494030,
+    "tokens_spent": 8534004,
     "books_reviewed": [
       "013",
       "014",
@@ -5379,7 +5429,7 @@
       "032",
       "005"
     ],
-    "flags_reviewed": 7204,
+    "flags_reviewed": 7310,
     "corrections_applied": 1607,
     "morph_words_gained": 408,
     "syntax_sentences_updated": 92,
@@ -5405,10 +5455,10 @@
       "028": 0,
       "004": 0,
       "029": 0,
-      "030": 6,
+      "030": 0,
       "031": 0,
-      "005": 242,
-      "032": 5
+      "005": 142,
+      "032": 7
     },
     "remaining_post_ocr_bucketB_sentences": {
       "013": 106,
@@ -5514,14 +5564,17 @@
         "fix": 1
       },
       "005": {
-        "fix": 174,
-        "uncertain": 24,
-        "keep": 2,
-        "unreviewed": 242
+        "fix": 249,
+        "uncertain": 31,
+        "keep": 20,
+        "unreviewed": 142
       },
       "029": {
         "uncertain": 1,
         "fix": 1
+      },
+      "030": {
+        "keep": 6
       }
     },
     "prior_review_budget_cap": 500000,
@@ -5587,10 +5640,10 @@
       "012",
       "041"
     ],
-    "current_session_tokens": 8004932,
+    "current_session_tokens": 8044906,
     "next_review": [
-      "030_ocr_b0000",
-      "005_ocr_b0002"
+      "033_b0000",
+      "005_ocr_b0003"
     ],
     "local_candidates": {
       "015": {
@@ -5678,7 +5731,7 @@
         "rejected": 10
       },
       "030": {
-        "verses": 1,
+        "verses": 0,
         "rejected": 0
       },
       "031": {
@@ -5690,7 +5743,7 @@
         "rejected": 4
       },
       "005": {
-        "verses": 139,
+        "verses": 197,
         "rejected": 6
       }
     },
@@ -5880,7 +5933,7 @@
           "uncertain": 9,
           "keep": 37
         },
-        "post_tag_flags": 5
+        "post_tag_flags": 7
       }
     },
     "pending_application_verses": {
@@ -5903,7 +5956,7 @@
       "029": 1,
       "024": 7,
       "004": 326,
-      "005": 139
+      "005": 197
     }
   },
   "completed_works": [
@@ -6108,7 +6161,7 @@
       "name": "Ecclesiastes",
       "words": 4517,
       "batches": 3,
-      "ocr_review": "pending"
+      "ocr_review": "reviewed"
     },
     {
       "work": "031",
@@ -6122,15 +6175,15 @@
     "032": {
       "name": "Job",
       "est_batches": 7,
-      "batches_completed": 1,
-      "words": 1880,
-      "total_tokens": 73331,
-      "input_tokens": 66161,
-      "output_tokens": 7170,
-      "retries": 1,
+      "batches_completed": 2,
+      "words": 4000,
+      "total_tokens": 154754,
+      "input_tokens": 139314,
+      "output_tokens": 15440,
+      "retries": 2,
       "fallbacks": 0,
-      "ocr_flags": 5,
-      "tokens_per_word": 39.01
+      "ocr_flags": 7,
+      "tokens_per_word": 38.69
     }
   },
   "pending_works_count": 27,

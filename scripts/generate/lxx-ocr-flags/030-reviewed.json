@@ -1,14 +1,62 @@
 [
   {
-    "flagId": "030_S1_w1",
-    "verseKey": "1:1",
-    "sentenceId": 1,
+    "flagId": "030_S103_w2",
+    "verseKey": "4:4",
+    "sentenceId": 103,
+    "w": 2,
+    "category": "letter_change",
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "verdict": "keep"
+  },
+  {
+    "flagId": "030_S107_w5",
+    "verseKey": "4:7",
+    "sentenceId": 107,
+    "w": 5,
+    "category": "letter_change",
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "verdict": "keep"
+  },
+  {
+    "flagId": "030_S120_w1",
+    "verseKey": "4:15",
+    "sentenceId": 120,
     "w": 1,
+    "category": "letter_change",
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "verdict": "keep"
+  },
+  {
+    "flagId": "030_S154_w2",
+    "verseKey": "5:17",
+    "sentenceId": 154,
+    "w": 2,
+    "category": "letter_change",
+    "surface": "ἴδον",
+    "suggest": "εἶδον",
+    "verdict": "keep"
+  },
+  {
+    "flagId": "030_S133_w4",
+    "verseKey": "5:4",
+    "sentenceId": 133,
+    "w": 4,
     "category": "diacritic_only",
-    "surface": "Ρηματα",
-    "suggest": "Ῥήματα",
-    "verdict": "fix",
-    "source": "Ρηματα",
-    "printed": "Ῥήματα"
+    "surface": "εὔξασθαί",
+    "suggest": "εὔξασθαι",
+    "verdict": "keep"
+  },
+  {
+    "flagId": "030_S133_w8",
+    "verseKey": "5:4",
+    "sentenceId": 133,
+    "w": 8,
+    "category": "diacritic_only",
+    "surface": "εὔξασθαί",
+    "suggest": "εὔξασθαι",
+    "verdict": "keep"
   }
 ]
