@@ -61,5 +61,50 @@
     "suggest": "ἐὰν",
     "note": "Conditional conjunction with subjunctive ποιῆς.",
     "batchId": "034_b0001"
+  },
+  {
+    "sentenceId": 502,
+    "chapterLabel": "16",
+    "w": 9,
+    "surface": "ἐνπιστεύσῃς",
+    "suggest": "ἐμπιστεύσῃς",
+    "note": "Assimilation of ν before π.",
+    "batchId": "034_b0002"
+  },
+  {
+    "sentenceId": 540,
+    "chapterLabel": "17",
+    "w": 13,
+    "surface": "οὗς",
+    "suggest": "οὖς",
+    "note": "Noun for ear requires circumflex.",
+    "batchId": "034_b0002"
+  },
+  {
+    "sentenceId": 549,
+    "chapterLabel": "17",
+    "w": 9,
+    "surface": "πρόσαωπον",
+    "suggest": "πρόσωπον",
+    "note": "Extra alpha in noun.",
+    "batchId": "034_b0002"
+  },
+  {
+    "sentenceId": 577,
+    "chapterLabel": "18",
+    "w": 2,
+    "surface": "καύσαωνα",
+    "suggest": "καύσωνα",
+    "note": "Extra alpha in accusative noun.",
+    "batchId": "034_b0002"
+  },
+  {
+    "sentenceId": 603,
+    "chapterLabel": "19",
+    "w": 3,
+    "surface": "ἐνπιστεύων",
+    "suggest": "ἐμπιστεύων",
+    "note": "Assimilation of ν before π.",
+    "batchId": "034_b0002"
   }
 ]
