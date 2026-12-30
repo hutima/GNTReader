@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { LXX_BOOKS, LXX_REVISION, LXX_SOURCE, LXX_WORKS, counterpartStart, lxxBookUrl } from '@/io/lxxBooks';
+import { LXX_BOOKS, LXX_REVISION, LXX_SOURCE, LXX_WORKS, lxxAssetVersion, counterpartStart, lxxBookUrl } from '@/io/lxxBooks';
 import { lxxOpeningText, sweteBookInfoFromDocument, sweteXmlToChapters } from '@/io/lxx';
 import { parseXml } from '@/io/lowfat';
 import { lxxVerseFingerprint, lxxWordParts, LXX_MORPH_REVISION } from '@/io/lxxMorphology';
@@ -82,7 +82,10 @@ describe('Swete reading edition', () => {
     const xml = XML.replace('n="1"><head>I</head>', 'n="CHAPTER"><head>I</head>').replace('n="9"', 'n="99"');
     const body = `<root>${Array.from({ length: 50 }, (_, i) =>
       xml.replace('CHAPTER', String(i + 1))).join('')}</root>`;
-    const upstream = lxxBookUrl(1);
+    const version = lxxAssetVersion(1);
+    expect(version).toMatch(/^lxx-syntax-2(-[a-f0-9]{16}){3}$/);
+    expect(lxxAssetVersion(8)).not.toBe(version);
+    const upstream = `${lxxBookUrl(1)}?v=${version}`;
     const fetch = vi.fn(async (url: string) => url === upstream
       ? new Response(body)
       : new Response(null, { status: 404 }));
@@ -97,8 +100,8 @@ describe('Swete reading edition', () => {
       expect(first).toMatchObject({ sourceId: LXX_SOURCE, chapter: 1 });
       expect(second).toMatchObject({ sourceId: LXX_SOURCE, chapter: 2 });
       expect(fetch.mock.calls.map(([url]) => url).sort()).toEqual([
-        `/lxx-morph/001.json?v=lxx-syntax-2-${LXX_WORKS.find((work) => work.bookNum === 1)!.morphologyRevision}`,
-        '/lxx-syntax/001.json?v=lxx-syntax-2',
+        `/lxx-morph/001.json?v=${version}-${LXX_WORKS.find((work) => work.bookNum === 1)!.morphologyRevision}`,
+        `/lxx-syntax/001.json?v=${version}`,
         upstream,
       ]);
     } finally {

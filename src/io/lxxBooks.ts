@@ -59,6 +59,21 @@ export const LXX_SOURCE = 'first1kgreek-swete-tei';
 export const LXX_TOKENIZATION_REVISION = 'lxx-syntax-2';
 export const LXX_CACHE_SOURCE = `${LXX_SOURCE}-v2`;
 
+// Non-Vite generation scripts also import this module.
+declare const __LXX_DIGESTS__: Record<string, string>;
+const digests = typeof __LXX_DIGESTS__ === 'undefined' ? {} : __LXX_DIGESTS__;
+
+export function lxxAssetVersion(bookNum: number): string {
+  const work = LXX_WORKS.find((item) => item.bookNum === bookNum);
+  if (!work) return LXX_TOKENIZATION_REVISION;
+  return [
+    LXX_TOKENIZATION_REVISION,
+    digests[`lxx/${work.filename}`],
+    digests[`lxx-morph/${work.work}.json`],
+    digests[`lxx-syntax/${work.work}.json`],
+  ].join('-');
+}
+
 export function lxxBookUrl(bookNum: number): string {
   const entry = LXX_WORKS.find((item) => item.bookNum === bookNum);
   if (!entry) throw new Error('This book is not yet available in Greek.');

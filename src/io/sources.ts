@@ -2,7 +2,7 @@ import type { ReadingChapter, Testament } from '@/domain/schema';
 import { chapterCacheKey, getCachedChapter, putCachedChapters } from '@/persistence/db';
 import { bookInfo, otChapterFile, type BookInfo } from './books';
 import { bsbChapterUrl, bsbJsonToChapter, bsbSourceId, type BsbSourceId } from './bsb';
-import { LXX_BOOKS, LXX_CACHE_SOURCE, LXX_SOURCE, LXX_TOKENIZATION_REVISION, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
+import { LXX_BOOKS, LXX_CACHE_SOURCE, LXX_SOURCE, lxxAssetVersion, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
 import { LxxMorphologySchema, type LxxMorphology } from './lxxMorphology';
 import { LxxSyntaxSchema, type LxxSyntax } from './lxxSyntax';
 import { sweteXmlToChapters } from './lxx';
@@ -133,9 +133,9 @@ async function loadBsbChapterFile(book: BookInfo, chapter: number): Promise<void
   remember([parsed]);
 }
 
-async function loadLxxMorphology(work: string, revision?: number): Promise<LxxMorphology | undefined> {
+async function loadLxxMorphology(work: string, assetVersion: string, revision?: number): Promise<LxxMorphology | undefined> {
   try {
-    const version = `?v=${LXX_TOKENIZATION_REVISION}${revision ? `-${revision}` : ''}`;
+    const version = `?v=${assetVersion}${revision ? `-${revision}` : ''}`;
     const res = await fetch(`${base()}lxx-morph/${work}.json${version}`, {
       headers: { Accept: 'application/json' },
     });
@@ -148,9 +148,9 @@ async function loadLxxMorphology(work: string, revision?: number): Promise<LxxMo
   return undefined;
 }
 
-async function loadLxxSyntax(work: string): Promise<LxxSyntax | undefined> {
+async function loadLxxSyntax(work: string, assetVersion: string): Promise<LxxSyntax | undefined> {
   try {
-    const version = `?v=${LXX_TOKENIZATION_REVISION}`;
+    const version = `?v=${assetVersion}`;
     const res = await fetch(`${base()}lxx-syntax/${work}.json${version}`, {
       headers: { Accept: 'application/json' },
     });
@@ -164,24 +164,28 @@ async function loadLxxSyntax(work: string): Promise<LxxSyntax | undefined> {
 }
 
 async function previousLxxChapter(bookNum: number, chapter: number): Promise<ReadingChapter | undefined> {
-  return await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-syntax-1')) ??
-    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-2')) ??
-    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-1')) ??
-    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-3')) ??
-    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-2')) ??
-    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-1')) ??
-    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'elision-2')) ??
-    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'brackets-1')) ??
-    await getCachedChapter(chapterCacheKey(LXX_SOURCE, bookNum, chapter, null)) ??
-    await getCachedChapter(`${LXX_CACHE_SOURCE}/${bookNum}/${chapter}`) ??
-    await getCachedChapter(`${LXX_SOURCE}/${bookNum}/${chapter}`);
+  const read = (key: string) => getCachedChapter(key, true);
+  return await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter)) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-syntax-1')) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-2')) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-1')) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-3')) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-2')) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'gloss-review-1')) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'elision-2')) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'brackets-1')) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, null)) ??
+    await read(`${LXX_CACHE_SOURCE}/${bookNum}/${chapter}`) ??
+    await read(`${LXX_SOURCE}/${bookNum}/${chapter}`);
 }
 
 async function loadLxxBook(book: BookInfo): Promise<void> {
   const upstream = lxxBookUrl(book.num);
   const filename = upstream.slice(upstream.lastIndexOf('/') + 1);
   const localUrl = `${base()}lxx/${filename}`;
-  const urls = localUrl === upstream ? [localUrl] : [localUrl, upstream];
+  const version = lxxAssetVersion(book.num);
+  const urls = [`${localUrl}?v=${version}`];
+  if (upstream.startsWith('https://')) urls.push(upstream);
   const work = LXX_WORKS.find((entry) => entry.bookNum === book.num);
   const [xml, morphology, syntax] = await Promise.all([
     fetchFirst(
@@ -189,14 +193,13 @@ async function loadLxxBook(book: BookInfo): Promise<void> {
       `${book.name} in Greek`,
       { headers: { Accept: 'application/xml' } },
     ),
-    work?.annotations ? loadLxxMorphology(work.work, work.morphologyRevision) : undefined,
-    work?.annotations ? loadLxxSyntax(work.work) : undefined,
+    work?.annotations ? loadLxxMorphology(work.work, version, work.morphologyRevision) : undefined,
+    work?.annotations ? loadLxxSyntax(work.work, version) : undefined,
   ]);
   // Retry an unavailable annotation file on the next app start.
   const chapters = sweteXmlToChapters(xml, book, morphology, syntax);
-  if (!morphology && work?.annotations) {
+  if ((!morphology || !syntax) && work?.annotations) {
     const previous = await Promise.all(chapters.map(async (chapter) =>
-      await getCachedChapter(chapterCacheKey(LXX_SOURCE, book.num, chapter.chapter)) ??
       await previousLxxChapter(book.num, chapter.chapter) ?? chapter));
     remember(previous, false);
     return;

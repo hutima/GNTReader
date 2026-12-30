@@ -1,3 +1,4 @@
+import { clearChapterCache } from '@/persistence/db';
 import { useSyncExternalStore } from 'react';
 
 /**
@@ -147,6 +148,7 @@ export async function checkForUpdate(): Promise<void> {
  */
 export async function clearCachesAndReload(): Promise<void> {
   try {
+    await clearChapterCache();
     if ('serviceWorker' in navigator) {
       const regs = await navigator.serviceWorker.getRegistrations();
       await Promise.all(regs.map((r) => r.unregister()));

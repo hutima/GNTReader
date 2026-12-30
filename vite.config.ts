@@ -1,4 +1,6 @@
 /// <reference types="vitest/config" />
+import { createHash } from 'node:crypto';
+import { readdirSync, readFileSync } from 'node:fs';
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
@@ -6,7 +8,20 @@ import { fileURLToPath, URL } from 'node:url';
 
 // base './' — the app must work from a GitHub Pages subpath (ADR-0001,
 // invariant 2). Never absolute-root paths anywhere.
+// Embed only the digests. Changing a data file changes the shell bundle and
+// its precache revision even when no application source changed.
+const lxxDigests: Record<string, string> = {};
+for (const dir of ['lxx', 'lxx-morph', 'lxx-syntax']) {
+  const root = new URL(`./public/${dir}/`, import.meta.url);
+  for (const file of readdirSync(root).sort()) {
+    if (!/\.(xml|json)$/.test(file)) continue;
+    lxxDigests[`${dir}/${file}`] = createHash('sha256')
+      .update(readFileSync(new URL(file, root))).digest('hex').slice(0, 16);
+  }
+}
+
 export default defineConfig({
+  define: { __LXX_DIGESTS__: JSON.stringify(lxxDigests) },
   base: './',
   resolve: {
     alias: {

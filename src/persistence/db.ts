@@ -1,6 +1,6 @@
 import { openDB, type IDBPDatabase } from 'idb';
 import { ReadingChapterSchema, type ReadingChapter } from '@/domain/schema';
-import { LXX_CACHE_SOURCE, LXX_SOURCE, LXX_TOKENIZATION_REVISION, LXX_WORKS } from '@/io/lxxBooks';
+import { LXX_CACHE_SOURCE, LXX_SOURCE, LXX_TOKENIZATION_REVISION, LXX_WORKS, lxxAssetVersion } from '@/io/lxxBooks';
 
 /**
  * IndexedDB cache of NORMALIZED chapters, so a 12 MB GNT book parses at most
@@ -50,13 +50,19 @@ export function chapterCacheKey(sourceId: string, bookNum: number, chapter: numb
   return `${version}/${bookNum}/${chapter}`;
 }
 
-export async function getCachedChapter(key: string): Promise<ReadingChapter | undefined> {
+export async function getCachedChapter(key: string, allowStale = false): Promise<ReadingChapter | undefined> {
   if (!hasIndexedDb()) return undefined;
   try {
     const raw: unknown = await (await db()).get(CHAPTERS, key);
     if (raw == null) return undefined;
     const parsed = ReadingChapterSchema.safeParse(raw);
-    return parsed.success ? parsed.data : undefined;
+    if (!parsed.success) return undefined;
+    // Keep one offline copy per existing key, including pre-digest entries.
+    if (!allowStale && parsed.data.sourceId === LXX_SOURCE &&
+        (raw as { assetVersion?: string }).assetVersion !== lxxAssetVersion(parsed.data.bookNum)) {
+      return undefined;
+    }
+    return parsed.data;
   } catch {
     return undefined; // cache read failure must never break reading
   }
@@ -69,7 +75,10 @@ export async function putCachedChapters(chapters: ReadingChapter[]): Promise<voi
     const tx = d.transaction(CHAPTERS, 'readwrite');
     await Promise.all([
       ...chapters.map((ch) =>
-        tx.store.put(ch, chapterCacheKey(ch.sourceId, ch.bookNum, ch.chapter)),
+        tx.store.put(
+          ch.sourceId === LXX_SOURCE ? { ...ch, assetVersion: lxxAssetVersion(ch.bookNum) } : ch,
+          chapterCacheKey(ch.sourceId, ch.bookNum, ch.chapter),
+        ),
       ),
       tx.done,
     ]);
