@@ -92,3 +92,5 @@ Omit `tokens` when the runtime does not report them. Use `'{}'` to re-render onl
 - Catch-up wave for works applied before `stray` existed: `010`-`014`, `027`, `036`-`038`, `041`. Run `stray` on them and repair
   the damaged chapter openings: `011` 8:21 and doubled punctuation in 4:21; `013` 5:17-6:1, 14:1, 14:31, 15:34, 16:1; `014` 7:1, 19:1, 22:20-23:1, 23:37-24:1, 24:20-25:1.
 - `033` 3:4b-3:17 is absent from the TEI: correct 3:4 and add 3:5-3:17 from Wong with `verseInsertions`, as `011` 4:22 does.
+- Restore the earlier, better tags for `011` 30:27 (S1250, dative list is `io`) and `012` 4:2 (S149): only accents had changed there.
+  The old tags are in `swete-wave-backup/wave4/.generate-cache/lxx-syntax/chunks/`.
