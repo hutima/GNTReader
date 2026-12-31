@@ -41,6 +41,12 @@ it('keeps a psalm title and a turned-over line end together', () => {
   expect(lineTexts(verseOf('027', '121:1'))).toHaveLength(1);
 });
 
+it("cuts Swete's prose into lines where the BSB sets poetry, but not in Haggai", () => {
+  expect(lineTexts(verseOf('042', '1:2'))).toHaveLength(3);
+  expect(lineTexts(verseOf('045', '1:6'))).toHaveLength(0);
+  expect(lineTexts(verseOf('049', '40:8'))).toHaveLength(0); // prose (33:8), though its words resemble a poem elsewhere
+});
+
 it('sets psalm titles apart and leaves stanza gaps', () => {
   expect(lxxTitleWords(verseOf('027', '3:1'))).toBe(Infinity);
   expect(lxxTitleWords(verseOf('027', '50:2'))).toBe(Infinity);

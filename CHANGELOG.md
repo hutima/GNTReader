@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- 783 more verses of the Greek Old Testament are set as poetry, mostly in Isaiah, Jeremiah, Ezekiel and the smaller Prophets, where the BSB sets poetry and Swete prints prose. The line cuts are automatic.
+
 - The Swete syntax trees are also published as one compact file per book (`lxx-trees/`, 14.5 MB), with glosses and Strong's numbers, for ScriptureDiagrammer. They will replace `lxx-lowfat/`.
 
 - Greek Psalms: the title of a psalm is set apart from its first line, also where Swete counts it as a verse or prints both in one verse, and 121 stanza gaps are shown, after a διάψαλμα or where the World English Bible leaves one.

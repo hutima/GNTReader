@@ -4,6 +4,9 @@ Lines (LXX): the <l> elements of Swete's text, as printed. Two things of the pri
 set apart as one block (a table below), and a rest of one or two words, or a leaning pronoun,
 is the turned-over end of its line.
 Where he prints prose but the World English Bible sets poetry (the Prophets), and in Baruch 3:9-5:9, the lines are cut by rule.
+Second witness, for the same prose: the Berean Standard Bible's poetry (src/ui/ot-poetry.json, public domain), in the books of
+BSB_POETRY only. Its verses carry Hebrew numbers and are turned into English ones before they are matched. Haggai and
+Ecclesiastes are left out on purpose.
 Paragraphs: the World English Bible Updated (public domain), at the start of a verse only. An LXX verse
 is matched with the English verse of the same meaning (glosses of its words, and its neighbours), because the numbers differ.
 
@@ -95,6 +98,34 @@ def web_poetry(code):
     return out
 
 
+BSB_POETRY = 'GEN JDG 1KI 2KI 2CH ISA JER EZK AMO OBA NAM HAB ZEP'.split()
+
+
+def english_verses(code, c, v):
+    """The English verses that hold a Hebrew one, for the places where these books number differently."""
+    if code == 'ISA':
+        if (c, v) == (8, 23): return [(9, 1)]
+        if (c, v) == (63, 19): return [(63, 19), (64, 1)]
+        return [(c, v + 1 if c in (9, 64) else v)]
+    if code == 'JER' and (c, v) >= (8, 23) and c < 10: return [(9, 1 if c == 8 else v + 1)]
+    if code == 'EZK' and c == 21: return [(20, v + 44) if v <= 5 else (21, v - 5)]
+    if code == 'NAM' and c == 2: return [(1, 15) if v == 1 else (2, v - 1)]
+    if code == '1KI' and c == 5: return [(4, v + 20) if v <= 14 else (5, v - 14)]
+    if code == 'GEN' and c == 32: return [(31, 55) if v == 1 else (32, v - 1)]
+    if code == '2CH' and (c, v) in ((1, 18), (13, 23)): return [(c + 1, 1)]
+    if code == '2CH' and c in (2, 14): return [(c, v + 1)]
+    return [(c, v)]
+
+
+def bsb_poetry():
+    """{book: {(chapter, verse)}} with a line of poetry in the Berean Standard Bible."""
+    out = collections.defaultdict(set)
+    for ref, indent in json.load(open('src/ui/ot-poetry.json', encoding='utf-8')).items():
+        code, c, v = re.match(r'(\w+) (\d+):(\d+)!', ref).groups()
+        if indent and code in BSB_POETRY: out[code].update(english_verses(code, int(c), int(v)))
+    return out
+
+
 def psalm_greek(c, v):
     """The Greek psalm and verse of an English one, before title verses are counted."""
     if c == 10: return 9, v + 21
@@ -142,7 +173,7 @@ def cut(words):
 
 
 def paragraphs(job):
-    work, breaks, poetry = job; codes = BOOKS[work].split(); G0 = L.swete(work); gl = json.load(open('src/io/lxx-glosses/corpus.json', encoding='utf-8'))
+    work, breaks, poetry, bsb = job; codes = BOOKS[work].split(); G0 = L.swete(work); gl = json.load(open('src/io/lxx-glosses/corpus.json', encoding='utf-8'))
     key = lambda w: (gl.get(f"{ {'participle': 'verb', 'infinitive': 'verb'}.get(w['pos'], w['pos'])}|{L.U.normalize('NFC', (w['lemma'] or '').lower()).replace('ς', 'σ')}") or L.latin(w))
     G = [(k, L.stems(' '.join(key(w) for w in ws.values()))) for k, ws in G0.items()]
     E = [((code, *k), L.stems(t)) for code in codes for k, (t, _) in L.usfm(code).items()]
@@ -158,7 +189,7 @@ def paragraphs(job):
             for i in where[s]: row[i] += idf[s]
         S.append({i: x / ng[j] / ne[i] for i, x in row.items()})
     at = lambda i, j: S[j].get(i, 0) if 0 <= j < len(G) else 0
-    out, verse_lines, same = [], {}, 0
+    out, verse_lines, found, same = [], {}, {}, 0
     for j, (k, _) in enumerate(G):
         cand = {i + d for d in (-1, 0, 1) for i in S[j]} & set(range(len(E)))
         if not cand: continue
@@ -168,19 +199,31 @@ def paragraphs(job):
         n = int(re.match(r'\d+', v)[0])
         poem = work == '050' and (3, 9) <= (int(k[0]), int(re.match(r'\d+', k[1])[0])) <= (5, 9)   # Baruch: set as prose in both
         if poem or at(i, j) > .12 and (c, n) in poetry[code]: verse_lines[':'.join(k).lstrip(':')] = cut(G0[k])
+        if at(i, j) > .12: found[j] = i
     keys = [':'.join(k).lstrip(':') for k, _ in G]   # one or two verses inside a poem that found no English go with it
-    for gap in (1, 2):
-        for j in range(1, len(keys) - gap):
-            if keys[j - 1] in verse_lines and keys[j + gap] in verse_lines:
-                for x in range(j, j + gap): verse_lines.setdefault(keys[x], cut(G0[G[x][0]]))
+    def fill(found, skip=()):
+        for gap in (1, 2):
+            for j in range(1, len(keys) - gap):
+                if keys[j - 1] in found and keys[j + gap] in found:
+                    for x in range(j, j + gap):
+                        if keys[x] not in skip: found.setdefault(keys[x], cut(G0[G[x][0]]))
+    fill(verse_lines)
+    # The second witness needs a match in step with its neighbours', or a strong one: a lone likeness far off is a wrong verse.
+    in_step = lambda j, i: at(i, j) > .25 or sum(abs(found.get(j + d, -99) - i - d) <= 3 for d in range(-4, 5) if d) >= 2
+    second = {keys[j] for j, i in found.items() if int(re.match(r'\d+', E[i][0][2])[0]) in {v for c, v in bsb.get(E[i][0][0], ()) if c == E[i][0][1]} and in_step(j, i)}
+    both = dict(verse_lines) | {keys[j]: cut(G0[k]) for j, (k, _) in enumerate(G) if keys[j] in second}
+    matched = {keys[j] for j, i in found.items() if in_step(j, i)}
+    fill(both, matched)   # beside the second witness, a verse whose English is found and is prose stays prose
+    verse_lines = both | verse_lines
     return work, (out, verse_lines), same / len(G)
 
 
 if __name__ == '__main__':
     breaks = {c: web_paragraphs(c) for c in {c for v in BOOKS.values() for c in v.split()} | set(NT)}
     poetry = {c: web_poetry(c) for v in BOOKS.values() for c in v.split()}
+    bsb = bsb_poetry()
     works = sorted(p.stem for p in Path('public/lxx-morph').glob('*.json')); L_ = {w: lines(w) for w in works}
-    with Pool(6) as pool: P = {w: (ps, same) for w, ps, same in pool.imap_unordered(paragraphs, [(w, breaks, poetry) for w in works if w in BOOKS])}
+    with Pool(6) as pool: P = {w: (ps, same) for w, ps, same in pool.imap_unordered(paragraphs, [(w, breaks, poetry, bsb) for w in works if w in BOOKS])}
     lxx = {}; texts = {}; lines('027', texts); gaps = stanza_gaps(texts)
     for w in works:
         d = {k: ' '.join(map(str, v)) for k, v in L_[w].items() if v}
