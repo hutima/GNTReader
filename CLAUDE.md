@@ -50,8 +50,8 @@ The mobile/touch context matters: the sheet grabber is hidden ≥768px
 
 - `src/ui/useSheetDrag.ts` — swipe-down-to-dismiss. Binds pointermove/up
   listeners synchronously in `onPointerDown` on the pointer-captured element
-  (an effect-based binding raced the drag). Every bottom sheet (BookPicker,
-  Search, Strong's, Settings, mobile DetailPanel) uses it; if you add a sheet,
+  (an effect-based binding raced the drag). Every bottom sheet
+  (Search, Strong's, Settings, mobile DetailPanel) uses it; if you add a sheet,
   wire it AND browser-test the drag.
 - The grabber is a tall, full-width hit target with a small visual pill
   (`.grabber` / `.grabber::before`) — don't shrink the hit area back to the pill.

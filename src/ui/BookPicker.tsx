@@ -1,12 +1,11 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import type { Testament } from '@/domain/schema';
 import { booksOf } from '@/io/books';
 import { LXX_BOOKS } from '@/io/lxxBooks';
 import { useAppStore } from '@/state/store';
-import { useSheetDrag } from './useSheetDrag';
 
 /**
- * Book/chapter selector — a modal sheet with a testament segmented control,
+ * Book/chapter selector — a full-screen page with a testament segmented control,
  * book grid, then chapter grid. Two taps from anywhere to any chapter.
  */
 export function BookPicker({ initialEdition }: { initialEdition?: 'hebrew' | 'lxx' } = {}) {
@@ -28,35 +27,75 @@ export function BookPicker({ initialEdition }: { initialEdition?: 'hebrew' | 'lx
   const goTo = (num: number, chapter: number) =>
     navigate(testament, num, chapter, undefined, edition === 'lxx' ? 'lxx' : 'hebrew');
   const [bookNum, setBookNum] = useState<number | null>(null);
-  const sheetRef = useRef<HTMLElement>(null);
+  const pageRef = useRef<HTMLDivElement>(null);
+  const bodyRef = useRef<HTMLDivElement>(null);
+
+  // Move focus in on open, and hand it back to the opening button on close.
+  useEffect(() => {
+    const opener = document.activeElement;
+    pageRef.current?.focus();
+    return () => {
+      // Safari does not focus a clicked button, so fall back to the title button.
+      const target =
+        opener instanceof HTMLElement && opener !== document.body && opener.isConnected
+          ? opener
+          : document.querySelector<HTMLElement>('.title-button');
+      target?.focus({ preventScroll: true });
+    };
+  }, []);
 
   useEffect(() => {
-    if (sheetRef.current) sheetRef.current.scrollTop = 0;
+    if (bodyRef.current) bodyRef.current.scrollTop = 0;
+    // A step change can remove the focused button; keep focus inside.
+    if (!pageRef.current?.contains(document.activeElement)) pageRef.current?.focus();
   }, [bookNum, edition]);
 
-  const { grabberProps, sheetStyle } = useSheetDrag(() => openPanel('none'));
+  function onKeyDown(e: KeyboardEvent) {
+    if (e.key === 'Escape') {
+      openPanel('none');
+      return;
+    }
+    if (e.key !== 'Tab') return;
+    const buttons = pageRef.current?.querySelectorAll('button');
+    const first = buttons?.[0];
+    const last = buttons?.[buttons.length - 1];
+    const active = document.activeElement;
+    if (e.shiftKey && (active === first || active === pageRef.current)) {
+      e.preventDefault();
+      last?.focus();
+    } else if (!e.shiftKey && active === last) {
+      e.preventDefault();
+      first?.focus();
+    }
+  }
 
   const book = books.find((b) => b.num === bookNum);
 
   return (
-    <div className="sheet-backdrop" onClick={() => openPanel('none')}>
-      <section
-        ref={sheetRef}
-        className="panel-sheet"
-        role="dialog"
-        aria-label="Choose book and chapter"
-        onClick={(e) => e.stopPropagation()}
-        style={sheetStyle}
-      >
-        <div className="grabber" {...grabberProps} />
-        <div className="panel-desktop-actions">
+    <div
+      ref={pageRef}
+      className="picker-page"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Choose book and chapter"
+      tabIndex={-1}
+      onKeyDown={onKeyDown}
+    >
+      <header className="picker-header">
+        <div className="picker-title-row">
+          {book && (
+            <button type="button" className="link" onClick={() => setBookNum(null)}>
+              ‹ Books
+            </button>
+          )}
+          <h2 className="picker-title">{book ? book.name : 'Choose a book'}</h2>
           <button
             type="button"
-            className="close"
+            className="picker-close"
             aria-label="Close book picker"
             onClick={() => openPanel('none')}
           >
-            ✕
+            ✕ Close
           </button>
         </div>
         <div className="segmented" role="tablist" aria-label="Testament">
@@ -80,7 +119,9 @@ export function BookPicker({ initialEdition }: { initialEdition?: 'hebrew' | 'lx
             </button>
           ))}
         </div>
+      </header>
 
+      <div ref={bodyRef} className="picker-body">
         {!book ? (
           <div className="grid books">
             {books.map((b) => {
@@ -105,35 +146,27 @@ export function BookPicker({ initialEdition }: { initialEdition?: 'hebrew' | 'lx
             })}
           </div>
         ) : (
-          <>
-            <div className="picker-bar">
-              <button type="button" className="link" onClick={() => setBookNum(null)}>
-                ‹ Books
-              </button>
-              <strong>{book.name}</strong>
-            </div>
-            <div className="grid chapters">
-              {Array.from({ length: book.chapters }, (_, i) => i + 1).map((c) => {
-                const isCurrent =
-                  isCurrentEdition &&
-                  book.num === currentBookNum &&
-                  c === currentVisibleChapter;
-                return (
-                  <button
-                    key={c}
-                    type="button"
-                    className={isCurrent ? 'cell num current' : 'cell num'}
-                    aria-current={isCurrent ? 'true' : undefined}
-                    onClick={() => goTo(book.num, c)}
-                  >
-                    {book.chapterLabels?.[c - 1] ?? c}
-                  </button>
-                );
-              })}
-            </div>
-          </>
+          <div className="grid chapters">
+            {Array.from({ length: book.chapters }, (_, i) => i + 1).map((c) => {
+              const isCurrent =
+                isCurrentEdition &&
+                book.num === currentBookNum &&
+                c === currentVisibleChapter;
+              return (
+                <button
+                  key={c}
+                  type="button"
+                  className={isCurrent ? 'cell num current' : 'cell num'}
+                  aria-current={isCurrent ? 'true' : undefined}
+                  onClick={() => goTo(book.num, c)}
+                >
+                  {book.chapterLabels?.[c - 1] ?? c}
+                </button>
+              );
+            })}
+          </div>
         )}
-      </section>
+      </div>
     </div>
   );
 }
