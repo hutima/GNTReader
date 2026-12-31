@@ -6959,6 +6959,7 @@
     }
   },
   "018": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 2:15 renamed 16, 15 split from 2:14, 22 split from 2:21, 5 split from 5:4, 20 split from 6:19, 44 split from 10:43, 11 split from 14:10, 17:79 renamed 69, 3 split from 18:2, first 2 word(s) of 20:21 moved back."],
     "corrections": {
       "2:42": [["Ἀκούμ. υἱοὶ", "Ἀκούμ, υἱοὶ"]],
       "4:19": [["ἐπαίρεται,καὶ", "ἐπαίρεται, καὶ"]],
@@ -7378,6 +7379,7 @@
     }
   },
   "021": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 8 split from 1:7."],
     "corrections": {
       "9:2": [["καμήλους. καὶ", "καμήλους, καὶ"]],
       "4:5": [["ἡμέρας. παιδίον,", "ἡμέρας, παιδίον,"]],
@@ -12616,6 +12618,7 @@
   },
   "057": {
     "opening": {"source": "En", "display": "Ἐν"},
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 8 split from 10:7."],
     "corrections": {
       "6:18": [["ἄδειπνος. καὶ", "ἄδειπνος, καὶ"]],
       "4:27": [["μου. εἰς", "μου, εἰς"]],
