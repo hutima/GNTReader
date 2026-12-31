@@ -156,7 +156,7 @@ export const VerseView = memo(function VerseView({
           {!heading && !acrostic && verseBreak(breakBefore)}
           {heading && <span className="bsb-heading">{heading}</span>}
           {acrostic}
-          {lines.map((line, i) => (
+          {lines.map((line, i) => i > 0 && groups && !groups[i]?.length ? null : (
             <Fragment key={i}>
               {i > 0 && verseBreak(line.gap ? 'paragraph' : 'line')}
               <span className={line.title ? 'psalm-title' : line.indent ? `poetry-line poetry-line-${line.indent}` : undefined}>

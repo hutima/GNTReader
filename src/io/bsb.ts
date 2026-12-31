@@ -81,12 +81,14 @@ function flattenContent(parts: Array<string | BsbContentPart> | undefined): stri
 
 type EnglishLine = NonNullable<NonNullable<ReadingVerse['editionText']>['lines']>[number];
 
-/** Adjacent poem parts start separate lines. Plain continuations (e.g. Selah)
- * stay with the preceding line, and notes never create a line of their own. */
+/** Poem parts of different indents start separate lines. Two poem parts of the
+ * same indent side by side are one line cut by a footnote or a quotation mark.
+ * Plain continuations (e.g. Selah) stay with the preceding line. */
 function verseLines(parts: Array<string | BsbContentPart> = []): EnglishLine[] | undefined {
   const lines: EnglishLine[] = [];
   let start = true;
   let gap = false;
+  let previousPoem: number | undefined;
   for (const part of parts) {
     const item = typeof part === 'string' ? { text: part } : part;
     if (item.lineBreak) {
@@ -95,7 +97,8 @@ function verseLines(parts: Array<string | BsbContentPart> = []): EnglishLine[] |
     }
     if (!item.text?.trim()) continue;
     const last = lines[lines.length - 1];
-    if (start || item.poem || item.descriptive || last?.title || !last) {
+    const newPoemLine = item.poem && item.poem !== previousPoem && /\p{L}/u.test(item.text);
+    if (start || newPoemLine || item.descriptive || last?.title || !last) {
       lines.push({
         text: flattenContent([item]),
         ...(item.poem && { indent: item.poem }),
@@ -106,6 +109,7 @@ function verseLines(parts: Array<string | BsbContentPart> = []): EnglishLine[] |
       last.text = flattenContent([last.text, item]);
     }
     start = gap = false;
+    previousPoem = item.poem;
   }
   return lines.length > 1 || lines[0]?.indent || lines[0]?.title ? lines : undefined;
 }

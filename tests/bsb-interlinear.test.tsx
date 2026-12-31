@@ -105,6 +105,32 @@ describe('BSB reverse interlinear', () => {
     expect(container.querySelector('.poetry-line-2 .bsb-pair')).toHaveTextContent('How many');
   });
 
+  it('keeps a poetry line whole where a footnote or quotation mark cuts it', () => {
+    const chapter = bsbJsonToChapter({ chapter: { content: [
+      { type: 'verse', number: 9, content: [
+        { text: 'You called for many arrows.', poem: 1 }, 'Selah', { text: 'You split', poem: 1 }, { noteId: 1 },
+        { text: 'the earth with rivers.', poem: 1 }, { noteId: 2 }, { text: '”', poem: 2 },
+      ] },
+    ] } }, bookInfo('ot', 35)!, 3);
+    expect(chapter.verses[0]!.editionText!.lines).toEqual([
+      { text: 'You called for many arrows. Selah', indent: 1 },
+      { text: 'You split the earth with rivers.”', indent: 1 },
+    ]);
+  });
+
+  it('shows no empty line in Gloss mode where a phrase runs over a whole line', () => {
+    const verse = {
+      id: 'english-lxx:Sirach 3:26', testament: 'ot', language: 'grc', book: 'Sirach', bookNum: 34,
+      chapter: 3, verse: 26, ref: 'Sirach 3:26', tokens: [],
+      editionText: { label: '26', heading: '', text: 'One two. Three.', lines: [{ text: 'One two.', indent: 1 }, { text: 'Three.', indent: 2 }] },
+    } as unknown as ReadingVerse;
+    const { container } = render(<VerseView verse={verse} mode="both" selectedId={null} selectedClauseId={null} syntaxOn={false}
+      vocabOn={false} holdToSelect knownLexemes={new Set()} knownParses={new Set()} onMark={vi.fn()} onSelect={vi.fn()}
+      bsbPairs={[['One two. Three.', 'α', 1]]} />);
+    expect(container.querySelectorAll('.poetry-line')).toHaveLength(1);
+    expect(container).toHaveTextContent('Three.');
+  });
+
   it('shows the original under each phrase, and plain English without the data', () => {
     const verse = {
       id: 'berean-standard-bible-gnt:John 1:1', testament: 'gnt', language: 'grc', book: 'John', bookNum: 4,

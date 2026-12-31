@@ -128,10 +128,19 @@ async function loadOtChapterFile(book: BookInfo, chapter: number): Promise<void>
 
 async function loadBsbChapterFile(book: BookInfo, chapter: number): Promise<void> {
   const url = bsbChapterUrl(book.testament, book.num, chapter);
-  const res = await fetch(url, { headers: { Accept: 'application/json' } });
-  if (!res.ok) throw new Error(`Could not load BSB ${book.name} ${chapter} (HTTP ${res.status}).`);
-  const parsed = bsbJsonToChapter(await res.json(), book, chapter);
-  remember([parsed]);
+  try {
+    const res = await fetch(url, { headers: { Accept: 'application/json' } });
+    if (!res.ok) throw new Error(`Could not load BSB ${book.name} ${chapter} (HTTP ${res.status}).`);
+    remember([bsbJsonToChapter(await res.json(), book, chapter)]);
+  } catch (error) {
+    // Offline after an update: show the copy an older version saved, but do not
+    // store it under the new key, so its lines are read again when online.
+    const id = bsbSourceId(book.testament);
+    const saved = await getCachedChapter(`${id}-lines-v1/${book.num}/${chapter}`) ??
+      await getCachedChapter(`${id}/${book.num}/${chapter}`);
+    if (!saved) throw error;
+    remember([saved], false);
+  }
 }
 
 async function loadLxxMorphology(work: string, assetVersion: string, revision?: number): Promise<LxxMorphology | undefined> {

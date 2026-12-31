@@ -44,7 +44,7 @@ function db(): Promise<IDBPDatabase> {
 
 export function chapterCacheKey(sourceId: string, bookNum: number, chapter: number, tokenizationRevision: string | null = LXX_TOKENIZATION_REVISION): string {
   // Reparse cached raw BSB chapters once to retain publisher line and title marks.
-  if (sourceId.startsWith('berean-standard-bible-')) return `${sourceId}-lines-v1/${bookNum}/${chapter}`;
+  if (sourceId.startsWith('berean-standard-bible-')) return `${sourceId}-lines-v2/${bookNum}/${chapter}`;
   if (sourceId !== LXX_SOURCE) return `${sourceId}/${bookNum}/${chapter}`;
   const revision = LXX_WORKS.find((work) => work.bookNum === bookNum)?.morphologyRevision;
   const source = revision ? `${LXX_SOURCE}-v${revision}` : LXX_CACHE_SOURCE;
