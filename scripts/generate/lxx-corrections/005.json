@@ -1,0 +1,6 @@
+[
+  {"ref": "1:1", "index": 27, "word": "Αὐλῶν’", "annotation": ["Αὐλών", "masc acc sg", "propernoun"], "note": "Elided Αὐλῶνα in a list of places."},
+  {"ref": "1:23", "index": 11, "word": "ιβ΄", "annotation": ["ιβ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "14:25", "index": 6, "word": "οὗ", "annotation": ["ὅς", "neut gen sg", "pronoun"], "note": "Refers to παντός, the thing desired."},
+  {"ref": "16:7", "index": 10, "word": "οὗ", "annotation": ["οὗ", "", "adverb"], "note": "Locative with τόπῳ and resumptive αὐτόν."}
+]

@@ -1,3 +1,7 @@
 [
-  {"ref": "4:7", "index": 18, "word": "γάζαν", "annotation": ["γάζα", "fem acc sg", "noun"], "note": "Treasury, the common noun; not the city of Gaza."}
+  {"ref": "4:7", "index": 18, "word": "γάζαν", "annotation": ["γάζα", "fem acc sg", "noun"], "note": "Treasury, the common noun; not the city of Gaza."},
+  {"ref": "prologue:1", "index": 19, "word": "Σεμεείου", "annotation": ["Σεμεεῖος", "masc gen sg", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "2:12", "index": 13, "word": "ιβ΄", "annotation": ["ιβ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "3:4a", "index": 10, "word": "ἀναμεμίχθαι", "annotation": ["ἀναμίγνυμι", "perf inf pass", "infinitive"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "9:19", "index": 35, "word": "ε'", "annotation": ["ε᾽", "", "numeral"], "note": "Five plus ten for the fifteenth."}
 ]

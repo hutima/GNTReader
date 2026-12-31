@@ -33,6 +33,17 @@ describe('dictionary rows', () => {
     expect(groups.filter(row => row.strongs.length > 1).map(row => row.id).sort()).toEqual(several.sort());
   });
 
+  it('files a letter numeral apart from the word its letter spells', () => {
+    expect(rows('η')[0]!.lxx.map(([id]) => id)).toEqual(['lxx:numeral|η᾽']);
+    expect(rows('ἤ')[0]!.lxx.every(([id]) => !id.endsWith('᾽'))).toBe(true);
+  });
+
+  it('joins reviewed spellings of one LXX name', () => {
+    const [row, ...more] = groups.filter(group => group.headwords.includes('Μαγεδδώ'));
+    expect(more).toEqual([]);
+    expect(row!.headwords).toContain('Μαγεδώ');
+  });
+
   it('joins spellings of one word and shows its different meanings', () => {
     expect(rows('ἄγροικος')).toHaveLength(1);
     expect(rows('ἀγροῖκος')).toEqual([]);

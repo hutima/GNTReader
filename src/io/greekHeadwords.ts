@@ -21,7 +21,7 @@ export interface GreekHeadword {
 
 /** Different words that a spelling without accents would confuse; reviewed by hand. */
 const DIFFERENT = new Set(`εἶμι εἷς ἕκτος ἦ κάλως νομός ὅρος οὗ ποῦ ὠμός ἄρα ἆρα θέα πότε πῶς τις ὤ καμπή ἄγνος
-  Ἄμμων Ἐδνά`.split(/\s+/u));
+  Ἄμμων Ἐδνά Ἄιν`.split(/\s+/u));
 /** The same word under another capital, breathing or accent class. */
 const SAME = new Map([
   ['Ἀββά', 'αββα'], ['χαναναῖος', 'Χαναναῖος'], ['Γαζαρηνός', 'γαζαρηνός'], ['σατανᾶς', 'Σατανᾶς'], ['ἑωσφόρος', 'Ἑωσφόρος'],
@@ -45,6 +45,11 @@ const SAME = new Map([
   ['Ιαρεδ', 'Ἰάρετ'], ['Μαθθουσάλα', 'Μαθουσαλά'], ['Νασσών', 'Ναασσών'], ['Ἀσάβ', 'Ἀσάφ'], ['Ἀχάς', 'Ἀχάζ'],
   ['Κόρεε', 'Κόρε'], ['Ἐλεισάβεθ', 'Ἐλισάβετ'], ['Ἰωσαφάθ', 'Ἰωσαφάτ'], ['Ὡσή', 'Ὡσηέ'], ['Ῥααμά', 'Ῥαμά'],
   ['Γούγ', 'Γώγ'],
+  // Spellings of one name within the LXX (docs/review/lxx-name-variants.tsv).
+  ['Σενναάρ', 'Σεναάρ'], ['Ναβδεήλ', 'Ναβδαιήλ'], ['Ἰετούρ', 'Ἰεττούρ'], ['Μεραρεί', 'Μερραρεί'], ['Γεδσών', 'Γεεδσών'],
+  ['Μοολεί', 'Μοολλεί'], ['Φαδασούρ', 'Φαδασσούρ'], ['Φαγαιήλ', 'Φαγεήλ'], ['Γαδεωνεί', 'Γαδαιωνεί'], ['Μουσεί', 'Μοουσεί'],
+  ['Ἰάσσα', 'Ἰάσα'], ['Μαγεδδώ', 'Μαγεδώ'], ['Βαιθσάν', 'Βαιθσαάν'], ['Ἀβεννήρ', 'Ἀβενήρ'], ['Ἰεβόσθε', 'Ἰεβόσθαι'],
+  ['Ἁδραάζαρ', 'Ἁδράζαρ'], ['Ῥαββάθ', 'Ῥαβάθ'], ['Ἀχειμάας', 'Ἀχειμάς'], ['Ῥαασσών', 'Ῥασσών'], ['Ὄολλα', 'Ὄολα'], ['Ὀόλιβα', 'Ὄλιβα'],
 ].map(pair => pair.map(lemma => lemma.normalize('NFC')) as [string, string]));
 
 /** Homonyms that the source numbers itself, and their Strong's numbers. */
@@ -70,6 +75,8 @@ const printed = (lemma: string) =>
  * A capital counts (`γάζα`, `Γάζα`) except in the words listed in SAME.
  */
 export function headwordKey(lemma: string): string {
+  // A letter numeral (`η᾽`, 8) is not the word that its letter would spell (`ἤ`).
+  if (/^\p{Script=Greek}{1,3}᾽$/u.test(lemma)) return '#' + lemma.normalize('NFC');
   const nfc = printed(lemma).replace(/\([νς]\)$/u, '');
   const word = SAME.get(nfc) ?? nfc;
   if (DIFFERENT.has(word)) return '=' + word;

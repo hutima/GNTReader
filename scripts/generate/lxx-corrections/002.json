@@ -2,5 +2,20 @@
   {"ref": "16:3", "index": 8, "word": "Ὄφελον", "annotation": ["ὄφελον", "", "particle"], "note": "Fixed wish particle, \"would that\", not a finite form of ὀφείλω with a subject."},
   {"ref": "17:12", "index": 19, "word": "Ὥρ", "annotation": ["Ὤρ", "indeclinable", "propernoun"], "note": "Name in this verse; the seed gave it the entry of a verb."},
   {"ref": "30:34", "index": 14, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
-  {"ref": "1:11", "index": 21, "word": "Πειθὼ", "annotation": ["Πειθώ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "1:11", "index": 21, "word": "Πειθὼ", "annotation": ["Πειθώ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "15:27", "index": 8, "word": "ιβ", "annotation": ["ιβ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "16:1", "index": 14, "word": "Σεῖν", "annotation": ["Σείν", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "16:31", "index": 10, "word": "μάν", "annotation": ["μάν", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "17:1", "index": 10, "word": "Σεῖν", "annotation": ["Σείν", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "22:6", "index": 9, "word": "ἅλωνας", "annotation": ["ἅλων", "fem acc pl", "noun"], "note": "Accusative plural of the extended stem in -ων-."},
+  {"ref": "26:18", "index": 6, "word": "κ΄", "annotation": ["κ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "27:13", "index": 9, "word": "ν΄", "annotation": ["ν᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "30:8", "index": 8, "word": "θυμιάσεις", "annotation": ["θυμιάω", "fut ind act 2nd sg", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "30:23", "index": 17, "word": "σν΄", "annotation": ["σν᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "30:24", "index": 11, "word": "εἵν", "annotation": ["εἵν", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "30:31", "index": 8, "word": "ἄλιμμα", "annotation": ["ἄλειμμα", "neut nom/voc/acc sg", "noun"], "note": "ι for ει in the name of the anointing oil."},
+  {"ref": "36:21", "index": 16, "word": "ἐνγεγραμμένα", "annotation": ["ἐγγράφω", "perf ptc mid/pass neut nom/voc/acc pl", "participle"], "note": "Unassimilated ἐν- before γ."},
+  {"ref": "37:3", "index": 17, "word": "χερουβείμ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Hebrew plural in -είμ."},
+  {"ref": "37:5", "index": 24, "word": "χερουβείμ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Hebrew plural in -είμ."},
+  {"ref": "37:6", "index": 20, "word": "Χαλκαῖ", "annotation": ["χαλκοῦς", "fem nom pl", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
 ]

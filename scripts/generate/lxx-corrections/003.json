@@ -7,5 +7,7 @@
   {"ref": "2:16", "index": 17, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
   {"ref": "5:11", "index": 38, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
   {"ref": "6:15", "index": 19, "word": "λιβάνῳ", "annotation": ["λίβανος", "masc dat sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
-  {"ref": "24:7", "index": 6, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."}
+  {"ref": "24:7", "index": 6, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
+  {"ref": "6:20", "index": 22, "word": "οἰφὶ", "annotation": ["οἰφί", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "13:37", "index": 18, "word": "καθαρόν", "annotation": ["καθαρός", "neut nom/voc/acc sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
 ]

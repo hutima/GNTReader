@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- 545 words of the Greek Old Testament that had no grammar entry now have a dictionary form and parsing, read from their verses by a model. In the dictionary, 21 pairs of spellings of one LXX name are one row, and letter numerals (`η᾽`, 8) are no longer filed with the word their letter spells (`ἤ`).
+
 - 783 more verses of the Greek Old Testament are set as poetry, mostly in Isaiah, Jeremiah, Ezekiel and the smaller Prophets, where the BSB sets poetry and Swete prints prose. The line cuts are automatic.
 
 - The Swete syntax trees are also published as one compact file per book (`lxx-trees/`, 14.5 MB), with glosses and Strong's numbers, for ScriptureDiagrammer. They will replace `lxx-lowfat/`.

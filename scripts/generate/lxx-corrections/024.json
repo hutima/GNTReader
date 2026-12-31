@@ -7,5 +7,9 @@
   {"ref": "8:6", "index": 17, "word": "τροπούμενος", "annotation": ["τροπόω", "pres ptc mid/pass masc nom sg", "participle"], "note": "Dictionary form corrected."},
   {"ref": "11:15", "index": 1, "word": "ἐπένευσεν", "annotation": ["ἐπινεύω", "aor ind act 3rd sg", "verb"], "note": "Dictionary form corrected."},
   {"ref": "12:8", "index": 9, "word": "ἐπιτελεῖν", "annotation": ["ἐπιτελέω", "pres inf act", "verb"], "note": "Dictionary form corrected."},
-  {"ref": "4:33", "index": 12, "word": "Δάφνης", "annotation": ["Δάφνη", "fem gen sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "4:33", "index": 12, "word": "Δάφνης", "annotation": ["Δάφνη", "fem gen sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "3:1", "index": 16, "word": "Ὀνείου", "annotation": ["Ὀνίας", "masc gen sg", "propernoun"], "note": "High priest, variant Ὀνίου in the apparatus."},
+  {"ref": "4:16", "index": 15, "word": "ὃ", "annotation": ["ὅς", "neut nom/voc/acc sg", "pronoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "6:2", "index": 15, "word": "Γαριζεῖν", "annotation": ["Γαριζείν", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "7:37", "index": 36, "word": "τύχην", "annotation": ["τύχη", "fem acc sg", "noun"], "note": "Apparatus distinguishes the variant ψυχήν."}
 ]

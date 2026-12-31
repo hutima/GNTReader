@@ -72,5 +72,6 @@
   {"ref": "3:14", "index": 15, "word": "λάθρα", "annotation": ["λάθρα", "", "adverb"], "note": "Modifies ἔσθων."},
   {"ref": "3:15", "index": 1, "word": "καὶ", "annotation": ["καί", "", "conjunction"], "note": "Continues the description with the sea and horses."},
   {"ref": "3:15", "index": 2, "word": "ἐπιβιβᾷς", "annotation": ["ἐπιβιβάζω", "ind act 2nd sg", "verb"], "note": "Printed Swete III p. 62 has the contracted second person, with the horses as object. Compare 3:19 for the same lexical stem."},
-  {"ref": "3:17", "index": 21, "word": "ἐξέλιπεν", "annotation": ["ἐκλείπω", "aor ind act 3rd sg", "verb"], "note": "Printed Swete has a singular verb with the neuter plural subject πρόβατα."}
+  {"ref": "3:17", "index": 21, "word": "ἐξέλιπεν", "annotation": ["ἐκλείπω", "aor ind act 3rd sg", "verb"], "note": "Printed Swete has a singular verb with the neuter plural subject πρόβατα."},
+  {"ref": "2:5", "index": 3, "word": "κατοιόμενος", "annotation": ["κατοίομαι", "pres ptc mid/pass masc nom sg", "participle"], "note": "Substantival compound of οἴομαι with ὁ."}
 ]

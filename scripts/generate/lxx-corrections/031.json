@@ -1,3 +1,4 @@
 [
-  {"ref": "3:6", "index": 14, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."}
+  {"ref": "3:6", "index": 14, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
+  {"ref": "1:1", "index": 1, "word": "Ἆσμα", "annotation": ["ᾆσμα", "neut nom/voc/acc sg", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
 ]

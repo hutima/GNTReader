@@ -5,5 +5,12 @@
   {"ref": "39:2", "index": 35, "word": "γάζης", "annotation": ["γάζα", "fem gen sg", "noun"], "note": "Treasury, the common noun; not the city of Gaza."},
   {"ref": "10:30", "index": 6, "word": "Σά", "annotation": ["Σά", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
   {"ref": "20:1", "index": 11, "word": "Ἄρνα", "annotation": ["Ἄρνα", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
-  {"ref": "23:2", "index": 10, "word": "Φοινίκης", "annotation": ["Φοινίκη", "fem gen sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "23:2", "index": 10, "word": "Φοινίκης", "annotation": ["Φοινίκη", "fem gen sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "2:3", "index": 39, "word": "ἐξ᾿", "annotation": ["ἐκ", "", "preposition"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "7:15", "index": 14, "word": "ἀγαθόν", "annotation": ["ἀγαθός", "neut acc sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "15:1", "index": 11, "word": "Μωαβείτιδος", "annotation": ["Μωαβῖτις", "fem gen sg", "propernoun"], "note": "Regional name with ει for ι."},
+  {"ref": "15:2", "index": 18, "word": "Μωαβείτιδος", "annotation": ["Μωαβῖτις", "fem gen sg", "propernoun"], "note": "Regional name with ει for ι."},
+  {"ref": "36:11", "index": 24, "word": "Ἰουδαιστί", "annotation": ["Ἰουδαιστί", "", "adverb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "43:25", "index": 10, "word": "ἕνεκεν", "annotation": ["ἕνεκεν", "", "preposition"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "49:14", "index": 4, "word": "Ἐγκατέλειπέν", "annotation": ["ἐγκαταλείπω", "imperf ind act 3rd sg", "verb"], "note": "Present stem λειπ- distinguishes the imperfect from the aorist."}
 ]

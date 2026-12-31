@@ -8,5 +8,19 @@
   {"ref": "23:6", "index": 19, "word": "ἐφοὺδ", "annotation": ["ἐφούδ", "indeclinable", "noun"], "note": "The priestly garment, an indeclinable common noun."},
   {"ref": "23:9", "index": 21, "word": "ἐφοὺδ", "annotation": ["ἐφούδ", "indeclinable", "noun"], "note": "The priestly garment, an indeclinable common noun."},
   {"ref": "17:49", "index": 31, "word": "περικεφαλαίας", "annotation": ["περικεφαλαία", "fem gen sg", "noun"], "note": "Dictionary form corrected."},
-  {"ref": "14:2", "index": 13, "word": "Μάγων", "annotation": ["Μάγων", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "14:2", "index": 13, "word": "Μάγων", "annotation": ["Μάγων", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "1:11", "index": 8, "word": "Ἐλωὲ", "annotation": ["Ἐλωέ", "indeclinable", "propernoun"], "note": "Divine title in the invocation before σαβαώθ."},
+  {"ref": "4:4", "index": 14, "word": "χερουβείμ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Hebrew plural in -είμ."},
+  {"ref": "5:4", "index": 32, "word": "ἕκαστοι", "annotation": ["ἕκαστος", "masc nom pl", "pronoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "9:2", "index": 20, "word": "ὑπερωμίαν", "annotation": ["ὑπερωμία", "fem acc sg", "noun"], "note": "Object-like accusative before καὶ ἐπάνω; probably ὑπὲρ ὠμίαν written as one word."},
+  {"ref": "10:5", "index": 14, "word": "ἀνάστεμα", "annotation": ["ἀνάστημα", "neut nom sg", "noun"], "note": "Variant in -εμα for the Philistine post."},
+  {"ref": "13:21", "index": 4, "word": "τρύγητός", "annotation": ["τρύγητος", "masc nom sg", "noun"], "note": "Initial accent indicates τρύγητος."},
+  {"ref": "14:5", "index": 17, "word": "Γαβαί", "annotation": ["Γάβαι", "indeclinable", "propernoun"], "note": "Place opposite Μαχμάς."},
+  {"ref": "14:47", "index": 33, "word": "Βαιθὼρ", "annotation": ["Βαιθώρ", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "14:50", "index": 8, "word": "Ἀχεινάας", "annotation": ["Ἀχεινάας", "indeclinable", "propernoun"], "note": "Father’s name following θυγάτηρ."},
+  {"ref": "20:21", "index": 11, "word": "γοῦζαν", "annotation": ["γοῦζα", "fem acc sg", "noun"], "note": "Object of εὑρέ with τήν."},
+  {"ref": "20:37", "index": 10, "word": "οὗ", "annotation": ["οὗ", "", "adverb"], "note": "Locative relative referring to τόπου."},
+  {"ref": "30:15", "index": 11, "word": "γεδδοὺρ", "annotation": ["γεδδούρ", "indeclinable", "noun"], "note": "Raiders as a collective with τὸ … τοῦτο."},
+  {"ref": "30:15", "index": 39, "word": "γεδδοὺρ", "annotation": ["γεδδούρ", "indeclinable", "noun"], "note": "Raiders as a collective with τὸ … τοῦτο."},
+  {"ref": "30:28", "index": 11, "word": "Σαφεῖ", "annotation": ["Σαφεῖ", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
 ]

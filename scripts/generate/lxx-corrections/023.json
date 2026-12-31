@@ -17,5 +17,8 @@
   {"ref": "15:23", "index": 12, "word": "Δῆλον", "annotation": ["Δῆλος", "fem acc sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
   {"ref": "15:23", "index": 18, "word": "Σικυῶνα", "annotation": ["Σικυών", "fem acc sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
   {"ref": "15:23", "index": 40, "word": "Σίδην", "annotation": ["Σίδη", "fem acc sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
-  {"ref": "15:23", "index": 56, "word": "Κύπρον", "annotation": ["Κύπρος", "fem acc sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "15:23", "index": 56, "word": "Κύπρον", "annotation": ["Κύπρος", "fem acc sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "1:15", "index": 17, "word": "πονηρόν", "annotation": ["πονηρός", "neut nom/voc/acc sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "8:11", "index": 9, "word": "ποτὲ", "annotation": ["ποτέ", "", "adverb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "11:33", "index": 15, "word": "χάριν", "annotation": ["χάριν", "", "preposition"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
 ]

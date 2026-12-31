@@ -1,4 +1,16 @@
 [
   {"ref": "6:24", "index": 12, "word": "ξυστῶν", "annotation": ["ξυστός", "masc gen pl", "adjective"], "note": "With δόμων λιθίνων: courses of hewn stone."},
-  {"ref": "9:26", "index": 18, "word": "Ἁσεβείας", "annotation": ["Ἁσεβείας", "masc nom sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "9:26", "index": 18, "word": "Ἁσεβείας", "annotation": ["Ἁσεβείας", "masc nom sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "1:49", "index": 19, "word": "οὗ", "annotation": ["ὅς", "neut gen sg", "pronoun"], "note": "Temporal ἕως οὗ."},
+  {"ref": "1:54", "index": 10, "word": "οὗ", "annotation": ["ὅς", "neut gen sg", "pronoun"], "note": "Temporal μέχρι οὗ."},
+  {"ref": "2:12", "index": 20, "word": "βυ΄", "annotation": ["βυ᾽", "", "numeral"], "note": "2,400 before δέκα reconciles the sum in 2:13."},
+  {"ref": "3:9", "index": 22, "word": "οὗ", "annotation": ["ὅς", "masc gen sg", "pronoun"], "note": "Possessive relative resumed by αὐτοῦ."},
+  {"ref": "5:21", "index": 12, "word": "Νειφεῖς", "annotation": ["Νειφεῖς", "indeclinable", "propernoun"], "note": "Apparatus supplies υἱοί before the name."},
+  {"ref": "5:24", "index": 17, "word": "Ἐρμήρου", "annotation": ["Ἐρμήρος", "masc gen sg", "propernoun"], "note": "Patronymic after υἱοί."},
+  {"ref": "5:29", "index": 6, "word": "Γασειφά", "annotation": ["Γασειφά", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "5:38", "index": 14, "word": "Ἀκβώς", "annotation": ["Ἀκβώς", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "6:6", "index": 7, "word": "οὗ", "annotation": ["ὅς", "neut gen sg", "pronoun"], "note": "Temporal μέχρις οὗ."},
+  {"ref": "8:7", "index": 3, "word": "Ἀψάρας", "annotation": ["Ἀψάρας", "masc nom sg", "propernoun"], "note": "Name of the subject, referring to Ezra."},
+  {"ref": "8:29", "index": 5, "word": "Γαροσότομος", "annotation": ["Γαροσότομος", "masc nom sg", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "8:40", "index": 6, "word": "Ἰστακάλκου", "annotation": ["Ἰστακάλκος", "masc gen sg", "propernoun"], "note": "Patronymic, variant reading has τοῦ."}
 ]

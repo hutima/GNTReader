@@ -1,3 +1,5 @@
 [
-  {"ref": "7:20", "index": 18, "word": "ἔμπροσθεν", "annotation": ["ἔμπροσθεν", "", "adverb"], "note": "Indeclinable; the case belongs to the article, not to this word."}
+  {"ref": "7:20", "index": 18, "word": "ἔμπροσθεν", "annotation": ["ἔμπροσθεν", "", "adverb"], "note": "Indeclinable; the case belongs to the article, not to this word."},
+  {"ref": "5:2", "index": 14, "word": "οὗ", "annotation": ["ὅς", "masc/neut gen sg", "pronoun"], "note": "ἐξ governs the relative referring back to Bethlehem."},
+  {"ref": "7:12", "index": 5, "word": "εἴξουσιν", "annotation": ["εἴκω", "fut ind act 3rd pl", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
 ]

@@ -20,5 +20,7 @@
       "propernoun"
     ],
     "note": "Name aligned to a neighbouring word of the source; reviewed against Swete."
-  }
+  },
+  {"ref": "1:4", "index": 5, "word": "Μωαβείτιδας", "annotation": ["Μωαβῖτις", "fem acc pl", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "4:22", "index": 2, "word": "Ὀβὴδ", "annotation": ["Ὠβήδ", "indeclinable", "propernoun"], "note": "Father of Jesse."}
 ]

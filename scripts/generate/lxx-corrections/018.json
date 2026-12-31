@@ -13,5 +13,12 @@
   {"ref": "17:8", "index": 2, "word": "Φόρος", "annotation": ["Φορός", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
   {"ref": "20:14", "index": 4, "word": "Φόρος", "annotation": ["Φορός", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
   {"ref": "20:26", "index": 2, "word": "Ἀρά", "annotation": ["Ἀρά", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
-  {"ref": "21:31", "index": 6, "word": "Γάλα", "annotation": ["Γάλα", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "21:31", "index": 6, "word": "Γάλα", "annotation": ["Γάλα", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "2:58", "index": 7, "word": "τοβ", "annotation": ["τοβ᾽", "", "numeral"], "note": "Alphabetic numeral 372 in a census."},
+  {"ref": "5:5", "index": 18, "word": "ἀπενέχθη", "annotation": ["ἀποφέρω", "aor ind pass 3rd sg", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "6:8", "index": 7, "word": "ποτέ", "annotation": ["ποτέ", "", "adverb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "10:30", "index": 6, "word": "Χαήλ", "annotation": ["Χαήλ", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "17:7", "index": 6, "word": "Νεεμία", "annotation": ["Νεεμίας", "masc gen sg", "propernoun"], "note": "Coordinated with Ἰησοῦ after μετά."},
+  {"ref": "17:41", "index": 3, "word": "ας΄", "annotation": ["ασ᾽", "", "numeral"], "note": "Final sigma for 200. Apparatus expands to χίλιοι διακόσιοι."},
+  {"ref": "23:9", "index": 15, "word": "μαννὰ", "annotation": ["μαναά", "indeclinable", "noun"], "note": "Same offering paired with λίβανος in 23:5."}
 ]

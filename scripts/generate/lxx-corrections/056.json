@@ -1,5 +1,9 @@
 [
   {"ref": "11:26", "index": 12, "word": "κατασυριεῖ", "annotation": ["κατασύρω", "fut ind act 3rd sg", "verb"], "note": "Dictionary form corrected."},
   {"ref": "10:4", "index": 25, "word": "Τίγρης", "annotation": ["Τίγρις", "masc nom sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
-  {"ref": "4:34c", "index": 156, "word": "Μανή", "annotation": ["Μανή", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "4:34c", "index": 156, "word": "Μανή", "annotation": ["Μανή", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "4:34c", "index": 157, "word": "φαρές", "annotation": ["φαρές", "indeclinable", "noun"], "note": "Quoted Aramaic inscription term, distinct from the person Φάρες."},
+  {"ref": "4:34c", "index": 166, "word": "φαρές", "annotation": ["φαρές", "indeclinable", "noun"], "note": "Quoted Aramaic inscription term, distinct from the person Φάρες."},
+  {"ref": "9:27", "index": 27, "word": "ξβ᾿", "annotation": ["ξβ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "11:30", "index": 33, "word": "ἁγίου", "annotation": ["ἅγιος", "masc/neut gen sg", "adjective"], "note": "Substantival genitive after διαθήκην."}
 ]

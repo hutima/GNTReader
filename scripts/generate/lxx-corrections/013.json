@@ -1,5 +1,15 @@
 [
   {"ref": "1:6", "index": 19, "word": "ὄψει", "annotation": ["ὄψις", "fem dat sg", "noun"], "note": "Noun after an article or preposition; the seed read the future of ὁράω."},
   {"ref": "7:24", "index": 13, "word": "μετρήσει", "annotation": ["μέτρησις", "fem dat sg", "noun"], "note": "Dative noun with its adjective, preposition or verb; the seed read a future verb."},
-  {"ref": "1:8", "index": 16, "word": "Ῥησεὶ", "annotation": ["Ῥησεί", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "1:8", "index": 16, "word": "Ῥησεὶ", "annotation": ["Ῥησεί", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "4:10", "index": 5, "word": "Ρησφαραχεὶν", "annotation": ["Ῥησφαραχείν", "indeclinable", "propernoun"], "note": "District in the list of officials."},
+  {"ref": "7:16", "index": 13, "word": "χερουβείν", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Invariant plural in -είν."},
+  {"ref": "7:32", "index": 21, "word": "χαλκοῦ", "annotation": ["χαλκός", "masc gen sg", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "8:7", "index": 3, "word": "χερουβεὶν", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Invariant plural in -είν."},
+  {"ref": "8:7", "index": 15, "word": "χερουβεὶν", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Invariant plural in -είν."},
+  {"ref": "16:33", "index": 17, "word": "ἐξολοθρευθῆναι", "annotation": ["ἐξολοθρεύω", "aor inf pass", "infinitive"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "17:9", "index": 7, "word": "Σειδωνίας", "annotation": ["Σειδωνία", "fem gen sg", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "19:4", "index": 14, "word": "ῥαθμέν", "annotation": ["ῥαθμέν", "indeclinable", "noun"], "note": "Tree name after ὑποκάτω."},
+  {"ref": "22:6", "index": 24, "word": "ἐπέχω", "annotation": ["ἐπέχω", "pres subj act 1st sg", "verb"], "note": "Deliberative question paired with πορευθῶ."},
+  {"ref": "22:11", "index": 6, "word": "χαανὰ", "annotation": ["Χαανά", "indeclinable", "propernoun"], "note": "Father of Σεδεκίας after υἱός."}
 ]

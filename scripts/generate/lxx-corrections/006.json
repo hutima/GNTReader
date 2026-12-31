@@ -28,5 +28,14 @@
   {"ref": "10:39", "index": 43, "word": "Δαβεὶρ", "annotation": ["Δαβείρ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
   {"ref": "15:15", "index": 8, "word": "Δαβείρ", "annotation": ["Δαβείρ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
   {"ref": "19:34", "index": 12, "word": "Ἱακᾶνα", "annotation": ["Ἱακᾶνα", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
-  {"ref": "19:47a", "index": 11, "word": "Σαλαμείν", "annotation": ["Σαλαμείν", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "19:47a", "index": 11, "word": "Σαλαμείν", "annotation": ["Σαλαμείν", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "3:4", "index": 16, "word": "ἵν", "annotation": ["ἵνα", "", "conjunction"], "note": "Elision before ἐπίστησθε."},
+  {"ref": "5:5", "index": 16, "word": "Μαδβαρείτιδι", "annotation": ["Μαδβαρεῖτις", "fem dat sg", "propernoun"], "note": "Regional name in -ῖτις agreeing with ἐρήμῳ."},
+  {"ref": "12:20", "index": 4, "word": "Μαμρώθ", "annotation": ["Μαμρώθ", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "13:6", "index": 11, "word": "Μασερεθμεμφωνάιμ", "annotation": ["Μασερεθμεμφωνάιμ", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "15:32", "index": 8, "word": "κθ΄", "annotation": ["κθ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "15:62", "index": 2, "word": "Αἰχιοδὰ", "annotation": ["Αἰχιοδά", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "17:1", "index": 25, "word": "Γαλααδείτιδι", "annotation": ["Γαλααδῖτις", "fem dat sg", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv). Lemma spelled Γαλααδῖτις as elsewhere in the data."},
+  {"ref": "21:4", "index": 30, "word": "ιγ΄", "annotation": ["ιγ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "21:36", "index": 7, "word": "Ἰερειχὼν", "annotation": ["Ἰεριχώ", "fem acc sg", "propernoun"], "note": "Accusative in -ν after κατά."}
 ]

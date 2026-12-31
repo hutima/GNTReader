@@ -1,0 +1,6 @@
+[
+  {"ref": "2:10", "index": 14, "word": "μ΄", "annotation": ["μ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "5:3", "index": 14, "word": "ρ΄", "annotation": ["ρ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "5:3", "index": 19, "word": "ρ΄", "annotation": ["ρ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "5:25", "index": 10, "word": "μ΄", "annotation": ["μ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
+]

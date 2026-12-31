@@ -1,5 +1,23 @@
 [
   {"ref": "36:11", "index": 22, "word": "ἔμπροσθεν", "annotation": ["ἔμπροσθεν", "", "adverb"], "note": "Indeclinable; the case belongs to the article, not to this word."},
   {"ref": "38:17", "index": 15, "word": "ἔμπροσθεν", "annotation": ["ἔμπροσθεν", "", "adverb"], "note": "Indeclinable; the case belongs to the article, not to this word."},
-  {"ref": "24:17", "index": 24, "word": "παρακληθῇς", "annotation": ["παρακαλέω", "aor subj pass 2nd sg", "verb"], "note": "Dictionary form corrected."}
+  {"ref": "24:17", "index": 24, "word": "παρακληθῇς", "annotation": ["παρακαλέω", "aor subj pass 2nd sg", "verb"], "note": "Dictionary form corrected."},
+  {"ref": "1:15", "index": 2, "word": "ἴδον", "annotation": ["ὁράω", "aor ind act 1st sg", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "2:1", "index": 8, "word": "ἴδον", "annotation": ["ὁράω", "aor ind act 1st sg", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "8:2", "index": 2, "word": "ἴδον", "annotation": ["ὁράω", "aor ind act 1st sg", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "10:1", "index": 12, "word": "χερουβεὶν", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Transliterated plural with final ν for μ."},
+  {"ref": "10:2", "index": 19, "word": "χερουβείν", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Transliterated plural with final ν for μ."},
+  {"ref": "10:2", "index": 30, "word": "χερουβεὶν", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Transliterated plural with final ν for μ."},
+  {"ref": "10:15", "index": 9, "word": "ἴδον", "annotation": ["ὁράω", "aor ind act 1st sg", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "31:6", "index": 26, "word": "κατῴκησε", "annotation": ["κατοικέω", "aor ind act 3rd sg", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "37:8", "index": 2, "word": "ἴδον", "annotation": ["ὁράω", "aor ind act 1st sg", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "39:9", "index": 19, "word": "τοξεύμασι", "annotation": ["τόξευμα", "neut dat pl", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "40:21", "index": 14, "word": "αἰλαμμὼν", "annotation": ["αἰλαμμών", "indeclinable", "noun"], "note": "Unchanged with both τὰ and τῷ."},
+  {"ref": "40:29", "index": 9, "word": "αἰλαμμὼν", "annotation": ["αἰλαμμών", "indeclinable", "noun"], "note": "Unchanged with both τὰ and τῷ."},
+  {"ref": "40:29", "index": 19, "word": "αἰλαμμὼν", "annotation": ["αἰλαμμών", "indeclinable", "noun"], "note": "Unchanged with both τὰ and τῷ."},
+  {"ref": "45:24", "index": 13, "word": "εἳν", "annotation": ["εἵν", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "46:7", "index": 23, "word": "εἳν", "annotation": ["εἵν", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "46:11", "index": 31, "word": "εἳν", "annotation": ["εἵν", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "46:14", "index": 15, "word": "εἳν", "annotation": ["εἵν", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "47:18", "index": 8, "word": "Δωρανείτιδος", "annotation": ["Δωρανεῖτις", "fem gen sg", "propernoun"], "note": "Regional name in -ῖτις with ει spelling."}
 ]
