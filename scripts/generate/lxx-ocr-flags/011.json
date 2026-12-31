@@ -45,42 +45,6 @@
     "batchId": "011_b0006"
   },
   {
-    "sentenceId": 924,
-    "chapterLabel": "22",
-    "w": 5,
-    "surface": "᾿",
-    "suggest": "Ἀβιαθάρ",
-    "note": "Detached breathing belonging to following proper name.",
-    "batchId": "011_b0007"
-  },
-  {
-    "sentenceId": 924,
-    "chapterLabel": "22",
-    "w": 6,
-    "surface": "Αβιαθάρ",
-    "suggest": "Ἀβιαθάρ",
-    "note": "Missing initial breathing.",
-    "batchId": "011_b0007"
-  },
-  {
-    "sentenceId": 942,
-    "chapterLabel": "23",
-    "w": 16,
-    "surface": "᾿",
-    "suggest": "Ἀβιαθάρ",
-    "note": "Detached breathing belonging to following proper name.",
-    "batchId": "011_b0007"
-  },
-  {
-    "sentenceId": 942,
-    "chapterLabel": "23",
-    "w": 17,
-    "surface": "Αβιαθὰρ",
-    "suggest": "Ἀβιαθὰρ",
-    "note": "Missing initial breathing.",
-    "batchId": "011_b0007"
-  },
-  {
     "sentenceId": 996,
     "chapterLabel": "24",
     "w": 7,
@@ -133,60 +97,6 @@
     "suggest": "ἐκ",
     "note": "Incorrect breathing on preposition.",
     "batchId": "011_b0008"
-  },
-  {
-    "sentenceId": 1132,
-    "chapterLabel": "27",
-    "w": 29,
-    "surface": "Αβειγαία",
-    "suggest": "Ἀβειγαία",
-    "note": "Missing initial breathing.",
-    "batchId": "011_b0008"
-  },
-  {
-    "sentenceId": 1135,
-    "chapterLabel": "27",
-    "w": 6,
-    "surface": "Αγχούς",
-    "suggest": "Ἀγχούς",
-    "note": "Missing initial breathing.",
-    "batchId": "011_b0008"
-  },
-  {
-    "sentenceId": 1135,
-    "chapterLabel": "27",
-    "w": 24,
-    "surface": "πόλεων",
-    "suggest": "πόλεων",
-    "note": "",
-    "batchId": "011_b0008"
-  },
-  {
-    "sentenceId": 1151,
-    "chapterLabel": "28",
-    "w": 4,
-    "surface": "Αγχοὺς",
-    "suggest": "Ἀγχοὺς",
-    "note": "Missing breathing",
-    "batchId": "011_b0009"
-  },
-  {
-    "sentenceId": 1153,
-    "chapterLabel": "28",
-    "w": 4,
-    "surface": "Αγχοὺς",
-    "suggest": "Ἀγχοὺς",
-    "note": "Missing breathing",
-    "batchId": "011_b0009"
-  },
-  {
-    "sentenceId": 1195,
-    "chapterLabel": "29",
-    "w": 4,
-    "surface": "Αγχοὺς",
-    "suggest": "Ἀγχοὺς",
-    "note": "Missing breathing",
-    "batchId": "011_b0009"
   },
   {
     "sentenceId": 1228,

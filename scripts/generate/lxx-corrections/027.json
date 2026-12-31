@@ -118,7 +118,7 @@
   {"ref": "138:16", "index": 4, "word": "εἴδοσαν", "annotation": ["ὁράω", "aor ind act 3rd pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "141:2", "index": 10, "word": "ἐδεήθην", "annotation": ["δέομαι", "aor ind pass 1st sg", "verb"], "note": "Request sense in the context of prayer and supplication."},
   {"ref": "141:7", "index": 7, "word": "ἐταπεινώθην", "annotation": ["ταπεινόω", "aor ind pass 1st sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
-  {"ref": "143:13", "index": 13, "word": "πολυτόκα", "annotation": ["πολυτόκος", "neut nom/voc/acc pl", "adjective"], "note": "Reviewed against the Swete clause, correcting the seed lemma or part of speech before glossing."},
+  {"ref": "143:13", "index": 13, "word": "πολύτοκα", "annotation": ["πολυτόκος", "neut nom/voc/acc pl", "adjective"], "note": "Reviewed against the Swete clause, correcting the seed lemma or part of speech before glossing."},
   {"ref": "143:14", "index": 4, "word": "παχεῖς", "annotation": ["παχύς", "masc nom pl", "adjective"], "note": "Reviewed against the Swete clause, correcting the seed lemma or part of speech before glossing."},
   {"ref": "146:3", "index": 8, "word": "δεσμεύων", "annotation": ["δεσμεύω", "pres ptc act masc nom sg", "participle"], "note": "Reviewed against the Swete clause, correcting the seed lemma or part of speech before glossing."},
   {"ref": "147:5", "index": 9, "word": "πάσσοντος", "annotation": ["πάσσω", "pres ptc act masc/neut gen sg", "participle"], "note": "The Swete spelling and syntax support this seed analysis."},

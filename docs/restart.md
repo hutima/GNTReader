@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-31T00:14Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-31T00:34Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -154,12 +154,13 @@ Updated 2026-12-31T00:14Z. Maximum 3 simultaneous workers; nested subagents disa
 | Syntax wave16 | `053` | **Done** (2026-12-30) | Ezekiel, 15 batches. Initial automated syntax pass complete for all 57 works. Punctuation and QC remain. |
 | Fixes wave17 | `001`, `002`, `003`, `004`, `005`, `006`, `008`, `010`, `011`, `012`, `013`, `014`, `015`, `016`, `017`, `018`, `019`, `020`, `021`, `023`, `024`, `025`, `026`, `036`, `037`, `038`, `039`, `041`, `045`, `048` | **Done** (2026-12-30) | QC pass outside Psalms: full stops that were misread commas, queued text patches and stray marks corrected against Wong, 3 Kingdoms 1:49 and 18:9 and 1 Kingdoms 8:22 restored, 303 detached breathings joined to their names. 1,046 sentences retagged, 440 kept. |
 | Fixes qc-audit | `001`, `002`, `003`, `004`, `005`, `010`, `011`, `012`, `013`, `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `027`, `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035`, `036`, `037`, `038`, `039`, `043`, `044`, `045`, `046`, `051`, `052`, `054` | **Done** (2026-12-31) | Older tags corrected without text changes: about 345 sentences with two verbs in one clause or a wrong role fixed by hand, and 166 sentences whose tags were guessed or had slipped along the words retagged from scratch. |
+| Fixes wave18 | `006`, `008`, `011`, `019`, `027`, `032`, `054`, `055` | **Done** (2026-12-31) | Psalms: 244 misread full stops, 42 reviewed repairs and other small fixes; words split from their breathing marks rejoined in six other books, and πράγματα in Esther 3:7a. Only the changed sentences were retagged. |
 | 1. Remaining compiled-book fixes | none | **Done** | Resolved on disk, awaiting apply: none |
 | 2. Remaining base text, morphology, glosses | none | **Done** | Must ship before step 3 |
 | 3. Remaining syntax tagging | none | **Done** | `batch_words=2200` |
 
-- **Totals:** 57/57 books compiled, **601,602** words.
-- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **77,009,205** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
+- **Totals:** 57/57 books compiled, **601,565** words.
+- **Tokens:** historical recorded Luna tokens **30,406,955**; Antigravity workflow tokens **2,819,982**; worker tokens since 2026-12-30 **77,693,066** (as reported by each runtime, per worker in `swete.worker_tokens`; orchestrator usage is not included).
 <!-- swete-ledger:end -->
 - **Policy (supersedes older OCR/Bible Hub/PDF rules):** Use pinned Wong (`LXX-Swete-1930`, `.generate-cache/lxx-syntax/wong/`) as primary comparator and Jasinski (`LXX-Swete`, `.generate-cache/lxx-syntax/jasinski/`) where available. Skip routine Bible Hub checks, PDF scans, and separate OCR review gates; delegate linguistic checks and targeted retagging to inexpensive workers. Preserve `010` Ruth 1:2 regression and `010`/`041` historical pilot chunk boundaries.
 

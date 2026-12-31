@@ -1,6 +1,6 @@
 [
   {
-    "sentenceId": 159,
+    "sentenceId": 156,
     "chapterLabel": "9",
     "w": 6,
     "surface": "ἐνπυρίζεται",
@@ -9,7 +9,7 @@
     "batchId": "027_b0000"
   },
   {
-    "sentenceId": 167,
+    "sentenceId": 164,
     "chapterLabel": "9",
     "w": 1,
     "surface": "ἐνκάθηται",
@@ -18,7 +18,7 @@
     "batchId": "027_b0000"
   },
   {
-    "sentenceId": 179,
+    "sentenceId": 175,
     "chapterLabel": "9",
     "w": 3,
     "surface": "ἐνκαταλέλειπται",
@@ -27,7 +27,7 @@
     "batchId": "027_b0000"
   },
   {
-    "sentenceId": 306,
+    "sentenceId": 301,
     "chapterLabel": "17",
     "w": 18,
     "surface": "ἐνπνεύσεως",
@@ -36,16 +36,7 @@
     "batchId": "027_b0001"
   },
   {
-    "sentenceId": 384,
-    "chapterLabel": "20",
-    "w": 1,
-    "surface": "Κύρίε",
-    "suggest": "Κύριε",
-    "note": "Nonstandard accent combination.",
-    "batchId": "027_b0001"
-  },
-  {
-    "sentenceId": 627,
+    "sentenceId": 607,
     "chapterLabel": "31",
     "w": 16,
     "surface": "ἐνπαγῆναι",
@@ -54,7 +45,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 637,
+    "sentenceId": 617,
     "chapterLabel": "31",
     "w": 4,
     "surface": "συνβιβῶ",
@@ -63,16 +54,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 755,
-    "chapterLabel": "36",
-    "w": 5,
-    "surface": "ἐνκατάλιπε",
-    "suggest": "ἐγκατάλιπε",
-    "note": "Assimilation of ἐν- before κ.",
-    "batchId": "027_b0003"
-  },
-  {
-    "sentenceId": 773,
+    "sentenceId": 742,
     "chapterLabel": "36",
     "w": 8,
     "surface": "ἴδον",
@@ -81,7 +63,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 773,
+    "sentenceId": 742,
     "chapterLabel": "36",
     "w": 10,
     "surface": "ἐνκαταλελιμμένον",
@@ -90,7 +72,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 782,
+    "sentenceId": 751,
     "chapterLabel": "36",
     "w": 6,
     "surface": "ἐνκαταλίπῃ",
@@ -99,7 +81,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 787,
+    "sentenceId": 756,
     "chapterLabel": "36",
     "w": 8,
     "surface": "ἐνκατάλιμμα",
@@ -108,7 +90,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 788,
+    "sentenceId": 757,
     "chapterLabel": "36",
     "w": 9,
     "surface": "ἐνκαταλίμματα",
@@ -117,7 +99,7 @@
     "batchId": "027_b0003"
   },
   {
-    "sentenceId": 802,
+    "sentenceId": 768,
     "chapterLabel": "37",
     "w": 6,
     "surface": "ἐνπαιγμῶν",
@@ -126,7 +108,7 @@
     "batchId": "027_b0004"
   },
   {
-    "sentenceId": 805,
+    "sentenceId": 771,
     "chapterLabel": "37",
     "w": 5,
     "surface": "ἐνκατέλιπέν",
@@ -135,7 +117,7 @@
     "batchId": "027_b0004"
   },
   {
-    "sentenceId": 818,
+    "sentenceId": 783,
     "chapterLabel": "37",
     "w": 2,
     "surface": "ἐνκαταλίπῃς",
@@ -144,7 +126,7 @@
     "batchId": "027_b0004"
   },
   {
-    "sentenceId": 870,
+    "sentenceId": 831,
     "chapterLabel": "39",
     "w": 12,
     "surface": "ἐνκατέλιπέν",
@@ -153,7 +135,16 @@
     "batchId": "027_b0004"
   },
   {
-    "sentenceId": 1029,
+    "sentenceId": 909,
+    "chapterLabel": "43",
+    "w": 8,
+    "surface": "μού",
+    "suggest": "μου",
+    "note": "misplaced accent on the genitive pronoun",
+    "batchId": "027_b0004"
+  },
+  {
+    "sentenceId": 981,
     "chapterLabel": "47",
     "w": 6,
     "surface": "ἤλθοσαν",
@@ -162,7 +153,7 @@
     "batchId": "027_b0005"
   },
   {
-    "sentenceId": 1118,
+    "sentenceId": 1064,
     "chapterLabel": "50",
     "w": 11,
     "surface": "ἐνκαίνισον",
@@ -171,7 +162,7 @@
     "batchId": "027_b0005"
   },
   {
-    "sentenceId": 1133,
+    "sentenceId": 1079,
     "chapterLabel": "51",
     "w": 2,
     "surface": "ἐνκαυχᾷ",
@@ -180,7 +171,7 @@
     "batchId": "027_b0005"
   },
   {
-    "sentenceId": 1140,
+    "sentenceId": 1086,
     "chapterLabel": "51",
     "w": 1,
     "surface": "διάψαλμα",
@@ -189,7 +180,7 @@
     "batchId": "027_b0005"
   },
   {
-    "sentenceId": 1462,
+    "sentenceId": 1383,
     "chapterLabel": "67",
     "w": 1,
     "surface": "ἴνα",
@@ -198,7 +189,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1517,
+    "sentenceId": 1434,
     "chapterLabel": "68",
     "w": 7,
     "surface": "ἐνπαγῶ",
@@ -207,7 +198,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1519,
+    "sentenceId": 1436,
     "chapterLabel": "68",
     "w": 11,
     "surface": "συνσχέτω",
@@ -216,52 +207,7 @@
     "batchId": "027_b0007"
   },
   {
-    "sentenceId": 1570,
-    "chapterLabel": "70",
-    "w": 2,
-    "surface": "ἀπορίψῃς",
-    "suggest": "ἀπορρίψῃς",
-    "note": "Missing doubled ρ.",
-    "batchId": "027_b0007"
-  },
-  {
-    "sentenceId": 1571,
-    "chapterLabel": "70",
-    "w": 8,
-    "surface": "ἐνκαταλίπῃς",
-    "suggest": "ἐγκαταλίπῃς",
-    "note": "Incorrect nasal assimilation.",
-    "batchId": "027_b0007"
-  },
-  {
-    "sentenceId": 1573,
-    "chapterLabel": "70",
-    "w": 14,
-    "surface": "ἐνκατέλιπεν",
-    "suggest": "ἐγκατέλιπεν",
-    "note": "Incorrect nasal assimilation.",
-    "batchId": "027_b0007"
-  },
-  {
-    "sentenceId": 1584,
-    "chapterLabel": "70",
-    "w": 4,
-    "surface": "ἐνκαταλίπῃς",
-    "suggest": "ἐγκαταλίπῃς",
-    "note": "Incorrect nasal assimilation.",
-    "batchId": "027_b0007"
-  },
-  {
-    "sentenceId": 1824,
-    "chapterLabel": "78",
-    "w": 3,
-    "surface": "εἵπωσιν",
-    "suggest": "εἴπωσιν",
-    "note": "Aorist subjunctive of λέγω has smooth breathing.",
-    "batchId": "027_b0008"
-  },
-  {
-    "sentenceId": 2327,
+    "sentenceId": 2156,
     "chapterLabel": "103",
     "w": 6,
     "surface": "ἀσφαλίαν",
@@ -270,25 +216,7 @@
     "batchId": "027_b0011"
   },
   {
-    "sentenceId": 2396,
-    "chapterLabel": "104",
-    "w": 5,
-    "surface": "βασιλειῶν",
-    "suggest": "βασιλείων",
-    "note": "Expected genitive plural of βασίλειον, royal palace.",
-    "batchId": "027_b0011"
-  },
-  {
-    "sentenceId": 2457,
-    "chapterLabel": "105",
-    "w": 2,
-    "surface": "ἐνκαυχᾶσθαι",
-    "suggest": "ἐγκαυχᾶσθαι",
-    "note": "Assimilation of ἐν- before κ.",
-    "batchId": "027_b0012"
-  },
-  {
-    "sentenceId": 2523,
+    "sentenceId": 2333,
     "chapterLabel": "108",
     "w": 2,
     "surface": "ἐξεραυνησάτω",
@@ -297,7 +225,7 @@
     "batchId": "027_b0012"
   },
   {
-    "sentenceId": 2532,
+    "sentenceId": 2342,
     "chapterLabel": "108",
     "w": 12,
     "surface": "ἔνκατα",
@@ -306,7 +234,7 @@
     "batchId": "027_b0012"
   },
   {
-    "sentenceId": 2694,
+    "sentenceId": 2493,
     "chapterLabel": "118",
     "w": 7,
     "surface": "ἐνκαταλίπῃς",
@@ -315,16 +243,7 @@
     "batchId": "027_b0013"
   },
   {
-    "sentenceId": 2793,
-    "chapterLabel": "118",
-    "w": 4,
-    "surface": "ἐνκατέλειπον",
-    "suggest": "ἐγκατέλειπον",
-    "note": "Nasal assimilation in ἐγκαταλείπω.",
-    "batchId": "027_b0013"
-  },
-  {
-    "sentenceId": 3021,
+    "sentenceId": 2799,
     "chapterLabel": "132",
     "w": 3,
     "surface": "Ἁερμὼν",
@@ -333,21 +252,12 @@
     "batchId": "027_b0014"
   },
   {
-    "sentenceId": 3155,
+    "sentenceId": 2924,
     "chapterLabel": "140",
     "w": 21,
     "surface": "συνδοιάσω",
     "suggest": "συνδυάσω",
     "note": "Spelling of συνδυάζω.",
     "batchId": "027_b0015"
-  },
-  {
-    "sentenceId": 3300,
-    "chapterLabel": "149",
-    "w": 9,
-    "surface": "ῥομφαὶαι",
-    "suggest": "ῥομφαῖαι",
-    "note": "accent misplaced on the alpha (grave where the acute/circumflex of the nominative plural is expected)",
-    "batchId": "027_b0016"
   }
 ]

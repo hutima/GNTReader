@@ -81,15 +81,6 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 91,
-    "chapterLabel": "3",
-    "w": 71,
-    "surface": "πρά",
-    "suggest": "πράγματα",
-    "note": "word split across 71 and 72 (πρά|γματα)",
-    "batchId": "019_b0000"
-  },
-  {
     "sentenceId": 141,
     "chapterLabel": "4",
     "w": 6,

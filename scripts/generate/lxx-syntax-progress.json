@@ -7325,7 +7325,7 @@
     ],
     "token_cap": null,
     "tokens_spent": 30406955,
-    "status": "57/57 books compiled (601,602 words). Next: (1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for none",
+    "status": "57/57 books compiled (601,565 words). Next: (1) fix compiled works none; (2) base text/morph/glosses for none; (3) syntax tagging for none",
     "next_session_default_cap": null,
     "workers": {
       "tagging": 1,
@@ -7333,7 +7333,7 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-31T00:14Z",
+    "updated_utc": "2026-12-31T00:34Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
       "swete": "See swete.next and swete.waves."
@@ -8336,14 +8336,14 @@
     {
       "work": "006",
       "name": "Joshua",
-      "words": 14843,
+      "words": 14842,
       "batches": 8,
       "ocr_review": "reviewed"
     },
     {
       "work": "008",
       "name": "Judges (Alexandrinus)",
-      "words": 15577,
+      "words": 15576,
       "batches": 9,
       "ocr_review": "reviewed"
     },
@@ -8357,7 +8357,7 @@
     {
       "work": "011",
       "name": "1 Kingdoms",
-      "words": 20070,
+      "words": 20049,
       "batches": 10,
       "ocr_review": "flagged"
     },
@@ -8420,7 +8420,7 @@
     {
       "work": "019",
       "name": "Esther",
-      "words": 5832,
+      "words": 5831,
       "batches": 3,
       "ocr_review": "reviewed"
     },
@@ -8476,7 +8476,7 @@
     {
       "work": "027",
       "name": "Psalms",
-      "words": 34347,
+      "words": 34342,
       "batches": 17,
       "ocr_review": "reviewed"
     },
@@ -8511,7 +8511,7 @@
     {
       "work": "032",
       "name": "Job",
-      "words": 13510,
+      "words": 13509,
       "batches": 7,
       "ocr_review": "reviewed"
     },
@@ -8631,14 +8631,14 @@
       "work": "054",
       "name": "Susanna (Old Greek)",
       "ocr_review": "flagged",
-      "words": 888,
+      "words": 885,
       "batches": 1
     },
     {
       "work": "055",
       "name": "Susanna (Theodotion)",
       "ocr_review": "flagged",
-      "words": 1134,
+      "words": 1130,
       "batches": 1
     },
     {
@@ -9515,7 +9515,8 @@
       "048",
       "051",
       "052",
-      "054"
+      "054",
+      "055"
     ],
     "waves": [
       {
@@ -10380,6 +10381,56 @@
             "batches": 1
           }
         }
+      },
+      {
+        "wave": "wave18",
+        "kind": "fix",
+        "works": [
+          "006",
+          "008",
+          "011",
+          "019",
+          "027",
+          "032",
+          "054",
+          "055"
+        ],
+        "note": "Psalms: 244 misread full stops, 42 reviewed repairs and other small fixes; words split from their breathing marks rejoined in six other books, and πράγματα in Esther 3:7a. Only the changed sentences were retagged.",
+        "completed_utc": "2026-12-31T00:34Z",
+        "stats": {
+          "006": {
+            "words": 14842,
+            "batches": 8
+          },
+          "008": {
+            "words": 15576,
+            "batches": 9
+          },
+          "011": {
+            "words": 20049,
+            "batches": 10
+          },
+          "019": {
+            "words": 5831,
+            "batches": 3
+          },
+          "027": {
+            "words": 34342,
+            "batches": 17
+          },
+          "032": {
+            "words": 13509,
+            "batches": 7
+          },
+          "054": {
+            "words": 885,
+            "batches": 1
+          },
+          "055": {
+            "words": 1130,
+            "batches": 1
+          }
+        }
       }
     ],
     "worker_tokens": {
@@ -10495,7 +10546,10 @@
       "qc-audit other books": 237887,
       "qc-audit 015-022": 293331,
       "qc-audit 023-026": 311952,
-      "qc-audit late finds": 138086
+      "qc-audit late finds": 138086,
+      "wave18 027 c0000": 270922,
+      "wave18 027 c0001": 271429,
+      "wave18 027 c0002+psfix": 141510
     },
     "uncompiled_works_base_shipped": [
       "042",
