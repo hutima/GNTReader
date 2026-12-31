@@ -63,10 +63,17 @@ export default defineConfig({
         ],
       },
       injectManifest: {
-        // App shell only. Corpus XML, fixtures, and lexicon JSON are runtime
-        // cached (never precached) — ADR-0001 invariant 4.
-        globPatterns: ['**/*.{js,css,html,svg,woff,woff2}', 'icons/*.png'],
-        globIgnores: ['fixtures/**', 'lexicon/**', 'progress/**', 'wordstudy/**', 'lxx/**', 'lxx-morph/**', 'lxx-syntax/**', 'bsb-interlinear/**'],
+        // App shell plus the five lexeme files (ADR-0001 amendment 2026-12-30);
+        // all other data is runtime cached, never precached (invariant 4).
+        globPatterns: [
+          '**/*.{js,css,html,svg,woff,woff2}',
+          'icons/*.png',
+          'lexicon/strongs-{greek,hebrew}.json',
+          'wordstudy/greek-lexicon-v1-{shared,nt,lxx}.json',
+        ],
+        // greek-lexicon-v1-lxx.json is about 2.7 MB; the default limit is 2 MiB.
+        maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
+        globIgnores: ['fixtures/**', 'progress/**', 'wordstudy/gnt.json', 'lxx/**', 'lxx-morph/**', 'lxx-syntax/**', 'bsb-interlinear/**'],
       },
       devOptions: {
         enabled: false,

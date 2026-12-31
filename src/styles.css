@@ -1362,6 +1362,10 @@ button.hit:active {
   color: var(--fg);
   font-weight: 600;
 }
+.open-dictionary {
+  align-self: center;
+  font-size: 0.9rem;
+}
 .mini:active {
   opacity: 0.8;
 }

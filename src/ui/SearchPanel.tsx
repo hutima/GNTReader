@@ -4,6 +4,7 @@ import { booksOf } from '@/io/books';
 import { loadGreekLexicon } from '@/io/greekLexicon';
 import { LXX_BOOKS, LXX_SOURCE } from '@/io/lxxBooks';
 import { loadStrongs } from '@/io/strongs';
+import { preloadLexicons } from '@/io/preloadLexicons';
 import {
   buildRawGreekLexemes,
   buildRawHebrewLexemes,
@@ -116,6 +117,7 @@ export function SearchPanel() {
   const prefill = useAppStore((s) => s.searchPrefill);
   const consumeSearchPrefill = useAppStore((s) => s.consumeSearchPrefill);
   const openPanel = useAppStore((s) => s.openPanel);
+  const openStrongs = useAppStore((s) => s.openStrongs);
   const navigate = useAppStore((s) => s.navigate);
   const selectToken = useAppStore((s) => s.selectToken);
   const { grabberProps, sheetStyle } = useSheetDrag(() => openPanel('none'));
@@ -166,6 +168,8 @@ export function SearchPanel() {
       consumeSearchPrefill();
     }
   }, [prefill, currentGreek, testament, edition, bookNum, consumeSearchPrefill]);
+
+  useEffect(() => preloadLexicons(searchLang), [searchLang]);
 
   useEffect(() => {
     if (mode !== 'lexeme') return;
@@ -502,6 +506,9 @@ export function SearchPanel() {
                 Hebrew (OT only)
               </button>
             </div>
+            <button type="button" className="mini open-dictionary" onClick={() => openStrongs('')}>
+              Open dictionary
+            </button>
           </div>
 
           {mode === 'lexeme' && (

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ReadingLanguage } from '@/domain/schema';
 import { loadStrongs, searchStrongs, type StrongsEntry } from '@/io/strongs';
+import { preloadLexicons } from '@/io/preloadLexicons';
 import { firstByLetter, initialGreekLetter, initialHebrewLetter } from '@/search/lexemes';
 import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
@@ -38,6 +39,8 @@ export function StrongsPanel() {
   const [query, setQuery] = useState(initialQuery);
   const [entries, setEntries] = useState<StrongsEntry[] | null>(null);
   const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => preloadLexicons(language), [language]);
 
   useEffect(() => {
     let cancelled = false;

@@ -187,3 +187,13 @@ data" no longer apply. `public/lxx/*.xml` holds GNT Reader's corrected Swete
 text, is served only from the app's origin, and nothing corrects it at runtime.
 File digests in the request URLs refresh cached copies. Changes are indicated as
 CC BY-SA 4.0 requires (see `docs/data-sources-and-licenses.md`).
+
+## Amendment — 2026-12-30: the lexeme files are part of the install
+
+User decision: the lexeme lists should populate without waiting for a download,
+also offline. The service worker now precaches five files, about 1.4 MB gzip
+together: `lexicon/strongs-greek.json`, `lexicon/strongs-hebrew.json` and
+`wordstudy/greek-lexicon-v1-{shared,nt,lxx}.json`. This amends the runtime-cache
+rule and invariant 4 for these five files only. Corpus text and all other data
+stay on demand. Changed data reaches users with the next app version, through
+the precache revision.

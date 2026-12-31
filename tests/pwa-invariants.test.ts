@@ -25,8 +25,16 @@ describe('PWA config invariants', () => {
     expect(viteConfig).toContain("sizes: '512x512'");
   });
 
-  it('never precaches corpus or lexicon data (invariant 4)', () => {
-    expect(viteConfig).toMatch(/globIgnores:.*fixtures.*lexicon|globIgnores:.*lexicon.*fixtures/s);
+  it('never precaches corpus data (invariant 4)', () => {
+    expect(viteConfig).toMatch(/globIgnores:\s*\[[^\]]*'fixtures\/\*\*'/);
+  });
+
+  it('precaches the five lexeme files and only those data files', () => {
+    expect(viteConfig).toContain("'lexicon/strongs-{greek,hebrew}.json'");
+    expect(viteConfig).toContain("'wordstudy/greek-lexicon-v1-{shared,nt,lxx}.json'");
+    expect(viteConfig).toContain('maximumFileSizeToCacheInBytes');
+    expect(swSource).toContain('ignoreURLParametersMatching: [/^utm_/, /^fbclid$/, /^rev$/]');
+    expect(swSource).toMatch(/PRECACHED_LEXICONS\.includes\(p\)\) return false/);
   });
 
   it('never precaches the generated vocabulary-progress index', () => {
@@ -34,7 +42,7 @@ describe('PWA config invariants', () => {
   });
 
   it('never precaches the generated word-study index (PR 2)', () => {
-    expect(viteConfig).toMatch(/globIgnores:\s*\[[^\]]*wordstudy/s);
+    expect(viteConfig).toMatch(/globIgnores:\s*\[[^\]]*'wordstudy\/gnt\.json'/);
     expect(swSource).toMatch(/isCorpusRequest[\s\S]*wordstudy/);
   });
 
@@ -65,7 +73,7 @@ describe('build output invariants (skipped when dist/ absent)', () => {
     expect(html).not.toMatch(/(?:src|href)="\/(?!\/)/);
   });
 
-  it.skipIf(!built)('precache manifest contains no corpus XML or lexicon JSON (invariant 4)', () => {
+  it.skipIf(!built)('precache manifest contains no corpus data beyond the lexeme files (invariant 4)', () => {
     const sw = readFileSync(join(dist, 'sw.js'), 'utf8');
     // Workbox injects the manifest as a JSON array of {revision,url} entries.
     const m = sw.match(/\[\{"revision":.*?\}\]/s);
@@ -74,9 +82,9 @@ describe('build output invariants (skipped when dist/ absent)', () => {
     expect(entries.length).toBeGreaterThan(0);
     for (const { url } of entries) {
       expect(url).not.toMatch(/^fixtures\//);
-      expect(url).not.toMatch(/^lexicon\//);
       expect(url).not.toMatch(/^progress\//);
-      expect(url).not.toMatch(/^wordstudy\//);
+      expect(url).not.toBe('wordstudy/gnt.json');
+      expect(url).not.toMatch(/^(lxx|lxx-morph|bsb-interlinear)\//);
       expect(url).not.toMatch(/^lxx-syntax\//);
       expect(url).not.toMatch(/\.xml$/);
       expect(url).not.toMatch(/^\//); // absolute-root would break Pages subpath

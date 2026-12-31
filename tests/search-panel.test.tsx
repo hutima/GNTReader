@@ -60,6 +60,16 @@ afterEach(() => {
 });
 
 describe('SearchPanel modes and scopes', () => {
+  it('opens the dictionary from a button above the first field', async () => {
+    useAppStore.setState({ testament: 'gnt', edition: 'hebrew', bookNum: 4, chapter: 1, panel: 'search' });
+    render(<SearchPanel />);
+    const button = screen.getByRole('button', { name: 'Open dictionary' });
+    const field = screen.getByLabelText('Text');
+    expect(button.compareDocumentPosition(field) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    await userEvent.click(button);
+    expect(useAppStore.getState().panel).toBe('strongs');
+  });
+
   it('shows Selected book + dropdown, All OT, All NT, and All Greek OT/NT scopes in Greek and supports By lexeme original & English views', async () => {
     useAppStore.setState({ testament: 'gnt', edition: 'hebrew', bookNum: 4, chapter: 1 });
     const user = userEvent.setup();

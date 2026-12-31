@@ -12,7 +12,11 @@ declare const self: ServiceWorkerGlobalScope & {
 
 // INVARIANT 1: install precaches the app shell and then WAITS — no
 // skipWaiting() here. Activating mid-launch froze installed iOS PWAs.
-precacheAndRoute(self.__WB_MANIFEST);
+// `rev` (src/io/greekLexicon.ts) is ignored when matching: changed data reaches
+// users through the precache revision of the new app version.
+precacheAndRoute(self.__WB_MANIFEST, {
+  ignoreURLParametersMatching: [/^utm_/, /^fbclid$/, /^rev$/],
+});
 cleanupOutdatedCaches();
 
 /**
@@ -22,8 +26,9 @@ cleanupOutdatedCaches();
  * `public/wordstudy/`), and pinned supplemental lexicon source files
  * (Dodson Greek and BDB/Open Scriptures Hebrew). Cache-first — anything
  * fetched once stays readable offline. NEVER precached (a testament is tens
- * of MB). Bump this name in the same commit as any change to the URL scheme
- * or shape of the cached data (docs/config.md).
+ * of MB); the exception is PRECACHED_LEXICONS below. Bump this name in the
+ * same commit as any change to the URL scheme or shape of the cached data
+ * (docs/config.md).
  */
 export const CORPUS_CACHE = 'corpus-v53';
 
@@ -39,8 +44,18 @@ function isSupplementalLexiconRequest(url: URL): boolean {
   );
 }
 
+/** Installed with the app (vite.config.ts), so not stored a second time here. */
+const PRECACHED_LEXICONS = [
+  'lexicon/strongs-greek.json',
+  'lexicon/strongs-hebrew.json',
+  'wordstudy/greek-lexicon-v1-shared.json',
+  'wordstudy/greek-lexicon-v1-nt.json',
+  'wordstudy/greek-lexicon-v1-lxx.json',
+].map((file) => new URL(file, self.location.href).pathname);
+
 function isCorpusRequest(url: URL): boolean {
   const p = url.pathname;
+  if (url.origin === self.location.origin && PRECACHED_LEXICONS.includes(p)) return false;
   return (
     (p.endsWith('.xml') &&
       (p.includes('/fixtures/') ||

@@ -4,8 +4,8 @@ import type { ReadingLanguage } from '@/domain/schema';
 /**
  * Strong's lexicon — whole Greek (~5.5k) and Hebrew (~8.7k) dictionaries as
  * compact JSON `{ "746": {l,t,g,k} }` (public/lexicon/, provenance in
- * docs/data-sources-and-licenses.md). Fetched on demand — never precached —
- * and cached here per session plus by the SW runtime cache for offline.
+ * docs/data-sources-and-licenses.md). Installed with the app by the SW
+ * precache, and cached here per session.
  */
 
 export interface StrongsEntry {
@@ -27,7 +27,7 @@ interface RawEntry {
   k?: string;
 }
 
-const cache = new Map<ReadingLanguage, StrongsEntry[]>();
+const cache = new Map<ReadingLanguage, Promise<StrongsEntry[]>>();
 const byNumber = new Map<ReadingLanguage, Map<string, StrongsEntry>>();
 
 function lexiconBase(): string {
@@ -36,9 +36,17 @@ function lexiconBase(): string {
 }
 
 /** Load (and session-cache) the whole Greek or Hebrew Strong's lexicon. */
-export async function loadStrongs(language: ReadingLanguage): Promise<StrongsEntry[]> {
+export function loadStrongs(language: ReadingLanguage): Promise<StrongsEntry[]> {
   const hit = cache.get(language);
   if (hit) return hit;
+  const load = fetchStrongs(language);
+  cache.set(language, load);
+  // A failed load (offline) must be retried next time.
+  load.catch(() => cache.delete(language));
+  return load;
+}
+
+async function fetchStrongs(language: ReadingLanguage): Promise<StrongsEntry[]> {
   const file = language === 'hbo' ? 'strongs-hebrew.json' : 'strongs-greek.json';
   const res = await fetch(`${lexiconBase()}${file}`);
   if (!res.ok) {
@@ -55,7 +63,6 @@ export async function loadStrongs(language: ReadingLanguage): Promise<StrongsEnt
     gloss: v.g,
     kjv: v.k,
   }));
-  cache.set(language, entries);
   byNumber.set(language, new Map(entries.map((e) => [normalizeStrong(e.strong), e])));
   return entries;
 }
