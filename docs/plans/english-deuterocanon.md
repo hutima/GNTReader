@@ -28,12 +28,10 @@ translation made for this app, with a floating warning while it is on screen.
 2. `scripts/generate/english_lxx.py` writes `public/english-lxx/*.json` from the WEB files and `out/`. About 45 chapters number their verses differently (Sirach 30-36, Greek Esther, 1 Esdras, Daniel 3-4): a map per chapter, checked by comparing
    the glosses of the Greek words with the English.
 3. App: English book list, loader, switching, labels, offline cache, the warning, tests; phone and desktop check. Amend ADR-0001 (it allows only the BSB and ASV) and the licence table.
-4. Interlinear for the WEB books (about 113,800 Greek words), in progress. Workers link each English phrase to its Greek words: `.generate-cache/english/align-brief.md`, `todo/`, `link/`, `check_link.py` (the English must come back
-   letter for letter and every Greek word be placed once). `english_lxx.py` takes a book in as soon as all its parts are there. Parts without a `link/` file are open. Launch one agent (Sonnet) per 3-4 parts;
+4. Interlinear for the WEB books (about 113,800 Greek words), done. Workers link each English phrase to its Greek words: `.generate-cache/english/align-brief.md`, `todo/`, `link/`, `check_link.py` (the English must come back
+   letter for letter and every Greek word be placed once). `english_lxx.py` takes a book in as soon as all its parts are there. Launch one agent (Sonnet) per 3-4 parts;
    each costs about 4% of a five-hour limit. An average above 1.8 Greek words per phrase is rejected as too coarse.
 
 ## Deuterocanon handoff
 
-Shipped d858452 (1 Maccabees and Sirach boundary fixes), 04aebd0 and c25de25 (BSB and WEB English poetry in both modes), and e8196e0 (publish-swete.ts, 57 works and 1,163 XML chapters in public/lxx-lowfat for Diagrammer).
-
-Interlinear drafts need review before proceeding. 024-1 fails check_link and 026-1 is partial. Review phrase boundaries and Greek coverage first. Greek poetry and the remaining items under “Next.” are pending. See docs/plans/english-deuterocanon.md for the working plan.
+Finished 2026-12-31: every World English Bible book is linked to its Greek words, with lines, indents and stanza gaps. Open: about 40 Greek content words in Sirach and 1 Maccabees without an English phrase (for example 1 Maccabees 7:24, 12:43, 13:33). For the rest see "Next." in `docs/restart.md`.

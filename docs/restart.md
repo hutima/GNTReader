@@ -414,16 +414,20 @@ better in Brenton. eBible's Brenton appears to print the KJV text in its Apocryp
   verse's fingerprint, `lxx-low-parses.json` by word position. Compare `public/lxx-morph` before and after. Use `wave.py resume` with a backup made before the edit, not `start`, which replays old repair plans.
 - Syntax tags: three grammar checks (`trees/suspect.py`, `cross.py`, `nopred.py`) found almost no real error in the samples read. More tag work needs reading, not checks.
 
-**Next.** (a) Glosses first (user): link the remaining World English Bible books to their Greek words. Only 2 Maccabees (024) and 4 Maccabees (026) are left. Open are the parts in `.generate-cache/english/todo/` without a file in `link/`; `check_link.py PART` checks one, `english_lxx.py` takes a book in
-when all its parts are there. Then changelog, `verify.sh`, commit. 38 empty phrases with real content in 1 Maccabees, and those in Sirach, want a look. (b) The English poetry lines, then the poetry plan, both below. (c) LXX-only name variants in the dictionary. (d) Syntax tags need reading, not
-more checks. (e) 649 words without a grammar entry need a person or a better witness. Tools for browser checks and text edits: `.generate-cache/tools/` (`swipe.mjs URL REF PLAN MODE WxH`, serve `dist/` with `python3 -m http.server`).
+**Done later on 2026-12-31.** All World English Bible books are linked to their Greek words (024 and 026 last). English and Greek poetry, psalm titles and stanza gaps: see below. 545 of the 574 words without a grammar entry have one, and
+21 pairs of name spellings are joined in the dictionary; ChatGPT parsed them (`docs/review/`, pull requests 72 and 73), an agent applied them through `scripts/generate/lxx-corrections/`. ScriptureDiagrammer reads `public/lxx-trees/`, `lxx-verse-map.json` and `english-lxx/`; the 95 MB `lxx-lowfat/`
+is gone. After any change to parsings or glosses run `trees/lowfat.py` (local), `publish-lxx-trees.ts` and `lxx_verse_map.py`, and check that the map did not move: it learns from the lemmas.
 
-**English poetry lines, first of the poetry work (found 2026-12-31, not started).** The BSB chapters the app already loads (`bible.helloao.org`) mark the publisher's poetry: a verse part `{"text", "poem": 1 or 2}` is a line with its indent, `{"lineBreak": true}` a break inside a verse,
+**Next.** (a) Apply `docs/review/lxx-low-confidence-answers.tsv`, `lxx-unaccented-lemmas-answers.tsv` and `lxx-name-variants-2.tsv` if CHANGELOG does not name them yet. (b) `docs/review/lxx-syntax-flags.tsv`: 461 sentences with doubtful tags in 015-018, 024 and 025, to be read, not
+fixed by rule; answers go in with `settag.py`. (c) The 13 `SCAN?` rows in `lxx-missing-grammar-answers.tsv`: compare with the scan, then fix clear errors only. (d) In ScriptureDiagrammer: see its `RESTART.md`. (e) Verse map: a Greek verse that covers two English ones may name only one.
+Tools for browser checks and text edits: `.generate-cache/tools/` (`swipe.mjs URL REF PLAN MODE WxH`, serve `dist/` with `python3 -m http.server`). Usage limits for this work (user, 2026-12-31): 95% of the five-hour and of the weekly limit, at most 3 agents.
+
+**English poetry lines, done 2026-12-31 (04aebd0, c25de25, b993f00); how they were found:** The BSB chapters the app already loads (`bible.helloao.org`) mark the publisher's poetry: a verse part `{"text", "poem": 1 or 2}` is a line with its indent, `{"lineBreak": true}` a break inside a verse,
 `{"type": "line_break"}` between verses a stanza or paragraph gap, and `"descriptive": true` a psalm title. `flattenContent` in `src/io/bsb.ts` drops all of it and joins the text. Keep the lines beside `editionText.text`, draw them with the existing `.poetry-line-N` classes,
 and make sure chapters already saved on a device are read again. Isaiah 40, Obadiah and Psalm 23 were checked: all three have the marks. Gloss mode uses `public/bsb-interlinear/`, which has no line marks, so its lines must be matched by words.
 Until then each verse of the English Psalms, Psalm 151, Odes and Psalms of Solomon starts a line (`greekBreak`). The World English Bible files also mark lines (`\q1`, `\q2`, `\b`) for the Greek only books.
 
-**Poetry plan (reviewed 2026-12-31, not started).** Every verse group that the World English Bible sets as poetry has lines in the Greek (its Jeremiah 46-51 is 26-31 in Swete). But it sets few books of the Prophets as poetry; the BSB (`src/ui/ot-poetry.json`, public domain) sets more.
+**Poetry plan, points 1 to 3 done 2026-12-31 (4951429, a81f0c3).** Haggai and Ecclesiastes were read and stay prose (candidates in Ecclesiastes: 1:2-11, 7:1-12). Doubtful: Isaiah 21:11-13 and 23:1-2 are still prose. The plan was: Every verse group that the World English Bible sets as poetry has lines in the Greek (its Jeremiah 46-51 is 26-31 in Swete). But it sets few books of the Prophets as poetry; the BSB (`src/ui/ot-poetry.json`, public domain) sets more.
 1. Add the BSB as a second witness in `lxx_layout.py`, for prose of Swete's only. Verses with lines, BSB against ours: Nahum 46/0, Zephaniah 52/0, Obadiah 21/0, Haggai 18/0, Habakkuk 54/19, Isaiah 1120/754, Jeremiah 622/484, Ezekiel 197/126, Amos 125/104,
    Ecclesiastes 82/33, Genesis 59/43, 3 Kingdoms 12/1, 4 Kingdoms 15/9, Judges 43/33, 2 Chronicles 9/3. Read Haggai and Ecclesiastes first: they may be better as prose. Map verses by meaning (`align`), since Jeremiah's chapters and some verse numbers differ.
    Not compared: Job, Psalms, Proverbs, Song of Songs, Lamentations (Swete prints their lines himself) and Daniel.
@@ -613,6 +617,4 @@ verification suite green, follow `.claude/skills/project-change-control`.
 
 ## Deuterocanon handoff
 
-Shipped d858452 (1 Maccabees and Sirach boundary fixes), 04aebd0 and c25de25 (BSB and WEB English poetry in both modes), and e8196e0 (publish-swete.ts, 57 works and 1,163 XML chapters in public/lxx-lowfat for Diagrammer).
-
-Interlinear drafts need review before proceeding. 024-1 fails check_link and 026-1 is partial. Review phrase boundaries and Greek coverage first. Greek poetry and the remaining items under “Next.” are pending. See docs/plans/english-deuterocanon.md for the working plan.
+Finished 2026-12-31: every World English Bible book is linked to its Greek words, with lines, indents and stanza gaps. Open: about 40 Greek content words in Sirach and 1 Maccabees without an English phrase (for example 1 Maccabees 7:24, 12:43, 13:33). For the rest see "Next." in `docs/restart.md`.
