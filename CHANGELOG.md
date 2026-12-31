@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- LXX Ecclesiastes has the verse numbers Swete prints. 7:30, 8:2 and 8:17 stood twice and 8:1, 8:3 and 9:2 were missing; five other verse breaks moved too. No word changed, and 67 words that had no grammar data or syntax now have both.
+- 287 more LXX sentences in 28 books have corrected syntax tags: "there is" is a verb, and the predicate of a sentence without a verb is marked as one. Read by a model, not by a person.
 - 2,287 LXX names that had no parsing now have an accented dictionary form and a parsing, mostly "indeclinable". Two model runs had to agree on each; no person has checked them. The LXX + NT lexicon has 325 more entries.
 - Malachi 4 can be read in English, and English Joel ends at chapter 3. The app used the Hebrew chapter counts for every edition.
 - On a phone, every panel can be pulled down by its whole top strip, not just the handle: the headings and the row of buttons count too, and the handle is larger. Buttons there still tap normally. The word panel's heading and Close button stay in place while the rows scroll.

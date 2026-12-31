@@ -312,9 +312,8 @@ Start only when all three v1.2.1 items are live. Use spare tokens, but only **up
 2. **Low-confidence morphology.** 5,261 words are marked low confidence. Confirm or correct the frequent forms first.
 3. **Syntax tags.** Read the unread `tag_lint.py` flags, worst books first: `015`, `025`, `017`, `024`, `018`, `016`. Many are valid; read before changing. Fix single sentences with
    `settag.py` or `splitclause.py`. 65,757 words have no clause or role; most are connecting words left untagged on purpose, so check only content words among them.
-4. **Old data errors.** Duplicate verse labels in `030`, one verse without morphology in `028`. (`028` and the stale lexicon counts are fixed.) Left in `030` (Ecclesiastes): three labels stand twice, 7:30, 8:2
-   and 8:17. The second 8:2 (`μὴ σπουδάσῃς`) comes just before 8:4, so it is 8:3. The second 7:30 (`Τίς οἶδεν σοφούς`) and the second 8:17 (`ὅτι σύμπαν τοῦτο`) are 8:1 and the start of 9:1 in other editions; check Swete's
-   print before renumbering. A relabel changes the text, morphology and syntax keys together.
+4. **Old data errors.** One verse without morphology in `028` and the stale lexicon counts were fixed on 2026-12-30, the duplicate Ecclesiastes labels (`030`) on 2026-12-31 (see
+   "Verse labels" below).
 
 **Progress (2026-12-30, after v1.2.1).** Of the 2,709 words without a grammar entry, 2,325 read exactly as in Wong: the text is sound and only the entry was
 missing, so no text edit or retagging is needed. They are 1,643 forms in 7 batches of 260. Two workers parse each form independently (`brief.md`), and `merge.py`
@@ -336,8 +335,9 @@ generator uses last and marks `medium`. Do not put them in `lxx-reviewed-forms.j
 **Tag warnings (step 3), worst six books done.** `015`-`018`, `024` and `025`: 718 flagged sentences, 71 plain name lists skipped, 647 read by one worker each and every change read by the lead. 253 changed (669 words with
 another role). Remaining flags there were read and are lists, headings or defensible. Left alone on purpose: the article before a verbal participle (the corpus tags it either way). Tools and answers:
 `.generate-cache/lxx-syntax/qc-tools/v122/tags/` (`brief.md`, `apply.py`, tags from before in `chunks-before`). Second round, the other books: 895 sentences read (`in4`-`in9`), 382 changed (855 words with another role). The lead read all changes in
-parts 5, 6, 8 and 9 and a third of those in parts 4 and 7 (`001`, `002`, `019`-`029`). `confined.py 4 5 6 7 8 9` shows that nothing outside the sentences read changed. Not read: 668 flags of the
-"looks like a list" kind, most of them real lists.
+parts 5, 6, 8 and 9 and a third of those in parts 4 and 7 (`001`, `002`, `019`-`029`). `confined.py 4 5 6 7 8 9` shows that nothing outside the sentences read changed. Third round
+(2026-12-31): the 668 "looks like a list" flags. 50 were plain name lists; two workers read the other 618 (`brief2.md`, `in10`, `in11`), the lead read the changes, dropped 5 and repaired 3; 287 sentences changed
+(523 words with another role), nothing outside the sentences read. No unread flag of this kind is left; most changes make "there is" a `v` and a verbless predicate a `p`.
 
 **Strong's lookup alphabet rail (user request), done.** `src/ui/AlphaRail.tsx` is shared by the Lexeme search and all three Strong's lists.
 
@@ -351,8 +351,14 @@ service worker blocked and `/gnt/` and `/ot/` answered with 404, because the loc
 
 **English chapter counts, done.** `bookInfo(…, 'bsb')`: Joel has 3 chapters and Malachi 4. The book picker still opens the original-language edition when it is used from English; ask the user before changing that.
 
-**Next.** (a) The three duplicate Ecclesiastes labels (step 4 above). (b) The 668 unread list-like tag flags. (c) The Ruth and Jonah trial for ScriptureDiagrammer below. One round of two agents reading about 1,250 lines each used about 7% of the
-five-hour limit.
+**Verse labels (2026-12-31).** Ecclesiastes now has Swete's labels: checked in the print (vol. II, pp. 481-505; Wong agrees in all 8 places), no word changed, 67 words gained grammar data and syntax. Comparing every
+book that could be matched with Wong's labels showed more, **none of it changed yet**:
+- **Wisdom (`033`): chapters 15-19 are labelled 16-20.** The print (p. 634) has XVI 5 where the app shows 17:5. The fix touches the XML, `chapterLabels` in `lxxManifest.ts`, and the morphology and syntax keys.
+- About 200 pieces of text stand one verse off (roughly 2,400 words, most in Sirach, Esther, Isaiah, Wisdom and 2 Chronicles), and a few labels are misread (2 Chronicles 4:220 and 17:111, 1 Esdras 5:145).
+  Wong was right in all 8 Ecclesiastes cases, but check the print before changing others. Lettered verses (3 Kingdoms 2:35a, Esther, Proverbs) differ by design; leave them.
+- Tools on this Mac: `.generate-cache/lxx-syntax/qc-tools/v122/labels.py` (`030=Ecc`), results in `labels/`, and `labels/r.swift`, which turns a page of the Swete PDFs into an image.
+
+**Next.** (a) The Wisdom chapter labels, then the one-verse shifts, if the user agrees. (b) 649 words without a grammar entry need a person or a better witness.
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
@@ -361,6 +367,11 @@ lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
 The LXX tags are flat, one clause and one role per word. Missing are phrase heads (which noun an adjective, article or genitive belongs to), prepositional phrases as units, and
 how clauses nest. The cheap first step is a script, without model calls, that builds phrases from case agreement and prepositions and links clauses by conjunctions and relatives.
 Try it on Ruth and Jonah, measure it by hand on about 50 sentences, and report the accuracy before going further. Do not change ScriptureDiagrammer without asking.
+
+**Trial result (2026-12-31).** Rules only, no model calls: every sentence of Ruth and Jonah (207) becomes one valid tree. In 50 random sentences (721 words) judged once by the lead, 95.3% of words hang on the right
+word: inside phrases 97.7%, a role on its verb 92.1%, one clause on another 88.9%. 31 of 50 sentences have no error. Relation names were not scored. Main causes: where a quotation starts and ends, causes
+placed before their verb, apposition, and errors in the flat tags. Both books are simple narrative; expect less in poetry and the prophets. Script: `.generate-cache/lxx-syntax/qc-tools/v122/trees/`.
+Nothing was changed in ScriptureDiagrammer; ask the user before going further.
 
 ## v1.1 QC results (2026-12-30)
 
