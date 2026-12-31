@@ -26,3 +26,20 @@ export function greekBreak(previous: ReadingVerse | undefined, verse: ReadingVer
   const [book, place] = verse.tokens[0]?.sourceRef?.split(/[ !]/u) ?? [];
   return book && place && nt.get(book)?.has(place) ? 'paragraph' : undefined;
 }
+
+/** Jeremiah in Swete: the verse (Swete's numbers) that follows a gap, and the verses the Greek does not have there. */
+const jeremiahGaps: Readonly<Partial<Record<string, string>>> = {
+  '2:2': '1', '7:2': '1', '7:28': '27', '8:13': '11–12', '10:9': '6–8', '10:11': '10', '11:8': '7', '17:5': '1–4',
+  '26:27': '26', '28:49': '45–48', '36:21': '16–20', '37:12': '10–11', '37:16': '15', '37:23': '22', '46:14': '4–13',
+  '52:4': '2–3', '52:16': '15', '52:31': '28–30',
+};
+
+/** A note for the place where verses are missing because the Hebrew Jeremiah is longer. */
+export function missingVersesNote(verse: ReadingVerse): string | undefined {
+  if (!verse.id.startsWith(`${LXX_SOURCE}:`) || workOfBook.get(verse.bookNum) !== '049') return undefined;
+  const place = verse.ref.slice(verse.book.length + 1);
+  // Swete's footnote: Sinaiticus, Alexandrinus and Marchalianus have these two; Vaticanus skips them.
+  if (place === '23:32') return "[Verses 30–31: not in Swete's main manuscript (Vaticanus); other Greek manuscripts have them]";
+  const gap = jeremiahGaps[place];
+  return gap && `[${gap.includes('–') ? 'Verses' : 'Verse'} ${gap}: Hebrew version of Jeremiah is longer than Greek]`;
+}

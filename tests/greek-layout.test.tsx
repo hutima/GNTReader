@@ -6,7 +6,7 @@ import type { ReadingVerse } from '@/domain/schema';
 import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { sweteDocumentToChapters } from '@/io/lxx';
 import layout from '@/ui/greek-layout.json';
-import { greekBreak, lxxLines } from '@/ui/greekLayout';
+import { greekBreak, lxxLines, missingVersesNote } from '@/ui/greekLayout';
 import { VerseView } from '@/ui/VerseView';
 
 function chapters(work: string) {
@@ -58,4 +58,21 @@ it('draws every line once, with one verse number and all words', () => {
   expect(container.querySelectorAll('.poetry-break')).toHaveLength(3);
   expect(container.querySelectorAll('.verse-num')).toHaveLength(1);
   expect(container.querySelectorAll('.token')).toHaveLength(verse.tokens.length);
+});
+
+it('notes every gap in the verse numbers of Jeremiah, and nothing else', () => {
+  for (const { chapter, verses } of chapters('049')) {
+    // Some verses only stand in another place (23:7-8 close the chapter), so look at the whole chapter.
+    const numbers = new Set(verses.flatMap((verse) => {
+      const [first, last] = verse.editionText!.label.match(/\d+/gu)!.map(Number);
+      return Array.from({ length: (last ?? first!) - first! + 1 }, (_, i) => first! + i);
+    }));
+    const noted = verses.flatMap((verse) => {
+      const [, from, to] = /^\[Verses? (\d+)(?:–(\d+))?:/u.exec(missingVersesNote(verse) ?? '') ?? [];
+      return from ? Array.from({ length: Number(to ?? from) - Number(from) + 1 }, (_, i) => Number(from) + i) : [];
+    });
+    const missing = Array.from({ length: Math.max(...numbers) }, (_, i) => i + 1).filter((n) => !numbers.has(n));
+    expect(noted, `chapter ${chapter}`).toEqual(missing);
+  }
+  expect(missingVersesNote(verseOf('027', '2:4'))).toBeUndefined();
 });

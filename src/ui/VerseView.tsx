@@ -10,7 +10,7 @@ import { lxxWordParts } from '@/io/lxxMorphology';
 import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
 import hebrewPoetryLayout from './ot-poetry.json';
-import { lxxLines } from './greekLayout';
+import { lxxLines, missingVersesNote } from './greekLayout';
 import { BsbInterlinearText } from './BsbInterlinearText';
 import { TokenSpan } from './TokenSpan';
 import { stripLxxEditorialMarks, stripLxxEditorialText } from './lxxEditorial';
@@ -172,9 +172,11 @@ export const VerseView = memo(function VerseView({
     const bracketState = { inBracket: startsInBracket };
     const lineStarts = hasInteractiveTokens ? new Set(lxxLines(verse)) : new Set<number>();
     const verseNumber = <sup className="verse-num">{label}</sup>;
+    const missing = missingVersesNote(verse);
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
-        {!heading && !acrostic && verseBreak(breakBefore)}
+        {missing && <span className="missing-verses" dir="ltr" lang="en">{missing}</span>}
+        {!heading && !acrostic && !missing && verseBreak(breakBefore)}
         {heading && <span className="lxx-heading grc">{stripLxxEditorialText(heading)}</span>}
         {acrostic}
         {!lineStarts.has(1) && verseNumber}

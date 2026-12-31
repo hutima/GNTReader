@@ -185,6 +185,14 @@ button {
 .acrostic-heading {
   text-align: right;
 }
+.missing-verses {
+  display: block;
+  font-family: 'Source Sans 3', 'Source Sans Pro', system-ui, sans-serif;
+  font-size: 0.85rem;
+  font-style: italic;
+  margin-block: 0.5em;
+  color: var(--muted);
+}
 .bsb-text {
   font-family: inherit;
 }
