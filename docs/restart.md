@@ -370,7 +370,7 @@ the commonest LXX gloss, then the NT gloss; exceptions by hand in `scripts/gener
 lead read every change: 148 sentences changed, 324 words in 150 verses have another role, nothing outside them. The 43 left are mostly wrong parsings with right tags (ὄψει as a verb, ὄφελον):
 `.generate-cache/lxx-syntax/qc-tools/v122/morph-questions.txt`; 30 doubtful lemmas are in `lemma-questions.json` beside it.
 
-**Next.** (a) The 43 parsings and 30 lemmas above. (b) Diagram trees: the error types listed below, then an export format, only with the user's go-ahead. (c) 649 words without a grammar entry need a person or a better witness.
+**Next.** (a) The 43 parsings and 30 lemmas above. (b) Diagram trees: open the trial export in a local copy of ScriptureDiagrammer, only with the user's go-ahead. (c) 649 words without a grammar entry need a person or a better witness.
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
@@ -385,16 +385,27 @@ word: inside phrases 97.7%, a role on its verb 92.1%, one clause on another 88.9
 placed before their verb, apposition, and errors in the flat tags. Both books are simple narrative; expect less in poetry and the prophets. Script: `.generate-cache/lxx-syntax/qc-tools/v122/trees/`.
 Nothing was changed in ScriptureDiagrammer; ask the user before going further.
 
-**Tree rules, second version (2026-12-31).** The rules are now scored automatically against MACULA's Greek NT trees (`trees/gold.py`), because no such trees exist for the LXX. Words on the right head:
+**Tree rules, third version (2026-12-31).** The rules are now scored automatically against MACULA's Greek NT trees (`trees/gold.py`), because no such trees exist for the LXX. Words on the right head:
 
 | Text | First version | Now | Sentences without an error, now |
 |---|---|---|---|
-| Matthew, Mark, Luke, Acts (used to tune the rules) | 83.7% | 89.0% | 39.6% |
-| John (not used for tuning) | 86.1% | 89.8% | 45.5% |
-| Six letters (not used for tuning) | 79.5% | 84.0% | 38.1% |
+| Matthew, Mark, Luke, Acts (used to tune the rules) | 83.7% | 89.8% | 41.6% |
+| John (not used for tuning) | 86.1% | 90.4% | 47.2% |
+| Six letters (not used for tuning) | 79.5% | 84.7% | 39.6% |
 
-Relation names are right for 87-88.5%. Part of the rest is a difference in convention, so these figures are lower than a reader's judgement. Judged once by the lead on 24 random Isaiah sentences (368 words):
-94.8% on the right head, 17 sentences without a wrong head; two rules were added after that. All 38,404 LXX sentences in 57 works give one valid tree. Weakest: which clause a clause hangs on (72-81%).
+Relation names are right for 87-89%. Part of the rest is a difference in convention, so these figures are lower than a reader's judgement. Judged once by the lead, random sentences of 8-30 words:
+
+| Book | Words on the right head | Sentences without a wrong head |
+|---|---|---|
+| Isaiah | 349 of 368 (94.8%) | 17 of 24 |
+| Psalms | 231 of 239 (96.7%) | 18 of 22 |
+| Jeremiah | 343 of 362 (94.8%) | 14 of 22 |
+
+The error types seen there were then fixed where a rule could do it, so these samples are used up: judge new ones next time. All 38,404 LXX sentences give one valid tree. Weakest: which clause a clause hangs on
+(74-85% against MACULA).
+
+**Trial export (2026-12-31).** `trees/lowfat.py` writes the trees as MACULA (Nestle1904) Lowfat XML, the format that ScriptureDiagrammer's `src/io/lowfat.ts` imports. All 57 works are written and read back with every
+word once and in order. Not tried in ScriptureDiagrammer itself: that needs a copy of it on this Mac, which the user has to agree to first.
 Everything is in `.generate-cache/lxx-syntax/qc-tools/v122/trees/` (this Mac only; `NOTES.md`). ScriptureDiagrammer is unchanged.
 
 ## v1.1 QC results (2026-12-30)
