@@ -166,3 +166,16 @@ else the nearest role-bearing `<wg>`) and its innermost **clause** (id + rule).
   chapters re-parse (raw XML is SW-cached, so offline-safe).
 - UX: default-on Settings toggle; tapping a word tints its clause by role and
   the detail panel shows the role + clause structure.
+
+## Amendment — 2026-12-30: Greek transliteration is generated
+
+The rule "Transliteration … Never fabricate" is **narrowed**. The word detail
+heading now reads "word — transliteration", and SBLGNT Lowfat and Swete carry
+no transliteration for the printed form.
+
+- Greek (NT and LXX): generated from the surface form by a pure function
+  (`src/io/transliterate.ts`, SBL general-purpose style). The mapping is
+  deterministic, so it adds no unsourced analysis.
+- Hebrew: unchanged. Only the source `transliteration` attribute is shown;
+  without one the heading is the word alone.
+- The Strong's transliteration of the lemma stays in its own row.

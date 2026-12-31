@@ -11,6 +11,7 @@ import {
   lxxGlossForToken, lxxGlossSource, lxxProvisionalGlossForToken,
   LXX_GLOSS_SOURCE_URL, OPEN_LXX_GLOSS_SOURCE_URL,
 } from '@/io/lxxGlosses';
+import { transliterateGreek } from '@/io/transliterate';
 import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { useIsMobile } from './useViewport';
@@ -31,8 +32,10 @@ import { WordStudySection } from './WordStudySection';
  * part of speech, syntactic role + clause structure, parsing chips, and the
  * reference (light syntax only — no full graph).
  *
- * Transliteration rule (ADR-0001): source-provided (Hebrew) → Strong's
- * entry's transliteration of the LEMMA (Greek) → "—". Never generated.
+ * Transliteration rule (ADR-0001, amended 2026-12-30): the heading pairs the
+ * printed word with its transliteration — generated from the surface form for
+ * Greek, source-provided only for Hebrew (never generated). The Strong's
+ * transliteration of the LEMMA stays in its own row.
  */
 export function DetailPanel() {
   const token = useAppStore((s) => s.selectedToken);
@@ -89,7 +92,12 @@ export function DetailPanel() {
 
   if (!token) return null;
 
-  const translit = token.transliteration ?? entry?.translit ?? '—';
+  const surfaceTranslit =
+    token.language === 'grc' ? transliterateGreek(token.surface) : token.transliteration;
+  // Greek: the lemma's transliteration. Hebrew: only when the source gives none
+  // for the word itself, so the row never repeats the heading.
+  const lemmaTranslit =
+    token.language === 'grc' || !token.transliteration ? entry?.translit : undefined;
   const strongLabel = token.strong
     ? `${token.language === 'hbo' ? 'H' : 'G'}${token.strong}`
     : null;
@@ -112,7 +120,15 @@ export function DetailPanel() {
   const body = (
     <>
       <header className="detail-head">
-        <span className={`detail-surface ${token.language}`}>{token.surface}</span>
+        <span className="detail-surface">
+          <span className={token.language} lang={token.language}>{token.surface}</span>
+          {surfaceTranslit && (
+            <span className="detail-translit">
+              {' — '}
+              <span lang={`${token.language}-Latn`}>{surfaceTranslit}</span>
+            </span>
+          )}
+        </span>
         <button
           type="button"
           className="close"
@@ -129,10 +145,12 @@ export function DetailPanel() {
         </div>
         {!isLxx && (
           <>
-            <div className="row">
-              <dt>Transliteration</dt>
-              <dd>{translit}</dd>
-            </div>
+            {lemmaTranslit && (
+              <div className="row">
+                <dt>Lemma transliteration</dt>
+                <dd lang={`${token.language}-Latn`}>{lemmaTranslit}</dd>
+              </div>
+            )}
             <div className="row">
               <dt>Gloss</dt>
               <dd>{displayGloss(token)}</dd>

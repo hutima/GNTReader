@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The word panel heading shows a transliteration of the word as printed, e.g. "ἀπέθανεν — apethanen" (v1.2.1). Greek is generated in SBL style; Hebrew uses the source's own (ADR-0001 amendment).
 - Fixed stale LXX chapters after syntax updates (FL-009). The reader checks each book’s files on upgrade and retains the previous chapter for offline use. Clear cache & reload now clears saved chapters too.
 
 - LXX glosses follow each word's form (v1.2): "to the house", "he said", "they were writing", "after" or "with" by case. Rough and mechanical; the word panel still shows the dictionary gloss.
