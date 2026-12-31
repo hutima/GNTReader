@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Daniel and Bel in Theodotion's version are complete: Daniel 12:5–13 and Bel 37–42 were missing from the digital edition and are read from the printed page.
 - Psalm 119 (Greek 118) shows the Hebrew letter of each eight-verse section, such as "ב - Beth", in Hebrew, Greek and English.
 - Reading on no longer makes the page jump: a chapter is added or dropped above the text only when no finger or momentum is scrolling it. Reported on Hebrew Psalm 119. Swipes were checked in Chrome; Safari on iOS was not available to test.
 - Hebrew words that the LXX writes in Greek letters have a meaning and link to their Hebrew Strong's entry, and back: `ἁβαρκηνείν` (Judges 8:7) is H1303, "brier". 112 words; 86 of them had only a transliteration. Peoples left in Greek form read as in English ("Jewish", "Sidonian"). Read by a model in the verse; no person has checked them.

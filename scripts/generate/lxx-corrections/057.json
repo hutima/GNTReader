@@ -1,4 +1,68 @@
 [
-  {"ref": "1:4", "index": 10, "word": "ὄψει", "annotation": ["ὄψις", "fem dat sg", "noun"], "note": "Noun after an article or preposition; the seed read the future of ὁράω."},
-  {"ref": "5:25", "index": 7, "word": "Μανή", "annotation": ["Μανή", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {
+    "ref": "1:4",
+    "index": 10,
+    "word": "ὄψει",
+    "annotation": [
+      "ὄψις",
+      "fem dat sg",
+      "noun"
+    ],
+    "note": "Noun after an article or preposition; the seed read the future of ὁράω."
+  },
+  {
+    "ref": "5:25",
+    "index": 7,
+    "word": "Μανή",
+    "annotation": [
+      "Μανή",
+      "indeclinable",
+      "propernoun"
+    ],
+    "note": "A name here; the entry was that of a common word or was written without its capital."
+  },
+  {
+    "ref": "12:5",
+    "index": 2,
+    "word": "ἴδον",
+    "annotation": [
+      "ὁράω",
+      "aor ind act 1st sg",
+      "verb"
+    ],
+    "note": "Daniel speaks (ἐγώ)."
+  },
+  {
+    "ref": "12:6",
+    "index": 8,
+    "word": "βαδδείν",
+    "annotation": [
+      "βαδδείν",
+      "indeclinable",
+      "noun"
+    ],
+    "note": "Hebrew baddim, linen garments (H906), in Greek letters."
+  },
+  {
+    "ref": "12:7",
+    "index": 8,
+    "word": "βαδδείν",
+    "annotation": [
+      "βαδδείν",
+      "indeclinable",
+      "noun"
+    ],
+    "note": "Hebrew baddim, linen garments (H906), in Greek letters."
+  },
+  {
+    "ref": "12:9",
+    "index": 6,
+    "word": "ἐνπεφραγμένοι",
+    "annotation": [
+      "ἐμφράσσω",
+      "perf ptc mid/pass masc nom pl",
+      "participle"
+    ],
+    "note": "The spelling of B for ἐμπεφραγμένοι."
+  }
 ]
