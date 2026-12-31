@@ -299,3 +299,103 @@ work	ref	index	word	lemma	parsing	pos	confidence	note
 016	33:6	12	Ἐννόμ	Ἑννόμ	indeclinable	propernoun	medium	Valley name with smooth breathing here.
 016	34:9	4	Κελκείαν	Χελκείας	masc acc sg	propernoun	medium	Same priest spelled Χελκείας in 34:22.
 016	34:14	14	Κελκείας	Χελκείας	masc nom sg	propernoun	medium	Same priest spelled Χελκείας in 34:22.
+016	34:15	3	Κελκείας	Χελκείας	masc nom sg	propernoun	medium	Same priest as Χελκείας in 34:22.
+016	34:15	18	Κελκείας	Χελκείας	masc nom sg	propernoun	medium	Same priest as Χελκείας in 34:22.
+016	34:18	13	Κελκείας	Χελκείας	masc nom sg	propernoun	medium	Same priest as Χελκείας in 34:22.
+016	34:22	10	Ὅλδαν	Ὅλδα	fem acc sg	propernoun	high	
+016	35:9	12	Ἀσαβιὰ	Ἁσαβιά	indeclinable	propernoun	medium	Levite name with variant breathing.
+017	1:49	19	οὗ	ὅς	neut gen sg	pronoun	high	Temporal ἕως οὗ.
+017	1:54	10	οὗ	ὅς	neut gen sg	pronoun	high	Temporal μέχρι οὗ.
+017	2:12	20	βυ΄	βυ᾽		numeral	high	2,400 before δέκα reconciles the sum in 2:13.
+017	3:9	22	οὗ	ὅς	masc gen sg	pronoun	high	Possessive relative resumed by αὐτοῦ.
+017	5:21	12	Νειφεῖς	Νειφεῖς	indeclinable	propernoun	medium	Apparatus supplies υἱοί before the name.
+017	5:24	17	Ἐρμήρου	Ἐρμήρος	masc gen sg	propernoun	medium	Patronymic after υἱοί.
+017	5:29	6	Γασειφά	Γασειφά	indeclinable	propernoun	high	
+017	5:38	14	Ἀκβώς	Ἀκβώς	indeclinable	propernoun	high	
+017	5:53	13	χάρα				low	UNSURE: χάρα as supplies or payment, variant κορρα.
+017	6:6	7	οὗ	ὅς	neut gen sg	pronoun	high	Temporal μέχρις οὗ.
+017	8:7	3	Ἀψάρας	Ἀψάρας	masc nom sg	propernoun	medium	Name of the subject, referring to Ezra.
+017	8:29	5	Γαροσότομος	Γαροσότομος	masc nom sg	propernoun	high	
+017	8:40	6	Ἰστακάλκου	Ἰστακάλκος	masc gen sg	propernoun	medium	Patronymic, variant reading has τοῦ.
+018	2:58	7	τοβ	τοβ᾽		numeral	medium	Alphabetic numeral 372 in a census.
+018	5:5	18	ἀπενέχθη	ἀποφέρω	aor ind pass 3rd sg	verb	high	
+018	6:8	7	ποτέ	ποτέ		adverb	high	
+018	10:30	6	Χαήλ	Χαήλ	indeclinable	propernoun	high	
+018	17:7	6	Νεεμία	Νεεμίας	masc gen sg	propernoun	high	Coordinated with Ἰησοῦ after μετά.
+018	17:35	5	κοσι				low	SCAN? εἴκοσι split across two tokens.
+018	17:41	3	ας΄	ασ᾽		numeral	medium	Final sigma for 200. Apparatus expands to χίλιοι διακόσιοι.
+018	23:9	15	μαννὰ	μαναά	indeclinable	noun	medium	Same offering paired with λίβανος in 23:5.
+019	prologue:1	19	Σεμεείου	Σεμεεῖος	masc gen sg	propernoun	high	
+019	2:12	13	ιβ΄	ιβ᾽		numeral	high	
+019	3:4a	10	ἀναμεμίχθαι	ἀναμίγνυμι	perf inf pass	infinitive	high	
+019	8:22a	10	σημον				low	SCAN? ἐπίσημον split across two tokens.
+019	9:19	35	ε'	ε᾽		numeral	high	Five plus ten for the fifteenth.
+021	4:19	41	ὃ	ὅς	neut nom/voc/acc sg	pronoun	high	
+021	11:17	7	ἠλέηκεν	ἐλεέω	perf ind act 3rd sg	verb	high	
+023	1:15	17	πονηρόν	πονηρός	neut nom/voc/acc sg	adjective	high	
+023	8:11	9	ποτὲ	ποτέ		adverb	high	
+023	11:33	15	χάριν	χάριν		preposition	high	
+024	3:1	16	Ὀνείου	Ὀνίας	masc gen sg	propernoun	high	High priest, variant Ὀνίου in the apparatus.
+024	4:16	15	ὃ	ὅς	neut nom/voc/acc sg	pronoun	high	
+024	6:2	15	Γαριζεῖν	Γαριζείν	indeclinable	propernoun	high	
+024	7:37	36	τύχην	τύχη	fem acc sg	noun	high	Apparatus distinguishes the variant ψυχήν.
+025	3:9	7	μηδὲν	μηδείς	neut nom/voc/acc sg	pronoun	high	
+025	5:31	12	θοίναν	θοίνη	fem acc sg	noun	medium	Doric -αν agrees with τήνδε.
+025	5:45	10	κατάστημα	κατάστημα	neut nom/voc/acc sg	noun	high	
+026	4:21	8	τουτέστιν	τουτέστιν		adverb	medium	Fused τοῦτο ἐστίν introduces a clarification.
+026	11:18	2	οὗ	ὅς	masc gen sg	pronoun	high	Refers to τροχόν in 11:17.
+026	12:7	6	Ἑβραΐδι	Ἑβραΐς	fem dat sg	adjective	high	
+026	13:21	14	οὗ	ὅς	neut gen sg	pronoun	medium	Temporal ἀφʼ οὗ.
+026	16:11	7	ἔξω				low	SCAN? ἕξω governing θάπτοντα ... τινά.
+026	16:15	19	Ἑβραΐδι	Ἑβραΐς	fem dat sg	adjective	high	
+026	16:20	10	θεοπάτορα	θεοπάτωρ	masc acc sg	adjective	medium	Modifies υἱόν.
+026	17:9	15	Ἑβραίων	Ἑβραῖος	masc gen pl	propernoun	high	
+026	18:3	6	προϊέμενοι	προΐημι	pres ptc mid masc nom pl	participle	high	
+027	4:5	4	ἁμαρτάνετε	ἁμαρτάνω	pres imperat act 2nd pl	verb	high	
+027	9:23	8	πτωχός	πτωχός	masc nom sg	noun	high	
+027	17:20	9	ἠθέλησέν	θέλω	aor ind act 3rd sg	verb	high	
+027	17:42	6	σώζων	σῴζω	pres ptc act masc nom sg	participle	high	
+027	21:11	19	θλίψις	θλῖψις	fem nom sg	noun	high	
+027	23:10	1	τίς	τίς	masc nom sg	pronoun	high	
+027	24:9	2	πρᾳεῖς	πραΰς	masc acc pl	adjective	high	
+027	24:9	6	πρᾳεῖς	πραΰς	masc acc pl	adjective	high	
+027	29:10	1	τίς	τίς	fem nom sg	pronoun	high	
+027	33:3	9	πρᾳεῖς	πραΰς	masc nom pl	adjective	high	
+027	36:11	3	πρᾳεῖς	πραΰς	masc nom pl	adjective	high	
+027	38:6	2	παλαιὰς	παλαιός	fem acc pl	adjective	medium	Agrees with ἡμέρας. Apparatus also reads παλαιστάς.
+027	44:5	10	πραύτητος	πραΰτης	fem gen sg	noun	high	
+027	50:2	6	Ναθὰν	Ναθάν	indeclinable	propernoun	high	
+027	67:21	7	σώζειν	σῴζω	pres inf act	infinitive	high	
+027	75:2	4	Ἰουδαίᾳ	Ἰουδαία	fem dat sg	propernoun	high	
+027	75:10	12	πρᾳεῖς	πραΰς	masc acc pl	adjective	high	
+027	76:17	1	εἴδοσάν	ὁράω	aor ind act 3rd pl	verb	high	Same form repeated in this verse.
+027	77:49	11	θλίψιν	θλῖψις	fem acc sg	noun	high	
+027	82:7	11	Ἀγγαρηνοί	Ἀγγαρηνός	masc nom pl	propernoun	high	
+027	87:1	5	Κόρε	Κόρε	indeclinable	propernoun	high	
+027	88:49	1	τίς	τίς	masc nom sg	pronoun	high	
+027	95:1	1	Ἄσατε	ᾄδω	aor imperat act 2nd pl	verb	high	
+027	95:1	4	ἆσμα	ᾆσμα	neut nom/voc/acc sg	noun	high	
+027	95:1	6	ἄσατε	ᾄδω	aor imperat act 2nd pl	verb	high	
+027	103:24	15	κτίσεώς	κτίσις	fem gen sg	noun	high	
+027	103:25	14	ζῶα	ζῷον	neut nom/voc/acc pl	noun	high	
+027	108:4	3	ἀγαπᾷν	ἀγαπάω	pres inf act	infinitive	high	
+027	111:4	6	εὐθέσι	εὐθύς	masc dat pl	adjective	high	
+027	113:5	8	Ἰορδάνη	Ἰορδάνης	masc voc sg	propernoun	high	
+027	114:3	9	θλίψιν	θλῖψις	fem acc sg	noun	high	
+027	117:16	3	ὕψωσέν	ὑψόω	aor ind act 3rd sg	verb	high	
+027	118:73	7	ἡτοίμασάν	ἑτοιμάζω	aor ind act 3rd pl	verb	high	
+027	121:6	4	ἀγαπῶσίν	ἀγαπάω	pres ptc act masc dat pl	participle	high	
+027	129:4	7	ἕνεκεν	ἕνεκεν		preposition	high	
+027	131:1	8	πρᾳύτητος	πραΰτης	fem gen sg	noun	high	
+027	135:19	2	Σηὼν	Σηών	indeclinable	propernoun	high	
+027	141:4	20	ἔκρυψάν	κρύπτω	aor ind act 3rd pl	verb	high	
+027	146:6	2	πρᾳεῖς	πραΰς	masc acc pl	adjective	high	
+027	149:4	9	πρᾳεῖς	πραΰς	masc acc pl	adjective	high	
+028	2:18	5	ἐγκατέλειπες	ἐγκαταλείπω	imperf ind act 2nd sg	verb	high	Present stem λειπ-, unlike aorist λιπ-.
+029	24:22b	1	μηδὲν	μηδείς	neut nom/voc/acc sg	adjective	high	
+030	8:15	8	δ᾽	δέ		particle	high	
+030	10:19	15	ταπεινώσει	ταπείνωσις	fem dat sg	noun	medium	Dative with ἐπακούσεται, modified by τοῦ ἀργυρίου.
+031	1:1	1	Ἆσμα	ᾆσμα	neut nom/voc/acc sg	noun	high	
+032	9:32	8	ἀντικρίνομαι	ἀντικρίνω	pres ind mid 1st sg	verb	high	
+032	22:3	15	ἀπώσῃς	ἀπωθέω	aor subj act 2nd sg	verb	high	
+032	22:24	9	χειμάρρου	χειμάρρους	masc gen sg	noun	high	
