@@ -282,8 +282,9 @@ Fix the 106 spacing-breathing words first, then decide on the other missing morp
 
 **v1.2: LXX glosses that follow the morphology.** **Status: first version done 2026-12-30.** `src/io/lxxMorphGloss.ts` (rules) and `src/io/englishInflection.ts` (English forms) run
 on each verse when it is shown, from the loaded parsing and syntax tags. The glossary files, search and the detail panel keep the dictionary gloss, so no data
-or cache version changes. About 243,000 of 598,856 words get a changed gloss. Known limits: "he" for any third person singular without a written subject;
-a bare undeclined name gets "of" only after nouns such as "sons" or "house"; odd dictionary glosses stay odd (`διαχωρίζω` "be separated"). Fix a lemma in
+or cache version changes. About 248,500 of 598,856 words get a changed gloss. Known limits: "he" for any third person singular without a written subject;
+a bare undeclined name gets "of" only after nouns such as "sons" or "house"; about 50 frequent lemmas have an LXX sense in place
+of the New Testament one, and rarer odd glosses stay odd. `γῆ` is "land" unless the verse names heaven, sea or abyss. Fix a lemma in
 `BASE_OVERRIDES` or its word set, and add a case to `tests/lxx-morph-gloss.test.ts`. Original brief: A large, separate task. The user wants a rough, mechanical rule set keyed on lexeme plus parsing,
 for example a dative noun shows "in X". Generate it by code, with no per-word model calls. The user expects the app to be feature complete across
 Greek NT, LXX and Hebrew after this. Open points to settle at the start: a noun governed by a preposition must not repeat it (`ἐν` + dative should

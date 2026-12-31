@@ -65,6 +65,20 @@ describe('LXX glosses that follow the morphology', () => {
     expect(gloss(['μετὰ', 'μετά', 'preposition', ''], ['ταῦτα', 'οὗτος', 'pronoun', 'neut nom/voc/acc pl'])).toBe('after | these');
   });
 
+  it('uses the usual LXX sense of frequent words', () => {
+    expect(gloss(['παρεμβολῆς', 'παρεμβολή', 'noun', 'fem gen sg'])).toBe('of camp');
+    expect(gloss(['ἔπεσεν', 'πίπτω', 'verb', 'aor ind act 3rd sg', '1v'])).toBe('he fell');
+    expect(gloss(['ἤρξατο', 'ἄρχω', 'verb', 'aor ind mid 3rd sg', '1v'])).toBe('he began');
+    expect(gloss(['ἦρξεν', 'ἄρχω', 'verb', 'aor ind act 3rd sg', '1v'])).toBe('he ruled');
+    expect(gloss(['ἀπολοῦνται', 'ἀπόλλυμι', 'verb', 'fut ind mid 3rd pl', '1v'])).toBe('they will perish');
+  });
+
+  it('reads γῆ as "land" unless the verse also names heaven, sea or abyss', () => {
+    const land: Row = ['γῆς', 'γῆ', 'noun', 'fem gen sg'];
+    expect(gloss(land)).toBe('of land');
+    expect(gloss(['οὐρανοῦ', 'οὐρανός', 'noun', 'masc gen sg'], land)).toMatch(/earth$/u);
+  });
+
   it('keeps the dictionary gloss when there is no parsing', () => {
     expect(gloss(['ἔλαβεν', 'λαμβάνω', 'verb', ''])).toBe('·');
   });

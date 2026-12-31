@@ -33,7 +33,24 @@ const lemmaSet = (words: string) => new Set(words.split(' ').map(accentedGreekLe
 /** Dictionary glosses that do not inflect well ("Gentiles" for a singular, "no" for οὐ). */
 const BASE_OVERRIDES = new Map(Object.entries({
   'noun|ἔθνος': 'nation', 'particle|οὐ': 'not', 'particle|οὐχί': 'not', 'verb|γίνομαι': 'to become', 'verb|θέλω': 'to want',
+  // The dictionary gives the New Testament sense; these are the usual senses in the LXX.
+  'verb|πίπτω': 'to fall', 'verb|παρακαλέω': 'to comfort', 'verb|καθίζω': 'to sit', 'verb|εὐφραίνω': 'to rejoice', 'verb|ἀναστρέφω': 'to return',
+  'verb|ἐξομολογέομαι': 'to give thanks', 'verb|θλίβω': 'to afflict', 'verb|βούλομαι': 'to wish', 'verb|καταδιώκω': 'to pursue',
+  'verb|ἐξιλάσκομαι': 'to atone', 'verb|λατρεύω': 'to serve', 'verb|δουλεύω': 'to serve', 'verb|ἡγέομαι': 'to lead', 'verb|διατίθημι': 'to make',
+  'verb|ἐγκαταλείπω': 'to forsake', 'verb|τελευτάω': 'to die', 'verb|εὐοδόω': 'to prosper', 'verb|ὑπάρχω': 'to be', 'verb|καίω': 'to burn',
+  'verb|ἐκκαίω': 'to kindle', 'verb|ἐξουδενόω': 'to despise', 'verb|προκαταλαμβάνω': 'to capture', 'verb|ἀγχιστεύω': 'to act as kin',
+  'verb|διαχωρίζω': 'to separate', 'verb|ἐπιφέρω': 'to bring upon', 'verb|προσοχθίζω': 'to loathe', 'verb|δεσπόζω': 'to rule', 'verb|δυναστεύω': 'to rule',
+  'verb|λανθάνω': 'to escape notice', 'verb|καταστρώννυμι': 'to lay low', 'verb|ἀτεκνόω': 'to bereave', 'verb|ἐκστρέφω': 'to pervert',
+  'verb|τολμάω': 'to dare', 'verb|ἄρχω': 'to rule',
+  'noun|παρεμβολή': 'camp', 'noun|θλῖψις': 'affliction', 'noun|συναγωγή': 'congregation', 'noun|σωτήριον': 'salvation', 'noun|αὐλή': 'court',
+  'noun|τέλος': 'end', 'noun|ὅριον': 'border', 'noun|πληγή': 'wound', 'noun|πηγή': 'spring', 'noun|ὁδός': 'way', 'noun|ῥῆμα': 'word',
+  'noun|εὐλογία': 'blessing', 'noun|ὅρασις': 'vision', 'noun|ᾅδης': 'Hades', 'noun|λιμός': 'famine', 'noun|πνοή': 'breath',
+  'noun|στερέωμα': 'firmament', 'noun|ὁλοκαύτωσις': 'burnt offering',
 }).map(([key, gloss]) => [accentedGreekLemma(key), gloss]));
+
+/** Verbs whose sense depends on the form: middle ἄρχομαι "begin", ἀπόλλυμαι "perish", κόπτομαι "mourn"; perfect πέποιθα "trust". */
+const BASE_BY_FORM = ([['ἄρχω', /\bmid\b/u, 'to begin'], ['ἀπόλλυμι', /\bmid\b/u, 'to perish'], ['κόπτω', /\bmid\b/u, 'to mourn'],
+  ['πείθω', /\bp(?:luper|er)f\b.*\bact\b/u, 'to trust']] as const).map(([word, form, gloss]) => ({ lemma: accentedGreekLemma(word), form, gloss }));
 
 /** Datives that name a person: "to the king". Other bare datives read "in". */
 const PEOPLE = lemmaSet('κύριος θεός υἱός βασιλεύς λαός ἀνήρ ἄνθρωπος πατήρ γυνή ἀδελφός ἱερεύς ἄρχων θυγάτηρ παῖς ἐχθρός προφήτης μήτηρ ἄγγελος τέκνον δοῦλος ἔθνος φυλή σπέρμα οἶκος πρεσβύτερος παιδίον παιδάριον ἀδελφή δίκαιος ἀσεβής πτωχός γενεά συναγωγή');
@@ -250,9 +267,9 @@ function toWord(token: ReadingToken): Word | undefined {
   const parsing = token.lxxAnnotation.parsing;
   return {
     token, lemma, parsing, pos: token.pos,
-    base: BASE_OVERRIDES.get(accentedGreekLemma(`${token.pos === 'participle' || token.pos === 'infinitive' ? 'verb' : token.pos}|${token.lemma}`)) ??
-      (/\bmid\b/u.test(parsing) && lemma === accentedGreekLemma('ἄρχω') ? 'to begin'
-        : dictionary.replace(/\bposses\b/u, 'possess').replace(/(\S)\s*\([^)]*\)/gu, '$1')),
+    base: BASE_BY_FORM.find((rule) => rule.lemma === lemma && rule.form.test(parsing))?.gloss ??
+      BASE_OVERRIDES.get(accentedGreekLemma(`${token.pos === 'participle' || token.pos === 'infinitive' ? 'verb' : token.pos}|${token.lemma}`)) ??
+      dictionary.replace(/\bposses\b/u, 'possess').replace('nessness', 'ness').replace(/(\S)\s*\([^)]*\)/gu, '$1'),
     plain: plainGreek(token.surface),
     nominal: parseNominal(token.pos, parsing),
     clause: token.syntax?.clauseId,
@@ -263,6 +280,9 @@ function toWord(token: ReadingToken): Word | undefined {
 /** Glosses by word index for one verse. Words without a rule are left out and keep their dictionary gloss. */
 export function lxxMorphGlosses(tokens: readonly ReadingToken[]): Map<number, string> {
   const words = tokens.map(toWord).filter((word): word is Word => Boolean(word));
+  // γῆ is "earth" beside heaven, sea or abyss and "land" elsewhere ("the land of Egypt").
+  const isLemma = (word: Word, lemma: string) => word.lemma === accentedGreekLemma(lemma);
+  if (!words.some((word) => ['οὐρανός', 'θάλασσα', 'ἄβυσσος'].some((lemma) => isLemma(word, lemma)))) for (const word of words) if (isLemma(word, 'γῆ')) word.base = 'land';
   const result = new Map<number, string>();
   /** Cases already introduced by a preposition that is still in force. */
   let governed: { cases: Set<Case>; headSeen: boolean } | undefined;
