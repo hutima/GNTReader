@@ -418,8 +418,8 @@ better in Brenton. eBible's Brenton appears to print the KJV text in its Apocryp
 21 pairs of name spellings are joined in the dictionary; ChatGPT parsed them (`docs/review/`, pull requests 72 and 73), an agent applied them through `scripts/generate/lxx-corrections/`. ScriptureDiagrammer reads `public/lxx-trees/`, `lxx-verse-map.json` and `english-lxx/`; the 95 MB `lxx-lowfat/`
 is gone. After any change to parsings or glosses run `trees/lowfat.py` (local), `publish-lxx-trees.ts` and `lxx_verse_map.py`, and check that the map did not move: it learns from the lemmas.
 
-**Next.** (a) Doubtful parsings left from the second review: Genesis 13:10 Ζόγορα, Judges 21:22 πλημμελήσατε, Ezekiel 39:12 τέ, Job 13:20 χρήσῃ (χράω?), 3 Kingdoms 12:24l Ἵωα (scan error for Ἵνα?), and the `UNSURE` rows. (b) `docs/review/lxx-syntax-flags.tsv`: 461 sentences with doubtful tags in 015-018, 024 and 025, to be read, not
-fixed by rule; answers go in with `settag.py`. (c) The 13 `SCAN?` rows in `lxx-missing-grammar-answers.tsv`: compare with the scan, then fix clear errors only. (d) In ScriptureDiagrammer: see its `RESTART.md`. (e) Verse map: a Greek verse that covers two English ones may name only one.
+**Next.** (a) Doubtful parsings left from the second review: Genesis 13:10 Ζόγορα, Judges 21:22 πλημμελήσατε, Ezekiel 39:12 τέ, Job 13:20 χρήσῃ (χράω?), and the `UNSURE` rows. (b) `docs/review/lxx-syntax-flags.tsv`: 461 sentences with doubtful tags in 015-018, 024 and 025, to be read, not
+fixed by rule; answers go in with `settag.py`. (c) Eight scan errors are fixed. Left, because Wong's transcription prints the same or omits the words: Judges 3:31 ἄυδρας (ἄνδρας), Ezekiel 16:30 πόρνμς (πόρνης), 3 Kingdoms 5:9 θέλημάμου (θέλημά μου), Judges 9:33 ἂνεὕρῃ (ἂν εὕρῃ), 3 Kingdoms 12:24l ἄπτους (ἄρτους) and Ἵωα (Ἵνα). They need the page scan or the user's word. (d) In ScriptureDiagrammer: see its `RESTART.md`. (e) Verse map: a Greek verse that covers two English ones may name only one.
 Tools for browser checks and text edits: `.generate-cache/tools/` (`swipe.mjs URL REF PLAN MODE WxH`, serve `dist/` with `python3 -m http.server`). Usage limits for this work (user, 2026-12-31): 95% of the five-hour and of the weekly limit, at most 3 agents.
 
 **English poetry lines, done 2026-12-31 (04aebd0, c25de25, b993f00); how they were found:** The BSB chapters the app already loads (`bible.helloao.org`) mark the publisher's poetry: a verse part `{"text", "poem": 1 or 2}` is a line with its indent, `{"lineBreak": true}` a break inside a verse,
@@ -617,4 +617,4 @@ verification suite green, follow `.claude/skills/project-change-control`.
 
 ## Deuterocanon handoff
 
-Finished 2026-12-31: every World English Bible book is linked to its Greek words, with lines, indents and stanza gaps. Open: about 40 Greek content words in Sirach and 1 Maccabees without an English phrase (for example 1 Maccabees 7:24, 12:43, 13:33). For the rest see "Next." in `docs/restart.md`.
+Finished 2026-12-31: every World English Bible book is linked to its Greek words, with lines, indents and stanza gaps. The Greek content words without an English phrase in Sirach and 1 Maccabees were read: the English leaves them out. For the rest see "Next." in `docs/restart.md`.

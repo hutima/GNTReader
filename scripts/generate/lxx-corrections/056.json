@@ -9,5 +9,6 @@
   {"ref": "3:55", "index": 8, "word": "χερουβίμ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Hebrew plural in -ίμ."},
   {"ref": "4:34c", "index": 158, "word": "θεκέλ", "annotation": ["Θεκέλ", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."},
   {"ref": "4:34c", "index": 164, "word": "μανή", "annotation": ["Μανή", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."},
-  {"ref": "4:34c", "index": 168, "word": "θεκέλ", "annotation": ["Θεκέλ", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."}
+  {"ref": "4:34c", "index": 168, "word": "θεκέλ", "annotation": ["Θεκέλ", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."},
+  {"ref": "11:2", "index": 16, "word": "ὁ", "annotation": ["ὁ", "masc nom sg", "article"], "note": "Scan error repaired in the text (checked against Wong)."}
 ]

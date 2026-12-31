@@ -21,5 +21,7 @@
   {"ref": "25:18", "index": 2, "word": "χεροὺβ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "28:19", "index": 8, "word": "ἀμέθυστος", "annotation": ["ἀμέθυστος", "fem nom sg", "noun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "38:7", "index": 1, "word": "χεροὺβ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
-  {"ref": "40:13", "index": 18, "word": "χρίσμα", "annotation": ["χρῖσμα", "neut acc sg", "noun"], "note": "Accusative subject of εἶναι after ὥστε."}
+  {"ref": "40:13", "index": 18, "word": "χρίσμα", "annotation": ["χρῖσμα", "neut acc sg", "noun"], "note": "Accusative subject of εἶναι after ὥστε."},
+  {"ref": "6:28", "index": 1, "word": "ᾟ", "annotation": ["ὅς", "fem dat sg", "pronoun"], "note": "Scan error repaired in the text (checked against Wong)."},
+  {"ref": "27:20", "index": 8, "word": "λαβέτωσάν", "annotation": ["λαμβάνω", "aor imperat act 3rd pl", "verb"], "note": "Scan error repaired in the text (checked against Wong)."}
 ]

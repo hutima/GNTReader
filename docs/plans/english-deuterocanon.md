@@ -34,4 +34,4 @@ translation made for this app, with a floating warning while it is on screen.
 
 ## Deuterocanon handoff
 
-Finished 2026-12-31: every World English Bible book is linked to its Greek words, with lines, indents and stanza gaps. Open: about 40 Greek content words in Sirach and 1 Maccabees without an English phrase (for example 1 Maccabees 7:24, 12:43, 13:33). For the rest see "Next." in `docs/restart.md`.
+Finished 2026-12-31: every World English Bible book is linked to its Greek words, with lines, indents and stanza gaps. The Greek content words without an English phrase in Sirach and 1 Maccabees were read: the English leaves them out. For the rest see "Next." in `docs/restart.md`.

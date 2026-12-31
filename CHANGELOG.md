@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Eight scan errors in Swete's Greek Old Testament are repaired after checking Wong's transcription: Genesis 38:1, Exodus 6:28 and 27:20, 2 Esdras 17:35, Esther 8:22a, 4 Maccabees 16:11, Susanna 1:5 and Daniel (Old Greek) 11:2, with their grammar and syntax. In the English of 1 Maccabees 9:12 one word link is corrected.
+
 - 275 doubtful parsings in the Greek Old Testament are replaced by readings made from their verses by a model, and lemmas that were printed without accents (232 words) now have them. In the dictionary, ten more pairs of name spellings are one row.
 
 - `lxx-verse-map.json` gives the English (BSB) verse for each verse of Swete's Greek Old Testament, for ScriptureDiagrammer. It is made by script and checked by sample; a Greek verse that covers two English ones may name only one.

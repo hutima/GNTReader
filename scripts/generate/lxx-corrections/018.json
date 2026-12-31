@@ -30,5 +30,6 @@
   {"ref": "21:26", "index": 3, "word": "Ἰησοὺ", "annotation": ["Ἰησού", "indeclinable", "propernoun"], "note": "Jeshua in a list of settlements."},
   {"ref": "22:8", "index": 4, "word": "Ἰησού", "annotation": ["Ἰησού", "indeclinable", "propernoun"], "note": "Uninflected name in the list of Levites."},
   {"ref": "22:24", "index": 9, "word": "Ἰησού", "annotation": ["Ἰησού", "indeclinable", "propernoun"], "note": "Uninflected name in the list of Levites."},
-  {"ref": "17:2", "index": 4, "word": "Ἀνανίᾳ", "annotation": ["Ἀνανίας", "masc dat sg", "propernoun"], "note": "The brother, printed with smooth breathing, apart from Ἁνανίας the commander."}
+  {"ref": "17:2", "index": 4, "word": "Ἀνανίᾳ", "annotation": ["Ἀνανίας", "masc dat sg", "propernoun"], "note": "The brother, printed with smooth breathing, apart from Ἁνανίας the commander."},
+  {"ref": "17:35", "index": 4, "word": "εἴκοσι", "annotation": ["εἴκοσι", "", "numeral"], "note": "Scan error repaired in the text (checked against Wong)."}
 ]

@@ -10,5 +10,6 @@
   {"ref": "9:10", "index": 5, "word": "Ἁμαδάθου", "annotation": ["Ἁμαδάθης", "masc gen sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "9:19", "index": 37, "word": "ι'", "annotation": ["ι᾽", "", "numeral"], "note": "Ten in the date εʹ καὶ ιʹ, the fifteenth."},
   {"ref": "9:24", "index": 3, "word": "Ἁμαδάθου", "annotation": ["Ἁμαδάθης", "masc gen sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
-  {"ref": "10:11", "index": 24, "word": "Φρουραί", "annotation": ["Φρουραί", "indeclinable", "propernoun"], "note": "Festival name unchanged after τῶν."}
+  {"ref": "10:11", "index": 24, "word": "Φρουραί", "annotation": ["Φρουραί", "indeclinable", "propernoun"], "note": "Festival name unchanged after τῶν."},
+  {"ref": "8:22a", "index": 9, "word": "ἐπίσημον", "annotation": ["ἐπίσημος", "fem acc sg", "adjective"], "note": "Scan error repaired in the text (checked against Wong)."}
 ]

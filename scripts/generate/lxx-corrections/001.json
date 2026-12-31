@@ -165,5 +165,6 @@
   {"ref": "48:21", "index": 8, "word": "ἀποθνήσκω", "annotation": ["ἀποθνήσκω", "pres ind act 1st sg", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "10:17", "index": 6, "word": "Ἀρουκαῖον", "annotation": ["Ἀρουκαῖος", "masc acc sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "10:17", "index": 9, "word": "Ἁσενναῖον", "annotation": ["Ἁσενναῖος", "masc acc sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
-  {"ref": "36:18", "index": 15, "word": "Ἐλιβέμας", "annotation": ["Ἐλιβεμά", "fem gen sg", "propernoun"], "note": "The chiefs are her sons, as Ὀλιβέμας at the start confirms."}
+  {"ref": "36:18", "index": 15, "word": "Ἐλιβέμας", "annotation": ["Ἐλιβεμά", "fem gen sg", "propernoun"], "note": "The chiefs are her sons, as Ὀλιβέμας at the start confirms."},
+  {"ref": "38:1", "index": 22, "word": "Εἱρᾶς", "annotation": ["Εἱρᾶς", "masc nom sg", "propernoun"], "note": "Scan error repaired in the text (checked against Wong)."}
 ]
