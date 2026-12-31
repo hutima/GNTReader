@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- An LXX word that shares its dictionary entry with an NT word no longer says "NT identity unresolved".
 - The dictionary joins 125 more rows: spellings that differ only in a capital (`σαβαώθ`, `Σαβαώθ`), in ει and ι (`Σειών`, `Σιών`) or in a doubled letter, and LXX words that stood apart from a word with several Strong's numbers (`ἅγιος`). Two Strong's numbers are still two rows.
 - 186 LXX words have a corrected parsing or dictionary form: `ὄψει` as the noun "appearance", `ὄφελον` as "would that", names that were parsed as verbs, frankincense listed as Lebanon, Rome listed as "strength". Six sentences have corrected syntax tags. Corrected by a model in context; no person has checked them.
 - The book picker has an English tab with both testaments, and opens on it when you are reading English, so choosing a book no longer switches you to Greek or Hebrew.

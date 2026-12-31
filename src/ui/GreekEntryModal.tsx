@@ -44,7 +44,7 @@ function EntryBody({ entry }: { entry: GreekHeadword }) {
             <p>{lemma !== entry.lemma && <><span className="grc">{lemma}</span> · </>}{id.split('|')[0]?.slice(4)}
               {glosses.length > 0 && ` · ${glosses.join(' · ')} (${
                 source === 'editorial' || source === 'openlxx' ? glossSources[source] : 'TBESG'})`}
-              {status === 'ambiguous' && ' · NT identity unresolved'}</p>
+              {status === 'ambiguous' && entry.nt.length === 0 && ' · NT identity unresolved'}</p>
             {Object.entries(books).map(([work, [count, refs]]) => {
               const bookNum = LXX_WORKS.find(item => item.work === work)?.bookNum;
               const book = LXX_BOOKS.find(item => item.num === bookNum);
