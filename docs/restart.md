@@ -414,9 +414,17 @@ better in Brenton. eBible's Brenton appears to print the KJV text in its Apocryp
   verse's fingerprint, `lxx-low-parses.json` by word position. Compare `public/lxx-morph` before and after. Use `wave.py resume` with a backup made before the edit, not `start`, which replays old repair plans.
 - Syntax tags: three grammar checks (`trees/suspect.py`, `cross.py`, `nopred.py`) found almost no real error in the samples read. More tag work needs reading, not checks.
 
-**Next.** (a) Glosses first (user): link the remaining World English Bible books to their Greek words. Only 2 Maccabees (024), 4 Maccabees (026) and Psalm 151 are left. Open are the parts in `.generate-cache/english/todo/` without a file in `link/`; `check_link.py PART` checks one, `english_lxx.py` takes a book in
-when all its parts are there. Then changelog, `verify.sh`, commit. Psalm 151 (7 verses) has no `todo` part yet. (b) More paragraph and line breaks where they make sense. (c) LXX-only name variants in the dictionary. (d) Syntax tags need reading, not
+**Next.** (a) Glosses first (user): link the remaining World English Bible books to their Greek words. Only 2 Maccabees (024) and 4 Maccabees (026) are left. Open are the parts in `.generate-cache/english/todo/` without a file in `link/`; `check_link.py PART` checks one, `english_lxx.py` takes a book in
+when all its parts are there. Then changelog, `verify.sh`, commit. 38 empty phrases with real content in 1 Maccabees, and those in Sirach, want a look. (b) The poetry plan below. (c) LXX-only name variants in the dictionary. (d) Syntax tags need reading, not
 more checks. (e) 649 words without a grammar entry need a person or a better witness. Tools for browser checks and text edits: `.generate-cache/tools/` (`swipe.mjs URL REF PLAN MODE WxH`, serve `dist/` with `python3 -m http.server`).
+
+**Poetry plan (reviewed 2026-12-31, not started).** Every verse group that the World English Bible sets as poetry has lines in the Greek (its Jeremiah 46-51 is 26-31 in Swete). But it sets few books of the Prophets as poetry; the BSB (`src/ui/ot-poetry.json`, public domain) sets more.
+1. Add the BSB as a second witness in `lxx_layout.py`, for prose of Swete's only. Verses with lines, BSB against ours: Nahum 46/0, Zephaniah 52/0, Obadiah 21/0, Haggai 18/0, Habakkuk 54/19, Isaiah 1120/754, Jeremiah 622/484, Ezekiel 197/126, Amos 125/104,
+   Ecclesiastes 82/33, Genesis 59/43, 3 Kingdoms 12/1, 4 Kingdoms 15/9, Judges 43/33, 2 Chronicles 9/3. Read Haggai and Ecclesiastes first: they may be better as prose. Map verses by meaning (`align`), since Jeremiah's chapters and some verse numbers differ.
+   Not compared: Job, Psalms, Proverbs, Song of Songs, Lamentations (Swete prints their lines himself) and Daniel.
+2. Psalms have lines but no stanza gaps. Rule to try: a gap after a verse that ends in διάψαλμα (70 verses), then the BSB's or World English Bible's stanza breaks (97 marks in its Psalms).
+3. Psalm titles: set the title apart from the first line where verse 1 holds both (Psalm 22:1 is one line now).
+4. The NETS Psalms (Oxford, all rights reserved) were read for comparison. They separate titles, leave a gap after each διάψαλμα and group verses in stanzas. Use them to check, but do not copy their text or their stanza divisions into the repository.
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
