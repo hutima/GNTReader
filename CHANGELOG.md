@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- In 1 Maccabees and Sirach, English phrases now follow their Greek across 14 verse and chapter boundaries. Sirach 7:16–17 links “Remember” and “Humble” to their own verbs. The English wording is unchanged.
+
 - In the English Psalms, Psalm 151, Odes and Psalms of Solomon each verse starts on a new line, as they already did in Hebrew and Greek.
 - Greek Jeremiah has a note where verse numbers are missing: the Hebrew version of Jeremiah is longer than the Greek. At 23:30-31 the note says that Swete's main manuscript lacks the verses and other Greek manuscripts have them.
 - 36 verses of the Greek Old Testament lose stray marks of the scan (`/ὠσὶν`, `*Ὢξ`, `αὐτῷ£√`, bullets for raised dots, invisible control characters). No letter changed. In 2 Kingdoms 17:18 two words that ran together are apart.

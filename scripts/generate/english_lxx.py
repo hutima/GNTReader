@@ -112,6 +112,42 @@ def labels(work):
     return list(dict.fromkeys(c for c, _ in swete(work)))
 
 
+# Hand-checked starts in Swete. The WEB sometimes puts a clause on the
+# other side of a verse or chapter boundary. Keep the English in reading order.
+VERSE_STARTS = {
+    '023': {
+        '8:8': 'from the best of their provinces:', '9:8': 'and he became faint.',
+        '9:13': 'and the earth shook', '9:55': 'At that time was Alcimus',
+        '9:67': 'Then Simon and those', '10:76': 'The people of the city were afraid',
+        '14:27': 'This is the copy of the writing:', '14:43': 'and that he should take charge',
+    },
+    '034': {
+        '35:22': 'and he judges righteously', '39:1': 'He will seek out the wisdom',
+        '41:4': 'This is the sentence from the Lord', '42:1': 'of repeating and speaking',
+        '45:1': 'a man loved by God', '46:6': 'he caused war to break',
+    },
+}
+
+
+def adjust_boundaries(work, out):
+    if work == '034':
+        # Swete interleaves 16a, 17a, 16b, 17b. The WEB keeps the halves together.
+        out['7'] = collections.OrderedDict(('17a' if v == '16b' else v, pair) for v, pair in out['7'].items())
+    starts = VERSE_STARTS.get(work, {})
+    if work == '052':
+        starts = {f':{v}': start for v, start in STARTS_052.items()}
+    previous = None
+    for c, verses in out.items():
+        for v, current in verses.items():
+            start = starts.get(f'{c}:{v}')
+            if start:
+                both = previous[0] + ' ' + current[0]
+                assert both.count(start) == 1, (work, c, v)
+                at = both.index(start)
+                previous[0], current[0] = both[:at].strip(), both[at:]
+            previous = current
+
+
 def web(work):
     heads = {(code, *k): h for code, _ in WEB[work] for k, (_, h) in usfm(code).items()}
     out, last, seen = {c: collections.OrderedDict() for c in labels(work)}, None, set()
@@ -120,13 +156,8 @@ def web(work):
         head = '' if (code, c, v) in seen else heads[code, c, v]; seen.add((code, c, v))
         old = out[at[0]].get(at[1])
         out[at[0]][at[1]] = [f'{old[0]} {piece}', old[1]] if old else [piece, head]
+    adjust_boundaries(work, out)
     chapters = [{'label': c, 'verses': [[v, t] + ([h] if h else []) for v, (t, h) in vs.items()]} for c, vs in out.items()]
-    if work == '052':
-        vs = out['']
-        for v, start in STARTS_052.items():
-            before = str(int(v) - 1); both = f'{vs[before][0]} {vs[v][0]}'; assert both.count(start) == 1, v
-            at = both.index(start); vs[before] = (both[:at].strip(), vs[before][1]); vs[v] = (both[at:], vs[v][1])
-        for c in chapters: c['verses'] = [[v, t] + ([h] if h else []) for v, (t, h) in out[c['label']].items()]
     linked = links(work, out)
     for ch in chapters:
         if ch['label'] in linked: ch['pairs'] = linked[ch['label']]

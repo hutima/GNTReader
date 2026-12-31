@@ -52,6 +52,15 @@ describe('English for the Greek only books', () => {
     }
   });
 
+  it('links phrases across WEB verse boundaries to the matching Swete words', async () => {
+    const macc = await loadBsbInterlinear('ot', 1023);
+    const sirach = await loadBsbInterlinear('ot', 1034);
+    expect(macc.chapters['9']!['12']).toContainEqual(['sounded', 'ἐσάλπισαν', 21]);
+    expect(sirach.chapters['7']!['16a']).toContainEqual(['Remember', 'μνήσθητι', 7]);
+    expect(sirach.chapters['7']!['17a']).toContainEqual(['Humble', 'ταπείνωσον', 1]);
+    expect(sirach.chapters['38']!['34']).toContainEqual(['meditates', 'διανοουμένου', 19]);
+  });
+
   it('warns while a machine translation is open, and only then', async () => {
     useAppStore.setState({ testament: 'ot', edition: 'bsb', bookNum: 1058, chapter: 1, visibleChapter: 1, tutorialOpen: false });
     render(<App />);
