@@ -207,7 +207,7 @@ See the progress table under "Active LXX assignments" above, then run `python3 -
 Paste the block below into any AI agent session. The older session notes above are history: a new session does not need to read them.
 
 ````markdown
-Continue v1.2 (LXX glosses that follow the morphology) in the GNTReader repository. LXX tagging and its QC are finished; the tagging rules below apply only to new corrections
+Continue v1.2.1 in the GNTReader repository: follow "v1.2.1 plan" in `docs/restart.md`, which holds a prompt for each open item. LXX tagging and its QC are finished; the tagging rules below apply only to new corrections
 (`/Users/hutima/.gemini/antigravity/scratch/GNTReader`, branch `main`; commit and push straight to `origin/main`).
 Everything uses ordinary shell commands, so any agent can do it. You are the only lead agent.
 
@@ -218,7 +218,7 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
    Work in flight is in `.generate-cache/`, on this Mac only (not in git). Never delete it. Never run `resume_luna.py`.
 
 LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. Leftovers are under "v1.1 QC results" below.
-v1.2, LXX glosses that follow the morphology, has a first version (see "v1.2" below), checked in a browser. Next: the user's feedback on the glosses.
+v1.2, LXX glosses that follow the morphology, has a first version (see "v1.2" below), checked in a browser. Next: v1.2.1 (see "v1.2.1 plan" below).
 Do not repeat the initial tagging, the QC plan, or `wave.py reuse` for a finished wave.
 
 ## Cache hotfix and deployment checks (688cf84, 2026-12-30)
@@ -228,6 +228,58 @@ The hotfix passed the production build, lint, typecheck, 73 Python and 289 Vites
 1. In an existing installation, open Settings online, check for an update and accept it. Reopen a previously saved LXX chapter. Confirm the XML, morphology and syntax URLs use the book’s digest version and that syntax appears. Compare with a fresh installation.
 2. Confirm a previously cached chapter still opens offline. A fallback is not evidence of the new release. Reconnect and restart to retry an incomplete download. Use Clear cache & reload only online as a last resort. It also removes normalized chapters.
 3. Keep the FL-009 tests. Rebuild after changing files. Bump the tokenization revision for parser or alignment changes that leave data files unchanged. Preserve the waiting-worker policy.
+
+## v1.2.1 plan (user, 2026-12-30)
+
+Three independent items. For this release the user allows work past 75% of the five-hour limit. Run at most 2 agents at once, lead included, and a third
+once the limit has reset (22:40 on 2026-12-30). Workers do not commit, push, switch branches or start other agents: the lead reviews, runs
+`scripts/generate/swete_wave/verify.sh` to ALL GREEN, checks a real browser at phone and desktop size, commits named files and pushes to `main`.
+
+| Item | Files | Status |
+|---|---|---|
+| A. Transliteration in the word panel | `src/ui/DetailPanel.tsx`, `src/io/transliterate.ts` (new), its tests, ADR-0001 amendment | started |
+| B. Full-screen book and chapter selector | `src/ui/BookPicker.tsx`, picker rules in `src/styles.css`, its tests | waiting for the reset |
+| C. Corrections saved in the LXX text files | `public/lxx/`, `src/io/lxx*.ts`, `scripts/generate/`, fingerprints, LXX tests | started (lead) |
+
+### Prompt A: transliteration
+
+```text
+In /Users/hutima/.gemini/antigravity/scratch/GNTReader, make the heading of the word detail panel (src/ui/DetailPanel.tsx, .detail-surface) read
+"[Greek word] — [transliteration]", for example "ἀπέθανεν — apethanen". Transliterate the word as printed, not its lemma.
+Greek (NT and LXX): generate it in a new pure function in src/io/transliterate.ts, in the SBL general style: ē and ō for η and ω, rough breathing h
+(ὁ ho, ῥ rh), ch ph ps th x, γ before γ κ ξ χ is n, υ is y except in diphthongs (au eu ou ui), no accents, iota subscript dropped, capitals kept,
+elision mark kept, final sigma s. Reuse what fits in src/io/lxxGlosses.ts without changing its output. Hebrew: show token.transliteration when the
+source has one; otherwise show the word alone, with no dash. Remove the separate Transliteration row where it only repeats the heading; keep the lemma's
+Strong's transliteration for Greek. The transliteration is smaller and muted, wraps on a 375px screen, and stays readable to screen readers (lang attributes).
+ADR-0001 says transliteration is never generated: add a dated amendment in docs/adr/0001-day-one-decisions.md and correct the comment in DetailPanel.tsx.
+Add unit tests. Touch only these files. Run typecheck, lint and your own tests. Do not commit, push or start other agents. Report in under 150 words.
+```
+
+### Prompt B: book and chapter selector
+
+```text
+In /Users/hutima/.gemini/antigravity/scratch/GNTReader, turn the book and chapter selector (src/ui/BookPicker.tsx) into a full-screen page instead of a
+bottom sheet, at every screen size. It fills the viewport (100dvh, safe-area insets) with no backdrop, rounded sheet corners or grabber, and no swipe to close.
+A header stays visible while the grid scrolls: title, the back link on the chapter step, and on phone-sized screens (below 768px) an explicit Close button,
+at least 44px, labelled "Close book picker". Keep a close button on wider screens too. Escape closes it, focus moves in on open and returns to the button
+that opened it, and Tab stays inside. Keep the three editions, current-book and current-chapter highlights, chapter labels, one-chapter
+books going straight to the text, and scroll reset between steps. Do not change the other sheets, useSheetDrag or shared .panel-sheet rules: add new class names.
+Update the sheet list in CLAUDE.md, since the selector no longer uses useSheetDrag. Add tests, and update old ones only where this change is intended.
+Touch only these files. Run typecheck, lint and your own tests. Do not commit, push or start other agents. Report in under 150 words.
+```
+
+### Prompt C: corrections saved in the text files
+
+```text
+In /Users/hutima/.gemini/antigravity/scratch/GNTReader, the reader applies 19,839 text corrections, 24 restored verses, 2 relabels and the opening
+typography from src/io/lxxManifest.ts to the scanned XML on every load. Save the result into public/lxx/*.xml and stop doing it at runtime.
+1. First record what the reader produces for all 57 books: every verse label, displayed text, heading, word, lemma, parsing and syntax tag.
+2. Write the corrected text into the XML with a script. Keep notes, structure and attribution. Record the change in each TEI header if it has a place for it.
+3. Move the correction list out of the app to scripts/generate/ as a record of the differences from the scan. The original scan stays in git history (912e2fa).
+4. Recompute the verse fingerprints in public/lxx-morph, public/lxx-syntax and src/io/lxxContextGlosses.json by script. No tag, parse or gloss may change. No retagging.
+5. Remove the runtime corrections from src/io/lxx.ts, and update the generators, wave tools, their README and tests. Future fixes edit the XML directly.
+6. Rerun step 1. Every book must match exactly, or do not ship. Check that an installed older version updates cleanly and that saved chapters still open.
+```
 
 ## v1.1 QC results (2026-12-30)
 
