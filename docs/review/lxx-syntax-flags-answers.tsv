@@ -319,3 +319,74 @@ work	sentence	ref	verdict	tags	confidence	note
 015	217	4:20	keep		high	
 015	219	4:20-4:21	fix	- 1s 1s 1s 1s 1s 1s 1p 1p 1p 1p 1p 1p 1p	medium	Er and Madath with their parentage statements supply the names following the family headings.
 015	220	4:21	keep		medium	
+015	221	4:22	keep		high	
+015	223	4:23	fix	1s 1p 1p 2v 2adv 2adv 2adv 2adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3v - 4v 4adv	medium	οἱ resumes the potters in the predicate, while κατοικοῦντες introduces their location.
+015	227	4:27	keep		high	
+015	230	4:29-4:31	unsure		medium	The place list continues an earlier ἐν phrase but ends with accusative οἶκον. A single case relation is unclear.
+015	236	4:34-4:35	keep		high	
+015	238	4:36-4:37	keep		medium	
+015	243	4:40	fix	- 1s 1s 1p 1adv 1adv 1p 1p 1p 1p - 2p 2p 2p 2p 2p 3v 3adv 3adv	medium	τῶν resumes the sons of Ham in the ἐκ phrase.
+015	247	5:1	keep		high	
+015	248	5:1-5:2	keep		medium	
+015	249	5:3	keep		high	
+015	252	5:4	keep		high	
+015	253	5:4-5:6	fix	- 1s 1s 1s 1s 3s 3s 3p 4s 4s 4p 5s 5s 5p 6s 6s 6p 2o 2v 2s 2s 2s	medium	Each repeated υἱὸς αὐτοῦ introduces the next named son. The relative clause still describes Beel.
+015	261	5:13	keep		high	
+015	264	5:15-5:16	keep		medium	
+015	302	6:25-6:27	keep		high	
+015	310	6:33-6:38	keep		high	
+015	311	6:39	fix	- 1s 1s 1p 1p 2v 2adv 2adv 2adv	medium	Asaph identifies the brother. The article resumes Asaph before the participle of position.
+015	312	6:39-6:43	keep		medium	
+015	314	6:44-6:47	keep		high	
+015	315	6:48-6:49	keep		high	
+015	326	6:63	keep		medium	
+015	347	7:5	keep		high	
+015	357	7:11	fix	1s 1s 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 2v 2adv 3adv 3v	high	τοῦ introduces the purpose infinitive πολεμεῖν.
+015	358	7:12	fix	- 1s 1s 1s 1s 1s 1s 2s 2s 2p	medium	The singular υἱὸς αὐτοῦ introduces a new name, Ἀέρ.
+015	369	7:19	fix	- 1v 1s 1s	high	ἦσαν introduces the sons, whose names follow separately.
+015	374	7:20-7:21	fix	1s 1s 1p 2s 2s 2p 3s 3s 3p 3p 3p	high	Two singular headings and one plural heading each introduce their own names.
+015	375	7:21	fix	- 1v 1o 1s 1s 1s 2v 2adv 2adv - 3v 4adv 4v 4o 4o 4o	high	οἱ resumes the men of Gath. τοῦ introduces the purpose infinitive.
+015	380	7:26-7:27	unsure		low	The succession of plural υἱοί forms ends in υἱοὶ αὐτοῦ without a clear division between generations.
+015	381	7:28	keep		high	
+015	382	7:28	keep		high	
+015	383	7:29	keep		high	
+015	384	7:29	keep		high	
+015	387	7:30	keep		medium	
+015	389	7:31	keep		high	
+015	404	7:40	fix	1s 1s 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 2s 2s 2adv 2adv 3adv 3v 2s 2s 2p 2p 2p 2p	high	τοῦ introduces the infinitive of purpose after εἰς παράταξιν.
+015	409	8:6-8:7	fix	1s 1vc 1p 1p 1io 2v 2o - 3v 3o 3adv 3adv 3s 3s 3s 3s 3s 3s	medium	τοῖς introduces the residents for whom these men are chiefs.
+015	419	8:13	fix	1s 1p 1p 1p 1io 2v 2o - 3s 3v 3o 4v 4o	high	τοῖς marks those served by the chiefs. τούς introduces the people expelled.
+015	428	8:30-8:31	fix	- 1s 1s 1s 1s 1p 2s 2s 2s 2s 2s 2s 2s 2s 2s 2s 2s 2s 2s 2s 2s 2s 2s	medium	The singular firstborn heading identifies Abalon. The remaining names continue as a separate list.
+015	440	8:38	keep		high	
+015	442	8:39	keep		high	
+015	443	8:39	keep		high	
+015	444	8:39	keep		high	
+015	447	9:1	fix	- 1s 1s 1p 1p 1p - 2s 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 3v 3adv 3adv 3adv 3adv 3adv 3adv	high	τῶν is governed by μετά. The participle specifies those deported.
+015	448	9:2	fix	- 2s 1v 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 2p 2p 2p 2p 2p 2p 2p	high	οἱ introduces the residents as the subject of the verbless classification.
+015	450	9:4	unsure		medium	The extra καί before υἱός and the change to plural υἱοί obscure the family relationships.
+015	451	9:5	keep		high	
+015	453	9:7-9:8	keep		high	
+015	455	9:8-9:9	keep		high	
+015	456	9:10-9:13	keep		medium	
+015	457	9:14-9:16	fix	- 1adv 1adv 1adv 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 2v 2adv 2adv 2adv 2adv	high	ὁ resumes the person identified by the final patronymic in the subject list.
+015	461	9:19	keep		high	
+015	466	9:22	unsure		medium	ὁ καταλοχισμὸς αὐτῶν may be a separate heading or a resumptive phrase after the location.
+015	495	9:44	keep		high	
+015	502	10:4	fix	- 1v 1s 1io 2v 2o 2o 2o 3v 3o 3o 3o - 4v 4o 4adv 4adv - 5v 5s 5s 5s - 6v 6o	high	τῷ marks the armor bearer as the person Saul addresses.
+015	503	10:4	fix	- 1adv 1v 1s 2v 2o 2o 2o - 3v 3adv	high	ὁ identifies the armor bearer as the subject of ἐβούλετο.
+015	505	10:5	fix	- 1v 1s 2v 2o 2o 2o - 3v 3s - 4v 4adv 4s 4adv 4adv 4adv 4adv	high	ὁ marks the armor bearer as the subject of εἶδεν.
+015	509	10:8	keep		high	
+015	512	10:11	fix	- 1v 1s 1s 2v 2o 1o 3o 3v 3s 3io 3io 3io 3io 3io	high	οἱ goes with πάντες in the subject of ἤκουσαν.
+015	516	10:13-10:14	fix	- 1v 1s 1adv 1adv 1adv 2adv 2v - 3v 3io 3s 3s 3s - 4adv 4v 4o	high	τοῦ introduces the purpose infinitive ζητῆσαι.
+015	542	11:18	fix	- 1v 1s 1s 1o 1o 1o 1o - 2v 2o 2adv 2adv 2adv 2adv 2adv 2adv 3s 3vc 3p 3p 3p - 4v 4adv 4adv - 5adv 5v 5s 6adv 6v 6o	high	τοῦ introduces the articular infinitive πιεῖν after ἤθελεν.
+015	549	11:22	keep		medium	
+015	555	11:26	keep		high	
+015	556	11:26-11:29	keep		high	
+015	557	11:30-11:36	keep		high	
+015	558	11:36-11:46	keep		high	
+015	562	12:3-12:7	keep		medium	
+015	563	12:8	keep		high	
+015	565	12:9-12:13	keep		high	
+015	567	12:15	fix	1s 1p 2v 2o 2o 2adv 2adv 2adv 2adv 2adv - 3s 3v 3adv 3adv 3adv 3adv - 4v 4o 4o 5v 5o 4adv 4adv 4adv 4adv	high	οἱ introduces the predicate of οὗτοι. πάντας τούς introduces the object of ἐξεδίωξαν.
+015	571	12:18	unsure		medium	The singular imperative and the added ὁ λαός σου leave the form of the greeting uncertain.
+015	583	12:25	keep		high	
