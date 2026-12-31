@@ -5,6 +5,10 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Tapping a phrase in the BSB's Gloss mode opens the word panel for the Greek or Hebrew word below it. Where a phrase has several words, tap the one you want. In a sample, 99.5% of Greek and 99.96% of Hebrew words were found; the rest, mostly words missing from the reader's edition, show "Word details not available".
+- The search sheet has an "Open dictionary" button above the first field.
+- The Greek and Hebrew lexeme lists are installed with the app (about 1.4 MB more to download), so they open without waiting, also offline (ADR-0001 amendment).
+- 382 more LXX sentences in 38 other books have corrected syntax tags, found the same way as the 253 below; the changes were read in full in most books and sampled in the rest.
 - The combined Greek lexicon counts the corrected LXX text and its new grammar data: about 19,000 more LXX occurrences and 555 more entries.
 - The Strong's lookup has the Lexeme search's fixed alphabet rail for every list: Strong's Greek, Strong's Hebrew and LXX + NT. LXX + NT shows all its entries at once. The Occurrences link is now a » arrow, which leaves more room for the gloss.
 - 253 LXX sentences in 1-2 Chronicles, 1 Esdras, Ezra-Nehemiah, 2 Maccabees and 3 Maccabees have corrected syntax tags, found by the automatic checks and read one by one by a model.

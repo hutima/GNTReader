@@ -312,7 +312,9 @@ Start only when all three v1.2.1 items are live. Use spare tokens, but only **up
 2. **Low-confidence morphology.** 5,261 words are marked low confidence. Confirm or correct the frequent forms first.
 3. **Syntax tags.** Read the unread `tag_lint.py` flags, worst books first: `015`, `025`, `017`, `024`, `018`, `016`. Many are valid; read before changing. Fix single sentences with
    `settag.py` or `splitclause.py`. 65,757 words have no clause or role; most are connecting words left untagged on purpose, so check only content words among them.
-4. **Old data errors.** Duplicate verse labels in `030`, one verse without morphology in `028`. (`028` and the stale lexicon counts are fixed; `030` is left.)
+4. **Old data errors.** Duplicate verse labels in `030`, one verse without morphology in `028`. (`028` and the stale lexicon counts are fixed.) Left in `030` (Ecclesiastes): three labels stand twice, 7:30, 8:2
+   and 8:17. The second 8:2 (`μὴ σπουδάσῃς`) comes just before 8:4, so it is 8:3. The second 7:30 (`Τίς οἶδεν σοφούς`) and the second 8:17 (`ὅτι σύμπαν τοῦτο`) are 8:1 and the start of 9:1 in other editions; check Swete's
+   print before renumbering. A relabel changes the text, morphology and syntax keys together.
 
 **Progress (2026-12-30, after v1.2.1).** Of the 2,709 words without a grammar entry, 2,325 read exactly as in Wong: the text is sound and only the entry was
 missing, so no text edit or retagging is needed. They are 1,643 forms in 7 batches of 260. Two workers parse each form independently (`brief.md`), and `merge.py`
@@ -332,13 +334,20 @@ generator uses last and marks `medium`. Do not put them in `lxx-reviewed-forms.j
 
 **Tag warnings (step 3), worst six books done.** `015`-`018`, `024` and `025`: 718 flagged sentences, 71 plain name lists skipped, 647 read by one worker each and every change read by the lead. 253 changed (669 words with
 another role). Remaining flags there were read and are lists, headings or defensible. Left alone on purpose: the article before a verbal participle (the corpus tags it either way). Tools and answers:
-`.generate-cache/lxx-syntax/qc-tools/v122/tags/` (`brief.md`, `apply.py`, tags from before in `chunks-before`). The other books' flags are still unread except those listed under "Older tags".
+`.generate-cache/lxx-syntax/qc-tools/v122/tags/` (`brief.md`, `apply.py`, tags from before in `chunks-before`). Second round, the other books: 895 sentences read (`in4`-`in9`), 382 changed (855 words with another role). The lead read all changes in
+parts 5, 6, 8 and 9 and a third of those in parts 4 and 7 (`001`, `002`, `019`-`029`). `confined.py 4 5 6 7 8 9` shows that nothing outside the sentences read changed. Not read: 668 flags of the
+"looks like a list" kind, most of them real lists.
 
 **Strong's lookup alphabet rail (user request), done.** `src/ui/AlphaRail.tsx` is shared by the Lexeme search and all three Strong's lists.
 
 **BSB reverse interlinear (user request, 2026-12-30), done.** English edition, Gloss mode. `scripts/generate/bsb_interlinear.py` writes `public/bsb-interlinear/CODE.json` from the
 publisher's table (`.generate-cache/bsb/bsb_tables.tsv` on this Mac; see `docs/data-sources-and-licenses.md`). Its English was compared with the BSB text the app shows in 127 chapters from all 66 books:
-3,049 verses, no differences. Words cannot be tapped yet; that needs a link from the table's words to the MACULA words, as in `poetry.py`.
+3,049 verses, no differences. Tapping a phrase opens its word: the file gives each word's place in the original verse, and `src/io/bsbWordMatch.ts` aligns that verse with the
+chapter the app loads, so no MACULA Hebrew download is needed to generate it. Sampled: 16,346 NT words 99.5% found, 11,358 Hebrew words 99.96%. Browser tests of chapters other than John 1 and Genesis 1 need the
+service worker blocked and `/gnt/` and `/ot/` answered with 404, because the local preview answers missing files with the app page.
+
+**Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
+lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
 
 **Stretch goal, not required: use the LXX in `hutima/ScriptureDiagrammer`.** That app imports nested MACULA Lowfat trees (`src/io/lowfat.ts`: word groups with heads and rules).
 The LXX tags are flat, one clause and one role per word. Missing are phrase heads (which noun an adjective, article or genitive belongs to), prepositional phrases as units, and
