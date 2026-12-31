@@ -1,6 +1,6 @@
 # GNT Reader — working notes for AI sessions
 
-LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. Do not repeat the tagging or the QC plan. v1.2, LXX glosses that follow the morphology, has a first version (see "v1.2" in `docs/restart.md`). Browser checks are still owed ("Pending browser checks" there). Start nothing new at 75% of the five-hour limit. See [restart instructions](docs/restart.md#active-lxx-assignments).
+LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. Do not repeat the tagging or the QC plan. v1.2, LXX glosses that follow the morphology, has a first version (see "v1.2" in `docs/restart.md`). Start nothing new at 75% of the five-hour limit. See [restart instructions](docs/restart.md#active-lxx-assignments).
 
 See `AGENTS.md` for the agent-agnostic overview and `docs/restart.md` for cold-session continuation.
 

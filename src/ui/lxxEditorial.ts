@@ -15,6 +15,8 @@ const ROMAN_NUMERAL = /^(?:[IVXLCDM]{2,}|V)(?=$|\p{Script=Greek})/u;
 export function stripLxxEditorialMarks(chunk: string): string {
   return chunk
     .replace(/[¶§]/gu, '')
+    // A spare bracket in front of such a number: `)(⁵)κατὰ`.
+    .replace(/^[)⁾]+(?=[(⁽]|$)/u, '')
     .replace(PARENTHESIZED, ' ')
     .trim()
     .replace(BARE_NUMBER, '')

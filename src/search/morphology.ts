@@ -199,13 +199,14 @@ export function contextLine(verse: ReadingVerse, hit: ReadingToken): string {
   const to = Math.min(verse.tokens.length, i + 5);
   const slice = verse.tokens.slice(from, to);
   // Same separator rule as TokenSpan: punctuation attaches, then a space
-  // unless the separator is absent (Hebrew prefix) or maqqef (joins).
+  // unless the separator is absent (Hebrew prefix) or maqqef (joins). LXX
+  // tokens are whole words with no separator data, so they always get a space.
   const text = slice
     .map(
       (t) =>
         t.surface +
         (t.after && t.after !== ' ' ? t.after : '') +
-        (t.after && t.after !== '־' ? ' ' : ''),
+        (t.lxxAnnotation || (t.after && t.after !== '־') ? ' ' : ''),
     )
     .join('')
     .trim();

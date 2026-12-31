@@ -218,7 +218,7 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
    Work in flight is in `.generate-cache/`, on this Mac only (not in git). Never delete it. Never run `resume_luna.py`.
 
 LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. Leftovers are under "v1.1 QC results" below.
-v1.2, LXX glosses that follow the morphology, has a first version (see "v1.2" below). Next: the pending browser checks, then the user's feedback on the glosses.
+v1.2, LXX glosses that follow the morphology, has a first version (see "v1.2" below), checked in a browser. Next: the user's feedback on the glosses.
 Do not repeat the initial tagging, the QC plan, or `wave.py reuse` for a finished wave.
 
 ## Cache hotfix and deployment checks (688cf84, 2026-12-30)
@@ -293,20 +293,14 @@ not read "in in X"), datives of persons usually read "to X", and an article or a
 **Budget (user, 2026-12-30): start nothing new at 75% of the five-hour limit, then wind down.** Count running workers: about 3% a batch. Commit each step separately with `verify.sh` green. A push can cancel a Pages deployment
 that is still queued, so check `gh run list` and confirm the last push deployed.
 
-## Pending browser checks (shipped without one, user's decision 2026-12-30)
+## Browser checks (done 2026-12-30, phone size, live site and local build)
 
-The user was away and asked to push on green automated checks alone. Check these in a real browser at the next chance, and hotfix what fails:
+Passed: hidden verse numbers (Sirach 1, Judith 5, 1 Esdras 1 and 5, 3 Kingdoms 1, 5, 6 and 14), one Aaron entry that finds NT and LXX verses, `νόμος`
+and `νομός` separate, English order and letter rail, corrected text (Ruth 1:3, 3 Kingdoms 1:49, Psalms 2, 22 and 118), v1.2 glosses with no overlap,
+word tap with syntax colours in Ruth 1:3, and an update from an older installed version with a saved chapter.
 
-- **Hidden alternate verse numbers (fcae9c5).** Open Sirach 1, Judith 5, 1 Esdras 1 and 5:60, 3 Kingdoms 5-6 and 14:1. No `(3)`, `()`, `¹¹` or Roman
-  numeral should show; the real verse labels stay; no doubled or missing spaces; tapping a word that follows a hidden number selects the right word and
-  clause; headings and copied text are clean. 3 Kingdoms 14:1 is expected to be empty (Swete has no 14:1-20 there). Code: `src/ui/lxxEditorial.ts`.
-- **Merged lexicon entries.** Search > Lexeme, Greek: "Aaron" shows one `Ἀαρών` (G2) and tapping it finds NT and LXX verses; `νόμος` and `νομός` stay
-  separate. English order: no rows start with "a", "an" or "the" (except idioms), and Aaron is under A, not O. Scrolling and the letter rail still work.
-  Code: `src/search/lexemes.ts`.
-- **Form-aware LXX glosses (v1.2).** With glosses on, Genesis 1:1 reads "in / beginning / made / the / God / the / heaven", Genesis 12:1 "said / lord / to /
-  Abram", and Psalm 22:4 "I will fear". Longer glosses must not overlap or break lines badly on a phone, in both the gloss and the combined view.
-  Code: `src/ui/VerseView.tsx`, `src/ui/TokenSpan.tsx`.
-- **Corrected LXX text.** Read Ruth 1:3, 3 Kingdoms 1:49, Psalm 2 and Psalm 118 once with syntax colours on.
+Fixed: punctuation could wrap to the next line without its word (`.word-unit`), LXX search previews ran words together, and a spare bracket showed in
+1 Esdras 1:4. Not checked: copied text, and dragging the sheet handle (unchanged code).
 
 ## Post-release fixes
 

@@ -225,8 +225,9 @@ export const VerseView = memo(function VerseView({
                 const beforeNode = renderBracketedSegment(parts.before, bracketState, lxxBrackets);
                 const printedNode = renderBracketedSegment(parts.printed, bracketState, lxxBrackets);
                 const afterNode = renderBracketedSegment(parts.after, bracketState, lxxBrackets);
+                // Keeps punctuation on the same line as its word.
                 rendered.push(
-                  <Fragment key={index}>
+                  <span key={index} className="word-unit">
                     {beforeNode}
                     <TokenSpan
                       token={token}
@@ -242,7 +243,7 @@ export const VerseView = memo(function VerseView({
                       onSelect={onSelect}
                     />
                     {afterNode}
-                  </Fragment>,
+                  </span>,
                 );
               } else {
                 rendered.push(

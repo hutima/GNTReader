@@ -187,7 +187,7 @@ export function TokenSpan({
     onSelect(token);
   };
 
-  return (
+  const word = (
     <>
       <span
         role="button"
@@ -240,6 +240,12 @@ export function TokenSpan({
         )}
       </span>
       {!suppressMark && mark && <span className={`after ${token.language}`}>{mark}</span>}
+    </>
+  );
+  return (
+    <>
+      {/* Keeps punctuation on the same line as its word. */}
+      {!suppressMark && mark && mark !== '־' ? <span className="word-unit">{word}</span> : word}
       {needSpace && ' '}
     </>
   );

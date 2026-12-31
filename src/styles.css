@@ -400,6 +400,12 @@ button {
      shrinks when EVERY word in that row is known. */
   vertical-align: top;
 }
+.word-unit {
+  white-space: nowrap;
+}
+.word-unit .token-gloss {
+  white-space: normal;
+}
 .token-stack .under {
   font-size: 0.6em;
   color: var(--muted);
