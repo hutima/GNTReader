@@ -217,7 +217,7 @@ export async function loadChapter(
   const hit = memory.get(key);
   if (hit) return hit;
 
-  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum);
+  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum, edition);
   if (!book) throw new Error(`Unknown ${testament} book ${bookNum}`);
   if (chapter < 1 || chapter > book.chapters) {
     throw new Error(`${book.name} has ${book.chapters} chapters (asked for ${chapter}).`);
@@ -281,7 +281,7 @@ export const PREFETCH_CHAPTERS = 2;
 export function prefetchAdjacent(testament: Testament, bookNum: number, chapter: number, edition?: OtEdition): void {
   const book = testament === 'ot' && edition === 'lxx'
     ? LXX_BOOKS.find((b) => b.num === bookNum)
-    : bookInfo(testament, bookNum);
+    : bookInfo(testament, bookNum, edition);
   if (!book) return;
   for (let d = 1; d <= PREFETCH_CHAPTERS; d++) {
     for (const c of [chapter - d, chapter + d]) {

@@ -1,6 +1,7 @@
 import { create } from 'zustand';
 import { z } from 'zod';
 import type { ReadingToken, Testament } from '@/domain/schema';
+import { bookInfo } from '@/io/books';
 import { LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
 import type { SearchQuery } from '@/search/morphology';
 
@@ -51,6 +52,12 @@ export const READING_SCALE_STEP = 0.1;
 function clampScale(n: number): number {
   const r = Math.round(n * 10) / 10;
   return Math.min(READING_SCALE_MAX, Math.max(READING_SCALE_MIN, r));
+}
+
+/** Joel and Malachi have a chapter more or less in English: stay within the edition. */
+function clampChapter(testament: Testament, bookNum: number, chapter: number, edition: OtEdition): number {
+  if (edition === 'lxx') return chapter;
+  return Math.min(chapter, bookInfo(testament, bookNum, edition)?.chapters ?? chapter);
 }
 
 function loadPosition(): z.infer<typeof PositionSchema> {
@@ -348,6 +355,7 @@ export const useAppStore = create<AppState>((set) => ({
   searchPrefill: null,
 
   navigate(testament, bookNum, chapter, verse, edition = 'hebrew') {
+    chapter = clampChapter(testament, bookNum, chapter, edition);
     cancelPendingLastRefWrite();
     safeSet(POSITION_KEY, JSON.stringify({
       testament, bookNum, chapter, ...(edition === 'lxx' || edition === 'bsb' ? { edition } : {}),
@@ -366,6 +374,7 @@ export const useAppStore = create<AppState>((set) => ({
     }));
   },
   restorePosition(testament, bookNum, chapter, edition = 'hebrew') {
+    chapter = clampChapter(testament, bookNum, chapter, edition);
     cancelPendingLastRefWrite();
     safeSet(POSITION_KEY, JSON.stringify({
       testament, bookNum, chapter, ...(edition === 'lxx' || edition === 'bsb' ? { edition } : {}),

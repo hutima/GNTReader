@@ -128,7 +128,7 @@ export function Reader() {
    *  and re-enables capture. */
   const compensatedScrollTopRef = useRef<number | null>(null);
 
-  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum);
+  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum, edition);
   const maxChapter = book?.chapters ?? 1;
 
   /** Record the top-most visible chapter and its offset so a prepend or a trim

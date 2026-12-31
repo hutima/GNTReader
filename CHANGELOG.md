@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Malachi 4 can be read in English, and English Joel ends at chapter 3. The app used the Hebrew chapter counts for every edition.
 - On a phone, every panel can be pulled down by its whole top strip, not just the handle: the headings and the row of buttons count too, and the handle is larger. Buttons there still tap normally. The word panel's heading and Close button stay in place while the rows scroll.
 - Tapping a phrase in the BSB's Gloss mode opens the word panel for the Greek or Hebrew word below it. Where a phrase has several words, tap the one you want. In a sample, 99.5% of Greek and 99.96% of Hebrew words were found; the rest, mostly words missing from the reader's edition, show "Word details not available".
 - The search sheet has an "Open dictionary" button above the first field.

@@ -118,8 +118,14 @@ export function booksOf(testament: Testament): BookInfo[] {
   return testament === 'gnt' ? GNT_BOOKS : OT_BOOKS;
 }
 
-export function bookInfo(testament: Testament, num: number): BookInfo | undefined {
-  return booksOf(testament).find((b) => b.num === num);
+/** English Bibles divide two books differently from the Hebrew: Hebrew Joel 3 is 2:28-32, Hebrew Malachi 3:19-24 is 4:1-6. */
+const ENGLISH_CHAPTERS: Record<string, number> = { Joel: 3, Malachi: 4 };
+
+/** `edition` matters only for 'bsb', whose chapter counts can differ. */
+export function bookInfo(testament: Testament, num: number, edition?: string): BookInfo | undefined {
+  const book = booksOf(testament).find((b) => b.num === num);
+  const chapters = edition === 'bsb' && book ? ENGLISH_CHAPTERS[book.name] : undefined;
+  return book && chapters ? { ...book, chapters } : book;
 }
 
 /** macula-hebrew chapter file name, e.g. "01-Gen-001-lowfat.xml". */
