@@ -12,6 +12,7 @@ export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
   const [kind, setKind] = useState<GreekLexiconKind | 'all'>('all');
   const [entries, setEntries] = useState<GreekHeadword[] | null>(null);
   const [opened, setOpened] = useState<GreekHeadword | null>(null);
+  const [namesHidden, setNamesHidden] = useState(false);
   const [error, setError] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const scrollRef = useRef<HTMLDivElement | null>(null);
@@ -28,7 +29,9 @@ export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
 
   // Deferred so typing stays responsive while the long list re-renders.
   const shownQuery = useDeferredValue(query);
-  const results = useMemo(() => entries ? searchGreekLexicon(entries, shownQuery, kind) : [], [entries, shownQuery, kind]);
+  const results = useMemo(() => entries
+    ? searchGreekLexicon(entries, shownQuery, kind).filter(entry => !namesHidden || !entry.name) : [],
+  [entries, shownQuery, kind, namesHidden]);
   const browsing = shownQuery.trim().length === 0;
   const { letters, firsts } = useMemo(
     () => firstByLetter(browsing ? results : [], entry => initialGreekLetter(entry.lemma)),
@@ -61,7 +64,11 @@ export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
             </select>
           </label>
         </div>
-        {entries && <p className="results-count" role="status">{results.length.toLocaleString()} entries</p>}
+        <label className="check-label">
+          <input type="checkbox" checked={namesHidden} onChange={event => setNamesHidden(event.target.checked)} />
+          Exclude proper nouns
+        </label>
+        {entries && <p className="results-count" role="status">{results.length.toLocaleString()} {results.length === 1 ? 'entry' : 'entries'}</p>}
       </div>
       <div className="search-body">
         <div className="lexeme-pane">
@@ -75,7 +82,7 @@ export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
                 <li key={entry.id} id={entry.id} data-letter={firsts.get(entry)}>
                   <button type="button" className="hit greek-lexicon-entry" aria-haspopup="dialog" onClick={() => setOpened(entry)}>
                     {entry.strongs[0] && <span className="hit-ref">{entry.strongs[0]}</span>}
-                    <span><strong className="grc">{entry.lemma}</strong> · {kindLabels[entry.kind]}</span>
+                    <span><strong className="grc">{entry.lemma}</strong> ({kindLabels[entry.kind]}){entry.gloss && ` - ${entry.gloss}`}</span>
                   </button>
                 </li>
               )} />

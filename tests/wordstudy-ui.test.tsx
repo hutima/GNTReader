@@ -238,6 +238,7 @@ describe('LXX and reverse GNT->LXX word study sections', () => {
             '027': [5, [[110, '110', '10']]],
           },
         ]],
+        'beginning',
       ],
     };
     const lxxOnly = {
@@ -251,6 +252,7 @@ describe('LXX and reverse GNT->LXX word study sections', () => {
           ['firmament'],
           { '001': [9, [[1, '1', '6']]] },
         ]],
+        'firmament',
       ],
     };
     vi.stubGlobal('fetch', async (input: RequestInfo | URL) => {

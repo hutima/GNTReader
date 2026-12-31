@@ -33,7 +33,7 @@ export function collectLxxLexicon(entries, { token, work, strong, gloss, status 
   addExample(record.refs, [token.chapter, token.lxxAnnotation.chapterLabel, token.lxxAnnotation.verseLabel]);
 }
 
-export function buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewedTokens }) {
+export function buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewedTokens, shortGloss = () => '' }) {
   const wholeBuckets = new Map();
   for (const [strong, target] of Object.entries(targets)) {
     if (target[5]) continue;
@@ -72,12 +72,17 @@ export function buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewed
       });
     const ntGlosses = study && study.t === ntEntry.count ? study.g :
       [...(ntEntry?.glosses ?? [])].sort(([a, ac], [b, bc]) => bc - ac || compare(a, b));
+    const byCount = lxxEntries.filter(entry => entry.glosses.size).sort((a, b) => b.count - a.count);
+    const lemma = ntEntry?.lemma ?? lxxEntries[0].lemma;
+    const gloss = (strong && shortGloss(strong, lemma)) || byCount[0]?.glosses.keys().next().value || ntGlosses[0]?.[0] || '';
+    const short = gloss.replace(/^(?:an?|of(?= [A-Z])) (?=\w)/u, '');
     result[kind][id] = [
-      ntEntry?.lemma ?? lxxEntries[0].lemma,
+      lemma,
       ntEntry ? [ntEntry.count, target?.[3] ?? ntEntry.refs, ntGlosses.slice(0, 3).map(([gloss]) => gloss),
         [...ntEntry.members].sort(compare), target?.[1] ?? null, Boolean(target?.[5])] : null,
       lxxEntries.map(entry => [entry.id, entry.lemma, entry.status, [...entry.glosses.keys()].sort(compare),
         Object.fromEntries([...entry.works].map(([work, { count, refs }]) => [work, [count, refs]]))]),
+      short,
     ];
   }
   return result;

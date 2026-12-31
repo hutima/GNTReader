@@ -12,6 +12,7 @@ import { sweteDocumentToChapters } from '../../src/io/lxx.ts';
 import { LXX_BOOKS, LXX_WORKS } from '../../src/io/lxxBooks.ts';
 import { LxxMorphologySchema, lxxWordParts } from '../../src/io/lxxMorphology.ts';
 import { normalizeStrong } from '../../src/io/strongs.ts';
+import { buildLexicon } from './lxx-glosses.mjs';
 import { buildCombinedLexicon, collectLxxLexicon } from './combined-greek-lexicon.mjs';
 import { fetchPinned, REPO_ROOT, REVISIONS } from './harness.ts';
 
@@ -322,11 +323,41 @@ export function createMatcher(step, nt, wordStudy, reviews = [], subsetReviews =
   };
 }
 
+/** TBESG's short gloss for a word. MACULA gives some words the number of another (πατήρ G3692),
+ * so the spelling must agree, or be a form of the same word (βουλεύομαι, βουλεύω). */
+const isVerb = lemma => /(?:ω|μι|μαι)$/u.test(lemma);
+function sameWord(a, b) {
+  return a.slice(0, 4) === b.slice(0, 4) && Math.abs(a.length - b.length) <= 4 && isVerb(a) === isVerb(b);
+}
+function shortGlosses(text, byHand, tokens) {
+  // One spelling under several numbers: there the number's own gloss tells the rows apart.
+  const numbers = new Map();
+  for (const { lemma, strong } of tokens) {
+    if (!lemma || !strong) continue;
+    if (!numbers.has(lemma)) numbers.set(lemma, new Set());
+    numbers.get(lemma).add(normalizeStrong(strong));
+  }
+  const rows = new Map();
+  for (const row of [...buildLexicon(text).values()].flat()) collect(rows, normalizeStrong(row.e), row);
+  const index = buildLexicon(text);
+  return (strong, lemma) => {
+    const known = rows.get(strong) ?? [];
+    const spelled = index.get(foldedLemma(lemma)) ?? [];
+    const row = known.find(item => item.lemma === accentedGreekLemma(lemma)) ??
+      known.find(item => spelled.some(other => other.lemma === item.lemma)) ??
+      (numbers.get(lemma)?.size > 1 ? known[0] : spelled[0]) ??
+      known.find(item => sameWord(foldedLemma(item.lemma), foldedLemma(lemma)));
+    const key = lemma.normalize('NFC');
+    return byHand[`G${strong} ${key}`] ?? byHand[key] ?? row?.gloss.split(': ')[0].trim() ?? '';
+  };
+}
+
 async function main() {
   const read = path => readFileSync(path, 'utf8');
   const fromRepo = path => read(join(REPO_ROOT, path));
   const writeJson = (path, data) => writeFileSync(join(REPO_ROOT, path), JSON.stringify(data) + '\n');
-  const step = parseStepLexicon(read(await fetchPinned('step-tbesg', stepPath)));
+  const stepText = read(await fetchPinned('step-tbesg', stepPath));
+  const step = parseStepLexicon(stepText);
   const wordStudy = JSON.parse(fromRepo('public/wordstudy/gnt.json'));
   if (!wordStudy.meta.sources.some(source => source.rev === REVISIONS['macula-greek'].rev)) {
     throw new Error('NT word-study revision differs from the pinned MACULA source');
@@ -441,7 +472,8 @@ async function main() {
     books[work] = { book: book.name, counts, distinctLemmas: lemmas.size, types: typeCounts, ntLexemes: seenTargets.size, bracketedVerses };
     console.log(book.name, JSON.stringify(books[work]));
   }
-  const lexicon = buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewedTokens });
+  const lexicon = buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewedTokens, 
+    shortGloss: shortGlosses(stepText, JSON.parse(fromRepo('scripts/generate/nt-short-glosses.json')), tokens) });
   const revisions = {};
   for (const [kind, entries] of Object.entries(lexicon)) {
     const json = '{\n' + Object.entries(entries).map(([id, row]) => '  ' + JSON.stringify(id) + ':' + JSON.stringify(row)).join(',\n') + '\n}\n';

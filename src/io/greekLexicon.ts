@@ -14,7 +14,7 @@ const lxx = z.tuple([
   z.record(z.tuple([z.number(), z.array(lxxRef)])),
 ]);
 /** The full schema of a shard; the tests run it over the shipped files. */
-export const greekLexiconShard = z.record(z.tuple([z.string(), nt.nullable(), z.array(lxx)]));
+export const greekLexiconShard = z.record(z.tuple([z.string(), nt.nullable(), z.array(lxx), z.string()]));
 
 const kinds = ['shared', 'nt', 'lxx'] as const;
 export type GreekLexiconKind = (typeof kinds)[number];
@@ -25,6 +25,8 @@ export interface GreekLexiconEntry {
   lemma: string;
   nt: GreekLexiconRow[1];
   lxx: GreekLexiconRow[2];
+  /** A short meaning; empty when none is known. */
+  gloss: string;
   headwords: string[];
 }
 // Zod over 17,000 entries costs too much on a phone; loading checks only the shape.
@@ -33,7 +35,7 @@ function readShard(data: unknown): Array<[string, GreekLexiconRow]> {
     const rows = Object.entries(data as Record<string, GreekLexiconRow>);
     if (rows.every(([, row]) => Array.isArray(row) && typeof row[0] === 'string' &&
       (row[1] === null || Array.isArray(row[1]?.[3])) &&
-      Array.isArray(row[2]) && row[2].every(item => typeof item?.[1] === 'string' && !!item[4]))) return rows;
+      typeof row[3] === 'string' && Array.isArray(row[2]) && row[2].every(item => typeof item?.[1] === 'string' && !!item[4]))) return rows;
   }
   throw new Error('Greek lexicon data is malformed');
 }
@@ -44,8 +46,8 @@ export function loadGreekLexicon(): Promise<GreekLexiconEntry[]> {
   cache ??= Promise.all(kinds.map(async kind => {
     const response = await fetch(`${base}/wordstudy/greek-lexicon-v1-${kind}.json?rev=${revisions[kind]}`);
     if (!response.ok) throw new Error('Greek lexicon HTTP ' + response.status);
-    return readShard(await response.json()).map(([id, [lemma, nt, lxx]]) => ({
-      id, kind, lemma, nt, lxx,
+    return readShard(await response.json()).map(([id, [lemma, nt, lxx, gloss]]) => ({
+      id, kind, lemma, nt, lxx, gloss,
       headwords: [...new Set([lemma, ...lxx.map(([, head]) => head),
         ...(nt?.[3].map(sourceId => sourceId.slice(sourceId.indexOf('|') + 1)) ?? [])])],
     }));

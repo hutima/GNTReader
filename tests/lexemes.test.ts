@@ -70,7 +70,7 @@ describe('pickStrongsDictionaryGloss & pickGreekDictionaryGloss', () => {
       lemma: 'βορρᾶς',
       nt: [2, [], ['[the] north', 'north'], ['nt:G1005:noun|βορρᾶσ'], 'G1005', false],
       lxx: [],
-      headwords: ['βορρᾶς'],
+      gloss: '', headwords: ['βορρᾶς'],
     };
     expect(pickGreekDictionaryGloss(entryWithCleanSecond)).toBe('north');
 
@@ -80,7 +80,7 @@ describe('pickStrongsDictionaryGloss & pickGreekDictionaryGloss', () => {
       lemma: 'βόρβορος',
       nt: [1, [], ['in [the] mire'], ['nt:G1004:noun|βόρβοροσ'], 'G1004', false],
       lxx: [],
-      headwords: ['βόρβορος'],
+      gloss: '', headwords: ['βόρβορος'],
     };
     const strongsMap = new Map<string, StrongsEntry>([
       ['1004', { strong: '1004', language: 'grc', lemma: 'βόρβορος', gloss: 'mud', kjv: 'mire' }],
@@ -96,7 +96,7 @@ describe('dictionary headwords from inflected NT glosses', () => {
     lemma,
     nt: [1, [], ntGlosses, [`nt:G1:x|${lemma}`], 'G1', false],
     lxx: lxxGlosses.length ? [[`lxx:x|${lemma}`, lemma, 'matched', lxxGlosses, {}]] : [],
-    headwords: [lemma],
+    gloss: '', headwords: [lemma],
   });
 
   it('files "of X", "to a X" and stacked articles under X', () => {
@@ -146,7 +146,7 @@ describe('merging lexemes and English glosses', () => {
         lemma: 'ἕως',
         nt: [10, [], ['until'], ['nt:G2193:conjunction|ἕωσ'], 'G2193', false],
         lxx: [],
-        headwords: ['ἕως'],
+        gloss: '', headwords: ['ἕως'],
       },
       {
         id: 'nt:G2193:preposition|ἕωσ',
@@ -154,7 +154,7 @@ describe('merging lexemes and English glosses', () => {
         lemma: 'ἕως',
         nt: [5, [], ['Until'], ['nt:G2193:preposition|ἕωσ'], 'G2193', false],
         lxx: [],
-        headwords: ['ἕως'],
+        gloss: '', headwords: ['ἕως'],
       },
       {
         id: 'lxx:adverb|ἕωσ',
@@ -162,7 +162,7 @@ describe('merging lexemes and English glosses', () => {
         lemma: 'ἕως',
         nt: null,
         lxx: [['lxx:adverb|ἕωσ', 'ἕως', 'unmatched', ['until'], {}]],
-        headwords: ['ἕως'],
+        gloss: '', headwords: ['ἕως'],
       },
       {
         id: 'nt:G891',
@@ -170,7 +170,7 @@ describe('merging lexemes and English glosses', () => {
         lemma: 'ἄχρι',
         nt: [8, [], ['until'], ['nt:G891:preposition|ἄχρι'], 'G891', false],
         lxx: [],
-        headwords: ['ἄχρι'],
+        gloss: '', headwords: ['ἄχρι'],
       },
     ];
 

@@ -11,6 +11,7 @@ const SHARED_SHARD = {
     'ἀρχή',
     [55, [[40, 19, 4]], ['beginning'], ['nt:G746:noun|ἀρχή'], 'G0746', false],
     [['lxx:noun|ἀρχή', 'ἀρχή', 'matched', ['beginning'], { '001': [12, [[1, '1', '1']]] }]],
+    'beginning',
   ],
 };
 const LXX_SHARD = {
@@ -18,11 +19,13 @@ const LXX_SHARD = {
     'ἀκατασκεύαστος',
     null,
     [['lxx:adjective|ἀκατασκεύαστοσ', 'ἀκατασκεύαστος', 'unmatched', ['unformed'], { '001': [2, [[1, '1', '2']]] }]],
+    'unformed',
   ],
   'lxx:noun|ἀρχή': [
     'ἀρχή',
     null,
     [['lxx:noun|ἀρχή', 'ἀρχή', 'unmatched', ['beginning'], { '001': [2, [[1, '1', '1']]] }]],
+    'beginning',
   ],
 };
 const HEBREW_STRONGS = {

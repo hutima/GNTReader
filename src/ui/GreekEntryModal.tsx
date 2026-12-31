@@ -104,7 +104,7 @@ export function GreekEntryModal({ entry, onClose }: { entry: GreekHeadword; onCl
           <button type="button" className="mini" ref={closeRef} onClick={onClose}>Close</button>
         </div>
         <div className="entry-modal-body">
-          <p className="hint">{kindLabels[entry.kind]}</p>
+          <p>({kindLabels[entry.kind]}){entry.gloss && ` - ${entry.gloss}`}</p>
           <EntryBody entry={entry} />
         </div>
       </div>

@@ -1,13 +1,13 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { groupHeadwords } from '@/io/greekHeadwords';
-import type { GreekLexiconEntry, GreekLexiconKind } from '@/io/greekLexicon';
+import { entryStrongs, type GreekLexiconEntry, type GreekLexiconKind } from '@/io/greekLexicon';
 
 const kinds: GreekLexiconKind[] = ['shared', 'nt', 'lxx'];
 const entries = kinds.flatMap(kind =>
   Object.entries(JSON.parse(readFileSync(`public/wordstudy/greek-lexicon-v1-${kind}.json`, 'utf8')) as
-    Record<string, [string, GreekLexiconEntry['nt'], GreekLexiconEntry['lxx']]>)
-    .map(([id, [lemma, nt, lxx]]): GreekLexiconEntry => ({ id, kind, lemma, nt, lxx, headwords: [lemma] })));
+    Record<string, [string, GreekLexiconEntry['nt'], GreekLexiconEntry['lxx'], string]>)
+    .map(([id, [lemma, nt, lxx, gloss]]): GreekLexiconEntry => ({ id, kind, lemma, nt, lxx, gloss, headwords: [lemma] })));
 const groups = groupHeadwords(entries);
 const rows = (lemma: string) => groups.filter(group => group.lemma === lemma);
 
@@ -23,15 +23,42 @@ describe('dictionary rows', () => {
     expect(rows('Ἀαρών')[0]).toMatchObject({ kind: 'shared', strongs: ['G2'] });
   });
 
-  it('repeats no headword and loses no entry', () => {
-    expect(new Set(groups.map(group => group.lemma.normalize('NFC'))).size).toBe(groups.length);
+  it('keeps two Strong’s numbers as two rows', () => {
+    expect(rows('μήν').map(row => row.strongs)).toEqual([['G3375'], ['G3376']]);
+    expect(rows('ἄπειμι').map(row => [row.strongs[0], row.lxx.map(([id]) => id)])).toEqual([
+      ['G548', expect.arrayContaining(['lxx:verb|ἄπειμι (i)'])], ['G549', ['lxx:verb|ἄπειμι (ii)']],
+    ]);
+    // Only an entry that already carries several numbers in the data shows several.
+    const several = entries.filter(entry => entryStrongs(entry).length > 1).map(entry => entry.id);
+    expect(groups.filter(row => row.strongs.length > 1).map(row => row.id).sort()).toEqual(several.sort());
+  });
+
+  it('joins spellings of one word and shows its different meanings', () => {
+    expect(rows('ἄγροικος')).toHaveLength(1);
+    expect(rows('ἀγροῖκος')).toEqual([]);
+    expect(rows('ἁμαρτωλός')[0]!.gloss).toBe('sinful; sinner');
+  });
+
+  it('prints plain headwords and a gloss for every row', () => {
+    expect(groups.filter(row => /[^\p{Script=Greek}\p{M}()᾿’]/u.test(row.lemma)).map(row => row.lemma)).toEqual([]);
+    expect(groups.filter(row => !row.gloss).map(row => row.lemma)).toEqual([]);
+    expect(rows('Ἁδασάν')).toHaveLength(1);
+  });
+
+  it('marks proper nouns', () => {
+    expect(rows('Ἀαρών')[0]!.name).toBe(true);
+    expect(rows('Ταβέρνη')[0]!.name).toBe(true);
+    expect(rows('λόγος')[0]!.name).toBe(false);
+  });
+
+  it('loses no entry', () => {
     expect(new Set(groups.map(group => group.id)).size).toBe(groups.length);
     expect(groups.reduce((sum, group) => sum + group.lxx.length, 0)).toBe(entries.reduce((sum, entry) => sum + entry.lxx.length, 0));
     expect(groups.reduce((sum, group) => sum + group.nt.length, 0)).toBe(entries.filter(entry => entry.nt).length);
   });
 
   it('keeps different words apart', () => {
-    for (const [a, b] of [['τίς', 'τις'], ['ποῦ', 'πού'], ['γάζα', 'Γάζα'], ['ἐν', 'εἷς'], ['ἀβατόω', 'ἄβατος']]) {
+    for (const [a, b] of [['τίς', 'τις'], ['ποῦ', 'πού'], ['γάζα', 'Γάζα'], ['ἐν', 'εἰς'], ['ἀβατόω', 'ἄβατος']]) {
       expect(rows(a!), a).toHaveLength(1);
       expect(rows(b!), b).toHaveLength(1);
       expect(rows(a!)[0]).not.toBe(rows(b!)[0]);
