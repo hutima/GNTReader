@@ -10,6 +10,7 @@ import { lxxWordParts } from '@/io/lxxMorphology';
 import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
 import hebrewPoetryLayout from './ot-poetry.json';
+import { lxxLines } from './greekLayout';
 import { BsbInterlinearText } from './BsbInterlinearText';
 import { TokenSpan } from './TokenSpan';
 import { stripLxxEditorialMarks, stripLxxEditorialText } from './lxxEditorial';
@@ -73,10 +74,17 @@ function splitVerseLines(tokens: ReadingToken[]) {
   return lines;
 }
 
+function verseBreak(kind: 'line' | 'paragraph' | undefined): ReactNode {
+  if (kind === 'line') return <br className="poetry-break" />;
+  return kind && <span className="paragraph-break" />;
+}
+
 /** Each English phrase over the Greek or Hebrew it translates, in English order. */
 interface Props {
   verse: ReadingVerse;
   atChapterStart?: boolean;
+  /** Greek only: this verse starts on a new line of poetry or opens a paragraph. */
+  breakBefore?: 'line' | 'paragraph';
   lxxBrackets?: boolean;
   startsInBracket?: boolean;
   /** BSB in Gloss mode: English phrases with their original words (reverse interlinear). */
@@ -118,6 +126,7 @@ function lxxVerseGlosses(verse: ReadingVerse): Map<number, string> {
 export const VerseView = memo(function VerseView({
   verse,
   atChapterStart,
+  breakBefore,
   lxxBrackets = false,
   startsInBracket = false,
   bsbPairs,
@@ -161,16 +170,24 @@ export const VerseView = memo(function VerseView({
     const vocabActive = vocabOn && (mode === 'gloss' || mode === 'both');
     const longPressAction = holdToSelect ? 'select' : vocabActive ? 'mark' : 'gloss';
     const bracketState = { inBracket: startsInBracket };
+    const lineStarts = hasInteractiveTokens ? new Set(lxxLines(verse)) : new Set<number>();
+    const verseNumber = <sup className="verse-num">{label}</sup>;
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
+        {!heading && !acrostic && verseBreak(breakBefore)}
         {heading && <span className="lxx-heading grc">{stripLxxEditorialText(heading)}</span>}
         {acrostic}
-        <sup className="verse-num">{label}</sup>
+        {!lineStarts.has(1) && verseNumber}
         <span className="grc">
           {hasInteractiveTokens ? (() => {
-            const rendered: ReactNode[] = [];
+            let rendered: ReactNode[] = [];
+            const lines = [{ poetic: false, words: rendered }];
             let prevChunk = '';
             display.split(' ').forEach((sourceChunk, index) => {
+              if (lineStarts.has(index + 1)) {
+                rendered = [];
+                lines.push({ poetic: true, words: rendered });
+              }
               const rawChunk = index === 0 ? sourceChunk.slice(markerLength) : sourceChunk;
               const chunk = stripLxxEditorialMarks(rawChunk);
               if (!chunk) return;
@@ -265,7 +282,16 @@ export const VerseView = memo(function VerseView({
                 );
               }
             });
-            return rendered;
+            const filled = lines.filter(({ words }) => words.length > 0);
+            return filled.map(({ poetic, words }, index) => (poetic ? (
+              <Fragment key={index}>
+                {index > 0 && <br className="poetry-break" />}
+                <span className="poetry-line poetry-line-1">
+                  {index === 0 && lineStarts.has(1) && verseNumber}
+                  {words}
+                </span>
+              </Fragment>
+            ) : <Fragment key={index}>{words}</Fragment>));
           })() : renderBracketedSegment(
             stripLxxEditorialText(display.slice(markerLength)),
             bracketState,
@@ -306,6 +332,7 @@ export const VerseView = memo(function VerseView({
 
   return (
     <span className="verse" id={`v-${verse.chapter}-${verse.verse}`}>
+      {!acrostic && lineIndent(verse.tokens[0]) === undefined && verseBreak(breakBefore)}
       {acrostic}
       {splitVerseLines(verse.tokens).map(({ indent, tokens }, index) => {
         const first = index === 0;

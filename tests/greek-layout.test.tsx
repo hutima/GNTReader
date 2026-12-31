@@ -1,0 +1,61 @@
+import { readFileSync } from 'node:fs';
+import { DOMParser } from '@xmldom/xmldom';
+import { render } from '@testing-library/react';
+import { expect, it, vi } from 'vitest';
+import type { ReadingVerse } from '@/domain/schema';
+import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
+import { sweteDocumentToChapters } from '@/io/lxx';
+import layout from '@/ui/greek-layout.json';
+import { greekBreak, lxxLines } from '@/ui/greekLayout';
+import { VerseView } from '@/ui/VerseView';
+
+function chapters(work: string) {
+  const entry = LXX_WORKS.find((item) => item.work === work)!;
+  const book = LXX_BOOKS.find((item) => item.num === entry.bookNum)!;
+  return sweteDocumentToChapters(new DOMParser().parseFromString(readFileSync(entry.swetePath, 'utf8'), 'text/xml') as unknown as Document, book,
+    JSON.parse(readFileSync(`public/lxx-morph/${work}.json`, 'utf8')));
+}
+const verseOf = (work: string, ref: string) => chapters(work).flatMap((c) => c.verses).find((v) => v.ref.endsWith(` ${ref}`))!;
+const lineTexts = (verse: ReadingVerse) => {
+  const starts = lxxLines(verse); const words = verse.editionText!.text.split(' ');
+  return starts.map((start, i) => words.slice(start - 1, (starts[i + 1] ?? words.length + 1) - 1).join(' '));
+};
+
+it('has a verse and a word for every line and paragraph of the LXX layout', () => {
+  for (const [work, entries] of Object.entries(layout.lxx)) {
+    const verses = new Map(chapters(work).flatMap((c) => c.verses).map((v) => [v.ref.slice(v.book.length + 1), v]));
+    for (const [key, value] of Object.entries(entries)) {
+      const verse = verses.get(key);
+      expect(verse, `${work} ${key}`).toBeDefined();
+      if (value === 'p') continue;
+      const starts = value.split(' ').map(Number);
+      expect(starts, `${work} ${key}`).toEqual([...new Set(starts)].sort((a, b) => a - b));
+      expect(starts.at(-1), `${work} ${key}`).toBeLessThanOrEqual(verse!.editionText!.text.split(' ').length);
+    }
+  }
+}, 60_000);
+
+it('keeps a psalm title and a turned-over line end together', () => {
+  expect(lineTexts(verseOf('027', '2:4'))).toEqual(['ὁ κατοικῶν ἐν οὐρανοῖς ἐκγελάσεται αὐτούς,', 'καὶ ὁ κύριος ἐκμυκτηριεῖ αὐτοὺς.']);
+  expect(lineTexts(verseOf('027', '3:1'))).toHaveLength(1);
+  expect(lineTexts(verseOf('027', '121:1'))).toHaveLength(1);
+});
+
+it('separates verses: paragraph in prose, a new line in poetry, nothing at the start of a chapter', () => {
+  const genesis = chapters('001')[0]!.verses;
+  expect(greekBreak(undefined, genesis[0]!)).toBeUndefined();
+  expect(greekBreak(genesis[1], genesis[2]!)).toBe('paragraph');
+  expect(greekBreak(genesis[2], genesis[3]!)).toBeUndefined();
+  const psalm = chapters('027')[1]!.verses;
+  expect(greekBreak(psalm[0], psalm[1]!)).toBe('line');
+});
+
+it('draws every line once, with one verse number and all words', () => {
+  const verse = verseOf('027', '2:2');
+  const { container } = render(<p><VerseView verse={verse} breakBefore="line" mode="original" selectedId={null} selectedClauseId={null}
+    syntaxOn={false} vocabOn={false} holdToSelect knownLexemes={new Set()} knownParses={new Set()} onMark={vi.fn()} onSelect={vi.fn()} /></p>);
+  expect(container.querySelectorAll('.poetry-line')).toHaveLength(3);
+  expect(container.querySelectorAll('.poetry-break')).toHaveLength(3);
+  expect(container.querySelectorAll('.verse-num')).toHaveLength(1);
+  expect(container.querySelectorAll('.token')).toHaveLength(verse.tokens.length);
+});

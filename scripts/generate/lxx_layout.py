@@ -1,0 +1,112 @@
+"""Lines and paragraphs for the Greek reading text -> src/ui/greek-layout.json
+
+Lines (LXX): the <l> elements of Swete's text, as printed. Two things of the printed page are undone: a psalm title is
+prose, and a rest of one or two words, or a leaning pronoun,
+is the turned-over end of its line.
+Paragraphs: the World English Bible Updated (public domain), at the start of a verse only. An LXX verse
+is matched with the English verse of the same meaning (glosses of its words, and its neighbours), because the numbers differ.
+
+    python3 scripts/generate/lxx_layout.py          needs .generate-cache/{webu,lxx-syntax}
+"""
+import collections, glob, json, math, re, sys
+import xml.etree.ElementTree as ET
+from multiprocessing import Pool
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import english_lxx as L
+
+BOOKS = dict(zip('001 002 003 004 005 006 008 010 011 012 013 014 015 016'.split(), 'GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH'.split())) | {'018': 'EZR NEH', '030': 'ECC', '048': 'ISA', '049': 'JER', '053': 'EZK'}
+BOOKS |= dict(zip('036 037 038 039 040 041 042 043 044 045 046 047'.split(), 'HOS AMO MIC JOL OBA JON NAM HAB ZEP HAG ZEC MAL'.split()))
+BOOKS |= {w: b[0][0] for w, b in L.WEB.items()} | {'022': 'TOB', '054': 'DAG', '056': 'DAG', '058': 'DAG'}
+NT = 'MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split()
+LEANING = set('μου σου μοι σοι με σε αὐτοῦ αὐτῆς αὐτῶν ἡμῶν ὑμῶν ἐστιν εἰσιν'.split())
+TITLE = re.compile(r'(ψαλμ|εἰς τὸ τέλος|ᾠδὴ |τῷ δαυείδ|τοῦ δαυείδ|ἁλληλουιά|ἀλληλουιά|στηλογραφία|συνέσεως|σύνεσις|αἶνος|αἴνεσις|προσευχὴ τ)', re.I)
+
+
+def lines(work):
+    """{verse key: [chunk index of every line start]}"""
+    file = (glob.glob(f'public/lxx/*tlg{work}.*.xml') or ['public/lxx/tlg0527.tobit-s.openlxx-grc1.xml'])[0]; out = {}
+    tag = lambda e: e.tag.rpartition('}')[2] if isinstance(e.tag, str) else ''
+    def flat(e):
+        """The words of an element without its notes; \x01 stands before every line."""
+        inner = '' if tag(e) in ('note', '') else ('\x01' if tag(e) == 'l' else '') + (e.text or '') + ''.join(flat(x) for x in e)
+        return inner + (e.tail or '')
+    root = ET.parse(file).getroot(); divs = lambda e, kind: [d for d in e.iter() if tag(d) == 'div' and d.get('subtype') == kind]
+    for ch in divs(root, 'chapter') or [root]:
+        c = ch.get('n') if ch is not root else ''; in_title = None
+        for verse in divs(ch, 'verse'):
+            v = verse.get('n'); verse.tail = None; text = re.sub(r'\s+', ' ', flat(verse)).strip()
+            if v == 'head' or '\x01' not in text: continue
+            words, starts, n = [], [], 0
+            for w in text.split(' '):
+                if '\x01' in w: starts.append(len(words) + 1); w = w.replace('\x01', '')
+                if w: words.append(w)
+            # a pronoun that leans on the last word of the line before: τῆς ζωῆς / μου καὶ τὸ κατοικεῖν
+            starts = [s + 1 if 1 < s < len(words) and words[s - 1].strip(',.;·:') in LEANING and words[s - 2][-1] not in ',.;·:' else s for s in starts]
+            starts = [s for s in dict.fromkeys(starts) if s <= len(words)]
+            if work == '027' and in_title is None: in_title = bool(TITLE.match(' '.join(words)))
+            keep = []
+            for i, s in enumerate(starts):
+                end = starts[i + 1] - 1 if i + 1 < len(starts) else len(words); before = words[s - 2] if s > 1 else ''
+                open_line = s > 1 and before[-1] not in ',.;·:'
+                turned = keep and open_line and (end - s < 2 or s - keep[-1] < 3)
+                if not (in_title and keep) and not turned: keep.append(s)
+                if in_title and words[end - 1][-1] == '.': in_title = False; title_end = end
+                elif in_title is False and s > 1 and s == locals().get('title_end', -1) + 1 and s not in keep: keep.append(s)
+            title_end = -1
+            out[f'{c}:{v}' if c else v] = keep
+    return out
+
+
+def web_paragraphs(code):
+    """{(chapter, verse)} that open a paragraph or a stanza."""
+    src = open(glob.glob(f'.generate-cache/webu/usfm/*-{code}engwebu.usfm')[0], encoding='utf-8').read(); out, c, open_p = set(), 0, False
+    for m in re.finditer(r'\\(c|v|p|pi1|m|q1|q2|b)\b ?(\d+)?', src):
+        if m[1] == 'c': c = int(m[2])
+        elif m[1] == 'v':
+            if open_p: out.add((c, int(m[2])))
+            open_p = False
+        else: open_p = m[1] in ('p', 'pi1', 'm', 'b') or open_p and m[1][0] == 'q'
+    return out
+
+
+def paragraphs(job):
+    work, breaks = job; codes = BOOKS[work].split(); G0 = L.swete(work); gl = json.load(open('src/io/lxx-glosses/corpus.json', encoding='utf-8'))
+    key = lambda w: (gl.get(f"{ {'participle': 'verb', 'infinitive': 'verb'}.get(w['pos'], w['pos'])}|{L.U.normalize('NFC', (w['lemma'] or '').lower()).replace('ς', 'σ')}") or L.latin(w))
+    G = [(k, L.stems(' '.join(key(w) for w in ws.values()))) for k, ws in G0.items()]
+    E = [((code, *k), L.stems(t)) for code in codes for k, (t, _) in L.usfm(code).items()]
+    df = collections.Counter(s for _, ss in G + E for s in ss); N = len(G) + len(E); idf = {s: math.log(1 + N / n) for s, n in df.items()}
+    norm = lambda ss: math.sqrt(sum(idf[s] for s in ss) or 1); ng, ne = [norm(s) for _, s in G], [norm(s) for _, s in E]
+    where = collections.defaultdict(list)
+    for i, (_, ss) in enumerate(E):
+        for s in ss: where[s].append(i)
+    S = []
+    for j, (_, ss) in enumerate(G):
+        row = collections.Counter()
+        for s in ss:
+            for i in where[s]: row[i] += idf[s]
+        S.append({i: x / ng[j] / ne[i] for i, x in row.items()})
+    at = lambda i, j: S[j].get(i, 0) if 0 <= j < len(G) else 0
+    out, same = [], 0
+    for j, (k, _) in enumerate(G):
+        cand = {i + d for d in (-1, 0, 1) for i in S[j]} & set(range(len(E)))
+        if not cand: continue
+        score = lambda i: at(i, j) + .5 * at(i - 1, j - 1) + .5 * at(i + 1, j + 1) + .25 * at(i - 2, j - 2) + .25 * at(i + 2, j + 2)
+        i = max(cand, key=score); code, c, v = E[i][0]; same += f'{c}:{v}' == ':'.join(k)
+        if at(i, j) > .12 and (c, int(re.match(r'\d+', v)[0])) in breaks[code] and re.fullmatch(r'\d+', v): out.append(':'.join(k).lstrip(':'))
+    return work, out, same / len(G)
+
+
+if __name__ == '__main__':
+    breaks = {c: web_paragraphs(c) for c in {c for v in BOOKS.values() for c in v.split()} | set(NT)}
+    works = sorted(p.stem for p in Path('public/lxx-morph').glob('*.json')); L_ = {w: lines(w) for w in works}
+    with Pool(6) as pool: P = {w: (ps, same) for w, ps, same in pool.imap_unordered(paragraphs, [(w, breaks) for w in works if w in BOOKS])}
+    lxx = {}
+    for w in works:
+        d = {k: ' '.join(map(str, v)) for k, v in L_[w].items() if v}
+        for k in P.get(w, ([], 0))[0]:
+            if k not in d: d[k] = 'p'
+        if d: lxx[w] = d
+        print(w, 'verses with lines', len(L_[w]), 'paragraphs', len(P.get(w, ([], 0))[0]), 'same number as English', f"{P.get(w, ([], 0))[1]:.0%}")
+    nt = {c: ' '.join(f'{a}:{b}' for a, b in sorted(breaks[c])) for c in NT}; print('NT paragraphs', sum(len(breaks[c]) for c in NT))
+    Path('src/ui/greek-layout.json').write_text(json.dumps({'lxx': lxx, 'nt': nt}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')

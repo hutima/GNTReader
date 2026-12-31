@@ -15,6 +15,7 @@ import {
   widthRestoreDelta,
 } from './anchor';
 import type { WidthAnchor } from './anchor';
+import { greekBreak } from './greekLayout';
 import { VerseView } from './VerseView';
 import { copyReaderSelection } from './textSelection';
 import { lexemeKey, parseKey } from './vocab';
@@ -577,6 +578,7 @@ export function Reader() {
                         key={v.id}
                         verse={v}
                         atChapterStart={index === 0}
+                        breakBefore={greekBreak(data.verses[index - 1], v)}
                         lxxBrackets={lxxBrackets}
                         startsInBracket={startsInBracket}
                         bsbPairs={interlinearState?.data?.chapters[v.chapter]?.[v.editionText?.label ?? v.verse]}

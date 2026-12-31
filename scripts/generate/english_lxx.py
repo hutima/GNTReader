@@ -53,6 +53,14 @@ def stems(text):
     return {re.sub(r'(ing|ed|es|s|ly|eth)$', '', x)[:6] for x in re.findall(r'[a-z]+', U.normalize('NFD', text.lower())) if x not in STOP and len(x) > 2}
 
 
+def latin(w):
+    """A name in Latin letters."""
+    if w['pos'] != 'propernoun': return ''
+    t = U.normalize('NFD', (w['lemma'] or '').lower()).replace('ς', 'σ')
+    return ''.join({'θ': 'th', 'φ': 'ph', 'χ': 'ch', 'ψ': 'ps', 'ξ': 'x', 'η': 'e', 'ω': 'o', 'υ': 'u', 'σ': 's', 'ρ': 'r', 'λ': 'l', 'μ': 'm', 'ν': 'n', 'π': 'p', 'τ': 't',
+                    'κ': 'k', 'γ': 'g', 'δ': 'd', 'β': 'b', 'α': 'a', 'ε': 'e', 'ι': 'i', 'ο': 'o', 'ζ': 'z'}.get(c, c) for c in t if not U.combining(c))
+
+
 def pieces(work, text):
     """A very long verse (the additions of Esther stand inside one verse) falls into its sentences.
     The verses of the Letter of Jeremiah break at other places than Swete's, also within a sentence."""
@@ -67,9 +75,7 @@ def align(work, books):
         l = U.normalize('NFC', (w['lemma'] or '').lower()).replace('ς', 'σ'); p = {'participle': 'verb', 'infinitive': 'verb'}.get(w['pos'], w['pos'])
         g = glosses.get(f'{p}|{l}')
         if g: return g
-        t = U.normalize('NFD', l); t = ''.join(c for c in t if not U.combining(c))
-        return ''.join({'θ': 'th', 'φ': 'ph', 'χ': 'ch', 'ψ': 'ps', 'ξ': 'x', 'η': 'e', 'ω': 'o', 'υ': 'u', 'σ': 's', 'ρ': 'r', 'λ': 'l', 'μ': 'm', 'ν': 'n', 'π': 'p', 'τ': 't',
-                        'κ': 'k', 'γ': 'g', 'δ': 'd', 'β': 'b', 'α': 'a', 'ε': 'e', 'ι': 'i', 'ο': 'o', 'ζ': 'z'}.get(c, c) for c in t) if p == 'propernoun' else ''
+        return latin(w)
     G = [(k, stems(' '.join(gloss(w) for w in ws.values())), len(ws)) for k, ws in swete(work).items()]
     E = [((code, *k, piece), stems(piece), len(piece.split())) for code, chs in books for k, (t, _) in usfm(code).items()
          if chs is None or k[0] in chs for piece in pieces(work, t)]

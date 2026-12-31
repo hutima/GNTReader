@@ -346,6 +346,10 @@ button {
 .token-stack {
   padding-bottom: 0.3em;
 }
+.paragraph-break {
+  display: block;
+  block-size: 0.6em;
+}
 .poetry-line {
   --poetry-indent: 0.75em;
   --poetry-hang: 0.75em;
