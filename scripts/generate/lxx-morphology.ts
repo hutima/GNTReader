@@ -251,6 +251,16 @@ export function loadGapForms(): ReadonlyMap<string, LxxAnnotation> {
     .map(([word, parts]) => [spelling(word), LxxAnnotationSchema.parse([...parts, 'medium'])]));
 }
 
+/**
+ * Low-confidence words read in context by two independent model runs that agreed: work -> `ref!index` -> [word, lemma, parsing, pos].
+ * Each replaces a `low` entry only, and only while the word there is unchanged.
+ */
+export type LowParses = Record<string, Record<string, [string, string, string, string]>>;
+
+export function loadLowParses(): LowParses {
+  return JSON.parse(readFileSync(join(REPO_ROOT, 'scripts/generate/lxx-low-parses.json'), 'utf8')) as LowParses;
+}
+
 export interface OpenLxxFallback {
   entries: LxxAnnotation[];
   works: Record<string, Record<string, [string, Record<string, number>]>>;
@@ -329,6 +339,7 @@ export function alignLxxMorphology(
   foldedForms?: ReadonlyMap<string, LxxAnnotation>,
   contextPositions?: ReadonlySet<string>,
   gapForms?: ReadonlyMap<string, LxxAnnotation>,
+  lowParses?: LowParses[string],
 ): { data: LxxMorphology; tagged: number; words: number } {
   const data: LxxMorphology = {
     textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work, entries: [], verses: {},
@@ -449,6 +460,10 @@ export function alignLxxMorphology(
             }
           }
         }
+        const checked = entry?.[3] === 'low' ? lowParses?.[reviewKey] : undefined;
+        if (checked && spelling(checked[0]) === accented[index]) {
+          entry = LxxAnnotationSchema.parse([...checked.slice(1), 'medium']);
+        }
         if (!entry) return 0;
         tagged++;
         const key = JSON.stringify(entry);
@@ -499,6 +514,7 @@ async function main(): Promise<void> {
   const foldedForms = indexFoldedForms(pooledForms);
   const contextPositions = loadContextPositions();
   const gapForms = loadGapForms();
+  const lowParses = loadLowParses();
 
   let workIdx = 0;
   const logs = new Array<string>(works.length);
@@ -521,6 +537,7 @@ async function main(): Promise<void> {
         foldedForms,
         contextPositions,
         gapForms,
+        lowParses[work],
       );
       writeFileSync(join(destination, `${work}.json`), JSON.stringify(data) + '\n');
       logs[i] = `${book.name}: ${tagged}/${words} words annotated (${(100 * tagged / words).toFixed(1)}%)`;

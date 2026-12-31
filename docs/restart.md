@@ -319,9 +319,14 @@ missing, so no text edit or retagging is needed. They are 1,643 forms in 7 batch
 accepts only what both agree on (86% of forms; none of 44 read by the lead was wrong). Accepted forms go to `scripts/generate/lxx-gap-forms.json`, which the
 generator uses last and marks `medium`. Do not put them in `lxx-reviewed-forms.json`: that file overrides entries that exist (1,445 words when tried).
 
-- Batches 0-3 are done (1,565 words). Batches 4-6 are single names, mostly.
-- To add a batch: put `aN.tsv` and `bN.tsv` in `.generate-cache/lxx-syntax/qc-tools/v122/` (this Mac only), run `merge.py THAT_FOLDER N 30 --write`, then `generate:lxx`,
+- All 7 batches are done: 2,060 words added, 649 still have no entry. Those are forms the two workers skipped or read differently, new lemmas, and words that differ
+  from Wong; `merge.py` lists them. They need a person or a better witness, not another run.
+- How a batch is applied: put `aN.tsv` and `bN.tsv` in `.generate-cache/lxx-syntax/qc-tools/v122/` (this Mac only), run `merge.py THAT_FOLDER N 30 --write`, then `generate:lxx`,
   `generate:lxx-glosses`, extract and compile. Check with `cmp.py` against a copy of `public/lxx-morph` that only empty words changed and that `public/lxx-syntax` did not.
+
+- **Low-confidence words (step 2), started.** The 2,802 of 5,261 that are not names are parsed per occurrence by two independent workers in
+  `.generate-cache/lxx-syntax/qc-tools/v122/low/` (`brief.md`, `in0`-`in10.tsv`, answers `aN`/`bN.tsv`). `mergelow.py 0,1,2 --write` puts what both agree on in
+  `scripts/generate/lxx-low-parses.json`; the generator uses it only in place of a `low` entry. Then regenerate and compare as above.
 
 **Stretch goal, not required: use the LXX in `hutima/ScriptureDiagrammer`.** That app imports nested MACULA Lowfat trees (`src/io/lowfat.ts`: word groups with heads and rules).
 The LXX tags are flat, one clause and one role per word. Missing are phrase heads (which noun an adjective, article or genitive belongs to), prepositional phrases as units, and
