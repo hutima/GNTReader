@@ -29,4 +29,5 @@ translation made for this app, with a floating warning while it is on screen.
    the glosses of the Greek words with the English.
 3. App: English book list, loader, switching, labels, offline cache, the warning, tests; phone and desktop check. Amend ADR-0001 (it allows only the BSB and ASV) and the licence table.
 4. Interlinear for the WEB books (about 113,800 Greek words), in progress. Workers link each English phrase to its Greek words: `.generate-cache/english/align-brief.md`, `todo/`, `link/`, `check_link.py` (the English must come back
-   letter for letter and every Greek word be placed once). Parts without a checked `link/` file are open. `english_lxx.py` does not read `link/` yet.
+   letter for letter and every Greek word be placed once). `english_lxx.py` takes a book in as soon as all its parts are there. Parts without a `link/` file are open. Launch one agent (Sonnet) per 3-4 parts;
+   each costs about 4% of a five-hour limit. An average above 1.8 Greek words per phrase is rejected as too coarse.

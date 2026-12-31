@@ -401,7 +401,18 @@ After that a rule for "because A, therefore B" (`ἀνθ᾽ ὧν … διὰ τ
 better in Brenton. eBible's Brenton appears to print the KJV text in its Apocrypha (Tobit 3 compared). Nothing free was found for the Old Greek of Daniel, Susanna and Bel, or for Tobit in Sinaiticus; Psalms of Solomon would need Gray
 1913. Sirach 30-36, Greek Esther and Susanna need a verse map. Needs the user's decision: a download, and a change to ADR-0001, which allows only the BSB and ASV.
 
-**Next.** (a) The user's decision on the English deuterocanon. (b) Diagram trees: open the trial export in a local copy of ScriptureDiagrammer, only with the user's go-ahead. (c) LXX-only name variants in the dictionary. (d) 649 words without a grammar entry need a person or a better witness.
+**English, layout and trees (2026-12-31, all live unless noted).**
+- Hebrew words in Greek letters are glossed from their Strong's entry and linked both ways. Psalm 119 has its letter headings in all three languages. Daniel and Bel (Theodotion) have their last pages again, from the scan.
+- The page no longer moves while a finger or a momentum scroll is running. Checked in Chrome with touch events, not on an iPhone.
+- English for the 22 Greek only books: `docs/plans/english-deuterocanon.md`. 16 from the World English Bible, 6 machine translated with a floating warning. English books open at their first verse.
+- Lines and paragraphs of the Greek text: `scripts/generate/lxx_layout.py`, `src/ui/greekLayout.ts`. Lines are Swete's own (`<l>`); the Prophets are prose there. ¶ and § in Swete mark gaps in a manuscript, not paragraphs.
+- Trees, fifth version (local only): a second subject or object joins the first one. Words on the right head: John 90.7 -> 90.8%, six letters 85.2% unchanged to one decimal; words placed by fallback in the LXX 11,263 -> 8,555.
+- ScriptureDiagrammer trial, in the local copy `../ScriptureDiagrammer-trial` (never push): 20 of 57 works, every sentence imports, no validator error, no crash in five diagram modes. 4 sentences lose 1-4 words in the import, cause not found
+  (Wisdom 10:12, Numbers 4:49, Ezekiel 43:15, 45:15). Nobody has looked at the diagrams on screen.
+- Syntax tags: three grammar checks (`trees/suspect.py`, `cross.py`, `nopred.py`) found almost no real error in the samples read. More tag work needs reading, not checks.
+
+**Next.** (a) Link the remaining World English Bible books to their Greek words (parts without a file in `.generate-cache/english/link/`: see the plan, step 4). (b) The 4 sentences above that lose words in the import. (c) LXX-only name variants in the
+dictionary. (d) About 13 stray scan marks in the Greek text, e.g. `/ὠσὶν` Isaiah 6:10: ask the user first. (e) 649 words without a grammar entry need a person or a better witness.
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
