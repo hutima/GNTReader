@@ -89,6 +89,54 @@ describe('pickStrongsDictionaryGloss & pickGreekDictionaryGloss', () => {
   });
 });
 
+describe('dictionary headwords from inflected NT glosses', () => {
+  const entry = (lemma: string, ntGlosses: string[], lxxGlosses: string[] = []): GreekLexiconEntry => ({
+    id: lemma,
+    kind: 'shared',
+    lemma,
+    nt: [1, [], ntGlosses, [`nt:G1:x|${lemma}`], 'G1', false],
+    lxx: lxxGlosses.length ? [[`lxx:x|${lemma}`, lemma, 'matched', lxxGlosses, {}]] : [],
+    headwords: [lemma],
+  });
+
+  it('files "of X", "to a X" and stacked articles under X', () => {
+    expect(pickGreekDictionaryGloss(entry('Ἀαρών', ['of Aaron', 'Aaron']))).toBe('Aaron');
+    expect(pickGreekDictionaryGloss(entry('δανιστής', ['to a creditor']))).toBe('creditor');
+    expect(normalizeEnglishHeadword('of a harlot')).toBe('harlot');
+    expect(cleanDictionaryGloss('a (something)')).toBe('');
+  });
+
+  it('prefers a dictionary gloss to an inflected verb and ignores etymology notes', () => {
+    expect(pickGreekDictionaryGloss(entry('καίω', ['he burned'], ['to burn']))).toBe('burn');
+    expect(pickGreekDictionaryGloss(entry('καίω', ['having burned']))).toBe('having burned');
+    expect(cleanDictionaryGloss('akin to G138')).toBe('');
+  });
+});
+
+describe('folding Greek spelling variants', () => {
+  const merge = (...rows: Array<[lemma: string, gloss: string, strong?: string]>) =>
+    mergeOriginalLexemes(
+      rows.map(([lemma, gloss, strong], i) => ({ id: String(i), lemma, gloss, strong })),
+      'grc',
+    );
+
+  it("folds a variant into the entry with a Strong's number, whatever the order", () => {
+    const rows = merge(['Ααρων', ''], ['Ἀαρών', 'Aaron', 'G2']);
+    expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({ lemma: 'Ἀαρών', strongs: ['G2'], gloss: 'Aaron', hasUnnumbered: true });
+    expect(queryForOriginalLexeme(rows[0]!)).toEqual({ field: 'lemma', strongs: ['G2'], lemmas: ['Ἀαρών'] });
+    expect(merge(['ληστής', 'robber'], ['λῃστής', 'robbers', 'G3027'])[0]!.lemma).toBe('λῃστής');
+    expect(merge(['Σίλας', 'Silas', 'G4609'], ['Σιλᾶς', 'Silas', 'G4609'])).toHaveLength(1);
+  });
+
+  it('keeps different words apart', () => {
+    expect(merge(['νόμος', 'law', 'G3551'], ['νομός', 'district'])).toHaveLength(2);
+    expect(merge(['ὄρος', 'mountain', 'G3735'], ['ὅρος', ''])).toHaveLength(2);
+    expect(merge(['Πάγος', 'Hill', 'G697'], ['πάγος', 'ice'])).toHaveLength(2);
+    expect(merge(['εἰς', 'into', 'G1519'], ['εἷς', 'one', 'G1520'], ['εις', ''])).toHaveLength(3);
+  });
+});
+
 describe('merging lexemes and English glosses', () => {
   it('merges duplicate Greek lemmas across POS and LXX and merges English glosses', () => {
     const entries: GreekLexiconEntry[] = [

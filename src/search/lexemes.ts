@@ -45,9 +45,18 @@ function stripEdgePunctuation(s: string): string {
  */
 export function normalizeEnglishHeadword(s: string): string {
   let out = stripEdgePunctuation(s);
-  out = out.replace(/^(?:a|an|the|to)\s+(?=\S)/iu, '');
+  out = out.replace(/^(?:to\s+(?=\S)|of\s+(?=(?:a|an|the)\s+\S))/iu, '');
+  out = out.replace(/^(?:(?:a|an|the)\s+)+(?=\S)/iu, '');
   out = stripEdgePunctuation(out);
   return out;
+}
+
+/** NT glosses translate one inflected form ("having arrived", "he burned"), not the dictionary word. */
+const INFLECTED_VERB_GLOSS = /^(?:having|being|been|was|were|is|are|am|has|have|had|i|you|he|she|it|we|they|let|may|will)\s+\S/iu;
+
+/** Headword for an NT gloss: "of Aaron" and "to Aaron" are both filed under "Aaron". */
+function normalizeNtHeadword(cleaned: string): string {
+  return normalizeEnglishHeadword(stripEdgePunctuation(cleaned).replace(/^of\s+(?=\S)/iu, ''));
 }
 
 /**
@@ -77,6 +86,8 @@ export function cleanDictionaryGloss(raw: string | undefined): string {
 
   if (!s || !/[a-z]/iu.test(s)) return '';
   if (META_ONLY_GLOSSES.has(s.toLowerCase())) return '';
+  // Etymology notes ("akin to G138", "and G3695") are not glosses.
+  if (/\b[GH]\d+/u.test(s) || /\btenses of which\b|^used only in\b/iu.test(s)) return '';
   return s;
 }
 
@@ -109,22 +120,18 @@ export function pickGreekDictionaryGloss(
   strongsByNum?: ReadonlyMap<string, StrongsEntry>,
 ): string {
   const ntGlosses = entry.nt?.[2] ?? [];
-  // 1. Prefer a clean non-bracketed NT gloss (avoids contextual "[the] north").
+  // 1. Prefer a clean non-bracketed NT gloss (avoids contextual "[the] north"),
+  //    unless it only translates an inflected verb form: then the dictionary
+  //    glosses below are better than any other rendering of the verb.
   for (const raw of ntGlosses) {
     if (!raw || /[[\]]/u.test(raw)) continue;
     const cleaned = cleanDictionaryGloss(raw);
-    if (cleaned) return normalizeEnglishHeadword(cleaned);
+    if (!cleaned) continue;
+    if (INFLECTED_VERB_GLOSS.test(cleaned)) break;
+    return normalizeNtHeadword(cleaned);
   }
 
-  // 2. Fall back to Strong's Greek dictionary gloss when NT gloss was bracketed or absent.
-  const firstStrong = entry.nt?.[3]?.[0]?.split(':')[1];
-  if (firstStrong && strongsByNum) {
-    const sg = strongsByNum.get(normalizeStrong(firstStrong));
-    const sgGloss = pickStrongsDictionaryGloss(sg);
-    if (sgGloss) return sgGloss;
-  }
-
-  // 3. Try LXX dictionary glosses.
+  // 2. Try LXX dictionary glosses.
   for (const lxx of entry.lxx) {
     for (const raw of lxx[3]) {
       const cleaned = cleanDictionaryGloss(raw);
@@ -132,10 +139,18 @@ export function pickGreekDictionaryGloss(
     }
   }
 
+  // 3. Fall back to Strong's Greek dictionary gloss.
+  const firstStrong = entry.nt?.[3]?.[0]?.split(':')[1];
+  if (firstStrong && strongsByNum) {
+    const sg = strongsByNum.get(normalizeStrong(firstStrong));
+    const sgGloss = pickStrongsDictionaryGloss(sg);
+    if (sgGloss) return sgGloss;
+  }
+
   // 4. Clean whatever NT gloss was present (e.g. "[the] north" -> "north").
   for (const raw of ntGlosses) {
     const cleaned = cleanDictionaryGloss(raw);
-    if (cleaned) return normalizeEnglishHeadword(cleaned);
+    if (cleaned) return normalizeNtHeadword(cleaned);
   }
 
   return '';
@@ -235,10 +250,93 @@ export function buildRawHebrewLexemes(entries: StrongsEntry[]): RawLexemeItem[] 
 
 const MAX_DISPLAY_GLOSSES = 3;
 
+interface OriginalGroup {
+  lemma: string;
+  strongs: Set<string>;
+  glosses: string[];
+  glossKeys: Set<string>;
+  hasUnnumbered: boolean;
+}
+
+/** Spelling with iota subscript and diaeresis removed; accents, breathings and case still count. */
+function looseSpelling(lemma: string): string {
+  return lemma.normalize('NFD').replace(/[\u0345\u0308]/gu, '').normalize('NFC');
+}
+
+/** Breathing marks plus initial case: two spellings that differ here can be different words. */
+function breathingAndCase(lemma: string): string {
+  const d = lemma.normalize('NFD');
+  return `${d.replace(/[^\u0313\u0314]/gu, '')}${d[0] === d[0]?.toLowerCase() ? 'l' : 'U'}`;
+}
+
+function glossesOverlap(a: string[], b: string[]): boolean {
+  const words = (list: string[]) =>
+    list.flatMap((g) => g.toLowerCase().split(/[^a-z]+/u)).filter((w) => w.length >= 4);
+  const right = words(b);
+  return words(a).some((x) => right.some((y) => x === y || x === `${y}s` || y === `${x}s`));
+}
+
+/** True when `variant` is the same word as `primary`, given that they match without accents. */
+function isSpellingVariant(primary: OriginalGroup, variant: OriginalGroup): boolean {
+  if (looseSpelling(primary.lemma) === looseSpelling(variant.lemma)) return true;
+  if (glossesOverlap(primary.glosses, variant.glosses)) return true;
+  if (variant.glosses.length > 0) return false;
+  // Nothing to compare: accept a form without a breathing, or one differing in accent only.
+  const [p, v] = [breathingAndCase(primary.lemma), breathingAndCase(variant.lemma)];
+  return p === v || (v.length === 1 && p.slice(-1) === v);
+}
+
+/**
+ * Fold unnumbered spelling variants (`Ααρων`) into the entry they belong to
+ * (`Ἀαρών` G2). The entry with a Strong's number is primary and keeps its
+ * headword. Entries with different Strong's numbers are never combined, and a
+ * variant that could belong to more than one of them stays separate.
+ */
+function foldSpellingVariants(groups: Map<string, OriginalGroup>): void {
+  const byFold = new Map<string, string[]>();
+  for (const [key, g] of groups) {
+    const fold = foldGreekSearch(g.lemma);
+    const keys = byFold.get(fold);
+    if (keys) keys.push(key);
+    else byFold.set(fold, [key]);
+  }
+  for (const keys of byFold.values()) {
+    if (keys.length < 2) continue;
+    let numbered = keys.filter((k) => groups.get(k)!.strongs.size > 0);
+    const first = numbered[0] ? groups.get(numbered[0])! : undefined;
+    const sameNumber = (k: string) =>
+      [...groups.get(k)!.strongs].join() === [...first!.strongs].join() && first!.strongs.size === 1;
+    if (numbered.length > 1 && numbered.every(sameNumber)) numbered = numbered.slice(0, 1);
+    if (numbered.length > 1) continue;
+    let primaryKey = numbered[0];
+    if (!primaryKey) {
+      const glossed = keys.filter((k) => groups.get(k)!.glosses.length > 0);
+      primaryKey = glossed[0] ?? keys.find((k) => /\p{M}/u.test(k.normalize('NFD'))) ?? keys[0]!;
+      const primary = groups.get(primaryKey)!;
+      if (glossed.some((k) => k !== primaryKey && !isSpellingVariant(primary, groups.get(k)!))) continue;
+    }
+    const primary = groups.get(primaryKey)!;
+    for (const key of keys) {
+      if (key === primaryKey) continue;
+      const variant = groups.get(key)!;
+      if (!isSpellingVariant(primary, variant)) continue;
+      primary.hasUnnumbered ||= variant.hasUnnumbered;
+      for (const gloss of variant.glosses) {
+        const gk = gloss.toLowerCase();
+        if (primary.glossKeys.has(gk)) continue;
+        primary.glossKeys.add(gk);
+        primary.glosses.push(gloss);
+      }
+      groups.delete(key);
+    }
+  }
+}
+
 /**
  * Merge duplicate original-language lexeme entries:
  * - Greek: merge entries sharing the same accented lemma (collapses POS splits
- *   and NT/LXX duplicates such as `ἕως`, `οὗτος`, `ἐγγύς`, `ἅγιος`).
+ *   and NT/LXX duplicates such as `ἕως`, `οὗτος`, `ἐγγύς`, `ἅγιος`), then fold
+ *   spelling variants into the entry with a Strong's number (`Ααρων` -> `Ἀαρών`).
  * - Hebrew: merge entries sharing both lemma AND normalized English gloss
  *   (collapses Hebrew/Aramaic duplicate pairs like H7791/H7792 "wall" while
  *   keeping distinct homographs like H410 "strength" vs H413 "near" separate).
@@ -247,19 +345,10 @@ export function mergeOriginalLexemes(
   items: RawLexemeItem[],
   lang: 'grc' | 'hbo',
 ): MergedOriginalLexeme[] {
-  const groups = new Map<
-    string,
-    {
-      lemma: string;
-      strongs: Set<string>;
-      glosses: string[];
-      glossKeys: Set<string>;
-      hasUnnumbered: boolean;
-    }
-  >();
+  const groups = new Map<string, OriginalGroup>();
 
   for (const item of items) {
-    const key = lang === 'grc' ? item.lemma : `${item.lemma}\0${item.gloss.toLowerCase()}`;
+    const key = lang === 'grc' ? item.lemma.normalize('NFC') : `${item.lemma}\0${item.gloss.toLowerCase()}`;
     let group = groups.get(key);
     if (!group) {
       group = {
@@ -285,6 +374,8 @@ export function mergeOriginalLexemes(
       }
     }
   }
+
+  if (lang === 'grc') foldSpellingVariants(groups);
 
   const locale = lang === 'grc' ? 'el' : 'he';
   const rows: MergedOriginalLexeme[] = [];

@@ -260,6 +260,8 @@ Fix the 106 spacing-breathing words first, then decide on the other missing morp
 6. **Combined lexicon pass (user, 2026-12-30; after the QC, if the budget allows).** In search, merge duplicate Greek entries (Aaron appears twice); when
    one of the duplicates has a Strong's number, that entry is the primary one and supplies the displayed headword. In the English gloss list, ignore a
    leading article ("a (something)") for dictionary order. Code: `src/search/lexemes.ts`.
+   **Done 2026-12-30.** 164 duplicate groups merged; look-alikes with different glosses or different Strong's numbers stay separate. Headwords also no
+   longer come from inflected NT glosses ("of Aaron", "he burned"): the LXX or Strong's dictionary gloss is used instead.
 
 **Releases (user, 2026-12-30).** Steps 1-6 together are v1.1. Ship all of them before starting v1.2.
 
@@ -278,6 +280,10 @@ The user was away and asked to push on green automated checks alone. Check these
 - **Hidden alternate verse numbers (fcae9c5).** Open Sirach 1, Judith 5, 1 Esdras 1 and 5:60, 3 Kingdoms 5-6 and 14:1. No `(3)`, `()`, `¹¹` or Roman
   numeral should show; the real verse labels stay; no doubled or missing spaces; tapping a word that follows a hidden number selects the right word and
   clause; headings and copied text are clean. 3 Kingdoms 14:1 is expected to be empty (Swete has no 14:1-20 there). Code: `src/ui/lxxEditorial.ts`.
+- **Merged lexicon entries.** Search > Lexeme, Greek: "Aaron" shows one `Ἀαρών` (G2) and tapping it finds NT and LXX verses; `νόμος` and `νομός` stay
+  separate. English order: no rows start with "a", "an" or "the" (except idioms), and Aaron is under A, not O. Scrolling and the letter rail still work.
+  Code: `src/search/lexemes.ts`.
+- **Corrected LXX text.** Read Ruth 1:3, 3 Kingdoms 1:49, Psalm 2 and Psalm 118 once with syntax colours on.
 
 ## Post-release fixes
 
