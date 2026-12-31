@@ -404,3 +404,17 @@ Provenance notes:
 ## LXX syntax coverage
 
 LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. See [correction and verification instructions](restart.md#active-lxx-assignments).
+
+## Experimental Swete diagrams
+
+The XML in `public/lxx-lowfat/` derives from the corrected Greek text, Swete corrections,
+supplements, Open LXX and word analyses credited above. The same credits and licenses
+apply, including [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the
+adapted First1KGreek text. GNTReader added machine-generated syntax, rearranged words
+into headed Lowfat groups and retained positional IDs for reading order. These trees
+are provisional. They are separate from the flat clause and role data in `lxx-syntax`.
+
+Run `node --import tsx scripts/generate/publish-swete.ts` from the project root after
+regenerating the local trial XML. The catalogue lists available works, chapter counts,
+optional labels and per-work revisions. Chapter files use one-based reader chapter
+positions. The catalogue and XML are served on demand and excluded from precaching.

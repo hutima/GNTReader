@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- ScriptureDiagrammer can discover experimental Swete syntax through `lxx-lowfat/index.json` and load one chapter at a time. The 57 works use machine-generated trees that have not had full editorial review.
+
 - The World English Bible books retain the publisher’s poetry lines, indents and stanza gaps in both English views.
 
 - English BSB chapters keep their poetry lines, indentation, stanza breaks and psalm titles in Original and Gloss views. Previously saved chapters are parsed again.
