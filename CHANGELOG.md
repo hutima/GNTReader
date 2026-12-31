@@ -7,7 +7,11 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 - Fixed stale LXX chapters after syntax updates (FL-009). The reader checks each book’s files on upgrade and retains the previous chapter for offline use. Clear cache & reload now clears saved chapters too.
 
-- Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. [Follow-up work](docs/restart.md#active-lxx-assignments).
+- LXX release v1.1 (2026-12-30): syntax for all 57 works, 601,565 words, after a QC pass. Tags are automated and provisional. [Status and leftovers](docs/restart.md#v11-qc-results-2026-12-30).
+  - Swete's alternate verse numbers and leftover chapter numerals are hidden in the reader.
+  - Misread punctuation and lost words corrected in 31 books, Psalms included, and only the changed sentences retagged.
+  - About 560 older tagging errors corrected; 708 more words have grammar data.
+  - Lexeme search merges duplicate Greek entries under the Strong's entry, and English headwords ignore articles and inflected renderings.
 
 ### Added
 

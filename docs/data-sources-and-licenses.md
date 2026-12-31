@@ -391,4 +391,4 @@ Provenance notes:
 
 ## LXX syntax coverage
 
-Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. See [correction and verification instructions](restart.md#active-lxx-assignments).
+LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. See [correction and verification instructions](restart.md#active-lxx-assignments).

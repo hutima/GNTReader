@@ -6,9 +6,9 @@ The scripts write prompt files and validate answer files. The agent you are usin
 Run everything from the repository root. All in-progress state is on disk under `.generate-cache/lxx-syntax/`
 (git-ignored, on this machine only), so one agent can stop and another can continue.
 
-Next, follow the five-step "QC plan" in `docs/restart.md`. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging. Start no new work at 75% of the five-hour allowance.
+The "QC plan" in `docs/restart.md` is finished. Do not repeat it or the initial tagging. Use this procedure only for new, confirmed text or tag errors.
 
-Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. See docs/restart.md for the next session.
+LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. See docs/restart.md for the next session.
 
 ## Release cache check
 

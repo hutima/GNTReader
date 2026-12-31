@@ -8,13 +8,13 @@ A reading-focused PWA for the Greek NT, Hebrew OT, and Septuagint (LXX) (Vite + 
 - Read `docs/adr/0001-day-one-decisions.md` (and its amendments) for architecture decisions; see also `docs/config.md` and `docs/data-sources-and-licenses.md`.
 - For the LXX (Swete) correction and syntax project, see the section below.
 
-## LXX correction and syntax project (in progress)
+## LXX correction and syntax project (v1.1 complete, v1.2 in progress)
 
 These instructions apply to every agent runtime. The user switches between Claude, ChatGPT and Gemini, so leave all state on disk and keep this file and `docs/restart.md` current.
 
-Next, follow the five-step "QC plan" in `docs/restart.md`: hide stray numbers such as `(3)`, fix punctuation and queued text patches in one wave, retag only changed sentences, then targeted syntax QC and missing morphology. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging. Start no new work at 75% of the five-hour allowance.
+LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. Do not repeat the initial tagging or any step of the "QC plan" in `docs/restart.md`; results and leftovers are under "v1.1 QC results" there.
 
-Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional. See docs/restart.md for the next session.
+v1.2, LXX glosses that follow the morphology, is in progress (see "v1.2" in `docs/restart.md`). The "Pending browser checks" there are still owed; hotfix what fails. Start no new work at 75% of the five-hour allowance.
 
 - **Resume:** run `python3 -B scripts/generate/swete_wave/wave.py status`, then follow `scripts/generate/swete_wave/README.md`.
 - **Details and history:** `docs/restart.md`, LXX section. Machine-readable progress: `scripts/generate/lxx-syntax-progress.json`.
@@ -25,7 +25,7 @@ Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works com
 - **Status below is generated** by `scripts/generate/swete_wave/ledger.py`. Do not edit it by hand.
 
 <!-- swete-ledger:start -->
-Updated 2026-12-31T00:34Z. 57/57 LXX books compiled (601,565 words).
+Updated 2026-12-31T00:50Z. 57/57 LXX books compiled (601,565 words).
 
 1. Compiled books still needing text fixes: none
 2. Base text, morphology and gloss fixes pending: none

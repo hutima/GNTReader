@@ -7333,7 +7333,7 @@
     },
     "active_workers": [],
     "orchestrator": null,
-    "updated_utc": "2026-12-31T00:34Z",
+    "updated_utc": "2026-12-31T00:50Z",
     "stage": "Swete correction and syntax waves",
     "next_batches": {
       "swete": "See swete.next and swete.waves."
@@ -10431,6 +10431,14 @@
             "batches": 1
           }
         }
+      },
+      {
+        "wave": "qc-morphology",
+        "kind": "fix",
+        "works": [],
+        "note": "708 words gained morphology from 196 reviewed forms; 53 sentences corrected from tag_lint in the wave 2-4 books.",
+        "completed_utc": "2026-12-31T00:50Z",
+        "stats": {}
       }
     ],
     "worker_tokens": {

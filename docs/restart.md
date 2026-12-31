@@ -1,6 +1,6 @@
 # restart.md — cold-session continuation
 
-Last updated 2026-12-30. Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional.
+Last updated 2026-12-30. LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional.
 
 ## What this project is
 
@@ -129,7 +129,7 @@ plan, SW policy. Then this file. Branch: `claude/gnt-ot-reading-pwa-yu5dnq`.
 ### Active LXX assignments
 
 <!-- swete-ledger:start -->
-Updated 2026-12-31T00:34Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
+Updated 2026-12-31T00:50Z. Maximum 3 simultaneous workers; nested subagents disabled. Never restart `resume_luna.py` unchanged.
 
 #### Swete Correction & Syntax Progress
 | Stage | Works | Status | Notes |
@@ -155,6 +155,7 @@ Updated 2026-12-31T00:34Z. Maximum 3 simultaneous workers; nested subagents disa
 | Fixes wave17 | `001`, `002`, `003`, `004`, `005`, `006`, `008`, `010`, `011`, `012`, `013`, `014`, `015`, `016`, `017`, `018`, `019`, `020`, `021`, `023`, `024`, `025`, `026`, `036`, `037`, `038`, `039`, `041`, `045`, `048` | **Done** (2026-12-30) | QC pass outside Psalms: full stops that were misread commas, queued text patches and stray marks corrected against Wong, 3 Kingdoms 1:49 and 18:9 and 1 Kingdoms 8:22 restored, 303 detached breathings joined to their names. 1,046 sentences retagged, 440 kept. |
 | Fixes qc-audit | `001`, `002`, `003`, `004`, `005`, `010`, `011`, `012`, `013`, `015`, `016`, `017`, `018`, `019`, `020`, `021`, `022`, `023`, `024`, `025`, `026`, `027`, `028`, `029`, `030`, `031`, `032`, `033`, `034`, `035`, `036`, `037`, `038`, `039`, `043`, `044`, `045`, `046`, `051`, `052`, `054` | **Done** (2026-12-31) | Older tags corrected without text changes: about 345 sentences with two verbs in one clause or a wrong role fixed by hand, and 166 sentences whose tags were guessed or had slipped along the words retagged from scratch. |
 | Fixes wave18 | `006`, `008`, `011`, `019`, `027`, `032`, `054`, `055` | **Done** (2026-12-31) | Psalms: 244 misread full stops, 42 reviewed repairs and other small fixes; words split from their breathing marks rejoined in six other books, and πράγματα in Esther 3:7a. Only the changed sentences were retagged. |
+| Fixes qc-morphology | none | **Done** (2026-12-31) | 708 words gained morphology from 196 reviewed forms; 53 sentences corrected from tag_lint in the wave 2-4 books. |
 | 1. Remaining compiled-book fixes | none | **Done** | Resolved on disk, awaiting apply: none |
 | 2. Remaining base text, morphology, glosses | none | **Done** | Must ship before step 3 |
 | 3. Remaining syntax tagging | none | **Done** | `batch_words=2200` |
@@ -206,7 +207,7 @@ See the progress table under "Active LXX assignments" above, then run `python3 -
 Paste the block below into any AI agent session. The older session notes above are history: a new session does not need to read them.
 
 ````markdown
-Continue the LXX Swete correction and syntax tagging project in the GNTReader repository
+Continue v1.2 (LXX glosses that follow the morphology) in the GNTReader repository. LXX tagging and its QC are finished; the tagging rules below apply only to new corrections
 (`/Users/hutima/.gemini/antigravity/scratch/GNTReader`, branch `main`; commit and push straight to `origin/main`).
 Everything uses ordinary shell commands, so any agent can do it. You are the only lead agent.
 
@@ -216,8 +217,9 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
    Files on disk are authoritative. Uncommitted text, morphology or gloss changes are an open wave: finish it, never discard it.
    Work in flight is in `.generate-cache/`, on this Mac only (not in git). Never delete it. Never run `resume_luna.py`.
 
-Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works compiled, 601,542 words. Tags are automated and provisional.
-Next, review suspected commas read as full stops, then run targeted syntax QC. The user approved correcting confirmed punctuation cases and retagging affected sentences in a separate wave. Do not repeat initial tagging.
+LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. Leftovers are under "v1.1 QC results" below.
+v1.2, LXX glosses that follow the morphology, is in progress (see "v1.2" below).
+Do not repeat the initial tagging, the QC plan, or `wave.py reuse` for a finished wave.
 
 ## Cache hotfix and deployment checks (688cf84, 2026-12-30)
 
@@ -227,7 +229,20 @@ The hotfix passed the production build, lint, typecheck, 73 Python and 289 Vites
 2. Confirm a previously cached chapter still opens offline. A fallback is not evidence of the new release. Reconnect and restart to retry an incomplete download. Use Clear cache & reload only online as a last resort. It also removes normalized chapters.
 3. Keep the FL-009 tests. Rebuild after changing files. Bump the tokenization revision for parser or alignment changes that leave data files unchanged. Preserve the waiting-worker policy.
 
-## QC plan (2026-12-30, measured on 3de835b; work in this order)
+## v1.1 QC results (2026-12-30)
+
+All six steps of the QC plan below are done and live. Commits: fcae9c5 (hidden numbers), 39c1737 (wave 17), 9a9d6aa (older tags), d1c90d8 (Psalms,
+wave 18), 69b98be (lexicon), cf10854 (grammar data and lint fixes). Left over, none of it blocking:
+
+- **Morphology.** 2,642 words still have no entry: mostly scan errors inside words (`ἑματισμόν`, `δλτβασυαθ`), rare names, and forms with several
+  parsings. They need a text check against Wong first. Safe forms go in `scripts/generate/lxx-reviewed-forms.json`, which survives regeneration.
+- **Older tags.** `tag_lint.py` flags were read for `010`-`014`, `027`, `036`-`038` and `041` only. The highest unread rates are in `015`, `025`, `017`, `024`,
+  `018` and `016`. Many flags are valid lists, so read each one before changing it.
+- **Older data errors.** `swete_verify.py` reports duplicate verse labels in `030` (3 verses) and one verse without morphology in `028`.
+- **Lexicon counts.** `public/wordstudy/greek-lexicon-v1-*.json` still has the word counts from before the text fixes (`npm run generate:lxx-crosswalk`).
+- Extracts in `.generate-cache` go stale when `generate:lxx` runs. Rerun `generate:lxx-syntax:extract` before counting anything from them.
+
+## QC plan (2026-12-30, measured on 3de835b; finished, kept for reference)
 
 1. **Hide stray numbers such as `(3)`.** They are the alternate verse numbers printed in Swete, 432 in 22 books (Sirach 248, 1 Esdras 46,
    Judith 47, Tobit 30; also `(??)` and empty `()`). Fix the display only: extend the local
@@ -265,7 +280,7 @@ Fix the 106 spacing-breathing words first, then decide on the other missing morp
 
 **Releases (user, 2026-12-30).** Steps 1-6 together are v1.1. Ship all of them before starting v1.2.
 
-**v1.2: LXX glosses that follow the morphology.** A large, separate task. The user wants a rough, mechanical rule set keyed on lexeme plus parsing,
+**v1.2: LXX glosses that follow the morphology.** **Status: started 2026-12-30.** Rules go in code beside `src/io/lxxGlosses.ts`; the glossary files stay as they are. A large, separate task. The user wants a rough, mechanical rule set keyed on lexeme plus parsing,
 for example a dative noun shows "in X". Generate it by code, with no per-word model calls. The user expects the app to be feature complete across
 Greek NT, LXX and Hebrew after this. Open points to settle at the start: a noun governed by a preposition must not repeat it (`ἐν` + dative should
 not read "in in X"), datives of persons usually read "to X", and an article or adjective in the same phrase should not carry the case word again.
