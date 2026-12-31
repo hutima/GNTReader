@@ -5,6 +5,7 @@ import { preloadLexicons } from '@/io/preloadLexicons';
 import { firstByLetter, initialGreekLetter, initialHebrewLetter } from '@/search/lexemes';
 import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
+import { ChunkedList } from './ChunkedList';
 import { GreekLexicon } from './GreekLexicon';
 import { useSheetDrag } from './useSheetDrag';
 
@@ -83,7 +84,10 @@ export function StrongsPanel() {
     openSearch({ strong: entry.strong });
   }
 
+  const revealRef = useRef<(index: number) => void>(() => {});
+
   function jumpToLetter(letter: string) {
+    revealRef.current(results.findIndex((e) => firsts.get(e) === letter));
     scrollRef.current
       ?.querySelector<HTMLElement>(`[data-letter="${CSS.escape(letter)}"]`)
       ?.scrollIntoView({ block: 'start' });
@@ -176,8 +180,11 @@ export function StrongsPanel() {
                 {!entries && !error && <div className="notice">Loading lexicon…</div>}
 
                 {entries && (
-                  <ul className="hit-list lexeme-list">
-                    {results.map((e) => (
+                  <ChunkedList
+                    items={results}
+                    scrollRef={scrollRef}
+                    revealRef={revealRef}
+                    renderRow={(e) => (
                       <li
                         key={`${e.language}${e.strong}`}
                         data-letter={browsing ? firsts.get(e) : undefined}
@@ -208,11 +215,12 @@ export function StrongsPanel() {
                           )}
                         </div>
                       </li>
-                    ))}
+                    )}
+                  >
                     {!browsing && results.length === 0 && (
                       <li className="notice">No matches.</li>
                     )}
-                  </ul>
+                  </ChunkedList>
                 )}
               </div>
             </div>

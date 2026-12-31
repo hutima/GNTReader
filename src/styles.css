@@ -1142,6 +1142,16 @@ button.hit:active {
   content-visibility: auto;
   contain-intrinsic-size: 44px;
 }
+/* A chunked list unmounts far rows itself and keeps the scroll position. */
+.chunked-list {
+  overflow-anchor: none;
+}
+.chunked-list > li {
+  content-visibility: visible;
+}
+.greek-lexicon-entry .hit-ref {
+  margin-inline-end: 0.5rem;
+}
 .check-label {
   display: inline-flex;
   align-items: center;

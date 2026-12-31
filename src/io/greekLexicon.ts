@@ -13,11 +13,12 @@ const lxx = z.tuple([
   z.string(), z.string(), z.enum(['matched', 'unmatched', 'ambiguous']), z.array(z.string()),
   z.record(z.tuple([z.number(), z.array(lxxRef)])),
 ]);
-const shard = z.record(z.tuple([z.string(), nt.nullable(), z.array(lxx)]));
+/** The full schema of a shard; the tests run it over the shipped files. */
+export const greekLexiconShard = z.record(z.tuple([z.string(), nt.nullable(), z.array(lxx)]));
 
 const kinds = ['shared', 'nt', 'lxx'] as const;
 export type GreekLexiconKind = (typeof kinds)[number];
-type GreekLexiconRow = z.infer<typeof shard>[string];
+type GreekLexiconRow = z.infer<typeof greekLexiconShard>[string];
 export interface GreekLexiconEntry {
   id: string;
   kind: GreekLexiconKind;
@@ -26,6 +27,16 @@ export interface GreekLexiconEntry {
   lxx: GreekLexiconRow[2];
   headwords: string[];
 }
+// Zod over 17,000 entries costs too much on a phone; loading checks only the shape.
+function readShard(data: unknown): Array<[string, GreekLexiconRow]> {
+  if (data && typeof data === 'object' && !Array.isArray(data)) {
+    const rows = Object.entries(data as Record<string, GreekLexiconRow>);
+    if (rows.every(([, row]) => Array.isArray(row) && typeof row[0] === 'string' &&
+      (row[1] === null || Array.isArray(row[1]?.[3])) &&
+      Array.isArray(row[2]) && row[2].every(item => typeof item?.[1] === 'string' && !!item[4]))) return rows;
+  }
+  throw new Error('Greek lexicon data is malformed');
+}
 let cache: Promise<GreekLexiconEntry[]> | undefined;
 
 export function loadGreekLexicon(): Promise<GreekLexiconEntry[]> {
@@ -33,7 +44,7 @@ export function loadGreekLexicon(): Promise<GreekLexiconEntry[]> {
   cache ??= Promise.all(kinds.map(async kind => {
     const response = await fetch(`${base}/wordstudy/greek-lexicon-v1-${kind}.json?rev=${revisions[kind]}`);
     if (!response.ok) throw new Error('Greek lexicon HTTP ' + response.status);
-    return Object.entries(shard.parse(await response.json())).map(([id, [lemma, nt, lxx]]) => ({
+    return readShard(await response.json()).map(([id, [lemma, nt, lxx]]) => ({
       id, kind, lemma, nt, lxx,
       headwords: [...new Set([lemma, ...lxx.map(([, head]) => head),
         ...(nt?.[3].map(sourceId => sourceId.slice(sourceId.indexOf('|') + 1)) ?? [])])],
@@ -126,12 +137,22 @@ export function findGntLxxMatches(entries: GreekLexiconEntry[], strong: string):
   return { entryId: entry.id, lemma: entry.lemma, status: 'matched', totalCount, works };
 }
 
+/** An entry's Strong's numbers: MACULA's, else the one TBESG gives. */
+export function entryStrongs({ nt }: Pick<GreekLexiconEntry, 'nt'>): string[] {
+  const macula = [...new Set(nt?.[3].map(sourceId => sourceId.split(':')[1] ?? '').filter(Boolean))];
+  if (macula.length || !nt?.[4]) return macula;
+  return [nt[4].replace(/^([GH])0+(?=\d)/u, '$1')];
+}
+
 export function searchGreekLexicon(entries: GreekLexiconEntry[], query: string, kind: GreekLexiconKind | 'all') {
   const folded = foldGreekSearch(query.trim());
   const accented = accentedGreekLemma(query);
+  // "G1009" or "1009" finds by Strong's number.
+  const number = /^g?0*(\d+[a-z]?)$/iu.exec(query.trim())?.[1]?.toUpperCase();
   return entries.flatMap(entry => {
     if (kind !== 'all' && kind !== entry.kind) return [];
     if (!folded) return [{ entry, rank: 1 }];
+    if (number) return entryStrongs(entry).includes(`G${number}`) ? [{ entry, rank: 1 }] : [];
     const rank = Math.max(...entry.headwords.map(headword => {
       const head = foldGreekSearch(headword);
       if (accentedGreekLemma(headword) === accented) return 3;
