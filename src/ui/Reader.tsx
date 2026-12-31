@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react
 import type { ReadingChapter, ReadingToken } from '@/domain/schema';
 import { bookInfo } from '@/io/books';
 import { isBsbSource } from '@/io/bsb';
+import { loadBsbInterlinear, type BsbInterlinear } from '@/io/bsbInterlinear';
 import { LXX_BOOKS } from '@/io/lxxBooks';
 import { loadChapter, prefetchAdjacent } from '@/io/sources';
 import { useAppStore } from '@/state/store';
@@ -44,7 +45,7 @@ const MAX_LOADED = WINDOW_RADIUS * 2 + 1; // visible chapter ± 2 → at most 5
 function verseVisualRect(verseEl: HTMLElement): { top: number; bottom: number } {
   let top = Infinity;
   let bottom = -Infinity;
-  verseEl.querySelectorAll<HTMLElement>('.token, .verse-num').forEach((el) => {
+  verseEl.querySelectorAll<HTMLElement>('.token, .bsb-pair, .verse-num').forEach((el) => {
     const r = el.getBoundingClientRect();
     if (r.width === 0 && r.height === 0) return;
     if (r.top < top) top = r.top;
@@ -61,6 +62,9 @@ export function Reader() {
   const { testament, edition, bookNum, chapter, targetVerse, displayMode, selectedToken } = useAppStore();
   const lxx = testament === 'ot' && edition === 'lxx';
   const mode = displayMode;
+  const interlinearOn = edition === 'bsb' && mode !== 'original';
+  const interlinearOnRef = useRef(interlinearOn);
+  const [interlinear, setInterlinear] = useState<{ testament: string; bookNum: number; data: BsbInterlinear | null }>();
   const selectToken = useAppStore((s) => s.selectToken);
   const clearTargetVerse = useAppStore((s) => s.clearTargetVerse);
   const syntaxHighlight = useAppStore((s) => s.syntaxHighlight);
@@ -226,6 +230,21 @@ export function Reader() {
     }
   }, []);
 
+  // BSB in Gloss mode: the original words, one file per book. The text stays plain if they cannot load.
+  useEffect(() => {
+    interlinearOnRef.current = interlinearOn;
+    if (!interlinearOn) return;
+    let cancelled = false;
+    const show = (data: BsbInterlinear | null) => {
+      if (!cancelled) setInterlinear({ testament, bookNum, data });
+    };
+    loadBsbInterlinear(testament, bookNum).then(show, () => show(null));
+    return () => { cancelled = true; };
+  }, [interlinearOn, testament, bookNum]);
+  const interlinearState = interlinearOn && interlinear?.testament === testament && interlinear.bookNum === bookNum
+    ? interlinear
+    : undefined;
+
   // Anchor load: navigation resets the range to the selected chapter.
   useEffect(() => {
     const mySeq = ++seq.current;
@@ -234,8 +253,10 @@ export function Reader() {
     anchorRef.current = null;
     setLoading(true);
     setError(null);
-    loadChapter(testament, bookNum, chapter, edition)
-      .then((ch) => {
+    // Wait for the interlinear too, so the first layout is already the tall one.
+    const words = interlinearOnRef.current ? loadBsbInterlinear(testament, bookNum).catch(() => null) : null;
+    Promise.all([loadChapter(testament, bookNum, chapter, edition), words])
+      .then(([ch]) => {
         if (cancelled || seq.current !== mySeq) return;
         setChapters([ch]);
         setLoading(false);
@@ -294,6 +315,25 @@ export function Reader() {
     },
     [testament, bookNum, maxChapter, captureAnchor, edition],
   );
+
+  /** Put the verse that was at the middle of the screen back there after a reflow (FL-008). */
+  const restoreMiddleVerse = useCallback(() => {
+    const scroller = scrollerRef.current;
+    const anchor = widthAnchorRef.current;
+    const el = anchor && document.getElementById(anchor.id);
+    if (!scroller || !anchor || !el) return;
+    const delta = widthRestoreDelta(
+      verseVisualRect(el), anchor.ratio, scroller.getBoundingClientRect().top, scroller.clientHeight,
+    );
+    scroller.scrollTop += delta;
+    // Mark this as an app-driven position so the next capture (and the
+    // 'scroll' event this write fires) don't flip the anchor to an adjacent
+    // verse in the shared-line overlap zone (FL-008).
+    compensatedScrollTopRef.current = scroller.scrollTop;
+  }, []);
+
+  // Original/Gloss changes every line's height: stay at the same verse.
+  useLayoutEffect(restoreMiddleVerse, [mode, interlinear, restoreMiddleVerse]);
 
   // Keep the anchored chapter visually fixed across prepends and trims.
   useLayoutEffect(() => {
@@ -386,25 +426,12 @@ export function Reader() {
       const prevWidth = lastWidthRef.current;
       lastWidthRef.current = newWidth;
       if (prevWidth == null || !widthChanged(prevWidth, newWidth)) return; // height-only change
-      const anchor = widthAnchorRef.current;
-      if (anchor) {
-        const el = document.getElementById(anchor.id);
-        if (el) {
-          const rect = verseVisualRect(el);
-          const scrollerRect = scroller.getBoundingClientRect();
-          const delta = widthRestoreDelta(rect, anchor.ratio, scrollerRect.top, scroller.clientHeight);
-          scroller.scrollTop += delta;
-          // Mark this as an app-driven position so the tail capture below (and
-          // the 'scroll' event this write fires) don't flip the anchor to an
-          // adjacent verse in the shared-line overlap zone (FL-008).
-          compensatedScrollTopRef.current = scroller.scrollTop;
-        }
-      }
+      restoreMiddleVerse();
       captureAll();
     });
     ro.observe(scroller);
     return () => ro.disconnect();
-  }, [captureAll]);
+  }, [captureAll, restoreMiddleVerse]);
 
   // Search/Strong's click-through: scroll the target verse into view.
   useEffect(() => {
@@ -474,6 +501,9 @@ export function Reader() {
           {error}
         </div>
       )}
+      {interlinearState?.data === null && (
+        <div className="notice" role="status">The original words could not be loaded. Showing the English text only.</div>
+      )}
       {loading && !chapters.length && <div className="notice">Loading…</div>}
       {chapters.length > 0 && (
         <>
@@ -515,6 +545,7 @@ export function Reader() {
                         atChapterStart={index === 0}
                         lxxBrackets={lxxBrackets}
                         startsInBracket={startsInBracket}
+                        bsbPairs={interlinearState?.data?.chapters[v.chapter]?.[v.verse]}
                         mode={mode}
                         selectedId={selectedToken?.id ?? null}
                         selectedClauseId={selectedClauseId}

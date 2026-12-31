@@ -327,7 +327,12 @@ generator uses last and marks `medium`. Do not put them in `lxx-reviewed-forms.j
 - **Low-confidence words (step 2), started.** The 2,802 of 5,261 that are not names are parsed per occurrence by two independent workers in
   `.generate-cache/lxx-syntax/qc-tools/v122/low/` (`brief.md`, `in0`-`in10.tsv`, answers `aN`/`bN.tsv`). `mergelow.py 0,1,2 --write` puts what both agree on in
   `scripts/generate/lxx-low-parses.json`; the generator uses it only in place of a `low` entry. Then regenerate and compare as above.
-  Batches 0-5 are applied: 1,101 confirmed, 371 corrected, 58 left low (skipped, read differently, or a lemma new to the data). A sample of 24 corrections read by the lead was right.
+  All 11 batches are applied: 1,963 confirmed, 706 corrected, 133 left low (skipped, read differently, or a lemma new to the data). The 48 corrections sampled by the lead read correctly.
+  The 2,459 low-confidence names were not checked.
+
+**BSB reverse interlinear (user request, 2026-12-30), done.** English edition, Gloss mode. `scripts/generate/bsb_interlinear.py` writes `public/bsb-interlinear/CODE.json` from the
+publisher's table (`.generate-cache/bsb/bsb_tables.tsv` on this Mac; see `docs/data-sources-and-licenses.md`). Its English was compared with the BSB text the app shows in 127 chapters from all 66 books:
+3,049 verses, no differences. Words cannot be tapped yet; that needs a link from the table's words to the MACULA words, as in `poetry.py`.
 
 **Stretch goal, not required: use the LXX in `hutima/ScriptureDiagrammer`.** That app imports nested MACULA Lowfat trees (`src/io/lowfat.ts`: word groups with heads and rules).
 The LXX tags are flat, one clause and one role per word. Missing are phrase heads (which noun an adjective, article or genitive belongs to), prepositional phrases as units, and

@@ -5,7 +5,9 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
-- 1,472 LXX words with a doubtful parsing were parsed again in context: 1,101 confirmed, 371 corrected (most had no parsing at all). Same method and same limits as the entry below.
+- The English (BSB) edition has the Original / Gloss switch. Gloss shows a reverse interlinear: each English phrase with its Greek or Hebrew word below, and a dash for words the BSB leaves untranslated. The alignment is Berean's own (public domain), about 200 KB per book, loaded when needed and kept for offline use.
+- Switching between Original and Gloss keeps your place in every edition.
+- 2,669 LXX words with a doubtful parsing were parsed again in context: 1,963 confirmed, 706 corrected (most had no parsing at all). Same method and same limits as the entry below.
 - 2,060 more LXX words have grammar data, mostly names and unusual spellings that match the printed text. Two model runs parsed each form independently and had to agree; no person has checked them, so they show as provisional. No other word changed.
 - The LXX text files hold the corrected text (v1.2.1): 19,839 corrections, 24 restored verses, 2 renumbered verses and the chapter openings are saved in `public/lxx/*.xml` instead of being applied on every load. No word, parsing or tag changed. The app is about 1.2 MB smaller, and it no longer falls back to the uncorrected scan on GitHub. `scripts/generate/lxx-scan-corrections.json` lists every difference from the scan.
 - The book and chapter selector is a full-screen page with a fixed header and a Close button, instead of a bottom sheet (v1.2.1).

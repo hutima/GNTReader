@@ -1,6 +1,7 @@
 import { Fragment, memo, type ReactNode } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { isBsbSource } from '@/io/bsb';
+import type { BsbPair } from '@/io/bsbInterlinear';
 import { LXX_SOURCE } from '@/io/lxxBooks';
 import { lxxContextTokens } from '@/io/lxxContextGlosses';
 import { lxxMorphGlosses } from '@/io/lxxMorphGloss';
@@ -70,11 +71,30 @@ function splitVerseLines(tokens: ReadingToken[]) {
   return lines;
 }
 
+/** Each English phrase over the Greek or Hebrew it translates, in English order. */
+function BsbInterlinearText({ pairs, hebrew }: { pairs: BsbPair[]; hebrew: boolean }) {
+  return (
+    <span className="bsb-text">
+      {pairs.map(([english, original], index) => (
+        <Fragment key={index}>
+          <span className={`token-stack bsb-pair${english ? '' : ' untranslated'}`}>
+            <span>{english}</span>
+            <span className={`under ${hebrew ? 'hbo' : 'grc'}`} lang={hebrew ? 'he' : 'el'}>{original}</span>
+          </span>
+          {english && ' '}
+        </Fragment>
+      ))}
+    </span>
+  );
+}
+
 interface Props {
   verse: ReadingVerse;
   atChapterStart?: boolean;
   lxxBrackets?: boolean;
   startsInBracket?: boolean;
+  /** BSB in Gloss mode: English phrases with their original words (reverse interlinear). */
+  bsbPairs?: BsbPair[];
   mode: DisplayMode;
   selectedId: string | null;
   /** Clause id of the selected token; its clause-mates are highlighted. */
@@ -114,6 +134,7 @@ export const VerseView = memo(function VerseView({
   atChapterStart,
   lxxBrackets = false,
   startsInBracket = false,
+  bsbPairs,
   mode,
   selectedId,
   selectedClauseId,
@@ -132,7 +153,8 @@ export const VerseView = memo(function VerseView({
         <span className="verse" id={`v-${verse.chapter}-${label}`} dir="ltr" lang="en">
           {heading && <span className="bsb-heading">{heading}</span>}
           <sup className="verse-num">{label}</sup>
-          <span className="bsb-text">{text}</span>{' '}
+          {bsbPairs ? <BsbInterlinearText pairs={bsbPairs} hebrew={verse.language === 'hbo'} />
+            : <span className="bsb-text">{text}</span>}{' '}
         </span>
       );
     }

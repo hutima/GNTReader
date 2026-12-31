@@ -121,22 +121,20 @@ export default function App() {
         {lxx && <span className="ot-edition-label">Swete</span>}
         {bsb && <span className="ot-edition-label">BSB</span>}
         <div className="header-spacer" />
-        {!bsb && (
-          <div className="segmented compact" role="tablist" aria-label="Display mode">
-            {MODES.map((m) => (
-              <button
-                key={m.id}
-                type="button"
-                role="tab"
-                aria-selected={displayMode === m.id}
-                className={displayMode === m.id ? 'on' : ''}
-                onClick={() => setDisplayMode(m.id)}
-              >
-                {m.label}
-              </button>
-            ))}
-          </div>
-        )}
+        <div className="segmented compact" role="tablist" aria-label="Display mode">
+          {MODES.map((m) => (
+            <button
+              key={m.id}
+              type="button"
+              role="tab"
+              aria-selected={displayMode === m.id}
+              className={displayMode === m.id ? 'on' : ''}
+              onClick={() => setDisplayMode(m.id)}
+            >
+              {m.label}
+            </button>
+          ))}
+        </div>
       </div>
 
       <div className="content">
