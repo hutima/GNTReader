@@ -9,6 +9,7 @@ import { lxxWordParts } from '@/io/lxxMorphology';
 import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
 import hebrewPoetryLayout from './ot-poetry.json';
+import { BsbInterlinearText } from './BsbInterlinearText';
 import { TokenSpan } from './TokenSpan';
 import { stripLxxEditorialMarks, stripLxxEditorialText } from './lxxEditorial';
 import { roleClass } from './syntax';
@@ -72,22 +73,6 @@ function splitVerseLines(tokens: ReadingToken[]) {
 }
 
 /** Each English phrase over the Greek or Hebrew it translates, in English order. */
-function BsbInterlinearText({ pairs, hebrew }: { pairs: BsbPair[]; hebrew: boolean }) {
-  return (
-    <span className="bsb-text">
-      {pairs.map(([english, original], index) => (
-        <Fragment key={index}>
-          <span className={`token-stack bsb-pair${english ? '' : ' untranslated'}`}>
-            <span>{english}</span>
-            <span className={`under ${hebrew ? 'hbo' : 'grc'}`} lang={hebrew ? 'he' : 'el'}>{original}</span>
-          </span>
-          {english && ' '}
-        </Fragment>
-      ))}
-    </span>
-  );
-}
-
 interface Props {
   verse: ReadingVerse;
   atChapterStart?: boolean;
@@ -153,7 +138,7 @@ export const VerseView = memo(function VerseView({
         <span className="verse" id={`v-${verse.chapter}-${label}`} dir="ltr" lang="en">
           {heading && <span className="bsb-heading">{heading}</span>}
           <sup className="verse-num">{label}</sup>
-          {bsbPairs ? <BsbInterlinearText pairs={bsbPairs} hebrew={verse.language === 'hbo'} />
+          {bsbPairs ? <BsbInterlinearText pairs={bsbPairs} verse={verse} selectedId={selectedId} onSelect={onSelect} />
             : <span className="bsb-text">{text}</span>}{' '}
         </span>
       );

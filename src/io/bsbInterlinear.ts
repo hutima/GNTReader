@@ -8,9 +8,10 @@ import { bsbBookCode } from './bsb';
  * translation tables by scripts/generate/bsb_interlinear.py. An empty English
  * text is a word the BSB leaves untranslated.
  */
-const PairSchema = z.tuple([z.string(), z.string()]);
+/** [english, "original words", place of each word in the original verse, counted from 1] */
+const PairSchema = z.tuple([z.string(), z.string()]).rest(z.number().int().positive());
 const BsbInterlinearSchema = z.object({
-  version: z.literal(1),
+  version: z.literal(2),
   book: z.string(),
   chapters: z.record(z.string(), z.record(z.string(), z.array(PairSchema))),
 });
@@ -27,7 +28,7 @@ export function loadBsbInterlinear(testament: Testament, bookNum: number): Promi
   if (hit) return hit;
   const base = (import.meta as { env?: { BASE_URL?: string } }).env?.BASE_URL ?? '/';
   const load = (async () => {
-    const res = await fetch(`${base.endsWith('/') ? base : `${base}/`}bsb-interlinear/${code}.json?v=1`);
+    const res = await fetch(`${base.endsWith('/') ? base : `${base}/`}bsb-interlinear/${code}.json?v=2`);
     if (!res.ok) throw new Error(`Could not load the ${code} interlinear (HTTP ${res.status}).`);
     const data = BsbInterlinearSchema.parse(await res.json());
     if (data.book !== code) throw new Error(`Expected the ${code} interlinear, got ${data.book}.`);

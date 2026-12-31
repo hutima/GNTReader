@@ -2,7 +2,8 @@
 
 Usage: python3 scripts/generate/bsb_interlinear.py bsb_tables.tsv public/bsb-interlinear
 Input: the publisher's BSB Translation Tables (docs/data-sources-and-licenses.md). Writes one file per book:
-{"version":1,"book":"JHN","chapters":{"1":{"1":[["In","Ἐν"],["the beginning","ἀρχῇ"],...]}}}
+{"version":2,"book":"JHN","chapters":{"1":{"1":[["In","Ἐν",1],["the beginning","ἀρχῇ",2],...]}}}
+The numbers are the places of the words in the original verse; the app uses them to find a tapped word.
 
 Table markers in the English column: `-` is an untranslated word and `. . .` a word whose sense is carried by
 another phrase; both keep their original word and get an empty English text. `vvv` is a word translated
@@ -44,17 +45,25 @@ def english(row):
 def original(row):
     # Drop the open/closed paragraph marks that BSB appends after a Hebrew verse, and the paseq.
     word = re.sub(r"(?<=[׃־\s])[פסש]$|׀", "", (row[ORIGINAL] or "").strip())
-    return re.sub(r"\s+", " ", word).strip()
+    return re.sub(r"\s+", "\u00a0", word.strip())  # a space would read as two words
 
 
 def verse_pairs(rows):
+    in_order = sorted((row for row in rows if original(row)), key=lambda row: float(
+        row["Greek Sort"] if row["Language"] == "Greek" else row["Heb Sort"]))
+    place = {id(row): index for index, row in enumerate(in_order, 1)}
+
+    def joined(parts):
+        parts = [row for row in parts if original(row)]
+        return [" ".join(map(original, parts)), *(place[id(row)] for row in parts)]
+
     pairs, held, opening = [], [], ""
     for row in rows:
         word, marker = original(row), (row[ENGLISH] or "").strip()
         bracket = "(" if re.fullmatch(r"\(\s*vvv", marker) else ""
         marker = "vvv" if bracket else marker
         if marker not in ("vvv", "-", ". . .", ""):
-            pairs.append([opening + english(row), " ".join([*held, word]).strip()])
+            pairs.append([opening + english(row), *joined([*held, row])])
             held, opening = [], ""
             continue
         # A quotation can open or a sentence can end on a word without English of its own:
@@ -67,15 +76,16 @@ def verse_pairs(rows):
                 raise ValueError(f"Nothing for the punctuation to follow: {row}")
             spoken[0] += closing
         if marker != "vvv":
-            pairs.append(["", word])
+            pairs.append(["", *joined([row])])
         elif word in JOINED_BACK and closing:
-            pairs[-1][1] = " ".join([pairs[-1][1], *held, word])
+            word, *places = joined([*held, row])
+            pairs[-1][1:] = [f"{pairs[-1][1]} {word}", *pairs[-1][2:], *places]
             held = []
         else:
-            held.append(word)
+            held.append(row)
     if opening:
         raise ValueError(f"Quotation opens on no phrase: {rows[0]['VerseId']}")
-    pairs.extend(["", word] for word in held)
+    pairs.extend(["", *joined([row])] for row in held)
     return pairs
 
 
@@ -101,5 +111,5 @@ if __name__ == "__main__":
         raise SystemExit(f"Expected 66 books, found {len(books)}")
     target.mkdir(parents=True, exist_ok=True)
     for code, chapters in books.items():
-        data = {"version": 1, "book": code, "chapters": chapters}
+        data = {"version": 2, "book": code, "chapters": chapters}
         (target / f"{code}.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n")

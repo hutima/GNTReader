@@ -145,12 +145,16 @@ button {
   font-family: inherit;
 }
 /* Reverse interlinear: an English phrase over its Greek or Hebrew. */
-.bsb-pair {
+/* Two classes, to win over .token's margin and padding. */
+.token.bsb-pair {
   max-width: 100%;
   line-height: 1.4;
-  margin-block-end: 0.5em;
+  margin: 0 0 0.5em;
   padding-inline: 0.12em; /* sets phrases apart from the words inside them */
   text-align: center;
+}
+.token.bsb-pair[aria-busy='true'] {
+  opacity: 0.6;
 }
 .bsb-text .bsb-pair .under {
   font-size: 0.8em;
