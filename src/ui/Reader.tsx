@@ -238,7 +238,7 @@ export function Reader() {
     if (!interlinearOn) return;
     let cancelled = false;
     const show = (data: BsbInterlinear | null) => {
-      if (!cancelled) setInterlinear({ testament, bookNum, data });
+      if (!cancelled) setInterlinear((old) => (old?.testament === testament && old.bookNum === bookNum && old.data === data ? old : { testament, bookNum, data }));
     };
     loadBsbInterlinear(testament, bookNum).then(show, () => show(null));
     return () => { cancelled = true; };
@@ -258,8 +258,12 @@ export function Reader() {
     // Wait for the interlinear too, so the first layout is already the tall one.
     const words = interlinearOnRef.current ? loadBsbInterlinear(testament, bookNum).catch(() => null) : null;
     Promise.all([loadChapter(testament, bookNum, chapter, edition), words])
-      .then(([ch]) => {
+      .then(([ch, data]) => {
         if (cancelled || seq.current !== mySeq) return;
+        // A verse number of the last book must not place this one: it opens at its top, words included.
+        widthAnchorRef.current = null;
+        scrollerRef.current?.scrollTo({ top: 0 });
+        if (words) setInterlinear({ testament, bookNum, data });
         setChapters([ch]);
         setLoading(false);
         prefetchAdjacent(testament, bookNum, chapter, edition);

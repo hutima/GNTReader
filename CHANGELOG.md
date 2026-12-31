@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- English books open at their first verse in Gloss mode. They could open further down when another English book had been open before.
 - English for the books only the Greek Old Testament has, listed as "Greek only books" between the testaments: the World English Bible Updated for 16 of them, and a machine translation with a floating warning for Tobit (Sinaiticus), Odes, Psalms of Solomon and the Old Greek of Daniel, Susanna and Bel.
   Greek and English switch at the same chapter. The machine translations have the word-by-word Gloss view; the other books show plain English there for now.
 - Daniel and Bel in Theodotion's version are complete: Daniel 12:5–13 and Bel 37–42 were missing from the digital edition and are read from the printed page.

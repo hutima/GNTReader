@@ -111,7 +111,32 @@ def web(work):
         head = '' if (code, c, v) in seen else heads[code, c, v]; seen.add((code, c, v))
         old = out[at[0]].get(at[1])
         out[at[0]][at[1]] = [f'{old[0]} {piece}', old[1]] if old else [piece, head]
-    return {'chapters': [{'label': c, 'verses': [[v, t] + ([h] if h else []) for v, (t, h) in vs.items()]} for c, vs in out.items()]}
+    chapters = [{'label': c, 'verses': [[v, t] + ([h] if h else []) for v, (t, h) in vs.items()]} for c, vs in out.items()]
+    linked = links(work, out)
+    for ch in chapters:
+        if ch['label'] in linked: ch['pairs'] = linked[ch['label']]
+    return {'chapters': chapters}
+
+
+def links(work, out):
+    """{chapter: [[verse, phrases]]} from .generate-cache/english/link, only when every part of the book is there."""
+    parts = sorted(Path('.generate-cache/english/todo').glob(f'{work}-*.txt'))
+    files = [Path('.generate-cache/english/link') / p.name for p in parts]
+    if not parts or not all(f.exists() for f in files): return {}
+    greek, found = swete(work), {}
+    for f in files:
+        for line in f.read_text(encoding='utf-8').splitlines():
+            if not line.strip(): continue
+            ref, text = line.split('\t'); refs = [tuple(r.rpartition(':')[::2]) for r in ref.split('+')]
+            words = [w['surface'] for r in refs for _, w in sorted(greek[r].items())]; pairs = []
+            for x in text.split('|'):
+                eng, nums = re.fullmatch(r'(.*)\{([\d,]+)\}', x).groups(); nums = [int(n) for n in nums.split(',')]
+                pairs.append([eng.strip(), ' '.join(words[n - 1] for n in nums), *nums])
+            assert sorted(p for x in pairs for p in x[2:]) == list(range(1, len(words) + 1)), (work, ref)
+            assert ' '.join(x[0] for x in pairs if x[0]) == out[refs[0][0]][refs[0][1]][0], (work, ref)
+            found.setdefault(refs[0][0], []).append([refs[0][1], pairs])
+    assert sum(map(len, found.values())) == sum(map(len, out.values())), work
+    return found
 
 
 def machine(work):
@@ -149,6 +174,6 @@ elif __name__ == '__main__':
         data = psalm151() if work == '151' else machine(work) if work in MACHINE else web(work)
         data = {'version': 1, 'source': 'machine' if work in MACHINE else 'web', **data}
         (OUT / f'{work}.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
-        print(work, data['source'], sum(len(c.get('verses') or c['pairs']) for c in data['chapters']), 'verses', (OUT / f'{work}.json').stat().st_size // 1024, 'KB')
+        print(work, data['source'], sum(len(c.get('verses') or c['pairs']) for c in data['chapters']), 'verses', 'linked' if 'pairs' in data['chapters'][0] else '', (OUT / f'{work}.json').stat().st_size // 1024, 'KB')
     digest = hashlib.sha256(b''.join(p.read_bytes() for p in sorted(OUT.glob('*.json')))).hexdigest()[:12]
     Path('src/io/englishLxxRevision.json').write_text(json.dumps(digest) + '\n')
