@@ -330,7 +330,8 @@ generator uses last and marks `medium`. Do not put them in `lxx-reviewed-forms.j
   `.generate-cache/lxx-syntax/qc-tools/v122/low/` (`brief.md`, `in0`-`in10.tsv`, answers `aN`/`bN.tsv`). `mergelow.py 0,1,2 --write` puts what both agree on in
   `scripts/generate/lxx-low-parses.json`; the generator uses it only in place of a `low` entry. Then regenerate and compare as above.
   All 11 batches are applied: 1,963 confirmed, 706 corrected, 133 left low (skipped, read differently, or a lemma new to the data). The 48 corrections sampled by the lead read correctly.
-  The 2,459 low-confidence names were not checked.
+  The low-confidence names are done too, by printed form (1,249 forms, 2,459 places; `names/` beside `low/`: `build.py`, `brief.md`, `mergenames.py`). 2,287 places changed, only low-confidence names. An
+  indeclinable name takes its own form as lemma; an accented spelling already in the data is reused. Left low: 24 letter names in Lamentations, 12 forms the lead dropped, and those skipped or read differently.
 
 **Tag warnings (step 3), worst six books done.** `015`-`018`, `024` and `025`: 718 flagged sentences, 71 plain name lists skipped, 647 read by one worker each and every change read by the lead. 253 changed (669 words with
 another role). Remaining flags there were read and are lists, headings or defensible. Left alone on purpose: the article before a verbal participle (the corpus tags it either way). Tools and answers:
@@ -345,6 +346,13 @@ publisher's table (`.generate-cache/bsb/bsb_tables.tsv` on this Mac; see `docs/d
 3,049 verses, no differences. Tapping a phrase opens its word: the file gives each word's place in the original verse, and `src/io/bsbWordMatch.ts` aligns that verse with the
 chapter the app loads, so no MACULA Hebrew download is needed to generate it. Sampled: 16,346 NT words 99.5% found, 11,358 Hebrew words 99.96%. Browser tests of chapters other than John 1 and Genesis 1 need the
 service worker blocked and `/gnt/` and `/ot/` answered with 404, because the local preview answers missing files with the app page.
+
+**Panel pulldown (user request), done.** Sheets drag by their whole top strip (`DRAG_ZONE` in `useSheetDrag.ts`), tested with real touch events on all four sheets.
+
+**English chapter counts, done.** `bookInfo(…, 'bsb')`: Joel has 3 chapters and Malachi 4. The book picker still opens the original-language edition when it is used from English; ask the user before changing that.
+
+**Next.** (a) The three duplicate Ecclesiastes labels (step 4 above). (b) The 668 unread list-like tag flags. (c) The Ruth and Jonah trial for ScriptureDiagrammer below. One round of two agents reading about 1,250 lines each used about 7% of the
+five-hour limit.
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
