@@ -294,6 +294,23 @@ Facts for item C, checked 2026-12-30:
 - **Release:** bump `CORPUS_CACHE` in `src/sw.ts` (now `corpus-v52`). File digests in the URLs change by themselves. The `lxx-corrections` chunk rule in `vite.config.ts` goes.
 - **Helpers (this Mac only):** `corr.ts` counts corrections and `mg.ts` / `mgall.ts` print glosses, in `.generate-cache/lxx-syntax/qc-tools/`; run them with `npx vite-node`.
 
+## After v1.2.1: refine tags, morphology and glosses (user, 2026-12-30)
+
+Start only when all three v1.2.1 items are live. Use spare tokens, but only **up to 75% of the five-hour limit**: at 75% save state and stop. The allowance to pass
+75% covers the three v1.2.1 items only. Work on the cheapest, surest gains first, in small batches, each checked, committed and pushed:
+
+1. **Words without morphology or a gloss.** 2,642 words, most in `001`, `008`, `014`, `004` and `012`. Many are scan errors: compare the verse with Wong and Jasinski, correct the
+   XML in `public/lxx/`, then add safe forms to `scripts/generate/lxx-reviewed-forms.json`. Leave forms with several possible parsings unless the sentence settles them.
+2. **Low-confidence morphology.** 5,261 words are marked low confidence. Confirm or correct the frequent forms first.
+3. **Syntax tags.** Read the unread `tag_lint.py` flags, worst books first: `015`, `025`, `017`, `024`, `018`, `016`. Many are valid; read before changing. Fix single sentences with
+   `settag.py` or `splitclause.py`. 65,757 words have no clause or role; most are connecting words left untagged on purpose, so check only content words among them.
+4. **Old data errors.** Duplicate verse labels in `030`, one verse without morphology in `028`, and stale lexicon counts (`npm run generate:lxx-crosswalk`).
+
+**Stretch goal, not required: use the LXX in `hutima/ScriptureDiagrammer`.** That app imports nested MACULA Lowfat trees (`src/io/lowfat.ts`: word groups with heads and rules).
+The LXX tags are flat, one clause and one role per word. Missing are phrase heads (which noun an adjective, article or genitive belongs to), prepositional phrases as units, and
+how clauses nest. The cheap first step is a script, without model calls, that builds phrases from case agreement and prepositions and links clauses by conjunctions and relatives.
+Try it on Ruth and Jonah, measure it by hand on about 50 sentences, and report the accuracy before going further. Do not change ScriptureDiagrammer without asking.
+
 ## v1.1 QC results (2026-12-30)
 
 All six steps of the QC plan below are done and live. Commits: fcae9c5 (hidden numbers), 39c1737 (wave 17), 9a9d6aa (older tags), d1c90d8 (Psalms,
