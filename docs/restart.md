@@ -370,7 +370,38 @@ the commonest LXX gloss, then the NT gloss; exceptions by hand in `scripts/gener
 lead read every change: 148 sentences changed, 324 words in 150 verses have another role, nothing outside them. The 43 left are mostly wrong parsings with right tags (ὄψει as a verb, ὄφελον):
 `.generate-cache/lxx-syntax/qc-tools/v122/morph-questions.txt`; 30 doubtful lemmas are in `lemma-questions.json` beside it.
 
-**Next.** (a) The 43 parsings and 30 lemmas above. (b) Then the weakest part of the diagram trees, how clauses are linked: measure it by relation and conjunction, improve `build.py`, and score it again on texts it was not tuned on. (c) Diagram trees: open the trial export in a local copy of ScriptureDiagrammer, only with the user's go-ahead. (d) 649 words without a grammar entry need a person or a better witness.
+**Parsings and dictionary forms (2026-12-31), done (6b74633).** Of the 43 parsings and 30 forms listed above, plus the same errors found elsewhere: 186 words corrected in `scripts/generate/lxx-corrections/`, 88 of them names filed
+under a common word or the reverse (frankincense as Lebanon); six sentences retagged. Judged from the verse and the spellings in the corpus; Wong, Jasinski and other editions were not consulted. Open: Sirach 50:8 `λιβάνου`
+(Lebanon or frankincense), 1 Kingdoms 23:15 and 23:19 `καινῇ`. `κατασυριεῖ` as `κατασύρω` (Daniel OG 11:26) is the least certain correction.
+
+**Dictionary merges (user request, 2026-12-31), done (929dc19, 42589e2).** 15,933 rows are now 15,792. `SAME` in `src/io/greekHeadwords.ts` lists the reviewed pairs: capitals, ει/ι, doubled letters, and 16 names with two Greek
+spellings (Σαδούχ is Zadok). "NT identity unresolved" shows only when the row has no NT word. Kept apart on purpose: Abram and Abraham, Sarai and Sarah, names that only look alike. Name variants were compared with NT names only;
+LXX names that vary among themselves (Ἁσώρ, Ἁσόρ) were not reviewed.
+
+**Clause linking (2026-12-31), done.** `trees/clause.py` scores it by type. Verbs on the right head, measured against MACULA's Greek NT trees:
+
+| Text | Before | After | Without the mark before a quotation, as in Swete |
+|---|---|---|---|
+| Matthew, Mark, Luke, Acts (tuning) | 83.6% | 85.3% | 82.6% to 85.0% |
+| John (scored only) | 82.1% | 82.9% | 81.5% to 82.8% |
+| Romans, 1 Corinthians, Ephesians, James, 1 Peter, 1 John (scored only) | 74.8% | 76.5% | 74.6% to 76.3% |
+
+All words: 89.8% to 90.2%, 90.4% to 90.7% and 84.7% to 85.2%. New random LXX sentences, judged once by the lead, not by a person:
+
+| Book | Clause links right | Other links right |
+|---|---|---|
+| 1 Kingdoms | 39 of 44 (89%) | 245 of 250 (98%) |
+| Ezekiel | 28 of 34 (82%) | 271 of 274 (99%) |
+| Psalms | 32 of 36 (89%) | 206 of 212 (97%) |
+
+After that a rule for "because A, therefore B" (`ἀνθ᾽ ὧν … διὰ τοῦτο`) was added; it changes 14 LXX sentences, all read: 13 right, Ezekiel 13:8 (no verb in the main clause) still wrong. More rules of this kind gained less than 0.1 points each. What is left is mostly MACULA's own conventions
+(verbs without a connective), wrong tags, and "those who say, The Lord says". All 38,404 sentences give one valid tree; the export was rewritten and read back.
+
+**English for the books the BSB lacks (user request, 2026-12-31): researched, nothing added.** Best candidate: World English Bible with Deuterocanon (eBible.org, public domain; altered text may not carry the name). Greek Esther fits Swete
+better in Brenton. eBible's Brenton appears to print the KJV text in its Apocrypha (Tobit 3 compared). Nothing free was found for the Old Greek of Daniel, Susanna and Bel, or for Tobit in Sinaiticus; Psalms of Solomon would need Gray
+1913. Sirach 30-36, Greek Esther and Susanna need a verse map. Needs the user's decision: a download, and a change to ADR-0001, which allows only the BSB and ASV.
+
+**Next.** (a) The user's decision on the English deuterocanon. (b) Diagram trees: open the trial export in a local copy of ScriptureDiagrammer, only with the user's go-ahead. (c) LXX-only name variants in the dictionary. (d) 649 words without a grammar entry need a person or a better witness.
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
