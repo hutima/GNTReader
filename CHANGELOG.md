@@ -11,7 +11,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 - 783 more verses of the Greek Old Testament are set as poetry, mostly in Isaiah, Jeremiah, Ezekiel and the smaller Prophets, where the BSB sets poetry and Swete prints prose. The line cuts are automatic.
 
-- The Swete syntax trees are also published as one compact file per book (`lxx-trees/`, 14.5 MB), with glosses and Strong's numbers, for ScriptureDiagrammer. They will replace `lxx-lowfat/`.
+- The Swete syntax trees are also published as one compact file per book (`lxx-trees/`, 14.5 MB), with glosses and Strong's numbers, for ScriptureDiagrammer. They replace the 95 MB of trial files in `lxx-lowfat/`, which are removed.
 
 - Greek Psalms: the title of a psalm is set apart from its first line, also where Swete counts it as a verse or prints both in one verse, and 121 stanza gaps are shown, after a διάψαλμα or where the World English Bible leaves one.
 
@@ -19,7 +19,6 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 - In the English BSB, a footnote or a quotation mark inside a poetry line no longer cuts the line in two (Matthew 4:4, Luke 1:78). A phrase that runs over a whole line leaves no empty line in Gloss mode. Offline after an update, BSB chapters saved by an older version are still shown.
 
-- ScriptureDiagrammer can discover experimental Swete syntax through `lxx-lowfat/index.json` and load one chapter at a time. The 57 works use machine-generated trees that have not had full editorial review.
 
 - The World English Bible books retain the publisher’s poetry lines, indents and stanza gaps in both English views.
 
