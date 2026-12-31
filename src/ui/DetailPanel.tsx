@@ -1,4 +1,5 @@
 import { BRENTON_SOURCE_URL, OPEN_LXX_SOURCE_URL } from '@/io/lxxContextGlosses';
+import { hebrewLoan } from '@/io/lxxHebrewLoans';
 import { LXX_SOURCE } from '@/io/lxxBooks';
 import { useEffect, useState } from 'react';
 import {
@@ -22,6 +23,7 @@ import { humanizeClauseRule, roleClass, roleLabel } from './syntax';
 import { lexemeKey, parseKey } from './vocab';
 import { GntLxxSection } from './GntLxxSection';
 import { LxxNtSection } from './LxxNtSection';
+import { HebrewLoan } from './HebrewLoan';
 import { LxxWordStudySection } from './LxxWordStudySection';
 import { WordStudySection } from './WordStudySection';
 
@@ -112,6 +114,8 @@ export function DetailPanel() {
   const lxxKey = token.lemma && token.pos ? greekLexicalKey(token.lemma, token.pos) : undefined;
   const glossSource = lxxKey ? lxxGlossSource(lxxKey) : undefined;
 
+  const loan = isLxx && lxxKey ? hebrewLoan(lxxKey) : undefined;
+
   const lexKey = lexemeKey(token);
   const pKey = parseKey(token);
   const lexKnown = lexKey != null && knownLexemes.has(lexKey);
@@ -187,6 +191,12 @@ export function DetailPanel() {
           <div className="row">
             <dt>Best-guess gloss</dt>
             <dd>{provisionalGloss} <span className="definition-source">— provisional (unverified)</span></dd>
+          </div>
+        )}
+        {loan && (
+          <div className="row">
+            <dt>From Hebrew</dt>
+            <dd><HebrewLoan number={loan} onOpen={openStrongs} /></dd>
           </div>
         )}
         {definition && (

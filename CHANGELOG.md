@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Hebrew words that the LXX writes in Greek letters have a meaning and link to their Hebrew Strong's entry, and back: `ἁβαρκηνείν` (Judges 8:7) is H1303, "brier". 112 words; 86 of them had only a transliteration. Peoples left in Greek form read as in English ("Jewish", "Sidonian"). Read by a model in the verse; no person has checked them.
 - The dictionary joins 16 more names that Greek spells in two ways: `Σαδούχ` and `Σαδδούκ` are Zadok (`Σαδώκ`), `Βαιθλέεμ` is `Βηθλέεμ`, `Ἰωσαφάθ` is `Ἰωσαφάτ`. The entry still lists each spelling with its places.
 - An LXX word that shares its dictionary entry with an NT word no longer says "NT identity unresolved".
 - The dictionary joins 125 more rows: spellings that differ only in a capital (`σαβαώθ`, `Σαβαώθ`), in ει and ι (`Σειών`, `Σιών`) or in a doubled letter, and LXX words that stood apart from a word with several Strong's numbers (`ἅγιος`). Two Strong's numbers are still two rows.

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ReadingLanguage } from '@/domain/schema';
 import { loadStrongs, searchStrongs, type StrongsEntry } from '@/io/strongs';
+import { lxxLoansOf } from '@/io/lxxHebrewLoans';
 import { preloadLexicons } from '@/io/preloadLexicons';
 import { firstByLetter, initialGreekLetter, initialHebrewLetter } from '@/search/lexemes';
 import { useAppStore } from '@/state/store';
@@ -38,6 +39,7 @@ export function StrongsPanel() {
   });
   const [combined, setCombined] = useState(false);
   const [query, setQuery] = useState(initialQuery);
+  const [greekQuery, setGreekQuery] = useState('');
   const [entries, setEntries] = useState<StrongsEntry[] | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -93,12 +95,24 @@ export function StrongsPanel() {
       ?.scrollIntoView({ block: 'start' });
   }
 
+  // Between an LXX word written from Hebrew and its Hebrew entry, both ways.
+  function showHebrew(number: string) {
+    setCombined(false);
+    setLanguage('hbo');
+    setQuery(number);
+  }
+
+  function showGreek(lemma: string) {
+    setGreekQuery(lemma);
+    setCombined(true);
+  }
+
   const lexiconSwitch = (
     <div className="segmented" role="group" aria-label="Lexicon">
       <button type="button" aria-pressed={!combined} className={!combined ? 'on' : ''}
         onClick={() => setCombined(false)}>Strong’s</button>
       <button type="button" aria-pressed={combined} className={combined ? 'on' : ''}
-        onClick={() => setCombined(true)}>LXX + NT</button>
+        onClick={() => { setGreekQuery(''); setCombined(true); }}>LXX + NT</button>
     </div>
   );
 
@@ -122,7 +136,7 @@ export function StrongsPanel() {
             ✕
           </button>
         </div>
-        {combined ? <GreekLexicon lexiconSwitch={lexiconSwitch} /> : <>
+        {combined ? <GreekLexicon lexiconSwitch={lexiconSwitch} initialQuery={greekQuery} onOpenStrong={showHebrew} /> : <>
           <div className="search-frozen">
             {lexiconSwitch}
             <div className="field-row">
@@ -195,9 +209,15 @@ export function StrongsPanel() {
                             {e.strong}
                           </span>
                           <span className={`hit-surface ${e.language}`}>{e.lemma}</span>
-                          <span className="hit-meta">
+                          <span className={`hit-meta${e.language === 'hbo' && lxxLoansOf(e.strong).length ? ' has-loan' : ''}`}>
                             {e.translit ?? '—'}
                             {e.gloss ? ` · ${e.gloss}` : ''}
+                            {e.language === 'hbo' && lxxLoansOf(e.strong).map((lemma) => (
+                              <span key={lemma}>
+                                {' · LXX '}
+                                <button type="button" className="link grc" onClick={() => showGreek(lemma)}>{lemma}</button>
+                              </span>
+                            ))}
                           </span>
                           {/* Occurrence search runs over the CURRENT book — only
                               offered when the entry's language matches it, so a

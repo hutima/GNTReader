@@ -7,8 +7,12 @@ import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
 import { GreekEntryModal } from './GreekEntryModal';
 
-export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
-  const [query, setQuery] = useState('');
+export function GreekLexicon({ lexiconSwitch, initialQuery = '', onOpenStrong }: {
+  lexiconSwitch: ReactNode;
+  initialQuery?: string;
+  onOpenStrong(query: string): void;
+}) {
+  const [query, setQuery] = useState(initialQuery);
   const [kind, setKind] = useState<GreekLexiconKind | 'all'>('all');
   const [entries, setEntries] = useState<GreekHeadword[] | null>(null);
   const [opened, setOpened] = useState<GreekHeadword | null>(null);
@@ -89,7 +93,7 @@ export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
           </div>
         </div>
       </div>
-      {opened && <GreekEntryModal entry={opened} onClose={() => setOpened(null)} />}
+      {opened && <GreekEntryModal entry={opened} onClose={() => setOpened(null)} onOpenStrong={onOpenStrong} />}
     </>
   );
 }

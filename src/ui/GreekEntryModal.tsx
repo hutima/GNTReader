@@ -4,14 +4,16 @@ import { bookInfo } from '@/io/books';
 import { kindLabels, type GreekHeadword } from '@/io/greekHeadwords';
 import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { lxxGlossSource } from '@/io/lxxGlosses';
+import { hebrewLoan } from '@/io/lxxHebrewLoans';
 import { useAppStore } from '@/state/store';
+import { HebrewLoan } from './HebrewLoan';
 
 const glossSources = { editorial: 'GNT Reader', openlxx: 'Open LXX' } as const;
 
 const occurrences = (count: number, verified?: boolean) =>
   `${count.toLocaleString()} ${verified ? 'verified ' : ''}occurrence${count === 1 ? '' : 's'}`;
 
-function EntryBody({ entry }: { entry: GreekHeadword }) {
+function EntryBody({ entry, onOpenStrong }: { entry: GreekHeadword; onOpenStrong(query: string): void }) {
   const navigate = useAppStore(s => s.navigate);
   return (
     <>
@@ -37,6 +39,7 @@ function EntryBody({ entry }: { entry: GreekHeadword }) {
       })}
       {entry.lxx.map(([id, lemma, status, glosses, books]) => {
         const source = lxxGlossSource(id.slice(4));
+        const loan = hebrewLoan(id.slice(4));
         const total = Object.values(books).reduce((sum, [count]) => sum + count, 0);
         return (
           <section key={id} aria-label="Swete LXX occurrences">
@@ -45,6 +48,7 @@ function EntryBody({ entry }: { entry: GreekHeadword }) {
               {glosses.length > 0 && ` · ${glosses.join(' · ')} (${
                 source === 'editorial' || source === 'openlxx' ? glossSources[source] : 'TBESG'})`}
               {status === 'ambiguous' && entry.nt.length === 0 && ' · NT identity unresolved'}</p>
+            {loan && <p>From Hebrew: <HebrewLoan number={loan} onOpen={onOpenStrong} /></p>}
             {Object.entries(books).map(([work, [count, refs]]) => {
               const bookNum = LXX_WORKS.find(item => item.work === work)?.bookNum;
               const book = LXX_BOOKS.find(item => item.num === bookNum);
@@ -74,7 +78,9 @@ function EntryBody({ entry }: { entry: GreekHeadword }) {
 }
 
 /** One dictionary word over the list: the heading and Close stay put, the rest scrolls. */
-export function GreekEntryModal({ entry, onClose }: { entry: GreekHeadword; onClose(): void }) {
+export function GreekEntryModal({ entry, onClose, onOpenStrong }: {
+  entry: GreekHeadword; onClose(): void; onOpenStrong(query: string): void;
+}) {
   const closeRef = useRef<HTMLButtonElement | null>(null);
   const onCloseRef = useRef(onClose);
   onCloseRef.current = onClose;
@@ -105,7 +111,7 @@ export function GreekEntryModal({ entry, onClose }: { entry: GreekHeadword; onCl
         </div>
         <div className="entry-modal-body">
           <p>({kindLabels[entry.kind]}){entry.gloss && ` - ${entry.gloss}`}</p>
-          <EntryBody entry={entry} />
+          <EntryBody entry={entry} onOpenStrong={onOpenStrong} />
         </div>
       </div>
     </div>,

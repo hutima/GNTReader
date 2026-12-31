@@ -1164,6 +1164,11 @@ button.hit:active {
   color: var(--muted);
   cursor: pointer;
 }
+/* The link to the LXX spelling must not be cut off. */
+.strongs-hit .hit-meta.has-loan {
+  white-space: normal;
+  overflow: visible;
+}
 .strongs-hit {
   display: grid;
   grid-template-columns: auto auto 1fr auto;
