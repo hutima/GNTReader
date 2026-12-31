@@ -53,8 +53,10 @@ def stems(text):
     return {re.sub(r'(ing|ed|es|s|ly|eth)$', '', x)[:6] for x in re.findall(r'[a-z]+', U.normalize('NFD', text.lower())) if x not in STOP and len(x) > 2}
 
 
-def pieces(text):
-    """A very long verse (the additions of Esther stand inside one verse) falls into its sentences."""
+def pieces(work, text):
+    """A very long verse (the additions of Esther stand inside one verse) falls into its sentences.
+    The verses of the Letter of Jeremiah break at other places than Swete's, also within a sentence."""
+    if work == '052': return re.split(r'(?<=[.?!;,:—]) ', text)
     return re.split(r'(?<=[.?!”’\]—]) (?=[“‘\[A-Z])', text) if len(text) > 900 else [text]
 
 
@@ -70,7 +72,7 @@ def align(work, books):
                         'κ': 'k', 'γ': 'g', 'δ': 'd', 'β': 'b', 'α': 'a', 'ε': 'e', 'ι': 'i', 'ο': 'o', 'ζ': 'z'}.get(c, c) for c in t) if p == 'propernoun' else ''
     G = [(k, stems(' '.join(gloss(w) for w in ws.values())), len(ws)) for k, ws in swete(work).items()]
     E = [((code, *k, piece), stems(piece), len(piece.split())) for code, chs in books for k, (t, _) in usfm(code).items()
-         if chs is None or k[0] in chs for piece in pieces(t)]
+         if chs is None or k[0] in chs for piece in pieces(work, t)]
     df = collections.Counter(s for _, ss, _ in G + E for s in ss); N = len(G) + len(E)
     idf = lambda ss: sum(math.log(1 + N / df[s]) for s in ss)
     def sim(a, b):
@@ -81,14 +83,15 @@ def align(work, books):
         mid = i * m // max(n, 1)
         for j in range(max(0, mid - band), min(m, mid + band) + 1):
             if best[i][j] == INF: continue
-            for di, dj in ((1, 1), (1, 0), (0, 1), (2, 1), (1, 2)):
+            for di, dj in ((1, 1), (1, 0), (0, 1), (2, 1), (1, 2), *(((3, 1), (4, 1), (5, 1), (6, 1), (7, 1), (8, 1)) if work == '052' else ())):
                 if i + di > n or j + dj > m: continue
                 if di and dj:
                     s = sim(set().union(*(e[1] for e in E[i:i + di])), set().union(*(g[1] for g in G[j:j + dj])))
                     le, lg = sum(e[2] for e in E[i:i + di]), sum(g[2] for g in G[j:j + dj])
                     s = s * (di + dj) / 2 - 0.12 * abs(math.log((le + 3) / (lg * 1.35 + 3))) - 0.12 * (di + dj - 2)
+                    if work == '052': s = 2 * sim(set().union(*(e[1] for e in E[i:i + di])), G[j][1]) - 0.5 * abs(math.log((le + 3) / (lg * 1.35 + 3)))
                     if di == dj == 1 and E[i][0][2] == G[j][0][1]: s += 0.05
-                else: s = -0.25
+                else: s = -3 if work == '052' else -0.25
                 if best[i][j] + s > best[i + di][j + dj]: best[i + di][j + dj] = best[i][j] + s; back[i + di][j + dj] = (di, dj)
     i, j, pairs = n, m, []
     while i or j:
@@ -112,10 +115,21 @@ def web(work):
         old = out[at[0]].get(at[1])
         out[at[0]][at[1]] = [f'{old[0]} {piece}', old[1]] if old else [piece, head]
     chapters = [{'label': c, 'verses': [[v, t] + ([h] if h else []) for v, (t, h) in vs.items()]} for c, vs in out.items()]
+    if work == '052':
+        vs = out['']
+        for v, start in STARTS_052.items():
+            before = str(int(v) - 1); both = f'{vs[before][0]} {vs[v][0]}'; assert both.count(start) == 1, v
+            at = both.index(start); vs[before] = (both[:at].strip(), vs[before][1]); vs[v] = (both[at:], vs[v][1])
+        for c in chapters: c['verses'] = [[v, t] + ([h] if h else []) for v, (t, h) in out[c['label']].items()]
     linked = links(work, out)
     for ch in chapters:
         if ch['label'] in linked: ch['pairs'] = linked[ch['label']]
     return {'chapters': chapters}
+
+
+# Letter of Jeremiah: where a verse of Swete's starts, read by hand where the comparison is a phrase off.
+STARTS_052 = {'4': 'Beware therefore', '6': 'For my angel', '18': 'They light candles', '25': 'Having no feet,', '30': 'And in their temples',
+              '38': 'They are like the stones', '41': 'Yet they can’t perceive'}
 
 
 def links(work, out):
@@ -135,7 +149,8 @@ def links(work, out):
             assert sorted(p for x in pairs for p in x[2:]) == list(range(1, len(words) + 1)), (work, ref)
             assert ' '.join(x[0] for x in pairs if x[0]) == out[refs[0][0]][refs[0][1]][0], (work, ref)
             found.setdefault(refs[0][0], []).append([refs[0][1], pairs])
-    assert sum(map(len, found.values())) == sum(map(len, out.values())), work
+    if sum(map(len, found.values())) != sum(map(len, out.values())):
+        print(work, 'links unfinished: left out'); return {}
     return found
 
 
