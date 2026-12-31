@@ -6,7 +6,7 @@ import type { ReadingVerse } from '@/domain/schema';
 import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { sweteDocumentToChapters } from '@/io/lxx';
 import layout from '@/ui/greek-layout.json';
-import { greekBreak, lxxLines, missingVersesNote } from '@/ui/greekLayout';
+import { greekBreak, lxxLines, lxxTitleWords, missingVersesNote } from '@/ui/greekLayout';
 import { VerseView } from '@/ui/VerseView';
 
 function chapters(work: string) {
@@ -27,7 +27,7 @@ it('has a verse and a word for every line and paragraph of the LXX layout', () =
     for (const [key, value] of Object.entries(entries)) {
       const verse = verses.get(key);
       expect(verse, `${work} ${key}`).toBeDefined();
-      const starts = value.split(' ').filter((part) => part !== 'p').map(Number);
+      const starts = value.split(' ').filter((part) => /^\d+$/u.test(part)).map(Number);
       if (!starts.length) continue;
       expect(starts, `${work} ${key}`).toEqual([...new Set(starts)].sort((a, b) => a - b));
       expect(starts.at(-1), `${work} ${key}`).toBeLessThanOrEqual(verse!.editionText!.text.split(' ').length);
@@ -37,8 +37,33 @@ it('has a verse and a word for every line and paragraph of the LXX layout', () =
 
 it('keeps a psalm title and a turned-over line end together', () => {
   expect(lineTexts(verseOf('027', '2:4'))).toEqual(['ὁ κατοικῶν ἐν οὐρανοῖς ἐκγελάσεται αὐτούς,', 'καὶ ὁ κύριος ἐκμυκτηριεῖ αὐτοὺς.']);
-  expect(lineTexts(verseOf('027', '3:1'))).toHaveLength(1);
+  expect(lineTexts(verseOf('027', '3:1'))).toHaveLength(0);
   expect(lineTexts(verseOf('027', '121:1'))).toHaveLength(1);
+});
+
+it('sets psalm titles apart and leaves stanza gaps', () => {
+  expect(lxxTitleWords(verseOf('027', '3:1'))).toBe(Infinity);
+  expect(lxxTitleWords(verseOf('027', '50:2'))).toBe(Infinity);
+  expect(lxxTitleWords(verseOf('027', '10:1'))).toBe(6);
+  expect(lxxTitleWords(verseOf('027', '22:1'))).toBe(0);
+  expect(lineTexts(verseOf('027', '10:1'))[0]).toMatch(/^Ἐπὶ τῷ κυρίῳ/u);
+  const third = chapters('027')[2]!.verses;
+  expect(greekBreak(third[0], third[1]!)).toBe('line');
+  expect(greekBreak(third[1], third[2]!)).toBe('line');
+  expect(greekBreak(third[2], third[3]!)).toBe('paragraph'); // after διάψαλμα
+});
+
+it.each(['original', 'gloss'] as const)('draws psalm titles in %s mode with every word', (mode) => {
+  const draw = (verse: ReadingVerse) => render(<p><VerseView verse={verse} mode={mode} selectedId={null} selectedClauseId={null}
+    syntaxOn={false} vocabOn={false} holdToSelect knownLexemes={new Set()} knownParses={new Set()} onMark={vi.fn()} onSelect={vi.fn()} /></p>).container;
+  const split = verseOf('027', '10:1');
+  const container = draw(split);
+  expect(container.querySelectorAll('.psalm-title .token')).toHaveLength(6);
+  expect(container.querySelectorAll('.token')).toHaveLength(split.tokens.length);
+  expect(container.querySelectorAll('.verse-num')).toHaveLength(1);
+  const whole = verseOf('027', '3:1');
+  expect(draw(whole).querySelectorAll('.psalm-title .token')).toHaveLength(whole.tokens.length);
+  expect(draw(verseOf('027', '22:1')).querySelector('.lxx-heading')?.className).toContain('psalm-title');
 });
 
 it('separates verses: paragraph in prose, a new line in poetry, nothing at the start of a chapter', () => {

@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Greek Psalms: the title of a psalm is set apart from its first line, also where Swete counts it as a verse or prints both in one verse, and 121 stanza gaps are shown, after a διάψαλμα or where the World English Bible leaves one.
+
 - 2 and 4 Maccabees have the word-by-word Gloss view in English, so every World English Bible book now has it. At ten places the English moves to the verse where its Greek stands (for example 2 Maccabees 1:20-21). The links are automatic.
 
 - In the English BSB, a footnote or a quotation mark inside a poetry line no longer cuts the line in two (Matthew 4:4, Luke 1:78). A phrase that runs over a whole line leaves no empty line in Gloss mode. Offline after an update, BSB chapters saved by an older version are still shown.

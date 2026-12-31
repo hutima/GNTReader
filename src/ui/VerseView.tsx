@@ -10,7 +10,7 @@ import { lxxWordParts } from '@/io/lxxMorphology';
 import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
 import hebrewPoetryLayout from './ot-poetry.json';
-import { lxxLines, missingVersesNote } from './greekLayout';
+import { ENGLISH_PSALMS, lxxLines, lxxTitleWords, missingVersesNote } from './greekLayout';
 import { englishLinePairs } from './englishLines';
 import { BsbInterlinearText } from './BsbInterlinearText';
 import { TokenSpan } from './TokenSpan';
@@ -183,13 +183,14 @@ export const VerseView = memo(function VerseView({
     const longPressAction = holdToSelect ? 'select' : vocabActive ? 'mark' : 'gloss';
     const bracketState = { inBracket: startsInBracket };
     const lineStarts = hasInteractiveTokens ? new Set(lxxLines(verse)) : new Set<number>();
+    const titleWords = hasInteractiveTokens ? lxxTitleWords(verse) : 0;
     const verseNumber = <sup className="verse-num">{label}</sup>;
     const missing = missingVersesNote(verse);
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
         {missing && <span className="missing-verses" dir="ltr" lang="en">{missing}</span>}
         {!heading && !acrostic && !missing && verseBreak(breakBefore)}
-        {heading && <span className="lxx-heading grc">{stripLxxEditorialText(heading)}</span>}
+        {heading && <span className={`lxx-heading grc${ENGLISH_PSALMS.has(verse.bookNum) ? ' psalm-title' : ''}`}>{stripLxxEditorialText(heading)}</span>}
         {acrostic}
         {!lineStarts.has(1) && verseNumber}
         <span className="grc">
@@ -305,7 +306,8 @@ export const VerseView = memo(function VerseView({
                   {words}
                 </span>
               </Fragment>
-            ) : <Fragment key={index}>{words}</Fragment>));
+            ) : index === 0 && titleWords ? <span key={index} className="psalm-title">{words}</span>
+              : <Fragment key={index}>{words}</Fragment>));
           })() : renderBracketedSegment(
             stripLxxEditorialText(display.slice(markerLength)),
             bracketState,

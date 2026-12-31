@@ -3,7 +3,10 @@ import { LXX_SOURCE, LXX_WORKS } from '@/io/lxxBooks';
 import { isEnglishSource } from '@/io/bsb';
 import layout from './greek-layout.json';
 
-/** Written by scripts/generate/lxx_layout.py: "1 5 9" = words that start a line, "p" first = the verse opens a paragraph. */
+/**
+ * Written by scripts/generate/lxx_layout.py: "1 5 9" = words that start a line; before them "p" = the verse opens a
+ * paragraph, "g" = a psalm stanza gap, "t" = the verse is a psalm title, "t7" = its title ends before word 7.
+ */
 const lxx: Readonly<Partial<Record<string, Readonly<Partial<Record<string, string>>>>>> = layout.lxx;
 const nt = new Map(Object.entries(layout.nt).map(([book, verses]) => [book, new Set(verses.split(' '))]));
 const workOfBook = new Map(LXX_WORKS.map(({ bookNum, work }) => [bookNum, work]));
@@ -16,11 +19,18 @@ function lxxEntry(verse: ReadingVerse): string | undefined {
 /** Word numbers that start a printed line of poetry in the LXX; empty for prose. */
 export function lxxLines(verse: ReadingVerse): number[] {
   const entry = lxxEntry(verse);
-  return entry ? entry.split(' ').filter((part) => part !== 'p').map(Number) : [];
+  return entry ? entry.split(' ').filter((part) => /^\d+$/u.test(part)).map(Number) : [];
+}
+
+/** How many of the verse's first words are a psalm title: 0 for none, Infinity for the whole verse. */
+export function lxxTitleWords(verse: ReadingVerse): number {
+  const title = lxxEntry(verse)?.split(' ').find((part) => part.startsWith('t'));
+  if (!title) return 0;
+  return title === 't' ? Infinity : Number(title.slice(1)) - 1;
 }
 
 /** Psalms, Psalm 151, Odes and Psalms of Solomon: in English each verse starts a line. */
-const ENGLISH_PSALMS = new Set([19, 1027, 1028, 1035]);
+export const ENGLISH_PSALMS = new Set([19, 1027, 1028, 1035]);
 
 /** What separates a Greek or English verse from the one before it in the chapter. */
 export function greekBreak(previous: ReadingVerse | undefined, verse: ReadingVerse): 'line' | 'paragraph' | undefined {
@@ -33,7 +43,7 @@ export function greekBreak(previous: ReadingVerse | undefined, verse: ReadingVer
     return undefined;
   }
   if (verse.language !== 'grc') return undefined;
-  if (lxxEntry(verse)?.startsWith('p')) return 'paragraph';
+  if (/^[pg]/u.test(lxxEntry(verse) ?? '')) return 'paragraph';
   if (lxxLines(verse)[0] === 1 || lxxLines(previous).length > 0) return 'line';
   const [book, place] = verse.tokens[0]?.sourceRef?.split(/[ !]/u) ?? [];
   return book && place && nt.get(book)?.has(place) ? 'paragraph' : undefined;

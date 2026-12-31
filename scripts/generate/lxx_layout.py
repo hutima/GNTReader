@@ -1,7 +1,7 @@
 """Lines and paragraphs for the Greek reading text -> src/ui/greek-layout.json
 
 Lines (LXX): the <l> elements of Swete's text, as printed. Two things of the printed page are undone: a psalm title is
-prose, and a rest of one or two words, or a leaning pronoun,
+set apart as one block (a table below), and a rest of one or two words, or a leaning pronoun,
 is the turned-over end of its line.
 Where he prints prose but the World English Bible sets poetry (the Prophets), and in Baruch 3:9-5:9, the lines are cut by rule.
 Paragraphs: the World English Bible Updated (public domain), at the start of a verse only. An LXX verse
@@ -21,10 +21,23 @@ BOOKS |= dict(zip('036 037 038 039 040 041 042 043 044 045 046 047'.split(), 'HO
 BOOKS |= {w: b[0][0] for w, b in L.WEB.items()} | {'022': 'TOB', '054': 'DAG', '056': 'DAG', '058': 'DAG'}
 NT = 'MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split()
 LEANING = set('μου σου μοι σοι με σε αὐτοῦ αὐτῆς αὐτῶν ἡμῶν ὑμῶν ἐστιν εἰσιν'.split())
-TITLE = re.compile(r'(ψαλμ|εἰς τὸ τέλος|ᾠδὴ |τῷ δαυείδ|τοῦ δαυείδ|ἁλληλουιά|ἀλληλουιά|στηλογραφία|συνέσεως|σύνεσις|αἶνος|αἴνεσις|προσευχὴ τ)', re.I)
+# Psalm titles that Swete counts as verses (read one by one; a title printed above verse 1 is already a heading).
+# Whole verses: psalm -> how many of its first verses are title.
+TITLE_VERSES = dict.fromkeys((3, 4, 5, 6, 7, 8, 9, 11, 12, 17, 18, 19, 20, 21, 29, 30, 33, 35, 37, 38, 39, 40, 41, 43, 44, 45, 46,
+                              47, 48, 52, 54, 55, 56, 57, 58, 60, 61, 62, 63, 64, 66, 67, 68, 69, 74, 75, 76, 79, 80, 82, 83, 84,
+                              87, 88, 91, 101, 107, 139, 141), 1) | dict.fromkeys((50, 51, 53, 59), 2)
+# A title that shares its verse with the first line: verse -> words of title.
+TITLE_WORDS = {'10:1': 6, '13:1': 6, '17:2': 2, '65:1': 6, '70:1': 8, '125:1': 3}
 
 
-def lines(work):
+def title_of(key):
+    """'t' when the whole verse is a psalm title, 't9' when its first line starts at word 9."""
+    c, _, v = key.partition(':')
+    if key in TITLE_WORDS: return f't{TITLE_WORDS[key] + 1}'
+    return 't' if v.isdigit() and int(v) <= TITLE_VERSES.get(int(c), 0) else ''
+
+
+def lines(work, texts=None):
     """{verse key: [chunk index of every line start]}"""
     file = (glob.glob(f'public/lxx/*tlg{work}.*.xml') or ['public/lxx/tlg0527.tobit-s.openlxx-grc1.xml'])[0]; out = {}
     tag = lambda e: e.tag.rpartition('}')[2] if isinstance(e.tag, str) else ''
@@ -34,7 +47,7 @@ def lines(work):
         return inner + (e.tail or '')
     root = ET.parse(file).getroot(); divs = lambda e, kind: [d for d in e.iter() if tag(d) == 'div' and d.get('subtype') == kind]
     for ch in divs(root, 'chapter') or [root]:
-        c = ch.get('n') if ch is not root else ''; in_title = None
+        c = ch.get('n') if ch is not root else ''
         for verse in divs(ch, 'verse'):
             v = verse.get('n'); verse.tail = None; text = re.sub(r'\s+', ' ', flat(verse)).strip()
             if v == 'head' or '\x01' not in text: continue
@@ -45,17 +58,17 @@ def lines(work):
             # a pronoun that leans on the last word of the line before: τῆς ζωῆς / μου καὶ τὸ κατοικεῖν
             starts = [s + 1 if 1 < s < len(words) and words[s - 1].strip(',.;·:') in LEANING and words[s - 2][-1] not in ',.;·:' else s for s in starts]
             starts = [s for s in dict.fromkeys(starts) if s <= len(words)]
-            if work == '027' and in_title is None: in_title = bool(TITLE.match(' '.join(words)))
+            title = title_of(f'{c}:{v}') if work == '027' else ''
+            first = int(title[1:] or 0) if title else 1
+            if title: starts = [] if title == 't' else [first] + [s for s in starts if s > first]
             keep = []
             for i, s in enumerate(starts):
                 end = starts[i + 1] - 1 if i + 1 < len(starts) else len(words); before = words[s - 2] if s > 1 else ''
-                open_line = s > 1 and before[-1] not in ',.;·:'
+                open_line = s > first and before[-1] not in ',.;·:'
                 turned = keep and open_line and (end - s < 2 or s - keep[-1] < 3)
-                if not (in_title and keep) and not turned: keep.append(s)
-                if in_title and words[end - 1][-1] == '.': in_title = False; title_end = end
-                elif in_title is False and s > 1 and s == locals().get('title_end', -1) + 1 and s not in keep: keep.append(s)
-            title_end = -1
+                if not turned: keep.append(s)
             out[f'{c}:{v}' if c else v] = keep
+            if texts is not None: texts[f'{c}:{v}' if c else v] = ' '.join(words)
     return out
 
 
@@ -79,6 +92,43 @@ def web_poetry(code):
         elif m[1] == 'v':
             if q: out.add((c, int(m[2])))
         else: q = m[1][0] == 'q'
+    return out
+
+
+def psalm_greek(c, v):
+    """The Greek psalm and verse of an English one, before title verses are counted."""
+    if c == 10: return 9, v + 21
+    if c == 115: return 113, v + 8
+    if c == 116: return (114, v) if v <= 9 else (115, v - 9)
+    if c == 147: return (146, v) if v <= 11 else (147, v - 11)
+    if c == 114: return 113, v
+    return (c - 1 if 10 < c < 147 else c), v
+
+
+# Read in the Greek and dropped: the sentence or thought runs on over the gap.
+NO_GAP = {'15:6', '36:20', '67:9', '88:4', '106:9', '143:12'}
+
+
+def stanza_gaps(texts):
+    """{verse key: source} of the psalm verses that follow a stanza gap: after a διάψαλμα, or where the World English Bible
+    leaves one. None before the first line of a psalm, and none inside a sentence."""
+    src = open(glob.glob('.generate-cache/webu/usfm/*-PSAengwebu.usfm')[0], encoding='utf-8').read(); marks, c, b = set(), 0, False
+    for m in re.finditer(r'\\(c|v|b|d)\b ?(\d+)?', src):
+        if m[1] == 'c': c, b = int(m[2]), False
+        elif m[1] == 'v':
+            if b:
+                g, v = psalm_greek(c, int(m[2]))
+                marks.add(f'{g}:{v + (0 if c == 10 else TITLE_VERSES.get(g, 0))}')
+            b = False
+        else: b = m[1] == 'b'
+    out, previous = {}, None
+    for key, text in texts.items():
+        c = key.partition(':')[0]
+        if previous and previous[0] == c and key not in NO_GAP and title_of(key) != 't' and title_of(previous[1]) == '':
+            after_selah = previous[2].rstrip(' .;·§¶').endswith('διάψαλμα')
+            if (after_selah or key in marks) and (after_selah or re.search(r'[.;·]\W*$', previous[2])):
+                out[key] = 'selah' if after_selah else 'web'
+        previous = c, key, text
     return out
 
 
@@ -131,12 +181,18 @@ if __name__ == '__main__':
     poetry = {c: web_poetry(c) for v in BOOKS.values() for c in v.split()}
     works = sorted(p.stem for p in Path('public/lxx-morph').glob('*.json')); L_ = {w: lines(w) for w in works}
     with Pool(6) as pool: P = {w: (ps, same) for w, ps, same in pool.imap_unordered(paragraphs, [(w, breaks, poetry) for w in works if w in BOOKS])}
-    lxx = {}
+    lxx = {}; texts = {}; lines('027', texts); gaps = stanza_gaps(texts)
     for w in works:
         d = {k: ' '.join(map(str, v)) for k, v in L_[w].items() if v}
         opens, verse_lines = P.get(w, (([], {}), 0))[0]
         for k, v in verse_lines.items(): d.setdefault(k, ' '.join(map(str, v)))
         for k in opens: d[k] = f'p {d[k]}' if k in d else 'p'
+        if w == '027':
+            for key in texts:
+                flags = ' '.join(filter(None, ('g' if key in gaps else '', title_of(key), d.get(key, ''))))
+                if flags: d[key] = flags
+            d = {k: d[k] for k in sorted(d, key=lambda k: [int(re.match(r'\d+', x)[0]) for x in k.split(':')])}
+            print('psalm gaps', collections.Counter(gaps.values()))
         if d: lxx[w] = d
         print(w, 'verses with lines', len(L_[w]), 'by rule', len(set(verse_lines) - set(L_[w])), 'paragraphs', len(opens))
     nt = {c: ' '.join(f'{a}:{b}' for a, b in sorted(breaks[c])) for c in NT}; print('NT paragraphs', sum(len(breaks[c]) for c in NT))
