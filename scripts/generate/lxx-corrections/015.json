@@ -19,5 +19,7 @@
   {"ref": "7:7", "index": 4, "word": "Ἀσεβὼν", "annotation": ["Ἀσεβών", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "12:3", "index": 8, "word": "Ἀμὰ", "annotation": ["Ἀμά", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "21:21", "index": 5, "word": "Ὀρνᾶν", "annotation": ["Ὀρνά", "masc acc sg", "propernoun"], "note": "After πρός, followed by nominative Ὀρνά."},
-  {"ref": "25:6", "index": 23, "word": "Ἀσαφ", "annotation": ["Ἀσάφ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
+  {"ref": "25:6", "index": 23, "word": "Ἀσαφ", "annotation": ["Ἀσάφ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "1:1", "index": 1, "word": "Ἀδάμ", "annotation": ["Ἀδάμ", "", "propernoun"], "note": "Parsing kept after an accent or breathing repair."},
+  {"ref": "2:54", "index": 11, "word": "Μαλαθεί", "annotation": ["Μαλαθεί", "indeclinable", "propernoun"], "note": "Parsing kept after an accent or breathing repair."}
 ]

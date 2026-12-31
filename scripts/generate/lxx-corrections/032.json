@@ -16,12 +16,13 @@
   {"ref": "3:5", "index": 12, "word": "καταραθείη", "annotation": ["καταράομαι", "aor opt pass 3rd sg", "verb"], "note": "Passive wish with ἡ ἡμέρα as subject."},
   {"ref": "7:18", "index": 4, "word": "ποιήσῃ", "annotation": ["ποιέω", "fut ind mid 2nd sg", "verb"], "note": "Second person in parallel with κρινεῖς."},
   {"ref": "13:20", "index": 4, "word": "χρήσῃ", "annotation": ["χράομαι", "fut ind mid 2nd sg", "verb"], "note": "Future middle governing δυεῖν."},
-  {"ref": "16:1", "index": 3, "word": "Ιὼβ", "annotation": ["Ἰώβ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "16:1", "index": 3, "word": "Ἰὼβ", "annotation": ["Ἰώβ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "16:8", "index": 9, "word": "ἐπελάβου", "annotation": ["ἐπιλαμβάνω", "aor ind mid 2nd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "19:16", "index": 3, "word": "ἐκάλεσα", "annotation": ["καλέω", "aor ind act 1st sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "24:18", "index": 12, "word": "ἀναφανείη", "annotation": ["ἀναφαίνω", "aor opt pass 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "24:19", "index": 7, "word": "ἥρπασαν", "annotation": ["ἁρπάζω", "aor ind act 3rd pl", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "34:33", "index": 7, "word": "ἀπώσῃ", "annotation": ["ἀπωθέω", "fut ind mid 2nd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "37:4", "index": 15, "word": "ἀκούσῃ", "annotation": ["ἀκούω", "fut ind mid 2nd sg", "verb"], "note": "Future sequence, with φωνήν as object."},
-  {"ref": "42:17b", "index": 20, "word": "προυπῆρχεν", "annotation": ["προϋπάρχω", "imperf ind act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
+  {"ref": "42:17b", "index": 20, "word": "προυπῆρχεν", "annotation": ["προϋπάρχω", "imperf ind act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "22:29", "index": 6, "word": "Ὑπερηφανεύσατο", "annotation": ["ὑπερηφανεύομαι", "aor ind mid 3rd sg", "verb"], "note": "Parsing kept after an accent or breathing repair."}
 ]

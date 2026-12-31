@@ -5,6 +5,10 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The links from the Greek Old Testament to English verses are corrected for 51 verses; 22 of these Greek verses cover two or more English verses and now show all of them.
+
+- Accents and breathings are repaired in 23 words of Swete's Greek Old Testament, such as μισοῦντάς, Σαοὺλ, Ἔτους and Ὑπολαβὼν; no letters change.
+
 - Six suspect words in Swete's Greek Old Testament are corrected to the best guess: Judges 3:31 ἄνδρας, Judges 9:33 ἂν εὕρῃ, 3 Kingdoms 5:9 θέλημά μου, 3 Kingdoms 12:24l Ἵνα and ἄρτους, and Ezekiel 16:30 πόρνης. These are conjectures approved by the user, not readings confirmed by a second transcription.
 
 - 183 sentences of the Greek Old Testament, mostly in 1 and 2 Chronicles, 1 and 2 Esdras and 2 and 3 Maccabees, have corrected syntax tags and diagrams, reviewed by a model. In a further 154 sentences, mostly in Deuteronomy, Numbers and Joshua, an article before a participle now has the role of its phrase ("the one who…" as subject or object) and no longer counts as part of the verb; 24 doubtful articles are left as they were.

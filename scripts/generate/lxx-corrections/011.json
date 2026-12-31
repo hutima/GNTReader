@@ -29,5 +29,5 @@
   {"ref": "5:4", "index": 31, "word": "ἁμαφὲθ", "annotation": ["ἁμαφέθ", "indeclinable", "noun"], "note": "Transliterated threshold term in the account of Dagon."},
   {"ref": "10:5", "index": 41, "word": "νάβαλ", "annotation": ["νάβαλ", "indeclinable", "noun"], "note": "Instrument listed with the drum and pipes."},
   {"ref": "18:28", "index": 11, "word": "ἠγάπα", "annotation": ["ἀγαπάω", "imperf ind act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
-  {"ref": "31:2", "index": 5, "word": "Σαοὐλ", "annotation": ["Σαούλ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
+  {"ref": "31:2", "index": 5, "word": "Σαοὺλ", "annotation": ["Σαούλ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]
