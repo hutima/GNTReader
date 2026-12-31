@@ -159,3 +159,83 @@ work	sentence	ref	verdict	tags	confidence	note
 018	57	2:43-2:56	keep		high	
 018	58	2:57	keep		high	
 018	59	2:58-2:59	fix	1s 1s 1s 1s 1s 1s 1p - 2s 2p 2p 2p 2p 2p 2p 2p 2p	high	τοβ gives the numerical total for the two groups.
+018	62	2:61	fix	- 1adv 1adv 1adv 1adv 1adv 1s 1s 1s 1s 1s 1s 2s 2v 2adv 2adv 2adv 2adv 2adv 2o - 3v 3adv 3adv 3adv	medium	The opening ἀπό phrase selects the priestly group from which the listed families come.
+018	83	3:9	fix	- 1v 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s - 1s 1s 1s 1s 1s 1adv 1adv 2v 2o 2o 2adv 2adv 2adv 2adv	high	ἐπὶ τούς belongs with ἔστη. The workers are governed by ἐπί.
+018	84	3:9	keep		high	
+018	92	4:2	fix	- 1v 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv - 2v 2io 3v 3adv 3adv - 4adv 4adv 4v 4o 4o 4o - 5io 5s 5v 5adv 5adv 5adv 5adv 5adv 5adv 6v 6o 6adv	high	τοῦ resumes the king named in the temporal phrase. ἐνέγκαντος governs ἡμᾶς.
+018	100	4:11	keep		high	
+018	110	4:20	keep		medium	
+018	172	7:15-7:16	fix	- 1adv 1adv 1adv 1o 1o 1o 2o 2s 2s 2s 2s 2v 2io 2io 2io 2io 2io 2io 2io 2io 1o 1o 1o 1o 1o 3o 3o 3adv 3v 3adv 3adv 3adv 3adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 4v 4adv 4adv 4adv 4adv 4adv 4adv	high	τῶν resumes the contributors in the μετά phrase. The participle retains its own directional phrase.
+018	192	8:2	fix	1adv 1adv 1adv 1s	high	ἀπὸ υἱῶν Φεινεές specifies the family from which Gershom comes.
+018	194	8:2	fix	1adv 1adv 1adv 1s	high	The opening phrase gives the lineage of Τούς.
+018	215	8:20	fix	- 1adv 1adv 1adv 2o 2v 2s 2s 2s 2s 2adv 2adv 2adv 2adv 1s 1s 1s 1s	medium	The first Ναθεινείμ is governed by ἀπό. The second introduces the counted group.
+018	223	8:27	unsure		medium	The inventory has unusual loanwords and an unclear connection between εἰς τὴν ὁδόν and the quantities.
+018	232	8:34-8:35	keep		medium	
+018	254	9:15	keep		high	
+018	283	10:18	keep		medium	
+018	285	10:20	fix	- 1adv 1adv 1adv 1s 1s 1s	high	The ἀπό phrase specifies the family of the two men listed.
+018	286	10:21	keep		high	
+018	287	10:22	keep		high	
+018	288	10:23-10:24	fix	- 1adv 1adv 1adv 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s - 1adv 1adv 1adv 1s - 1adv 1adv 1adv 1s 1s 1s 1s 1s	high	The singers are a group under ἀπό, parallel to the Levites and gatekeepers. Elishaph is the listed name.
+018	289	10:25	keep		high	
+018	290	10:26	keep		high	
+018	291	10:27	keep		high	
+018	292	10:28	fix	- 1adv 1adv 1adv 1s 1s 1s 1s 1s	high	ἀπὸ υἱῶν Βαβεί marks the family from which the men are drawn.
+018	293	10:29	keep		high	
+018	294	10:30	fix	- 1adv 1adv 1adv 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s	high	The initial family phrase is governed by ἀπό and introduces the names.
+018	295	10:31-10:32	keep		high	
+018	297	10:33	keep		high	
+018	298	10:34-10:37	keep		high	
+018	300	10:38-10:42	unsure		medium	The two groups of sons may be entries continuing the list or a joint heading for the names that follow.
+018	302	10:43	keep		high	
+018	304	11:1	keep		high	
+018	323	12:6	fix	- 1v 1io 1s 1s 1s 1s 1s 1s 2v 2adv 2adv 3p 3p 3vc 3s 3s 3s - 4adv 4v	medium	ἡ resumes παλλακή. Ἕως πότε asks the duration of the journey as the complement of ἔσται.
+018	326	12:8	keep		medium	
+018	338	12:16	fix	- 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 2v 2o 2o 1adv 1adv 1adv 1v	high	The repeated τοῖς identifies those to whom nothing had been reported.
+018	369	13:15	fix	- 1adv 1adv 1adv 1adv 2v 2adv 2adv 2adv	high	τῶν resumes the steps governed by ἕως.
+018	381	13:25	unsure		medium	Nominative ὁ πύργος interrupts the description of the repair site. Its connection to the omitted verb is uncertain.
+018	382	13:25	keep		high	
+018	387	13:29	keep		high	
+018	393	14:1	keep		medium	
+018	405	14:12	fix	- 1v - 2v 2s 2s 2s 3v 3adv 3adv - 4v 4io 5v 5adv 5adv 5adv 5adv 5adv 5adv	high	οἱ resumes the Jewish residents who came and spoke.
+018	426	15:4	unsure		medium	The nominative list after the loan statement lacks a clear link to the borrowing.
+018	438	15:11	keep		high	
+018	467	16:8	keep		medium	
+018	476	16:14	keep		medium	
+018	490	17:5-17:7	fix	- 1v 1o 1o 1o 2s 2v 2adv 2adv - 3v 4v 4adv 4adv - 5s 5p 5p 5p 5p 6v 6adv 6adv 6adv 6adv 7o 7v 7s 7s 7s - 8v 8adv 8adv 8adv 8adv 8adv 8s 8adv 8adv 8adv 8adv 8adv 8adv 8adv 8adv 8adv 8adv	high	οἱ introduces a description of υἱοὶ τῆς χώρας in the predicate.
+018	492	17:7	keep		high	
+018	523	17:39	keep		high	
+018	531	17:46-17:56	keep		high	
+018	532	17:57	keep		high	
+018	533	17:57-17:59	keep		high	
+018	538	17:63	fix	- 1adv 1adv 1adv 1s 1s 1s 1s 1s 1s - 2v 2adv 2adv 2adv 2adv 2adv 2o - 3v 3adv 3adv 3adv	medium	ἀπὸ τῶν ἱερέων specifies the group from which the families come.
+018	552	18:4	unsure		medium	The form ἔστησεν looks transitive, but nominative names follow as if the verb were intransitive.
+018	590	19:10	keep		high	
+018	633	20:3-20:5	keep		high	
+018	634	20:5-20:8	keep		high	
+018	635	20:9-20:13	fix	- 1s 1s 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p	high	οἱ Λευεῖται supplies the heading for the named Levites.
+018	638	20:14-20:20	keep		high	
+018	642	20:28	fix	- 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 1s 1s 1s 1s 1s 1s	high	ὁ goes with πᾶς in the subject list. προσπορευόμενος takes the following prepositional phrases.
+018	661	21:4	keep		medium	
+018	662	21:5	keep		high	
+018	665	21:7	keep		high	
+018	668	21:10-21:11	keep		medium	
+018	671	21:15	keep		high	
+018	683	22:1	fix	- 1s 1p 1p 1p 1p 1p 1p 2v 2adv 2adv 2adv 2adv 2adv 2adv	high	The article resumes the priests and Levites in the predicate after οὗτοι.
+018	690	22:12	keep		high	
+018	692	22:22	keep		medium	
+018	693	22:23	keep		medium	
+018	694	22:24	keep		high	
+018	696	22:26	keep		high	
+018	703	22:35-22:36	keep		medium	
+018	720	23:8	keep		medium	
+016	45	3:3	keep		high	
+016	46	3:4	keep		medium	
+016	50	3:8	keep		high	
+016	54	3:11	keep		high	
+016	60	4:1	keep		medium	
+016	61	4:1	keep		high	
+016	62	4:2	keep		high	
+016	95	5:12	unsure		medium	The genitive τῶν ἐνδεδυμένων follows a dative list and a nominative heading. Its antecedent is uncertain.
+016	112	6:13-6:14	fix	- 1v 1adv 1adv - 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv - 3v 3o 3o 3o 3adv 3adv 3adv - 4v 5adv 5adv 5adv 5adv 5adv 5vc 5p 5p 5s 5adv 5adv 5adv 5adv 5adv 5adv 6v 6o 6o 6o 6o 6o 6io 6io 6io 6io 7v 7adv 7adv 7adv 7adv 7adv	high	τοῖς resumes the servants who receive covenant mercy. πορευομένοις governs the following modifiers.
+016	113	6:15	fix	1v 1io 1io 1io 1io 1io 1io 1io 2o 2v 2io 3v - 4v 4adv 4adv 4adv - 5adv 5adv 5adv 5v - 6s 6s 6s	high	Speaking with the mouth and fulfilling with the hands belong to separate finite clauses.
