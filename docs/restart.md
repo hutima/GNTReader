@@ -330,6 +330,12 @@ generator uses last and marks `medium`. Do not put them in `lxx-reviewed-forms.j
   All 11 batches are applied: 1,963 confirmed, 706 corrected, 133 left low (skipped, read differently, or a lemma new to the data). The 48 corrections sampled by the lead read correctly.
   The 2,459 low-confidence names were not checked.
 
+**Tag warnings (step 3), worst six books done.** `015`-`018`, `024` and `025`: 718 flagged sentences, 71 plain name lists skipped, 647 read by one worker each and every change read by the lead. 253 changed (669 words with
+another role). Remaining flags there were read and are lists, headings or defensible. Left alone on purpose: the article before a verbal participle (the corpus tags it either way). Tools and answers:
+`.generate-cache/lxx-syntax/qc-tools/v122/tags/` (`brief.md`, `apply.py`, tags from before in `chunks-before`). The other books' flags are still unread except those listed under "Older tags".
+
+**Strong's lookup alphabet rail (user request), done.** `src/ui/AlphaRail.tsx` is shared by the Lexeme search and all three Strong's lists.
+
 **BSB reverse interlinear (user request, 2026-12-30), done.** English edition, Gloss mode. `scripts/generate/bsb_interlinear.py` writes `public/bsb-interlinear/CODE.json` from the
 publisher's table (`.generate-cache/bsb/bsb_tables.tsv` on this Mac; see `docs/data-sources-and-licenses.md`). Its English was compared with the BSB text the app shows in 127 chapters from all 66 books:
 3,049 verses, no differences. Words cannot be tapped yet; that needs a link from the table's words to the MACULA words, as in `poetry.py`.
