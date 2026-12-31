@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The book picker has an English tab with both testaments, and opens on it when you are reading English, so choosing a book no longer switches you to Greek or Hebrew.
 - The LXX + NT dictionary shows each word once, with its Strong's number, where it occurs and a short meaning: "G3056 λόγος (Both) - word". It listed a word once per part of speech, corpus and spelling (17,415 rows, now 15,950). Two Strong's numbers are always two rows. A box leaves out proper nouns. The meanings come from STEPBible's TBESG and Open LXX; 447 were written by a model for words that had none, and also appear in the reader.
 - Tapping a dictionary word opens it in its own scrolling window with a fixed Close button, so the list does not move.
 - The dictionary lists load and unload in chunks. LXX + NT opened in about 15 s on a slowed-down test browser and now takes about half a second.

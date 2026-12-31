@@ -370,7 +370,7 @@ the commonest LXX gloss, then the NT gloss; exceptions by hand in `scripts/gener
 lead read every change: 148 sentences changed, 324 words in 150 verses have another role, nothing outside them. The 43 left are mostly wrong parsings with right tags (ὄψει as a verb, ὄφελον):
 `.generate-cache/lxx-syntax/qc-tools/v122/morph-questions.txt`; 30 doubtful lemmas are in `lemma-questions.json` beside it.
 
-**Next.** (a) The 43 parsings and 30 lemmas above. (b) Diagram trees: open the trial export in a local copy of ScriptureDiagrammer, only with the user's go-ahead. (c) 649 words without a grammar entry need a person or a better witness.
+**Next.** (a) The 43 parsings and 30 lemmas above. (b) Then the weakest part of the diagram trees, how clauses are linked: measure it by relation and conjunction, improve `build.py`, and score it again on texts it was not tuned on. (c) Diagram trees: open the trial export in a local copy of ScriptureDiagrammer, only with the user's go-ahead. (d) 649 words without a grammar entry need a person or a better witness.
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.

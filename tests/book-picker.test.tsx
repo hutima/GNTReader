@@ -79,4 +79,27 @@ describe('full-screen book picker', () => {
     expect(useAppStore.getState().chapter).toBe(1);
     expect(screen.queryByRole('heading', { name: 'Jude' })).toBeNull();
   });
+
+  it('opens on English when reading English and stays in English', async () => {
+    useAppStore.getState().navigate('gnt', 4, 1, undefined, 'bsb');
+    useAppStore.getState().openPanel('none');
+    const { user } = await open();
+    expect(screen.getByRole('tab', { name: 'English' })).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByRole('button', { name: 'John' })).toHaveAttribute('aria-current', 'true');
+    // Same number in the other testament (OT 4) is not the current book.
+    expect(screen.getByRole('button', { name: 'Numbers' })).not.toHaveAttribute('aria-current');
+
+    await user.click(screen.getByRole('button', { name: 'Malachi' }));
+    await user.click(screen.getByRole('button', { name: '4' }));
+    expect(useAppStore.getState()).toMatchObject({ testament: 'ot', edition: 'bsb', bookNum: 39, chapter: 4 });
+  });
+
+  it('switches from English to Greek only when that tab is chosen', async () => {
+    useAppStore.getState().navigate('ot', 1, 1, undefined, 'bsb');
+    useAppStore.getState().openPanel('none');
+    const { user } = await open();
+    await user.click(screen.getByRole('tab', { name: 'Greek NT' }));
+    await user.click(screen.getByRole('button', { name: 'Jude' }));
+    expect(useAppStore.getState()).toMatchObject({ testament: 'gnt', edition: 'hebrew', bookNum: 26 });
+  });
 });

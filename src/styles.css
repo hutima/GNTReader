@@ -848,6 +848,18 @@ button {
   gap: 0.4rem;
   padding: 0.75rem 0;
 }
+/* Four editions side by side on the narrowest phones. */
+@media (max-width: 374px) {
+  .picker-header .segmented button {
+    padding: 0.1rem 0.2rem;
+    font-size: 0.75rem;
+  }
+}
+.picker-section {
+  margin: 0.75rem 0 0;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
 .grid.books {
   grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
 }

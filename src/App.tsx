@@ -24,7 +24,7 @@ export default function App() {
   const openSearch = useAppStore((s) => s.openSearch);
   const openSettings = useAppStore((s) => s.openSettings);
   const pwa = usePwa();
-  const [pickerEdition, setPickerEdition] = useState<'hebrew' | 'lxx'>();
+  const [pickerEdition, setPickerEdition] = useState<OtEdition>();
   const lxx = testament === 'ot' && edition === 'lxx';
   const bsb = edition === 'bsb';
 
@@ -43,7 +43,7 @@ export default function App() {
     if (target) {
       navigate('ot', target.bookNum ?? bookNum, target.chapter, target.verse, next);
     } else {
-      setPickerEdition(next === 'lxx' ? 'lxx' : 'hebrew');
+      setPickerEdition(next);
       openPanel('picker');
     }
   }
