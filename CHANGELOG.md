@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- In the English Psalms, Psalm 151, Odes and Psalms of Solomon each verse starts on a new line, as they already did in Hebrew and Greek.
 - Greek Jeremiah has a note where verse numbers are missing: the Hebrew version of Jeremiah is longer than the Greek. At 23:30-31 the note says that Swete's main manuscript lacks the verses and other Greek manuscripts have them.
 - 36 verses of the Greek Old Testament lose stray marks of the scan (`/ὠσὶν`, `*Ὢξ`, `αὐτῷ£√`, bullets for raised dots, invisible control characters). No letter changed. In 2 Kingdoms 17:18 two words that ran together are apart.
 - Greek text is set in lines and paragraphs. Psalms, Proverbs, Job, Song of Songs, Lamentations, Wisdom, Sirach, Psalms of Solomon, Odes and the songs inside other books follow the lines of Swete's printed text; Baruch 3:9-5:9 and the poetry of the Prophets, which Swete prints as prose, are cut into lines at punctuation; prose and the New Testament open paragraphs where the World English Bible does.

@@ -150,6 +150,7 @@ export const VerseView = memo(function VerseView({
     if (isEnglishSource(verse.id)) {
       return (
         <span className="verse" id={`v-${verse.chapter}-${label}`} dir="ltr" lang="en">
+          {!heading && !acrostic && verseBreak(breakBefore)}
           {heading && <span className="bsb-heading">{heading}</span>}
           {acrostic}
           <sup className="verse-num">{label}</sup>

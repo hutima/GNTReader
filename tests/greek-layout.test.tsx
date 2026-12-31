@@ -76,3 +76,10 @@ it('notes every gap in the verse numbers of Jeremiah, and nothing else', () => {
   }
   expect(missingVersesNote(verseOf('027', '2:4'))).toBeUndefined();
 });
+
+it('starts each verse of an English psalm on a new line', () => {
+  const english = (bookNum: number, verse: number) => ({ id: `berean-standard-bible-ot:${bookNum}:1:${verse}`, bookNum, language: 'eng' }) as unknown as ReadingVerse;
+  expect(greekBreak(undefined, english(19, 1))).toBeUndefined();
+  expect(greekBreak(english(19, 1), english(19, 2))).toBe('line');
+  expect(greekBreak(english(1, 1), english(1, 2))).toBeUndefined();
+});

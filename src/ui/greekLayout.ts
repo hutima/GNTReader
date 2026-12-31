@@ -1,5 +1,6 @@
 import type { ReadingVerse } from '@/domain/schema';
 import { LXX_SOURCE, LXX_WORKS } from '@/io/lxxBooks';
+import { isEnglishSource } from '@/io/bsb';
 import layout from './greek-layout.json';
 
 /** Written by scripts/generate/lxx_layout.py: "1 5 9" = words that start a line, "p" first = the verse opens a paragraph. */
@@ -18,9 +19,14 @@ export function lxxLines(verse: ReadingVerse): number[] {
   return entry ? entry.split(' ').filter((part) => part !== 'p').map(Number) : [];
 }
 
-/** What separates a Greek verse from the one before it in the chapter. */
+/** Psalms, Psalm 151, Odes and Psalms of Solomon: in English each verse starts a line. */
+const ENGLISH_PSALMS = new Set([19, 1027, 1028, 1035]);
+
+/** What separates a Greek or English verse from the one before it in the chapter. */
 export function greekBreak(previous: ReadingVerse | undefined, verse: ReadingVerse): 'line' | 'paragraph' | undefined {
-  if (!previous || verse.language !== 'grc') return undefined;
+  if (!previous) return undefined;
+  if (isEnglishSource(verse.id)) return ENGLISH_PSALMS.has(verse.bookNum) ? 'line' : undefined;
+  if (verse.language !== 'grc') return undefined;
   if (lxxEntry(verse)?.startsWith('p')) return 'paragraph';
   if (lxxLines(verse)[0] === 1 || lxxLines(previous).length > 0) return 'line';
   const [book, place] = verse.tokens[0]?.sourceRef?.split(/[ !]/u) ?? [];
