@@ -409,10 +409,12 @@ better in Brenton. eBible's Brenton appears to print the KJV text in its Apocryp
 - Trees, fifth version (local only): a second subject or object joins the first one. Words on the right head: John 90.7 -> 90.8%, six letters 85.2% unchanged to one decimal; words placed by fallback in the LXX 11,263 -> 8,555.
 - ScriptureDiagrammer trial, in the local copy `../ScriptureDiagrammer-trial` (never push): 20 of 57 works, every sentence imports, no validator error, no crash in five diagram modes. 4 sentences lose 1-4 words in the import, cause not found
   (Wisdom 10:12, Numbers 4:49, Ezekiel 43:15, 45:15). Nobody has looked at the diagrams on screen.
+- Stray scan marks are gone from 36 verses (user's go-ahead for clear scan damage only). After a text edit, reviewed parsings and glosses must follow the verse: `lxx-openlxx-fallback.json` and `lxxContextGlosses.json` are keyed by the
+  verse's fingerprint, `lxx-low-parses.json` by word position. Compare `public/lxx-morph` before and after. Use `wave.py resume` with a backup made before the edit, not `start`, which replays old repair plans.
 - Syntax tags: three grammar checks (`trees/suspect.py`, `cross.py`, `nopred.py`) found almost no real error in the samples read. More tag work needs reading, not checks.
 
 **Next.** (a) Link the remaining World English Bible books to their Greek words (parts without a file in `.generate-cache/english/link/`: see the plan, step 4). (b) The 4 sentences above that lose words in the import. (c) LXX-only name variants in the
-dictionary. (d) About 13 stray scan marks in the Greek text, e.g. `/ὠσὶν` Isaiah 6:10: ask the user first. (e) 649 words without a grammar entry need a person or a better witness.
+dictionary. (d) 649 words without a grammar entry need a person or a better witness.
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
