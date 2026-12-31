@@ -1,0 +1,81 @@
+work	sentence	ref	verdict	tags	confidence	note
+025	8	1:8	fix	1s - 1s 1v 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1o 2v 2o - 3o 3v - 5adv 5adv 5adv 5v 6v 6adv 7s 7v 7adv 7adv 7adv 7adv 8v	medium	The envoys are the object of διαπεμψαμένων. The events are the complement of ἐπί, and παραγενέσθαι completes προθυμηθῆναι.
+025	15	1:16-1:17	fix	1s - 1s 1adv 1adv 1adv 1adv 1v - 7v 7o 7o 7o 2v 2o 2o - 3o 3o 3o 4adv 4v 3v 8adv 8adv 8adv 8adv 8o 8o 8v 5s 5s 5s 5s 5s 9v 5v 6p 6v 6o 6o	medium	Separate the coordinated verbal participles. ἄδηλον predicates something of τὸ γινόμενον.
+025	23	1:25	fix	1s - 1s 1s 1s 1s 1adv 1v 2o 2o 2o 2o 2v 2o 2o 2o	high	The attributive participle belongs with τῆς ἐπιβουλῆς.
+025	30	2:3	fix	1p 1p 1vc - 2o 3adv - 3adv 3o 3v 2v	medium	τι is the object of πράσσοντας, whose manner is qualified by the datives.
+025	32	2:5	fix	1s 1o 2o 2v 1o 3p 3adv 3adv 3vc 1adv - 1adv 1v 4o 4io 4io 4v	high	γενομένους links the predicate ἀδήλους. τοῖς ἐπιγινομένοις names the recipients of the example.
+025	48	2:21-2:22	fix	1adv 1s 1s 1s 1s - 1s 1s 1s 1s 2v 2o 2o 2o 1o 3adv - 3adv 3adv 3v 1v 1o 1adv - 1adv 4v 4o 4adv 4p 4adv 4adv - 5adv 5adv 5p 5adv - 5adv 5adv 5v - 6v 7v 8adv 8v 8adv	medium	τόν introduces the object of ἐμάστιξεν, resumed by αὐτόν.
+025	49	2:23	keep		medium	
+025	53	2:27-2:28	fix	1adv 1adv 1adv 1adv 1adv 1adv 2o 2v 1v 1o 3s 3s 3s 3s 3adv 3adv 3adv 3adv 3v 4s - 4s 4s 4adv 4adv 4adv 4adv 4adv 4v 8s - 8s 6adv 6v 7adv 7v 8v	medium	τοὺς ἀντιλέγοντας is the substantival accusative subject of μεταστῆσαι.
+025	59	2:32	fix	1o - 1o 1adv 1adv 2v 1v 3adv 3v 4o 4v 4adv 4adv 4adv	high	The article goes with περί. ἀδεῶς qualifies their attempt to escape.
+025	63	3:3	keep		medium	
+025	65	3:4	keep		medium	
+025	70	3:8	fix	1s - 1s 1s 1s 1s 2adv 2v 3o 3o 3adv 3adv 3adv 3v - 3o 3o 4v 5v - 1adv 1v	medium	συνδρομάς is coordinated with ταραχήν as an object of θεωροῦντες.
+025	75	3:11-3:12	keep		high	
+025	91	4:1	fix	1adv - 2adv 2v 2s 2s 2s 1s 1v 1io 1io - 1s 1adv 1adv 1adv 1adv - - 3s 4v 4io 4adv 4adv 4adv 3adv 3adv 3adv 3v 3s	medium	The participle προκατεσκιρωμένης has its own dative and temporal and local modifiers.
+025	93	4:3	keep		high	
+025	104	4:14	fix	1v - 1s 1s 1s 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 3v - 3adv 3adv 4adv 4adv 4v 4adv 4adv 4adv 4adv	medium	The phrase with εἰς extends through λατρείαν. τὸ τέλος is adverbial with ἀφανίσαι.
+025	106	4:16	unsure		medium	Several participles lack a clear main verb here. The scope of the modifiers of συνιστάμενος and λαλῶν is uncertain.
+025	107	4:17	keep		high	
+025	108	4:18	unsure		low	The genitive construction breaks off after τὸν τόπον. The relation of καθεστῶτος to the preceding groups is unclear.
+025	123	5:14	fix	1v - 1adv 1s 1s 1adv 2s 2s 2s 2s 2s 3p 3o 3o 3v 2v 4v 2o 2o	high	The guests are seen, and the king is the object of ἔνυξεν. The duty phrase identifies the official.
+025	125	5:16	fix	1o 3s 3s 1v - 2v 2adv 2adv 2adv 3v 5s 5s 5adv 5adv 5adv 5adv 5v 5adv	medium	The king gives the order. The arrivals are the accusative subject of ἀνακλῖναι.
+025	132	5:22	fix	- 1adv 1adv 1adv 1adv 1v 1o 1o 1o 1o - 2adv 2adv 2o 2v 2io 2io 2io 2o	high	τοῖς ταλαιπώροις δοκοῦσιν names the intended victims of the mockery.
+025	134	5:24	keep		high	
+025	138	5:28	fix	1s - 1vc 1p 1p 2o 2v 1p 4o 4o 4o 4o 4o 4adv 4adv 4v	medium	The second participle ἐντεθεικότος governs λήθην and its dependent genitive.
+025	152	5:42-5:43	unsure		medium	The oath shifts from accusative participles to infinitives. The attachment of τῶν συντελούντων is unclear.
+025	154	5:45-5:46	fix	1s - 1s 2o 2o 2adv - 3v 2adv 2adv 2adv 2v 2adv 2adv 2adv 2adv 5adv 5v 5adv 1adv 1adv 1adv 7s 7s 7adv 7adv 7adv 7adv 7adv 7adv 7v 6v 6adv 6adv 6adv 6adv 6adv 6adv 1v 1o 1o	medium	ὡς introduces εἶπεν. The city is the subject of a genitive absolute. τὸ προκείμενον is substantival.
+025	161	6:5	keep		high	
+025	163	6:7	keep		medium	
+025	168	6:12	fix	1s - 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1v	medium	The entire phrase ὁ … ἔχων ἅπασαν addresses God alongside αἰώνιε.
+025	205	7:3	unsure		medium	The accusatives can attach to συναθροίσαντας or supply the subject of κολάζεσθαι. The change of construction is difficult.
+025	208	7:6-7:7	keep		medium	
+025	213	7:11	fix	1v 4s 3adv 3adv 3o 3o 3v 3o 4adv 4v - 4io 4io 4io 4io	high	Those who transgressed are the accusative subject of εὐνοήσειν. γαστρὸς ἕνεκεν modifies the transgression.
+025	218	7:16	keep		high	
+025	222	7:22	fix	- 1o 1o 1o 1s 1v 1adv 1adv - 3s 2v 2o 3adv 3adv 3adv 3v 3io 4o 4o 4s 4s 4s 4v 4adv 4adv 4adv 4adv	medium	The holders are the subject of ἀποδοῦναι. The surcharge applies to repayment.
+024	1	1:1	keep		medium	
+024	15	1:13	fix	1v - 4s 4s 4s 4s 4s 4s 2p 3v 2vc 4s 4v 4adv 4adv 4adv 4adv 4adv 5adv 5v 5s 5s 5s 5s 5s	medium	The ruler and force are the plural subject of κατεκόπησαν. The priests used deceit.
+024	26	1:24-1:25	fix	1vc - 1s 1s 2o 2o 2v 2o 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv	medium	The entire series of divine titles and their complements continues the address Κύριε.
+024	36	1:33-1:34	keep		high	
+024	38	1:36	keep		high	
+024	57	2:17-2:18	fix	1s - 1s 1s 2v 2o 2o 2o 2o - 3v 3o 3o 3o 3io 3o 3o 3o 3o 3o 3o 3o 3o 3o - 4v 4adv 4adv 4adv	high	καί joins the kingdom to the direct objects of ἀποδούς, not to πᾶσιν.
+024	82	3:10-3:11	unsure		medium	The indirect statement gives way to a broken parenthesis at οὕτως διαβάλλων. The subject of the participle is incomplete.
+024	92	3:19	keep		high	
+024	105	3:30	fix	- 1s 2adv 2adv 2o 2o 2o 2v 1s 3s 3s 3v 3s 1o 1o 1o 1v	high	τοῦ παντοκράτορος belongs to κυρίου in the genitive absolute. καί joins the two genitives of content.
+024	119	4:6	keep		medium	
+024	129	4:17	keep		high	
+024	134	4:22	fix	1adv - 2adv 2adv 2adv - 2adv 2adv 2v 1adv 1adv - 1adv 1v	high	βοῶν is the genitive plural of βοή paired with torchlight under μετά.
+024	145	4:30	keep		high	
+024	153	4:36	keep		high	
+024	175	5:9	fix	1s 2o 2o 2o 2v 1adv 1adv 1v 3adv 3adv 3v - 4adv 4adv 4adv 4v 4o	medium	The journey to Sparta and the hope of obtaining protection are separate participial clauses.
+024	184	5:18	unsure		medium	The comparison with Heliodorus could supply an elliptical predicate or introduce a parenthetic description.
+024	219	6:19-6:20	keep		medium	
+024	221	6:23-6:25	keep		high	
+024	223	6:27-6:28	keep		medium	
+024	224	6:28-6:29	fix	1o - 1v 3adv 3adv 3adv 3adv 3v 4s 4v 4adv 4adv 4o 4adv 4adv 4o 4o2 4adv 4adv 4adv 4adv 4adv - 6s 6v 4adv	medium	The destination goes with ἦλθεν. δυσμένειαν is the resulting attitude and ἀπόνοιαν completes διά around the parenthesis.
+024	238	7:9	keep		high	
+024	275	7:42	keep		high	
+024	287	8:11	keep		high	
+024	299	8:24	keep		medium	
+024	301	8:26	fix	1v - 1s 1s 1s 1s 1s 2adv 2adv 2adv 2adv 2v 3v 3o	high	ἦν reports the occurrence of the day before the Sabbath, with no predicate complement.
+024	315	9:2	fix	- 1v 2v 3s 3s 2adv 2adv 2adv 3o 3o 3o 3v	high	Antiochus is the accusative subject of ποιήσασθαι, modified by τροπωθέντα.
+024	316	9:3	fix	1v - 2io 1adv 1adv 2v 2s 2s 2s 2s 2s 2s 2s 2s	high	News reaches αὐτῷ. γεγονότα completes the subject τὰ … γεγονότα.
+024	323	9:7-9:8	keep		medium	
+024	325	9:10	keep		medium	
+024	337	9:23-9:24	keep		high	
+024	359	10:16	keep		medium	
+024	362	10:20	keep		high	
+024	368	10:25-10:27	keep		medium	
+024	377	10:33	keep		high	
+024	379	10:35	keep		high	
+024	386	11:6	fix	- - 1v 1s 1s 1s 1s 2v 1o 2o 2o 3adv 3adv 3adv 3adv 3v 3adv 3adv 3adv 3o 3o 4o 4o 4v 4adv 4adv 4io 4io	medium	αὐτόν is the accusative object of the report construction with a supplementary participle.
+024	407	11:23-11:24	unsure		low	The letter shifts from genitive singular βουλομένου to nominative plural ἀκηκοότες. The scope of γενέσθαι is uncertain.
+024	419	11:34	keep		high	
+024	434	12:11	fix	1v - 1s 1s - 2s 2s 2s 2s 2adv 2adv 2adv 2adv 2adv 2adv 2v 3v 4s 4s 4v 5v 5s 5s 5o 5io 6v - 7o 7v - 8adv 8adv 8adv 8v 8o	medium	The nomads are the subject of ἠξίουν. Judas is rightly the subject of δοῦναι.
+024	439	12:15	fix	1s - 1s 1s 1s 2v 2o 2o 2o 2o 2o 2o 3adv 3adv - 3adv 3adv 3v 3o 3o 3adv 3adv 3adv 3adv 1v 1adv 1o 1o	high	The second τόν resumes δυνάστην. Jericho is the object of κατακρημνίσαντα.
+024	443	12:19	fix	3s - - 3s 3s 3s 3s 3s 3s 2v 3o 4adv 4adv 3v 4v 4adv 4adv 4adv 3o 3o 3o 3o	medium	The commanders destroyed the men whom Timothy had left in the fort. The agent and place modify καταλειφθέντας.
+024	448	12:22	unsure		medium	γενομένης agrees with ἐπιφανίας, but φόβου and the preceding genitive construction admit more than one grouping.
+024	463	12:36-12:37	fix	1s - 1s 1s 1s 1adv 1adv 1v - 2p 2vc 3v 8s 3o 3o 4p 4v - 5p 5v 5p 5p 6v 6adv 6adv 6adv 6o 6adv 6adv 6o 7v 7adv 7io 7io 7io 7io 8o 8v 8o	medium	Judas is the subject of ἐποιήσατο, distinct from ἐνσείσας. τοῦ πολέμου depends on προοδηγόν.
+024	466	12:39	keep		high	
+024	475	13:1-13:2	keep		medium	
+024	484	13:10-13:11	fix	1v - 2s 1o 2v 2io 2io 3adv 3adv 3adv 3adv 3v 3o 3o - 4adv - 4adv - 4adv 4v 4o 9o 9o 9o 9o 9o 9o 9o 9v 5v - 7o 6adv 6adv 6v 7o 7adv 7v 8io 8io 8io 8p 8vc	medium	Judas gives the order. στερεῖσθαι governs the genitives and the recovering people are the object of ἐᾶσαι.
