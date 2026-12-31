@@ -27,8 +27,8 @@ it('has a verse and a word for every line and paragraph of the LXX layout', () =
     for (const [key, value] of Object.entries(entries)) {
       const verse = verses.get(key);
       expect(verse, `${work} ${key}`).toBeDefined();
-      if (value === 'p') continue;
-      const starts = value.split(' ').map(Number);
+      const starts = value.split(' ').filter((part) => part !== 'p').map(Number);
+      if (!starts.length) continue;
       expect(starts, `${work} ${key}`).toEqual([...new Set(starts)].sort((a, b) => a - b));
       expect(starts.at(-1), `${work} ${key}`).toBeLessThanOrEqual(verse!.editionText!.text.split(' ').length);
     }

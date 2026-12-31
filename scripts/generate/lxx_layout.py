@@ -3,6 +3,7 @@
 Lines (LXX): the <l> elements of Swete's text, as printed. Two things of the printed page are undone: a psalm title is
 prose, and a rest of one or two words, or a leaning pronoun,
 is the turned-over end of its line.
+Where he prints prose but the World English Bible sets poetry (the Prophets), and in Baruch 3:9-5:9, the lines are cut by rule.
 Paragraphs: the World English Bible Updated (public domain), at the start of a verse only. An LXX verse
 is matched with the English verse of the same meaning (glosses of its words, and its neighbours), because the numbers differ.
 
@@ -70,8 +71,28 @@ def web_paragraphs(code):
     return out
 
 
+def web_poetry(code):
+    """{(chapter, verse)} that the World English Bible sets as poetry."""
+    src = open(glob.glob(f'.generate-cache/webu/usfm/*-{code}engwebu.usfm')[0], encoding='utf-8').read(); out, c, q = set(), 0, False
+    for m in re.finditer(r'\\(c|v|p|pi1|m|q\d?)\b ?(\d+)?', src):
+        if m[1] == 'c': c, q = int(m[2]), False
+        elif m[1] == 'v':
+            if q: out.add((c, int(m[2])))
+        else: q = m[1][0] == 'q'
+    return out
+
+
+def cut(words):
+    """Line starts by punctuation, at least four words to a line. Against Swete's own lines 92-95% of these breaks are right in
+    Sirach, Wisdom and Proverbs (83% in Psalms), and 70-82% of his are found."""
+    idx, starts, last = sorted(words), [1], 0; stop = lambda i: re.search(r'[,.;·:]', words[idx[i]].get('after') or '')
+    for i in range(1, len(idx)):
+        if stop(i - 1) and not stop(i) and i - last >= 4 and len(idx) - i >= 4: starts.append(idx[i]); last = i
+    return starts
+
+
 def paragraphs(job):
-    work, breaks = job; codes = BOOKS[work].split(); G0 = L.swete(work); gl = json.load(open('src/io/lxx-glosses/corpus.json', encoding='utf-8'))
+    work, breaks, poetry = job; codes = BOOKS[work].split(); G0 = L.swete(work); gl = json.load(open('src/io/lxx-glosses/corpus.json', encoding='utf-8'))
     key = lambda w: (gl.get(f"{ {'participle': 'verb', 'infinitive': 'verb'}.get(w['pos'], w['pos'])}|{L.U.normalize('NFC', (w['lemma'] or '').lower()).replace('ς', 'σ')}") or L.latin(w))
     G = [(k, L.stems(' '.join(key(w) for w in ws.values()))) for k, ws in G0.items()]
     E = [((code, *k), L.stems(t)) for code in codes for k, (t, _) in L.usfm(code).items()]
@@ -87,26 +108,36 @@ def paragraphs(job):
             for i in where[s]: row[i] += idf[s]
         S.append({i: x / ng[j] / ne[i] for i, x in row.items()})
     at = lambda i, j: S[j].get(i, 0) if 0 <= j < len(G) else 0
-    out, same = [], 0
+    out, verse_lines, same = [], {}, 0
     for j, (k, _) in enumerate(G):
         cand = {i + d for d in (-1, 0, 1) for i in S[j]} & set(range(len(E)))
         if not cand: continue
         score = lambda i: at(i, j) + .5 * at(i - 1, j - 1) + .5 * at(i + 1, j + 1) + .25 * at(i - 2, j - 2) + .25 * at(i + 2, j + 2)
         i = max(cand, key=score); code, c, v = E[i][0]; same += f'{c}:{v}' == ':'.join(k)
         if at(i, j) > .12 and (c, int(re.match(r'\d+', v)[0])) in breaks[code] and re.fullmatch(r'\d+', v): out.append(':'.join(k).lstrip(':'))
-    return work, out, same / len(G)
+        n = int(re.match(r'\d+', v)[0])
+        poem = work == '050' and (3, 9) <= (int(k[0]), int(re.match(r'\d+', k[1])[0])) <= (5, 9)   # Baruch: set as prose in both
+        if poem or at(i, j) > .12 and (c, n) in poetry[code]: verse_lines[':'.join(k).lstrip(':')] = cut(G0[k])
+    keys = [':'.join(k).lstrip(':') for k, _ in G]   # one or two verses inside a poem that found no English go with it
+    for gap in (1, 2):
+        for j in range(1, len(keys) - gap):
+            if keys[j - 1] in verse_lines and keys[j + gap] in verse_lines:
+                for x in range(j, j + gap): verse_lines.setdefault(keys[x], cut(G0[G[x][0]]))
+    return work, (out, verse_lines), same / len(G)
 
 
 if __name__ == '__main__':
     breaks = {c: web_paragraphs(c) for c in {c for v in BOOKS.values() for c in v.split()} | set(NT)}
+    poetry = {c: web_poetry(c) for v in BOOKS.values() for c in v.split()}
     works = sorted(p.stem for p in Path('public/lxx-morph').glob('*.json')); L_ = {w: lines(w) for w in works}
-    with Pool(6) as pool: P = {w: (ps, same) for w, ps, same in pool.imap_unordered(paragraphs, [(w, breaks) for w in works if w in BOOKS])}
+    with Pool(6) as pool: P = {w: (ps, same) for w, ps, same in pool.imap_unordered(paragraphs, [(w, breaks, poetry) for w in works if w in BOOKS])}
     lxx = {}
     for w in works:
         d = {k: ' '.join(map(str, v)) for k, v in L_[w].items() if v}
-        for k in P.get(w, ([], 0))[0]:
-            if k not in d: d[k] = 'p'
+        opens, verse_lines = P.get(w, (([], {}), 0))[0]
+        for k, v in verse_lines.items(): d.setdefault(k, ' '.join(map(str, v)))
+        for k in opens: d[k] = f'p {d[k]}' if k in d else 'p'
         if d: lxx[w] = d
-        print(w, 'verses with lines', len(L_[w]), 'paragraphs', len(P.get(w, ([], 0))[0]), 'same number as English', f"{P.get(w, ([], 0))[1]:.0%}")
+        print(w, 'verses with lines', len(L_[w]), 'by rule', len(set(verse_lines) - set(L_[w])), 'paragraphs', len(opens))
     nt = {c: ' '.join(f'{a}:{b}' for a, b in sorted(breaks[c])) for c in NT}; print('NT paragraphs', sum(len(breaks[c]) for c in NT))
     Path('src/ui/greek-layout.json').write_text(json.dumps({'lxx': lxx, 'nt': nt}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
