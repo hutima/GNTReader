@@ -231,8 +231,8 @@ The hotfix passed the production build, lint, typecheck, 73 Python and 289 Vites
 
 ## v1.2.1 plan (user, 2026-12-30)
 
-Three independent items. For this release the user allows work past 75% of the five-hour limit. Run at most 2 agents at once, lead included, and a third
-once the limit has reset (22:40 on 2026-12-30). Workers do not commit, push, switch branches or start other agents: the lead reviews, runs
+Three independent items. Budget (user): work may pass 75% of the five-hour limit only until the reset at 22:40 on 2026-12-30, because that reset was minutes
+away, with at most 2 agents at once, lead included. After the reset, up to 3 agents, and the 75% cap applies again: at 75% start nothing new and save state. Workers do not commit, push, switch branches or start other agents: the lead reviews, runs
 `scripts/generate/swete_wave/verify.sh` to ALL GREEN, checks a real browser at phone and desktop size, commits named files and pushes to `main`.
 
 | Item | Files | Status |
@@ -296,8 +296,7 @@ Facts for item C, checked 2026-12-30:
 
 ## After v1.2.1: refine tags, morphology and glosses (user, 2026-12-30)
 
-Start only when all three v1.2.1 items are live. Use spare tokens, but only **up to 75% of the five-hour limit**: at 75% save state and stop. The allowance to pass
-75% covers the three v1.2.1 items only. Work on the cheapest, surest gains first, in small batches, each checked, committed and pushed:
+Start only when all three v1.2.1 items are live. Use spare tokens, but only **up to 75% of the five-hour limit**: at 75% save state and stop. Work on the cheapest, surest gains first, in small batches, each checked, committed and pushed:
 
 1. **Words without morphology or a gloss.** 2,642 words, most in `001`, `008`, `014`, `004` and `012`. Many are scan errors: compare the verse with Wong and Jasinski, correct the
    XML in `public/lxx/`, then add safe forms to `scripts/generate/lxx-reviewed-forms.json`. Leave forms with several possible parsings unless the sentence settles them.
