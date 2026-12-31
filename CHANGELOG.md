@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- `lxx-verse-map.json` gives the English (BSB) verse for each verse of Swete's Greek Old Testament, for ScriptureDiagrammer. It is made by script and checked by sample; a Greek verse that covers two English ones may name only one.
+
 - 545 words of the Greek Old Testament that had no grammar entry now have a dictionary form and parsing, read from their verses by a model. In the dictionary, 21 pairs of spellings of one LXX name are one row, and letter numerals (`η᾽`, 8) are no longer filed with the word their letter spells (`ἤ`).
 
 - 783 more verses of the Greek Old Testament are set as poetry, mostly in Isaiah, Jeremiah, Ezekiel and the smaller Prophets, where the BSB sets poetry and Swete prints prose. The line cuts are automatic.
