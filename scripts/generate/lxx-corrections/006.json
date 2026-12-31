@@ -20,5 +20,13 @@
       "propernoun"
     ],
     "note": "Name aligned to a neighbouring word of the source; reviewed against Swete."
-  }
+  },
+  {"ref": "7:18", "index": 3, "word": "Ἀχὰρ", "annotation": ["Ἀχάρ", "indeclinable", "propernoun"], "note": "Name in this verse; the seed gave it the entry of a verb."},
+  {"ref": "19:19", "index": 2, "word": "Ἁγεὶν", "annotation": ["Ἁγείν", "indeclinable", "propernoun"], "note": "Name in this verse; the seed gave it the entry of a verb."},
+  {"ref": "10:10", "index": 14, "word": "συντρίψει", "annotation": ["σύντριψις", "fem dat sg", "noun"], "note": "Dative noun with its adjective, preposition or verb; the seed read a future verb."},
+  {"ref": "5:1", "index": 18, "word": "Φοινίκης", "annotation": ["Φοινίκη", "fem gen sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "10:39", "index": 43, "word": "Δαβεὶρ", "annotation": ["Δαβείρ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "15:15", "index": 8, "word": "Δαβείρ", "annotation": ["Δαβείρ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "19:34", "index": 12, "word": "Ἱακᾶνα", "annotation": ["Ἱακᾶνα", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "19:47a", "index": 11, "word": "Σαλαμείν", "annotation": ["Σαλαμείν", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
 ]

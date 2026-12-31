@@ -1,0 +1,8 @@
+[
+  {"ref": "14:13", "index": 3, "word": "ὄφελον", "annotation": ["ὄφελον", "", "particle"], "note": "Fixed wish particle, \"would that\", not a finite form of ὀφείλω with a subject."},
+  {"ref": "30:24", "index": 3, "word": "ὄφελον", "annotation": ["ὄφελον", "", "particle"], "note": "Fixed wish particle, \"would that\", not a finite form of ὀφείλω with a subject."},
+  {"ref": "42:12", "index": 10, "word": "ἔμπροσθεν", "annotation": ["ἔμπροσθεν", "", "adverb"], "note": "Indeclinable; the case belongs to the article, not to this word."},
+  {"ref": "40:22", "index": 5, "word": "ἱκετηρίᾳ", "annotation": ["ἱκετηρία", "fem dat sg", "noun"], "note": "Dictionary form corrected."},
+  {"ref": "7:2", "index": 9, "word": "τετευχὼς", "annotation": ["τυγχάνω", "perf ptc act masc nom/voc sg", "participle"], "note": "Dictionary form corrected."},
+  {"ref": "40:25", "index": 9, "word": "Φοινίκων", "annotation": ["Φοῖνιξ", "masc gen pl", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+]

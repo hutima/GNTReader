@@ -1,0 +1,7 @@
+[
+  {"ref": "5:3", "index": 7, "word": "Ὄφελον", "annotation": ["ὄφελον", "", "particle"], "note": "Fixed wish particle, \"would that\", not a finite form of ὀφείλω with a subject."},
+  {"ref": "19:13", "index": 13, "word": "Ἁνὲς", "annotation": ["Ἁνές", "indeclinable", "propernoun"], "note": "Name in this verse; the seed gave it the entry of a verb."},
+  {"ref": "21:11", "index": 21, "word": "ἔμπροσθεν", "annotation": ["ἔμπροσθεν", "", "adverb"], "note": "Indeclinable; the case belongs to the article, not to this word."},
+  {"ref": "10:29", "index": 13, "word": "ἔμπροσθεν", "annotation": ["ἔμπροσθεν", "", "preposition"], "note": "Preposition with a genitive."},
+  {"ref": "25:5", "index": 14, "word": "ἀραβὼθ", "annotation": ["Ἀραβώθ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+]

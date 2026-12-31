@@ -42,5 +42,7 @@
       "verb"
     ],
     "note": "Reviewed in the corrected Swete context after witness alignment."
-  }
+  },
+  {"ref": "2:3", "index": 2, "word": "ἔμπροσθεν", "annotation": ["ἔμπροσθεν", "", "preposition"], "note": "Preposition with a genitive."},
+  {"ref": "3:17", "index": 10, "word": "κατασκηνῶν", "annotation": ["κατασκηνόω", "pres ptc act masc nom sg", "participle"], "note": "Dictionary form corrected."}
 ]

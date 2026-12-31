@@ -124,5 +124,6 @@
   {"ref": "147:5", "index": 9, "word": "πάσσοντος", "annotation": ["πάσσω", "pres ptc act masc/neut gen sg", "participle"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "148:13", "index": 1, "word": "αἰνεσάτωσαν", "annotation": ["αἰνέω", "aor imperat act 3rd pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "149:3", "index": 1, "word": "αἰνεσάτωσαν", "annotation": ["αἰνέω", "aor imperat act 3rd pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
-  {"ref": "149:6", "index": 10, "word": "δίστομοι", "annotation": ["δίστομος", "masc/fem nom/voc pl", "adjective"], "note": "Reviewed against the Swete clause, correcting the seed lemma or part of speech before glossing."}
+  {"ref": "149:6", "index": 10, "word": "δίστομοι", "annotation": ["δίστομος", "masc/fem nom/voc pl", "adjective"], "note": "Reviewed against the Swete clause, correcting the seed lemma or part of speech before glossing."},
+  {"ref": "118:5", "index": 1, "word": "ὄφελον", "annotation": ["ὄφελον", "", "particle"], "note": "Fixed wish particle, \"would that\", not a finite form of ὀφείλω with a subject."}
 ]

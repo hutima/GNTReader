@@ -9,5 +9,13 @@
       "propernoun"
     ],
     "note": "Name aligned to a neighbouring word of the source; reviewed against Swete."
-  }
+  },
+  {"ref": "24:6", "index": 17, "word": "Εἰδὰν", "annotation": ["Εἰδάν", "indeclinable", "propernoun"], "note": "Name in this verse; the seed gave it the entry of a verb."},
+  {"ref": "23:4", "index": 5, "word": "πρωίας", "annotation": ["πρωΐα", "fem gen sg", "noun"], "note": "Dictionary form corrected."},
+  {"ref": "5:22", "index": 13, "word": "Τιτάνων", "annotation": ["τιτάν", "masc gen pl", "noun"], "note": "Dictionary form corrected."},
+  {"ref": "4:6", "index": 16, "word": "Βαμμὰ", "annotation": ["Βαμμά", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "21:12", "index": 28, "word": "Βαίθ", "annotation": ["Βαίθ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "15:28", "index": 6, "word": "ἀραβὼθ", "annotation": ["Ἀραβώθ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "17:16", "index": 15, "word": "ἀραβὼθ", "annotation": ["Ἀραβώθ", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "23:33", "index": 6, "word": "Ἀραὶ", "annotation": ["Ἀραί", "indeclinable", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
 ]

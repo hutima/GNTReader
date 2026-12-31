@@ -58,5 +58,9 @@
   {"ref": "48:11", "index": 11, "word": "ἐστερήθην", "annotation": ["στερέω", "aor ind pass 1st sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "49:5", "index": 5, "word": "συνετέλεσαν", "annotation": ["συντελέω", "aor ind act 3rd pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "49:8", "index": 3, "word": "αἰνέσαισαν", "annotation": ["αἰνέω", "aor opt act 3rd pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
-  {"ref": "49:9", "index": 10, "word": "ἐκοιμήθης", "annotation": ["κοιμάω", "aor ind pass 2nd sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."}
+  {"ref": "49:9", "index": 10, "word": "ἐκοιμήθης", "annotation": ["κοιμάω", "aor ind pass 2nd sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
+  {"ref": "24:16", "index": 7, "word": "ὄψει", "annotation": ["ὄψις", "fem dat sg", "noun"], "note": "Noun after an article or preposition; the seed read the future of ὁράω."},
+  {"ref": "26:7", "index": 38, "word": "ὄψει", "annotation": ["ὄψις", "fem dat sg", "noun"], "note": "Noun after an article or preposition; the seed read the future of ὁράω."},
+  {"ref": "29:17", "index": 15, "word": "ὄψει", "annotation": ["ὄψις", "fem dat sg", "noun"], "note": "Noun after an article or preposition; the seed read the future of ὁράω."},
+  {"ref": "39:6", "index": 32, "word": "ὄψει", "annotation": ["ὄψις", "fem dat sg", "noun"], "note": "Noun after an article or preposition; the seed read the future of ὁράω."}
 ]

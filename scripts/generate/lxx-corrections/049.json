@@ -65,5 +65,8 @@
   {"ref": "51:2", "index": 7, "word": "Ὑμεῖς", "annotation": ["σύ", "2nd nom pl", "pronoun"], "note": "Nominative plural of the second-person pronoun."},
   {"ref": "51:33", "index": 12, "word": "ἐκοιμήθην", "annotation": ["κοιμάω", "aor ind pass 1st sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
   {"ref": "52:4", "index": 29, "word": "περιεχαράκωσαν", "annotation": ["περιχαρακόω", "aor ind act 3rd pl", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
-  {"ref": "52:21", "index": 16, "word": "περιεκύκλου", "annotation": ["περικυκλόω", "imperf ind act 3rd sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."}
+  {"ref": "52:21", "index": 16, "word": "περιεκύκλου", "annotation": ["περικυκλόω", "imperf ind act 3rd sg", "verb"], "note": "The Swete spelling and syntax support this seed analysis."},
+  {"ref": "6:20", "index": 4, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
+  {"ref": "17:26", "index": 36, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
+  {"ref": "48:5", "index": 25, "word": "λίβανος", "annotation": ["λίβανος", "masc nom sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."}
 ]

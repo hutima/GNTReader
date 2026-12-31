@@ -1,0 +1,6 @@
+[
+  {"ref": "14:2", "index": 18, "word": "ὄφελον", "annotation": ["ὄφελον", "", "particle"], "note": "Fixed wish particle, \"would that\", not a finite form of ὀφείλω with a subject."},
+  {"ref": "20:3", "index": 8, "word": "Ὄφελον", "annotation": ["ὄφελον", "", "particle"], "note": "Fixed wish particle, \"would that\", not a finite form of ὀφείλω with a subject."},
+  {"ref": "8:9", "index": 11, "word": "συνάξεις", "annotation": ["συνάγω", "fut ind act 2nd sg", "verb"], "note": "Dictionary form corrected."},
+  {"ref": "5:15", "index": 32, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."}
+]
