@@ -499,3 +499,77 @@ work	ref	index	word	lemma	parsing	pos	confidence	note
 051	3:45	5	Ἄιν	Ἄιν	indeclinable	propernoun	high	
 051	3:52	1	Τιαδή	Τιαδή	indeclinable	propernoun	high	
 051	3:58	1	Ῥήχς	Ῥήχς	indeclinable	propernoun	high	
+051	3:61	1	Χσέν	Χσέν	indeclinable	propernoun	high	
+051	3:63	4	ἀνάκτησιν	ἀνάκτησις	fem acc sg	noun	medium	Paired with καθέδραν, though ἀνάστασιν would fit the contrast.
+051	4:2	1	Βή	Βή	indeclinable	propernoun	high	
+051	4:3	1	Γίμελ	Γίμελ	indeclinable	propernoun	high	
+051	4:4	1	Δάλεθ	Δάλεθ	indeclinable	propernoun	high	
+051	4:7	1	Ζάιν	Ζάιν	indeclinable	propernoun	high	
+051	4:10	1	Ἰώδ	Ἰώδ	indeclinable	propernoun	high	
+051	4:15	1	Σάμεχ	Σάμεχ	indeclinable	propernoun	high	
+051	4:16	1	Ἄιν	Ἄιν	indeclinable	propernoun	high	
+051	4:18	1	Τιαδή	Τιαδή	indeclinable	propernoun	high	
+051	4:20	1	Ῥήχς	Ῥήχς	indeclinable	propernoun	high	
+051	4:21	1	Χσέν	Χσέν	indeclinable	propernoun	high	
+052	56	17	διαθῶσιν	διατίθημι	aor subj act 3rd pl	verb	medium	οὐ μή with the plural gods as subject. The sense is unusual.
+053	1:15	2	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+053	2:1	8	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+053	8:2	2	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+053	10:1	12	χερουβεὶν	Χερούβ	indeclinable	propernoun	medium	Transliterated plural with final ν for μ.
+053	10:2	19	χερουβείν	Χερούβ	indeclinable	propernoun	medium	Transliterated plural with final ν for μ.
+053	10:2	30	χερουβεὶν	Χερούβ	indeclinable	propernoun	medium	Transliterated plural with final ν for μ.
+053	10:15	9	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+053	16:30	16	πόρνμς				low	SCAN? πόρνης
+053	31:6	26	κατῴκησε	κατοικέω	aor ind act 3rd sg	verb	high	
+053	37:8	2	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+053	39:9	19	τοξεύμασι	τόξευμα	neut dat pl	noun	high	
+053	40:21	14	αἰλαμμὼν	αἰλαμμών	indeclinable	noun	high	Unchanged with both τὰ and τῷ.
+053	40:29	9	αἰλαμμὼν	αἰλαμμών	indeclinable	noun	high	Unchanged with both τὰ and τῷ.
+053	40:29	19	αἰλαμμὼν	αἰλαμμών	indeclinable	noun	high	Unchanged with both τὰ and τῷ.
+053	45:24	13	εἳν	εἵν	indeclinable	noun	high	
+053	46:7	23	εἳν	εἵν	indeclinable	noun	high	
+053	46:11	31	εἳν	εἵν	indeclinable	noun	high	
+053	46:14	15	εἳν	εἵν	indeclinable	noun	high	
+053	47:18	8	Δωρανείτιδος	Δωρανεῖτις	fem gen sg	propernoun	medium	Regional name in -ῖτις with ει spelling.
+054	1:5	28	κυβερνῶν				low	SCAN? κυβερνᾷν as in Susanna (Theodotion) 1:5 after ἐδόκουν.
+055	1:2	8	Χελκείου	Χελκείας	masc gen sg	propernoun	high	
+056	4:34c	157	φαρές	φαρές	indeclinable	noun	medium	Quoted Aramaic inscription term, distinct from the person Φάρες.
+056	4:34c	166	φαρές	φαρές	indeclinable	noun	medium	Quoted Aramaic inscription term, distinct from the person Φάρες.
+056	9:27	27	ξβ᾿	ξβ᾽		numeral	high	
+056	11:2	16	ὁ΄				low	SCAN? ὁ before τέταρτος
+056	11:30	33	ἁγίου	ἅγιος	masc/neut gen sg	adjective	medium	Substantival genitive after διαθήκην.
+057	1:3	25	φορθομμείν	φορθομμείν	indeclinable	noun	medium	Transliterated court rank after ἀπὸ τῶν.
+057	2:26	20	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	2:41	34	ἀναμεμιγμένον	ἀναμίγνυμι	perf ptc pass masc acc sg	participle	high	
+057	2:43	5	ἀναμεμιγμένον	ἀναμίγνυμι	perf ptc pass masc acc sg	participle	high	
+057	2:43	24	ἀναμίγνυται	ἀναμίγνυμι	pres ind mid/pass 3rd sg	verb	high	
+057	2:46	13	μαννὰ	μαναά	indeclinable	noun	medium	Offering paired with incense, as in the earlier cultic use.
+057	3:34	3	παραδοῖς	παραδίδωμι	aor subj act 2nd sg	verb	medium	Prohibition with μή favors the Koine subjunctive in -οῖς.
+057	3:54	8	χερουβείν	Χερούβ	indeclinable	propernoun	medium	Transliterated plural with final ν for μ.
+057	4:2	2	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	4:10	12	εἴρ	εἴρ	indeclinable	noun	medium	Aramaic watcher term, unchanged across cases.
+057	4:14	3	εἲρ	εἴρ	indeclinable	noun	medium	Aramaic watcher term, unchanged across cases.
+057	4:14	31	ἐξουθένημα	ἐξουθένημα	neut acc sg	noun	high	
+057	4:15	5	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	4:16	7	ἀπενεώθη				low	UNSURE: ἀπενεόω or ἀπενεόομαι for Daniel being struck dumb.
+057	4:20	6	εἲρ	εἴρ	indeclinable	noun	medium	Aramaic watcher term, unchanged across cases.
+057	5:25	9	φαρές	φαρές	indeclinable	noun	medium	Quoted Aramaic inscription term, distinct from the person Φάρες.
+057	5:28	1	φαρές	φαρές	indeclinable	noun	medium	Quoted Aramaic inscription term, distinct from the person Φάρες.
+057	8:3	7	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	8:4	1	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	8:6	11	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	8:7	2	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	8:13	11	φελμουνεὶ				low	UNSURE: φελμουνεί as an indefinite designation or Φελμουνεί as the speaker’s name.
+057	9:21	13	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	10:3	16	ἄλιμμα	ἄλειμμα	neut acc sg	noun	medium	Cognate accusative with ἠλειψάμην.
+057	10:5	7	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	10:5	13	βαδδείν	βαδδείν	indeclinable	noun	high	
+057	10:7	2	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	10:7	15	ἴδον	ὁράω	aor ind act 3rd pl	verb	high	Subject οἱ μετ᾿ ἐμοῦ contrasts with Daniel.
+057	10:8	6	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+057	10:13	25	κατέλειπον	καταλείπω	imperf ind act 1st sg	verb	high	The speaker continues in the first person with the λειπ- stem.
+057	11:16	24	σαβείρ				low	UNSURE: σαβείρ as a landscape term or a variant of σαβαείν in 11:41.
+057	11:38	3	μαωζεὶν	μαωζείν	indeclinable	noun	medium	Transliterated term for strongholds qualifying θεόν.
+057	11:41	7	σαβαείν	σαβαείν	indeclinable	noun	medium	Transliterated epithet applied to the land and the holy mountain.
+057	11:45	13	σαβαεὶν	σαβαείν	indeclinable	noun	medium	Transliterated epithet applied to the land and the holy mountain.
+057	12:4	6	λοιποὺς	λοιπός	masc acc pl	adjective	medium	Substantival after τούς. The sense is unusual.
