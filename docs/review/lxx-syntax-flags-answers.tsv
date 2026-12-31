@@ -19,12 +19,12 @@ work	sentence	ref	verdict	tags	confidence	note
 025	107	4:17	keep		high	
 025	108	4:18	unsure		low	The genitive construction breaks off after τὸν τόπον. The relation of καθεστῶτος to the preceding groups is unclear.
 025	123	5:14	fix	1v - 1adv 1s 1s 1adv 2s 2s 2s 2s 2s 3p 3o 3o 3v 2v 4v 2o 2o	high	The guests are seen, and the king is the object of ἔνυξεν. The duty phrase identifies the official.
-025	125	5:16	fix	1o 3s 3s 1v - 2v 2adv 2adv 2adv 3v 5s 5s 5adv 5adv 5adv 5adv 5v 5adv	medium	The king gives the order. The arrivals are the accusative subject of ἀνακλῖναι.
+025	125	5:16	unsure		medium	The guests may be ordered to recline or be the object of transitive ἀνακλῖναι.
 025	132	5:22	fix	- 1adv 1adv 1adv 1adv 1v 1o 1o 1o 1o - 2adv 2adv 2o 2v 2io 2io 2io 2o	high	τοῖς ταλαιπώροις δοκοῦσιν names the intended victims of the mockery.
 025	134	5:24	keep		high	
 025	138	5:28	fix	1s - 1vc 1p 1p 2o 2v 1p 4o 4o 4o 4o 4o 4adv 4adv 4v	medium	The second participle ἐντεθεικότος governs λήθην and its dependent genitive.
 025	152	5:42-5:43	unsure		medium	The oath shifts from accusative participles to infinitives. The attachment of τῶν συντελούντων is unclear.
-025	154	5:45-5:46	fix	1s - 1s 2o 2o 2adv - 3v 2adv 2adv 2adv 2v 2adv 2adv 2adv 2adv 5adv 5v 5adv 1adv 1adv 1adv 7s 7s 7adv 7adv 7adv 7adv 7adv 7adv 7v 6v 6adv 6adv 6adv 6adv 6adv 6adv 1v 1o 1o	medium	ὡς introduces εἶπεν. The city is the subject of a genitive absolute. τὸ προκείμενον is substantival.
+025	154	5:45-5:46	fix	1s - 1s 2o 2o 2adv - 3v 2adv 2adv 2adv 2v 2adv 2adv 2adv 2adv 5adv 5v 5adv 1adv 1adv 1adv 7s 7s 7adv 7adv 7adv 7adv 7adv 7adv 7v 6v 6adv 6adv 6adv 1adv 1adv 1adv 1v 1o 1o	medium	ὡς introduces εἶπεν. The city is the subject of a genitive absolute. ἐπὶ τὸ προκείμενον goes with ὤτρυνε.
 025	161	6:5	keep		high	
 025	163	6:7	keep		medium	
 025	168	6:12	fix	1s - 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1v	medium	The entire phrase ὁ … ἔχων ἅπασαν addresses God alongside αἰώνιε.
@@ -259,7 +259,7 @@ work	sentence	ref	verdict	tags	confidence	note
 016	356	16:2-16:3	fix	- 1v 1s 1o 1o 1o 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv - 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 3v 3adv 3adv 4v 5v 5o 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv	high	τόν refers back to the recipient after πρός, outside the participle’s clause.
 016	382	17:8	keep		high	
 016	383	17:8	fix	1s 1s 1s 1p 1p 1p 1p 1p	medium	The names and priestly title identify οἱ μετʼ αὐτῶν.
-016	396	17:19	fix	1s 1p 1p 1p 1p 2adv 3o 3v 3s 3s 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv	high	The substantival expression οἱ λειτουργοῦντες τῷ βασιλεῖ is the predicate of οὗτοι.
+016	396	17:19	fix	1s 1p 1p 1p 1p 1adv 3o 3v 3s 3s 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv	high	The substantival expression οἱ λειτουργοῦντες τῷ βασιλεῖ is the predicate of οὗτοι.
 016	433	18:23	unsure		low	Repeated πνεῦμα and παρʼ ἐμοῦ leave the question without a clear main verb.
 016	463	19:11	keep		high	
 016	472	20:10	fix	- 1adv 1adv 1s 1s 1s 1s 1s 3adv 3adv 2adv 2v 2io 2io 3v 3adv 3adv 4v 4s 4adv 4adv 4adv - 5v 5adv 5adv - 6adv 6v 6o	high	εἰς οὕς is a single directional phrase with διελθεῖν, resumed by δι᾿ αὐτῶν.
@@ -278,7 +278,7 @@ work	sentence	ref	verdict	tags	confidence	note
 016	782	29:33	fix	- 1s 1s 1s 1p 2s 2p 2p	high	The numbers give separate totals for consecrated cattle and sheep.
 016	807	30:17	keep		medium	
 016	811	30:21	fix	- 1v 1s 1s 1s 1s 2v 2adv 2adv 1o 1o 1o 1o 1adv 1adv 1adv 1adv 1adv - 3v 3io 3io 3adv 3adv 3adv 3s 3s 3s 3s 3s 3s 3adv 3adv 3io 3io	high	οἱ resumes the Israelites celebrating the festival.
-016	842	31:19	fix	1io 1io 1io 1io 1io - 3s 3s 3s 3s 3s 3adv 3adv 3adv 3adv 3adv 3s 4s 4v 4adv 4adv 5v 5o 5io 5io 5adv 5adv 5adv - 5io 5io 7adv 7adv 7adv	medium	The serving priests form one recipient group. Both groups after μερίδα receive a share under δοῦναι.
+016	842	31:19	fix	1io 1io 1io 1io 1io - 3s 3s 3s 3s 3s 3adv 3adv 3adv 3adv 3adv 3s 4s 4v 4adv 4adv 5v 5o 5io 5io 5adv 5adv 5adv - 5io 7v 7adv 7adv 7adv	medium	The serving priests form one recipient group. Both groups after μερίδα receive a share under δοῦναι.
 016	846	32:2	fix	- 1v 1s - 2v 2s - 3s 3s 3s 3p 4v 4adv 4adv	medium	The purpose infinitive supplies the predicate describing the intent of τὸ πρόσωπον αὐτοῦ.
 016	909	33:18-33:19	keep		high	
 016	931	34:12	keep		medium	
@@ -390,3 +390,73 @@ work	sentence	ref	verdict	tags	confidence	note
 015	567	12:15	fix	1s 1p 2v 2o 2o 2adv 2adv 2adv 2adv 2adv - 3s 3v 3adv 3adv 3adv 3adv - 4v 4o 4o 5v 5o 4adv 4adv 4adv 4adv	high	οἱ introduces the predicate of οὗτοι. πάντας τούς introduces the object of ἐξεδίωξαν.
 015	571	12:18	unsure		medium	The singular imperative and the added ὁ λαός σου leave the form of the greeting uncertain.
 015	583	12:25	keep		high	
+015	585	12:27	keep		high	
+015	586	12:28	unsure		medium	The household genitive may qualify the chiefs or introduce a separate count.
+015	589	12:30	keep		high	
+015	597	12:38	fix	1s 1s 1p 1p 2v 2o 2adv 2adv 2adv - 3v 3adv 3adv 4adv 4v 4o 4o 4adv 4adv 4adv	high	τοῦ marks the purpose of the journey to Hebron.
+015	600	12:40	fix	- 2s 1v 1o 1adv 1adv 1adv 1adv 1adv 1adv 2v 2io 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2o 2o 2o 2o 2o 2o 2o 2o 2o 2o 2adv 2adv - 3s 3p 3p	high	οἱ introduces the neighbors who bring the provisions.
+015	602	13:2-13:3	fix	- 1v 1s 1io 1io 1io - 2adv 2adv 2p - 3adv 3adv 3adv 3adv 3v 4v 4adv 4adv 4adv 4adv 4adv 5v 5adv 5adv 5adv 5adv - 6p 6p 6s 6s 6s 6s 6adv 6adv 6adv 6adv - 7v 7adv 7adv - 8v 8o 8o 8o 8o 8o 8adv 8adv	high	The second τοὺς resumes the brothers governed by πρὸς.
+015	607	13:6	fix	- 1s 1s 1v 1adv 1adv 1adv 2s 2vc 2p 2p 3adv 3v 3adv 3o 3o 3o 3o 3o 4v 4adv 4adv 5adv 5v 5s 5s	medium	τοῦ marks purpose. Read οὗ as locative with ὄνομα αὐτοῦ as subject.
+015	649	15:10	unsure		medium	The partitive genitive may introduce a contingent or be a list heading for the chief and his brothers.
+015	657	15:17	keep		high	
+015	661	15:20	keep		medium	
+015	667	15:25	fix	- 1vc 1s 1s 1s 1s 1s 1s 1s 1p 1p 2adv 2v 2o 2o 2o 2o 2adv 2adv 2adv 2adv 2adv	high	τοῦ marks the purpose of going.
+015	702	16:32	keep		high	
+015	713	16:39-16:40	fix	- 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 2adv 2v 2o 2io 2io 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 3v 3adv 3adv 3adv 4o 4v 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv	high	τοῦ introduces the purpose of the appointment. τὰ belongs with κατὰ πάντα.
+015	715	16:42	fix	- 1p 1p 1s 1s 1s 2adv 2v 1s 1s 1s 1s 1s 1s	high	τοῦ marks the instruments’ purpose.
+015	722	17:6	keep		high	
+015	729	17:13	fix	1s 1vc 1io 1p 1p - 2s 2vc 2io 2p 2p - 3o 3o 3o 3adv 3v 3adv 3adv - 4v 4adv 4adv 5v 5adv 5adv	high	τῶν introduces the group governed by ἀπὸ.
+015	736	17:21	fix	- 1adv 1vc 1p 1p 1p 1p 1p 1s 1adv 1adv 1adv 1adv - 2v 2o 2s 2s 3adv 3v 3io 3o 4adv 4v 4io 4o 4o 4o 4o 5adv 5v 5adv 5adv 5adv 5adv 6o 6v 6adv 6adv 5o	high	Each τοῦ introduces a purpose infinitive.
+015	740	17:25	fix	- 1s 1v 1o 1o 1o 1o 1o 2adv 2v 2io 2o	high	τοῦ introduces the infinitive οἰκοδομῆσαι.
+015	743	17:27	fix	- 1adv 1v 2v 2o 2o 2o 2o 2o 3adv 3vc 3adv 3adv 3adv 3p 3p	high	Only εἶναι is the copula. τοῦ introduces the intended result.
+015	748	18:4	keep		medium	
+015	756	18:9-18:10	fix	- 1v 1s 1s 1s - 2v 2s 2o 2o 2o 2o 2o 2o - 3v 3o 3o 3o 3o 3adv 3adv 3adv 3adv 4adv 4v 4o 4o2 4o2 4o2 - 5adv 5v 5o 6adv 6adv 6v 6o 6o - 7v 7o - 8p 8p 8s 8vc 8adv 8adv	high	Both instances of τοῦ introduce the purposes of the mission.
+015	768	19:2	fix	- 1v 1s 1s 1adv 1adv 1adv 1adv 2adv 2v 2o	high	τοῦ introduces the purpose of the visit.
+015	769	19:3	fix	- 1v 1s 1s 1adv 1adv 2adv 2v 2o 2o 2o 2adv 2adv 3v 3io 3o 4adv - 4v 4o 4o 5adv 5v 5o 5o 6v 6s 6s 6adv 6adv	high	τοῦ introduces the purpose κατασκοπῆσαι.
+015	774	19:6	fix	- 1v 1s 1s 1s 1s 1s 1o 1o 1o 2adv 2v 2io 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2o 2o 2o	high	τοῦ introduces the purpose of sending silver.
+015	779	19:9	fix	- 1s 1s 1s 1s 1v 1adv 1adv 1adv 1adv 1adv	high	οἱ ἐλθόντες qualifies the kings who encamped.
+015	780	19:10	fix	- 1v 1s - 2vc 2p 3adv 3v 3adv 3adv 2adv 2adv 2adv 2adv	high	τοῦ introduces the infinitive πολεμεῖν.
+015	826	21:11-21:12	fix	- 1v 1s 1adv 1adv - 2v 2io 3adv 3v 3s 4v 4io - 4o 4o 4o - 5adv 5adv 5v 5s 5adv 5adv 5adv 5adv - 6s 6s 6s 6s 7adv 7v - 4adv 4adv 4o 4o 4o 4o 4adv 4adv 4adv - 8s 8s 8v 8adv 8adv 8adv 8adv	medium	τοῦ introduces the destructive purpose of the sword. σε is the subject of φεύγειν.
+015	836	21:17	fix	- 1v 1s 1adv 1adv 1adv 2adv 2s 2v 3adv 3v 2io 2io - 4s 4vc 4p 4p 5adv 5v	medium	Read τῷ λαῷ as the recipients of the command εἶπα. τοῦ introduces its content.
+015	839	21:18	fix	- 1s 1s 1v 1io 1io 2adv 2v 2adv 2adv - 3v 4adv 4v 4o 4io 4io 4adv 4adv 4adv 4adv 4adv	high	τοῦ introduces both infinitives of instruction and purpose.
+015	848	21:24	fix	- 1adv 1adv 1v 2s 2vc 2p 1io 3adv 3v 3o 3adv 3io	high	τοῦ introduces the purpose of taking the property.
+015	854	21:30	fix	- 1adv 1v 1s 2adv 2v 2adv 2adv 3adv 3v 3o 3o - 4adv 4v 4adv 4adv 4adv 4adv 4adv 4adv	high	τοῦ introduces the infinitive after ἠδύνατο and then the purpose ζητῆσαι.
+015	870	22:12	fix	- - 1v 1io 1o 1o 1o 1s - 2v 2o 2adv 2adv - 3adv 3v - 4adv 4v 4o 4o 4o 4o 4o 4o	high	Both instances of τοῦ introduce purpose infinitives.
+015	871	22:13	fix	1adv 1v - 2v 3adv 3v 3o 3o 3o 3o 3o 4o 4v 4s 4io 4io 4adv 4adv	high	τοῦ introduces the infinitive specifying the observance.
+015	875	22:15-22:16	fix	- 1adv 1adv 1v 1adv 1adv 2v 2o 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4v 4s	high	οὐκ ἔστιν ἀριθμός expresses nonexistence.
+015	877	22:17-22:18	fix	- 1v 1s 1io 1io 1io 1io 2v 2o 2o 2o 2o 3adv 3s 3p 3p - 4v 4o 4adv - 5v 5adv 5adv 5o 6v 6o 6o - 7v 7s 7s 7adv 7adv 7adv 7adv 7adv 7adv	high	τοὺς introduces those given into their hands, the object of ἔδωκεν.
+015	878	22:19	fix	1adv 1v 1o 1o 1o 1o 1o 2adv 2v 2o 2o 2o 2o - 3v - 4v 4o 4io 4io 4io 5adv 5v 5o 5o 5o 5o 5o 5o 5o 5o 5o 5o 5adv 5adv 5adv 6v 6adv 6adv 6adv	high	Both τοῦ forms introduce purpose infinitives. τὸν resumes οἶκον after εἰς.
+015	882	23:4-23:5	keep		medium	
+015	885	23:8	keep		high	
+015	896	23:13	unsure		medium	Passive ἁγιασθῆναι leaves ἅγια ἁγίων ambiguous between a predicate and a retained accusative.
+015	904	23:18	keep		high	
+015	906	23:19	keep		high	
+015	907	23:19	keep		high	
+015	917	23:27-23:28	fix	- 1p 1p 1p 1p 1p 1p 1vc 1s 1s 1s 1s 1s 1s 1s 1s - 2v 2o 2adv 2adv 2adv 3adv 3v 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv	high	τοῦ marks the purpose of appointing the Levites.
+015	919	23:30	fix	- 1adv 1v 1adv 2adv 2v 3v 3io 3io - 3adv 3adv 3adv	high	τοῦ introduces the infinitives of standing and praising.
+015	921	23:32	fix	- 1v 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 2adv 2v 2adv 2adv 2adv	high	τοῦ introduces the purpose of keeping watch.
+015	930	24:6	keep		medium	
+015	932	24:12-24:18	keep		high	
+015	940	24:23	keep		high	
+015	953	24:31	unsure		low	The shift to nominative ἄρχων after ἐναντίον makes the end of the comparison unclear.
+015	954	25:1	fix	- 1v 1s 1s 1s 1s 1s 1s 1s 1s 1adv 1adv 1adv 1o 1o 1o 1o 1o 1o 1o 1o 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv	high	The second τοὺς resumes the sons appointed by David.
+015	955	25:1	fix	- 1v 1s 1s 1s 1adv 1adv 1adv 2v 2adv 2adv 2adv 2adv	medium	Read ἐγένετο as introducing a count without a predicate complement.
+015	962	25:4	keep		high	
+015	963	25:5	fix	1s 1s 1p 1io 1io 1io 2v 2io 2io 2adv 2adv 2adv 3v 3o	high	The repeated τῷ introduces a description of Heman in the same dative phrase.
+015	968	25:9	unsure		medium	Γαλουιὰ ὁ δεύτερος may begin another lot or belong with the following family count.
+015	995	26:2	unsure		low	The initial accusative τὴν Μοσαληὰ has no clear governor before the nominative list.
+015	996	26:2-26:3	keep		high	
+015	998	26:4-26:5	keep		high	
+015	1002	26:7	keep		high	
+015	1009	26:12	unsure		medium	ἐφημερίαι could be an apposition to the divisions or a predicate describing them.
+015	1011	26:14	keep		medium	
+015	1027	26:25	keep		medium	
+015	1031	26:29	fix	1io 1io 1s 1s 1s 1p 1p 1p 1p 1p 1p 1p 2adv 2v - 3v	high	τοῦ introduces the duties expressed by the coordinated infinitives.
+015	1056	27:18	keep		high	
+015	1061	27:20	keep		high	
+015	1062	27:21	keep		high	
+015	1063	27:21	keep		high	
+015	1070	27:26	fix	1p - 1p 2v 2o 2o 1p 1p 1s 1s 1s 1s	medium	Both groups fall under ἐπὶ. γεωργούντων takes an object and τῶν ἐργαζομένων resumes the workers.
+015	1102	28:18	fix	- 1o 1o 1o 1o 1o 1o 1o 1o 1o 1v 1io 1o 1o 1o 1o 1o 1o 1o 1o 2v 2adv 2adv - 3v 3adv 3adv 3adv 3adv 3adv	high	The article before διαπεπετασμένων resumes the cherubim within the object phrase.
+015	1103	28:19	fix	1o 1adv 1adv 1adv 1adv 1v 1s 1io 1adv 1adv 2v 2io 1adv 1adv 1adv 1adv 1adv	high	τὴν belongs to σύνεσιν governed by κατὰ.
+015	1126	29:17	fix	1adv 1adv 1adv 1v 1o 1o - 2adv 2o 2o 2o 2o 3v 3adv 2v 2adv 2adv 4v 4io	high	The second τὸν resumes λαόν as the object of εἶδον.
