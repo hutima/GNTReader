@@ -239,3 +239,83 @@ work	sentence	ref	verdict	tags	confidence	note
 016	95	5:12	unsure		medium	The genitive τῶν ἐνδεδυμένων follows a dative list and a nominative heading. Its antecedent is uncertain.
 016	112	6:13-6:14	fix	- 1v 1adv 1adv - 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv - 3v 3o 3o 3o 3adv 3adv 3adv - 4v 5adv 5adv 5adv 5adv 5adv 5vc 5p 5p 5s 5adv 5adv 5adv 5adv 5adv 5adv 6v 6o 6o 6o 6o 6o 6io 6io 6io 6io 7v 7adv 7adv 7adv 7adv 7adv	high	τοῖς resumes the servants who receive covenant mercy. πορευομένοις governs the following modifiers.
 016	113	6:15	fix	1v 1io 1io 1io 1io 1io 1io 1io 2o 2v 2io 3v - 4v 4adv 4adv 4adv - 5adv 5adv 5adv 5v - 6s 6s 6s	high	Speaking with the mouth and fulfilling with the hands belong to separate finite clauses.
+016	118	6:19-6:20	keep		medium	
+016	125	6:28-6:29	keep		high	
+016	129	6:33	keep		high	
+016	156	7:17-7:18	keep		high	
+016	158	7:21-7:22	fix	- 1s 1s 1s 1s 1s 1s 1s 1s 1s 1v - 2v 3adv 3adv 3v 3s 3io 3io 3io 3io 3io 3io 3io - 4v - 5v 5o 5o 5o 5o 5o 5o 6v 6o 6adv 6adv 6adv - 7v 7o 7o - 8v 8o - 9v 9o	medium	τόν resumes Κύριον, the object of ἐνκατέλιπον. The opening house is a hanging topic.
+016	164	8:7	fix	1s 1s 1s 1s 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 3s 3adv 3vc 3p 3p 3p	high	The repeated article identifies the remaining people in the subject.
+016	165	8:8	fix	1vc 1p 1p 1p 1p 1p 2v 2adv 2adv 2adv 2adv 2adv 3o 3v 3s 3s 3s	high	τῶν resumes υἱῶν inside the predicate beginning with ἐκ.
+016	185	9:7	fix	1p 1s 1s 2p 2s 2s 2s 3s 3s 4v 4o 4adv 4adv - 3v 3o 3o	medium	οἱ describes the servants designated by οὗτοι, who hear the king’s wisdom.
+016	195	9:15	keep		medium	
+016	201	9:20	keep		high	
+016	224	10:8	fix	- 1v 1o 1o 1o 1o 2s 2v 2io - 3v 3adv 3adv 3adv 3adv 4v 4adv 4adv 3adv 5v 5adv 5adv	high	Both articles resume the young men in the μετά phrase.
+016	226	10:10	fix	- 1v 1io 1s 1s 1s 2v 2adv 2adv 3adv 3v 3io 3io 3io 4v 4adv 4adv 5v 6s 6s 6s 6v 6o 6o 6o - 7s 7v 7adv 7adv 8adv 8v 9s 9s 9s 9s 9p 9p 9p 9p 9p 9p	high	τά resumes the young speakers and τῷ resumes the people addressed.
+016	237	10:17	unsure		medium	The initial nominatives are resumed by ἐπʼ αὐτῶν, but the switch to Jeroboam as subject leaves the opening construction incomplete.
+016	264	12:2-12:3	fix	- 1v 1adv 1adv 1adv 1adv 1adv 1adv 1adv 2v 2s 2s 2s 2adv 2adv - 3v 3adv 3adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv - 4adv 4v 4s 4s 4s 4s 5v 5adv 5adv 5adv 5adv 4s 4s 4s 4s	high	οὐκ ἦν ἀριθμός is existential. τοῦ resumes πλήθους within the subject.
+016	274	12:10	fix	- 1v 1adv 1adv 1s 1o 1o 1o 2v 2o 2o 2o 2o	high	τοὺς introduces an apposition to the appointed guards.
+016	299	13:11	unsure		medium	The construction switches from accusative offerings to a nominative lampstand and lamps followed by ἀνάψαι.
+016	344	15:9	fix	- 1v 1o 1o 1o 1o 1o 1o 1o 1o 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv - 3v 3adv 3adv 3s 3s 3s 4adv 4adv 4v 4s - 5s 5s 5s 5s 5p 5p	high	The repeated τούς identifies the resident aliens in the object list.
+016	356	16:2-16:3	fix	- 1v 1s 1o 1o 1o 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv - 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 3v 3adv 3adv 4v 5v 5o 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv	high	τόν refers back to the recipient after πρός, outside the participle’s clause.
+016	382	17:8	keep		high	
+016	383	17:8	fix	1s 1s 1s 1p 1p 1p 1p 1p	medium	The names and priestly title identify οἱ μετʼ αὐτῶν.
+016	396	17:19	fix	1s 1p 1p 1p 1p 2adv 3o 3v 3s 3s 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv 3adv	high	The substantival expression οἱ λειτουργοῦντες τῷ βασιλεῖ is the predicate of οὗτοι.
+016	433	18:23	unsure		low	Repeated πνεῦμα and παρʼ ἐμοῦ leave the question without a clear main verb.
+016	463	19:11	keep		high	
+016	472	20:10	fix	- 1adv 1adv 1s 1s 1s 1s 1s 3adv 3adv 2adv 2v 2io 2io 3v 3adv 3adv 4v 4s 4adv 4adv 4adv - 5v 5adv 5adv - 6adv 6v 6o	high	εἰς οὕς is a single directional phrase with διελθεῖν, resumed by δι᾿ αὐτῶν.
+016	515	21:2	fix	- 1io 1s 1s 1s 1p 1p 1p 1p 1p 1p 1p 1p 1p	medium	The number and the surviving names identify the brothers under the heading υἱοὶ Ἰωσαφάτ.
+016	536	21:19	keep		medium	
+016	557	22:11	fix	- 1v 1s 1o 1o 1o 1o - 2v 2o 2adv 2adv 2adv 2adv 2adv 2adv 2adv - 4v 4o 4o 4o 4o 4o 4adv 4adv 4adv	high	τῶν θανατουμένων identifies the king’s sons in the phrase with ἐκ μέσου.
+016	565	23:4	fix	1adv 1p 1p 1s 2o 2v	high	οὗτος points to the instruction. ὁ λόγος is the predicate.
+016	566	23:4-23:5	fix	1s 1s 1s 1s 1v 1adv 1adv 1s 1s 1s 1s 1s - 1adv 1adv 1adv 1adv 1adv - 3s 3p 3p 3p 3p - 4s 4s 4p 4p 4p 4p 4p - 2s 2s 2s 2p 2p 2p 2p	medium	The subsequent thirds and the people have separate verbless assignments with location predicates.
+016	567	23:6	keep		medium	
+016	579	23:13	unsure		medium	Repeated ἄρχοντες and the change from singers to participial praise make the final grouping uncertain.
+016	660	25:24	fix	- 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o - 3v 3adv 3adv	high	τά resumes the vessels in the inventory of objects taken.
+016	677	26:12-26:13	keep		high	
+016	678	26:13	fix	1s 1p 2v 2o 2adv 2adv 2adv 3v 3io 3io 3adv 3adv 3adv	high	The article introduces the predicate describing οὗτοι. ποιοῦντες retains its object πόλεμον.
+016	708	28:1	keep		high	
+016	757	29:16	fix	- 1v 1s 1s 1adv 1adv 1adv 1adv 1adv 2v - 3v 3o 3o 3o 3o 4v 4adv 4adv 4adv 4adv 3adv 3adv 3adv 3adv 3adv 3adv	high	τήν resumes ἀκαθαρσίαν. The court is where the priests carried it out.
+016	782	29:33	fix	- 1s 1s 1s 1p 2s 2p 2p	high	The numbers give separate totals for consecrated cattle and sheep.
+016	807	30:17	keep		medium	
+016	811	30:21	fix	- 1v 1s 1s 1s 1s 2v 2adv 2adv 1o 1o 1o 1o 1adv 1adv 1adv 1adv 1adv - 3v 3io 3io 3adv 3adv 3adv 3s 3s 3s 3s 3s 3s 3adv 3adv 3io 3io	high	οἱ resumes the Israelites celebrating the festival.
+016	842	31:19	fix	1io 1io 1io 1io 1io - 3s 3s 3s 3s 3s 3adv 3adv 3adv 3adv 3adv 3s 4s 4v 4adv 4adv 5v 5o 5io 5io 5adv 5adv 5adv - 5io 5io 7adv 7adv 7adv	medium	The serving priests form one recipient group. Both groups after μερίδα receive a share under δοῦναι.
+016	846	32:2	fix	- 1v 1s - 2v 2s - 3s 3s 3s 3p 4v 4adv 4adv	medium	The purpose infinitive supplies the predicate describing the intent of τὸ πρόσωπον αὐτοῦ.
+016	909	33:18-33:19	keep		high	
+016	931	34:12	keep		medium	
+016	932	34:13	fix	- 1p 1p 1p 1p 1p 1p 1p 2v 2o 2o 2adv 2adv 2adv - 3p 3p 3p 3s 3s 3s 3s 3s	high	τῶν goes with πάντων governed by ἐπί.
+016	933	34:14	fix	- 1adv 1adv 1v 1s 1o 1o 1o 2v 2adv 2adv 2adv 3v 3s 3s 3s 3o 3o 3o 3adv 3adv 3adv	high	τό resumes the money carried out. αὐτούς is correctly the subject of the infinitive.
+016	936	34:16	fix	- 1v 1s 1o 1o 1adv 1adv 1adv - 2v 2adv 2io 2io 2o 3s 3s 3s 3s 3p 3p 3p 3p 3p 3p 3p	high	τὸ δοθέν modifies the money. τῶν ποιούντων identifies the servants in the predicate.
+016	942	34:20-34:21	fix	- 1v 1s 1s 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 1io 2v 3v 4v 4o 4adv 4adv 4adv 4adv 4adv 4adv 5v 5adv 5adv 5adv 5adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv	high	τοῦ resumes παντός under περί. τοῦ εὑρεθέντος modifies the book within the second περί phrase.
+016	948	34:28	fix	1adv 1v 1o 1adv 1adv 1adv 1adv - 2v 2adv 2adv 2adv 2adv 2adv 2adv - 3adv 3v 3s 3s 3s 3adv 3adv 3adv 3adv 4o 4s 4v 4adv 4adv 4adv 4adv 4adv 4adv 4adv 5v 5o	high	τοὺς is governed by the second ἐπί. κατοικοῦντας takes αὐτόν.
+016	951	34:30	keep		medium	
+016	989	35:19a	fix	- 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 2s 2vc 2p 2p 2p 2p 2p 2p 1v 1s 1s 1s - 3v 3o 3o 3o 3o 3o 4v 4adv 4adv 4adv 5o 5v 5s 5s 5s 5adv 5adv 5adv 5adv	high	τοὺς resumes λόγους, the object of στήσῃ.
+015	24	1:29-1:31	fix	1s - 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p 1p	high	The names expand the genealogy already introduced by αὗται δὲ αἱ γενέσεις.
+015	26	1:32	keep		high	
+015	41	1:38	keep		high	
+015	57	1:43	fix	1s 1p 1p - 2s 2io 2io 2io 2p	medium	υἱὸς Βεώρ states Balak’s parentage.
+015	60	1:46	fix	- 1v 1s - 2v 2adv 2adv 2s 2s 2s 2s 3v 3o 3adv 3adv 3adv 3adv - 4s 4io 4io 4io 4p	high	ὁ resumes Hadad in the subject. πατάξας takes Midian as object.
+015	64	1:51	keep		high	
+015	66	1:51	fix	- 1v 1s 1s	high	ἦσαν introduces the chiefs who follow, with no predicate complement.
+015	67	1:51-1:54	keep		high	
+015	81	2:6	fix	1s 1s 1s 1s 1s 1s 1s 1s 1s 1p 1p	medium	πάντες πέντε states the total of the five names.
+015	90	2:13-2:15	keep		high	
+015	105	2:23	keep		high	
+015	128	2:42	keep		high	
+015	129	2:42	keep		high	
+015	130	2:42	keep		high	
+015	137	2:47	keep		high	
+015	143	2:50	keep		high	
+015	145	2:51	fix	1s 1p 1p	medium	The fatherhood designation predicates Arim’s relationship to Bethgader.
+015	150	2:54-2:55	keep		medium	
+015	152	3:1	fix	- 1s 1vc 1p 1p 1p 2v 2io 2adv 2adv	high	οἱ resumes υἱοὶ Δαυείδ in the predicate.
+015	167	3:17-3:18	keep		high	
+015	170	3:19-3:20	keep		high	
+015	181	4:1-4:2	keep		high	
+015	185	4:3	keep		high	
+015	193	4:8	keep		medium	
+015	206	4:15	keep		high	
+015	210	4:16	unsure		medium	The singular υἱός introduces several names. It may apply only to Γεσεήλ or reflect a damaged heading.
+015	215	4:19	unsure		medium	The mixed nominative and genitive parentage phrases leave the boundary of the heading uncertain.
+015	217	4:20	keep		high	
+015	219	4:20-4:21	fix	- 1s 1s 1s 1s 1s 1s 1p 1p 1p 1p 1p 1p 1p	medium	Er and Madath with their parentage statements supply the names following the family headings.
+015	220	4:21	keep		medium	
