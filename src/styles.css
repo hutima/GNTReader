@@ -501,28 +501,52 @@ button {
 .detail-backdrop .detail.sheet {
   pointer-events: auto;
 }
-/* The grabber is a tall, full-width drag target (easy to grab) with the small
-   visual pill drawn as a centred pseudo-element. It stays PINNED to the top of
-   the sheet while the content scrolls under it (sticky + panel background,
-   full-bleed over the sheet's side padding), so the handle is always reachable
-   and draggable. */
+/* A sheet's whole top strip drags it down (useSheetDrag.ts): the grabber and
+   the header below it. The strip never scrolls, so the browser must not pan it. */
+.grabber,
+.search-frozen,
+.detail-top {
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+/* The grabber is a tall, full-width drag target with the visual pill drawn as
+   a pseudo-element. It stays PINNED to the top of the sheet while the content
+   scrolls under it (sticky + panel background, full-bleed over the sheet's
+   side padding). */
 .grabber {
   position: sticky;
   top: 0;
   z-index: 3;
   margin: 0 -1rem 0.3rem;
-  min-block-size: 32px;
+  min-block-size: 36px;
   background: var(--panel);
+  cursor: grab;
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+.grabber:not(:empty) {
+  padding-block: 0.8rem 0.6rem;
 }
 .grabber::before {
   content: '';
-  width: 40px;
-  height: 5px;
+  width: 64px;
+  height: 6px;
   border-radius: 3px;
-  background: color-mix(in srgb, var(--fg) 25%, transparent);
+  background: color-mix(in srgb, var(--fg) 30%, transparent);
+}
+/* The word and its close button stay with the grabber while the rows scroll. */
+.detail-top {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  margin: 0 -1rem;
+  padding: 0 1rem;
+  background: var(--panel);
 }
 .detail-head {
   display: flex;
@@ -985,7 +1009,8 @@ button.hit:active {
   display: flex;
   flex-direction: column;
   gap: 0.5rem;
-  padding: 0.35rem 0 0.6rem;
+  margin: 0 -1rem;
+  padding: 0.35rem 1rem 0.6rem;
   border-bottom: 1px solid var(--line);
   background: var(--panel);
 }

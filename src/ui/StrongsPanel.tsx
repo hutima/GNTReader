@@ -27,7 +27,7 @@ export function StrongsPanel() {
   const initialQuery = useAppStore((s) => s.strongsQuery);
   const openPanel = useAppStore((s) => s.openPanel);
   const openSearch = useAppStore((s) => s.openSearch);
-  const { grabberProps, sheetStyle } = useSheetDrag(() => openPanel('none'));
+  const { sheetProps } = useSheetDrag(() => openPanel('none'));
 
   const [language, setLanguage] = useState<ReadingLanguage>(() => {
     // A G/H-prefixed prefill picks its own language; else follow the text.
@@ -104,12 +104,10 @@ export function StrongsPanel() {
         className="panel-sheet search-sheet"
         role="dialog"
         aria-label="Strong’s lexicon"
-        style={sheetStyle}
+        {...sheetProps}
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Keep the hardened grabber as the sheet's own drag target; do not
-            move pointer handlers onto the list or alphabet rail. */}
-        <div className="grabber" {...grabberProps} />
+        <div className="grabber" />
         <div className="panel-desktop-actions">
           <button
             type="button"

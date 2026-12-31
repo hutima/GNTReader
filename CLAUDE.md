@@ -53,5 +53,7 @@ The mobile/touch context matters: the sheet grabber is hidden ≥768px
   (an effect-based binding raced the drag). Every bottom sheet
   (Search, Strong's, Settings, mobile DetailPanel) uses it; if you add a sheet,
   wire it AND browser-test the drag.
+- A sheet drags by its whole top strip (`DRAG_ZONE`: `.grabber, .search-frozen, .detail-top`). Spread `sheetProps` on the sheet itself. A drag starts after 8 px, so
+  buttons there still tap; text fields never start one. Touch capture events bubble from the touched element: unit tests cannot show this, so drive real touch events.
 - The grabber is a tall, full-width hit target with a small visual pill
   (`.grabber` / `.grabber::before`) — don't shrink the hit area back to the pill.

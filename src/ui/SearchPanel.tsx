@@ -120,7 +120,7 @@ export function SearchPanel() {
   const openStrongs = useAppStore((s) => s.openStrongs);
   const navigate = useAppStore((s) => s.navigate);
   const selectToken = useAppStore((s) => s.selectToken);
-  const { grabberProps, sheetStyle } = useSheetDrag(() => openPanel('none'));
+  const { sheetProps } = useSheetDrag(() => openPanel('none'));
 
   const [mode, setMode] = useState<SearchMode>('word');
   const [searchLang, setSearchLang] = useState<SearchLang>(currentGreek ? 'grc' : 'hbo');
@@ -449,10 +449,10 @@ export function SearchPanel() {
         className="panel-sheet search-sheet"
         role="dialog"
         aria-label="Morphology search"
-        style={sheetStyle}
+        {...sheetProps}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="grabber" {...grabberProps} />
+        <div className="grabber" />
         <div className="panel-desktop-actions">
           <button
             type="button"

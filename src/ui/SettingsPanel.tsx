@@ -65,7 +65,7 @@ export function SettingsPanel() {
   const { status, updateAvailable, checkForUpdate, clearCachesAndReload } = usePwa();
   const { canInstall, isStandalone, isIos, promptInstall } = useInstallPrompt();
   const [showIosHelp, setShowIosHelp] = useState(false);
-  const { grabberProps, sheetStyle } = useSheetDrag(() => openPanel('none'));
+  const { sheetProps } = useSheetDrag(() => openPanel('none'));
 
   const [dl, setDl] = useState<DlState | null>(null);
   const [dlResult, setDlResult] = useState<DownloadResult | null>(null);
@@ -144,10 +144,10 @@ export function SettingsPanel() {
         className="panel-sheet"
         role="dialog"
         aria-label="Settings"
-        style={sheetStyle}
+        {...sheetProps}
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="grabber" {...grabberProps} />
+        <div className="grabber">Settings</div>
         <div className="panel-desktop-actions">
           <button
             type="button"

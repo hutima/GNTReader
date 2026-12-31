@@ -8,8 +8,17 @@ import { useSheetDrag } from '@/ui/useSheetDrag';
  * authoritative check is a real-browser drag).
  */
 function Harness({ onDismiss }: { onDismiss: () => void }) {
-  const { grabberProps } = useSheetDrag(onDismiss);
-  return <div data-testid="grabber" {...grabberProps} />;
+  const { sheetProps } = useSheetDrag(onDismiss);
+  return (
+    <section {...sheetProps}>
+      <div className="grabber" data-testid="grabber" />
+      <div className="search-frozen">
+        <button type="button">Tab</button>
+        <input aria-label="field" />
+      </div>
+      <p>content</p>
+    </section>
+  );
 }
 
 describe('useSheetDrag', () => {
@@ -65,5 +74,47 @@ describe('useSheetDrag', () => {
     unmount();
     fireEvent.pointerUp(window, { clientY: 120, pointerId: 1 });
     expect(onDismiss).not.toHaveBeenCalled();
+  });
+
+  const drag = (el: Element, to: { clientX?: number; clientY: number }) => {
+    fireEvent.pointerDown(el, { clientX: 0, clientY: 0, pointerId: 1, isPrimary: true });
+    fireEvent.pointerMove(window, { clientX: 0, ...to, pointerId: 1 });
+    fireEvent.pointerUp(window, { clientX: 0, ...to, pointerId: 1 });
+  };
+
+  it('drags from a button in the top strip, but not from a field or the content', () => {
+    const onDismiss = vi.fn();
+    render(<Harness onDismiss={onDismiss} />);
+    drag(screen.getByLabelText('field'), { clientY: 200 });
+    drag(screen.getByText('content'), { clientY: 200 });
+    drag(screen.getByText('Tab'), { clientX: 200, clientY: 100 });
+    expect(onDismiss).not.toHaveBeenCalled();
+    drag(screen.getByText('Tab'), { clientY: 200 });
+    expect(onDismiss).toHaveBeenCalledTimes(1);
+  });
+
+  it('keeps dragging when the touched element loses its implicit capture', () => {
+    const onDismiss = vi.fn();
+    render(<Harness onDismiss={onDismiss} />);
+    const tab = screen.getByText('Tab');
+    fireEvent.pointerDown(tab, { clientY: 0, pointerId: 1, isPrimary: true });
+    fireEvent.pointerMove(window, { clientY: 20, pointerId: 1 });
+    fireEvent.lostPointerCapture(tab, { clientY: 20, pointerId: 1 });
+    fireEvent.pointerUp(window, { clientY: 200, pointerId: 1 });
+    expect(onDismiss).toHaveBeenCalledTimes(1);
+  });
+
+  it('keeps a tap on a button, and swallows the click after a drag', async () => {
+    await new Promise((r) => setTimeout(r, 60)); // an earlier drag's click guard
+    render(<Harness onDismiss={vi.fn()} />);
+    const tab = screen.getByText('Tab');
+    const onClick = vi.fn();
+    tab.addEventListener('click', onClick);
+    drag(tab, { clientY: 4 });
+    fireEvent.click(tab);
+    expect(onClick).toHaveBeenCalledTimes(1);
+    drag(tab, { clientY: 40 });
+    fireEvent.click(tab);
+    expect(onClick).toHaveBeenCalledTimes(1);
   });
 });

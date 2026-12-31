@@ -47,7 +47,7 @@ export function DetailPanel() {
   const markKnown = useAppStore((s) => s.markKnown);
   const unmarkKnown = useAppStore((s) => s.unmarkKnown);
   const mobile = useIsMobile();
-  const { grabberProps, sheetStyle } = useSheetDrag(() => selectToken(null));
+  const { sheetProps } = useSheetDrag(() => selectToken(null));
   const [entry, setEntry] = useState<StrongsEntry | null>(null);
   const [definition, setDefinition] = useState<SupplementalDefinition | null>(null);
   const [activeChip, setActiveChip] = useState<string | null>(null);
@@ -117,27 +117,30 @@ export function DetailPanel() {
   const lexKnown = lexKey != null && knownLexemes.has(lexKey);
   const parseKnown = knownParses.has(pKey);
 
+  const head = (
+    <header className="detail-head">
+      <span className="detail-surface">
+        <span className={token.language} lang={token.language}>{token.surface}</span>
+        {surfaceTranslit && (
+          <span className="detail-translit">
+            {' — '}
+            <span lang={`${token.language}-Latn`}>{surfaceTranslit}</span>
+          </span>
+        )}
+      </span>
+      <button
+        type="button"
+        className="close"
+        aria-label="Close details"
+        onClick={() => selectToken(null)}
+      >
+        ✕
+      </button>
+    </header>
+  );
+
   const body = (
     <>
-      <header className="detail-head">
-        <span className="detail-surface">
-          <span className={token.language} lang={token.language}>{token.surface}</span>
-          {surfaceTranslit && (
-            <span className="detail-translit">
-              {' — '}
-              <span lang={`${token.language}-Latn`}>{surfaceTranslit}</span>
-            </span>
-          )}
-        </span>
-        <button
-          type="button"
-          className="close"
-          aria-label="Close details"
-          onClick={() => selectToken(null)}
-        >
-          ✕
-        </button>
-      </header>
       <dl className="detail-rows">
         <div className="row">
           <dt>Lexical form</dt>
@@ -354,13 +357,17 @@ export function DetailPanel() {
     // the detail is open. Closing is via the ✕, the grabber, or tapping a new
     // word — a scroll never closes it.
     <div className="sheet-backdrop detail-backdrop">
-      <section className="detail sheet" role="dialog" aria-label="Word details" style={sheetStyle}>
-        <div className="grabber" {...grabberProps} />
+      <section className="detail sheet" role="dialog" aria-label="Word details" {...sheetProps}>
+        <div className="detail-top">
+          <div className="grabber" />
+          {head}
+        </div>
         {body}
       </section>
     </div>
   ) : (
     <aside className="detail side" aria-label="Word details">
+      {head}
       {body}
     </aside>
   );
