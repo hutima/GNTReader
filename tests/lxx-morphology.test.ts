@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { alignLxxMorphology } from '../scripts/generate/lxx-morphology';
+import { alignLxxMorphology, spelling } from '../scripts/generate/lxx-morphology';
 import { sweteXmlToChapters } from '@/io/lxx';
 import { LXX_BOOKS } from '@/io/lxxBooks';
-import type { LxxAnnotation } from '@/io/lxxMorphology';
+import { lxxWordParts, type LxxAnnotation } from '@/io/lxxMorphology';
 
 const book = { ...LXX_BOOKS[0]!, chapters: 1 };
 const xml = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><div subtype="chapter" n="1">
@@ -119,6 +119,24 @@ describe('LXX morphology alignment', () => {
     examples[4]!.words[0]!.parsing = 'pres ind mid/pass 2nd sg';
     const reviewed = alignLxxMorphology('001', chapters, examples).data;
     expect(reviewed.entries).toContainEqual(['λέγω', 'pres ind act 3rd sg or pres ind mid/pass 2nd sg', 'verb', 'medium']);
+  });
+
+  it('uses gap forms only for words nothing else parses', () => {
+    const chapters = sweteXmlToChapters(xml, book);
+    const plain = alignLxxMorphology('001', chapters, source).data;
+    const words = chapters.flatMap((c) => c.verses.flatMap((v) => v.editionText!.text.split(' ')
+      .map((chunk) => lxxWordParts(chunk)?.word).filter((word): word is string => Boolean(word))));
+    const gaps = new Map(words.map((word) => [spelling(word), ['gap', '', 'particle', 'medium'] as LxxAnnotation]));
+    const filled = alignLxxMorphology('001', chapters, source, [], new Map(), undefined, undefined, undefined, undefined, gaps).data;
+    let added = 0;
+    for (const [ref, [, ids]] of Object.entries(filled.verses)) {
+      ids.forEach((id, index) => {
+        const before = plain.verses[ref]?.[1][index];
+        if (before) expect(filled.entries[id - 1]).toEqual(plain.entries[before - 1]);
+        else if (id) { expect(filled.entries[id - 1]![0]).toBe('gap'); added++; }
+      });
+    }
+    expect(added).toBeGreaterThan(0);
   });
 
   it('supports native named sections and compound verse labels for later books', () => {

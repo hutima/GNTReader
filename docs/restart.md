@@ -237,9 +237,18 @@ away, with at most 2 agents at once, lead included. After the reset, up to 3 age
 
 | Item | Files | Status |
 |---|---|---|
-| A. Transliteration in the word panel | `src/ui/DetailPanel.tsx`, `src/io/transliterate.ts` (new), its tests, ADR-0001 amendment | not started |
-| B. Full-screen book and chapter selector | `src/ui/BookPicker.tsx`, picker rules in `src/styles.css`, its tests | not started |
-| C. Corrections saved in the LXX text files | `public/lxx/`, `src/io/lxx*.ts`, `scripts/generate/`, fingerprints, LXX tests | not started; lead does this one |
+| A. Transliteration in the word panel | `src/ui/DetailPanel.tsx`, `src/io/transliterate.ts` (new), its tests, ADR-0001 amendment | live, ddd1f19 |
+| B. Full-screen book and chapter selector | `src/ui/BookPicker.tsx`, picker rules in `src/styles.css`, its tests | live, 1ed37de |
+| C. Corrections saved in the LXX text files | `public/lxx/`, `src/io/lxx*.ts`, `scripts/generate/`, fingerprints, LXX tests | live, c837624 |
+
+**Done and deployed 2026-12-30. Do not repeat it; the prompts and facts below are history.** What to know from it:
+
+- `public/lxx/*.xml` holds the final text. Edit it with `scripts/generate/lxx_text.py` (`show`, `set`, `insert`), or in a wave with `patch.py`. Every
+  difference from the scan is listed in `scripts/generate/lxx-scan-corrections.json`; nothing replays it.
+- All 57 books were recorded before and after: 29,766 verses with the same words, parsings, glosses and tags. 25 verses lost an invisible trailing space.
+  Regenerating morphology, glosses and syntax from the new XML gives the same files, except that `generate:lxx` labels four words of `004` 34:1 `high` or `medium` instead of `reviewed`.
+- Checked in a browser from the previous version: the update installs, chapters it saved open offline, and there are no GitHub requests. Until a reader accepts
+  the update, the old version shows "Stale Greek transcription correction" for a book it had not saved; saved chapters open.
 
 ### Prompt A: transliteration
 
@@ -304,6 +313,15 @@ Start only when all three v1.2.1 items are live. Use spare tokens, but only **up
 3. **Syntax tags.** Read the unread `tag_lint.py` flags, worst books first: `015`, `025`, `017`, `024`, `018`, `016`. Many are valid; read before changing. Fix single sentences with
    `settag.py` or `splitclause.py`. 65,757 words have no clause or role; most are connecting words left untagged on purpose, so check only content words among them.
 4. **Old data errors.** Duplicate verse labels in `030`, one verse without morphology in `028`, and stale lexicon counts (`npm run generate:lxx-crosswalk`).
+
+**Progress (2026-12-30, after v1.2.1).** Of the 2,709 words without a grammar entry, 2,325 read exactly as in Wong: the text is sound and only the entry was
+missing, so no text edit or retagging is needed. They are 1,643 forms in 7 batches of 260. Two workers parse each form independently (`brief.md`), and `merge.py`
+accepts only what both agree on (86% of forms; none of 44 read by the lead was wrong). Accepted forms go to `scripts/generate/lxx-gap-forms.json`, which the
+generator uses last and marks `medium`. Do not put them in `lxx-reviewed-forms.json`: that file overrides entries that exist (1,445 words when tried).
+
+- Batches 0-3 are done (1,565 words). Batches 4-6 are single names, mostly.
+- To add a batch: put `aN.tsv` and `bN.tsv` in `.generate-cache/lxx-syntax/qc-tools/v122/` (this Mac only), run `merge.py THAT_FOLDER N 30 --write`, then `generate:lxx`,
+  `generate:lxx-glosses`, extract and compile. Check with `cmp.py` against a copy of `public/lxx-morph` that only empty words changed and that `public/lxx-syntax` did not.
 
 **Stretch goal, not required: use the LXX in `hutima/ScriptureDiagrammer`.** That app imports nested MACULA Lowfat trees (`src/io/lowfat.ts`: word groups with heads and rules).
 The LXX tags are flat, one clause and one role per word. Missing are phrase heads (which noun an adjective, article or genitive belongs to), prepositional phrases as units, and

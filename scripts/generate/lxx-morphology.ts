@@ -244,6 +244,13 @@ export function loadReviewedForms(): ReadonlyMap<string, LxxAnnotation> {
   return forms;
 }
 
+/** Forms no source parses, read in context by two independent model runs that agreed. Used only where nothing else matches. */
+export function loadGapForms(): ReadonlyMap<string, LxxAnnotation> {
+  const file = join(REPO_ROOT, 'scripts/generate/lxx-gap-forms.json');
+  return new Map(Object.entries(JSON.parse(readFileSync(file, 'utf8')) as Record<string, unknown[]>)
+    .map(([word, parts]) => [spelling(word), LxxAnnotationSchema.parse([...parts, 'medium'])]));
+}
+
 export interface OpenLxxFallback {
   entries: LxxAnnotation[];
   works: Record<string, Record<string, [string, Record<string, number>]>>;
@@ -321,6 +328,7 @@ export function alignLxxMorphology(
   openLxxFallback?: OpenLxxFallback,
   foldedForms?: ReadonlyMap<string, LxxAnnotation>,
   contextPositions?: ReadonlySet<string>,
+  gapForms?: ReadonlyMap<string, LxxAnnotation>,
 ): { data: LxxMorphology; tagged: number; words: number } {
   const data: LxxMorphology = {
     textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work, entries: [], verses: {},
@@ -437,6 +445,7 @@ export function alignLxxMorphology(
               } else if (foldedForms) {
                 entry = foldedForms.get(keys[index]!);
               }
+              entry ??= gapForms?.get(accented[index]!);
             }
           }
         }
@@ -489,6 +498,7 @@ async function main(): Promise<void> {
   );
   const foldedForms = indexFoldedForms(pooledForms);
   const contextPositions = loadContextPositions();
+  const gapForms = loadGapForms();
 
   let workIdx = 0;
   const logs = new Array<string>(works.length);
@@ -510,6 +520,7 @@ async function main(): Promise<void> {
         openLxxFallback,
         foldedForms,
         contextPositions,
+        gapForms,
       );
       writeFileSync(join(destination, `${work}.json`), JSON.stringify(data) + '\n');
       logs[i] = `${book.name}: ${tagged}/${words} words annotated (${(100 * tagged / words).toFixed(1)}%)`;
