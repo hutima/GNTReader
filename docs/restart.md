@@ -358,7 +358,19 @@ book that could be matched with Wong's labels showed more, **none of it changed 
   Wong was right in all 8 Ecclesiastes cases, but check the print before changing others. Lettered verses (3 Kingdoms 2:35a, Esther, Proverbs) differ by design; leave them.
 - Tools on this Mac: `.generate-cache/lxx-syntax/qc-tools/v122/labels.py` (`030=Ecc`), results in `labels/`, and `labels/r.swift`, which turns a page of the Swete PDFs into an image.
 
-**Next.** (a) The Wisdom chapter labels, then the one-verse shifts, if the user agrees. (b) 649 words without a grammar entry need a person or a better witness.
+**Verse labels, the other books, done (2026-12-31, e915995, 66c30f3).** 219 verse breaks in 34 books now stand where Swete prints them, nearly all read on the page; Wisdom 15-19 is no longer 16-20.
+No word was added, lost or moved; three scan errors were corrected.
+
+**Dictionary (user requests, 2026-12-31), done.** LXX + NT and Strong's lists load in chunks (`src/ui/ChunkedList.tsx`). A row is one word, e.g. "G3056 λόγος (Both) - word", and opens in its own window
+(`src/ui/GreekEntryModal.tsx`). `src/io/greekHeadwords.ts` joins entries: spellings that differ only in accent, breathing or a variant ending are one row, except the reviewed list `DIFFERENT`; two Strong's
+numbers are always two rows (user rule); different meanings of one row are shown together ("sinful; sinner"). Short glosses are the 4th field of `public/wordstudy/greek-lexicon-v1-*.json` (TBESG, then
+the commonest LXX gloss, then the NT gloss; exceptions by hand in `scripts/generate/nt-short-glosses.json`). 447 missing LXX glosses were written by a model and read by the lead.
+
+**Tag contradictions (2026-12-31), done.** The tree builder found 188 sentences where a preposition or article and its noun, or two finite verbs, had tags that cannot both be right. Two workers read them, the
+lead read every change: 148 sentences changed, 324 words in 150 verses have another role, nothing outside them. The 43 left are mostly wrong parsings with right tags (ὄψει as a verb, ὄφελον):
+`.generate-cache/lxx-syntax/qc-tools/v122/morph-questions.txt`; 30 doubtful lemmas are in `lemma-questions.json` beside it.
+
+**Next.** (a) The 43 parsings and 30 lemmas above. (b) Diagram trees: the error types listed below, then an export format, only with the user's go-ahead. (c) 649 words without a grammar entry need a person or a better witness.
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
@@ -372,6 +384,18 @@ Try it on Ruth and Jonah, measure it by hand on about 50 sentences, and report t
 word: inside phrases 97.7%, a role on its verb 92.1%, one clause on another 88.9%. 31 of 50 sentences have no error. Relation names were not scored. Main causes: where a quotation starts and ends, causes
 placed before their verb, apposition, and errors in the flat tags. Both books are simple narrative; expect less in poetry and the prophets. Script: `.generate-cache/lxx-syntax/qc-tools/v122/trees/`.
 Nothing was changed in ScriptureDiagrammer; ask the user before going further.
+
+**Tree rules, second version (2026-12-31).** The rules are now scored automatically against MACULA's Greek NT trees (`trees/gold.py`), because no such trees exist for the LXX. Words on the right head:
+
+| Text | First version | Now | Sentences without an error, now |
+|---|---|---|---|
+| Matthew, Mark, Luke, Acts (used to tune the rules) | 83.7% | 89.0% | 39.6% |
+| John (not used for tuning) | 86.1% | 89.8% | 45.5% |
+| Six letters (not used for tuning) | 79.5% | 84.0% | 38.1% |
+
+Relation names are right for 87-88.5%. Part of the rest is a difference in convention, so these figures are lower than a reader's judgement. Judged once by the lead on 24 random Isaiah sentences (368 words):
+94.8% on the right head, 17 sentences without a wrong head; two rules were added after that. All 38,404 LXX sentences in 57 works give one valid tree. Weakest: which clause a clause hangs on (72-81%).
+Everything is in `.generate-cache/lxx-syntax/qc-tools/v122/trees/` (this Mac only; `NOTES.md`). ScriptureDiagrammer is unchanged.
 
 ## v1.1 QC results (2026-12-30)
 

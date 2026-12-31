@@ -8,6 +8,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 - The LXX + NT dictionary shows each word once, with its Strong's number, where it occurs and a short meaning: "G3056 λόγος (Both) - word". It listed a word once per part of speech, corpus and spelling (17,415 rows, now 15,950). Two Strong's numbers are always two rows. A box leaves out proper nouns. The meanings come from STEPBible's TBESG and Open LXX; 447 were written by a model for words that had none, and also appear in the reader.
 - Tapping a dictionary word opens it in its own scrolling window with a fixed Close button, so the list does not move.
 - The dictionary lists load and unload in chunks. LXX + NT opened in about 15 s on a slowed-down test browser and now takes about half a second.
+- 148 more LXX sentences have corrected syntax tags, where a preposition or article and its noun disagreed. Read by a model, every change read by a second one; no person has checked them.
 - 219 verse breaks in 34 LXX books stand where Swete prints them; Wisdom 15-19 is no longer numbered 16-20. No word was added, lost or moved; three scan errors were corrected.
 - LXX Ecclesiastes has the verse numbers Swete prints. 7:30, 8:2 and 8:17 stood twice and 8:1, 8:3 and 9:2 were missing; five other verse breaks moved too. No word changed, and 67 words that had no grammar data or syntax now have both.
 - 287 more LXX sentences in 28 books have corrected syntax tags: "there is" is a verb, and the predicate of a sentence without a verb is marked as one. Read by a model, not by a person.
