@@ -138,12 +138,12 @@ STARTS_052 = {'4': 'Beware therefore', '6': 'For my angel', '18': 'They light ca
               '38': 'They are like the stones', '41': 'Yet they can’t perceive'}
 
 
-def links(work, out):
+def links(work, out, greek=None):
     """{chapter: [[verse, phrases]]} from .generate-cache/english/link, only when every part of the book is there."""
     parts = sorted(Path('.generate-cache/english/todo').glob(f'{work}-*.txt'))
     files = [Path('.generate-cache/english/link') / p.name for p in parts]
     if not parts or not all(f.exists() for f in files): return {}
-    greek, found = swete(work), {}
+    greek, found = greek or swete(work), {}
     for f in files:
         for line in f.read_text(encoding='utf-8').splitlines():
             if not line.strip(): continue
@@ -177,7 +177,9 @@ def machine(work):
 
 def psalm151():
     vs = [[v, t] + ([h] if h else []) for (_, v), (t, h) in usfm('PS2').items()]
-    return {'chapters': [{'label': '', 'verses': vs}]}
+    greek = {('', v): ws for (c, v), ws in swete('027').items() if c == '151'}
+    linked = links('151', {'': {x[0]: x[1:] for x in vs}}, greek)
+    return {'chapters': [{'label': '', 'verses': vs, **({'pairs': linked['']} if linked else {})}]}
 
 
 if __name__ == '__main__' and '--map' in sys.argv:

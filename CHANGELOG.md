@@ -7,7 +7,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 - 36 verses of the Greek Old Testament lose stray marks of the scan (`/ὠσὶν`, `*Ὢξ`, `αὐτῷ£√`, bullets for raised dots, invisible control characters). No letter changed. In 2 Kingdoms 17:18 two words that ran together are apart.
 - Greek text is set in lines and paragraphs. Psalms, Proverbs, Job, Song of Songs, Lamentations, Wisdom, Sirach, Psalms of Solomon, Odes and the songs inside other books follow the lines of Swete's printed text; Baruch 3:9-5:9 and the poetry of the Prophets, which Swete prints as prose, are cut into lines at punctuation; prose and the New Testament open paragraphs where the World English Bible does.
-- The word-by-word Gloss view in English now also covers 1 Esdras, Esther (Greek), Judith, 1 and 3 Maccabees, Sirach, Baruch, the Letter of Jeremiah, Susanna, Daniel and Bel (Theodotion).
+- The word-by-word Gloss view in English now also covers 1 Esdras, Esther (Greek), Judith, 1 and 3 Maccabees, Psalm 151, Sirach, Baruch, the Letter of Jeremiah, Susanna, Daniel and Bel (Theodotion).
 - Wisdom of Solomon and Tobit have the word-by-word Gloss view in English: tap a phrase to open its Greek word. The links are automatic. The Letter of Jeremiah's English now breaks at the same verses as the Greek, and no verse is empty.
 - English books open at their first verse in Gloss mode. They could open further down when another English book had been open before.
 - English for the books only the Greek Old Testament has, listed as "Greek only books" between the testaments: the World English Bible Updated for 16 of them, and a machine translation with a floating warning for Tobit (Sinaiticus), Odes, Psalms of Solomon and the Old Greek of Daniel, Susanna and Bel.
