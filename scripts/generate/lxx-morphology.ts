@@ -261,6 +261,13 @@ export function loadLowParses(): LowParses {
   return JSON.parse(readFileSync(join(REPO_ROOT, 'scripts/generate/lxx-low-parses.json'), 'utf8')) as LowParses;
 }
 
+/** Lemmas a source prints without accents (docs/review/lxx-unaccented-lemmas-answers.tsv): `pos|lemma` -> [lemma, pos]. */
+export type LemmaAccents = Record<string, [string, string]>;
+
+export function loadLemmaAccents(): LemmaAccents {
+  return JSON.parse(readFileSync(join(REPO_ROOT, 'scripts/generate/lxx-lemma-accents.json'), 'utf8')) as LemmaAccents;
+}
+
 export interface OpenLxxFallback {
   entries: LxxAnnotation[];
   works: Record<string, Record<string, [string, Record<string, number>]>>;
@@ -340,6 +347,7 @@ export function alignLxxMorphology(
   contextPositions?: ReadonlySet<string>,
   gapForms?: ReadonlyMap<string, LxxAnnotation>,
   lowParses?: LowParses[string],
+  lemmaAccents?: LemmaAccents,
 ): { data: LxxMorphology; tagged: number; words: number } {
   const data: LxxMorphology = {
     textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work, entries: [], verses: {},
@@ -465,6 +473,8 @@ export function alignLxxMorphology(
           entry = LxxAnnotationSchema.parse([...checked.slice(1), 'medium']);
         }
         if (!entry) return 0;
+        const accent = lemmaAccents?.[`${entry[2]}|${entry[0]}`];
+        if (accent) entry = LxxAnnotationSchema.parse([accent[0], entry[1], accent[1], entry[3]]);
         tagged++;
         const key = JSON.stringify(entry);
         let id = entryIds.get(key);
@@ -515,6 +525,7 @@ async function main(): Promise<void> {
   const contextPositions = loadContextPositions();
   const gapForms = loadGapForms();
   const lowParses = loadLowParses();
+  const lemmaAccents = loadLemmaAccents();
 
   let workIdx = 0;
   const logs = new Array<string>(works.length);
@@ -538,6 +549,7 @@ async function main(): Promise<void> {
         contextPositions,
         gapForms,
         lowParses[work],
+        lemmaAccents,
       );
       writeFileSync(join(destination, `${work}.json`), JSON.stringify(data) + '\n');
       logs[i] = `${book.name}: ${tagged}/${words} words annotated (${(100 * tagged / words).toFixed(1)}%)`;

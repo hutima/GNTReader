@@ -11,5 +11,9 @@
   {"ref": "3:1", "index": 16, "word": "Ὀνείου", "annotation": ["Ὀνίας", "masc gen sg", "propernoun"], "note": "High priest, variant Ὀνίου in the apparatus."},
   {"ref": "4:16", "index": 15, "word": "ὃ", "annotation": ["ὅς", "neut nom/voc/acc sg", "pronoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "6:2", "index": 15, "word": "Γαριζεῖν", "annotation": ["Γαριζείν", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "7:37", "index": 36, "word": "τύχην", "annotation": ["τύχη", "fem acc sg", "noun"], "note": "Apparatus distinguishes the variant ψυχήν."}
+  {"ref": "7:37", "index": 36, "word": "τύχην", "annotation": ["τύχη", "fem acc sg", "noun"], "note": "Apparatus distinguishes the variant ψυχήν."},
+  {"ref": "7:37", "index": 7, "word": "βραχὺν", "annotation": ["βραχύς", "masc acc sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "7:37", "index": 27, "word": "ἀποίσῃ", "annotation": ["ἀποφέρω", "fut ind mid 2nd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "7:37", "index": 37, "word": "προδίδωμι", "annotation": ["προδίδωμι", "pres ind act 1st sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "8:1", "index": 23, "word": "Ἰουδαισμῷ", "annotation": ["Ἰουδαϊσμός", "masc dat sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

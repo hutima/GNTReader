@@ -44,6 +44,13 @@ describe('dictionary rows', () => {
     expect(row!.headwords).toContain('Μαγεδώ');
   });
 
+  it('keeps words that only look alike after the second review round apart', () => {
+    for (const lemma of ['ἀρτός', 'ὥς', 'Σαμαρειά', 'Ἀραβιά']) expect(rows(lemma)[0]?.headwords, lemma).toEqual([lemma]);
+    for (const [name, other] of [['Μωυσῆς', 'Μωσῆς'], ['Γαλαάδ', 'Γαλαάμ'], ['Σαφάν', 'Σαφφάν']]) {
+      expect(groups.find(group => group.headwords.includes(name!))!.headwords, name).toContain(other);
+    }
+  });
+
   it('joins spellings of one word and shows its different meanings', () => {
     expect(rows('ἄγροικος')).toHaveLength(1);
     expect(rows('ἀγροῖκος')).toEqual([]);

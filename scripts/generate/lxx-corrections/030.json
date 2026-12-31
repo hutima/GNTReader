@@ -1,4 +1,12 @@
 [
   {"ref": "8:15", "index": 8, "word": "δ᾽", "annotation": ["δέ", "", "particle"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "10:19", "index": 15, "word": "ταπεινώσει", "annotation": ["ταπείνωσις", "fem dat sg", "noun"], "note": "Dative with ἐπακούσεται, modified by τοῦ ἀργυρίου."}
+  {"ref": "10:19", "index": 15, "word": "ταπεινώσει", "annotation": ["ταπείνωσις", "fem dat sg", "noun"], "note": "Dative with ἐπακούσεται, modified by τοῦ ἀργυρίου."},
+  {"ref": "6:11", "index": 5, "word": "πληθύνοντες", "annotation": ["πληθύνω", "pres ptc act masc nom/voc pl", "participle"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "7:30", "index": 24, "word": "λύσιν", "annotation": ["λύσις", "fem acc sg", "noun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "8:1", "index": 10, "word": "μισηθήσεται", "annotation": ["μισέω", "fut ind pass 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "8:17", "index": 24, "word": "μοχθήσῃ", "annotation": ["μοχθέω", "aor subj act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "8:17", "index": 44, "word": "σύμπαν", "annotation": ["σύμπας", "neut nom/voc/acc sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "8:17", "index": 53, "word": "σύμπαν", "annotation": ["σύμπας", "neut nom/voc/acc sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "9:2", "index": 29, "word": "ὣς", "annotation": ["ὥς", "", "adverb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "9:2", "index": 32, "word": "ὣς", "annotation": ["ὥς", "", "adverb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

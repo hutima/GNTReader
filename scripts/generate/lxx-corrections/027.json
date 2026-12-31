@@ -165,5 +165,8 @@
   {"ref": "135:19", "index": 2, "word": "Σηὼν", "annotation": ["Σηών", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "141:4", "index": 20, "word": "ἔκρυψάν", "annotation": ["κρύπτω", "aor ind act 3rd pl", "verb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "146:6", "index": 2, "word": "πρᾳεῖς", "annotation": ["πραΰς", "masc acc pl", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "149:4", "index": 9, "word": "πρᾳεῖς", "annotation": ["πραΰς", "masc acc pl", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
+  {"ref": "149:4", "index": 9, "word": "πρᾳεῖς", "annotation": ["πραΰς", "masc acc pl", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "8:5", "index": 5, "word": "μιμνήσκῃ", "annotation": ["μιμνήσκω", "pres ind mid 2nd sg", "verb"], "note": "Parallel to ἐπισκέπτῃ in a question addressed to God."},
+  {"ref": "93:13", "index": 2, "word": "πρᾳῦναι", "annotation": ["πρᾳΰνω", "aor inf act", "infinitive"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "118:19", "index": 1, "word": "πάροικός", "annotation": ["πάροικος", "masc nom sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

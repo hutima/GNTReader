@@ -12,5 +12,6 @@
   {"ref": "6:6", "index": 7, "word": "οὗ", "annotation": ["ὅς", "neut gen sg", "pronoun"], "note": "Temporal μέχρις οὗ."},
   {"ref": "8:7", "index": 3, "word": "Ἀψάρας", "annotation": ["Ἀψάρας", "masc nom sg", "propernoun"], "note": "Name of the subject, referring to Ezra."},
   {"ref": "8:29", "index": 5, "word": "Γαροσότομος", "annotation": ["Γαροσότομος", "masc nom sg", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "8:40", "index": 6, "word": "Ἰστακάλκου", "annotation": ["Ἰστακάλκος", "masc gen sg", "propernoun"], "note": "Patronymic, variant reading has τοῦ."}
+  {"ref": "8:40", "index": 6, "word": "Ἰστακάλκου", "annotation": ["Ἰστακάλκος", "masc gen sg", "propernoun"], "note": "Patronymic, variant reading has τοῦ."},
+  {"ref": "9:34", "index": 14, "word": "Ἄνως", "annotation": ["Ἄνως", "indeclinable", "propernoun"], "note": "A man in the list, with no clear oblique form."}
 ]

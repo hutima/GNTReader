@@ -5,5 +5,8 @@
   {"ref": "13:7", "index": 11, "word": "ὄψει", "annotation": ["ὄψις", "fem dat sg", "noun"], "note": "Noun after an article or preposition; the seed read the future of ὁράω."},
   {"ref": "14:17", "index": 3, "word": "ὄψει", "annotation": ["ὄψις", "fem dat sg", "noun"], "note": "Noun after an article or preposition; the seed read the future of ὁράω."},
   {"ref": "15:19", "index": 7, "word": "ὄψει", "annotation": ["ὄψις", "fem dat sg", "noun"], "note": "Noun after an article or preposition; the seed read the future of ὁράω."},
-  {"ref": "12:5", "index": 9, "word": "θοίναν", "annotation": ["θοίνη", "fem acc sg", "noun"], "note": "Doric accusative in -αν, modified by σπλαγχνοφάγον."}
+  {"ref": "12:5", "index": 9, "word": "θοίναν", "annotation": ["θοίνη", "fem acc sg", "noun"], "note": "Doric accusative in -αν, modified by σπλαγχνοφάγον."},
+  {"ref": "10:6", "index": 9, "word": "Πενταπόλεως", "annotation": ["Πεντάπολις", "fem gen sg", "propernoun"], "note": "The region of the five cities."},
+  {"ref": "19:21", "index": 11, "word": "εὔτηκτον", "annotation": ["εὔτηκτος", "neut nom/voc/acc sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "19:21", "index": 12, "word": "κρυσταλλοειδὲς", "annotation": ["κρυσταλλοειδής", "neut nom/voc/acc sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

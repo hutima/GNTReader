@@ -20,5 +20,13 @@
   {"ref": "15:23", "index": 56, "word": "Κύπρον", "annotation": ["Κύπρος", "fem acc sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
   {"ref": "1:15", "index": 17, "word": "πονηρόν", "annotation": ["πονηρός", "neut nom/voc/acc sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "8:11", "index": 9, "word": "ποτὲ", "annotation": ["ποτέ", "", "adverb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "11:33", "index": 15, "word": "χάριν", "annotation": ["χάριν", "", "preposition"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
+  {"ref": "11:33", "index": 15, "word": "χάριν", "annotation": ["χάριν", "", "preposition"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "5:66", "index": 11, "word": "Σαμαρίαν", "annotation": ["Σαμαρία", "fem acc sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "9:26", "index": 14, "word": "ἐξεδίκα", "annotation": ["ἐκδικάω", "imperf ind act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "9:34", "index": 18, "word": "Ἰορδάνη", "annotation": ["Ἰορδάνης", "masc gen sg", "propernoun"], "note": "Genitive in -η after τοῦ."},
+  {"ref": "10:74", "index": 2, "word": "δε", "annotation": ["δέ", "", "particle"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "13:13", "index": 5, "word": "Ἁδίδοις", "annotation": ["Ἁδιδά", "neut dat pl", "propernoun"], "note": "Greek plural ending on the place called Ἁδιδά in 12:38."},
+  {"ref": "15:11", "index": 10, "word": "Δωρὰ", "annotation": ["Δωρά", "indeclinable", "propernoun"], "note": "Dora, the coastal city under siege."},
+  {"ref": "15:13", "index": 5, "word": "Δωρά", "annotation": ["Δωρά", "indeclinable", "propernoun"], "note": "Dora, the coastal city under siege."},
+  {"ref": "15:25", "index": 7, "word": "Δωρὰ", "annotation": ["Δωρά", "indeclinable", "propernoun"], "note": "Dora, the coastal city under siege."}
 ]

@@ -2,5 +2,12 @@
   {"ref": "1:1", "index": 27, "word": "Αὐλῶν’", "annotation": ["Αὐλών", "masc acc sg", "propernoun"], "note": "Elided Αὐλῶνα in a list of places."},
   {"ref": "1:23", "index": 11, "word": "ιβ΄", "annotation": ["ιβ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "14:25", "index": 6, "word": "οὗ", "annotation": ["ὅς", "neut gen sg", "pronoun"], "note": "Refers to παντός, the thing desired."},
-  {"ref": "16:7", "index": 10, "word": "οὗ", "annotation": ["οὗ", "", "adverb"], "note": "Locative with τόπῳ and resumptive αὐτόν."}
+  {"ref": "16:7", "index": 10, "word": "οὗ", "annotation": ["οὗ", "", "adverb"], "note": "Locative with τόπῳ and resumptive αὐτόν."},
+  {"ref": "2:7", "index": 36, "word": "ἐπεδεήθης", "annotation": ["ἐπιδέω", "aor ind pass 2nd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "11:16", "index": 4, "word": "ἐμπλησθεὶς", "annotation": ["ἐμπίπλημι", "aor ptc pass masc nom/voc sg", "participle"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "14:13", "index": 6, "word": "ἴκτινα", "annotation": ["ἰκτῖνος", "masc acc sg", "noun"], "note": "Kite in the prohibited bird list, with a shortened accusative."},
+  {"ref": "18:19", "index": 10, "word": "λαλήσῃ", "annotation": ["λαλέω", "aor subj act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "18:20", "index": 20, "word": "λαλήσῃ", "annotation": ["λαλέω", "aor subj act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "18:22", "index": 3, "word": "λαλήσῃ", "annotation": ["λαλέω", "aor subj act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "29:23", "index": 24, "word": "Γόμορρα", "annotation": ["Γόμορρα", "fem nom sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

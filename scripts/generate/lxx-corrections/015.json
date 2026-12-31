@@ -11,5 +11,13 @@
   {"ref": "2:53", "index": 10, "word": "Ἰμασαραείμ", "annotation": ["Ἰμασαραείμ", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "3:24", "index": 8, "word": "Φορὰ", "annotation": ["Φορά", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "4:20", "index": 17, "word": "Σωάβ", "annotation": ["Σωάβ", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "25:6", "index": 25, "word": "Ἰδειθοὺν", "annotation": ["Ἰδιθούν", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv). Lemma spelled Ἰδιθούν as elsewhere in the data."}
+  {"ref": "25:6", "index": 25, "word": "Ἰδειθοὺν", "annotation": ["Ἰδιθούν", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv). Lemma spelled Ἰδιθούν as elsewhere in the data."},
+  {"ref": "3:20", "index": 4, "word": "Ὀσὰ", "annotation": ["Ὀσά", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "5:16", "index": 1, "word": "κατοίκων", "annotation": ["κάτοικος", "masc gen pl", "noun"], "note": "Genitive continues the preceding ἄρχων οἴκου πατριῶν."},
+  {"ref": "6:30", "index": 4, "word": "Ἁμὰ", "annotation": ["Ἁμά", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "6:35", "index": 6, "word": "Μὲθ", "annotation": ["Μέθ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "7:7", "index": 4, "word": "Ἀσεβὼν", "annotation": ["Ἀσεβών", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "12:3", "index": 8, "word": "Ἀμὰ", "annotation": ["Ἀμά", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "21:21", "index": 5, "word": "Ὀρνᾶν", "annotation": ["Ὀρνά", "masc acc sg", "propernoun"], "note": "After πρός, followed by nominative Ὀρνά."},
+  {"ref": "25:6", "index": 23, "word": "Ἀσαφ", "annotation": ["Ἀσάφ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

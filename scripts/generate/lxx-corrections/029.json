@@ -1,5 +1,10 @@
 [
   {"ref": "24:50", "index": 6, "word": "ἀγαπήσει", "annotation": ["ἀγάπησις", "fem dat sg", "noun"], "note": "Dative noun with its adjective, preposition or verb; the seed read a future verb."},
   {"ref": "24:32", "index": 12, "word": "πενηθεὶς", "annotation": ["πένομαι", "aor ptc pass masc nom/voc sg", "participle"], "note": "Dictionary form corrected."},
-  {"ref": "24:22b", "index": 1, "word": "μηδὲν", "annotation": ["μηδείς", "neut nom/voc/acc sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
+  {"ref": "24:22b", "index": 1, "word": "μηδὲν", "annotation": ["μηδείς", "neut nom/voc/acc sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "13:9a", "index": 10, "word": "ἐλεῶσιν", "annotation": ["ἐλεέω", "pres ind act 3rd pl", "verb"], "note": "Parallel to οἰκτείρουσιν, with -άω contraction."},
+  {"ref": "15:18", "index": 10, "word": "καταπρᾳύνει", "annotation": ["καταπρᾳΰνω", "pres ind act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "23:2", "index": 14, "word": "ἀπληστότερος", "annotation": ["ἄπληστος", "masc nom sg comp", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "28:25", "index": 4, "word": "εἰκῆ", "annotation": ["εἰκῆ", "", "adverb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "29:46", "index": 11, "word": "ᾔνεσεν", "annotation": ["αἰνέω", "aor ind act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

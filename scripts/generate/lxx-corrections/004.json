@@ -34,5 +34,7 @@
   {"ref": "32:1", "index": 15, "word": "ἴδον", "annotation": ["ὁράω", "aor ind act 3rd pl", "verb"], "note": "Unaugmented form with the two tribes as subject."},
   {"ref": "33:9", "index": 12, "word": "ιβ᾽΄", "annotation": ["ιβ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "35:7", "index": 15, "word": "προάστια", "annotation": ["προάστιον", "neut nom/voc/acc pl", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "36:12", "index": 5, "word": "Μανασσῆ", "annotation": ["Μανασσῆς", "masc gen sg", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
+  {"ref": "36:12", "index": 5, "word": "Μανασσῆ", "annotation": ["Μανασσῆς", "masc gen sg", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "4:27", "index": 33, "word": "ἄρτα", "annotation": ["ἀρτός", "neut acc pl", "adjective"], "note": "Loads to be carried by them, with τὰ and ὑπ’ αὐτῶν."},
+  {"ref": "30:16", "index": 4, "word": "περιέλῃ", "annotation": ["περιαιρέω", "aor subj act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

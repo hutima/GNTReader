@@ -22,5 +22,13 @@
   {"ref": "34:15", "index": 18, "word": "Κελκείας", "annotation": ["Χελκείας", "masc nom sg", "propernoun"], "note": "Same priest as Χελκείας in 34:22."},
   {"ref": "34:18", "index": 13, "word": "Κελκείας", "annotation": ["Χελκείας", "masc nom sg", "propernoun"], "note": "Same priest as Χελκείας in 34:22."},
   {"ref": "34:22", "index": 10, "word": "Ὅλδαν", "annotation": ["Ὅλδα", "fem acc sg", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "35:9", "index": 12, "word": "Ἀσαβιὰ", "annotation": ["Ἁσαβιά", "indeclinable", "propernoun"], "note": "Levite name with variant breathing."}
+  {"ref": "35:9", "index": 12, "word": "Ἀσαβιὰ", "annotation": ["Ἁσαβιά", "indeclinable", "propernoun"], "note": "Levite name with variant breathing."},
+  {"ref": "4:14", "index": 12, "word": "μεχωνώθ", "annotation": ["μεχωνώθ", "indeclinable", "noun"], "note": "Stands for the ten basins, a Hebrew plural."},
+  {"ref": "9:2", "index": 14, "word": "Σαλωμῶν", "annotation": ["Σαλωμών", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "11:19", "index": 9, "word": "Σαμαρίαν", "annotation": ["Σαμαρίας", "masc acc sg", "propernoun"], "note": "One of the sons, with τόν."},
+  {"ref": "23:21", "index": 14, "word": "Γοθολιὰ", "annotation": ["Γοθολία", "indeclinable", "propernoun"], "note": "Final -ά remains unchanged after τήν."},
+  {"ref": "25:18", "index": 52, "word": "ἁχούχ", "annotation": ["ἁχούχ", "indeclinable", "noun"], "note": "The thistle trampled by the animals."},
+  {"ref": "27:3", "index": 13, "word": "Ὄπλα", "annotation": ["Ὄπλα", "indeclinable", "propernoun"], "note": "The Ophel wall district, cf. 2 Chr 27:3 and 33:14."},
+  {"ref": "33:14", "index": 26, "word": "Ὄπλα", "annotation": ["Ὄπλα", "indeclinable", "propernoun"], "note": "The Ophel wall district, cf. 2 Chr 27:3 and 33:14."},
+  {"ref": "35:9", "index": 25, "word": "φάσεχ", "annotation": ["φάσεχ", "indeclinable", "noun"], "note": "Passover offering for the Levites."}
 ]

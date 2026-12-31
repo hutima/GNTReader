@@ -20,5 +20,15 @@
   {"ref": "10:30", "index": 6, "word": "Χαήλ", "annotation": ["Χαήλ", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "17:7", "index": 6, "word": "Νεεμία", "annotation": ["Νεεμίας", "masc gen sg", "propernoun"], "note": "Coordinated with Ἰησοῦ after μετά."},
   {"ref": "17:41", "index": 3, "word": "ας΄", "annotation": ["ασ᾽", "", "numeral"], "note": "Final sigma for 200. Apparatus expands to χίλιοι διακόσιοι."},
-  {"ref": "23:9", "index": 15, "word": "μαννὰ", "annotation": ["μαναά", "indeclinable", "noun"], "note": "Same offering paired with λίβανος in 23:5."}
+  {"ref": "23:9", "index": 15, "word": "μαννὰ", "annotation": ["μαναά", "indeclinable", "noun"], "note": "Same offering paired with λίβανος in 23:5."},
+  {"ref": "1:11", "index": 8, "word": "ἀργυρῷ", "annotation": ["ἄργυρος", "masc dat sg", "noun"], "note": "Material paired with τῷ χρυσῷ, with shifted accent."},
+  {"ref": "7:3", "index": 2, "word": "Σαμαρειὰ", "annotation": ["Σαμαρειά", "indeclinable", "propernoun"], "note": "A personal name, distinct from the city."},
+  {"ref": "10:32", "index": 3, "word": "Σαμαρειά", "annotation": ["Σαμαρειά", "indeclinable", "propernoun"], "note": "A personal name, distinct from the city."},
+  {"ref": "10:41", "index": 5, "word": "Σαμαρειὰ", "annotation": ["Σαμαρειά", "indeclinable", "propernoun"], "note": "A personal name, distinct from the city."},
+  {"ref": "19:4", "index": 13, "word": "Ἀραβιά", "annotation": ["Ἀραβιά", "indeclinable", "propernoun"], "note": "Father of Σαραβιά."},
+  {"ref": "21:4", "index": 21, "word": "Σαμαρειὰ", "annotation": ["Σαμαρειά", "indeclinable", "propernoun"], "note": "A personal name, distinct from the city."},
+  {"ref": "21:26", "index": 3, "word": "Ἰησοὺ", "annotation": ["Ἰησού", "indeclinable", "propernoun"], "note": "Jeshua in a list of settlements."},
+  {"ref": "22:8", "index": 4, "word": "Ἰησού", "annotation": ["Ἰησού", "indeclinable", "propernoun"], "note": "Uninflected name in the list of Levites."},
+  {"ref": "22:24", "index": 9, "word": "Ἰησού", "annotation": ["Ἰησού", "indeclinable", "propernoun"], "note": "Uninflected name in the list of Levites."},
+  {"ref": "17:2", "index": 4, "word": "Ἀνανίᾳ", "annotation": ["Ἀνανίας", "masc dat sg", "propernoun"], "note": "The brother, printed with smooth breathing, apart from Ἁνανίας the commander."}
 ]

@@ -9,5 +9,7 @@
   {"ref": "6:15", "index": 19, "word": "λιβάνῳ", "annotation": ["λίβανος", "masc dat sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
   {"ref": "24:7", "index": 6, "word": "λίβανον", "annotation": ["λίβανος", "masc acc sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
   {"ref": "6:20", "index": 22, "word": "οἰφὶ", "annotation": ["οἰφί", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "13:37", "index": 18, "word": "καθαρόν", "annotation": ["καθαρός", "neut nom/voc/acc sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
+  {"ref": "13:37", "index": 18, "word": "καθαρόν", "annotation": ["καθαρός", "neut nom/voc/acc sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "2:14", "index": 8, "word": "ἁπαλόν", "annotation": ["ἁπαλός", "neut nom/voc/acc sg", "adjective"], "note": "Neuter singular before plural χίδρα, probably a separate offering term."},
+  {"ref": "11:14", "index": 5, "word": "ἴκτινα", "annotation": ["ἰκτῖνος", "masc acc sg", "noun"], "note": "Kite in the prohibited bird list, with a shortened accusative."}
 ]

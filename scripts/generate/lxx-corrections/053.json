@@ -19,5 +19,7 @@
   {"ref": "46:7", "index": 23, "word": "εἳν", "annotation": ["εἵν", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "46:11", "index": 31, "word": "εἳν", "annotation": ["εἵν", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "46:14", "index": 15, "word": "εἳν", "annotation": ["εἵν", "indeclinable", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "47:18", "index": 8, "word": "Δωρανείτιδος", "annotation": ["Δωρανεῖτις", "fem gen sg", "propernoun"], "note": "Regional name in -ῖτις with ει spelling."}
+  {"ref": "47:18", "index": 8, "word": "Δωρανείτιδος", "annotation": ["Δωρανεῖτις", "fem gen sg", "propernoun"], "note": "Regional name in -ῖτις with ει spelling."},
+  {"ref": "41:3", "index": 11, "word": "αἲλ", "annotation": ["αἴλ", "indeclinable", "noun"], "note": "Doorpost measured after τὸ, as in 40:48."},
+  {"ref": "41:6", "index": 2, "word": "πλευρὰ", "annotation": ["πλευρόν", "neut nom/voc/acc pl", "noun"], "note": "Neuter plural followed by distributive πλευρὸν ἐπὶ πλευρόν."}
 ]

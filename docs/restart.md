@@ -418,7 +418,7 @@ better in Brenton. eBible's Brenton appears to print the KJV text in its Apocryp
 21 pairs of name spellings are joined in the dictionary; ChatGPT parsed them (`docs/review/`, pull requests 72 and 73), an agent applied them through `scripts/generate/lxx-corrections/`. ScriptureDiagrammer reads `public/lxx-trees/`, `lxx-verse-map.json` and `english-lxx/`; the 95 MB `lxx-lowfat/`
 is gone. After any change to parsings or glosses run `trees/lowfat.py` (local), `publish-lxx-trees.ts` and `lxx_verse_map.py`, and check that the map did not move: it learns from the lemmas.
 
-**Next.** (a) Apply `docs/review/lxx-low-confidence-answers.tsv`, `lxx-unaccented-lemmas-answers.tsv` and `lxx-name-variants-2.tsv` if CHANGELOG does not name them yet. (b) `docs/review/lxx-syntax-flags.tsv`: 461 sentences with doubtful tags in 015-018, 024 and 025, to be read, not
+**Next.** (a) Doubtful parsings left from the second review: Genesis 13:10 Ζόγορα, Judges 21:22 πλημμελήσατε, Ezekiel 39:12 τέ, Job 13:20 χρήσῃ (χράω?), 3 Kingdoms 12:24l Ἵωα (scan error for Ἵνα?), and the `UNSURE` rows. (b) `docs/review/lxx-syntax-flags.tsv`: 461 sentences with doubtful tags in 015-018, 024 and 025, to be read, not
 fixed by rule; answers go in with `settag.py`. (c) The 13 `SCAN?` rows in `lxx-missing-grammar-answers.tsv`: compare with the scan, then fix clear errors only. (d) In ScriptureDiagrammer: see its `RESTART.md`. (e) Verse map: a Greek verse that covers two English ones may name only one.
 Tools for browser checks and text edits: `.generate-cache/tools/` (`swipe.mjs URL REF PLAN MODE WxH`, serve `dist/` with `python3 -m http.server`). Usage limits for this work (user, 2026-12-31): 95% of the five-hour and of the weekly limit, at most 3 agents.
 

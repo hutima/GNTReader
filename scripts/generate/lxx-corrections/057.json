@@ -96,5 +96,12 @@
   {"ref": "11:38", "index": 3, "word": "μαωζεὶν", "annotation": ["μαωζείν", "indeclinable", "noun"], "note": "Transliterated term for strongholds qualifying θεόν."},
   {"ref": "11:41", "index": 7, "word": "σαβαείν", "annotation": ["σαβαείν", "indeclinable", "noun"], "note": "Transliterated epithet applied to the land and the holy mountain."},
   {"ref": "11:45", "index": 13, "word": "σαβαεὶν", "annotation": ["σαβαείν", "indeclinable", "noun"], "note": "Transliterated epithet applied to the land and the holy mountain."},
-  {"ref": "12:4", "index": 6, "word": "λοιποὺς", "annotation": ["λοιπός", "masc acc pl", "adjective"], "note": "Substantival after τούς. The sense is unusual."}
+  {"ref": "12:4", "index": 6, "word": "λοιποὺς", "annotation": ["λοιπός", "masc acc pl", "adjective"], "note": "Substantival after τούς. The sense is unusual."},
+  {"ref": "4:19", "index": 20, "word": "κυρία", "annotation": ["κυρία", "fem nom sg", "noun"], "note": "Dominion, parallel to the preceding greatness."},
+  {"ref": "5:25", "index": 8, "word": "θεκέλ", "annotation": ["Θεκέλ", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."},
+  {"ref": "5:26", "index": 6, "word": "μανή", "annotation": ["Μανή", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."},
+  {"ref": "5:27", "index": 1, "word": "θεκέλ", "annotation": ["Θεκέλ", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."},
+  {"ref": "6:26", "index": 40, "word": "κυρία", "annotation": ["κυρία", "fem nom sg", "noun"], "note": "Dominion, parallel to βασιλεία."},
+  {"ref": "11:3", "index": 7, "word": "κυρίας", "annotation": ["κυρία", "fem gen sg", "noun"], "note": "Genitive of dominion, agreeing with πολλῆς."},
+  {"ref": "11:5", "index": 17, "word": "κυρίαν", "annotation": ["κυρία", "fem acc sg", "noun"], "note": "Cognate accusative with κυριεύσει."}
 ]

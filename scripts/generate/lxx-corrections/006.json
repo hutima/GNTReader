@@ -37,5 +37,7 @@
   {"ref": "15:62", "index": 2, "word": "Αἰχιοδὰ", "annotation": ["Αἰχιοδά", "indeclinable", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "17:1", "index": 25, "word": "Γαλααδείτιδι", "annotation": ["Γαλααδῖτις", "fem dat sg", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv). Lemma spelled Γαλααδῖτις as elsewhere in the data."},
   {"ref": "21:4", "index": 30, "word": "ιγ΄", "annotation": ["ιγ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "21:36", "index": 7, "word": "Ἰερειχὼν", "annotation": ["Ἰεριχώ", "fem acc sg", "propernoun"], "note": "Accusative in -ν after κατά."}
+  {"ref": "21:36", "index": 7, "word": "Ἰερειχὼν", "annotation": ["Ἰεριχώ", "fem acc sg", "propernoun"], "note": "Accusative in -ν after κατά."},
+  {"ref": "13:3", "index": 38, "word": "Εὐαίῳ", "annotation": ["Εὑαῖος", "masc dat sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "13:19", "index": 8, "word": "Σείων", "annotation": ["Σειών", "indeclinable", "propernoun"], "note": "Town in Reuben’s allotment beside Σεραδά, distinct from Jerusalem."}
 ]

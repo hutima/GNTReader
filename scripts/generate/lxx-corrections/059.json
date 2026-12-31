@@ -9,5 +9,8 @@
       "verb"
     ],
     "note": "Imperfect, or an itacism for ἐγκατέλιπες."
-  }
+  },
+  {"ref": "1:5", "index": 24, "word": "κυρίαν", "annotation": ["κυρία", "fem acc sg", "noun"], "note": "Dominion as object of ἔχοντα."},
+  {"ref": "1:37", "index": 3, "word": "Ἁμβακοὺμ", "annotation": ["Ἁμβακούμ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "1:39", "index": 12, "word": "Ἁμβακοὺμ", "annotation": ["Ἁμβακούμ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

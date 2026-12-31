@@ -12,5 +12,12 @@
   {"ref": "15:2", "index": 18, "word": "Μωαβείτιδος", "annotation": ["Μωαβῖτις", "fem gen sg", "propernoun"], "note": "Regional name with ει for ι."},
   {"ref": "36:11", "index": 24, "word": "Ἰουδαιστί", "annotation": ["Ἰουδαιστί", "", "adverb"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "43:25", "index": 10, "word": "ἕνεκεν", "annotation": ["ἕνεκεν", "", "preposition"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "49:14", "index": 4, "word": "Ἐγκατέλειπέν", "annotation": ["ἐγκαταλείπω", "imperf ind act 3rd sg", "verb"], "note": "Present stem λειπ- distinguishes the imperfect from the aorist."}
+  {"ref": "49:14", "index": 4, "word": "Ἐγκατέλειπέν", "annotation": ["ἐγκαταλείπω", "imperf ind act 3rd sg", "verb"], "note": "Present stem λειπ- distinguishes the imperfect from the aorist."},
+  {"ref": "1:9", "index": 15, "word": "Γόμορρα", "annotation": ["Γόμορρα", "fem nom sg", "propernoun"], "note": "Repository also has feminine Γομόρρας. Neuter plural is possible beside Σόδομα."},
+  {"ref": "11:5", "index": 10, "word": "εἱλημένος", "annotation": ["εἱλέω", "perf ptc pass masc nom sg", "participle"], "note": "Parallel to ἐζωσμένος."},
+  {"ref": "12:4", "index": 20, "word": "μιμνήσκεσθε", "annotation": ["μιμνήσκω", "pres imperat mid/pass 2nd pl", "verb"], "note": "Continues the command ἀναγγείλατε."},
+  {"ref": "17:11", "index": 19, "word": "κληρώσῃ", "annotation": ["κληρόω", "aor subj mid 2nd sg", "verb"], "note": "ᾗ ἂν requires subjunctive, with the addressee of σπείρῃς."},
+  {"ref": "17:11", "index": 24, "word": "κληρώσῃ", "annotation": ["κληρόω", "fut ind mid 2nd sg", "verb"], "note": "Resumes the prediction to the addressee of τοῖς υἱοῖς σου."},
+  {"ref": "19:18", "index": 20, "word": "ἀσεδέκ", "annotation": ["Ἀσεδέκ", "indeclinable", "propernoun"], "note": "City designation introduced by πόλις."},
+  {"ref": "57:10", "index": 16, "word": "κατεδεήθης", "annotation": ["καταδέω", "aor ind pass 2nd sg", "verb"], "note": "Deponent sense with μου, expressing need."}
 ]

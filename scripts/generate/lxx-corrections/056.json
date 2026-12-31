@@ -5,5 +5,9 @@
   {"ref": "4:34c", "index": 157, "word": "φαρές", "annotation": ["φαρές", "indeclinable", "noun"], "note": "Quoted Aramaic inscription term, distinct from the person Φάρες."},
   {"ref": "4:34c", "index": 166, "word": "φαρές", "annotation": ["φαρές", "indeclinable", "noun"], "note": "Quoted Aramaic inscription term, distinct from the person Φάρες."},
   {"ref": "9:27", "index": 27, "word": "ξβ᾿", "annotation": ["ξβ᾽", "", "numeral"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "11:30", "index": 33, "word": "ἁγίου", "annotation": ["ἅγιος", "masc/neut gen sg", "adjective"], "note": "Substantival genitive after διαθήκην."}
+  {"ref": "11:30", "index": 33, "word": "ἁγίου", "annotation": ["ἅγιος", "masc/neut gen sg", "adjective"], "note": "Substantival genitive after διαθήκην."},
+  {"ref": "3:55", "index": 8, "word": "χερουβίμ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Hebrew plural in -ίμ."},
+  {"ref": "4:34c", "index": 158, "word": "θεκέλ", "annotation": ["Θεκέλ", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."},
+  {"ref": "4:34c", "index": 164, "word": "μανή", "annotation": ["Μανή", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."},
+  {"ref": "4:34c", "index": 168, "word": "θεκέλ", "annotation": ["Θεκέλ", "indeclinable", "propernoun"], "note": "Quoted Aramaic inscription."}
 ]

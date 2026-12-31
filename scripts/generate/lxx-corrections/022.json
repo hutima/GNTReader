@@ -1,3 +1,4 @@
 [
-  {"ref": "6:3", "index": 10, "word": "Τίγριν", "annotation": ["Τίγρις", "masc acc sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."}
+  {"ref": "6:3", "index": 10, "word": "Τίγριν", "annotation": ["Τίγρις", "masc acc sg", "propernoun"], "note": "A name here; the entry was that of a common word or was written without its capital."},
+  {"ref": "11:5", "index": 2, "word": "Ἅννα", "annotation": ["Ἅννα", "fem nom sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

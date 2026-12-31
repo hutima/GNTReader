@@ -17,5 +17,9 @@
   {"ref": "36:21", "index": 16, "word": "ἐνγεγραμμένα", "annotation": ["ἐγγράφω", "perf ptc mid/pass neut nom/voc/acc pl", "participle"], "note": "Unassimilated ἐν- before γ."},
   {"ref": "37:3", "index": 17, "word": "χερουβείμ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Hebrew plural in -είμ."},
   {"ref": "37:5", "index": 24, "word": "χερουβείμ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Hebrew plural in -είμ."},
-  {"ref": "37:6", "index": 20, "word": "Χαλκαῖ", "annotation": ["χαλκοῦς", "fem nom pl", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."}
+  {"ref": "37:6", "index": 20, "word": "Χαλκαῖ", "annotation": ["χαλκοῦς", "fem nom pl", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "25:18", "index": 2, "word": "χεροὺβ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "28:19", "index": 8, "word": "ἀμέθυστος", "annotation": ["ἀμέθυστος", "fem nom sg", "noun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "38:7", "index": 1, "word": "χεροὺβ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "40:13", "index": 18, "word": "χρίσμα", "annotation": ["χρῖσμα", "neut acc sg", "noun"], "note": "Accusative subject of εἶναι after ὥστε."}
 ]
