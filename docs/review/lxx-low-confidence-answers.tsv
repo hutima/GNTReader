@@ -99,3 +99,103 @@ work	ref	index	word	lemma	parsing	pos	confidence	note
 015	3:20	4	Ὀσὰ	Ὀσά	indeclinable	propernoun	high	
 015	4:9	20	γάβης				low	UNSURE: γάβης as a word for pain or a second form of the name Ἰγαβής.
 015	4:21	16	ἁβὰκ				low	UNSURE: ἁβάκ as an occupational term or part of a family designation with ἐφράθ.
+015	5:16	1	κατοίκων	κάτοικος	masc gen pl	noun	medium	Genitive continues the preceding ἄρχων οἴκου πατριῶν.
+015	6:30	4	Ἁμὰ	Ἁμά	indeclinable	propernoun	high	
+015	6:35	6	Μὲθ	Μέθ	indeclinable	propernoun	high	
+015	7:7	4	Ἀσεβὼν	Ἀσεβών	indeclinable	propernoun	high	
+015	12:3	8	Ἀμὰ	Ἀμά	indeclinable	propernoun	high	
+015	21:21	5	Ὀρνᾶν	Ὀρνά	masc acc sg	propernoun	medium	After πρός, followed by nominative Ὀρνά.
+015	25:6	23	Ἀσαφ	Ἀσάφ	indeclinable	propernoun	high	
+016	4:14	12	μεχωνώθ	μεχωνώθ	indeclinable	noun	high	Stands for the ten basins, a Hebrew plural.
+016	9:2	14	Σαλωμῶν	Σαλωμών	indeclinable	propernoun	high	
+016	11:19	9	Σαμαρίαν	Σαμαρίας	masc acc sg	propernoun	high	One of the sons, with τόν.
+016	23:21	14	Γοθολιὰ	Γοθολία	indeclinable	propernoun	high	Final -ά remains unchanged after τήν.
+016	25:18	52	ἁχούχ	ἁχούχ	indeclinable	noun	high	The thistle trampled by the animals.
+016	27:3	13	Ὄπλα	Ὄπλα	indeclinable	propernoun	medium	The Ophel wall district, cf. 2 Chr 27:3 and 33:14.
+016	33:14	26	Ὄπλα	Ὄπλα	indeclinable	propernoun	medium	The Ophel wall district, cf. 2 Chr 27:3 and 33:14.
+016	35:9	25	φάσεχ	φάσεχ	indeclinable	noun	high	Passover offering for the Levites.
+017	5:20	2	Χαδιάσαι				low	UNSURE: Χαδιάσαι as a fixed group name or masc nom pl of Χαδιάσης.
+017	9:34	14	Ἄνως	Ἄνως	indeclinable	propernoun	medium	A man in the list, with no clear oblique form.
+018	1:11	8	ἀργυρῷ	ἄργυρος	masc dat sg	noun	medium	Material paired with τῷ χρυσῷ, with shifted accent.
+018	7:3	2	Σαμαρειὰ	Σαμαρειά	indeclinable	propernoun	high	A personal name, distinct from the city.
+018	10:32	3	Σαμαρειά	Σαμαρειά	indeclinable	propernoun	high	A personal name, distinct from the city.
+018	10:41	5	Σαμαρειὰ	Σαμαρειά	indeclinable	propernoun	high	A personal name, distinct from the city.
+018	19:4	13	Ἀραβιά	Ἀραβιά	indeclinable	propernoun	high	Father of Σαραβιά.
+018	21:4	21	Σαμαρειὰ	Σαμαρειά	indeclinable	propernoun	high	A personal name, distinct from the city.
+018	21:26	3	Ἰησοὺ	Ἰησού	indeclinable	propernoun	high	Jeshua in a list of settlements.
+018	22:8	4	Ἰησού	Ἰησού	indeclinable	propernoun	medium	Uninflected name in the list of Levites.
+018	22:24	9	Ἰησού	Ἰησού	indeclinable	propernoun	medium	Uninflected name in the list of Levites.
+019	prologue:17	4	Ἁμαδάθου	Ἁμαδάθης	masc gen sg	propernoun	high	
+019	8:10a	4	Ἁμαδάθου	Ἁμαδάθης	masc gen sg	propernoun	high	
+019	8:17a	9	Ἁμαδάθου	Ἁμαδάθης	masc gen sg	propernoun	high	
+019	9:10	5	Ἁμαδάθου	Ἁμαδάθης	masc gen sg	propernoun	high	
+019	9:19	37	ι'	ι᾽		numeral	high	Ten in the date εʹ καὶ ιʹ, the fifteenth.
+019	9:24	3	Ἁμαδάθου	Ἁμαδάθης	masc gen sg	propernoun	high	
+019	10:11	24	Φρουραί	Φρουραί	indeclinable	propernoun	high	Festival name unchanged after τῶν.
+021	1:8	9	Δεββώρα	Δεββωρά	fem nom sg	propernoun	high	
+021	5:18	3	Ἅννα	Ἅννα	fem nom sg	propernoun	high	
+021	10:2	4	κατῄσχυνται	καταισχύνω	perf ind mid/pass 3rd sg	verb	high	Singular traveler, with perfect stem in -υν- before -ται.
+021	11:9	3	Ἅννα	Ἅννα	fem nom sg	propernoun	high	
+023	5:66	11	Σαμαρίαν	Σαμαρία	fem acc sg	propernoun	high	
+023	6:1	14	Ἐλύμαις				low	UNSURE: Dative plural of Ἐλύμαι or variant of the regional name Ἐλυμαΐς.
+023	9:26	14	ἐξεδίκα	ἐκδικάω	imperf ind act 3rd sg	verb	high	
+023	9:34	18	Ἰορδάνη	Ἰορδάνης	masc gen sg	propernoun	high	Genitive in -η after τοῦ.
+023	10:74	2	δε	δέ		particle	high	
+023	13:13	5	Ἁδίδοις	Ἁδιδά	neut dat pl	propernoun	medium	Greek plural ending on the place called Ἁδιδά in 12:38.
+023	15:11	10	Δωρὰ	Δωρά	indeclinable	propernoun	high	Dora, the coastal city under siege.
+023	15:13	5	Δωρά	Δωρά	indeclinable	propernoun	high	Dora, the coastal city under siege.
+023	15:25	7	Δωρὰ	Δωρά	indeclinable	propernoun	high	Dora, the coastal city under siege.
+024	7:37	7	βραχὺν	βραχύς	masc acc sg	adjective	high	
+024	7:37	27	ἀποίσῃ	ἀποφέρω	fut ind mid 2nd sg	verb	high	
+024	7:37	37	προδίδωμι	προδίδωμι	pres ind act 1st sg	verb	high	
+024	8:1	23	Ἰουδαισμῷ	Ἰουδαϊσμός	masc dat sg	propernoun	high	
+025	4:1	1	Πάντη	πάντη		adverb	high	
+025	5:40	4	ὣς	ὥς		adverb	high	
+026	1:33	11	αὑτῶν	ἑαυτοῦ	fem gen pl	pronoun	high	Refers back to τροφάς.
+026	2:8	24	ἐνστᾶσων	ἐνίστημι	aor ptc act fem gen pl	participle	medium	Genitive absolute with τῶν ἑβδομάδων, unusual accent.
+026	9:3	10	ἐλέα	ἐλεέω	pres imperat act 2nd sg	verb	medium	Imperative with -άω contraction addressing the king.
+026	14:17	7	περιϊπτάμενα	περιΐπταμαι	pres ptc mid/pass neut nom/voc/acc pl	participle	high	
+026	15:4	18	τα				low	UNSURE: XML marks τα as deleted, possibly the ending of ἐναποσφραγίζοντα.
+027	8:5	5	μιμνήσκῃ	μιμνήσκω	pres ind mid 2nd sg	verb	high	Parallel to ἐπισκέπτῃ in a question addressed to God.
+027	93:13	2	πρᾳῦναι	πρᾳΰνω	aor inf act	infinitive	high	
+027	118:19	1	πάροικός	πάροικος	masc nom sg	adjective	high	
+028	iva:2	5	ἐφύτευσαν	φυτεύω	aor ind act 3rd pl	verb	medium	Explicit plural ending amid first-person singular verbs.
+028	iva:2	8	σωρήκ	σωρήκ	indeclinable	noun	medium	Vine variety, as in Isa 5:2.
+028	14:15	2	Χριστέ	Χριστός	masc voc sg	propernoun	high	
+029	13:9a	10	ἐλεῶσιν	ἐλεέω	pres ind act 3rd pl	verb	medium	Parallel to οἰκτείρουσιν, with -άω contraction.
+029	15:18	10	καταπρᾳύνει	καταπρᾳΰνω	pres ind act 3rd sg	verb	high	
+029	23:2	14	ἀπληστότερος	ἄπληστος	masc nom sg comp	adjective	high	
+029	28:25	4	εἰκῆ	εἰκῆ		adverb	high	
+029	29:46	11	ᾔνεσεν	αἰνέω	aor ind act 3rd sg	verb	high	
+030	6:11	5	πληθύνοντες	πληθύνω	pres ptc act masc nom/voc pl	participle	high	
+030	7:30	24	λύσιν	λύσις	fem acc sg	noun	high	
+030	8:1	10	μισηθήσεται	μισέω	fut ind pass 3rd sg	verb	high	
+030	8:17	24	μοχθήσῃ	μοχθέω	aor subj act 3rd sg	verb	high	
+030	8:17	44	σύμπαν	σύμπας	neut nom/voc/acc sg	adjective	high	
+030	8:17	53	σύμπαν	σύμπας	neut nom/voc/acc sg	adjective	high	
+030	9:2	29	ὣς	ὥς		adverb	high	
+030	9:2	32	ὣς	ὥς		adverb	high	
+031	5:1	10	ἀκροδρύων	ἀκρόδρυα	neut gen pl	noun	high	
+032	1:17	16	γ'	γ᾽		numeral	high	Three divisions of horsemen.
+032	3:5	12	καταραθείη	καταράομαι	aor opt pass 3rd sg	verb	high	Passive wish with ἡ ἡμέρα as subject.
+032	7:18	4	ποιήσῃ	ποιέω	fut ind mid 2nd sg	verb	medium	Second person in parallel with κρινεῖς.
+032	13:20	4	χρήσῃ	χράομαι	fut ind mid 2nd sg	verb	medium	Future middle governing δυεῖν.
+032	16:1	3	Ιὼβ	Ἰώβ	indeclinable	propernoun	high	
+032	16:8	9	ἐπελάβου	ἐπιλαμβάνω	aor ind mid 2nd sg	verb	high	
+032	19:16	3	ἐκάλεσα	καλέω	aor ind act 1st sg	verb	high	
+032	24:18	12	ἀναφανείη	ἀναφαίνω	aor opt pass 3rd sg	verb	high	
+032	24:19	7	ἥρπασαν	ἁρπάζω	aor ind act 3rd pl	verb	high	
+032	34:33	7	ἀπώσῃ	ἀπωθέω	fut ind mid 2nd sg	verb	high	
+032	37:4	15	ἀκούσῃ	ἀκούω	fut ind mid 2nd sg	verb	medium	Future sequence, with φωνήν as object.
+032	41:20	4	σφυρά				low	UNSURE: Neuter plural σφυρά or irregular form of σφῦρα, hammers.
+032	42:17b	20	προυπῆρχεν	προϋπάρχω	imperf ind act 3rd sg	verb	high	
+033	10:6	9	Πενταπόλεως	Πεντάπολις	fem gen sg	propernoun	high	The region of the five cities.
+033	19:21	11	εὔτηκτον	εὔτηκτος	neut nom/voc/acc sg	adjective	high	
+033	19:21	12	κρυσταλλοειδὲς	κρυσταλλοειδής	neut nom/voc/acc sg	adjective	high	
+034	1:27	13	πρᾳότης	πραότης	fem nom sg	noun	high	
+034	3:17	3	πρᾳύτητι	πραΰτης	fem dat sg	noun	high	
+034	4:8	11	πρᾳύτητι	πραΰτης	fem dat sg	noun	high	
+034	10:28	3	πρᾳύτητι	πραΰτης	fem dat sg	noun	high	
+034	15:15	7	ποίησαι	ποιέω	aor imperat mid 2nd sg	verb	medium	Accent favors middle imperative over active infinitive ποιῆσαι.
+034	16:17	18	μνησθῶ	μιμνήσκω	aor subj pass 1st sg	verb	high	
+034	27:3	6	κρατήσῃ	κρατέω	aor subj act 3rd sg	verb	high	
