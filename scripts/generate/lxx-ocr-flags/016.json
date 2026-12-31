@@ -9,15 +9,6 @@
     "batchId": "016_b0001"
   },
   {
-    "sentenceId": 150,
-    "chapterLabel": "7",
-    "w": 10,
-    "surface": "ἐνκαινισμὸν",
-    "suggest": "ἐγκαινισμὸν",
-    "note": "Corrupted nasal consonant.",
-    "batchId": "016_b0001"
-  },
-  {
     "sentenceId": 180,
     "chapterLabel": "9",
     "w": 14,
@@ -135,24 +126,6 @@
     "batchId": "016_b0008"
   },
   {
-    "sentenceId": 791,
-    "chapterLabel": "30",
-    "w": 16,
-    "surface": "φάσεκ",
-    "suggest": "πάσχα",
-    "note": "Passover name appears corrupted.",
-    "batchId": "016_b0008"
-  },
-  {
-    "sentenceId": 791,
-    "chapterLabel": "30",
-    "w": 16,
-    "surface": "φάσεκ",
-    "suggest": "φάσέκ",
-    "note": "The transliteration of Passover is usually accented φάσεκ or φάσσεκ.",
-    "batchId": "016_b0008"
-  },
-  {
     "sentenceId": 804,
     "chapterLabel": "30",
     "w": 4,
@@ -195,24 +168,6 @@
     "surface": "και",
     "suggest": "καὶ",
     "note": "Missing accent.",
-    "batchId": "016_b0009"
-  },
-  {
-    "sentenceId": 944,
-    "chapterLabel": "34",
-    "w": 43,
-    "surface": "τὸυ",
-    "suggest": "τὸν",
-    "note": "Corrupt accusative article.",
-    "batchId": "016_b0009"
-  },
-  {
-    "sentenceId": 944,
-    "chapterLabel": "34",
-    "w": 45,
-    "surface": "ἐνκατέλιπόν",
-    "suggest": "ἐγκατέλιπόν",
-    "note": "Incorrect consonant before κ.",
     "batchId": "016_b0009"
   },
   {

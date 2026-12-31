@@ -54,24 +54,6 @@
     "batchId": "018_b0002"
   },
   {
-    "sentenceId": 248,
-    "chapterLabel": "9",
-    "w": 2,
-    "surface": "ἐνκατελίπομεν",
-    "suggest": "ἐγκατελίπομεν",
-    "note": "Assimilation of nasal before κ.",
-    "batchId": "018_b0002"
-  },
-  {
-    "sentenceId": 248,
-    "chapterLabel": "9",
-    "w": 30,
-    "surface": "μακρύμμασιν",
-    "suggest": "μιάσμασιν",
-    "note": "Context calls for defilements; compare ἀκαθαρσίαις.",
-    "batchId": "018_b0002"
-  },
-  {
     "sentenceId": 253,
     "chapterLabel": "9",
     "w": 10,

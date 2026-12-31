@@ -25,7 +25,7 @@ Initial LXX syntax release complete on main (e251a8f, wave 16). All 57 works com
 - **Status below is generated** by `scripts/generate/swete_wave/ledger.py`. Do not edit it by hand.
 
 <!-- swete-ledger:start -->
-Updated 2026-12-30T23:57Z. 57/57 LXX books compiled (601,596 words).
+Updated 2026-12-31T00:14Z. 57/57 LXX books compiled (601,602 words).
 
 1. Compiled books still needing text fixes: none
 2. Base text, morphology and gloss fixes pending: none

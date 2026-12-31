@@ -1,32 +1,5 @@
 [
   {
-    "sentenceId": 34,
-    "chapterLabel": "2",
-    "w": 14,
-    "surface": "ἐνπιστεύσαντας",
-    "suggest": "ἐμπιστεύσαντας",
-    "note": "Expected nasal assimilation before π.",
-    "batchId": "025_b0000"
-  },
-  {
-    "sentenceId": 51,
-    "chapterLabel": "2",
-    "w": 14,
-    "surface": "προαποδεδιγμένων",
-    "suggest": "προαποδεδειγμένων",
-    "note": "Expected perfect participle spelling.",
-    "batchId": "025_b0000"
-  },
-  {
-    "sentenceId": 51,
-    "chapterLabel": "2",
-    "w": 15,
-    "surface": "συνποτῶν",
-    "suggest": "συμποτῶν",
-    "note": "Expected nasal assimilation.",
-    "batchId": "025_b0000"
-  },
-  {
     "sentenceId": 83,
     "chapterLabel": "3",
     "w": 23,

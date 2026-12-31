@@ -81,30 +81,12 @@
     "batchId": "019_b0000"
   },
   {
-    "sentenceId": 89,
-    "chapterLabel": "3",
-    "w": 24,
-    "surface": "ἀποδεδιγμένος",
-    "suggest": "ἀποδεδειγμένος",
-    "note": "Missing epsilon in perfect participle.",
-    "batchId": "019_b0000"
-  },
-  {
     "sentenceId": 91,
     "chapterLabel": "3",
     "w": 71,
     "surface": "πρά",
     "suggest": "πράγματα",
-    "note": "Word split across positions 71–72.",
-    "batchId": "019_b0000"
-  },
-  {
-    "sentenceId": 91,
-    "chapterLabel": "3",
-    "w": 72,
-    "surface": "γματα",
-    "suggest": "πράγματα",
-    "note": "Continuation of split word.",
+    "note": "word split across 71 and 72 (πρά|γματα)",
     "batchId": "019_b0000"
   },
   {

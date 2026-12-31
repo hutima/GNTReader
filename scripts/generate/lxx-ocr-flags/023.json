@@ -54,15 +54,6 @@
     "batchId": "023_b0001"
   },
   {
-    "sentenceId": 248,
-    "chapterLabel": "4",
-    "w": 9,
-    "surface": "ἴδαν",
-    "suggest": "εἶδαν",
-    "note": "Likely corrupt augment of ὁράω.",
-    "batchId": "023_b0001"
-  },
-  {
     "sentenceId": 253,
     "chapterLabel": "4",
     "w": 3,
@@ -297,39 +288,12 @@
     "batchId": "023_b0007"
   },
   {
-    "sentenceId": 1036,
-    "chapterLabel": "15",
-    "w": 7,
-    "surface": "Δωρὰ",
-    "suggest": "Δῶρα",
-    "note": "Proper name Dor, accusative plural form.",
-    "batchId": "023_b0008"
-  },
-  {
-    "sentenceId": 1036,
-    "chapterLabel": "15",
-    "w": 23,
-    "surface": "Τρὺφωνα",
-    "suggest": "Τρύφωνα",
-    "note": "Incorrect accent on proper name.",
-    "batchId": "023_b0008"
-  },
-  {
     "sentenceId": 1045,
     "chapterLabel": "15",
     "w": 10,
     "surface": "οὕτε",
     "suggest": "οὔτε",
     "note": "Incorrect breathing and accent.",
-    "batchId": "023_b0008"
-  },
-  {
-    "sentenceId": 1068,
-    "chapterLabel": "16",
-    "w": 12,
-    "surface": "χειμάρρους",
-    "suggest": "χείμαρρος",
-    "note": "Nominative singular required with ἦν.",
     "batchId": "023_b0008"
   }
 ]

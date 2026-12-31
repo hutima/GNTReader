@@ -161,3 +161,14 @@ multiply the batches by that figure and compare that with what is left of the us
 - User decision (2026-12-30): after `losses.py` is clean and before tagging, run `wave.py reuse WAVE WORK...`. It keeps old tags where only accents
   or capitals changed and punctuation and grammar data match, as an answered `_r0000` batch, and repacks the rest as `_cNNNN` batches.
   Never run `wave.py resume` after it: that writes the `_b` batches again. If you must, delete the `_r` and unanswered `_c` files first.
+
+## Checks added in the 2026-12-30 QC
+
+`tag_lint.py` misses three kinds of tagging error. Run these on every worker batch or book as well:
+
+- `python3 -B scripts/generate/swete_wave/twoverb.py BATCH...` lists clauses that hold two verbs (only `aux` + `v` may share one).
+- `python3 -B scripts/generate/swete_wave/speech.py BATCH...` lists quoted speech that shares the clause of its verb of saying.
+- `python3 -B scripts/generate/swete_wave/slips.py` reads all stored checkpoints and lists sentences whose tags slipped along the words
+  (a finite verb without a verb tag, or `καὶ` tagged as a verb). It should report 0 sentences with two or more.
+
+Workers also tag names without a case ending (`Ἐλεισαῖε`, `Γιεζεὶ`) as `adv` when they are the subject. Say so in the prompt.

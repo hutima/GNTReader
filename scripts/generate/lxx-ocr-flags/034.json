@@ -72,6 +72,15 @@
     "batchId": "034_b0004"
   },
   {
+    "sentenceId": 969,
+    "chapterLabel": "31",
+    "w": 1,
+    "surface": "ἔφισον",
+    "suggest": "ἴσον",
+    "note": "ἴσον (equal) fits the sense as a predicate adjective; the morphology tag reads as an aorist verb",
+    "batchId": "034_b0005"
+  },
+  {
     "sentenceId": 1009,
     "chapterLabel": "33",
     "w": 3,
