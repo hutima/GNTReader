@@ -141,6 +141,18 @@ button {
   margin-block: 0.75em 0.25em;
   color: var(--fg);
 }
+.acrostic-heading {
+  display: block;
+  font-family: 'Source Sans 3', 'Source Sans Pro', system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: start;
+  margin-block: 0.75em 0.25em;
+  color: var(--muted);
+}
+.hbo-chapter .verses:not(.mode-gloss) .acrostic-heading {
+  text-align: right;
+}
 .bsb-text {
   font-family: inherit;
 }

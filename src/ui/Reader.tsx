@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { ReadingChapter, ReadingToken } from '@/domain/schema';
 import { bookInfo } from '@/io/books';
+import { ScrollRest } from '@/ui/scrollRest';
 import { isBsbSource } from '@/io/bsb';
 import { loadBsbInterlinear, type BsbInterlinear } from '@/io/bsbInterlinear';
 import { LXX_BOOKS } from '@/io/lxxBooks';
@@ -30,6 +31,8 @@ import { lexemeKey, parseKey } from './vocab';
  */
 const WINDOW_RADIUS = 2;
 const MAX_LOADED = WINDOW_RADIUS * 2 + 1; // visible chapter ± 2 → at most 5
+/** How near the end of the loaded text the next chapter is fetched. */
+const LOAD_MARGIN = 600;
 
 /**
  * A `.verse`'s own getBoundingClientRect() under-reports its true vertical
@@ -103,6 +106,7 @@ export function Reader() {
   const topSentinelRef = useRef<HTMLDivElement>(null);
   const bottomSentinelRef = useRef<HTMLDivElement>(null);
   const seq = useRef(0);
+  const scrollRest = useRef(new ScrollRest());
   const busyRef = useRef(false);
   /** Chapter <article> elements by chapter number, for scroll-anchor math. */
   const articleRefs = useRef(new Map<number, HTMLElement>());
@@ -270,6 +274,27 @@ export function Reader() {
     return () => { cancelled = true; };
   }, [testament, bookNum, chapter, edition]);
 
+  /** Drop chapters outside the window from the far end, once the page rests; never one that is near the screen. */
+  const trim = useCallback(async (direction: 'up' | 'down', mySeq: number) => {
+    await scrollRest.current.wait();
+    if (seq.current !== mySeq) return;
+    setChapters((cs) => {
+      const scroller = scrollerRef.current;
+      if (cs.length <= MAX_LOADED || !scroller) return cs;
+      const view = scroller.getBoundingClientRect();
+      const far = (ch: ReadingChapter) => {
+        const r = articleRefs.current.get(ch.chapter)?.getBoundingClientRect();
+        return !r || (direction === 'up' ? r.top > view.bottom + LOAD_MARGIN : r.bottom < view.top - LOAD_MARGIN);
+      };
+      let out = cs;
+      while (out.length > MAX_LOADED && far(direction === 'up' ? out[out.length - 1]! : out[0]!)) {
+        out = direction === 'up' ? out.slice(0, -1) : out.slice(1);
+      }
+      if (out !== cs && direction === 'down') captureAnchor();
+      return out;
+    });
+  }, [captureAnchor]);
+
   const extend = useCallback(
     (direction: 'up' | 'down') => {
       if (busyRef.current) return;
@@ -281,7 +306,10 @@ export function Reader() {
         if (next < 1 || next > maxChapter) return current;
         busyRef.current = true;
         void loadChapter(testament, bookNum, next, edition)
-          .then((ch) => {
+          .then(async (ch) => {
+            // A chapter above the text moves the scroll position, and iOS jumps when that is
+            // set while a finger or its momentum still scrolls: wait until the page rests.
+            if (direction === 'up') await scrollRest.current.wait();
             if (seq.current !== mySeq) return;
             setChapters((cs) => {
               // The range may have been reset while we were loading.
@@ -291,17 +319,11 @@ export function Reader() {
               else if (direction === 'down' && cs[cs.length - 1]!.chapter === next - 1)
                 out = [...cs, ch];
               else return cs;
-              // Drop chapters that fell outside the window, from the far end.
-              if (out.length > MAX_LOADED) {
-                out =
-                  direction === 'up'
-                    ? out.slice(0, MAX_LOADED)
-                    : out.slice(out.length - MAX_LOADED);
-              }
               // Read the pre-mutation layout so the effect can keep it still.
-              captureAnchor();
+              if (direction === 'up') captureAnchor();
               return out;
             });
+            void trim(direction, mySeq);
             prefetchAdjacent(testament, bookNum, next, edition);
           })
           .catch(() => {
@@ -313,7 +335,7 @@ export function Reader() {
         return current;
       });
     },
-    [testament, bookNum, maxChapter, captureAnchor, edition],
+    [testament, bookNum, maxChapter, captureAnchor, trim, edition],
   );
 
   /** Put the verse that was at the middle of the screen back there after a reflow (FL-008). */
@@ -376,7 +398,7 @@ export function Reader() {
           extend(entry.target === top ? 'up' : 'down');
         }
       },
-      { root: scroller, rootMargin: '600px 0px' },
+      { root: scroller, rootMargin: `${LOAD_MARGIN}px 0px` },
     );
     observer.observe(top);
     observer.observe(bottom);
@@ -392,6 +414,7 @@ export function Reader() {
     const scroller = scrollerRef.current;
     if (!scroller) return;
     let ticking = false;
+    const stopWatching = scrollRest.current.watch(scroller);
     const onScroll = () => {
       if (ticking) return;
       ticking = true;
@@ -401,7 +424,10 @@ export function Reader() {
       });
     };
     scroller.addEventListener('scroll', onScroll, { passive: true });
-    return () => scroller.removeEventListener('scroll', onScroll);
+    return () => {
+      stopWatching();
+      scroller.removeEventListener('scroll', onScroll);
+    };
   }, [captureAll]);
 
   // Width-gated reflow compensation (FL-008): opening/closing the desktop

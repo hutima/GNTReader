@@ -1,5 +1,6 @@
 import { Fragment, memo, type ReactNode } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
+import { acrosticLetter } from '@/ui/acrostic';
 import { isBsbSource } from '@/io/bsb';
 import type { BsbPair } from '@/io/bsbInterlinear';
 import { LXX_SOURCE } from '@/io/lxxBooks';
@@ -131,12 +132,17 @@ export const VerseView = memo(function VerseView({
   onMark,
   onSelect,
 }: Props) {
+  const letter = acrosticLetter(verse);
+  const acrostic = letter && (
+    <span className="acrostic-heading" dir="ltr" lang="en"><span className="hbo" lang="he">{letter[0]}</span> - {letter[1]}</span>
+  );
   if (verse.editionText) {
     const { label, heading, text } = verse.editionText;
     if (isBsbSource(verse.id)) {
       return (
         <span className="verse" id={`v-${verse.chapter}-${label}`} dir="ltr" lang="en">
           {heading && <span className="bsb-heading">{heading}</span>}
+          {acrostic}
           <sup className="verse-num">{label}</sup>
           {bsbPairs ? <BsbInterlinearText pairs={bsbPairs} verse={verse} selectedId={selectedId} onSelect={onSelect} />
             : <span className="bsb-text">{text}</span>}{' '}
@@ -158,6 +164,7 @@ export const VerseView = memo(function VerseView({
     return (
       <span className="verse" id={`v-${verse.chapter}-${label}`}>
         {heading && <span className="lxx-heading grc">{stripLxxEditorialText(heading)}</span>}
+        {acrostic}
         <sup className="verse-num">{label}</sup>
         <span className="grc">
           {hasInteractiveTokens ? (() => {
@@ -299,12 +306,13 @@ export const VerseView = memo(function VerseView({
 
   return (
     <span className="verse" id={`v-${verse.chapter}-${verse.verse}`}>
+      {acrostic}
       {splitVerseLines(verse.tokens).map(({ indent, tokens }, index) => {
         const first = index === 0;
         const poetic = indent !== undefined && indent > 0;
         return (
           <Fragment key={index}>
-            {indent !== undefined && !(first && atChapterStart) && <br className="poetry-break" />}
+            {indent !== undefined && !(first && (atChapterStart || acrostic)) && <br className="poetry-break" />}
             {first && !poetic && verseNumber}
             <span className={poetic ? `verse-text poetry-line poetry-line-${indent}` : 'verse-text'} dir={dir}>
               {first && poetic && verseNumber}
