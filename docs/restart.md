@@ -610,3 +610,9 @@ verification suite green, follow `.claude/skills/project-change-control`.
   IndexedDB makes reopen instant. Don't "optimize" by fetching per chapter
   upstream (no such files exist).
 - Unicode: Hebrew comparisons in tests must NFC-normalize both sides.
+
+## Deuterocanon handoff
+
+Shipped d858452 (1 Maccabees and Sirach boundary fixes), 04aebd0 and c25de25 (BSB and WEB English poetry in both modes), and e8196e0 (publish-swete.ts, 57 works and 1,163 XML chapters in public/lxx-lowfat for Diagrammer).
+
+Interlinear drafts need review before proceeding. 024-1 fails check_link and 026-1 is partial. Review phrase boundaries and Greek coverage first. Greek poetry and the remaining items under “Next.” are pending. See docs/plans/english-deuterocanon.md for the working plan.

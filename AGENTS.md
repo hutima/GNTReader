@@ -51,3 +51,5 @@ For interactive UI gestures (bottom-sheet grabber / swipe-to-dismiss, scroll, fo
 
 - Stage only intended files; never commit `tsconfig.*.tsbuildinfo` or `.generate-cache/`.
 - Push to `origin/main` only when requested (LXX waves: standing request, see above).
+
+For the current deuterocanon handoff, see [restart](docs/restart.md#deuterocanon-handoff) and [English plan](docs/plans/english-deuterocanon.md). Review incomplete alignment drafts before continuing.

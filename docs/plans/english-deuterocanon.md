@@ -31,3 +31,9 @@ translation made for this app, with a floating warning while it is on screen.
 4. Interlinear for the WEB books (about 113,800 Greek words), in progress. Workers link each English phrase to its Greek words: `.generate-cache/english/align-brief.md`, `todo/`, `link/`, `check_link.py` (the English must come back
    letter for letter and every Greek word be placed once). `english_lxx.py` takes a book in as soon as all its parts are there. Parts without a `link/` file are open. Launch one agent (Sonnet) per 3-4 parts;
    each costs about 4% of a five-hour limit. An average above 1.8 Greek words per phrase is rejected as too coarse.
+
+## Deuterocanon handoff
+
+Shipped d858452 (1 Maccabees and Sirach boundary fixes), 04aebd0 and c25de25 (BSB and WEB English poetry in both modes), and e8196e0 (publish-swete.ts, 57 works and 1,163 XML chapters in public/lxx-lowfat for Diagrammer).
+
+Interlinear drafts need review before proceeding. 024-1 fails check_link and 026-1 is partial. Review phrase boundaries and Greek coverage first. Greek poetry and the remaining items under “Next.” are pending. See docs/plans/english-deuterocanon.md for the working plan.

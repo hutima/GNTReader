@@ -57,3 +57,5 @@ The mobile/touch context matters: the sheet grabber is hidden ≥768px
   buttons there still tap; text fields never start one. Touch capture events bubble from the touched element: unit tests cannot show this, so drive real touch events.
 - The grabber is a tall, full-width hit target with a small visual pill
   (`.grabber` / `.grabber::before`) — don't shrink the hit area back to the pill.
+
+For the current deuterocanon handoff, see [restart](docs/restart.md#deuterocanon-handoff) and [English plan](docs/plans/english-deuterocanon.md). Review incomplete alignment drafts before continuing.
