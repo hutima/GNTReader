@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- 2 and 4 Maccabees have the word-by-word Gloss view in English, so every World English Bible book now has it. At ten places the English moves to the verse where its Greek stands (for example 2 Maccabees 1:20-21). The links are automatic.
+
 - In the English BSB, a footnote or a quotation mark inside a poetry line no longer cuts the line in two (Matthew 4:4, Luke 1:78). A phrase that runs over a whole line leaves no empty line in Gloss mode. Offline after an update, BSB chapters saved by an older version are still shown.
 
 - ScriptureDiagrammer can discover experimental Swete syntax through `lxx-lowfat/index.json` and load one chapter at a time. The 57 works use machine-generated trees that have not had full editorial review.

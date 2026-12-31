@@ -161,6 +161,12 @@ VERSE_STARTS = {
         '9:67': 'Then Simon and those', '10:76': 'The people of the city were afraid',
         '14:27': 'This is the copy of the writing:', '14:43': 'and that he should take charge',
     },
+    '024': {
+        '1:10': 'in the one hundred eighty-eighth year.', '1:21': 'When they declared to us',
+        '4:28': 'even though Sostratus', '6:20': 'but first spat out', '13:8': 'and that justly;',
+        '13:11': 'those who were at the point', '13:23': 'attacked the forces', '13:24': 'and graciously received',
+    },
+    '026': {'5:11': 'give up the folly', '18:7': '“I was a pure virgin'},
     '034': {
         '35:22': 'and he judges righteously', '39:1': 'He will seek out the wisdom',
         '41:4': 'This is the sentence from the Lord', '42:1': 'of repeating and speaking',
