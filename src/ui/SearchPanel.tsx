@@ -1,12 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type React from 'react';
 import { foldAccents, foldGreekSearch } from '@/domain/normalize';
 import { booksOf } from '@/io/books';
 import { loadGreekLexicon } from '@/io/greekLexicon';
 import { LXX_BOOKS, LXX_SOURCE } from '@/io/lxxBooks';
 import { loadStrongs } from '@/io/strongs';
 import {
-  buildAlphaRailItems,
   buildRawGreekLexemes,
   buildRawHebrewLexemes,
   formatLemmaPreview,
@@ -29,6 +27,7 @@ import {
   type SearchResult,
 } from '@/search/morphology';
 import { useAppStore } from '@/state/store';
+import { AlphaRail } from './AlphaRail';
 import { displayGloss, morphChips } from './morph';
 import { useSheetDrag } from './useSheetDrag';
 
@@ -66,8 +65,6 @@ type SearchMode = 'word' | 'lexeme';
 type SearchLang = 'grc' | 'hbo';
 type LexemeOrder = 'original' | 'english';
 type ScopeMode = 'book' | 'all-ot' | 'all-nt' | 'all-greek';
-
-const ALPHA_SLOT_MIN_PX = 18;
 
 function defaultGreekBookKey(testament: 'gnt' | 'ot', edition: string, bookNum: number): string {
   if (testament === 'gnt') return `gnt:${bookNum}`;
@@ -143,12 +140,8 @@ export function SearchPanel() {
   const [result, setResult] = useState<SearchResult | null>(null);
   const [progress, setProgress] = useState<SearchProgress | null>(null);
   const [running, setRunning] = useState(false);
-  const [railMaxSlots, setRailMaxSlots] = useState<number>(30);
-  const [scrubLetter, setScrubLetter] = useState<string | null>(null);
   const abortRef = useRef<AbortController | null>(null);
   const lexemeScrollRef = useRef<HTMLDivElement | null>(null);
-  const alphaNavRef = useRef<HTMLElement | null>(null);
-  const cleanupRailDrag = useRef<(() => void) | null>(null);
 
   const greek = searchLang === 'grc';
   const gntBooks = useMemo(() => booksOf('gnt'), []);
@@ -196,13 +189,7 @@ export function SearchPanel() {
     };
   }, [mode, greek]);
 
-  useEffect(
-    () => () => {
-      abortRef.current?.abort();
-      cleanupRailDrag.current?.();
-    },
-    [],
-  );
+  useEffect(() => () => abortRef.current?.abort(), []);
 
   const scopedRawLexemes = useMemo(() => {
     if (!rawLexemes) return null;
@@ -242,90 +229,12 @@ export function SearchPanel() {
     return { letters: [...first.keys()], firstIndexByLetter: first };
   }, [filteredOriginalLexemes, filteredEnglishGlosses, lexemeOrder]);
 
-  useEffect(() => {
-    if (mode !== 'lexeme') return;
-    const nav = alphaNavRef.current;
-    if (!nav) return;
-    const measure = () => {
-      const h = nav.clientHeight;
-      if (h > 0) setRailMaxSlots(Math.max(5, Math.floor((h - 8) / ALPHA_SLOT_MIN_PX)));
-    };
-    measure();
-    if (typeof ResizeObserver === 'undefined') return;
-    const ro = new ResizeObserver(measure);
-    ro.observe(nav);
-    return () => ro.disconnect();
-  }, [mode, letters.length]);
-
-  const railItems = useMemo(
-    () => buildAlphaRailItems(letters, railMaxSlots),
-    [letters, railMaxSlots],
-  );
-
   const jumpToLetter = useCallback((letter: string) => {
     const el = lexemeScrollRef.current?.querySelector<HTMLElement>(
       `[data-letter="${CSS.escape(letter)}"]`,
     );
     el?.scrollIntoView({ block: 'start' });
   }, []);
-
-  const letterAtClientY = useCallback(
-    (nav: HTMLElement, clientY: number): string | undefined => {
-      if (letters.length === 0) return undefined;
-      const rect = nav.getBoundingClientRect();
-      if (rect.height <= 0) return letters[0];
-      const ratio = Math.max(0, Math.min(0.9999, (clientY - rect.top) / rect.height));
-      return letters[Math.floor(ratio * letters.length)];
-    },
-    [letters],
-  );
-
-  const onRailPointerDown = (e: React.PointerEvent<HTMLElement>) => {
-    if (!e.isPrimary || e.button !== 0 || letters.length === 0 || cleanupRailDrag.current) return;
-    const nav = e.currentTarget;
-    const { pointerId } = e;
-    e.preventDefault();
-
-    const targetBtn = (e.target as HTMLElement | null)?.closest<HTMLElement>('[data-rail-target]');
-    let lastLetter = targetBtn?.dataset.railTarget ?? letterAtClientY(nav, e.clientY);
-    if (lastLetter) {
-      setScrubLetter(lastLetter);
-      jumpToLetter(lastLetter);
-    }
-
-    const move = (ev: PointerEvent) => {
-      if (ev.pointerId !== pointerId) return;
-      const next = letterAtClientY(nav, ev.clientY);
-      if (next && next !== lastLetter) {
-        lastLetter = next;
-        setScrubLetter(next);
-        jumpToLetter(next);
-      }
-    };
-
-    const end = (ev: PointerEvent) => {
-      if (ev.pointerId !== pointerId) return;
-      cleanupRailDrag.current?.();
-      setScrubLetter(null);
-    };
-
-    window.addEventListener('pointermove', move, true);
-    window.addEventListener('pointerup', end, true);
-    window.addEventListener('pointercancel', end, true);
-    nav.addEventListener('lostpointercapture', end);
-    cleanupRailDrag.current = () => {
-      window.removeEventListener('pointermove', move, true);
-      window.removeEventListener('pointerup', end, true);
-      window.removeEventListener('pointercancel', end, true);
-      nav.removeEventListener('lostpointercapture', end);
-      cleanupRailDrag.current = null;
-    };
-    try {
-      nav.setPointerCapture(pointerId);
-    } catch {
-      // Window listeners still track the active pointer.
-    }
-  };
 
   const patch = (p: Partial<SearchQuery>) => {
     if ('text' in p || 'strong' in p) {
@@ -807,32 +716,7 @@ export function SearchPanel() {
             </div>
           ) : (
             <div className="lexeme-pane">
-              {letters.length > 0 && (
-                <nav
-                  ref={alphaNavRef}
-                  className={`alpha-scroller${scrubLetter ? ' scrubbing' : ''}`}
-                  aria-label="Jump to letter"
-                  onPointerDown={onRailPointerDown}
-                >
-                  {railItems.map((item, idx) => (
-                    <button
-                      key={`${item.kind}:${item.target}:${idx}`}
-                      type="button"
-                      className={`alpha-btn${item.kind === 'dot' ? ' alpha-dot' : ''}${scrubLetter === item.target ? ' active' : ''}`}
-                      data-rail-target={item.target}
-                      aria-label={item.kind === 'dot' ? `Jump near ${item.target}` : item.label}
-                      onClick={() => jumpToLetter(item.target)}
-                    >
-                      {item.label}
-                    </button>
-                  ))}
-                  {scrubLetter && (
-                    <div className="alpha-scrub-badge" aria-hidden="true">
-                      {scrubLetter}
-                    </div>
-                  )}
-                </nav>
-              )}
+              <AlphaRail letters={letters} onJump={jumpToLetter} />
               <div className="search-scroll" ref={lexemeScrollRef}>
                 {lexemeError && (
                   <p className="notice" role="alert">

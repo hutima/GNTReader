@@ -1,5 +1,6 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { clearGreekLexiconCache } from '@/io/greekLexicon';
 import { clearStrongsCache } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { StrongsPanel } from '@/ui/StrongsPanel';
@@ -9,6 +10,32 @@ const greekLexicon = {
   '5622': { l: 'ὠφέλεια', t: 'opheleia', g: 'benefit' },
   '1': { l: 'ἄλφα', t: 'alpha', g: 'alpha' },
 };
+
+const hebrewLexicon = {
+  '1': { l: 'אָב', t: 'ab', g: 'father' },
+  '2': { l: 'תָּו', t: 'tav', g: 'mark' },
+  '3': { l: 'אֵם', t: 'em', g: 'mother' },
+};
+
+const combinedShared = {
+  'nt:G3056': ['λόγος', [1, [], ['word'], ['nt:G3056:noun|λόγος'], 'G3056', false], []],
+  'nt:G5622': ['ὠφέλεια', [1, [], ['benefit'], ['nt:G5622:noun|ὠφέλεια'], 'G5622', false], []],
+  'nt:G1': ['ἄλφα', [1, [], ['alpha'], ['nt:G1:noun|ἄλφα'], 'G0001', false], []],
+};
+
+function railLetters(): string[] {
+  const nav = screen.getByRole('navigation', { name: 'Jump to letter' });
+  return [...nav.querySelectorAll('.alpha-btn')].map((node) => node.textContent ?? '');
+}
+
+/** Press a rail letter and return the text of the row scrolled into view. */
+function jump(letter: string): string {
+  const spy = vi.spyOn(HTMLElement.prototype, 'scrollIntoView').mockImplementation(() => {});
+  fireEvent.click(screen.getByRole('button', { name: letter }));
+  const target = spy.mock.contexts[0] as HTMLElement;
+  spy.mockRestore();
+  return target.textContent ?? '';
+}
 
 describe('Strong’s lexicon browser', () => {
   beforeEach(() => {
@@ -40,9 +67,7 @@ describe('Strong’s lexicon browser', () => {
       (node) => node.textContent,
     );
     expect(refs).toEqual(['G1', 'G3056', 'G5622']);
-    expect(screen.getByRole('navigation', { name: 'Greek alphabet' })).toBeInTheDocument();
-    expect(screen.getByRole('button', { name: 'Jump to Alpha' })).toBeEnabled();
-    expect(screen.getByRole('button', { name: 'Jump to Omega' })).toBeEnabled();
+    expect(railLetters()).toEqual(['Α', 'Λ', 'Ω']);
     expect(screen.getByText(/3 entries · Strong’s number order/)).toBeInTheDocument();
   });
 
@@ -58,7 +83,48 @@ describe('Strong’s lexicon browser', () => {
       );
       expect(refs).toEqual(['G3056']);
     });
-    expect(screen.queryByRole('navigation', { name: 'Greek alphabet' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('navigation', { name: 'Jump to letter' })).not.toBeInTheDocument();
     expect(screen.getByText(/1 search match/)).toBeInTheDocument();
+  });
+
+  it('jumps to the first entry of a letter, in Greek and Hebrew', async () => {
+    vi.stubGlobal('fetch', vi.fn(async (input: RequestInfo | URL) => ({
+      ok: true,
+      json: async () => (String(input).includes('hebrew') || String(input).includes('hbo')
+        ? hebrewLexicon
+        : greekLexicon),
+    })) as unknown as typeof fetch);
+    render(<StrongsPanel />);
+    await screen.findByText('G1');
+    expect(jump('Ω')).toContain('G5622');
+
+    fireEvent.click(screen.getByRole('tab', { name: 'Hebrew' }));
+    await screen.findByText('H1');
+    expect(railLetters()).toEqual(['א', 'ת']);
+    expect(jump('א')).toContain('H1');
+    expect(jump('ת')).toContain('H2');
+  });
+
+  it('offers every letter in the LXX + NT list, but not during a search', async () => {
+    clearGreekLexiconCache();
+    vi.stubGlobal('fetch', vi.fn(async (input: RequestInfo | URL) => ({
+      ok: true,
+      json: async () => {
+        const url = String(input);
+        if (url.includes('greek-lexicon-v1-shared')) return combinedShared;
+        return url.includes('greek-lexicon') ? {} : greekLexicon;
+      },
+    })) as unknown as typeof fetch);
+    render(<StrongsPanel />);
+    fireEvent.click(screen.getByRole('button', { name: 'LXX + NT' }));
+
+    await screen.findByText('3 entries');
+    expect(railLetters()).toEqual(['Α', 'Λ', 'Ω']);
+    expect(jump('Ω')).toContain('ὠφέλεια');
+
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'λόγος' } });
+    await screen.findByText('1 entries');
+    expect(screen.queryByRole('navigation', { name: 'Jump to letter' })).not.toBeInTheDocument();
+    clearGreekLexiconCache();
   });
 });

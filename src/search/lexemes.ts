@@ -186,13 +186,13 @@ export interface MergedEnglishGloss {
   unnumberedLemmas: string[];
 }
 
-function initialGreekLetter(lemma: string): string {
+export function initialGreekLetter(lemma: string): string {
   const folded = foldGreekSearch(lemma).trim();
   const first = folded[0];
   return first && /[α-ω]/u.test(first) ? first.toUpperCase() : '#';
 }
 
-function initialHebrewLetter(lemma: string): string {
+export function initialHebrewLetter(lemma: string): string {
   const folded = foldAccents(lemma).trim();
   const first = folded[0];
   return first && /[\u05d0-\u05ea]/u.test(first) ? first : '#';
@@ -512,6 +512,26 @@ export function formatStrongsPrefix(strongs: string[]): string {
 export function formatLemmaPreview(lemmas: string[]): string {
   if (lemmas.length <= 2) return lemmas.join(', ');
   return `${lemmas.slice(0, 2).join(', ')} (+${lemmas.length - 2})`;
+}
+
+/**
+ * Rail letters for a list that keeps its own order: the first item carrying
+ * each letter is its jump target. Code point order is alphabet order for both
+ * Greek and Hebrew, and puts '#' first.
+ */
+export function firstByLetter<T>(
+  items: readonly T[],
+  letterOf: (item: T) => string,
+): { letters: string[]; firsts: Map<T, string> } {
+  const seen = new Set<string>();
+  const firsts = new Map<T, string>();
+  for (const item of items) {
+    const letter = letterOf(item);
+    if (seen.has(letter)) continue;
+    seen.add(letter);
+    firsts.set(item, letter);
+  }
+  return { letters: [...seen].sort(), firsts };
 }
 
 export interface AlphaRailItem {
