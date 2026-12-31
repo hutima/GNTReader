@@ -403,18 +403,20 @@ better in Brenton. eBible's Brenton appears to print the KJV text in its Apocryp
 
 **English, layout and trees (2026-12-31, all live unless noted).**
 - Hebrew words in Greek letters are glossed from their Strong's entry and linked both ways. Psalm 119 has its letter headings in all three languages. Daniel and Bel (Theodotion) have their last pages again, from the scan.
-- The page no longer moves while a finger or a momentum scroll is running. Checked in Chrome with touch events, not on an iPhone.
+- The page no longer moves while a finger or a momentum scroll is running. The user confirmed the Psalm 119 jump is gone.
 - English for the 22 Greek only books: `docs/plans/english-deuterocanon.md`. 16 from the World English Bible, 6 machine translated with a floating warning. English books open at their first verse.
-- Lines and paragraphs of the Greek text: `scripts/generate/lxx_layout.py`, `src/ui/greekLayout.ts`. Lines are Swete's own (`<l>`); the Prophets are prose there. ¶ and § in Swete mark gaps in a manuscript, not paragraphs.
+- Lines and paragraphs of the Greek text: `scripts/generate/lxx_layout.py`, `src/ui/greekLayout.ts`. Lines are Swete's own (`<l>`); where he prints prose but the World English Bible sets poetry (Prophets) and in Baruch 3:9-5:9, `cut()` breaks at
+  punctuation (2,071 verses; score it with `.generate-cache/english/lines_test.py`). ¶ and § in Swete mark gaps in a manuscript, not paragraphs. The user wants more breaks where they make sense, but glosses come first.
 - Trees, fifth version (local only): a second subject or object joins the first one. Words on the right head: John 90.7 -> 90.8%, six letters 85.2% unchanged to one decimal; words placed by fallback in the LXX 11,263 -> 8,555.
-- ScriptureDiagrammer trial, in the local copy `../ScriptureDiagrammer-trial` (never push): 20 of 57 works, every sentence imports, no validator error, no crash in five diagram modes. 4 sentences lose 1-4 words in the import, cause not found
-  (Wisdom 10:12, Numbers 4:49, Ezekiel 43:15, 45:15). Nobody has looked at the diagrams on screen.
+- ScriptureDiagrammer trial, in the local copy `../ScriptureDiagrammer-trial` (never push): 20 of 57 works, every sentence imports, no validator error, no crash in five diagram modes. 4 sentences lose 1-4 words in the import: a
+  coordinated prepositional group with a bare preposition as second member. Reported in ScriptureDiagrammer, `docs/lowfat-import-lost-words.md`; our exporter (`trees/lowfat.py`) could also avoid the shape. Nobody has looked at the diagrams on screen.
 - Stray scan marks are gone from 36 verses (user's go-ahead for clear scan damage only). After a text edit, reviewed parsings and glosses must follow the verse: `lxx-openlxx-fallback.json` and `lxxContextGlosses.json` are keyed by the
   verse's fingerprint, `lxx-low-parses.json` by word position. Compare `public/lxx-morph` before and after. Use `wave.py resume` with a backup made before the edit, not `start`, which replays old repair plans.
 - Syntax tags: three grammar checks (`trees/suspect.py`, `cross.py`, `nopred.py`) found almost no real error in the samples read. More tag work needs reading, not checks.
 
-**Next.** (a) Link the remaining World English Bible books to their Greek words (parts without a file in `.generate-cache/english/link/`: see the plan, step 4). (b) The 4 sentences above that lose words in the import. (c) LXX-only name variants in the
-dictionary. (d) 649 words without a grammar entry need a person or a better witness.
+**Next.** (a) Glosses first (user): link the remaining World English Bible books to their Greek words. Open are the parts in `.generate-cache/english/todo/` without a file in `link/`; `check_link.py PART` checks one, `english_lxx.py` takes a book in
+when all its parts are there. Then changelog, `verify.sh`, commit. Psalm 151 (7 verses) has no `todo` part yet. (b) More paragraph and line breaks where they make sense. (c) LXX-only name variants in the dictionary. (d) Syntax tags need reading, not
+more checks. (e) 649 words without a grammar entry need a person or a better witness. Tools for browser checks and text edits: `.generate-cache/tools/` (`swipe.mjs URL REF PLAN MODE WxH`, serve `dist/` with `python3 -m http.server`).
 
 **Dictionary button and lexeme files (user request), done.** "Open dictionary" is on the search sheet above the first field. The five lexeme files are in the service worker's precache (ADR-0001 amendment); offline, the
 lexeme list opens in about 0.5 s on this Mac, not measured on a phone.
