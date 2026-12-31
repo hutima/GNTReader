@@ -1125,6 +1125,12 @@ button.hit:active {
   display: grid;
   grid-template-columns: auto auto 1fr auto;
 }
+.strongs-occurrences {
+  min-width: var(--touch);
+  min-height: var(--touch);
+  font-size: 1.25rem;
+  text-align: center;
+}
 
 
 @media (min-width: 768px) {

@@ -195,8 +195,14 @@ export function StrongsPanel() {
                               offered when the entry's language matches it, so a
                               Hebrew number is never counted against Greek tokens. */}
                           {((e.language === 'grc') === (testament === 'gnt')) && (
-                            <button type="button" className="link" onClick={() => findOccurrences(e)}>
-                              Occurrences ›
+                            <button
+                              type="button"
+                              className="link strongs-occurrences"
+                              aria-label={`Occurrences of ${e.lemma}`}
+                              title="Occurrences"
+                              onClick={() => findOccurrences(e)}
+                            >
+                              »
                             </button>
                           )}
                         </div>

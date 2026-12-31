@@ -97,6 +97,7 @@ describe('Strong’s lexicon browser', () => {
     render(<StrongsPanel />);
     await screen.findByText('G1');
     expect(jump('Ω')).toContain('G5622');
+    expect(screen.getByRole('button', { name: 'Occurrences of λόγος' })).toHaveTextContent('»');
 
     fireEvent.click(screen.getByRole('tab', { name: 'Hebrew' }));
     await screen.findByText('H1');
