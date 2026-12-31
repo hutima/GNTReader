@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { bookInfo } from '@/io/books';
-import { counterpartStart, LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
+import { englishLxxBook, englishOfLxx, lxxOfEnglish, readerBook } from '@/io/englishLxx';
+import { counterpartStart, type OtEdition } from '@/io/lxxBooks';
 import { useAppStore } from '@/state/store';
 import { usePwa } from '@/pwa/pwa';
 import { BookPicker } from '@/ui/BookPicker';
@@ -35,11 +35,18 @@ export default function App() {
       navigate('gnt', bookNum, ch, undefined, next);
       return;
     }
-    if ((edition === 'hebrew' && next === 'bsb') || (edition === 'bsb' && next === 'hebrew')) {
+    const greek = edition === 'bsb' ? lxxOfEnglish(bookNum, ch) : undefined;
+    const english = edition === 'lxx' && next === 'bsb' ? englishOfLxx(bookNum, ch) : undefined;
+    if (english || (greek && next === 'lxx')) {
+      const to = (english ?? greek)!;
+      navigate('ot', to.bookNum, to.chapter, undefined, next);
+      return;
+    }
+    if (!greek && ((edition === 'hebrew' && next === 'bsb') || (edition === 'bsb' && next === 'hebrew'))) {
       navigate('ot', bookNum, ch, undefined, next);
       return;
     }
-    const target = counterpartStart(bookNum, ch, edition);
+    const target = greek ? counterpartStart(greek.bookNum, greek.chapter, 'lxx') : counterpartStart(bookNum, ch, edition);
     if (target) {
       navigate('ot', target.bookNum ?? bookNum, target.chapter, target.verse, next);
     } else {
@@ -48,7 +55,8 @@ export default function App() {
     }
   }
 
-  const book = lxx ? LXX_BOOKS.find((entry) => entry.num === bookNum) : bookInfo(testament, bookNum);
+  const book = readerBook(testament, bookNum, edition);
+  const englishKind = englishLxxBook(testament, bookNum, edition)?.kind;
 
   return (
     <div className="app">
@@ -119,7 +127,7 @@ export default function App() {
           </div>
         )}
         {lxx && <span className="ot-edition-label">Swete</span>}
-        {bsb && <span className="ot-edition-label">BSB</span>}
+        {bsb && <span className="ot-edition-label">{englishKind === 'web' ? 'WEB Updated' : englishKind === 'machine' ? 'Machine' : 'BSB'}</span>}
         <div className="header-spacer" />
         <div className="segmented compact" role="tablist" aria-label="Display mode">
           {MODES.map((m) => (

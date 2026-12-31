@@ -1,0 +1,154 @@
+"""English for the LXX books that the BSB lacks -> public/english-lxx/WORK.json
+
+WEB books: the words of the World English Bible Updated (eBible.org, public domain; USFM in
+.generate-cache/webu/usfm) unchanged, each verse under the Swete verse where it begins. The place is found by
+comparing the English with the glosses of the Greek words. Machine books: .generate-cache/english/out/*.txt.
+
+    python3 scripts/generate/english_lxx.py            write all
+    python3 scripts/generate/english_lxx.py --map 034  show every verse that changes its number
+"""
+import collections, glob, hashlib, json, math, re, sys, unicodedata as U
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import swete_retag as RT
+
+WEB = {'017': [('1ES', None)], '019': [('ESG', None)], '020': [('JDT', None)], '021': [('TOB', None)], '023': [('1MA', None)],
+       '024': [('2MA', None)], '025': [('3MA', None)], '026': [('4MA', None)], '033': [('WIS', None)], '034': [('SIR', None)],
+       '050': [('BAR', range(1, 6))], '052': [('BAR', [6])], '055': [('DAG', [13])], '057': [('DAG', range(1, 13))], '059': [('DAG', [14])]}
+MACHINE = {'022': 3, '028': 2, '035': 2, '054': 1, '056': 4, '058': 1}
+STOP = set('the a an of to and in for it is be he she his her him they them their that this with on at by from as was were are not i you your my me we us our who which what will shall have has had do did but or so all'.split())
+OUT = Path('public/english-lxx')
+
+
+def usfm(code):
+    """{(chapter, label): (text, heading)} in order; notes and cross references are left out."""
+    src = open(glob.glob(f'.generate-cache/webu/usfm/*-{code}engwebu.usfm')[0], encoding='utf-8').read()
+    # One note stands between two words without a space.
+    src = re.sub(r'(\w?)\\(f|x|fe)\s.*?\\\2\*(\w?)', lambda m: f"{m[1]}{' ' if m[1] and m[3] else ''}{m[3]}", src, flags=re.S)
+    out, ch, label, head = collections.OrderedDict(), 0, None, []
+    for m in re.finditer(r'\\(\+?[a-z]+\d?)(\*|[ \n]?)([^\\]*)', src):
+        tag, end, text = m[1].lstrip('+'), m[2] == '*', m[3]
+        if tag == 'c': ch, label = int(text.split()[0]), None; continue
+        if tag == 'v':
+            label, _, text = text.partition(' '); out[ch, label.strip()] = ['', ' '.join(head)]; head = []
+        elif tag in ('s', 's1', 's2', 'd', 'sp', 'qa') and not end: head.append(text.strip()); label_open = False; continue
+        elif tag in ('id', 'h', 'toc1', 'toc2', 'toc3', 'mt1', 'mt2', 'mt3', 'ip', 'ide', 'rem', 'cl', 'cp', 'cd', 'is', 'is1', 'r'): continue
+        if tag == 'w': text = text.split('|')[0]
+        if label is not None: out[ch, label.strip()][0] += (' ' if not end and tag not in ('w', 'wj', 'nd', 'add', 'bk', 'qs', 'it', 'tl') else '') + text
+    clean = lambda s: re.sub(r'\s+([,.;:!?’”])', r'\1', re.sub(r'([“‘])\s+', r'\1', re.sub(r'\s+', ' ', s))).strip()
+    assert len(out) == len(re.findall(r'\\v ', src)), code
+    return collections.OrderedDict((k, (clean(t), clean(h))) for k, (t, h) in out.items() if clean(t))
+
+
+def swete(work):
+    """{(chapter label, verse label): {wordIndex: word}} in reading order."""
+    data = json.load(open(f'.generate-cache/lxx-syntax/extracted/{work}.json', encoding='utf-8')); out = collections.OrderedDict()
+    for s in RT.sentences(data).values():
+        for w in s['words']:
+            c, _, v = w['verseKey'].rpartition(':'); out.setdefault((c, v), {})[w['chunkIdx'] + 1] = w
+    return out
+
+
+def stems(text):
+    return {re.sub(r'(ing|ed|es|s|ly|eth)$', '', x)[:6] for x in re.findall(r'[a-z]+', U.normalize('NFD', text.lower())) if x not in STOP and len(x) > 2}
+
+
+def pieces(text):
+    """A very long verse (the additions of Esther stand inside one verse) falls into its sentences."""
+    return re.split(r'(?<=[.?!”’\]—]) (?=[“‘\[A-Z])', text) if len(text) > 900 else [text]
+
+
+def align(work, books):
+    """[(web key, swete key)] in order: each WEB verse with the Swete verse where it begins."""
+    glosses = json.load(open('src/io/lxx-glosses/corpus.json', encoding='utf-8'))
+    def gloss(w):
+        l = U.normalize('NFC', (w['lemma'] or '').lower()).replace('ς', 'σ'); p = {'participle': 'verb', 'infinitive': 'verb'}.get(w['pos'], w['pos'])
+        g = glosses.get(f'{p}|{l}')
+        if g: return g
+        t = U.normalize('NFD', l); t = ''.join(c for c in t if not U.combining(c))
+        return ''.join({'θ': 'th', 'φ': 'ph', 'χ': 'ch', 'ψ': 'ps', 'ξ': 'x', 'η': 'e', 'ω': 'o', 'υ': 'u', 'σ': 's', 'ρ': 'r', 'λ': 'l', 'μ': 'm', 'ν': 'n', 'π': 'p', 'τ': 't',
+                        'κ': 'k', 'γ': 'g', 'δ': 'd', 'β': 'b', 'α': 'a', 'ε': 'e', 'ι': 'i', 'ο': 'o', 'ζ': 'z'}.get(c, c) for c in t) if p == 'propernoun' else ''
+    G = [(k, stems(' '.join(gloss(w) for w in ws.values())), len(ws)) for k, ws in swete(work).items()]
+    E = [((code, *k, piece), stems(piece), len(piece.split())) for code, chs in books for k, (t, _) in usfm(code).items()
+         if chs is None or k[0] in chs for piece in pieces(t)]
+    df = collections.Counter(s for _, ss, _ in G + E for s in ss); N = len(G) + len(E)
+    idf = lambda ss: sum(math.log(1 + N / df[s]) for s in ss)
+    def sim(a, b):
+        x = idf(a & b); return x / math.sqrt((idf(a) or 1) * (idf(b) or 1))
+    n, m = len(E), len(G); INF = -1e9; band = 90
+    best = [[INF] * (m + 1) for _ in range(n + 1)]; back = [[None] * (m + 1) for _ in range(n + 1)]; best[0][0] = 0
+    for i in range(n + 1):
+        mid = i * m // max(n, 1)
+        for j in range(max(0, mid - band), min(m, mid + band) + 1):
+            if best[i][j] == INF: continue
+            for di, dj in ((1, 1), (1, 0), (0, 1), (2, 1), (1, 2)):
+                if i + di > n or j + dj > m: continue
+                if di and dj:
+                    s = sim(set().union(*(e[1] for e in E[i:i + di])), set().union(*(g[1] for g in G[j:j + dj])))
+                    le, lg = sum(e[2] for e in E[i:i + di]), sum(g[2] for g in G[j:j + dj])
+                    s = s * (di + dj) / 2 - 0.12 * abs(math.log((le + 3) / (lg * 1.35 + 3))) - 0.12 * (di + dj - 2)
+                    if di == dj == 1 and E[i][0][2] == G[j][0][1]: s += 0.05
+                else: s = -0.25
+                if best[i][j] + s > best[i + di][j + dj]: best[i + di][j + dj] = best[i][j] + s; back[i + di][j + dj] = (di, dj)
+    i, j, pairs = n, m, []
+    while i or j:
+        di, dj = back[i][j]
+        if di: pairs += [(E[k][0], G[j - dj][0] if dj else None, sim(E[k][1], G[j - dj][1]) if dj else 0, (di, dj)) for k in range(i - 1, i - di - 1, -1)]
+        i, j = i - di, j - dj
+    return pairs[::-1]
+
+
+def labels(work):
+    """Chapter labels in reader order."""
+    return list(dict.fromkeys(c for c, _ in swete(work)))
+
+
+def web(work):
+    heads = {(code, *k): h for code, _ in WEB[work] for k, (_, h) in usfm(code).items()}
+    out, last, seen = {c: collections.OrderedDict() for c in labels(work)}, None, set()
+    for (code, c, v, piece), at, _, _ in align(work, WEB[work]):
+        at = at or last; last = at
+        head = '' if (code, c, v) in seen else heads[code, c, v]; seen.add((code, c, v))
+        old = out[at[0]].get(at[1])
+        out[at[0]][at[1]] = [f'{old[0]} {piece}', old[1]] if old else [piece, head]
+    return {'chapters': [{'label': c, 'verses': [[v, t] + ([h] if h else []) for v, (t, h) in vs.items()]} for c, vs in out.items()]}
+
+
+def machine(work):
+    greek, out = swete(work), {c: [] for c in labels(work)}
+    for part in range(1, MACHINE[work] + 1):
+        for line in open(f'.generate-cache/english/out/{work}-{part}.txt', encoding='utf-8'):
+            if not line.strip(): continue
+            ref, text = line.rstrip('\n').split('\t'); c, _, v = ref.rpartition(':'); words = greek[c, v]
+            place = {n: i + 1 for i, n in enumerate(sorted(words))}; pairs = []
+            for x in text.split('|'):
+                eng, nums = re.fullmatch(r'(.*)\{([\d,]+)\}', x).groups(); nums = [int(n) for n in nums.split(',')]
+                pairs.append([eng.strip(), ' '.join(words[n]['surface'] for n in nums), *(place[n] for n in nums)])
+            assert sorted(p for x in pairs for p in x[2:]) == list(range(1, len(words) + 1)), (work, ref)
+            out[c].append([v, pairs])
+    return {'chapters': [{'label': c, 'pairs': vs} for c, vs in out.items()]}
+
+
+def psalm151():
+    vs = [[v, t] + ([h] if h else []) for (_, v), (t, h) in usfm('PS2').items()]
+    return {'chapters': [{'label': '', 'verses': vs}]}
+
+
+if __name__ == '__main__' and '--map' in sys.argv:
+    for work in sys.argv[2:] or WEB:
+        P = align(work, WEB[work]); run = None; same = 0
+        used = {p[1] for p in P}; miss = [f'{a}:{b}' for a, b in swete(work) if (a, b) not in used]
+        print('##', work, len(P), 'verses; Swete verses without a start:', len(miss), miss[:40])
+        for (code, c, v, _), k, s, mv in P:
+            if k and (k[0] in (str(c), '', '1') and k[1] == v) and mv == (1, 1): same += 1; continue
+            print(f"  {c}:{v}->{':'.join(k) if k else '--'}({s:.2f}{'' if mv == (1, 1) else ' %d-%d' % mv})", end='')
+        print('\n  same number', same)
+elif __name__ == '__main__':
+    OUT.mkdir(exist_ok=True)
+    for work in [*WEB, *MACHINE, '151']:
+        data = psalm151() if work == '151' else machine(work) if work in MACHINE else web(work)
+        data = {'version': 1, 'source': 'machine' if work in MACHINE else 'web', **data}
+        (OUT / f'{work}.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+        print(work, data['source'], sum(len(c.get('verses') or c['pairs']) for c in data['chapters']), 'verses', (OUT / f'{work}.json').stat().st_size // 1024, 'KB')
+    digest = hashlib.sha256(b''.join(p.read_bytes() for p in sorted(OUT.glob('*.json')))).hexdigest()[:12]
+    Path('src/io/englishLxxRevision.json').write_text(json.dumps(digest) + '\n')

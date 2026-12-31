@@ -2,6 +2,7 @@ import { Fragment, useEffect, useRef, useState, type MouseEvent as ReactMouseEve
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import type { BsbPair } from '@/io/bsbInterlinear';
 import { lookupBsbToken } from '@/io/bsbWordMatch';
+import { lxxOfEnglish } from '@/io/englishLxx';
 import { loadChapter } from '@/io/sources';
 
 const LONG_PRESS_MS = 450;
@@ -43,8 +44,9 @@ function Pair({ pairs, pair, verse, selectedId, onSelect }: PairProps) {
     clearTimeout(timer.current);
     setFailed(false);
     setBusy(true);
-    const token = await lookupBsbToken(pairs, verse.chapter, verse.verse, place, async (chapter) =>
-      (await loadChapter(verse.testament, verse.bookNum, chapter, 'hebrew')).verses.flatMap((v) => v.tokens),
+    const greek = verse.testament === 'ot' ? lxxOfEnglish(verse.bookNum, verse.chapter) : undefined;
+    const token = await lookupBsbToken(pairs, greek?.chapter ?? verse.chapter, verse.verse, place, async (chapter) =>
+      (await loadChapter(verse.testament, greek?.bookNum ?? verse.bookNum, chapter, greek ? 'lxx' : 'hebrew')).verses.flatMap((v) => v.tokens),
     ).catch(() => undefined);
     if (!mounted.current) return;
     setBusy(false);

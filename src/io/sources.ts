@@ -1,8 +1,9 @@
 import type { ReadingChapter, Testament } from '@/domain/schema';
 import { chapterCacheKey, getCachedChapter, putCachedChapters } from '@/persistence/db';
-import { bookInfo, otChapterFile, type BookInfo } from './books';
+import { otChapterFile, type BookInfo } from './books';
+import { englishLxxBook, loadEnglishLxxChapter, readerBook } from './englishLxx';
 import { bsbChapterUrl, bsbJsonToChapter, bsbSourceId, type BsbSourceId } from './bsb';
-import { LXX_BOOKS, LXX_CACHE_SOURCE, LXX_SOURCE, lxxAssetVersion, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
+import { LXX_CACHE_SOURCE, LXX_SOURCE, lxxAssetVersion, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
 import { LxxMorphologySchema, type LxxMorphology } from './lxxMorphology';
 import { LxxSyntaxSchema, type LxxSyntax } from './lxxSyntax';
 import { sweteXmlToChapters } from './lxx';
@@ -217,10 +218,18 @@ export async function loadChapter(
   const hit = memory.get(key);
   if (hit) return hit;
 
-  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum, edition);
+  const book = readerBook(testament, bookNum, edition);
   if (!book) throw new Error(`Unknown ${testament} book ${bookNum}`);
   if (chapter < 1 || chapter > book.chapters) {
     throw new Error(`${book.name} has ${book.chapters} chapters (asked for ${chapter}).`);
+  }
+
+  // The service worker keeps these files, so they are not stored twice.
+  const other = englishLxxBook(testament, bookNum, edition);
+  if (other) {
+    const english = await loadEnglishLxxChapter(other, chapter);
+    memory.set(key, english);
+    return english;
   }
 
   // IndexedDB: normalized chapters survive sessions (validated on read).
@@ -279,9 +288,7 @@ export const PREFETCH_CHAPTERS = 2;
 
 /** Warm the caches for chapters adjacent to `chapter` — fire and forget. */
 export function prefetchAdjacent(testament: Testament, bookNum: number, chapter: number, edition?: OtEdition): void {
-  const book = testament === 'ot' && edition === 'lxx'
-    ? LXX_BOOKS.find((b) => b.num === bookNum)
-    : bookInfo(testament, bookNum, edition);
+  const book = readerBook(testament, bookNum, edition ?? 'hebrew');
   if (!book) return;
   for (let d = 1; d <= PREFETCH_CHAPTERS; d++) {
     for (const c of [chapter - d, chapter + d]) {

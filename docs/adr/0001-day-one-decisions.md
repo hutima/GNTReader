@@ -197,3 +197,10 @@ together: `lexicon/strongs-greek.json`, `lexicon/strongs-hebrew.json` and
 rule and invariant 4 for these five files only. Corpus text and all other data
 stay on demand. Changed data reaches users with the next app version, through
 the precache revision.
+
+## Amendment — 2026-12-31: English for the Greek only books
+
+User decision: the "BSB or ASV only" rule stands for the 66 books. For the LXX books that the BSB lacks, the English is the World English Bible Updated
+(public domain, words unchanged, verses numbered as in Swete). Where that has no text (Tobit in Sinaiticus, Odes, Psalms of Solomon, and the Old Greek of
+Daniel, Susanna and Bel) it is a machine translation of the app's Greek, and a warning floats over the text while it is open.
+Plan and state: `docs/plans/english-deuterocanon.md`.

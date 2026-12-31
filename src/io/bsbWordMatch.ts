@@ -33,7 +33,8 @@ export function bsbOriginalWords(pairs: BsbPair[]): string[] {
 function writtenWords(tokens: ReadingToken[], hebrew: boolean): Word[] {
   const groups = new Map<string, ReadingToken[]>();
   for (const token of tokens) {
-    const key = `${token.verse}!${token.wordIndex}`;
+    // Swete's verse 1a has the number 1 too.
+    const key = `${token.lxxAnnotation?.verseLabel ?? token.verse}!${token.wordIndex}`;
     const group = groups.get(key);
     if (group) group.push(token);
     else groups.set(key, [token]);

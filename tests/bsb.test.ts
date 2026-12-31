@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { bookInfo } from '@/io/books';
-import { bsbBookCode, bsbChapterUrl, bsbJsonToChapter, isBsbSource } from '@/io/bsb';
+import { bsbBookCode, bsbChapterUrl, bsbJsonToChapter, isEnglishSource } from '@/io/bsb';
 import { counterpartStart } from '@/io/lxxBooks';
 
 describe('Berean Standard Bible (BSB) adapter', () => {
@@ -34,7 +34,7 @@ describe('Berean Standard Bible (BSB) adapter', () => {
       book,
       1,
     );
-    expect(isBsbSource(chapter.sourceId)).toBe(true);
+    expect(isEnglishSource(chapter.sourceId)).toBe(true);
     expect(chapter.verses).toHaveLength(2);
     expect(chapter.verses[0]?.editionText).toEqual({
       label: '1',

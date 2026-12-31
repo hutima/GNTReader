@@ -1,7 +1,7 @@
 import { Fragment, memo, type ReactNode } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { acrosticLetter } from '@/ui/acrostic';
-import { isBsbSource } from '@/io/bsb';
+import { isEnglishSource } from '@/io/bsb';
 import type { BsbPair } from '@/io/bsbInterlinear';
 import { LXX_SOURCE } from '@/io/lxxBooks';
 import { lxxContextTokens } from '@/io/lxxContextGlosses';
@@ -138,7 +138,7 @@ export const VerseView = memo(function VerseView({
   );
   if (verse.editionText) {
     const { label, heading, text } = verse.editionText;
-    if (isBsbSource(verse.id)) {
+    if (isEnglishSource(verse.id)) {
       return (
         <span className="verse" id={`v-${verse.chapter}-${label}`} dir="ltr" lang="en">
           {heading && <span className="bsb-heading">{heading}</span>}

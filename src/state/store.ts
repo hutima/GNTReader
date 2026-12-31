@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { z } from 'zod';
 import type { ReadingToken, Testament } from '@/domain/schema';
-import { bookInfo } from '@/io/books';
+import { readerBook } from '@/io/englishLxx';
 import { LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
 import type { SearchQuery } from '@/search/morphology';
 
@@ -57,7 +57,7 @@ function clampScale(n: number): number {
 /** Joel and Malachi have a chapter more or less in English: stay within the edition. */
 function clampChapter(testament: Testament, bookNum: number, chapter: number, edition: OtEdition): number {
   if (edition === 'lxx') return chapter;
-  return Math.min(chapter, bookInfo(testament, bookNum, edition)?.chapters ?? chapter);
+  return Math.min(chapter, readerBook(testament, bookNum, edition)?.chapters ?? chapter);
 }
 
 function loadPosition(): z.infer<typeof PositionSchema> {

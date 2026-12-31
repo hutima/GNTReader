@@ -141,6 +141,22 @@ button {
   margin-block: 0.75em 0.25em;
   color: var(--fg);
 }
+.machine-warning {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 0.75rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--accent);
+  border-radius: 1rem;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'Source Sans 3', 'Source Sans Pro', system-ui, sans-serif;
+  font-size: 0.85rem;
+  text-align: center;
+}
 .acrostic-heading {
   display: block;
   font-family: 'Source Sans 3', 'Source Sans Pro', system-ui, sans-serif;
@@ -150,7 +166,23 @@ button {
   margin-block: 0.75em 0.25em;
   color: var(--muted);
 }
-.hbo-chapter .verses:not(.mode-gloss) .acrostic-heading {
+.hbo-chapter .verses:not(.mode-gloss) .machine-warning {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 0.75rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--accent);
+  border-radius: 1rem;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: 'Source Sans 3', 'Source Sans Pro', system-ui, sans-serif;
+  font-size: 0.85rem;
+  text-align: center;
+}
+.acrostic-heading {
   text-align: right;
 }
 .bsb-text {

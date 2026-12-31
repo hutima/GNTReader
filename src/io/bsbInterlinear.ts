@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import type { Testament } from '@/domain/schema';
 import { bsbBookCode } from './bsb';
+import { englishLxxBook, loadEnglishLxxInterlinear } from './englishLxx';
 
 /**
  * BSB reverse interlinear: English phrases in English order, each with the
@@ -22,6 +23,8 @@ const books = new Map<string, Promise<BsbInterlinear>>();
 
 /** Load one book's file; each is fetched once per session (the service worker keeps it offline). */
 export function loadBsbInterlinear(testament: Testament, bookNum: number): Promise<BsbInterlinear> {
+  const other = englishLxxBook(testament, bookNum);
+  if (other) return loadEnglishLxxInterlinear(other);
   const code = bsbBookCode(testament, bookNum);
   if (!code) return Promise.reject(new Error(`No BSB interlinear for ${testament} book ${bookNum}.`));
   const hit = books.get(code);

@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- English for the books only the Greek Old Testament has, listed as "Greek only books" between the testaments: the World English Bible Updated for 16 of them, and a machine translation with a floating warning for Tobit (Sinaiticus), Odes, Psalms of Solomon and the Old Greek of Daniel, Susanna and Bel.
+  Greek and English switch at the same chapter. The machine translations have the word-by-word Gloss view; the other books show plain English there for now.
 - Daniel and Bel in Theodotion's version are complete: Daniel 12:5–13 and Bel 37–42 were missing from the digital edition and are read from the printed page.
 - Psalm 119 (Greek 118) shows the Hebrew letter of each eight-verse section, such as "ב - Beth", in Hebrew, Greek and English.
 - Reading on no longer makes the page jump: a chapter is added or dropped above the text only when no finger or momentum is scrolling it. Reported on Hebrew Psalm 119. Swipes were checked in Chrome; Safari on iOS was not available to test.

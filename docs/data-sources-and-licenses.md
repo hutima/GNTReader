@@ -2,7 +2,7 @@
 
 All corpus data is fetched at runtime from public sources or bundled as tiny
 fixtures. App code is MIT. No paid or restrictively-copyrighted translation
-is included, and none may be added except BSB or ASV (see ADR-0001).
+is included, and none may be added except the BSB, the ASV, the World English Bible for books the BSB lacks, and machine translations made for this app (see ADR-0001 and its amendments).
 
 | Data | Source | License | How used |
 | --- | --- | --- | --- |
@@ -20,6 +20,8 @@ is included, and none may be added except BSB or ASV (see ADR-0001).
 | Dodson Greek definitions | [biblicalhumanities/Dodson-Greek-Lexicon](https://github.com/biblicalhumanities/Dodson-Greek-Lexicon) `dodson.csv`, pinned at `74f70358d4acfaf2f980bf2feb58ab7115cbbcbc` | Public domain; repository LICENSE is CC0 1.0 Universal | Fetched on demand from the pinned revision, indexed by Strong's number, and shown as the supplemental **Definition** in Greek token details; runtime-cached for offline reuse |
 | Brown-Driver-Briggs Hebrew definitions + Strong's crosswalk | [openscriptures/HebrewLexicon](https://github.com/openscriptures/HebrewLexicon) `BrownDriverBriggs.xml` + `LexicalIndex.xml`, pinned at `21c9add13bc727d3a951361778e97e3ff7afd1ce` | Original BDB text: public domain; Open Scriptures machine-readable transcription / lexical-index mappings: CC BY 4.0 | Fetched on demand from the pinned revision; `LexicalIndex.xml` maps Strong's numbers (including augmented homographs) to BDB entry ids, and the app shows the distinct BDB `<def>` sense labels as the supplemental **Definition** in Hebrew token details; runtime-cached for offline reuse |
 | Greek NT and Hebrew OT poetry layout | [Berean Standard Bible translation tables](https://berean.bible/downloads.htm), `Par` and original-language word alignment | Public domain | `src/ui/{gnt,ot}-poetry.json` mark line starts on MACULA word references for the reader |
+| English of the Greek only books | [World English Bible Updated with Deuterocanon](https://ebible.org/bible/details.php?id=engwebu) (`engwebu`, USFM of 2026-12-25, SHA-256 `fed2d450e61f0deeb22cd003042b3aa9b27ee0864b461f2b493eb7afaf017064`) | Public domain; the name is a trademark for the unaltered text | `scripts/generate/english_lxx.py` writes `public/english-lxx/*.json`. The words are unchanged; the verses carry Swete's numbers. |
+| English of Tobit (Sinaiticus), Odes, Psalms of Solomon and the Old Greek of Daniel, Susanna and Bel | Machine translation of the app's Greek, made for GNT Reader in December 2026 and not checked by a person | Follows the Greek it is made from (CC BY-SA 4.0) | Same script and folder. A warning floats over the text while it is open. |
 | BSB reverse interlinear (English edition, Gloss mode) | [Berean Standard Bible translation tables](https://berean.bible/downloads.htm), English phrases and their Greek/Hebrew words | Public domain | `scripts/generate/bsb_interlinear.py` writes `public/bsb-interlinear/*.json`, one file per book, loaded at runtime |
 | English glosses / transliterations | Token-level `gloss`/`english`/`transliteration` attributes inside the MACULA files above | Same as their containing corpus (CC BY 4.0) | Gloss display mode; token detail panel |
 | Gentium Book Plus (scripture face — Greek) | SIL International, via the `@fontsource/gentium-book-plus` package | SIL Open Font License 1.1 (`src/fonts/Gentium-Book-Plus-OFL.txt`) | Vendored woff2 (greek + greek-ext subsets, weights 400/700) in `src/fonts/`; scripture text and the logo Α/Ω |

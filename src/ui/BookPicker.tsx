@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import type { Testament } from '@/domain/schema';
 import { bookInfo, booksOf, type BookInfo } from '@/io/books';
+import { ENGLISH_LXX_BOOKS } from '@/io/englishLxx';
 import { LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
 import { useAppStore } from '@/state/store';
 
@@ -15,6 +16,7 @@ function sectionsOf(edition: PickerEdition): { heading?: string; books: readonly
   if (edition === 'bsb') {
     return [
       { heading: 'Old Testament', books: ENGLISH_BOOKS.filter((b) => b.testament === 'ot') },
+      { heading: 'Greek only books', books: ENGLISH_LXX_BOOKS },
       { heading: 'New Testament', books: ENGLISH_BOOKS.filter((b) => b.testament === 'gnt') },
     ];
   }
@@ -64,7 +66,7 @@ export function BookPicker({ initialEdition }: { initialEdition?: OtEdition } = 
 
   useEffect(() => {
     if (bodyRef.current) bodyRef.current.scrollTop = 0;
-    // The English list has 66 books: start at the one being read.
+    // The English list is long: start at the one being read.
     if (!picked && edition === 'bsb') {
       bodyRef.current?.querySelector('[aria-current]')?.scrollIntoView?.({ block: 'center' });
     }

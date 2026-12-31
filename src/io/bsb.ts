@@ -15,8 +15,9 @@ export function bsbSourceId(testament: Testament): BsbSourceId {
   return testament === 'ot' ? 'berean-standard-bible-ot' : 'berean-standard-bible-gnt';
 }
 
-export function isBsbSource(sourceId: string): boolean {
-  return sourceId.startsWith(BSB_SOURCE_PREFIX);
+/** English running text: the BSB, or the English of the other LXX books (englishLxx.ts). */
+export function isEnglishSource(sourceId: string): boolean {
+  return sourceId.startsWith(BSB_SOURCE_PREFIX) || sourceId.startsWith('english-lxx');
 }
 
 const OT_BSB_CODES = [

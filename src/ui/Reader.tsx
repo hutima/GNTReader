@@ -1,10 +1,9 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { ReadingChapter, ReadingToken } from '@/domain/schema';
-import { bookInfo } from '@/io/books';
 import { ScrollRest } from '@/ui/scrollRest';
-import { isBsbSource } from '@/io/bsb';
+import { englishLxxBook, readerBook } from '@/io/englishLxx';
+import { isEnglishSource } from '@/io/bsb';
 import { loadBsbInterlinear, type BsbInterlinear } from '@/io/bsbInterlinear';
-import { LXX_BOOKS } from '@/io/lxxBooks';
 import { loadChapter, prefetchAdjacent } from '@/io/sources';
 import { useAppStore } from '@/state/store';
 import {
@@ -63,7 +62,6 @@ function verseVisualRect(verseEl: HTMLElement): { top: number; bottom: number } 
 
 export function Reader() {
   const { testament, edition, bookNum, chapter, targetVerse, displayMode, selectedToken } = useAppStore();
-  const lxx = testament === 'ot' && edition === 'lxx';
   const mode = displayMode;
   const interlinearOn = edition === 'bsb' && mode !== 'original';
   const interlinearOnRef = useRef(interlinearOn);
@@ -132,7 +130,7 @@ export function Reader() {
    *  and re-enables capture. */
   const compensatedScrollTopRef = useRef<number | null>(null);
 
-  const book = lxx ? LXX_BOOKS.find((b) => b.num === bookNum) : bookInfo(testament, bookNum, edition);
+  const book = readerBook(testament, bookNum, edition);
   const maxChapter = book?.chapters ?? 1;
 
   /** Record the top-most visible chapter and its offset so a prepend or a trim
@@ -522,6 +520,9 @@ export function Reader() {
 
   return (
     <div className="reader" ref={scrollerRef} onCopy={copyReaderSelection}>
+      {englishLxxBook(testament, bookNum, edition)?.kind === 'machine' && (
+        <div className="machine-warning" role="note">Machine translation, not checked</div>
+      )}
       {error && (
         <div className="notice error" role="alert">
           {error}
@@ -529,6 +530,9 @@ export function Reader() {
       )}
       {interlinearState?.data === null && (
         <div className="notice" role="status">The original words could not be loaded. Showing the English text only.</div>
+      )}
+      {interlinearState?.data && !Object.keys(interlinearState.data.chapters).length && (
+        <div className="notice" role="status">This book has no word-by-word view yet. Showing the English text only.</div>
       )}
       {loading && !chapters.length && <div className="notice">Loading…</div>}
       {chapters.length > 0 && (
@@ -543,15 +547,15 @@ export function Reader() {
                 if (el) m.set(data.chapter, el);
                 else m.delete(data.chapter);
               }}
-              className={`chapter ${isBsbSource(data.sourceId) ? 'bsb-chapter' : `${data.language}-chapter`}`}
+              className={`chapter ${isEnglishSource(data.sourceId) ? 'bsb-chapter' : `${data.language}-chapter`}`}
             >
               <h2 className="chapter-heading">
                 {data.chapterLabel === '' ? data.book : `${data.book} ${data.chapterLabel ?? data.chapter}`}
               </h2>
               <p
                 className={`verses mode-${mode}`}
-                lang={isBsbSource(data.sourceId) ? 'en' : data.language === 'hbo' ? 'he' : 'el'}
-                dir={isBsbSource(data.sourceId) ? 'ltr' : undefined}
+                lang={isEnglishSource(data.sourceId) ? 'en' : data.language === 'hbo' ? 'he' : 'el'}
+                dir={isEnglishSource(data.sourceId) ? 'ltr' : undefined}
               >
                 {(() => {
                   let inBracket = false;
@@ -571,7 +575,7 @@ export function Reader() {
                         atChapterStart={index === 0}
                         lxxBrackets={lxxBrackets}
                         startsInBracket={startsInBracket}
-                        bsbPairs={interlinearState?.data?.chapters[v.chapter]?.[v.verse]}
+                        bsbPairs={interlinearState?.data?.chapters[v.chapter]?.[v.editionText?.label ?? v.verse]}
                         mode={mode}
                         selectedId={selectedToken?.id ?? null}
                         selectedClauseId={selectedClauseId}
