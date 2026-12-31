@@ -318,10 +318,9 @@ export const LXX_MANIFEST: readonly LxxManifestEntry[] = [
       morphologyRevision: 3, bookNum: 18, chapters: 42 } }),
   entry({
     work: '033', name: 'Wisdom of Solomon', abbr: 'Wis', annotations: 'wisdom', state: 'staged',
-    note: 'Pinned TEI chapter labels jump from 14 to 16 and end at 20. Verify against the print edition before mapping.',
+    note: 'Chapters follow the print; the TEI labelled 15–19 as 16–20.',
     reader: {
       morphologyRevision: 2, bookNum: 1033, chapters: 19,
-      chapterLabels: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', '13', '14', '16', '17', '18', '19', '20'],
       title: { name: 'Wisdom of Solomon', abbr: 'Wis' },
     },
   }),

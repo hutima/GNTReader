@@ -4,7 +4,7 @@
 "works": {
   "001": {
     "opening": {"source": "ΕΝ ΑΡΧΗ", "display": "Ἐν ἀρχῇ"},
-    "notes": ["Restore the printed spellings, breathing and brackets verified in Swete I, pp. 2–3."],
+    "notes": ["Restore the printed spellings, breathing and brackets verified in Swete I, pp. 2–3.", "Verse labels set from the print (Wong agrees); no word changed: 28 split from 45:27, 36 split from 37:35, 43 split from 36:42, last 9 word(s) of 36:6 moved on, last 3 word(s) of 24:18 moved on, last 1 word(s) of 22:15 moved on, last 9 word(s) of 22:8 moved on, 16 split from 16:15, 21 split from 15:18, 20 split from 15:18, 19 split from 15:18."],
     "corrections": {
       "47:1": [["῾Ο", "Ὁ"]],
       "22:23": [["῾Ρεβέκκαν", "Ῥεβέκκαν"]],
@@ -938,6 +938,7 @@
     }
   },
   "002": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 46 split from 29:45, 40 split from 25:39, 18 split from 24:12, 17 split from 24:12, 16 split from 24:12, 15 split from 24:12, 14 split from 24:12, 13 split from 24:12, 16 split from 17:12, 15 split from 17:12, 14 split from 17:12, 13 split from 17:12, first 5 word(s) of 6:22 moved back."],
     "corrections": {
       "12:2": [["῾Ο", "Ὁ"]],
       "9:29": [["῾Ως", "Ὡς"]],
@@ -1573,6 +1574,7 @@
   },
   "003": {
     "opening": {"source": "KAI", "display": "Καὶ"},
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: last 1 word(s) of 24:20 moved on, first 3 word(s) of 21:10 moved back, last 3 word(s) of 21:7 moved on, first 4 word(s) of 18:15 moved back, last 3 word(s) of 13:43 moved on, 28 split from 7:27."],
     "corrections": {
       "27:9": [["᾿Εὰν", "Ἐὰν"]],
       "26:27": [["᾿Εὰν", "Ἐὰν"]],
@@ -1937,6 +1939,7 @@
   },
   "004": {
     "opening": {"source": "KAI", "display": "Καὶ"},
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: last 5 word(s) of 35:10 moved on, 17 split from 30:16, last 4 word(s) of 30:3 moved on, 23 split from 27:22, last 4 word(s) of 23:16 moved on, 35 split from 21:34, last 10 word(s) of 14:24 moved on, last 8 word(s) of 6:19 moved on."],
     "corrections": {
       "32:25": [["῾Ρουβὴν", "Ῥουβὴν"]],
       "32:22": [["᾿Ισραήλ", "Ἰσραήλ"]],
@@ -2557,6 +2560,7 @@
   },
   "005": {
     "opening": {"source": "OYTOI", "display": "Οὗτοι"},
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 30 split from 31:29, 19 split from 25:18, 23 split from 21:21, 22 split from 21:21, last 6 word(s) of 20:2 moved on, 22 split from 18:19, 21 split from 18:19, 20 split from 18:19, 22 split from 16:21, first 6 word(s) of 3:17 moved back, last 1 word(s) of 2:18 moved on."],
     "corrections": {
       "11:26": [["᾿Ιδοὺ", "Ἰδοὺ"]],
       "5:6": [["᾿Εγώ", "Ἐγώ"]],
@@ -3070,6 +3074,7 @@
     }
   },
   "006": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: first 6 word(s) of 13:11 moved back, last 8 word(s) of 7:16 moved on, 10:15 joined to the verse before, 12:21 joined to the verse before, 12:22 renamed 21."],
     "corrections": {
       "1:2": [["γῆν ἢν", "γῆν ἣν"], ["θερόπων", "θεράπων"]],
       "1:4": [["τὰ δρία", "τὰ ὅρια"], ["δυσμῶν ἱστοὶ", "δυσμῶν ἔσται"]],
@@ -3905,7 +3910,7 @@
   },
   "011": {
     "restored": [["4:21", "22", "καὶ εἶπαν Ἀπῴκισται δόξα Ἰσραήλ, ἐν τῷ λημφθῆναι τὴν κιβωτὸν Κυρίου."], ["8:21", "22", "καὶ εἶπεν Κύριος πρὸς Σαμουήλ Ἄκουε τῆς φωνῆς αὐτῶν καὶ βασίλευσον αὐτοῖς βασιλέα. καὶ εἶπεν Σαμουὴλ πρὸς ἄνδρας Ἰσραήλ Ἀποτρεχέτω ἕκαστος εἰς τὴν πόλιν αὐτοῦ."]],
-    "notes": ["4:22 is absent from the pinned TEI (only its last word survives in 4:21) and 8:22 was fused, damaged, into 8:21; both restored from the pinned Wong transcription."],
+    "notes": ["4:22 is absent from the pinned TEI (only its last word survives in 4:21) and 8:22 was fused, damaged, into 8:21; both restored from the pinned Wong transcription.", "Verse labels set from the print (Wong agrees); no word changed: 44 split from 25:43, first 7 word(s) of 23:18 moved back, last 11 word(s) of 20:14 moved on, 29 split from 18:28, first 10 word(s) of 15:13 moved back, 52 split from 14:51, 23 split from 13:21, 22 split from 13:21, first 11 word(s) of 12:11 moved back, first 2 word(s) of 9:26 moved back, 17:41 joined to the verse before."],
     "corrections": {
       "30:7": [["πρὸς ᾿ Αβιαθὰρ", "πρὸς Ἀβιαθὰρ"], ["υἱὸν ᾿ Αχειμέλεχ", "υἱὸν Ἀχειμέλεχ"]],
       "29:3": [["εἶπεν ᾿ Αγχοὺς", "εἶπεν Ἀγχοὺς"]],
@@ -4414,7 +4419,7 @@
   },
   "012": {
     "restored": [["23:29", "30", "Ἁδαοὶ ἀπὸ χειμάρρων, Γαδαβιὴλ υἱὸς τοῦ Ἀραβωθαίου."]],
-    "notes": ["Supplemented from Wong LXX-Swete-1930 / Bible Hub SEPD (printed Swete omits 23:30); internal [31] marker stripped, separate 23:31 preserved."],
+    "notes": ["Supplemented from Wong LXX-Swete-1930 / Bible Hub SEPD (printed Swete omits 23:30); internal [31] marker stripped, separate 23:31 preserved.", "Verse labels set from the print (Wong agrees); no word changed: first 6 word(s) of 22:15 moved back, 43 split from 19:42."],
     "corrections": {
       "24:7": [["Βηρςάβεε", "Βηρσάβεε"]],
       "24:3": [["ἑκατονταπλαςίονα", "ἑκατονταπλασίονα"]],
@@ -4870,6 +4875,7 @@
     }
   },
   "013": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 11:23 joined to the verse before, 11:24 joined to the verse before, 11:39 joined to the verse before, 12:17 joined to the verse before."],
     "corrections": {
       "22:19": [["οὕτως. εἶδον", "οὕτως, εἶδον"]],
       "16:21": [["αὐτόν. καὶ", "αὐτόν, καὶ"]],
@@ -5409,6 +5415,7 @@
     }
   },
   "014": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: last 3 word(s) of 25:14 moved on, first 5 word(s) of 25:5 moved back, 29 split from 14:28."],
     "corrections": {
       "23:1": [["XXIIIἐπέστρεψαν", "Καὶ ἐπέστρεψαν"]],
       "1:2": [["Ὀχοζειας", "Ὀχοζείας"]],
@@ -5924,6 +5931,7 @@
     }
   },
   "015": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 3 split from 28:2, 7 split from 27:6, 24 split from 24:23, 3 split from 20:2, 8 split from 12:7, first 2 word(s) of 6:46 moved back, last 8 word(s) of 5:7 moved on, 16:93 renamed 39."],
     "corrections": {
       "29:2": [["χαλκόν. σίδηρον,", "χαλκόν, σίδηρον,"]],
       "26:14": [["κλήρους. καὶ", "κλήρους, καὶ"]],
@@ -6403,6 +6411,7 @@
     }
   },
   "016": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 7 split from 33:6, 3 split from 31:2, last 3 word(s) of 27:3 moved on, 16 split from 11:15, 3 split from 11:2, 4:220 renamed 20, 17:111 renamed 11, 27:6 renamed 5, 27:7 renamed 6, 27:8 renamed 7, 24:26 renamed 27, 26 split from 24:25."],
     "corrections": {
       "26:1": [["Ὀχοζείαν. καὶ", "Ὀχοζείαν, καὶ"]],
       "25:20": [["χεῖρας. ὅτι", "χεῖρας, ὅτι"]],
@@ -6830,6 +6839,7 @@
     }
   },
   "017": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 19 split from 4:18, 5:145 renamed 47."],
     "corrections": {
       "8:79": [["Κύριε. ἔχοντες", "Κύριε, ἔχοντες"]],
       "8:30": [["Ζαχαρίας. καὶ", "Ζαχαρίας, καὶ"]],
@@ -7113,6 +7123,7 @@
     }
   },
   "019": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 14 split from 6:13, first 10 word(s) of 3:8 moved back."],
     "corrections": {
       "3:7a": [["τὰ πρά γματα.", "τὰ πράγματα."]],
       "prologue:5": [["ἐγένετο ὐτῶν", "ἐγένετο αὐτῶν"]],
@@ -7216,6 +7227,7 @@
     }
   },
   "020": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 2 split from 3:1, 9:19 renamed 14."],
     "corrections": {
       "10:8": [["χάριν. καὶ", "χάριν, καὶ"]],
       "6:13": [["ὄρους. καὶ", "ὄρους, καὶ"]],
@@ -7460,6 +7472,7 @@
     }
   },
   "023": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 8 split from 4:7, 26 split from 1:25, 9:26 renamed 27, 9:25 renamed 26, 25 split from 9:24."],
     "corrections": {
       "16:18": [["Πτολεμαῖος. καὶ", "Πτολεμαῖος, καὶ"]],
       "14:16": [["Σπάρτης. καὶ", "Σπάρτης, καὶ"]],
@@ -7685,6 +7698,7 @@
   },
   "024": {
     "opening": {"source": "A ΤΟΙΣ", "display": "Τοῖς"},
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 30 split from 11:29, 7:36 renamed 37, last 27 word(s) of 7:35 moved on."],
     "corrections": {
       "4:39": [["γνώμης. καὶ", "γνώμης, καὶ"], ["φήμης. ἐπισυνήχθη", "φήμης, ἐπισυνήχθη"], ["Λυσίμαχον. χρυσωμάτων", "Λυσίμαχον, χρυσωμάτων"]],
       "1:1": [["Ἰουδαίας. εἰρήνην", "Ἰουδαίας, εἰρήνην"]],
@@ -7870,6 +7884,7 @@
   },
   "026": {
     "opening": {"source": "ΦIΔΟΣOΦΩΤΑΤΟΝ", "display": "Φιλοσοφώτατον"},
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 17 split from 7:16, 17 split from 1:16, 2 split from 15:1."],
     "corrections": {
       "12:3": [["περικείμενον. πλησιέστερον", "περικείμενον, πλησιέστερον"]],
       "5:35": [["σε. ἱερωσύνη", "σε, ἱερωσύνη"]],
@@ -8108,7 +8123,7 @@
     "opening": {"source": "ΜΑΚAPΙΟΣ", "display": "Μακάριος"},
     "restored": [["118:27", "28", "ἐνύσταξεν ἡ ψυχή μου ἀπὸ ἀκηδίας, βεβαίωσόν με ἐν τοῖς λόγοις σου·"], ["118:28", "29", "ὁδὸν ἀδικίας ἀπόστησον ἀπ’ ἐμοῦ, καὶ τῷ νόμῳ σου ἐλέησόν με."], ["118:29", "30", "ὁδὸν ἀληθείας ᾑρετισάμην· τὰ κρίματά σου οὐκ ἐπελαθόμην."], ["118:30", "31", "ἐκολλήθην τοῖς μαρτυρίοις σου· Κύριε, μή με καταισχύνῃς."], ["118:31", "32", "ὁδὸν ἐντολῶν σου ἔδραμον, ὅταν ἐπλάτυνας τὴν καρδίαν μου."], ["118:32", "33", "Νομοθέτησόν με, Κύριε, τὴν ὁδὸν τῶν δικαιωμάτων σου, καὶ ἐκζητήσω αὐτὴν διὰ παντός."], ["118:33", "34", "συνέτισόν με, καὶ ἐκζητήσω τὸν νόμον σου, καὶ φυλάξω αὐτὸν ἐν ὅλῃ καρδίᾳ μου."], ["118:34", "35", "ὁδήγησόν με ἐν τρίβῳ τῶν ἐντολῶν σου, ὅτι αὐτὸν ἠθέλησα."]],
     "relabelled": [["118:130", "118:31", "131"], ["118:132", "118:33", "133"]],
-    "notes": ["Restored from printed Swete II, p. 377 (checked against Bible Hub SEPD Ps 119:28-35); 118:29 uses reader apostrophe."],
+    "notes": ["Restored from printed Swete II, p. 377 (checked against Bible Hub SEPD Ps 119:28-35); 118:29 uses reader apostrophe.", "Verse labels set from the print (Wong agrees); no word changed: 129:3 no longer contains the verses behind it, first 3 word(s) of 143:11 moved back, 4 split from 119:3, 19 split from 118:18, 115:5 renamed 6, 16 split from 91:15, last 1 word(s) of 71:12 moved on, first 4 word(s) of 59:2 moved back, 7 split from 47:6, first 4 word(s) of 38:5 moved back, 14 split from 24:13, 88:84 renamed 48."],
     "corrections": {
       "151:1": [["μου. καὶ", "μου, καὶ"]],
       "146:7": [["ἐξομολογήσει. ψάλατε", "ἐξομολογήσει, ψάλατε"]],
@@ -8879,6 +8894,7 @@
     }
   },
   "029": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: first 4 word(s) of 29:46 moved back, first 4 word(s) of 27:26 moved back, first 4 word(s) of 23:3 moved back, 29 split from 22:28, 27 split from 22:26, first 5 word(s) of 8:24 moved back, 18 split from 7:17, first 2 word(s) of 4:5 moved back, first 4 word(s) of 2:8 moved back."],
     "corrections": {
       "25:25": [["προσηνές. οὕτως", "προσηνές, οὕτως"]],
       "24:50": [["ἀγαπώμεναι. καὶ", "ἀγαπώμεναι, καὶ"]],
@@ -9034,6 +9050,7 @@
     }
   },
   "031": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 8 split from 4:7."],
     "corrections": {
       "7:10": [["μου. καὶ", "μου, καὶ"]],
       "5:7": [["πόλει. ἐπάταξάν", "πόλει, ἐπάταξάν"]],
@@ -9093,6 +9110,7 @@
     }
   },
   "032": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: last 1 word(s) of 34:31 moved on, first 5 word(s) of 24:19 moved back, first 4 word(s) of 19:17 moved back, first 3 word(s) of 16:9 moved back, 7 split from 14:6, 15 split from 7:14, first 3 word(s) of 3:6 moved back, first 5 word(s) of 13:8 moved back, 32 split from 33:31."],
     "corrections": {
       "1:1": [["Ανθρωπος", "Ἄνθρωπος"], ["ἣν", "ἦν"], ["ἐν χῶρᾳ", "ἐν χώρᾳ"], ["δίκαιος. θεοσεβής,", "δίκαιος, θεοσεβής,"]],
       "1:3": [["καὶ ἣν", "καὶ ἦν"]],
@@ -9513,7 +9531,7 @@
   },
   "033": {
     "restored": [["3:4", "5", "καὶ ὀλίγα παιδευθέντες μεγάλα εὐεργετηθήσονται, ὅτι ὁ θεὸς ἐπείρασεν αὐτοὺς καὶ εὗρεν αὐτοὺς ἀξίους ἑαυτοῦ·"], ["3:5", "6", "ὡς χρυσὸν ἐν χωνευτηρίῳ ἐδοκίμασεν αὐτούς, καὶ ὡς ὁλοκάρπωμα θυσίας προσεδέξατο αὐτούς."], ["3:6", "7", "καὶ ἐν καιρῷ ἐπισκοπῆς αὐτῶν ἀναλάμψουσιν, καὶ ὡς σπινθῆρες ἐν καλάμῃ διαδραμοῦνται·"], ["3:7", "8", "κρινοῦσιν ἔθνη καὶ κρατήσουσιν λαῶν, καὶ βασιλεύσει αὐτῶν Κύριος εἰς τοὺς αἰῶνας."], ["3:8", "9", "οἱ πεποιθότες ἐπ᾽ αὐτῷ συνήσουσιν ἀλήθειαν, καὶ οἱ πιστοὶ ἐν ἀγάπῃ προσμενοῦσιν αὐτῷ, ὅτι χάρις καὶ ἔλεος τοῖς ἐκλεκτοῖς αὐτοῦ."], ["3:9", "10", "οἱ δὲ ἀσεβεῖς καθὰ ἐλογίσαντο ἕξουσιν ἐπιτιμίαν, οἱ ἀμελήσαντες τοῦ δικαίου καὶ τοῦ κυρίου ἀποστάντες."], ["3:10", "11", "σοφίαν γὰρ καὶ παιδείαν ὁ ἐξουθενῶν ταλαίπωρος, καὶ κενὴ ἡ ἐλπὶς αὐτῶν καὶ οἱ κόποι ἀνόνητοι, καὶ ἄχρηστα τὰ ἔργα αὐτῶν."], ["3:11", "12", "αἱ γυναῖκες αὐτῶν ἄφρονες, καὶ πονηρὰ τὰ τέκνα αὐτῶν, ἐπικατάρατος ἡ γένεσις αὐτῶν."], ["3:12", "13", "ὅτι μακαρία στεῖρα ἡ ἀμίαντος, ἥτις οὐκ ἔγνω κοίτην ἐν παραπτώματι, ἕξει καρπὸν ἐν ἐπισκοπῇ ψυχῶν·"], ["3:13", "14", "καὶ εὐνοῦχος ὁ μὴ ἐργασάμενος ἐν χειρὶ ἀνόμημα, μηδὲ ἐνθυμηθεὶς κατὰ τοῦ κυρίου πονηρά, δοθήσεται γὰρ αὐτῷ τῆς πίστεως χάρις ἐκλεκτὴ καὶ κλῆρος ἐν ναῷ Κυρίου θυμηρέστερος."], ["3:14", "15", "ἀγαθῶν γὰρ πόνων ὁ καρπὸς εὐκλεής, καὶ ἀδιάπτωτος ἡ ῥίζα τῆς φρονήσεως."], ["3:15", "16", "τέκνα δὲ μοιχῶν ἀτέλεστα ἔσται, καὶ ἐκ παρανόμου κοίτης σπέρμα ἀφανισθήσεται."], ["3:16", "17", "ἐάν τε γὰρ μακρόβιοι γένωνται, εἰς οὐθὲν λογισθήσονται, καὶ ἄτιμον ἐπ᾽ ἐσχάτων τὸ γῆρας αὐτῶν·"]],
-    "notes": ["3:5-3:17 are absent from the pinned TEI; restored from the pinned Wong transcription."],
+    "notes": ["3:5-3:17 are absent from the pinned TEI; restored from the pinned Wong transcription.", "Chapters 15-19 stood as 16-20 in the source; numbered as Swete prints them (vol. II, p. 634 has XVI 5 ff.).", "Verse labels set from the print (Wong agrees); no word changed: first 4 word(s) of 17:15 moved back, first 5 word(s) of 11:8 moved back, last 1 word(s) of 6:19 moved on, first 4 word(s) of 5:4 moved back, 16 split from 1:15, 4:21 joined to the verse behind, 9:19 joined to the verse before."],
     "corrections": {
       "7:17": [["ἐνέργειαν.στοιχείων,", "ἐνέργειαν στοιχείων,"]],
       "14:28": [["ψευδῆ. ἢ", "ψευδῆ, ἢ"]],
@@ -9642,50 +9660,51 @@
       "14:20": [["ἐλογισαντο.", "ἐλογίσαντο."]],
       "14:24": [["νοθεύαων", "νοθεύων"], ["νοθεύων ὀδυνᾶ.", "νοθεύων ὀδυνᾷ."]],
       "14:25": [["θ6ορυβος", "θόρυβος"], ["τάραχος. ἐπιορκία,", "τάραχος, ἐπιορκία,"]],
-      "16:6": [["ποθοῦυτες", "ποθοῦντες"]],
-      "16:7": [["ἕκαστου·", "ἑκάστου·"], ["γῆν θλίων ἐπίμοχθον", "γῆν θλίβων ἐπίμοχθον"], ["ἡμῶν ἑκάστου", "ἡμῶν ἕκαστον"]],
-      "16:10": [["σ ποδὸς", "σκιὰ ποδὸς"], ["σκιὰ ποδὸς ἡ", "σποδὸς ἡ"]],
-      "16:11": [["ἐνεργοῖσαν", "ἐνεργοῦσαν"]],
-      "16:15": [["οδτε", "οὔτε"], ["οὔτε ὤτα", "οὔτε ὦτα"], ["ὄρασιν", "ὅρασιν"], ["θεούς, οἶς", "θεούς, οἷς"]],
-      "16:16": [["δεδανισμένος", "δεδανεισμένος"]],
-      "16:19": [["κοίτὴν", "κοίτην"], ["εὐλογίαν οὐ", "εὐλογίαν αὐτοῦ"], ["ἔπαινον κοίτην", "ἔπαινον καὶ τὴν"]],
-      "17:4": [["τυραννοῦσ", "τυραννοῦσι"], ["ἐβασανίζο", "ἐβασανίζοντο"]],
-      "17:6": [["ἐντολῆς νόμου", "ἐντολῆς νόμου σου."], ["ἐταράχθησαν, σου. σύμβολον", "ἐταράχθησαν, σύμβολον"]],
-      "17:11": [["γέναωνται", "γένωνται"], ["διεσώζοντο, ἴνα", "διεσώζοντο, ἵνα"]],
-      "17:12": [["οὕτε βοτάνη", "οὔτε βοτάνη"], ["οὕτε μάλαγμα", "οὔτε μάλαγμα"]],
-      "17:13": [["πύλας ᾄδου", "πύλας ᾅδου"]],
-      "17:18": [["φλόξ, ἴνα", "φλόξ, ἵνα"]],
-      "17:19": [["φλέγει. ἴνα", "φλέγει. ἵνα"]],
-      "17:22": [["χαλάζρῃ", "χαλάζῃ"]],
-      "17:23": [["δυνάμεαως", "δυνάμεως"], ["δʼ, ἴνα", "δʼ, ἵνα"]],
-      "17:24": [["σἐ", "σὲ"]],
-      "17:25": [["τἰς πάντα", "τὰ πάντα"], ["δαωρεᾷ", "δωρεᾷ"], ["θέλησιαυ·", "θέλησιν·"], ["τότε τὰ", "τότε εἰς"]],
-      "17:26": [["ἴνα", "ἵνα"]],
-      "17:28": [["Μπως", "Ὅπως"], ["ἐπʼ εὐχαριστίαν καὶ", "ἐπʼ εὐχαριστίαν σου καὶ"], ["γνωστὸν ἧν", "γνωστὸν ἦν"]],
-      "17:29": [["ὕδαωρ", "ὕδωρ"]],
-      "18:2": [["καταδυναστεύεια", "καταδυναστεύειν"], ["ἕκειντο.", "ἔκειντο."]],
-      "18:6": [["ἡγοῦυτο", "ἡγοῦντο"], ["χείραω", "χείρω"]],
-      "18:11": [["καταδικ", "καταδικαζομένη"]],
-      "18:13": [["βά- σανον", "βάσανον"]],
-      "18:14": [["ἀδυνάτου ἄδου", "ἀδυνάτου ᾅδου"]],
-      "18:17": [["γεαοργὸς", "γεωργὸς"], ["τις ἡ ποιμὴν", "τις ἢ ποιμὴν"]],
-      "18:18": [["πορευομένου βία,", "πορευομένου βίᾳ,"], ["συρίζον, ἡ", "συρίζον, ἢ"]],
-      "18:19": [["πετρῶυ,", "πετρῶν,"], ["σκιρτώνταον", "σκιρτώντων"], ["ἀθεώρητος, ἡ", "ἀθεώρητος, ἢ"], ["πετρῶν, ἡ", "πετρῶν, ἢ"]],
-      "19:5": [["ἑυὸς", "ἑνὸς"]],
-      "19:6": [["εἰδότες οἶς", "εἰδότες οἷς"]],
-      "19:8": [["ὧς", "ὡς"], ["ἐτιμωρήσαω", "ἐτιμωρήσω"]],
-      "19:12": [["διε- φθάρη.", "διεφθάρη."], ["ἐν ἐνὶ", "ἐν ἑνὶ"]],
-      "19:16": [["ἐπλήραοσεν", "ἐπλήρωσεν"]],
-      "19:18": [["ἀλλαχῇ ῥιμφεὶς ἡμίθνητος", "ἀλλαχῇ ῥιφεὶς ἡμίθνητος"]],
-      "19:22": [["ὅπλων ἐνερἀλλὰ λόγῳ", "ὅπλων ἐνεργείᾳ, ἀλλὰ λόγῳ"]],
-      "19:24": [["24 ", ""]],
-      "20:4": [["λείπουσαυ", "λείπουσαν"], ["προσαναπληρῶσαωσιν", "προσαναπληρώσωσιν"]],
-      "20:8": [["δι᾿ οὖ", "δι᾿ οὗ"]],
-      "20:11": [["ἠτήσαντο", "ᾐτήσαντο"]],
-      "20:14": [["ξενους", "ξένους"]]
+      "15:6": [["ποθοῦυτες", "ποθοῦντες"]],
+      "15:7": [["ἕκαστου·", "ἑκάστου·"], ["γῆν θλίων ἐπίμοχθον", "γῆν θλίβων ἐπίμοχθον"], ["ἡμῶν ἑκάστου", "ἡμῶν ἕκαστον"]],
+      "15:10": [["σ ποδὸς", "σκιὰ ποδὸς"], ["σκιὰ ποδὸς ἡ", "σποδὸς ἡ"]],
+      "15:11": [["ἐνεργοῖσαν", "ἐνεργοῦσαν"]],
+      "15:15": [["οδτε", "οὔτε"], ["οὔτε ὤτα", "οὔτε ὦτα"], ["ὄρασιν", "ὅρασιν"], ["θεούς, οἶς", "θεούς, οἷς"]],
+      "15:16": [["δεδανισμένος", "δεδανεισμένος"]],
+      "15:19": [["κοίτὴν", "κοίτην"], ["εὐλογίαν οὐ", "εὐλογίαν αὐτοῦ"], ["ἔπαινον κοίτην", "ἔπαινον καὶ τὴν"]],
+      "16:4": [["τυραννοῦσ", "τυραννοῦσι"], ["ἐβασανίζο", "ἐβασανίζοντο"]],
+      "16:6": [["ἐντολῆς νόμου", "ἐντολῆς νόμου σου."], ["ἐταράχθησαν, σου. σύμβολον", "ἐταράχθησαν, σύμβολον"]],
+      "16:11": [["γέναωνται", "γένωνται"], ["διεσώζοντο, ἴνα", "διεσώζοντο, ἵνα"]],
+      "16:12": [["οὕτε βοτάνη", "οὔτε βοτάνη"], ["οὕτε μάλαγμα", "οὔτε μάλαγμα"]],
+      "16:13": [["πύλας ᾄδου", "πύλας ᾅδου"]],
+      "16:18": [["φλόξ, ἴνα", "φλόξ, ἵνα"]],
+      "16:19": [["φλέγει. ἴνα", "φλέγει. ἵνα"]],
+      "16:22": [["χαλάζρῃ", "χαλάζῃ"]],
+      "16:23": [["δυνάμεαως", "δυνάμεως"], ["δʼ, ἴνα", "δʼ, ἵνα"]],
+      "16:24": [["σἐ", "σὲ"]],
+      "16:25": [["τἰς πάντα", "τὰ πάντα"], ["δαωρεᾷ", "δωρεᾷ"], ["θέλησιαυ·", "θέλησιν·"], ["τότε τὰ", "τότε εἰς"]],
+      "16:26": [["ἴνα", "ἵνα"]],
+      "16:28": [["Μπως", "Ὅπως"], ["ἐπʼ εὐχαριστίαν καὶ", "ἐπʼ εὐχαριστίαν σου καὶ"], ["γνωστὸν ἧν", "γνωστὸν ἦν"]],
+      "16:29": [["ὕδαωρ", "ὕδωρ"]],
+      "17:2": [["καταδυναστεύεια", "καταδυναστεύειν"], ["ἕκειντο.", "ἔκειντο."]],
+      "17:6": [["ἡγοῦυτο", "ἡγοῦντο"], ["χείραω", "χείρω"]],
+      "17:11": [["καταδικ", "καταδικαζομένη"]],
+      "17:13": [["βά- σανον", "βάσανον"]],
+      "17:14": [["ἀδυνάτου ἄδου", "ἀδυνάτου ᾅδου"]],
+      "17:17": [["γεαοργὸς", "γεωργὸς"], ["τις ἡ ποιμὴν", "τις ἢ ποιμὴν"]],
+      "17:18": [["πορευομένου βία,", "πορευομένου βίᾳ,"], ["συρίζον, ἡ", "συρίζον, ἢ"]],
+      "17:19": [["πετρῶυ,", "πετρῶν,"], ["σκιρτώνταον", "σκιρτώντων"], ["ἀθεώρητος, ἡ", "ἀθεώρητος, ἢ"], ["πετρῶν, ἡ", "πετρῶν, ἢ"]],
+      "18:5": [["ἑυὸς", "ἑνὸς"]],
+      "18:6": [["εἰδότες οἶς", "εἰδότες οἷς"]],
+      "18:8": [["ὧς", "ὡς"], ["ἐτιμωρήσαω", "ἐτιμωρήσω"]],
+      "18:12": [["διε- φθάρη.", "διεφθάρη."], ["ἐν ἐνὶ", "ἐν ἑνὶ"]],
+      "18:16": [["ἐπλήραοσεν", "ἐπλήρωσεν"]],
+      "18:18": [["ἀλλαχῇ ῥιμφεὶς ἡμίθνητος", "ἀλλαχῇ ῥιφεὶς ἡμίθνητος"]],
+      "18:22": [["ὅπλων ἐνερἀλλὰ λόγῳ", "ὅπλων ἐνεργείᾳ, ἀλλὰ λόγῳ"]],
+      "18:24": [["24 ", ""]],
+      "19:4": [["λείπουσαυ", "λείπουσαν"], ["προσαναπληρῶσαωσιν", "προσαναπληρώσωσιν"]],
+      "19:8": [["δι᾿ οὖ", "δι᾿ οὗ"]],
+      "19:11": [["ἠτήσαντο", "ᾐτήσαντο"]],
+      "19:14": [["ξενους", "ξένους"]]
     }
   },
   "034": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: first 3 word(s) of 49:7 moved back, first 1 word(s) of 45:13 moved back, first 3 word(s) of 44:12 moved back, 18 split from 30:17, 17 split from 29:16, first 4 word(s) of 23:8 moved back, last 1 word(s) of 22:21 moved on, last 1 word(s) of 21:22 moved on, last 1 word(s) of 16:29 moved on, last 1 word(s) of 14:6 moved on, 13 split from 1:12, 1:7 renamed 8, first 1 word(s) of 1:9 moved back, 3:25 renamed 24, last 2 word(s) of 18:29 moved on, last 2 word(s) of 23:6 moved on, last 2 word(s) of 23:27 moved on, last 2 word(s) of 29:28 moved on, last 2 word(s) of 30:15 moved on, last 2 word(s) of 43:33 moved on, last 4 word(s) of 50:29 moved on, 40:31 renamed 30."],
     "corrections": {
       "51:2": [["τῶν παρεστηκότων", "τῶν παρεστηκότων ἐγένου βοηθός,"]],
       "51:29": [["αὐτοῦ. καὶ", "αὐτοῦ, καὶ"]],
@@ -10304,6 +10323,7 @@
     }
   },
   "036": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: last 1 word(s) of 4:10 moved on."],
     "corrections": {
       "13:2": [["ἀνθρώπους. μόσχοι", "ἀνθρώπους, μόσχοι"]],
       "9:13": [["αὐτῶν. καὶ", "αὐτῶν, καὶ"]],
@@ -10647,7 +10667,7 @@
   },
   "044": {
     "opening": {"source": "ΑΟΓΟΣ", "display": "Λόγος"},
-    "notes": ["Running text and alternate verse numbers checked against Swete III, pp. 64–69."],
+    "notes": ["Running text and alternate verse numbers checked against Swete III, pp. 64–69.", "Verse labels set from the print (Wong agrees); no word changed: 13 split from 3:12."],
     "corrections": {
       "2:9": [["ἃλωνος", "ἅλωνος"]],
       "3:1": [["Aὕτη ἡ πόλις ἡ φαυλίστρια, ἡ κατοικοῦσα ἐπ᾿ ἐλπίδι, ἡ λέγουσα ἐν καρδίᾳ αὐτῆς Ἐγὼ εἰμι, καὶ οὐκ ἔστιν μετʼ ἐμὲ ἔτι. πῶς ἐγενήθη εἰς ἀφανισμόν, νομὴ θηρίων· πᾶς ὁ διαπορευόμενος (1)", "Αὕτη ἡ πόλις ἡ φαυλίστρια, ἡ κατοικοῦσα ἐπ᾿ ἐλπίδι, ἡ λέγουσα ἐν καρδίᾳ αὐτῆς Ἐγὼ εἰμι, καὶ οὐκ ἔστιν μετʼ ἐμὲ ἔτι. πῶς ἐγενήθη εἰς ἀφανισμόν, νομὴ θηρίων· πᾶς ὁ διαπορευόμενος"], ["Ἐγὼ", "Ἐγώ"]],
@@ -10687,6 +10707,7 @@
     }
   },
   "046": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 12 split from 12:11, 11:18 renamed 17."],
     "corrections": {
       "9:6": [["Ἀζώτῳ. καὶ", "Ἀζώτῳ, καὶ"]],
       "7:3": [["ἁγίασμα. καθότι", "ἁγίασμα, καθότι"]],
@@ -10845,6 +10866,7 @@
     }
   },
   "048": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 22 split from 65:20, 21 split from 65:20, 3 split from 52:2, 13 split from 49:12, 8 split from 47:7, 19 split from 43:18, 15 split from 37:14, 11 split from 37:10, 4 split from 35:3, 25 split from 22:23, 24 split from 22:23, 20 split from 13:19, 10 split from 9:9, 38:16 renamed 17, 38:15 renamed 16, last 4 word(s) of 21:10 moved on, last 8 word(s) of 30:5 moved on."],
     "corrections": {
       "3:14": [["πτωχοῦ?? ", "πτωχοῦ "]],
       "1:1": [["Ἐζεκίου", "Ἑζεκίου"], ["ἣν εἶδευ", "ἣν εἶδεν"]],
@@ -11060,7 +11082,7 @@
       "30:1": [["ἀμαρτὰςς", "ἁμαρτίας"], ["Οὐαὶ τέκνα ", "Οὐαὶ "]],
       "30:4": [["Γάνει ἀργηγοὶ", "Τάνει ἀρχηγοὶ"]],
       "30:5": [["ὼφελήσει", "ὠφελήσει"], ["λαὸν ὧς", "λαὸν ὃς"]],
-      "30:6": [["ἀσ πίδες", "ἀσπίδες"]],
+      "30:6": [["ἀσ πίδες", "ἀσπίδες"], ["Ἡ δρασις", "Ἡ ὅρασις"], ["ἐν τῆ ἐρήμῳ", "ἐν τῇ ἐρήμῳ"]],
       "30:7": [["ματαια", "μάταια"], ["ὡφελήσουσιν", "ὠφελήσουσιν"]],
       "30:8": [["ταῦτα καρῷ", "ταῦτα καιρῷ"]],
       "30:9": [["ψευδεῖς οἴ", "ψευδεῖς οἳ"]],
@@ -11216,7 +11238,7 @@
   },
   "049": {
     "opening": {"source": "ΤΟ", "display": "Τὸ"},
-    "notes": ["Swete III, pp. 232–233 and 244–245. Keep the alphabetic verse suffixes as labels."],
+    "notes": ["Swete III, pp. 232–233 and 244–245. Keep the alphabetic verse suffixes as labels.", "Verse labels set from the print (Wong agrees); no word changed: 9 split from 52:8, 7 split from 26:6, 6 split from 2:5, last 3 word(s) of 23:6 moved on."],
     "corrections": {
       "36:6": [["καὶ|", "καὶ"]],
       "48:15": [["ἀνθρώποις. καὶ", "ἀνθρώποις, καὶ"]],
@@ -11668,6 +11690,7 @@
   },
   "051": {
     "opening": {"source": "Ἄλεφ.Πῶς", "display": "Ἄλεφ. Πῶς"},
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: first 7 word(s) of 3:46 moved back."],
     "corrections": {
       "4:19": [["Κὼφ.Ἤγγικεν", "Κὼφ. Ἤγγικεν"]],
       "4:17": [["Φή.Ἔτι", "Φή. Ἔτι"]],
@@ -11741,7 +11764,7 @@
       "3:40": [["Nούν", "Νούν"], ["Νούν.Ἐξηρευνήθη", "Νούν. Ἐξηρευνήθη"]],
       "3:41": [["Γψηλὸν", "Ὑψηλὸν"]],
       "3:44": [["εἰνεκεν", "εἵνεκεν"]],
-      "3:45": [["ἀπαωσθῆναι", "ἀπωσθῆναι"]],
+      "3:45": [["ἀπαωσθῆναι", "ἀπωσθῆναι"], ["Ἕθηκας", "Ἔθηκας"]],
       "3:46": [["Ἄιν.Ἕθηκας ἡμᾶς ἐν μέσῳ τῶν λαῶν, ⁴⁶ ", "Ἄιν. Ἕθηκας ἡμᾶς ἐν μέσῳ τῶν λαῶν, "]],
       "3:49": [["εἰνιι", "εἶναι"], ["ἕκνηψιν", "ἔκνηψιν"], ["Φή.Ὁ", "Φή. Ὁ"]],
       "3:50": [["ἔως οὗ", "ἕως οὗ"]],
@@ -11835,6 +11858,7 @@
     }
   },
   "053": {
+    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 3 split from 23:2, 10 split from 7:9, 42:5 joined to the verse before, 42:4 renamed 5, 4 split from 42:3, 2 split from 8:1."],
     "corrections": {
       "47:5": [["ἐξύβριζεν. χειμάρρου", "ἐξύβριζεν, χειμάρρου"]],
       "45:11": [["γόμορ. πρὸς", "γόμορ, πρὸς"]],
