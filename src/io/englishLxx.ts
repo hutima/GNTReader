@@ -64,6 +64,8 @@ const FileSchema = z.object({
     label: z.string(),
     /** [verse label, text, heading] */
     verses: z.array(z.tuple([z.string(), z.string()]).rest(z.string())).optional(),
+    /** Zero-based English word offset, indent and stanza gap from WEB USFM. */
+    lines: z.record(z.array(z.tuple([z.number().int().nonnegative(), z.number().int(), z.boolean()]))).optional(),
     /** Machine translation: [verse label, reverse interlinear phrases]; the phrases in order are the text. */
     pairs: z.array(z.tuple([z.string(), z.array(PairSchema)])).optional(),
   })),
@@ -93,7 +95,12 @@ export async function loadEnglishLxxChapter(book: EnglishLxxBook, chapter: numbe
   const verses = (data.verses ?? (data.pairs ?? []).map(([label, pairs]): [string, string] =>
     [label, pairs.map(([english]) => english).filter(Boolean).join(' ')])).map(([label, text, heading = '']): ReadingVerse => {
     const ref = `${book.name} ${data.label ? `${data.label}:` : ''}${label}`;
-    return { ...identity, id: `${ENGLISH_LXX_SOURCE}:${ref}`, ref, verse: parseInt(label, 10), tokens: [], editionText: { label, text, heading } };
+    const starts = data.lines?.[label];
+    const words = text.split(' ');
+    const lines = starts?.map(([at, indent, gap], i) => ({
+      text: words.slice(at, starts[i + 1]?.[0]).join(' '), indent, gap,
+    }));
+    return { ...identity, id: `${ENGLISH_LXX_SOURCE}:${ref}`, ref, verse: parseInt(label, 10), tokens: [], editionText: { label, text, heading, lines, gapBefore: lines?.[0]?.gap } };
   });
   return { ...identity, sourceId: ENGLISH_LXX_SOURCE, chapterLabel: data.label, verses };
 }

@@ -20,24 +20,64 @@ STOP = set('the a an of to and in for it is be he she his her him they them thei
 OUT = Path('public/english-lxx')
 
 
-def usfm(code):
+def usfm(code, marks=None):
     """{(chapter, label): (text, heading)} in order; notes and cross references are left out."""
     src = open(glob.glob(f'.generate-cache/webu/usfm/*-{code}engwebu.usfm')[0], encoding='utf-8').read()
     # One note stands between two words without a space.
     src = re.sub(r'(\w?)\\(f|x|fe)\s.*?\\\2\*(\w?)', lambda m: f"{m[1]}{' ' if m[1] and m[3] else ''}{m[3]}", src, flags=re.S)
     out, ch, label, head = collections.OrderedDict(), 0, None, []
+    pending, gap = None, False
     for m in re.finditer(r'\\(\+?[a-z]+\d?)(\*|[ \n]?)([^\\]*)', src):
         tag, end, text = m[1].lstrip('+'), m[2] == '*', m[3]
-        if tag == 'c': ch, label = int(text.split()[0]), None; continue
+        if tag == 'c':
+            ch, label, pending, gap = int(text.split()[0]), None, None, False
+            continue
+        if tag == 'b': gap = True
+        if tag in ('q1', 'q2', 'q3'): pending = int(tag[1])
+        if tag in ('p', 'm', 'pi1'): pending = 0
         if tag == 'v':
             label, _, text = text.partition(' '); out[ch, label.strip()] = ['', ' '.join(head)]; head = []
         elif tag in ('s', 's1', 's2', 'd', 'sp', 'qa') and not end: head.append(text.strip()); label_open = False; continue
         elif tag in ('id', 'h', 'toc1', 'toc2', 'toc3', 'mt1', 'mt2', 'mt3', 'ip', 'ide', 'rem', 'cl', 'cp', 'cd', 'is', 'is1', 'r'): continue
         if tag == 'w': text = text.split('|')[0]
+        if label is not None and text.strip() and (pending is not None or gap):
+            if marks is not None:
+                key = (ch, label.strip())
+                marks.setdefault(key, []).append((out[key][0], pending or 0, gap))
+            pending, gap = None, False
         if label is not None: out[ch, label.strip()][0] += (' ' if not end and tag not in ('w', 'wj', 'nd', 'add', 'bk', 'qs', 'it', 'tl') else '') + text
     clean = lambda s: re.sub(r'\s+([,.;:!?’”])', r'\1', re.sub(r'([“‘])\s+', r'\1', re.sub(r'\s+', ' ', s))).strip()
+    if marks is not None:
+        for key, starts in marks.items():
+            marks[key] = [(len(clean(prefix).split()), indent, gap) for prefix, indent, gap in starts]
     assert len(out) == len(re.findall(r'\\v ', src)), code
     return collections.OrderedDict((k, (clean(t), clean(h))) for k, (t, h) in out.items() if clean(t))
+
+
+def web_lines(work, chapters):
+    """Carry USFM line starts through verse renumbering by counting words in the unchanged English."""
+    source, starts = [], {}
+    for code, selected in WEB.get(work, [('PS2', None)]):
+        marks = {}
+        for key, (text, _) in usfm(code, marks).items():
+            if selected is not None and key[0] not in selected: continue
+            for offset, indent, gap in marks.get(key, []):
+                if indent or gap or offset:
+                    starts[len(source) + offset] = (indent, gap)
+            source.extend(text.split())
+    pos = 0
+    for chapter in chapters:
+        layout = {}
+        for v, text, *_ in chapter['verses']:
+            words = text.split()
+            assert source[pos:pos + len(words)] == words, (work, chapter['label'], v)
+            lines = [[i, *starts[pos + i]] for i in range(len(words)) if pos + i in starts]
+            if lines:
+                if lines[0][0]: lines.insert(0, [0, 0, False])
+                layout[v] = lines
+            pos += len(words)
+        if layout: chapter['lines'] = layout
+    assert pos == len(source), work
 
 
 def swete(work):
@@ -226,6 +266,7 @@ elif __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
     for work in [*WEB, *MACHINE, '151']:
         data = psalm151() if work == '151' else machine(work) if work in MACHINE else web(work)
+        if work not in MACHINE: web_lines(work, data['chapters'])
         data = {'version': 1, 'source': 'machine' if work in MACHINE else 'web', **data}
         (OUT / f'{work}.json').write_text(json.dumps(data, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
         print(work, data['source'], sum(len(c.get('verses') or c['pairs']) for c in data['chapters']), 'verses', 'linked' if 'pairs' in data['chapters'][0] else '', (OUT / f'{work}.json').stat().st_size // 1024, 'KB')

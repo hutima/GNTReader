@@ -61,6 +61,17 @@ describe('English for the Greek only books', () => {
     expect(sirach.chapters['38']!['34']).toContainEqual(['meditates', 'διανοουμένου', 19]);
   });
 
+  it('keeps WEB lines and stanza gaps without changing the English wording', async () => {
+    const song = await loadEnglishLxxChapter(book(1027), 1);
+    expect(song.verses[0]!.editionText!.lines?.map(l => l.indent)).toEqual([1, 2, 2]);
+    const sirach = await loadEnglishLxxChapter(book(1034), 1);
+    expect(sirach.verses.some(v => v.editionText!.gapBefore)).toBe(true);
+    for (const v of [...song.verses, ...sirach.verses]) {
+      const { lines, text } = v.editionText!;
+      if (lines) expect(lines.map(l => l.text).join(' ')).toBe(text);
+    }
+  });
+
   it('warns while a machine translation is open, and only then', async () => {
     useAppStore.setState({ testament: 'ot', edition: 'bsb', bookNum: 1058, chapter: 1, visibleChapter: 1, tutorialOpen: false });
     render(<App />);

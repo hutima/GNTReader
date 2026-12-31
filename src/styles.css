@@ -376,6 +376,9 @@ button {
 .poetry-line-2 {
   --poetry-indent: 1.5em;
 }
+.poetry-line-3 {
+  --poetry-indent: 2.25em;
+}
 @media (width < 768px) {
   .poetry-line {
     position: relative;

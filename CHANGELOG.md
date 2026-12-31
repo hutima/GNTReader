@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The World English Bible books retain the publisher’s poetry lines, indents and stanza gaps in both English views.
+
 - English BSB chapters keep their poetry lines, indentation, stanza breaks and psalm titles in Original and Gloss views. Previously saved chapters are parsed again.
 
 - In 1 Maccabees and Sirach, English phrases now follow their Greek across 14 verse and chapter boundaries. Sirach 7:16–17 links “Remember” and “Humble” to their own verbs. The English wording is unchanged.
