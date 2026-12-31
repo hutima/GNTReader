@@ -6,7 +6,7 @@ One row per configuration axis. Precedence: built-in < config file < env var
 | Name | Type | Default | Allowed | Status | Validated | Owner | Last verified |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `base` (vite) | build const | `./` | `./` only (GitHub Pages subpath) | active | invariant test (no absolute-root URLs in dist) | app | 2026-07-06 |
-| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v57` | `corpus-vN` | active | static check test | app | Bumped when cached data changes shape or URL scheme; v57: reviewed syntax tags in six LXX books |
+| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v58` | `corpus-vN` | active | static check test | app | Bumped when cached data changes shape or URL scheme; v58: syntax tags of articles before participles in the LXX |
 | LXX normalized cache | `LXX_CACHE_SOURCE` in `src/io/lxxBooks.ts` | `first1kgreek-swete-tei-v2` | versioned source ID | active | integration | app | The per-work version is suffixed with `LXX_TOKENIZATION_REVISION` (`lxx-syntax-2`). Vite hashes the XML, morphology and syntax per book. The combined version goes into download URLs and the IndexedDB assetVersion field. Missing or mismatched stamps are fallback-only. See FL-009. |
 | `DB_NAME` / `DB_VERSION` | idb consts (`src/persistence/db.ts`) | `gnt-reader` / 2 | bump version with schema change (v2 added token `syntax`) | active | unit test | app | 2026-07-06 |
 | Display mode | localStorage `gr:displayMode` | `both` | `original` \| `gloss` \| `both` | active | zod parse w/ fallback | ui | 2026-07-19 |
