@@ -21,5 +21,9 @@
   {"ref": "7:21", "index": 18, "word": "μεχωνώθ", "annotation": ["μεχωνώθ", "indeclinable", "noun"], "note": "Temple stands, unchanged across cases and numbers."},
   {"ref": "7:29", "index": 11, "word": "μεχωνώθ", "annotation": ["μεχωνώθ", "indeclinable", "noun"], "note": "Temple stands, unchanged across cases and numbers."},
   {"ref": "22:17", "index": 9, "word": "διεσπαρμένους", "annotation": ["διασπείρω", "perf ptc mid/pass masc acc pl", "participle"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
-  {"ref": "22:24", "index": 3, "word": "Σεδεκιοὺ", "annotation": ["Σεδεκίας", "indeclinable", "propernoun"], "note": "The -ού form is the subject with υἱός."}
+  {"ref": "22:24", "index": 3, "word": "Σεδεκιοὺ", "annotation": ["Σεδεκίας", "indeclinable", "propernoun"], "note": "The -ού form is the subject with υἱός."},
+  {"ref": "5:9", "index": 34, "word": "θέλημά", "annotation": ["θέλημα", "neut acc sg", "noun"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
+  {"ref": "5:9", "index": 35, "word": "μου", "annotation": ["ἐγώ", "1st gen sg", "pronoun"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
+  {"ref": "12:24l", "index": 13, "word": "Ἵνα", "annotation": ["ἵνα", "", "conjunction"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
+  {"ref": "12:24l", "index": 17, "word": "ἄρτους", "annotation": ["ἄρτος", "masc acc pl", "noun"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."}
 ]

@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Six suspect words in Swete's Greek Old Testament are corrected to the best guess: Judges 3:31 ἄνδρας, Judges 9:33 ἂν εὕρῃ, 3 Kingdoms 5:9 θέλημά μου, 3 Kingdoms 12:24l Ἵνα and ἄρτους, and Ezekiel 16:30 πόρνης. These are conjectures approved by the user, not readings confirmed by a second transcription.
+
 - 183 sentences of the Greek Old Testament, mostly in 1 and 2 Chronicles, 1 and 2 Esdras and 2 and 3 Maccabees, have corrected syntax tags and diagrams, reviewed by a model. In a further 154 sentences, mostly in Deuteronomy, Numbers and Joshua, an article before a participle now has the role of its phrase ("the one who…" as subject or object) and no longer counts as part of the verb; 24 doubtful articles are left as they were.
 
 - Eight scan errors in Swete's Greek Old Testament are repaired after checking Wong's transcription: Genesis 38:1, Exodus 6:28 and 27:20, 2 Esdras 17:35, Esther 8:22a, 4 Maccabees 16:11, Susanna 1:5 and Daniel (Old Greek) 11:2, with their grammar and syntax. In the English of 1 Maccabees 9:12 one word link is corrected.

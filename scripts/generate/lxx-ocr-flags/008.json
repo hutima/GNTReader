@@ -36,15 +36,6 @@
     "batchId": "008_b0000"
   },
   {
-    "sentenceId": 141,
-    "chapterLabel": "3",
-    "w": 14,
-    "surface": "ἄυδρας",
-    "suggest": "ἄνδρας",
-    "note": "u/n confusion",
-    "batchId": "008_b0001"
-  },
-  {
     "sentenceId": 184,
     "chapterLabel": "5",
     "w": 3,
@@ -88,15 +79,6 @@
     "suggest": "σύγκρισιν",
     "note": "Nasal assimilation before κ in σύγκρισις.",
     "batchId": "008_b0002"
-  },
-  {
-    "sentenceId": 433,
-    "chapterLabel": "9",
-    "w": 32,
-    "surface": "ἂνεὕρῃ",
-    "suggest": "ἂν εὕρῃ",
-    "note": "two words merged",
-    "batchId": "008_b0003"
   },
   {
     "sentenceId": 476,

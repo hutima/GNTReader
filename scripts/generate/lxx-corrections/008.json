@@ -48,5 +48,8 @@
   {"ref": "19:8", "index": 23, "word": "στράτευσον", "annotation": ["στρατεύω", "aor imperat act 2nd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "19:26", "index": 23, "word": "διαφῶσαι", "annotation": ["διαφαύσκω", "aor inf act", "infinitive"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "20:6", "index": 19, "word": "ζέμα", "annotation": ["ζέμα", "indeclinable", "noun"], "note": "Transliterated offense paired with ἀπόπτωμα."},
-  {"ref": "20:48", "index": 25, "word": "εὑρισκομένου", "annotation": ["εὑρίσκω", "pres ptc mid/pass masc/neut gen sg", "participle"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
+  {"ref": "20:48", "index": 25, "word": "εὑρισκομένου", "annotation": ["εὑρίσκω", "pres ptc mid/pass masc/neut gen sg", "participle"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "3:31", "index": 14, "word": "ἄνδρας", "annotation": ["ἀνήρ", "masc acc pl", "noun"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
+  {"ref": "9:33", "index": 32, "word": "ἂν", "annotation": ["ἄν", "", "particle"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
+  {"ref": "9:33", "index": 33, "word": "εὕρῃ", "annotation": ["εὑρίσκω", "aor subj act 3rd sg", "verb"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."}
 ]
