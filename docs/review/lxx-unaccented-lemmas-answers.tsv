@@ -1,0 +1,38 @@
+lemma	pos	action	new_lemma	new_pos	reason
+εἰς	preposition	keep			Proclitic preposition. The accent in εἴς τι is supplied by the enclitic.
+τις	pronoun	keep			Indefinite pronoun. Even τίς in 002 21:12 takes its accent from following τινα.
+Εζεκιας	propernoun	split			Ἑζεκίας names the son of Ahaz in 014 18:1 and the son of Shallum in 016 28:12.
+Ανανιας	propernoun	split			018 17:2 distinguishes Ἀνανίας the brother from Ἁνανίας the citadel commander. The latter spelling also names multiple men.
+Ζαρα	propernoun	split			Ζάρα is Jobad’s father in 001 36:33, Judah’s son in 015 2:4 and a Simeonite in 004 26:13.
+Σουσα	propernoun	fix	Σοῦσα	propernoun	The city in Esther has plural forms Σούσοις and Σούσων. The repository uses Σοῦσα.
+Θαμαρ	propernoun	split			Θαμάρ is Judah’s daughter-in-law in 001 38:11 and part of place names in 001 14:7 and 008 20:33.
+Ιωαννης	propernoun	split			Ἰωάννης names Mattathias’s father in 023 2:1, Eupolemus’s father in 023 8:17 and Simon’s son in 023 13:53.
+ποτε	particle	keep			Indefinite ποτε takes a contextual grave in ποτὲ μέν and after ὅσοι.
+Λευι	propernoun	fix	Λευί	propernoun	Jacob’s son is named Λευί in 001 29:34.
+πως	particle	keep			Enclitic in εἴ πως and μή πως.
+Ιαρεδ	propernoun	split			Ἰάρεδ is the patriarch in 001 5:15 and the father of Gedor in 015 4:18.
+Ραγαυ	propernoun	split			Ῥαγαύ is a patriarch in 001 11:18 and a geographical name in 020 1:5 and 1:15.
+Βοσορ	propernoun	split			Βοσόρ names a stream in 011 30:9, a city in 023 5:28 and an Edomite location in 048 63:1.
+Βακχιδης	propernoun	fix	Βακχίδης	propernoun	Nominative Βακχίδης in 023 9:25 confirms the accent of Βακχίδην.
+τοι	particle	keep			Enclitic after γε throughout 026.
+Σαλα	propernoun	fix	Σάλα	propernoun	The father of Eber is consistently Σάλα in 001 10:24 and 11:13–15.
+Βαλακ	propernoun	split			Βάλακ is the city also called Σήγωρ in 001 14:2 and the Edomite king in 001 36:32.
+ιδ᾽	numeral	keep			Alphabetic numeral for fourteen.
+ποτε	adverb	fix	πότε	adverb	All six adverbs introduce direct or indirect questions of time.
+Δησων	propernoun	split			Δήσων is listed among Seir’s sons in 001 36:20–21 and among Ana’s children in 36:25.
+Μολοχ	propernoun	fix	Μόλοχ	propernoun	All three passages give Μόλοχ with initial stress.
+Γαβαηλος	propernoun	fix	Γαβαήλος	propernoun	The dative Γαβαήλῳ matches the repository’s inflected name for the deposit holder.
+Ἀβουβος	propernoun	fix	Ἀβοῦβος	propernoun	Both genitives read Ἀβούβου. The nominative accent is inferred from the long penult.
+Σαλωμων	propernoun	fix	Σαλωμών	propernoun	Both genitives Σαλωμῶντος refer to David’s son, elsewhere Σαλωμών.
+Γαβαηλ	propernoun	fix	Γαβαήλ	propernoun	The deposit holder is named ὁ Γαβαήλ in 022 10:2.
+Σαυη	propernoun	fix	Σαύη	propernoun	Accusative Σαύην in 001 14:17 has initial stress on the valley name.
+ἐξαρσις	noun	fix	ἔξαρσις	noun	Dative ἐξάρσει matches the repository’s recessively accented noun.
+Αὐν	propernoun	fix	Αὔν	propernoun	The grave of Αὒν before υἱός returns to an acute in isolation.
+ια᾽	numeral	keep			Alphabetic numeral for eleven.
+ἐξολεθρευμα	noun	fix	ἐξολέθρευμα	noun	Genitive ἐξολεθρεύματος moves the recessive accent one syllable forward.
+Ασαιας	propernoun	fix	Ἀσαίας	propernoun	Dative Ἀσαίᾳ agrees with the repository’s Ἀσαίας.
+Αδαμ	propernoun	fix	Ἀδάμ	propernoun	The genealogy starts with Adam, elsewhere Ἀδάμ.
+Δημητριος	propernoun	fix	Δημήτριος	propernoun	Genitive Δημητρίου belongs to the same king as Δημήτριος.
+Αντιοχος	propernoun	fix	Ἀντίοχος	propernoun	Accusative Ἀντίοχον preserves the nominative accent.
+Νινευητης	propernoun	fix	Νινευήτης	propernoun	Νινευητῶν is the genitive plural of the ethnic name, retaining η in the stem.
+ξβ᾽	numeral	keep			Alphabetic numeral for sixty-two.
