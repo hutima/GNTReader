@@ -199,3 +199,97 @@ work	ref	index	word	lemma	parsing	pos	confidence	note
 034	15:15	7	ποίησαι	ποιέω	aor imperat mid 2nd sg	verb	medium	Accent favors middle imperative over active infinitive ποιῆσαι.
 034	16:17	18	μνησθῶ	μιμνήσκω	aor subj pass 1st sg	verb	high	
 034	27:3	6	κρατήσῃ	κρατέω	aor subj act 3rd sg	verb	high	
+034	27:22	7	αὑτὸν	ἑαυτοῦ	masc acc sg	pronoun	high	
+034	29:16	2	ἐγγύου	ἔγγυος	masc gen sg	noun	high	The guarantor owns the goods.
+034	29:16	3	ἀνατρέψει	ἀνατρέπω	fut ind act 3rd sg	verb	high	
+034	29:17	2	ἀχάριστος	ἀχάριστος	masc nom sg	noun	high	Substantival subject of ἐγκαταλείψει.
+034	29:17	6	ῥυσάμενον	ῥύομαι	aor ptc mid masc acc sg	participle	high	Object of ἐγκαταλείψει, the person who rescued him.
+034	30:4	6	ὣς	ὥς		adverb	high	
+034	33:6	6	μῶκος	μωκός	masc nom sg	adjective	medium	Qualifies φίλος, with variant accent.
+034	44:11	12	διαθήκαις	διαθήκη	fem dat pl	noun	high	
+034	45:4	4	πρᾳύτητι	πραΰτης	fem dat sg	noun	high	
+034	45:23	17	αὑτὸν	ἑαυτοῦ	masc acc sg	pronoun	high	
+034	50:22	9	πάντη	πάντη		adverb	high	
+035	12:4	7	ψιθυροῖς	ψίθυρος	neut dat pl	adjective	high	Agrees with χείλεσι.
+037	4:11	9	Γόμορρα	Γόμορρα	neut acc pl	propernoun	medium	Object with Σόδομα, plural in -α.
+037	4:11	19	ὣς	ὥς		adverb	high	
+048	1:9	15	Γόμορρα	Γόμορρα	fem nom sg	propernoun	medium	Repository also has feminine Γομόρρας. Neuter plural is possible beside Σόδομα.
+048	11:5	10	εἱλημένος	εἱλέω	perf ptc pass masc nom sg	participle	high	Parallel to ἐζωσμένος.
+048	12:4	20	μιμνήσκεσθε	μιμνήσκω	pres imperat mid/pass 2nd pl	verb	high	Continues the command ἀναγγείλατε.
+048	17:11	19	κληρώσῃ	κληρόω	aor subj mid 2nd sg	verb	medium	ᾗ ἂν requires subjunctive, with the addressee of σπείρῃς.
+048	17:11	24	κληρώσῃ	κληρόω	fut ind mid 2nd sg	verb	medium	Resumes the prediction to the addressee of τοῖς υἱοῖς σου.
+048	19:18	20	ἀσεδέκ	Ἀσεδέκ	indeclinable	propernoun	high	City designation introduced by πόλις.
+048	57:10	16	κατεδεήθης	καταδέω	aor ind pass 2nd sg	verb	medium	Deponent sense with μου, expressing need.
+049	6:15	6	ὣς	ὥς		adverb	high	
+049	23:14	37	Γόμορρα	Γόμορρα	fem nom sg	propernoun	medium	Repository also has feminine Γομόρρας. Neuter plural is possible beside Σόδομα.
+051	1:1	23	Ἄλεφ	Ἄλεφ	indeclinable	propernoun	high	
+051	1:2	1	Βήθ	Βήθ	indeclinable	propernoun	high	
+051	1:6	1	Οὐαύ	Οὐαύ	indeclinable	propernoun	high	
+051	1:8	1	Ἥθ	Ἥθ	indeclinable	propernoun	high	
+051	1:9	1	Τήθ	Τήθ	indeclinable	propernoun	high	
+051	1:10	1	Ἰώθ	Ἰώθ	indeclinable	propernoun	high	
+051	1:11	1	Χάφ	Χάφ	indeclinable	propernoun	high	
+051	1:13	1	Μήμ	Μήμ	indeclinable	propernoun	high	
+051	1:14	1	Νούν	Νούν	indeclinable	propernoun	high	Hebrew letter heading.
+051	1:15	1	Σάμχ	Σάμχ	indeclinable	propernoun	high	
+051	1:17	1	Φή	Φή	indeclinable	propernoun	high	
+051	1:19	1	Κώφ	Κώφ	indeclinable	propernoun	high	
+051	1:22	1	Θαύ	Θαύ	indeclinable	propernoun	high	
+051	2:1	1	Ἄλεφ	Ἄλεφ	indeclinable	propernoun	high	
+051	2:2	1	Βήθ	Βήθ	indeclinable	propernoun	high	
+051	2:6	1	Οὐαύ	Οὐαύ	indeclinable	propernoun	high	
+051	2:8	1	Ἥθ	Ἥθ	indeclinable	propernoun	high	
+051	2:9	1	Τήθ	Τήθ	indeclinable	propernoun	high	
+051	2:11	1	Χάφ	Χάφ	indeclinable	propernoun	high	
+051	2:12	1	Λάβδ	Λάβδ	indeclinable	propernoun	high	
+051	2:13	1	Μήμ	Μήμ	indeclinable	propernoun	high	
+051	2:14	1	Νούν	Νούν	indeclinable	propernoun	high	Hebrew letter heading.
+051	2:15	1	Σάμχ	Σάμχ	indeclinable	propernoun	high	
+051	2:17	1	Φή	Φή	indeclinable	propernoun	high	
+051	2:19	1	Κώφ	Κώφ	indeclinable	propernoun	high	
+051	2:22	1	Θαύ	Θαύ	indeclinable	propernoun	high	
+051	3:1	1	Ἄλεφ	Ἄλεφ	indeclinable	propernoun	high	
+051	3:19	1	Ζάι	Ζάι	indeclinable	propernoun	high	
+051	3:19	2	Ἐμνήσθην	μιμνήσκω	aor ind pass 1st sg	verb	high	
+051	3:25	1	Ἥθ	Ἥθ	indeclinable	propernoun	high	
+051	3:27	1	Τήθ	Τήθ	indeclinable	propernoun	high	
+051	3:32	1	Χάφ	Χάφ	indeclinable	propernoun	high	
+051	3:34	1	Λάβδ	Λάβδ	indeclinable	propernoun	high	
+051	3:39	1	Μήμ	Μήμ	indeclinable	propernoun	high	
+051	3:40	1	Νούν	Νούν	indeclinable	propernoun	high	Hebrew letter heading.
+051	3:43	1	Σάμχ	Σάμχ	indeclinable	propernoun	high	
+051	3:49	1	Φή	Φή	indeclinable	propernoun	high	
+051	3:55	1	Κὼφ	Κώφ	indeclinable	propernoun	high	
+051	3:65	1	Θαύ	Θαύ	indeclinable	propernoun	high	
+051	4:1	1	Ἄλεφ	Ἄλεφ	indeclinable	propernoun	high	
+051	4:6	1	Οὐαύ	Οὐαύ	indeclinable	propernoun	high	
+051	4:8	1	Ἥθ	Ἥθ	indeclinable	propernoun	high	
+051	4:9	1	Τήθ	Τήθ	indeclinable	propernoun	high	
+051	4:11	1	Χάφ	Χάφ	indeclinable	propernoun	high	
+051	4:12	1	Λάβδ	Λάβδ	indeclinable	propernoun	high	
+051	4:13	1	Μήμ	Μήμ	indeclinable	propernoun	high	
+051	4:14	1	Νούν	Νούν	indeclinable	propernoun	high	Hebrew letter heading.
+051	4:17	1	Φή	Φή	indeclinable	propernoun	high	
+051	4:19	1	Κὼφ	Κώφ	indeclinable	propernoun	high	
+051	4:22	1	Θαύ	Θαύ	indeclinable	propernoun	high	
+053	27:19	6	τροχίας				low	UNSURE: τροχίας as a masculine nominative noun alongside σίδηρος or an adjective modifying it.
+053	39:12	14	τέ	Τέ	indeclinable	propernoun	medium	Name after κληθήσεται. The apparatus records το τε with variants το γαι and το γε.
+053	41:3	11	αἲλ	αἴλ	indeclinable	noun	high	Doorpost measured after τὸ, as in 40:48.
+053	41:6	2	πλευρὰ	πλευρόν	neut nom/voc/acc pl	noun	high	Neuter plural followed by distributive πλευρὸν ἐπὶ πλευρόν.
+055	1:61	15	ψευδομάρτυρας	ψευδομάρτυς	masc acc pl	noun	high	
+056	3:55	8	χερουβίμ	Χερούβ	indeclinable	propernoun	high	Hebrew plural in -ίμ.
+056	4:34c	158	θεκέλ	Θεκέλ	indeclinable	propernoun	high	Quoted Aramaic inscription.
+056	4:34c	164	μανή	Μανή	indeclinable	propernoun	high	Quoted Aramaic inscription.
+056	4:34c	168	θεκέλ	Θεκέλ	indeclinable	propernoun	high	Quoted Aramaic inscription.
+057	4:19	20	κυρία	κυρία	fem nom sg	noun	high	Dominion, parallel to the preceding greatness.
+057	5:25	8	θεκέλ	Θεκέλ	indeclinable	propernoun	high	Quoted Aramaic inscription.
+057	5:26	6	μανή	Μανή	indeclinable	propernoun	high	Quoted Aramaic inscription.
+057	5:27	1	θεκέλ	Θεκέλ	indeclinable	propernoun	high	Quoted Aramaic inscription.
+057	6:26	40	κυρία	κυρία	fem nom sg	noun	high	Dominion, parallel to βασιλεία.
+057	9:1	8	Ἀσουήρου				low	UNSURE: masculine genitive singular, nominative accent Ἀσούηρος or Ἀσουῆρος.
+057	11:3	7	κυρίας	κυρία	fem gen sg	noun	high	Genitive of dominion, agreeing with πολλῆς.
+057	11:5	17	κυρίαν	κυρία	fem acc sg	noun	high	Cognate accusative with κυριεύσει.
+059	1:5	24	κυρίαν	κυρία	fem acc sg	noun	high	Dominion as object of ἔχοντα.
+059	1:37	3	Ἁμβακοὺμ	Ἁμβακούμ	indeclinable	propernoun	high	
+059	1:39	12	Ἁμβακοὺμ	Ἁμβακούμ	indeclinable	propernoun	high	
+022	11:5	2	Ἅννα	Ἅννα	fem nom sg	propernoun	high	
