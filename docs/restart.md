@@ -237,9 +237,9 @@ once the limit has reset (22:40 on 2026-12-30). Workers do not commit, push, swi
 
 | Item | Files | Status |
 |---|---|---|
-| A. Transliteration in the word panel | `src/ui/DetailPanel.tsx`, `src/io/transliterate.ts` (new), its tests, ADR-0001 amendment | started |
-| B. Full-screen book and chapter selector | `src/ui/BookPicker.tsx`, picker rules in `src/styles.css`, its tests | waiting for the reset |
-| C. Corrections saved in the LXX text files | `public/lxx/`, `src/io/lxx*.ts`, `scripts/generate/`, fingerprints, LXX tests | started (lead) |
+| A. Transliteration in the word panel | `src/ui/DetailPanel.tsx`, `src/io/transliterate.ts` (new), its tests, ADR-0001 amendment | not started |
+| B. Full-screen book and chapter selector | `src/ui/BookPicker.tsx`, picker rules in `src/styles.css`, its tests | not started |
+| C. Corrections saved in the LXX text files | `public/lxx/`, `src/io/lxx*.ts`, `scripts/generate/`, fingerprints, LXX tests | not started; lead does this one |
 
 ### Prompt A: transliteration
 
@@ -280,6 +280,19 @@ typography from src/io/lxxManifest.ts to the scanned XML on every load. Save the
 5. Remove the runtime corrections from src/io/lxx.ts, and update the generators, wave tools, their README and tests. Future fixes edit the XML directly.
 6. Rerun step 1. Every book must match exactly, or do not ship. Check that an installed older version updates cleanly and that saved chapters still open.
 ```
+
+Facts for item C, checked 2026-12-30:
+
+- **Remove the GitHub fallback.** `loadLxxBook` in `src/io/sources.ts` loads `public/lxx/<file>` first and falls back to the uncorrected First1KGreek scan. The manifest gives
+  55 of the 57 works a GitHub path (all but `030` and Tobit Sinaiticus), and `src/sw.ts` caches those URLs. Point every `swetePath` at `public/lxx/`.
+- **The generators read the scan, not `public/lxx/`.** They call `fetchPinned('swete', ...)`, cached in `.generate-cache/swete/`. The 55 files are byte-identical to
+  `public/lxx/` today, so after the change only `public/lxx/` may be read. `lxx-syntax-extract.ts`, `lxx-ocr-triage.ts` and `swete-export.ts` build the cache path themselves.
+- **Fingerprints hash the uncorrected verse text** (`lxxVerseFingerprint(text)`), so all of them change. `editionText.text` then equals what is displayed and `display` goes away.
+- **Order at runtime:** opening typography (first verse of chapter 1; also called in `VerseView.tsx`), then the correction pairs, one `replace` each, in order. 367 verses have a pair that
+  edits an earlier pair's result, so save the final text and never replay pairs. Restored verses and the relabels in `src/io/lxx.ts` move into the XML as `div` elements.
+- **Verse text drops `<note>` elements and joins whitespace.** Notes and page breaks sit inside verses, so write corrections without losing them.
+- **Release:** bump `CORPUS_CACHE` in `src/sw.ts` (now `corpus-v52`). File digests in the URLs change by themselves. The `lxx-corrections` chunk rule in `vite.config.ts` goes.
+- **Helpers (this Mac only):** `corr.ts` counts corrections and `mg.ts` / `mgall.ts` print glosses, in `.generate-cache/lxx-syntax/qc-tools/`; run them with `npx vite-node`.
 
 ## v1.1 QC results (2026-12-30)
 
