@@ -1,0 +1,101 @@
+work	ref	index	word	lemma	parsing	pos	confidence	note
+001	2:11	4	Φεισών	Φεισών	indeclinable	propernoun	high	
+001	3:1	6	ὅ	ὁ	masc nom sg	article	high	Accented before enclitic τε.
+001	4:20	3	Ἀδὰ	Ἀδά	indeclinable	propernoun	high	
+001	4:22	7	Θόβελ	Θόβελ	indeclinable	propernoun	high	
+001	5:21	12	Μαθουσάλα	Μαθουσαλά	indeclinable	propernoun	high	
+001	5:22	11	Μαθουσάλα	Μαθουσαλά	indeclinable	propernoun	high	
+001	5:25	3	Μαθουσάλα	Μαθουσαλά	indeclinable	propernoun	high	
+001	5:26	3	Μαθουσάλα	Μαθουσαλά	indeclinable	propernoun	high	
+001	5:27	6	Μαθουσάλα	Μαθουσαλά	indeclinable	propernoun	high	
+001	6:10	7	Σήμ	Σήμ	indeclinable	propernoun	high	
+001	7:4	20	ἀνάστεμα				low	SCAN? ἀνάστημα
+001	7:4	21	ὃ	ὅς	neut acc sg	pronoun	high	
+001	9:18	11	Σήμ	Σήμ	indeclinable	propernoun	high	
+001	9:23	3	Σὴμ	Σήμ	indeclinable	propernoun	high	
+001	9:27	12	Σήμ	Σήμ	indeclinable	propernoun	high	
+001	10:1	8	Σήμ	Σήμ	indeclinable	propernoun	high	
+001	10:2	9	Ἰωυὰν	Ἰωυάν	indeclinable	propernoun	high	
+001	10:3	3	Γάμερ	Γάμερ	indeclinable	propernoun	high	
+001	10:8	5	Νεβρώδ	Νεβρώδ	indeclinable	propernoun	high	
+001	10:12	10	Χάλαχ	Χάλαχ	indeclinable	propernoun	high	
+001	10:22	2	Σήμ	Σήμ	indeclinable	propernoun	high	
+001	10:23	3	Ἀράμ	Ἀράμ	indeclinable	propernoun	high	
+001	10:31	4	Σὴμ	Σήμ	indeclinable	propernoun	high	
+001	11:10	5	Σήμ	Σήμ	indeclinable	propernoun	high	
+001	11:10	6	Σὴμ	Σήμ	indeclinable	propernoun	high	
+001	11:10	13	Ἀρφαξάδ	Ἀρφαξάδ	indeclinable	propernoun	high	
+001	11:11	3	Σὴμ	Σήμ	indeclinable	propernoun	high	
+001	11:13	23	ἑκατον	ἑκατόν		numeral	high	
+001	11:27	5	Θάρα	Θάρα	indeclinable	propernoun	high	
+001	11:32	5	Θάρα	Θάρα	indeclinable	propernoun	high	
+001	11:32	13	Θάρα	Θάρα	indeclinable	propernoun	high	
+001	12:3	12	εὐλογηθήσονται	εὐλογέω	fut ind pass 3rd pl	verb	high	
+001	13:18	10	Μαμβρήν	Μαμβρή	fem acc sg	propernoun	medium	Final ν and τὴν suggest an inflected place name.
+001	14:13	17	Μαμβρῆ	Μαμβρή	indeclinable	propernoun	medium	Apposed to the oak, no written iota subscript.
+001	14:16	6	Σοδόμων	Σόδομα	neut gen pl	propernoun	high	
+001	14:18	2	Μελχισεδὲκ	Μελχισέδεκ	indeclinable	propernoun	high	
+001	14:24	16	Αὐνάν	Αὐνάν	indeclinable	propernoun	high	
+001	16:14	9	ἴδον	ὁράω	aor ind act 1st sg	verb	medium	The well name echoes Hagar’s first-person account.
+001	17:17	22	Σάρρᾳ	Σάρρα	fem dat sg	propernoun	high	
+001	18:16	11	Γομόρρας	Γόμορρα	fem gen sg	propernoun	high	
+001	18:22	8	Σόδομα	Σόδομα	neut acc pl	propernoun	high	
+001	19:30	22	Σήγωρ	Σήγωρ	indeclinable	propernoun	high	
+001	20:2	5	Σάρρας	Σάρρα	fem gen sg	propernoun	high	
+001	23:8	29	Σάαρ	Σάαρ	indeclinable	propernoun	high	
+001	23:19	19	Μαμβρή	Μαμβρή	indeclinable	propernoun	high	
+001	24:11	2	ἐκοίμησεν	κοιμάω	aor ind act 3rd sg	verb	high	
+001	24:41	19	δῶσίν	δίδωμι	aor subj act 3rd pl	verb	high	
+001	24:53	12	Ῥεβέκκᾳ	Ῥεβέκκα	fem dat sg	propernoun	high	
+001	25:3	5	Σαβᾶν	Σαβάν	indeclinable	propernoun	medium	Repository also has Σαβά, which could take accusative ν.
+001	26:8	10	Γεράρων	Γέραρα	neut gen pl	propernoun	high	
+001	26:19	9	Γεράρων	Γέραρα	neut gen pl	propernoun	high	
+001	26:26	7	Γεράρων	Γέραρα	neut gen pl	propernoun	high	
+001	26:33	6	Ὅρκος	ὅρκος	masc nom sg	noun	medium	Common noun quoted as a well name.
+001	27:1	13	ὁρᾷν	ὁράω	pres inf act	infinitive	high	
+001	27:36	33	ὑπελείπου	ὑπολείπω	imperf ind mid 2nd sg	verb	high	Esau addresses his father directly.
+001	27:42	3	Ῥεβέκκᾳ	Ῥεβέκκα	fem dat sg	propernoun	high	
+001	28:15	26	ἐγκαταλείπω	ἐγκαταλείπω	pres subj act 1st sg	verb	medium	οὐ μή favors subjunctive over identical indicative.
+001	28:19	12	Οὐλαμμαὺς	Οὐλαμμαύς	indeclinable	propernoun	high	
+001	29:30	10	Λείαν	Λεία	fem acc sg	propernoun	high	
+001	30:21	11	Δεινά	Δείνα	fem nom sg	propernoun	medium	Quoted name, with variant accent.
+001	30:32	17	διάραντον	διάραντος	neut acc sg	adjective	medium	Coordinated with λευκόν of the spotted livestock.
+001	31:10	8	ἴδον	ὁράω	aor ind act 1st sg	verb	high	
+001	31:32	32	οὐθέν	οὐθείς	neut acc sg	pronoun	high	
+001	32:32	20	μηροῦ	μηρός	masc gen sg	noun	high	
+001	34:1	3	Δείνα	Δείνα	fem nom sg	propernoun	high	
+001	34:25	22	Δείνας	Δείνα	fem gen sg	propernoun	high	
+001	34:26	17	Δεινὰ	Δείνα	indeclinable	propernoun	medium	Accusative after τήν without the usual final ν.
+001	35:5	5	Σικίμων	Σίκιμα	neut gen pl	propernoun	high	
+001	35:16	18	χαβραθὰ	χαβραθά	indeclinable	noun	medium	Transliterated distance term as in Gen 48:7.
+001	35:18	9	ἀπέθνησκεν	ἀποθνήσκω	imperf ind act 3rd sg	verb	high	
+001	35:19	9	Ἐφράθα	Ἐφράθα	indeclinable	propernoun	high	
+001	35:23	10	Ζαβουλών	Ζαβουλών	indeclinable	propernoun	high	
+001	35:26	8	Ἀσήρ	Ἀσήρ	indeclinable	propernoun	high	
+001	36:2	12	Ἀδά	Ἀδά	indeclinable	propernoun	high	
+001	36:4	3	Ἀδὰ	Ἀδά	indeclinable	propernoun	high	
+001	36:10	10	Ἀδὰ	Ἀδά	indeclinable	propernoun	high	
+001	36:11	5	Ἐλιφάς	Ἐλιφάς	indeclinable	propernoun	high	
+001	36:13	4	Ῥαγουήλ	Ῥαγουήλ	indeclinable	propernoun	high	
+001	36:14	17	Ἰεὺς	Ἰεύς	indeclinable	propernoun	high	
+001	36:23	4	Σωβάλ	Σωβάλ	indeclinable	propernoun	high	
+001	36:40	24	Θαμνά	Θαμνά	indeclinable	propernoun	high	
+001	37:2	28	Ζέλφας	Ζέλφα	fem gen sg	propernoun	high	
+001	37:16	8	ἀπάγγειλόν	ἀπαγγέλλω	aor imperat act 2nd sg	verb	high	
+001	38:1	22	Εἱρᾶς῎				low	SCAN? Εἱρᾶς
+001	38:8	5	Αὐνάν	Αὐνάν	indeclinable	propernoun	high	
+001	38:9	3	Αὐνὰν	Αὐνάν	indeclinable	propernoun	high	
+001	39:17	15	Ἐβραῖος	Ἑβραῖος	masc nom sg	adjective	high	
+001	40:15	6	Ἐβραίων	Ἑβραῖος	masc gen pl	propernoun	high	
+001	41:12	8	Ἐβραῖος	Ἑβραῖος	masc nom sg	adjective	high	
+001	43:32	26	Ἐβραίων	Ἑβραῖος	masc gen pl	propernoun	high	
+001	44:9	10	ἀποθνησκέτω	ἀποθνήσκω	pres imperat act 3rd sg	verb	high	
+001	46:12	4	Ἢρ	Ἤρ	indeclinable	propernoun	high	
+001	46:12	10	Φάρες	Φάρες	indeclinable	propernoun	high	
+001	46:12	24	Φάρες	Φάρες	indeclinable	propernoun	high	
+001	46:14	3	Ζαβουλών	Ζαβουλών	indeclinable	propernoun	high	
+001	46:16	4	Σαφὼν	Σαφών	indeclinable	propernoun	high	
+001	46:17	3	Ἀσήρ	Ἀσήρ	indeclinable	propernoun	high	
+001	47:14	18	ὃ	ὅς	neut acc sg	pronoun	high	
+001	47:27	10	Γέσεμ	Γέσεμ	indeclinable	propernoun	high	
+001	48:7	27	Ἐφράθα	Ἐφράθα	indeclinable	propernoun	high	
