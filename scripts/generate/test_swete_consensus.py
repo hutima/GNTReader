@@ -3,6 +3,7 @@ import os
 from pathlib import Path
 import unittest
 
+from lxx_text import record
 from swete_consensus import propose
 from swete_sources import load
 
@@ -14,7 +15,12 @@ class ConsensusTests(unittest.TestCase):
         export = json.loads((root / '.generate-cache/lxx-syntax/swete/010.json').read_text())
         check = json.loads(Path(__file__).with_name('swete-evidence.json').read_text())
         witness = load(root)['010']
-        baseline = dict(export, base=export['original'], protectedVerses=[])
+        # The scan's wording of 1:2: undo the recorded corrections, last first.
+        scan = export['base']['1:2']
+        for before, after in reversed(record(root)['works']['010']['corrections']['1:2']):
+            self.assertEqual(scan.count(after), 1)
+            scan = scan.replace(after, before)
+        baseline = dict(export, base={**export['base'], '1:2': scan}, protectedVerses=[])
         repairs = propose(baseline, witness, check)
         self.assertEqual(list(repairs), ['1:2'])
         self.assertEqual(len(repairs['1:2']), 3)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Aligned accept/reject review of witness differences. Code places every edit; the worker only judges it.
 
-prep WORK...    align current text (manifest + auto_apply + NN-resolved.json) with Wong, write review prompts
+prep WORK...    align current text (XML + auto_apply + NN-resolved.json) with Wong, write review prompts
 check BATCH...  validate BATCH.out.json
 gaps WORK...    extra batch WORK_vg: verses whose text also holds verses numbered separately by Wong.
                 Run after prep. Its answers replace the ordinary ones for those verses.
@@ -47,11 +47,11 @@ def witnesses():
         _w=(*swete_inventory.inspect(R),swete_sources.load(R))
     return _w
 def state(w):
-    """Reader text after the not-yet-applied plan. Pairs an earlier wave shipped (they stand in the manifest) are skipped."""
+    """Reader text after the not-yet-applied plan. Pairs an earlier wave shipped (lxx-scan-corrections.json) are skipped."""
     ex=J(C/'swete'/f'{w}.json'); b=dict(ex['base']); plan=J(P/f'{w}.json'); rf=P/f'{w}-resolved.json'
     pairs=[(v,x) for v,ps in plan['auto_apply'].items() for x in ps]+[(i['verse'],i['pair']) for i in (J(rf)['accepted'] if rf.exists() else [])]
-    import apply_wave as aw
-    have={v:aw.normalize_correction_pairs(p) for v,p in aw.run_tsx_manifest_info(R,[w])[w]['textCorrections'].items()}; miss=0
+    import lxx_text
+    have=lxx_text.record(R)['works'].get(w,{}).get('corrections',{}); miss=0
     for v,(x,y) in pairs:
         if [x,y] in have.get(v,[]): continue
         if b[v].count(x)==1: b[v]=b[v].replace(x,y,1)

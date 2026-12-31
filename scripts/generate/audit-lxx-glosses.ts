@@ -8,7 +8,7 @@ import { sweteDocumentToChapters } from '@/io/lxx';
 import { lxxContextTokens } from '@/io/lxxContextGlosses';
 import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { LxxMorphologySchema, lxxVerseFingerprint, lxxWordParts } from '@/io/lxxMorphology';
-import { fetchPinned, REPO_ROOT } from './harness';
+import { REPO_ROOT } from './harness';
 
 interface Witness {
   lemma: string;
@@ -82,7 +82,7 @@ async function main() {
   const reviewRows: { form: string; fields: (string | number | undefined)[]; hints: string[] }[] = [];
   for (const { bookNum, work, swetePath, brentonCode } of works) {
     const book = LXX_BOOKS.find(({ num }) => num === bookNum)!;
-    const xml = swetePath.startsWith('public/') ? join(REPO_ROOT, swetePath) : await fetchPinned('swete', swetePath);
+    const xml = join(REPO_ROOT, swetePath);
     const document = new DOMParser().parseFromString(readFileSync(xml, 'utf8'), 'application/xml');
     const morph = LxxMorphologySchema.parse(JSON.parse(
       readFileSync(join(REPO_ROOT, 'public/lxx-morph', `${work}.json`), 'utf8')));
@@ -92,7 +92,7 @@ async function main() {
     const witnesses = values.review ? collectWitnesses(chapters, glossary) : undefined;
     for (const chapter of chapters) {
       for (const verse of chapter.verses) {
-        const text = verse.editionText?.display ?? verse.editionText?.text ?? '';
+        const text = verse.editionText?.text ?? '';
         const display = text.split(' ');
         const contextTokens = new Set(lxxContextTokens(verse, text).map(token => token.wordIndex));
         const brentonRef = `${brentonCode} ${chapter.chapterLabel ?? chapter.chapter}:${verse.editionText?.label}`;

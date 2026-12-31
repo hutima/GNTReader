@@ -32,7 +32,7 @@ export const LxxSyntaxSchema = z.object({
   /** clauses[clauseNum - 1] = 1-based index into `rules` (0 = no rule). */
   clauses: z.array(z.number().int().nonnegative()),
   /**
-   * verseKey -> [hash of source Swete verse, flatPairs].
+   * verseKey -> [hash of the verse text, flatPairs].
    * flatPairs.length === 2 * chunks.length:
    *   flatPairs[2 * i]     = 1-based book-local clauseNum (0 = outside clause)
    *   flatPairs[2 * i + 1] = 1-based index into LXX_SYNTAX_ROLES (0 = no role)

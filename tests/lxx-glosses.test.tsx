@@ -76,12 +76,18 @@ describe('Swete dictionary glosses', () => {
     expect(container.querySelector('.grc')).toHaveTextContent('ἀρχῇ, λόγοι.');
   });
 
-  it('shows a contextual gloss on an unparsed word and withholds it when the verse changes', () => {
-    const text = 'ὁ δὲ κατοιόμενος καταφρονητής· οὐδὲν μὴ περάνῃ· ὃς ἐπλάτυνεν καθὼς ᾅδης τὴν ψυχὴν αὐτοῦ, καὶ οὗτος ὡς θάνατος οὐκ ἐμπιπλάμενος, καὶ ἐπισυνάξει ἐπʼ αὐτὸν πάντα τὰ ἔθνη, καὶ εἰσδέξεται ἐπὶ αὐτὸν πάντας τοὺς λαούς.';
+  it.each([
+    ['freshly parsed', false],
+    ['saved by an older version, with `display`', true],
+  ])('shows a contextual gloss on an unparsed word (%s) and withholds it when the shown verse changes', (_case, older) => {
+    const text = 'ὁ δὲ κατοιόμενος καταφρονητής· οὐδὲν μὴ περάνῃ· ὃς ἐπλάτυνεν καθὼς ᾅδης τὴν ψυχὴν αὐτοῦ, καὶ οὗτος ὡς θάνατος οὐκ ἐμπιπλάμενος, καὶ ἐπισυνάξει ἐπʼ αὐτὸν πάντα τὰ ἔθνη, καὶ εἰσδέξεται πρὸς αὐτὸν πάντας τοὺς λαούς.';
+    const scan = text.slice(2).replace('πρὸς αὐτὸν', 'ἐπὶ αὐτὸν');
     const verse: ReadingVerse = {
       id: 'hab', ref: 'Habakkuk 2:5', testament: 'ot', language: 'grc',
       book: 'Habakkuk', bookNum: 35, chapter: 2, verse: 5, tokens: [],
-      editionText: { label: '5', text: text.slice(2).replace('οὐδὲν', 'οὐδέν').replace('ᾅδης', 'ᾅης').replace('εἰσδέξεται ἐπὶ', 'εἰσδέξεται πρὸς'), heading: '', display: text },
+      editionText: older
+        ? { label: '5', text: scan, heading: '', display: text }
+        : { label: '5', text, heading: '' },
     };
     const onSelect = vi.fn();
     const props = {
@@ -89,30 +95,34 @@ describe('Swete dictionary glosses', () => {
       holdToSelect: false, knownLexemes: new Set<string>(), knownParses: new Set<string>(),
       onMark: vi.fn(), onSelect, mode: 'both' as const,
     };
-    const { rerender } = render(<VerseView {...props} verse={verse} />);
+    const { container, rerender } = render(<VerseView {...props} verse={verse} />);
+    const shown = container.querySelector('.verse > .grc')!.cloneNode(true) as Element;
+    shown.querySelectorAll('.under').forEach((gloss) => gloss.remove());
+    expect(shown.textContent?.trim()).toBe(text);
+    expect(lxxContextTokens(verse, text).map(word => word.surface)).toEqual(['κατοιόμενος']);
     fireEvent.click(screen.getByText('arrogant'));
     expect(onSelect).toHaveBeenCalledWith(expect.objectContaining({
       surface: 'κατοιόμενος', lxxContextGloss: { gloss: 'arrogant', source: 'brenton', sourceReference: 'Habakkuk 2:5', reference: 'Habakkuk 2:5' },
     }));
     expect(onSelect.mock.calls[0]![0].lemma).toBeUndefined();
     expect(onSelect.mock.calls[0]![0].lxxAnnotation).toBeUndefined();
-    rerender(<VerseView {...props} verse={{ ...verse, editionText: { ...verse.editionText!, text: text + '!' } }} />);
+    rerender(<VerseView {...props} verse={{ ...verse, editionText: { ...verse.editionText!, [older ? 'display' : 'text']: text + '!' } }} />);
     expect(screen.queryByText('arrogant')).not.toBeInTheDocument();
   });
 
-  it('exposes an Open LXX contextual gloss at the reviewed word and raw fingerprint', () => {
-    const text = 'Ἀβρὰμ δὲ ἢν πλούσιος σφόδρα κτήνεσιν καὶ ἀργυρίῳ κοὶ χρυσίῳ.';
+  it('exposes an Open LXX contextual gloss at the reviewed word and text fingerprint', () => {
+    const text = 'καὶ ἰδοὺ πᾶσα ἡ γῆ ἐναντίον σου· διαχωρίσθητι ἀπ’ ἐμοῦ. εἰ σὺ εἰς ἀριστερά, ἐγὼ εἰς δεξιά· εἰ δὲ σὺ εἰς δεξιά, ἐγὼ εἰς ἀριστερά.';
     const verse: ReadingVerse = {
-      id: 'gen', ref: 'Genesis 13:2', testament: 'ot', language: 'grc',
-      book: 'Genesis', bookNum: 1, chapter: 13, verse: 2, tokens: [],
-      editionText: { label: '2', text, heading: '' },
+      id: 'gen', ref: 'Genesis 13:9', testament: 'ot', language: 'grc',
+      book: 'Genesis', bookNum: 1, chapter: 13, verse: 9, tokens: [],
+      editionText: { label: '9', text, heading: '' },
     };
     expect(lxxContextTokens(verse, text)).toEqual([expect.objectContaining({
-      surface: 'ἢν', wordIndex: 3,
-      lxxContextGloss: { gloss: 'was', source: 'openlxx', sourceReference: 'Genesis 13:2', reference: 'Genesis 13:2' },
+      surface: 'διαχωρίσθητι', wordIndex: 8,
+      lxxContextGloss: { gloss: 'separate', source: 'openlxx', sourceReference: 'Genesis 13:9', reference: 'Genesis 13:9' },
     })]);
     expect(lxxContextTokens(verse, text)[0]?.lxxAnnotation).toBeUndefined();
-    expect(lxxContextTokens(verse, text.replace('ἢν', 'ἦν'))).toEqual([]);
+    expect(lxxContextTokens(verse, text.replace('ἐμοῦ', 'ἐμοὺ'))).toEqual([]);
   });
 
   it('keeps brackets within one tap target and glosses the restored word once', () => {
@@ -146,7 +156,7 @@ describe('Swete dictionary glosses', () => {
     const verse: ReadingVerse = {
       id: 'verse', ref: 'Genesis 1:1a', testament: 'ot', language: 'grc',
       book: 'Genesis', bookNum: 1, chapter: 1, verse: 1, tokens: [known, missing],
-      editionText: { label: '1a', text: 'ἀρχῇ, ἄγνωστον. καί', heading: 'Ἐν', display: 'ἀρχῇ, ἄγνωστον. καί' },
+      editionText: { label: '1a', text: 'ἀρχῇ, ἄγνωστον. καί', heading: 'Ἐν' },
     };
     const onSelect = vi.fn();
     const props = {

@@ -25,7 +25,7 @@ cleanupOutdatedCaches();
  * of MB). Bump this name in the same commit as any change to the URL scheme
  * or shape of the cached data (docs/config.md).
  */
-export const CORPUS_CACHE = 'corpus-v52';
+export const CORPUS_CACHE = 'corpus-v53';
 
 function isSupplementalLexiconRequest(url: URL): boolean {
   if (url.hostname !== 'raw.githubusercontent.com') return false;
@@ -48,9 +48,7 @@ function isCorpusRequest(url: URL): boolean {
         p.includes('/ot/') ||
         (url.origin === self.location.origin && p.includes('/lxx/')) ||
         p.includes('macula-greek') ||
-        p.includes('macula-hebrew') ||
-        (url.hostname === 'raw.githubusercontent.com' &&
-          p.startsWith('/OpenGreekAndLatin/First1KGreek/') && p.includes('/data/tlg0527/')))) ||
+        p.includes('macula-hebrew'))) ||
     (p.includes('/lexicon/') && p.endsWith('.json')) ||
     (p.includes('/progress/') && p.endsWith('.json')) ||
     (p.includes('/wordstudy/') && p.endsWith('.json')) ||

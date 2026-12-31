@@ -350,10 +350,10 @@ export function alignLxxMorphology(
   for (const chapter of chapters) {
     for (const verse of chapter.verses) {
       if (!verse.editionText) continue;
-      const { label, text, display } = verse.editionText;
+      const { label, text } = verse.editionText;
       const chapterLabel = chapter.chapterLabel ?? String(chapter.chapter);
       const ref = chapterLabel ? `${chapterLabel}:${label}` : label;
-      const surfaces = (display ?? text).split(' ').map((chunk) => lxxWordParts(chunk)?.word ?? '');
+      const surfaces = text.split(' ').map((chunk) => lxxWordParts(chunk)?.word ?? '');
       const keys = surfaces.map(comparison);
       const accented = surfaces.map(spelling);
       words += surfaces.filter(Boolean).length;
@@ -496,12 +496,11 @@ async function main(): Promise<void> {
     while (workIdx < works.length) {
       const i = workIdx++;
       const { bookNum, annotations, work, swetePath } = works[i]!;
-      const swete = swetePath.startsWith('public/') ? join(REPO_ROOT, swetePath) : await fetchPinned('swete', swetePath);
       const upstream = seeds.get(annotations!) ??
         JSON.parse(readFileSync(await fetchPinned('lxxMorph', `db/seeds/lxx_morph/${annotations}.json`), 'utf8')) as UpstreamVerse[];
       const corrections = join(REPO_ROOT, 'scripts/generate/lxx-corrections', `${work}.json`);
       const book = LXX_BOOKS.find((item) => item.num === bookNum)!;
-      const document = new DOMParser().parseFromString(readFileSync(swete, 'utf8'), 'application/xml');
+      const document = new DOMParser().parseFromString(readFileSync(join(REPO_ROOT, swetePath), 'utf8'), 'application/xml');
       const chapters = sweteDocumentToChapters(document as unknown as Document, book);
       const { data, tagged, words } = alignLxxMorphology(
         work, chapters, upstream,

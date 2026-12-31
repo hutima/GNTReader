@@ -179,3 +179,11 @@ no transliteration for the printed form.
 - Hebrew: unchanged. Only the source `transliteration` attribute is shown;
   without one the heading is the word alone.
 - The Strong's transliteration of the lemma stays in its own row.
+
+## Amendment — 2026-12-30: LXX text is modified and served locally
+
+For the LXX only, the "upstream raw GitHub" fallback and "immutable upstream
+data" no longer apply. `public/lxx/*.xml` holds GNT Reader's corrected Swete
+text, is served only from the app's origin, and nothing corrects it at runtime.
+File digests in the request URLs refresh cached copies. Changes are indicated as
+CC BY-SA 4.0 requires (see `docs/data-sources-and-licenses.md`).

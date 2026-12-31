@@ -588,7 +588,7 @@ def plan_work(
     for verse in protected & base.keys():
         orig = original.get(verse)
         b_keys = [accented_key(w) for _, _, w in word_spans(base[verse])]
-        if orig is None:
+        if orig is None or orig == base[verse]:   # corrected before, but not known where
             protected_words[verse] = set(range(len(b_keys)))
         else:
             o_keys = [accented_key(w) for _, _, w in word_spans(orig)]

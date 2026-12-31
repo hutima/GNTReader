@@ -381,7 +381,7 @@ async function main() {
     const book = LXX_BOOKS.find(item => item.num === bookNum);
     const morph = LxxMorphologySchema.parse(JSON.parse(fromRepo('public/lxx-morph/' + work + '.json')));
     if (morph.work !== work) throw new Error('Wrong morphology work for ' + work);
-    const xml = read(swetePath.startsWith('public/') ? join(REPO_ROOT, swetePath) : await fetchPinned('swete', swetePath));
+    const xml = read(join(REPO_ROOT, swetePath));
     const chapters = sweteDocumentToChapters(new DOMParser().parseFromString(xml, 'application/xml'), book, morph);
     const types = new Map();
     const lemmas = new Set();
@@ -389,7 +389,7 @@ async function main() {
     const counts = { words: 0, annotated: 0, glossed: 0, matched: 0, ambiguous: 0, unmatched: 0, lowConfidence: 0 };
     const bracketedVerses = {};
     for (const chapter of chapters) for (const verse of chapter.verses) {
-      const display = verse.editionText.display ?? verse.editionText.text;
+      const display = verse.editionText.text;
       const chunks = display.split(' ');
       const markedWordIndices = new Set();
       for (const [index, chunk] of chunks.entries()) {

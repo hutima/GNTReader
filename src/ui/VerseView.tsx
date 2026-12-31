@@ -1,7 +1,6 @@
 import { Fragment, memo, type ReactNode } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { isBsbSource } from '@/io/bsb';
-import { lxxOpeningText } from '@/io/lxx';
 import { LXX_SOURCE } from '@/io/lxxBooks';
 import { lxxContextTokens } from '@/io/lxxContextGlosses';
 import { lxxMorphGlosses } from '@/io/lxxMorphGloss';
@@ -137,8 +136,7 @@ export const VerseView = memo(function VerseView({
         </span>
       );
     }
-    const display = verse.editionText.display ??
-      (atChapterStart && verse.chapter === 1 ? lxxOpeningText(text, verse.bookNum) : text);
+    const display = verse.editionText.display ?? text;
     // Some TEI verses repeat their structural label as printed digits in the text.
     const marker = /^[0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+(?=\s|\p{Script=Greek})/u.exec(display)?.[0];
     const markerLength = marker?.normalize('NFKC') === label ? marker.length : 0;

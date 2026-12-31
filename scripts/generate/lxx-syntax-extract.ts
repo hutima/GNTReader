@@ -10,7 +10,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DOMParser } from '@xmldom/xmldom';
 import { sweteDocumentToChapters } from '@/io/lxx';
-import { LXX_BOOKS, LXX_REVISION, LXX_WORKS } from '@/io/lxxBooks';
+import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { lxxVerseFingerprint, lxxWordParts, type LxxMorphology } from '@/io/lxxMorphology';
 import { REPO_ROOT } from './harness';
 
@@ -68,22 +68,11 @@ function startsParagraphCapital(_before: string, word: string, pos: string): boo
   return /^\p{Lu}$/u.test(first);
 }
 
-function findSweteXml(swetePath: string): string {
-  if (swetePath.startsWith('public/')) {
-    const p = join(REPO_ROOT, swetePath);
-    if (existsSync(p)) return p;
-  }
-  const cached = join(REPO_ROOT, '.generate-cache/swete', LXX_REVISION, swetePath);
-  if (existsSync(cached)) return cached;
-  throw new Error(`Missing local Swete XML: ${swetePath} (checked ${cached})`);
-}
-
 function extractWork(workEntry: (typeof LXX_WORKS)[number]): ExtractedWork {
   const { work, bookNum, swetePath } = workEntry;
   const book = LXX_BOOKS.find((b) => b.num === bookNum);
   if (!book) throw new Error(`Missing LXX_BOOKS entry for bookNum=${bookNum}`);
-  const xmlPath = findSweteXml(swetePath);
-  const xml = readFileSync(xmlPath, 'utf8');
+  const xml = readFileSync(join(REPO_ROOT, swetePath), 'utf8');
   const morphPath = join(REPO_ROOT, 'public/lxx-morph', `${work}.json`);
   const morphology = existsSync(morphPath)
     ? (JSON.parse(readFileSync(morphPath, 'utf8')) as LxxMorphology)
@@ -176,10 +165,9 @@ function extractWork(workEntry: (typeof LXX_WORKS)[number]): ExtractedWork {
 
     for (const verse of ch.verses) {
       if (!verse.editionText) continue;
-      const { label, text, heading, display } = verse.editionText;
+      const { label, text, heading } = verse.editionText;
       const verseKey = chapterLabel ? `${chapterLabel}:${label}` : label;
-      const renderedText = display ?? text;
-      const chunks = renderedText.split(' ');
+      const chunks = text.split(' ');
       verses[verseKey] = {
         fingerprint: lxxVerseFingerprint(text),
         chunkCount: chunks.length,

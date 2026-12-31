@@ -8,9 +8,9 @@ is included, and none may be added except BSB or ASV (see ADR-0001).
 | --- | --- | --- | --- |
 | Greek NT text + morphology (SBLGNT Lowfat) | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) `SBLGNT/lowfat/` | MACULA Greek: CC BY 4.0; SBLGNT text © Society of Biblical Literature, CC BY 4.0 | Fetched per book on demand; John 1 sliced into a bundled fixture (`public/fixtures/gnt/`) |
 | Hebrew OT text + morphology (WLC Lowfat) | [Clear-Bible/macula-hebrew](https://github.com/Clear-Bible/macula-hebrew) `WLC/lowfat/` | MACULA Hebrew: CC BY 4.0; Westminster Leningrad Codex: public domain | Fetched per chapter on demand; Genesis 1 bundled as fixture (`public/fixtures/ot/`) |
-| Greek OT text (Swete Septuagint) | [First Thousand Years of Greek / Open Greek and Latin](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527), Henry Barclay Swete (ed.), *The Old Testament in Greek* | Digital TEI: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Harvard College Library and the contributors identified in the linked TEI headers | All 55 available pinned Swete TEI XML files (including `grc2` for Sirach) fetched by book. A deployment can mirror the same pinned files under `public/lxx/`. The reader extracts running Greek and headings, normalizes whitespace, omits editorial notes, and retains source verse labels and order. The extracted text carries the same license. |
+| Greek OT text (Swete Septuagint) | [First Thousand Years of Greek / Open Greek and Latin](https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527), Henry Barclay Swete (ed.), *The Old Testament in Greek* | Digital TEI: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), Harvard College Library and the contributors identified in the linked TEI headers | 55 pinned Swete TEI XML files (including `grc2` for Sirach), modified and served from `public/lxx/` by book, with no GitHub fallback. GNT Reader corrected scan errors, restored missing verses, renumbered two verses and put the capital opening words in lower case; each changed TEI header has a `<change>` entry, and `scripts/generate/lxx-scan-corrections.json` lists the differences. The reader extracts running Greek and headings, normalizes whitespace, omits editorial notes, and retains source verse labels and order. The extracted text carries the same license. |
 | Swete corrections | Christoph Jasinski, [LXX-Swete](https://github.com/sleeptillseven/LXX-Swete/tree/b54817435e4de153d045fd418385843b1bc716fa), texts/DONE | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Selected readings integrated with reader punctuation, opening typography and verse numbering. Changes include Ruth 1:2, Joel, Obadiah and Haggai. Adapted Greek remains under CC BY-SA 4.0. |
-| Swete comparison and 1 Kingdoms 4:22 and 8:22, 2 Kingdoms 23:30, 3 Kingdoms 1:49 and 18:9 (lost clauses), Wisdom 3:5-3:17 supplements and Jeremiah 45:6 closing clause | Eliran Wong, [LXX-Swete-1930](https://github.com/eliranwong/LXX-Swete-1930/tree/1d3efc3c63bd384a4f3f07ed37eef54b0d45ac33), Greek supplied by Pasquale Amicarelli, checked against [Bible Hub SEPD](https://biblehub.com/sepd/2_samuel/23.htm) | [GPL v3](https://github.com/eliranwong/LXX-Swete-1930/blob/1d3efc3c63bd384a4f3f07ed37eef54b0d45ac33/LICENSE) for the database | The separate verse supplement normalizes Unicode and omits the internal bracketed number before the second name. Bible Hub headings are excluded. The printed volume skips 23:30. |
+| Swete comparison and 1 Kingdoms 4:22 and 8:22, 2 Kingdoms 23:30, 3 Kingdoms 1:49 and 18:9 (lost clauses), Wisdom 3:5-3:17 supplements and Jeremiah 45:6 closing clause | Eliran Wong, [LXX-Swete-1930](https://github.com/eliranwong/LXX-Swete-1930/tree/1d3efc3c63bd384a4f3f07ed37eef54b0d45ac33), Greek supplied by Pasquale Amicarelli, checked against [Bible Hub SEPD](https://biblehub.com/sepd/2_samuel/23.htm) | [GPL v3](https://github.com/eliranwong/LXX-Swete-1930/blob/1d3efc3c63bd384a4f3f07ed37eef54b0d45ac33/LICENSE) for the database | The supplied verses, now part of `public/lxx/`, have normalized Unicode and omit the internal bracketed number before the second name. Bible Hub headings are excluded. The printed volume skips 23:30. |
 | Psalm 118:28–35 | H. B. Swete, [The Old Testament in Greek, II, p. 377](https://archive.org/details/oldtestamenting02swet/page/377/mode/1up) | Public domain printed text | Restored eight missing verses, checked against [Psalm 119:28–35 in Bible Hub’s numbering](https://biblehub.com/sepd/psalms/119.htm). |
 | Greek OT text, fallback analyses, and glosses (Ecclesiastes, Tobit Sinaiticus, corpus fallback) | [Open LXX, the Greek Source Bible](https://openlxx.org/data/) (`gsb.sqlite.gz`, updated 2026-12-11, SHA-256 `2ff945f5bd5a7e1982d7539eaefce8579e60e89ade10c0a97b26183376c50895`) | CC0 1.0 | Supplies Swete TEI XML for Ecclesiastes (`030`) and Tobit Sinaiticus (`022`) under `public/lxx/`, compact fallback analyses for untagged Swete words (`scripts/generate/lxx-openlxx-fallback.json`), CC0 dictionary glosses (`src/io/lxxOpenLxxGlosses.json`), and contextual gloss evidence. |
 | Greek OT contextual glosses | [Brenton's 1851 English Septuagint, eBible edition](https://ebible.org/bible/details.php?id=eng-Brenton) | Public domain | Editorial glosses tied to specific Swete words and a corresponding Brenton passage. The app bundles the glosses and source references. |
@@ -62,11 +62,10 @@ uses shared three-word sequences to find confidently moved or changed verses
 and requires a clear margin between candidates. It checks the exact Greek
 spelling, with capitalization and contextual grave/acute handling, before
 transferring each individual parse. Unmatched words remain readable. The
-reader checks the verse fingerprint before applying the generated analysis
-to a local text mirror. The small-capitals opening of each book is displayed
-in mixed case. Checked opening spellings live in `LXX_WORKS`, including the
-repair of mixed Greek and Latin letters in Psalm 1:1. The importer uses those
-display forms while its fingerprints use the original verse text.
+reader checks the verse fingerprint before applying the generated analysis.
+The XML in `public/lxx/` holds the final text, including mixed-case book
+openings, and fingerprints hash that text. Edit it with
+`scripts/generate/lxx_text.py`, which also records each change.
 
 Square brackets around restored running text stay visible in Greek display.
 The shared tokenizer omits the bracket characters from lexical lookup
@@ -81,9 +80,9 @@ For an editorial override, add a JSON array to
 chunk), `word` (exact analysis word without restoration brackets or surrounding punctuation),
 `annotation` (array of lemma, parse, part of speech, or `null` to remove
 the analysis), and `note` (the basis for the decision). Generation rejects
-stale or duplicate overrides. Regenerate the affected asset and bump its `morphologyRevision` in
-`LXX_WORKS` when changing published analyses. This refreshes the runtime
-request URL and the normalized cache key for the affected work.
+stale or duplicate overrides. Regenerate the affected asset. Its file digest in
+the download URL refreshes the runtime request and the normalized cache for the
+affected work.
 
 ## Greek OT dictionary glosses
 
@@ -103,8 +102,8 @@ Initial coverage (denominator = aligned Swete word chunks; excludes unmatched ch
 
 `npm run generate:lxx-crosswalk` produces one shared index for all annotated
 `LXX_WORKS`, plus [per-work coverage](verification/lxx-crosswalk-coverage.json).
-It checks the fingerprinted Swete alignments against the same pinned text and
-Rahlfs annotation sources listed above, and compares them with the pinned
+It checks the fingerprinted Swete alignments against the text in `public/lxx/` and
+the pinned Rahlfs annotation sources listed above, and compares them with the pinned
 MACULA SBLGNT Lowfat revision in `scripts/generate/revisions.json`. The NT walk
 uses the reader's token deduplication, ordering, reference parser and part of
 speech. The generator checks every linked NT count against the existing

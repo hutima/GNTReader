@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
-"""Apply validated Swete text-correction waves to lxxManifest.ts and build targeted retag plans.
+"""Apply validated Swete text-correction waves to public/lxx/*.xml and build targeted retag plans.
 
 Phase 1 (default):
-  Back up manifest, service worker, glosses, and per-work artifacts under
-  `.generate-cache/lxx-syntax/swete-wave-backup/<wave>/`, merge existing manifest
-  `textCorrections` with `swete-plans/<w>.json` (`auto_apply`) and `<w>-resolved.json`
-  (`accepted`), validate 100% sequential replay against `swete/<w>.json` (using
-  `lxxOpeningText` for chapter 1 verse 0), and update ONLY the targeted works in
-  `src/io/lxxManifest.ts` (bumping `morphologyRevision`).
+  Back up the XML, correction record, service worker, glosses, and per-work artifacts under
+  `.generate-cache/lxx-syntax/swete-wave-backup/<wave>/`, apply `swete-plans/<w>.json`
+  (`auto_apply`) and `<w>-resolved.json` (`accepted`) to the current text, skipping pairs
+  that lxx-scan-corrections.json lists as already in it, write the new verses into the
+  targeted works' XML and add the pairs to that record.
 
 Phase 2 (--retag-plan):
   Verify all unmodified verses match the wave backup, compute `pending` sentence IDs
@@ -20,356 +19,19 @@ from __future__ import annotations
 import argparse
 import json
 import shutil
-import subprocess
 import sys
 from pathlib import Path
 from typing import Any
 
 DEFAULT_REPO_ROOT = Path(__file__).resolve().parents[3]
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(DEFAULT_REPO_ROOT / 'scripts/generate'))
+import lxx_text  # noqa: E402
 
 
-def run_tsx_manifest_info(repo_root: Path, works: list[str]) -> dict[str, dict[str, Any]]:
-    """Read manifest configs and lxxOpeningText directly from TypeScript sources."""
-    script = """
-import { readFileSync, existsSync } from 'node:fs';
-import { join } from 'node:path';
-import { LXX_MANIFEST } from './src/io/lxxManifest.ts';
-import { lxxOpeningText } from './src/io/lxx.ts';
-
-const works = JSON.parse(process.argv[1]);
-const out = {};
-for (const w of works) {
-  const entry = LXX_MANIFEST.find((e) => e.work === w);
-  if (!entry) throw new Error(`Missing LXX_MANIFEST entry for work ${w}`);
-  if (!entry.reader) throw new Error(`Missing reader config for work ${w}`);
-  const swPath = join('.generate-cache/lxx-syntax/swete', `${w}.json`);
-  let firstKey = null;
-  let openingText = null;
-  if (existsSync(swPath)) {
-    const sw = JSON.parse(readFileSync(swPath, 'utf8'));
-    const keys = Object.keys(sw.original || {});
-    if (keys.length > 0) {
-      firstKey = keys[0];
-      openingText = lxxOpeningText(sw.original[firstKey], entry.reader.bookNum);
-    }
-  }
-  out[w] = {
-    work: w,
-    name: entry.name,
-    bookNum: entry.reader.bookNum,
-    morphologyRevision: entry.reader.morphologyRevision ?? null,
-    textCorrections: entry.reader.textCorrections ?? {},
-    verseInsertions: entry.reader.verseInsertions ?? [],
-    firstKey,
-    openingText,
-  };
-}
-console.log(JSON.stringify(out));
-"""
-    proc = subprocess.run(
-        ['node', '--import', 'tsx', '-e', script, json.dumps(works)],
-        cwd=repo_root,
-        check=True,
-        capture_output=True,
-        text=True,
-    )
-    return json.loads(proc.stdout)
-
-
-def normalize_correction_pairs(value: Any) -> list[list[str]]:
-    """Normalize a manifest textCorrections verse value into a list of [before, after] pairs."""
-    if not value:
-        return []
-    if isinstance(value[0], str):
-        return [[str(value[0]), str(value[1])]]
-    return [[str(p[0]), str(p[1])] for p in value]
-
-
-def ts_string_literal(value: str) -> str:
-    """Format a Python string as a single-quoted TypeScript string literal."""
-    escaped = (
-        value.replace('\\', '\\\\')
-        .replace("'", "\\'")
-        .replace('\n', '\\n')
-        .replace('\r', '\\r')
-        .replace('\t', '\\t')
-    )
-    return f"'{escaped}'"
-
-
-def format_text_corrections_ts(
-    corrections: dict[str, list[list[str]]],
-    key_order: list[str],
-    indent: str,
-) -> str:
-    """Format merged textCorrections as clean TypeScript matching lxxManifest.ts style."""
-    ordered_keys = [k for k in key_order if k in corrections]
-    extra_keys = sorted(k for k in corrections if k not in set(ordered_keys))
-    all_keys = ordered_keys + extra_keys
-    inner_indent = indent + '  '
-    lines = ['textCorrections: {']
-    for k in all_keys:
-        pairs = corrections[k]
-        if len(pairs) == 1:
-            b, a = pairs[0]
-            val_ts = f'[{ts_string_literal(b)}, {ts_string_literal(a)}]'
-        else:
-            inner = ', '.join(
-                f'[{ts_string_literal(b)}, {ts_string_literal(a)}]' for b, a in pairs
-            )
-            val_ts = f'[{inner}]'
-        lines.append(f'{inner_indent}{ts_string_literal(k)}: {val_ts},')
-    lines.append(f'{indent}}}')
-    return '\n'.join(lines)
-
-
-def skip_ts_string(src: str, pos: int) -> int:
-    """Return index immediately after a quoted string or template literal starting at pos."""
-    quote = src[pos]
-    i = pos + 1
-    n = len(src)
-    while i < n:
-        ch = src[i]
-        if ch == '\\':
-            i += 2
-            continue
-        if quote == '`' and ch == '$' and i + 1 < n and src[i + 1] == '{':
-            i = find_matching_delim(src, i + 1, '{', '}') + 1
-            continue
-        if ch == quote:
-            return i + 1
-        i += 1
-    raise ValueError(f'Unterminated string literal at offset {pos}')
-
-
-def find_matching_delim(src: str, open_pos: int, open_ch: str, close_ch: str) -> int:
-    """Find matching closing delimiter from open_pos, respecting TS strings and comments."""
-    depth = 0
-    i = open_pos
-    n = len(src)
-    while i < n:
-        ch = src[i]
-        if ch in ("'", '"', '`'):
-            i = skip_ts_string(src, i)
-            continue
-        if ch == '/' and i + 1 < n:
-            nxt = src[i + 1]
-            if nxt == '/':
-                nl = src.find('\n', i + 2)
-                i = n if nl == -1 else nl + 1
-                continue
-            if nxt == '*':
-                end = src.find('*/', i + 2)
-                if end == -1:
-                    raise ValueError(f'Unterminated block comment at offset {i}')
-                i = end + 2
-                continue
-        if ch == open_ch:
-            depth += 1
-        elif ch == close_ch:
-            depth -= 1
-            if depth == 0:
-                return i
-        i += 1
-    raise ValueError(f'Unmatched {open_ch} at offset {open_pos}')
-
-
-def iter_top_level_properties(obj_src: str, obj_start: int, obj_end: int) -> list[tuple[str, int, int]]:
-    """Return top-level (prop_name, key_start, value_end) spans inside `{ ... }`."""
-    props: list[tuple[str, int, int]] = []
-    i = obj_start + 1
-    while i < obj_end:
-        ch = obj_src[i]
-        if ch.isspace() or ch == ',':
-            i += 1
-            continue
-        if ch == '/' and i + 1 < obj_end:
-            nxt = obj_src[i + 1]
-            if nxt == '/':
-                nl = obj_src.find('\n', i + 2, obj_end)
-                i = obj_end if nl == -1 else nl + 1
-                continue
-            if nxt == '*':
-                end = obj_src.find('*/', i + 2, obj_end)
-                i = obj_end if end == -1 else end + 2
-                continue
-        # Parse property key (identifier or quoted string)
-        key_start = i
-        if ch in ("'", '"'):
-            key_end = skip_ts_string(obj_src, i)
-            prop_name = obj_src[i + 1 : key_end - 1]
-            i = key_end
-        elif ch.isalpha() or ch in ('_', '$'):
-            while i < obj_end and (obj_src[i].isalnum() or obj_src[i] in ('_', '$')):
-                i += 1
-            prop_name = obj_src[key_start:i]
-        else:
-            raise ValueError(f'Unexpected token in object literal at {i}: {obj_src[i:i+30]!r}')
-
-        while i < obj_end and obj_src[i].isspace():
-            i += 1
-        if i >= obj_end or obj_src[i] != ':':
-            raise ValueError(f'Expected ":" after property {prop_name!r} at {i}')
-        i += 1
-        # Scan until top-level comma or obj_end
-        val_end = i
-        while val_end < obj_end:
-            vc = obj_src[val_end]
-            if vc in ("'", '"', '`'):
-                val_end = skip_ts_string(obj_src, val_end)
-                continue
-            if vc == '/' and val_end + 1 < obj_end:
-                nxt = obj_src[val_end + 1]
-                if nxt == '/':
-                    nl = obj_src.find('\n', val_end + 2, obj_end)
-                    val_end = obj_end if nl == -1 else nl + 1
-                    continue
-                if nxt == '*':
-                    end = obj_src.find('*/', val_end + 2, obj_end)
-                    val_end = obj_end if end == -1 else end + 2
-                    continue
-            if vc == '{':
-                val_end = find_matching_delim(obj_src, val_end, '{', '}') + 1
-                continue
-            if vc == '[':
-                val_end = find_matching_delim(obj_src, val_end, '[', ']') + 1
-                continue
-            if vc == '(':
-                val_end = find_matching_delim(obj_src, val_end, '(', ')') + 1
-                continue
-            if vc == ',':
-                break
-            val_end += 1
-        props.append((prop_name, key_start, val_end))
-        i = val_end + 1
-    return props
-
-
-def find_work_reader_span(manifest_src: str, work: str) -> tuple[int, int]:
-    """Locate the `{ ... }` span of `reader` inside `entry({ ... work: '<work>' ... })`."""
-    marker = f"work: '{work}'"
-    idx = manifest_src.find(marker)
-    if idx == -1:
-        marker = f'work: "{work}"'
-        idx = manifest_src.find(marker)
-    if idx == -1:
-        raise ValueError(f'Could not find entry for work {work!r} in lxxManifest.ts')
-    entry_call = manifest_src.rfind('entry({', 0, idx)
-    if entry_call == -1:
-        raise ValueError(f'Could not find entry({{ for work {work!r}')
-    entry_open = entry_call + len('entry(')
-    entry_close = find_matching_delim(manifest_src, entry_open, '{', '}')
-    if not (entry_open < idx < entry_close):
-        raise ValueError(f'Work marker {work!r} outside entry({{...}}) span')
-    for prop, kstart, vend in iter_top_level_properties(manifest_src, entry_open, entry_close):
-        if prop == 'reader':
-            brace_open = manifest_src.find('{', kstart, vend)
-            brace_close = find_matching_delim(manifest_src, brace_open, '{', '}')
-            return brace_open, brace_close
-    raise ValueError(f'Could not find reader object for work {work!r}')
-
-
-def update_manifest_work_block(
-    manifest_src: str,
-    work: str,
-    new_morph_rev: int,
-    merged_corrections: dict[str, list[list[str]]],
-    key_order: list[str],
-) -> str:
-    """Update ONLY the targeted work's `reader` block with morphologyRevision and textCorrections."""
-    r_open, r_close = find_work_reader_span(manifest_src, work)
-    line_start = manifest_src.rfind('\n', 0, r_open) + 1
-    entry_indent = ''
-    for ch in manifest_src[line_start:r_open]:
-        if ch in (' ', '\t'):
-            entry_indent += ch
-        else:
-            break
-    # Determine property indentation inside reader: { ... }
-    is_multiline = '\n' in manifest_src[r_open : r_close + 1]
-    if is_multiline:
-        prop_indent = entry_indent + '  '
-    else:
-        prop_indent = entry_indent + '  '
-
-    reader_body = manifest_src[r_open : r_close + 1]
-    props = iter_top_level_properties(reader_body, 0, len(reader_body) - 1)
-
-    if is_multiline:
-        # Modify existing properties in reverse offset order so indices remain valid.
-        tc_prop = next((p for p in props if p[0] == 'textCorrections'), None)
-        mr_prop = next((p for p in props if p[0] == 'morphologyRevision'), None)
-
-        # Infer actual property indent from first multiline property if available.
-        for _, ks, _ in props:
-            ls = reader_body.rfind('\n', 0, ks)
-            if ls != -1:
-                ind = reader_body[ls + 1 : ks]
-                if ind and all(c in (' ', '\t') for c in ind):
-                    prop_indent = ind
-                    break
-
-        edits: list[tuple[int, int, str]] = []
-        tc_ts = format_text_corrections_ts(merged_corrections, key_order, prop_indent)
-        if tc_prop is not None:
-            edits.append((tc_prop[1], tc_prop[2], tc_ts))
-        if mr_prop is not None:
-            edits.append((mr_prop[1], mr_prop[2], f'morphologyRevision: {new_morph_rev}'))
-
-        # Apply edits from right to left
-        updated_body = reader_body
-        for s, e, rep in sorted(edits, key=lambda x: x[0], reverse=True):
-            updated_body = updated_body[:s] + rep + updated_body[e:]
-
-        # Insert missing properties cleanly
-        if mr_prop is None:
-            # Insert morphologyRevision right after opening `{` (or before closing `}`)
-            first_nl = updated_body.find('\n')
-            if first_nl != -1:
-                updated_body = (
-                    updated_body[: first_nl + 1]
-                    + f'{prop_indent}morphologyRevision: {new_morph_rev},\n'
-                    + updated_body[first_nl + 1 :]
-                )
-        if tc_prop is None and merged_corrections:
-            close_brace = len(updated_body) - 1
-            last_nl = updated_body.rfind('\n', 0, close_brace)
-            before_close = updated_body[:close_brace].rstrip()
-            trailing_comma = '' if before_close.endswith(',') or before_close.endswith('{') else ','
-            tc_ts = format_text_corrections_ts(merged_corrections, key_order, prop_indent)
-            if last_nl != -1:
-                updated_body = (
-                    before_close
-                    + trailing_comma
-                    + '\n'
-                    + prop_indent
-                    + tc_ts
-                    + ',\n'
-                    + updated_body[last_nl + 1 :]
-                )
-        return manifest_src[:r_open] + updated_body + manifest_src[r_close + 1 :]
-
-    # Single-line reader: { ... } -> expand cleanly to multi-line reader block.
-    prop_snippets: list[str] = []
-    has_mr = False
-    for name, ks, ve in props:
-        if name == 'morphologyRevision':
-            prop_snippets.append(f'morphologyRevision: {new_morph_rev}')
-            has_mr = True
-        elif name == 'textCorrections':
-            continue
-        else:
-            prop_snippets.append(reader_body[ks:ve].strip())
-    if not has_mr:
-        prop_snippets.append(f'morphologyRevision: {new_morph_rev}')
-    if merged_corrections:
-        prop_snippets.append(format_text_corrections_ts(merged_corrections, key_order, prop_indent))
-    lines = ['{']
-    for snip in prop_snippets:
-        lines.append(f'{prop_indent}{snip},')
-    lines.append(f'{entry_indent}}}')
-    expanded = '\n'.join(lines)
-    return manifest_src[:r_open] + expanded + manifest_src[r_close + 1 :]
+def scan_record(repo_root: Path, work: str) -> dict[str, Any]:
+    """Corrections already written into the XML of one work (lxx-scan-corrections.json)."""
+    return lxx_text.record(repo_root)['works'].get(work, {})
 
 
 def backup_wave_inputs(repo_root: Path, backup_dir: Path, works: list[str]) -> None:
@@ -382,7 +44,7 @@ def backup_wave_inputs(repo_root: Path, backup_dir: Path, works: list[str]) -> N
     backup_dir.mkdir(parents=True, exist_ok=True)
 
     shared_files = [
-        Path('src/io/lxxManifest.ts'),
+        lxx_text.RECORD,
         Path('src/sw.ts'),
         Path('src/io/lxx-glosses/corpus.json'),
         Path('src/io/lxx-glosses/sources.json'),
@@ -396,6 +58,7 @@ def backup_wave_inputs(repo_root: Path, backup_dir: Path, works: list[str]) -> N
 
     for w in works:
         per_work_files = [
+            lxx_text.xml_path(w, repo_root).relative_to(repo_root),
             Path(f'.generate-cache/lxx-syntax/extracted/{w}.json'),
             Path(f'.generate-cache/lxx-syntax/swete/{w}.json'),
             Path(f'public/lxx-morph/{w}.json'),
@@ -422,137 +85,65 @@ def backup_wave_inputs(repo_root: Path, backup_dir: Path, works: list[str]) -> N
 
 
 def apply_wave(repo_root: Path, wave: str, works: list[str]) -> dict[str, Any]:
-    """Back up inputs, merge and validate repairs, and update lxxManifest.ts."""
+    """Back up inputs, validate the repairs, and write the repaired verses into public/lxx/*.xml."""
     cache_dir = repo_root / '.generate-cache/lxx-syntax'
     backup_dir = cache_dir / 'swete-wave-backup' / wave
     backup_wave_inputs(repo_root, backup_dir, works)
 
-    manifest_info = run_tsx_manifest_info(repo_root, works)
-    manifest_path = repo_root / 'src/io/lxxManifest.ts'
-    manifest_src = manifest_path.read_text(encoding='utf-8')
-
     summary: dict[str, Any] = {'wave': wave, 'works': {}}
+    changes: dict[str, tuple[dict[str, str], dict[str, list[list[str]]]]] = {}
 
     for w in works:
-        info = manifest_info[w]
-        swete_path = cache_dir / 'swete' / f'{w}.json'
-        swete = json.loads(swete_path.read_text(encoding='utf-8'))
-        original_verses: dict[str, str] = swete['original']
-        base_verses: dict[str, str] = swete['base']
-        first_key = info['firstKey']
-        opening_text = info['openingText']
+        swete = json.loads((cache_dir / 'swete' / f'{w}.json').read_text(encoding='utf-8'))
+        base: dict[str, str] = swete['base']
+        for v in lxx_text.verses(lxx_text.xml_path(w, repo_root).read_bytes()):
+            if v.key not in swete.get('duplicates', {}) and base.get(v.key) != v.text:
+                raise ValueError(f'{w} {v.key}: the swete export is older than the XML; run swete-export.ts')
 
-        plan_path = cache_dir / 'swete-plans' / f'{w}.json'
-        plan = json.loads(plan_path.read_text(encoding='utf-8'))
-        auto_apply: dict[str, list[list[str]]] = plan.get('auto_apply', {})
-
+        plan = json.loads((cache_dir / 'swete-plans' / f'{w}.json').read_text(encoding='utf-8'))
+        resolved: dict[str, list[list[str]]] = {}
         resolved_path = cache_dir / 'swete-plans' / f'{w}-resolved.json'
-        resolved_by_verse: dict[str, list[list[str]]] = {}
         if resolved_path.exists():
-            resolved = json.loads(resolved_path.read_text(encoding='utf-8'))
-            for item in resolved.get('accepted', []):
-                resolved_by_verse.setdefault(item['verse'], []).append(item['pair'])
+            for item in json.loads(resolved_path.read_text(encoding='utf-8')).get('accepted', []):
+                resolved.setdefault(item['verse'], []).append(item['pair'])
+        sources = {'auto_apply': plan.get('auto_apply', {}), 'resolved': resolved}
+        shipped = scan_record(repo_root, w).get('corrections', {})
 
-        existing_raw: dict[str, Any] = info['textCorrections']
-        existing_pairs: dict[str, list[list[str]]] = {
-            v: normalize_correction_pairs(val) for v, val in existing_raw.items()
-        }
-
-        all_verses = set(existing_pairs) | set(auto_apply) | set(resolved_by_verse)
-        merged: dict[str, list[list[str]]] = {}
+        texts: dict[str, str] = {}
+        added: dict[str, list[list[str]]] = {}
         conflicts: list[dict[str, Any]] = []
-        auto_attempted = 0
-        auto_applied = 0
-        res_attempted = 0
-        res_applied = 0
-        new_verses: list[str] = []
+        attempted = dict.fromkeys(sources, 0)
+        applied = dict.fromkeys(sources, 0)
+        for source, by_verse in sources.items():
+            for v, pairs in by_verse.items():
+                if v not in base:
+                    raise ValueError(f'{w} {v}: verse missing from swete/{w}.json')
+                for before, after in pairs:
+                    if [before, after] in shipped.get(v, []):   # a second replay would double text in place
+                        continue
+                    attempted[source] += 1
+                    text = texts.get(v, base[v])
+                    if text.count(before) != 1:
+                        conflicts.append({'verse': v, 'source': source, 'pair': [before, after]})
+                        continue
+                    texts[v] = ' '.join(text.replace(before, after, 1).split())
+                    added.setdefault(v, []).append([before, after])
+                    applied[source] += 1
 
-        for v in all_verses:
-            if v not in original_verses:
-                raise ValueError(f'{w} {v}: verse missing from swete/{w}.json original')
-            disp = opening_text if v == first_key and opening_text is not None else original_verses[v]
-            verse_pairs: list[list[str]] = []
-
-            # 1. Replay existing manifest pairs first and verify exact match with swete base.
-            for before, after in existing_pairs.get(v, []):
-                if before not in disp:
-                    raise ValueError(
-                        f'{w} {v}: stale existing textCorrection {before!r} not in {disp!r}'
-                    )
-                disp = disp.replace(before, after, 1)
-                verse_pairs.append([before, after])
-            if disp != base_verses[v]:
-                raise ValueError(
-                    f'{w} {v}: replay of existing textCorrections diverged from swete base'
-                )
-
-            # 2. Replay new auto_apply pairs, then resolved accepted pairs sequentially.
-            verse_added = 0
-            shipped = list(verse_pairs)   # applied by an earlier wave: a second replay would double text in place
-            for before, after in auto_apply.get(v, []):
-                if [before, after] in shipped:
-                    continue
-                auto_attempted += 1
-                if disp.count(before) != 1:
-                    conflicts.append({'verse': v, 'source': 'auto_apply', 'pair': [before, after]})
-                    continue
-                disp = disp.replace(before, after, 1)
-                verse_pairs.append([before, after])
-                auto_applied += 1
-                verse_added += 1
-
-            for before, after in resolved_by_verse.get(v, []):
-                if [before, after] in shipped:
-                    continue
-                res_attempted += 1
-                if disp.count(before) != 1:
-                    conflicts.append({'verse': v, 'source': 'resolved', 'pair': [before, after]})
-                    continue
-                disp = disp.replace(before, after, 1)
-                verse_pairs.append([before, after])
-                res_applied += 1
-                verse_added += 1
-
-            if verse_pairs:
-                merged[v] = verse_pairs
-            if verse_added > 0:
-                new_verses.append(v)
-
-        # Final 100% replay check of the entire merged textCorrections[v] against original[v] / openingText
-        for v, pairs in merged.items():
-            disp = opening_text if v == first_key and opening_text is not None else original_verses[v]
-            for before, after in pairs:
-                if before not in disp:
-                    raise ValueError(f'{w} {v}: final replay validation failed on {before!r}')
-                disp = disp.replace(before, after, 1)
-
-        old_rev = info['morphologyRevision']
-        new_rev = (2 if old_rev is None else int(old_rev)) + 1  # an unset revision is cached as v2 (src/persistence/db.ts)
-        key_order = list(original_verses.keys())
-        manifest_src = update_manifest_work_block(
-            manifest_src, w, new_rev, merged, key_order
-        )
-
-        existing_count = sum(len(v) for v in existing_pairs.values())
-        merged_count = sum(len(v) for v in merged.values())
+        order = {k: i for i, k in enumerate(base)}
+        changes[w] = (texts, added)
         summary['works'][w] = {
-            'name': info['name'],
-            'old_morphology_revision': old_rev,
-            'new_morphology_revision': new_rev,
-            'existing_pairs': existing_count,
-            'auto_attempted': auto_attempted,
-            'auto_applied': auto_applied,
-            'resolved_attempted': res_attempted,
-            'resolved_applied': res_applied,
-            'merged_pairs': merged_count,
-            'merged_verses': len(merged),
-            'new_verses': sorted(new_verses, key=lambda k: key_order.index(k) if k in original_verses else 999999),
+            'auto_attempted': attempted['auto_apply'],
+            'auto_applied': applied['auto_apply'],
+            'resolved_attempted': attempted['resolved'],
+            'resolved_applied': applied['resolved'],
+            'new_verses': sorted(added, key=order.__getitem__),
             'conflicts': conflicts,
         }
 
-    tmp_manifest = manifest_path.with_suffix('.ts.tmp')
-    tmp_manifest.write_text(manifest_src, encoding='utf-8')
-    tmp_manifest.replace(manifest_path)
+    for w, (texts, added) in changes.items():
+        lxx_text.write_texts(w, texts, repo_root)
+        lxx_text.add_pairs(w, added, repo_root)
 
     (backup_dir / 'applied-summary.json').write_text(
         json.dumps(summary, ensure_ascii=False, indent=2) + '\n',
@@ -665,11 +256,10 @@ def build_retag_plans(
         old_verses = old_ext['verses']
         new_verses = new_ext['verses']
         inserted = {
-            f"{ins['before'].split(':')[0]}:{verse['label']}"
-            for ins in run_tsx_manifest_info(repo_root, [w])[w]['verseInsertions']
-            for verse in ins['verses']
+            f"{after.rsplit(':', 1)[0]}:{label}" if ':' in after else label
+            for after, label, _ in scan_record(repo_root, w).get('restored', [])
         }
-        # Whole verses may be added only through the manifest's verseInsertions.
+        # Whole verses may be added only with `lxx_text.py insert`.
         if set(old_verses) - set(new_verses) or set(new_verses) - set(old_verses) - inserted:
             diff_keys = sorted(set(old_verses) ^ set(new_verses))
             raise ValueError(f'{w}: verse key set changed: {diff_keys[:10]}')

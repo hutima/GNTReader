@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  LXX_MANIFEST, findLxxManifestEntry, lxxSweteFilename, lxxSweteRawUrl, lxxSweteRepoPath,
+  LXX_MANIFEST, findLxxManifestEntry, lxxSweteFilename,
 } from '@/io/lxxManifest';
 import { LXX_BOOKS, LXX_WORKS, lxxBookUrl } from '@/io/lxxBooks';
 
@@ -42,8 +42,6 @@ describe('Full-LXX Swete build manifest', () => {
       ctsUrn: 'urn:cts:greekLit:tlg0527.tlg034.1st1K-grc2',
     });
     expect(lxxSweteFilename('034', 'grc2')).toBe('tlg0527.tlg034.1st1K-grc2.xml');
-    expect(lxxSweteRepoPath('001')).toBe('data/tlg0527/tlg001/tlg0527.tlg001.1st1K-grc1.xml');
-    expect(lxxSweteRawUrl('001', 'grc1')).toContain('OpenGreekAndLatin/First1KGreek');
   });
 
   it('marks Haggai, Ruth, and Judith as validation holdbacks', () => {

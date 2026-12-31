@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The LXX text files hold the corrected text (v1.2.1): 19,839 corrections, 24 restored verses, 2 renumbered verses and the chapter openings are saved in `public/lxx/*.xml` instead of being applied on every load. No word, parsing or tag changed. The app is about 1.2 MB smaller, and it no longer falls back to the uncorrected scan on GitHub. `scripts/generate/lxx-scan-corrections.json` lists every difference from the scan.
 - The book and chapter selector is a full-screen page with a fixed header and a Close button, instead of a bottom sheet (v1.2.1).
 - The word panel heading shows a transliteration of the word as printed, e.g. "ἀπέθανεν — apethanen" (v1.2.1). Greek is generated in SBL style; Hebrew uses the source's own (ADR-0001 amendment).
 - Fixed stale LXX chapters after syntax updates (FL-009). The reader checks each book’s files on upgrade and retains the previous chapter for offline use. Clear cache & reload now clears saved chapters too.

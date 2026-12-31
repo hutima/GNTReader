@@ -25,7 +25,6 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 SQLITE_GZ = REPO_ROOT / '.generate-cache/openlxx/gsb.sqlite.gz'
 SQLITE_DB = REPO_ROOT / '.generate-cache/openlxx/gsb.sqlite'
-SWETE_REV = 'eb81494731fd632f582c4b94634127bdbd596b43'
 
 WORK_TO_OPENLXX = {
     '001': 'gen', '002': 'exod', '003': 'lev', '004': 'num', '005': 'deut',
@@ -136,7 +135,7 @@ def parse_swete_verses(work: str, suffix: str):
     elif work == '022':
         xml_path = REPO_ROOT / 'public/lxx/tlg0527.tobit-s.openlxx-grc1.xml'
     else:
-        xml_path = REPO_ROOT / '.generate-cache/swete' / SWETE_REV / f'data/tlg0527/tlg{work}/tlg0527.tlg{work}.1st1K-{suffix}.xml'
+        xml_path = REPO_ROOT / f'public/lxx/tlg0527.tlg{work}.1st1K-{suffix}.xml'
     tree = ET.parse(xml_path)
     root = tree.getroot()
     ns = '{http://www.tei-c.org/ns/1.0}'

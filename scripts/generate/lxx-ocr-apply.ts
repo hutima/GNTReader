@@ -1,6 +1,6 @@
 /**
  * Validate Flash OCR review decisions for `013` and `014`, resolve exact Swete
- * `verseDisplay` substrings for `textCorrections`, detect overlaps/collisions,
+ * `verseDisplay` substrings for text corrections, detect overlaps/collisions,
  * and write `scripts/generate/lxx-ocr-flags/<work>-reviewed.json` +
  * `.generate-cache/lxx-syntax/ocr-review/<work>-corrections.json`.
  *

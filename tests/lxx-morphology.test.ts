@@ -121,17 +121,6 @@ describe('LXX morphology alignment', () => {
     expect(reviewed.entries).toContainEqual(['λέγω', 'pres ind act 3rd sg or pres ind mid/pass 2nd sg', 'verb', 'medium']);
   });
 
-  it('renders typographic initials in mixed case and keeps the exact source for matching', () => {
-    const [chapter] = sweteXmlToChapters(xml, book);
-    expect(chapter!.verses[0]!.editionText).toMatchObject({
-      text: 'ΕΝ ΑΡΧΗ ἐποίησεν ὁ θεὸς.',
-      display: 'Ἐν ἀρχῇ ἐποίησεν ὁ θεὸς.',
-    });
-    const psalm = { ...LXX_BOOKS.find((b) => b.num === 19)!, chapters: 1 };
-    const [psalmChapter] = sweteXmlToChapters(xml.replace('ΕΝ ΑΡΧΗ', 'ΜΑΚAPΙΟΣ ἀνήρ'), psalm);
-    expect(psalmChapter!.verses[0]!.editionText?.display).toMatch(/^Μακάριος ἀνήρ/u);
-  });
-
   it('supports native named sections and compound verse labels for later books', () => {
     const esther = { ...book, num: 17, name: 'Esther', chapterLabels: ['prologue'] };
     const text = xml.replace('n="1"', 'n="prologue"').replace('n="5a"', 'n="5a1"');

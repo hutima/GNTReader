@@ -180,16 +180,13 @@ async function previousLxxChapter(bookNum: number, chapter: number): Promise<Rea
 }
 
 async function loadLxxBook(book: BookInfo): Promise<void> {
-  const upstream = lxxBookUrl(book.num);
-  const filename = upstream.slice(upstream.lastIndexOf('/') + 1);
-  const localUrl = `${base()}lxx/${filename}`;
+  // The corrected text exists only here: there is no fallback to the uncorrected scan.
+  const url = `${base()}${lxxBookUrl(book.num).slice(1)}`;
   const version = lxxAssetVersion(book.num);
-  const urls = [`${localUrl}?v=${version}`];
-  if (upstream.startsWith('https://')) urls.push(upstream);
   const work = LXX_WORKS.find((entry) => entry.bookNum === book.num);
   const [xml, morphology, syntax] = await Promise.all([
     fetchFirst(
-      urls,
+      [`${url}?v=${version}`],
       `${book.name} in Greek`,
       { headers: { Accept: 'application/xml' } },
     ),

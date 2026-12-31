@@ -3,6 +3,10 @@
 Works with any agent runtime (Claude, ChatGPT/Codex, Gemini, or a human). Nothing here calls a model.
 The scripts write prompt files and validate answer files. The agent you are using supplies the workers.
 
+The XML in `public/lxx/` holds the final text; nothing corrects it at runtime. `scripts/generate/lxx-scan-corrections.json`
+records the differences from the scan (nothing replays it). To read or edit a verse outside a wave use `scripts/generate/lxx_text.py`
+(`show`, `set`, `insert`; see its docstring), then regenerate the work.
+
 Run everything from the repository root. All in-progress state is on disk under `.generate-cache/lxx-syntax/`
 (git-ignored, on this machine only), so one agent can stop and another can continue.
 
@@ -26,7 +30,7 @@ python3 -B scripts/generate/swete_wave/wave.py status
 
 `status` lists each unfinished wave and the batches that still lack a valid `.out.json`. Progress by book is in
 `docs/restart.md` (LXX section) and `lxx-syntax-progress.json` (`swete.waves`, `swete.next`).
-Uncommitted changes in `src/io/lxxManifest.ts` or `public/lxx-morph/` belong to the open wave. Do not discard them:
+Uncommitted changes in `public/lxx/`, `scripts/generate/lxx-scan-corrections.json` or `public/lxx-morph/` belong to the open wave. Do not discard them:
 finish that wave. Run only one orchestrating agent at a time, and at most 3 workers in total, with no nested workers.
 
 ## Orchestration
@@ -60,7 +64,7 @@ Helpers: `wit.py WORK/VERSE` prints a verse beside both witnesses, `show.py D WO
 T=scripts/generate/swete_wave
 python3 -B $T/review.py prep 012             # writes .generate-cache/lxx-syntax/swete-plans/review-work/012_v*.prompt.txt
 python3 -B $T/review.py gaps 012             # extra batch 012_vg: verses our XML files under a neighbour's number.
-#   Lines marked ABSENT are missing from our text: restore them with verseInsertions in src/io/lxxManifest.ts.
+#   Lines marked ABSENT are missing from our text: restore them with `lxx_text.py insert`.
 #   workers answer each batch, then:
 python3 -B $T/review.py check 012_v00 012_vg
 python3 -B $T/review.py audit 012_v00        # read every line. "DEL[n% also in V]" = n% of the deleted text survives at V;
@@ -76,7 +80,7 @@ python3 -B $T/review.py finish 012           # appends accepted edits to swete-p
 python3 -B $T/attest.py 012                  # review every flagged edit against the full verse
 python3 -B $T/wave.py start wave4 012        # new wave name each time
 python3 -B $T/losses.py wave4 012            # before tagging: text lost or doubled across the whole book. Fix any real loss
-#   or repeat with patch.py (it updates the manifest and the resolved file), also run `patch.py --punct 012`,
+#   or repeat with patch.py (it updates the XML, the record and the resolved file), also run `patch.py --punct 012`,
 #   then `wave.py resume wave4 012` and check again.
 #   workers tag .generate-cache/lxx-syntax/swete-wave-backup/wave4/work/*, then:
 python3 -B $T/wave.py finish wave4 012       # must print errors {}
@@ -138,14 +142,14 @@ multiply the batches by that figure and compare that with what is left of the us
   2026-12-30, mostly `024`-`026`, `033`, parts of `001`, `002`, `016`). Retag only those sentences, never whole books. Also correct the
   clear mistakes `tag_lint.py` shows in the wave 3-4 tags (`τίς ὁ Δαυείδ` all `s`, `ὄνομα τῷ ἑνὶ Βαανά` all `s`).
 - Catch-up wave, text: previously recorded fixes for shipped books wait in `pending-patches.json`; they include the damaged chapter openings of
-  `011`, `013` and `014`. By hand: add `011` 8:22 from Wong with `verseInsertions` (it was fused into 8:21, which its patch cuts back);
+  `011`, `013` and `014`. By hand: add `011` 8:22 from Wong with `lxx_text.py insert` (it was fused into 8:21, which its patch cuts back);
   `013` 14:1 holds only the chapter numeral `XIV` (Swete has no 14:1-20 there).
 
 - `.generate-cache/lxx-syntax/pending-patches.json` lists `[work, verse, before, after]` fixes found while checking reviewed books.
   Apply each with `patch.py` right after `wave.py start` for that book, then `wave.py resume`.
 - Mechanical scan damage left in waves 2-5, for the catch-up wave: capitals inside words (`ἸωσὴΦ`), final sigma inside words (`προςώπου`),
   medial sigma at word end (`ὄροσ`), doubled punctuation (`,.`). No letters change, so `wave.py reuse` keeps the tags.
-- A work without `morphologyRevision` is cached on readers' devices as `v2`. `apply_wave.py` therefore starts at 3. Never set 1 or 2 by hand on such a work.
+- Do not bump `morphologyRevision`: file digests in the download URLs refresh readers' devices.
 
 - Catch-up wave for works applied before `stray` existed: run `review.py stray` on `010`-`014`, `027`, `036`-`038`, `041`.
 - `stops.py` found about 380 misread full stops in shipped books, 244 of them in the Psalms (`027`), not queued. Each fix joins two sentences, which must then be

@@ -1,8 +1,9 @@
 import { describe, expect, it, vi } from 'vitest';
 import { LXX_BOOKS, LXX_REVISION, LXX_SOURCE, LXX_WORKS, lxxAssetVersion, counterpartStart, lxxBookUrl } from '@/io/lxxBooks';
-import { lxxOpeningText, sweteBookInfoFromDocument, sweteXmlToChapters } from '@/io/lxx';
+import { sweteBookInfoFromDocument, sweteXmlToChapters } from '@/io/lxx';
 import { parseXml } from '@/io/lowfat';
-import { lxxVerseFingerprint, lxxWordParts, LXX_MORPH_REVISION } from '@/io/lxxMorphology';
+import { lxxVerseFingerprint, lxxWordParts, LXX_MORPH_REVISION, type LxxMorphology } from '@/io/lxxMorphology';
+import type { LxxSyntax } from '@/io/lxxSyntax';
 import { chapterCacheKey } from '@/persistence/db';
 import { chapterKey, clearMemoryCache, loadChapter } from '@/io/sources';
 
@@ -47,19 +48,19 @@ describe('Swete reading edition', () => {
       .toEqual([[1, 'θεὸς'], [2, 'λέγων'], [3, 'ἀπʼ'], [7, 'γῆς'], [2, 'ἐγένετο']]);
   });
 
-  it('joins the printed Baruch words while retaining the raw TEI text', () => {
+  it('shows the Baruch TEI text exactly as written', () => {
     const book = LXX_BOOKS.find(({ num }) => num === 1050)!;
     const xml = `<root>
       <div subtype="chapter" n="1"><div subtype="verse" n="1"><p>ΚAI οὗτοι οἱ λόγοι τοῦ βιβλίου οὓς ἔγραψεν B αροὺχ υἱὸς Νηρίου υἱοῦ Μαασαίου υἱοῦ Σεδεκίου υἱοῦ Ἀσαδίου υἱοῦ Χελκίου ἐν Βαβυλῶνι,</p></div></div>
-      <div subtype="chapter" n="2"><div subtype="verse" n="24"><p>καὶ οὐκ ὴκούσαμεν τῆς φωνῆς σου ἐργάσασθαι τῷ βασιλεῖ Βαβυλῶνος, καὶ ἔστησας τοὺς λόγους σου οὓ ς ἐλάλησας ἐν χερσὶν τῶν παίδων σου τῶν προφητῶν τοῦ ἐξενεχθῆναι τὰ ὀστᾶ βασιλέων ἡμῶν καὶ τὰ ὀστᾶ τῶν πατέρων ἡμῶν ἐκ τοῦ τόπου αὐτῶν.</p></div></div>
-      <div subtype="chapter" n="3"><div subtype="verse" n="3"><p>ὅτι σὺ καθήμενος τὸν αἰῶνα, καὶ ἡμεῖς ἀπολ. λύμενοι τὸν αἰῶνα.</p></div></div>
+      <div subtype="chapter" n="2"><div subtype="verse" n="24"><p>καὶ οὐκ ἠκούσαμεν τῆς φωνῆς σου ἐργάσασθαι τῷ βασιλεῖ Βαβυλῶνος, καὶ ἔστησας τοὺς λόγους σου οὓς ἐλάλησας ἐν χερσὶν τῶν παίδων σου τῶν προφητῶν τοῦ ἐξενεχθῆναι τὰ ὀστᾶ βασιλέων ἡμῶν καὶ τὰ ὀστᾶ τῶν πατέρων ἡμῶν ἐκ τοῦ τόπου αὐτῶν.</p></div></div>
+      <div subtype="chapter" n="3"><div subtype="verse" n="3"><p>ὅτι σὺ καθήμενος τὸν αἰῶνα, καὶ ἡμεῖς ἀπολλύμενοι τὸν αἰῶνα.</p></div></div>
       <div subtype="chapter" n="4"><div subtype="verse" n="1"><p>Αὕτη ἡ βίβλος τῶν προσταγμάτων τοῦ θεοῦ, καὶ ὁ νόμος ὁ ὑπάρχααον εἰς τὸν αἰώνα· πάντες οἵ κρατοῦντες αὐτὴν, εἰς ζωήν· οἱ δὲ καταλείποντες αὐτὴν ἀποθανοῦνται.</p></div></div>
       <div subtype="chapter" n="5"><div subtype="verse" n="1"><p>Ἔκδυσαι, Ἰερουσαλήμ, τὴν στολὴν τοῦ πένθους καὶ τῆς κακώσεως σου, καὶ ἔνδυσαι τὴν εὐπρέπειαν τῆς παρά τοῦ θεοῦ δόξης εἰς τὸν αἰῶνα.</p></div></div>
     </root>`;
     const chapters = sweteXmlToChapters(xml, book);
     expect(chapters.slice(1, 3).map(chapter => chapter.verses[0]?.editionText)).toMatchObject([
-      { label: '24', text: 'καὶ οὐκ ὴκούσαμεν τῆς φωνῆς σου ἐργάσασθαι τῷ βασιλεῖ Βαβυλῶνος, καὶ ἔστησας τοὺς λόγους σου οὓ ς ἐλάλησας ἐν χερσὶν τῶν παίδων σου τῶν προφητῶν τοῦ ἐξενεχθῆναι τὰ ὀστᾶ βασιλέων ἡμῶν καὶ τὰ ὀστᾶ τῶν πατέρων ἡμῶν ἐκ τοῦ τόπου αὐτῶν.', display: 'καὶ οὐκ ἠκούσαμεν τῆς φωνῆς σου ἐργάσασθαι τῷ βασιλεῖ Βαβυλῶνος, καὶ ἔστησας τοὺς λόγους σου οὓς ἐλάλησας ἐν χερσὶν τῶν παίδων σου τῶν προφητῶν τοῦ ἐξενεχθῆναι τὰ ὀστᾶ βασιλέων ἡμῶν καὶ τὰ ὀστᾶ τῶν πατέρων ἡμῶν ἐκ τοῦ τόπου αὐτῶν.' },
-      { label: '3', text: 'ὅτι σὺ καθήμενος τὸν αἰῶνα, καὶ ἡμεῖς ἀπολ. λύμενοι τὸν αἰῶνα.', display: 'ὅτι σὺ καθήμενος τὸν αἰῶνα, καὶ ἡμεῖς ἀπολλύμενοι τὸν αἰῶνα.' },
+      { label: '24', text: 'καὶ οὐκ ἠκούσαμεν τῆς φωνῆς σου ἐργάσασθαι τῷ βασιλεῖ Βαβυλῶνος, καὶ ἔστησας τοὺς λόγους σου οὓς ἐλάλησας ἐν χερσὶν τῶν παίδων σου τῶν προφητῶν τοῦ ἐξενεχθῆναι τὰ ὀστᾶ βασιλέων ἡμῶν καὶ τὰ ὀστᾶ τῶν πατέρων ἡμῶν ἐκ τοῦ τόπου αὐτῶν.' },
+      { label: '3', text: 'ὅτι σὺ καθήμενος τὸν αἰῶνα, καὶ ἡμεῖς ἀπολλύμενοι τὸν αἰῶνα.' },
     ]);
   });
 
@@ -73,13 +74,33 @@ describe('Swete reading edition', () => {
     expect(chapterCacheKey(LXX_SOURCE, 32, 2, null)).toBe(`${LXX_SOURCE}-v${LXX_WORKS.find((work) => work.bookNum === 32)!.morphologyRevision}/32/2`);
   });
 
+  it('yields no tokens or syntax for a stale fingerprint', () => {
+    const text = 'λόγος, ἐστίν.';
+    const xml = `<root><div subtype="chapter" n="1"><div subtype="verse" n="1"><p>${text}</p></div></div></root>`;
+    const morphology: LxxMorphology = {
+      textRevision: LXX_REVISION, annotationRevision: LXX_MORPH_REVISION, work: '001',
+      entries: [['λόγος', 'N-NSM', 'noun', 'reviewed'], ['εἰμί', 'V-PAI-3S', 'verb', 'reviewed']],
+      verses: { '1:1': [lxxVerseFingerprint(text), [1, 2]] },
+    };
+    const syntax: LxxSyntax = {
+      version: 1, textRevision: LXX_REVISION, work: '001', rules: ['S-V'], clauses: [1],
+      verses: { '1:1': [lxxVerseFingerprint(text), [1, 1, 1, 2]] },
+    };
+    const tokens = (m: LxxMorphology, s: LxxSyntax) =>
+      sweteXmlToChapters(xml, { ...LXX_BOOKS[0]!, chapters: 1 }, m, s)[0]!.verses[0]!.tokens;
+    expect(tokens(morphology, syntax)[0]).toMatchObject({ syntax: { role: 's' } });
+    expect(tokens({ ...morphology, verses: { '1:1': ['stale', [1, 2]] } }, syntax)).toEqual([]);
+    const unsynced = tokens(morphology, { ...syntax, verses: { '1:1': ['stale', [1, 1, 1, 2]] } });
+    expect(unsynced).toHaveLength(2);
+    expect(unsynced[0]!.syntax).toBeUndefined();
+  });
+
   it('requires a complete, ordered set of chapters', () => {
     expect(() => sweteXmlToChapters(XML, LXX_BOOKS[0]!)).toThrow('Incomplete Greek text');
   });
 
   it('keeps the Hebrew and Greek chapter caches separate and deduplicates a Greek book load', async () => {
-    // Verse 99 exists in no chapter, so this stand-in text never meets a Genesis transcription correction.
-    const xml = XML.replace('n="1"><head>I</head>', 'n="CHAPTER"><head>I</head>').replace('n="9"', 'n="99"');
+    const xml = XML.replace('n="1"><head>I</head>', 'n="CHAPTER"><head>I</head>');
     const body = `<root>${Array.from({ length: 50 }, (_, i) =>
       xml.replace('CHAPTER', String(i + 1))).join('')}</root>`;
     const version = lxxAssetVersion(1);
@@ -110,9 +131,9 @@ describe('Swete reading edition', () => {
     }
   });
 
-  it('keeps native Jonah references and fingerprints while displaying print corrections', () => {
+  it('keeps native Jonah references and leaves the text unchanged', () => {
     const book = LXX_BOOKS.find((entry) => entry.num === 32)!;
-    const verse = '⁵καὶ ἐγώ εἶπα Ἀπῶσμαι ἐξ ὀφθαλμῶν σου· ἆρα προσθήσω τοῦ ἐπιβλέψαι πρὸς τὸν λαὸν τὸν ἅγιόν σου;';
+    const verse = '⁵καὶ ἐγώ εἶπα Ἀπῶσμαι ἐξ ὀφθαλμῶν σου· ἄρα προσθήσω τοῦ ἐπιβλέψαι πρὸς τὸν ναὸν τὸν ἅγιόν σου;';
     const source = ['ΚΑΙ ἐγένετο', verse, 'καὶ', 'ἐν σκιῷ'];
     const labels = [1, 5, 1, 5];
     const xml = `<root>${source.map((line, i) =>
@@ -122,9 +143,7 @@ describe('Swete reading edition', () => {
     expect(chapters.map((chapter) => chapter.verses[0]?.ref)).toEqual([
       'Jonah 1:1', 'Jonah 2:5', 'Jonah 3:1', 'Jonah 4:5',
     ]);
-    expect(chapters[1]!.verses[0]!.editionText).toMatchObject({
-      text: verse, display: 'καὶ ἐγώ εἶπα Ἀπῶσμαι ἐξ ὀφθαλμῶν σου· ἄρα προσθήσω τοῦ ἐπιβλέψαι πρὸς τὸν ναὸν τὸν ἅγιόν σου;',
-    });
+    expect(chapters[1]!.verses[0]!.editionText).toEqual({ label: '5', heading: '', text: verse });
     for (const chapter of chapters) {
       expect(counterpartStart(32, chapter.chapter, 'lxx')).toEqual({ chapter: chapter.chapter });
       expect(counterpartStart(32, chapter.chapter, 'hebrew')).toEqual({ chapter: chapter.chapter });
@@ -132,24 +151,24 @@ describe('Swete reading edition', () => {
     expect(counterpartStart(32, 5, 'lxx')).toBeUndefined();
   });
 
-  it('keeps Swete Nahum references and the unmodified source for fingerprinting', () => {
+  it('keeps Swete Nahum references and leaves the text unchanged', () => {
     const book = LXX_BOOKS.find((entry) => entry.num === 34)!;
     const xml = `<root>
       <div subtype="chapter" n="1">
-        <div subtype="verse" n="1"><p>ΑΗΜΜA Νινευή</p></div>
-        <div subtype="verse" n="15"><p>δοὺ ἐπὶ τὰ ὄρη</p></div>
+        <div subtype="verse" n="1"><p>Λῆμμα Νινευή</p></div>
+        <div subtype="verse" n="15"><p>ἰδοὺ ἐπὶ τὰ ὄρη</p></div>
       </div>
       <div subtype="chapter" n="2"><div subtype="verse" n="1"><p>Συντετέλεσται, ἐξῆρται·</p></div></div>
-      <div subtype="chapter" n="3"><div subtype="verse" n="1"><p>οὐ ψηλαφηθῇσεται θήρα.</p></div></div>
+      <div subtype="chapter" n="3"><div subtype="verse" n="1"><p>οὐ ψηλαφηθήσεται θήρα.</p></div></div>
     </root>`;
     const chapters = sweteXmlToChapters(xml, book);
     expect(chapters.flatMap((chapter) => chapter.verses.map((verse) => verse.ref)))
       .toEqual(['Nahum 1:1', 'Nahum 1:15', 'Nahum 2:1', 'Nahum 3:1']);
     expect(chapters[0]!.verses.map((verse) => verse.editionText)).toMatchObject([
-      { text: 'ΑΗΜΜA Νινευή', display: 'Λῆμμα Νινευή' },
-      { text: 'δοὺ ἐπὶ τὰ ὄρη', display: 'ἰδοὺ ἐπὶ τὰ ὄρη' },
+      { text: 'Λῆμμα Νινευή' },
+      { text: 'ἰδοὺ ἐπὶ τὰ ὄρη' },
     ]);
-    expect(chapters[2]!.verses[0]!.editionText?.display).toBe('οὐ ψηλαφηθήσεται θήρα.');
+    expect(chapters[2]!.verses[0]!.editionText?.text).toBe('οὐ ψηλαφηθήσεται θήρα.');
   });
 
   it('switches Nahum chapter openings across the split messenger passage', () => {
@@ -207,7 +226,7 @@ describe('Swete reading edition', () => {
     expect(chapter!.verses).toHaveLength(1);
     expect(chapter!.verses[0]).toMatchObject({
       ref: 'Isaiah 32:1',
-      editionText: { label: '1', heading: 'Τάδε λέγει Κύριος', text: 'ἰδοὺ γὰρ βασιλεὺς δίκαιος βασιλεύσει, καὶ ἄρχοντες μετὰ κρίσεως ἄρυβήσεται', display: 'ἰδοὺ γὰρ βασιλεὺς δίκαιος βασιλεύσει, καὶ ἄρχοντες μετὰ κρίσεως ἄρξουσιν' },
+      editionText: { label: '1', heading: 'Τάδε λέγει Κύριος', text: 'ἰδοὺ γὰρ βασιλεὺς δίκαιος βασιλεύσει, καὶ ἄρχοντες μετὰ κρίσεως ἄρυβήσεται' },
     });
   });
 
@@ -215,16 +234,16 @@ describe('Swete reading edition', () => {
     const xml = `<TEI xmlns="http://www.tei-c.org/ns/1.0"><text><body><div type="edition">
       <head>ΕΠΙΣΤΟΛΗ ΙΕΡΕΜΙΟΥ</head>
       <p>Ἀντίγραφον ἐπιστολῆς</p>
-      <div subtype="verse" n="1"><p>Διὰ τὰς ἁμαρτίας ὑμῶν ἄς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων.</p></div>
-      <div subtype="verse" n="2"><p>εἰσελθόντες οὗν εἰς Βαβυλῶνα ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης.</p></div>
+      <div subtype="verse" n="1"><p>Διὰ τὰς ἁμαρτίας ὑμῶν ἃς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων.</p></div>
+      <div subtype="verse" n="2"><p>εἰσελθόντες οὖν εἰς Βαβυλῶνα ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης.</p></div>
     </div></body></text></TEI>`;
     const book = sweteBookInfoFromDocument(parseXml(xml), { num: 1052, name: 'Letter of Jeremiah', abbr: 'EpJer' });
     expect(book).toMatchObject({ chapters: 1, chapterLabels: [''] });
     const [chapter] = sweteXmlToChapters(xml, book);
     expect(chapter!.chapterLabel).toBe('');
-    expect(chapter!.verses.map((v) => ({ ref: v.ref, heading: v.editionText?.heading, text: v.editionText?.text, display: v.editionText?.display }))).toEqual([
-      { ref: 'Letter of Jeremiah 1', heading: 'Ἀντίγραφον ἐπιστολῆς', text: 'Διὰ τὰς ἁμαρτίας ὑμῶν ἄς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων.', display: 'Διὰ τὰς ἁμαρτίας ὑμῶν ἃς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων.' },
-      { ref: 'Letter of Jeremiah 2', heading: '', text: 'εἰσελθόντες οὗν εἰς Βαβυλῶνα ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης.', display: 'εἰσελθόντες οὖν εἰς Βαβυλῶνα ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης.' },
+    expect(chapter!.verses.map((v) => ({ ref: v.ref, heading: v.editionText?.heading, text: v.editionText?.text }))).toEqual([
+      { ref: 'Letter of Jeremiah 1', heading: 'Ἀντίγραφον ἐπιστολῆς', text: 'Διὰ τὰς ἁμαρτίας ὑμῶν ἃς ἡμαρτήκατε ἐναντίον τοῦ θεοῦ ἀχθήσεσθε εἰς Βαβυλῶνα αἰχμάλωτοι ὑπὸ Ναβουχοδονοσὸρ βασιλέως τῶν Βαβυλωνίων.' },
+      { ref: 'Letter of Jeremiah 2', heading: '', text: 'εἰσελθόντες οὖν εἰς Βαβυλῶνα ἔσεσθε ἐκεῖ ἔτη πλείονα καὶ χρόνον μακρὸν ἕως γενεῶν ἑπτά· μετὰ τοῦτο δὲ ἐξάξω ὑμᾶς ἐκεῖθεν μετʼ εἰρήνης.' },
     ]);
   });
 
@@ -274,8 +293,6 @@ describe('Swete reading edition', () => {
     expect(lxxWordParts('XXXII')).toBeUndefined();
     expect(lxxWordParts('A')).toBeUndefined();
     expect(lxxWordParts('o')).toBeUndefined();
-    expect(lxxOpeningText('ΚAI ἐγένετο', 33)).toBe('Και ἐγένετο');
-    expect(lxxOpeningText('AΣΩΜΕΝ τῷ κυρίῳ', 1028)).toBe('Ασωμεν τῷ κυρίῳ');
   });
 
   it('aligns canonical Hebrew and LXX books including Kingdoms/Samuel-Kings, Judges, Ezra-Nehemiah, Daniel, Joel, and Malachi', () => {

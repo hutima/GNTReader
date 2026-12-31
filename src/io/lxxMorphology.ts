@@ -16,7 +16,7 @@ export const LxxMorphologySchema = z.object({
   annotationRevision: z.literal(LXX_MORPH_REVISION),
   work: z.string(),
   entries: z.array(LxxAnnotationSchema),
-  // Ref -> [hash of source Swete verse, entry ids by display chunk]. 0 = no match.
+  // Ref -> [hash of the verse text, entry ids by word]. 0 = no match.
   verses: z.record(z.tuple([z.string(), z.array(z.number().int().nonnegative())])),
 });
 export type LxxMorphology = z.infer<typeof LxxMorphologySchema>;
@@ -51,7 +51,7 @@ export function lxxWordParts(chunk: string) {
 
 const encoder = new TextEncoder();
 
-/** Stable fingerprint of the source text, before display corrections. */
+/** Stable fingerprint of a verse's text in `public/lxx/`. */
 export function lxxVerseFingerprint(text: string): string {
   let hash = 2166136261;
   for (const byte of encoder.encode(text)) hash = Math.imul(hash ^ byte, 16777619);

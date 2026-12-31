@@ -1,10 +1,10 @@
 import { bookInfo, type BookInfo } from './books';
 import {
-  LXX_MANIFEST, LXX_REVISION, lxxSweteFilename, lxxSweteRawUrl, lxxSweteRepoPath,
+  LXX_MANIFEST, LXX_REVISION, lxxSweteFilename,
   type LxxEditionSuffix, type LxxReaderConfig,
 } from './lxxManifest';
 
-export { LXX_MANIFEST, LXX_REVISION, lxxSweteFilename, lxxSweteRawUrl, lxxSweteRepoPath };
+export { LXX_MANIFEST, LXX_REVISION, lxxSweteFilename };
 export type { LxxEditionSuffix };
 
 export type OtEdition = 'hebrew' | 'lxx' | 'bsb';
@@ -18,7 +18,7 @@ export interface LxxWork extends LxxReaderConfig {
   editionSuffix: LxxEditionSuffix | null;
   /** Exact TEI XML filename. */
   filename: string;
-  /** Path inside OpenGreekAndLatin/First1KGreek or local `public/lxx/...`. */
+  /** The corrected text in this repository, `public/lxx/...`. */
   swetePath: string;
   /** Whether this work is fully reviewed ('released') or accessible in partial form ('staged'). */
   state: 'released' | 'staged';
@@ -77,8 +77,7 @@ export function lxxAssetVersion(bookNum: number): string {
 export function lxxBookUrl(bookNum: number): string {
   const entry = LXX_WORKS.find((item) => item.bookNum === bookNum);
   if (!entry) throw new Error('This book is not yet available in Greek.');
-  if (entry.swetePath.startsWith('public/')) return `/${entry.swetePath.slice('public/'.length)}`;
-  return lxxSweteRawUrl(entry.work, entry.editionSuffix ?? 'grc1', LXX_REVISION);
+  return `/${entry.swetePath.slice('public/'.length)}`;
 }
 
 // Greek Jeremiah 25–52, in Swete order. Entries are the Hebrew chapters

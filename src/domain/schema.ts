@@ -170,6 +170,7 @@ export const ReadingVerseSchema = z.object({
     label: z.string(),
     text: z.string(),
     heading: z.string(),
+    /** Only in LXX chapters saved before v1.2.1, whose `text` was the uncorrected scan. */
     display: z.string().optional(),
   }).optional(),
   /** Syntax metadata for Greek word slots lacking a morphology entry (keyed by 1-based wordIndex). */

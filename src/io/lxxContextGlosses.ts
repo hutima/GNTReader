@@ -24,7 +24,7 @@ const contextGlosses: Partial<Record<string, z.infer<typeof contextRow>>> =
 
 export function lxxContextTokens(verse: ReadingVerse, display: string): ReadingToken[] {
   const row = contextGlosses[verse.ref];
-  if (!row || !verse.editionText || row[0] !== lxxVerseFingerprint(verse.editionText.text)) return [];
+  if (!row || row[0] !== lxxVerseFingerprint(display)) return [];
   const chunks = display.split(' ');
   return row[1].flatMap(([wordIndex, expected, gloss, citation]) => {
     if (chunks[wordIndex - 1] !== expected) return [];

@@ -1,5 +1,5 @@
 """attest.py [--drop] BATCH|WORK ... : flag edits introducing words not attested by Wong/Jasinski at that verse (+-1), or deleting words the witness has, or not bringing the verse closer to a witness.
-Run it before the edits are applied to the manifest.
+Run it before the edits are written to public/lxx.
 WORK audits <work>-resolved.json; --drop removes flagged UNATTESTED edits there."""
 import sys,json,re,difflib,pickle,unicodedata as ud
 from pathlib import Path

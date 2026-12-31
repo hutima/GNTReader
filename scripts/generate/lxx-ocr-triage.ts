@@ -9,7 +9,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DOMParser } from '@xmldom/xmldom';
 import { sweteDocumentToChapters } from '@/io/lxx';
-import { LXX_BOOKS, LXX_REVISION, LXX_WORKS } from '@/io/lxxBooks';
+import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { lxxWordParts, type LxxMorphology } from '@/io/lxxMorphology';
 import { REPO_ROOT } from './harness';
 import type { ExtractedWork } from './lxx-syntax-extract';
@@ -125,9 +125,7 @@ function main() {
     const morphPath = join(REPO_ROOT, 'public/lxx-morph', `${work}.json`);
     const morphology = JSON.parse(readFileSync(morphPath, 'utf8')) as LxxMorphology;
 
-    const swetePath = workEntry.swetePath.startsWith('public/')
-      ? join(REPO_ROOT, workEntry.swetePath)
-      : join(REPO_ROOT, '.generate-cache/swete', LXX_REVISION, workEntry.swetePath);
+    const swetePath = join(REPO_ROOT, workEntry.swetePath);
     const doc = new DOMParser().parseFromString(readFileSync(swetePath, 'utf8'), 'application/xml');
     const chapters = sweteDocumentToChapters(doc as unknown as Document, book, morphology);
 
@@ -137,7 +135,7 @@ function main() {
       for (const v of ch.verses) {
         if (!v.editionText) continue;
         const vk = chLabel ? `${chLabel}:${v.editionText.label}` : v.editionText.label;
-        verseDisplayMap.set(vk, v.editionText.display ?? v.editionText.text);
+        verseDisplayMap.set(vk, v.editionText.text);
       }
     }
 

@@ -114,7 +114,7 @@ def plan(export, jasinski, wong, prior):
     for verse in protected & current.keys():
         original = export.get("original", {}).get(verse)
         base = keys(current[verse])
-        if original is None:
+        if original is None or original == current[verse]:   # corrected before, but not known where
             protected_words[verse] = set(range(len(base)))
         else:
             protected_words[verse] = {
