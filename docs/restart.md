@@ -312,7 +312,7 @@ Start only when all three v1.2.1 items are live. Use spare tokens, but only **up
 2. **Low-confidence morphology.** 5,261 words are marked low confidence. Confirm or correct the frequent forms first.
 3. **Syntax tags.** Read the unread `tag_lint.py` flags, worst books first: `015`, `025`, `017`, `024`, `018`, `016`. Many are valid; read before changing. Fix single sentences with
    `settag.py` or `splitclause.py`. 65,757 words have no clause or role; most are connecting words left untagged on purpose, so check only content words among them.
-4. **Old data errors.** Duplicate verse labels in `030`, one verse without morphology in `028`, and stale lexicon counts (`npm run generate:lxx-crosswalk`).
+4. **Old data errors.** Duplicate verse labels in `030`, one verse without morphology in `028`. (`028` and the stale lexicon counts are fixed; `030` is left.)
 
 **Progress (2026-12-30, after v1.2.1).** Of the 2,709 words without a grammar entry, 2,325 read exactly as in Wong: the text is sound and only the entry was
 missing, so no text edit or retagging is needed. They are 1,643 forms in 7 batches of 260. Two workers parse each form independently (`brief.md`), and `merge.py`
@@ -355,7 +355,7 @@ wave 18), 69b98be (lexicon), cf10854 (grammar data and lint fixes). Left over, n
 - **Older tags.** `tag_lint.py` flags were read for `010`-`014`, `027`, `036`-`038` and `041` only. The highest unread rates are in `015`, `025`, `017`, `024`,
   `018` and `016`. Many flags are valid lists, so read each one before changing it.
 - **Older data errors.** `swete_verify.py` reports duplicate verse labels in `030` (3 verses) and one verse without morphology in `028`.
-- **Lexicon counts.** `public/wordstudy/greek-lexicon-v1-*.json` still has the word counts from before the text fixes (`npm run generate:lxx-crosswalk`).
+- **Lexicon counts.** Refreshed 2026-12-30 with `npm run generate:lxx-crosswalk` (10 seconds). Run it again after any batch that changes morphology.
 - Extracts in `.generate-cache` go stale when `generate:lxx` runs. Rerun `generate:lxx-syntax:extract` before counting anything from them.
 
 ## QC plan (2026-12-30, measured on 3de835b; finished, kept for reference)

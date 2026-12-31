@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The combined Greek lexicon counts the corrected LXX text and its new grammar data: about 19,000 more LXX occurrences and 555 more entries.
 - The Strong's lookup has the Lexeme search's fixed alphabet rail for every list: Strong's Greek, Strong's Hebrew and LXX + NT. LXX + NT shows all its entries at once.
 - 253 LXX sentences in 1-2 Chronicles, 1 Esdras, Ezra-Nehemiah, 2 Maccabees and 3 Maccabees have corrected syntax tags, found by the automatic checks and read one by one by a model.
 - The English (BSB) edition has the Original / Gloss switch. Gloss shows a reverse interlinear: each English phrase with its Greek or Hebrew word below, and a dash for words the BSB leaves untranslated. The alignment is Berean's own (public domain), about 200 KB per book, loaded when needed and kept for offline use.
