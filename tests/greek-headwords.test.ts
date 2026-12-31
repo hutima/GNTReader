@@ -39,6 +39,22 @@ describe('dictionary rows', () => {
     expect(rows('ἁμαρτωλός')[0]!.gloss).toBe('sinful; sinner');
   });
 
+  it('joins spellings that differ in a capital, or in ει and ι', () => {
+    for (const [lemma, strong, other] of [['Σαβαώθ', 'G4519', 'σαβαώθ'], ['Χριστός', 'G5547', 'χριστός'], ['οἶκος', 'G3624', 'Οἶκος'],
+      ['Σιών', 'G4622', 'Σειών'], ['Λευί', 'G3017', 'Λευεί'], ['σάπφιρος', 'G4552', 'σάπφειρος'], ['Ἐλαιῶν', 'G1638', 'ἐλαιών']]) {
+      expect(rows(lemma!), lemma).toHaveLength(1);
+      expect(rows(lemma!)[0]!.strongs, lemma).toEqual([strong]);
+      expect(rows(other!), other).toEqual([]);
+    }
+  });
+
+  it('puts LXX uses without a number under the plain word’s number', () => {
+    for (const [lemma, strongs] of Object.entries({ ἅγιος: ['G39', 'G40'], καλός: ['G2566', 'G2570'], ἐσθίω: ['G2068', 'G5315'], Ἰησοῦς: ['G2424', 'G2499'] })) {
+      expect(rows(lemma).map(row => row.strongs[0]).sort(), lemma).toEqual(strongs);
+    }
+    expect(rows('ἅγιος').find(row => row.strongs[0] === 'G40')!.kind).toBe('shared');
+  });
+
   it('prints plain headwords and a gloss for every row', () => {
     expect(groups.filter(row => /[^\p{Script=Greek}\p{M}()᾿’]/u.test(row.lemma)).map(row => row.lemma)).toEqual([]);
     expect(groups.filter(row => !row.gloss).map(row => row.lemma)).toEqual([]);
@@ -58,7 +74,7 @@ describe('dictionary rows', () => {
   });
 
   it('keeps different words apart', () => {
-    for (const [a, b] of [['τίς', 'τις'], ['ποῦ', 'πού'], ['γάζα', 'Γάζα'], ['ἐν', 'εἰς'], ['ἀβατόω', 'ἄβατος']]) {
+    for (const [a, b] of [['τίς', 'τις'], ['ποῦ', 'πού'], ['γάζα', 'Γάζα'], ['λίβανος', 'Λίβανος'], ['ῥώμη', 'Ῥώμη'], ['πέτρος', 'Πέτρος'], ['ἐν', 'εἰς'], ['ἀβατόω', 'ἄβατος']]) {
       expect(rows(a!), a).toHaveLength(1);
       expect(rows(b!), b).toHaveLength(1);
       expect(rows(a!)[0]).not.toBe(rows(b!)[0]);

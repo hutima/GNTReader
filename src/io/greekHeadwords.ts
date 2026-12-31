@@ -30,13 +30,30 @@ const SAME = new Map([
   ['φίλιππος', 'Φίλιππος'], ['νουμήνιος', 'Νουμήνιος'], ['φοινίκη', 'Φοινίκη'], ['μάγδωλος', 'Μάγδωλος'], ['ἀσηρώθ', 'Ἁσηρώθ'],
   ['Ἰεροσολυμίτης', 'Ἱεροσολυμίτης'], ['Ἀρέτας', 'Ἁρέτας'], ['Ἀμάν', 'Ἁμάν'], ['Ἀδάδ', 'Ἁδάδ'], ['Ἀσιήλ', 'Ἁσιήλ'], ['Ἀννών', 'Ἁννών'], ['Ἐμμώρ', 'Ἑμμώρ'],
   ['χάλκεος', 'χαλκοῦς'], ['ἀνάθημα', 'ἀνάθεμα'], ['ὀστοῦν', 'ὀστέον'], ['τὶς', 'τις'],
+  // A title, or a place named with an ordinary word (`Οἶκος θεοῦ`).
+  ['σαβαώθ', 'Σαβαώθ'], ['Χριστός', 'χριστός'], ['Δίδυμος', 'δίδυμος'], ['Ἐπιφανής', 'ἐπιφανής'], ['Λιμήν', 'λιμήν'], ['Ἐλαιῶν', 'ἐλαιών'],
+  ['Ἀδικία', 'ἀδικία'], ['Βάλανος', 'βάλανος'], ['Βουνός', 'βουνός'], ['Εἶδος', 'εἶδος'], ['Μισθός', 'μισθός'], ['Οἶκος', 'οἶκος'],
+  ['Παρεμβολή', 'παρεμβολή'], ['Πένθος', 'πένθος'], ['Σύγχυσις', 'σύγχυσις'], ['Φρέαρ', 'φρέαρ'],
+  // ει or ι, and one consonant or two.
+  ['δανίζω', 'δανείζω'], ['δανειστής', 'δανιστής'], ['εἰδώλιον', 'εἰδωλεῖον'], ['ἰδέα', 'εἰδέα'], ['κακοπάθεια', 'κακοπαθία'],
+  ['πανοικί', 'πανοικεί'], ['πορία', 'πορεία'], ['σάπφειρος', 'σάπφιρος'], ['ταμιεῖον', 'ταμεῖον'], ['φαρμακία', 'φαρμακεία'],
+  ['χαλκεῖον', 'χαλκίον'], ['ἀπορρίπτω', 'ἀπορίπτω'], ['ἐπιρρίπτω', 'ἐπιρίπτω'], ['γιώρας', 'γειώρας'], ['ἐκλογιστεία', 'ἐκλογιστία'],
+  ['ἑστιατορεία', 'ἑστιατορία'], ['λιχήν', 'λειχήν'], ['ναζειραῖος', 'ναζιραῖος'], ['ὀρφανεία', 'ὀρφανία'], ['παρδάλιος', 'παρδάλειος'],
+  ['πολυανδρεῖον', 'πολυάνδριον'], ['φυγαδεῖον', 'φυγάδιον'], ['Ἰωάνης', 'Ἰωάννης'], ['Σαδδώκ', 'Σαδώκ'], ['Ἰεροσολυμείτης', 'Ἱεροσολυμίτης'],
 ].map(pair => pair.map(lemma => lemma.normalize('NFC')) as [string, string]));
 
 /** Homonyms that the source numbers itself, and their Strong's numbers. */
 const HOMONYMS: Readonly<Record<string, string>> = { 'lxx:verb|ἄπειμι (i)': 'G548', 'lxx:verb|ἄπειμι (ii)': 'G549' };
 
-/** MACULA writes some of the indefinite `τις` with the accent of the question word. */
-const RESPELLED: Readonly<Record<string, string>> = { 'nt:G5100:pronoun|τίσ': 'τις' };
+/**
+ * Of a word with several Strong's numbers, the one that means the plain word (`ἅγιος` G40, beside
+ * `τὰ ἅγια` G39). It takes the entries without a number that nothing else places; reviewed by hand.
+ */
+const PRINCIPAL = new Set(`G40 G159 G301 G680 G942 G1487 G2068 G2424 G2570 G3173 G3403 G3757 G3778 G3956 G3962 G4012 G4113 G4150 G4190
+  G4308 G4387 G4413 G5036 G5306 G5333`.split(/\s+/u));
+
+/** MACULA writes some of the indefinite `τις` with the accent of the question word, and one `οὔ` like the relative. */
+const RESPELLED: Readonly<Record<string, string>> = { 'nt:G5100:pronoun|τίσ': 'τις', 'nt:G3756:adverb|οὗ': 'οὐ' };
 
 /** A headword as printed: `Ἁδασάν (II)`, `γηράσκω/γηράω` and `ια᾽` lose the source's own marks. */
 const printed = (lemma: string) =>
@@ -44,14 +61,16 @@ const printed = (lemma: string) =>
 
 /**
  * The spelling that variants of a word share. Accent, iota subscript and diaeresis never count.
- * A breathing counts in names only (`Ἀδά`, `Ἅδα`), and a capital always does (`γάζα`, `Γάζα`).
+ * A breathing counts in names only (`Ἀδά`, `Ἅδα`), and ει is ι in names only (`Σειών`, `Σιών`).
+ * A capital counts (`γάζα`, `Γάζα`) except in the words listed in SAME.
  */
 export function headwordKey(lemma: string): string {
   const nfc = printed(lemma).replace(/\([νς]\)$/u, '');
   const word = SAME.get(nfc) ?? nfc;
   if (DIFFERENT.has(word)) return '=' + word;
-  const marks = /^\p{Lu}/u.test(word) ? /[\u0300\u0301\u0342\u0345\u0308]/gu : /\p{M}/gu;
-  return word.normalize('NFD').replace(marks, '').normalize('NFC');
+  const name = /^\p{Lu}/u.test(word);
+  const bare = word.normalize('NFD').replace(name ? /[\u0300\u0301\u0342\u0345\u0308]/gu : /\p{M}/gu, '');
+  return (name ? bare.replace(/ει/gu, 'ι').replace(/^Ει/u, 'Ι') : bare).normalize('NFC');
 }
 
 const partsOfSpeech = (entry: GreekLexiconEntry) =>
@@ -82,7 +101,7 @@ function joinGlosses(parts: readonly GreekLexiconEntry[]): string {
 /**
  * Split the spellings of one word by Strong's number: two numbers are always two rows. An entry
  * without a number joins the only row there is, else the only one that shares its part of speech
- * or gloss, else it stays a row of its own.
+ * or gloss, else the principal number's row; failing all, it stays a row of its own.
  */
 function splitByStrongs(parts: readonly GreekLexiconEntry[]): GreekLexiconEntry[][] {
   const numbered = new Map<string, GreekLexiconEntry[]>();
@@ -102,7 +121,8 @@ function splitByStrongs(parts: readonly GreekLexiconEntry[]): GreekLexiconEntry[
       return found.length === 1 ? found[0] : undefined;
     };
     const row = only(known => entryStrongs(known).length > 0 && partsOfSpeech(known).some(pos => partsOfSpeech(part).includes(pos)))
-      ?? only(known => entryStrongs(known).length > 0 && agree(known.gloss, part.gloss));
+      ?? only(known => entryStrongs(known).length > 0 && agree(known.gloss, part.gloss))
+      ?? only(known => entryStrongs(known).some(number => PRINCIPAL.has(number)));
     (row ?? loose).push(part);
   }
   return loose.length ? [...rows, loose] : rows;
