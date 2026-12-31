@@ -414,7 +414,7 @@ better in Brenton. eBible's Brenton appears to print the KJV text in its Apocryp
   verse's fingerprint, `lxx-low-parses.json` by word position. Compare `public/lxx-morph` before and after. Use `wave.py resume` with a backup made before the edit, not `start`, which replays old repair plans.
 - Syntax tags: three grammar checks (`trees/suspect.py`, `cross.py`, `nopred.py`) found almost no real error in the samples read. More tag work needs reading, not checks.
 
-**Next.** (a) Glosses first (user): link the remaining World English Bible books to their Greek words. Open are the parts in `.generate-cache/english/todo/` without a file in `link/`; `check_link.py PART` checks one, `english_lxx.py` takes a book in
+**Next.** (a) Glosses first (user): link the remaining World English Bible books to their Greek words. Only 2 Maccabees (024), 4 Maccabees (026) and Psalm 151 are left. Open are the parts in `.generate-cache/english/todo/` without a file in `link/`; `check_link.py PART` checks one, `english_lxx.py` takes a book in
 when all its parts are there. Then changelog, `verify.sh`, commit. Psalm 151 (7 verses) has no `todo` part yet. (b) More paragraph and line breaks where they make sense. (c) LXX-only name variants in the dictionary. (d) Syntax tags need reading, not
 more checks. (e) 649 words without a grammar entry need a person or a better witness. Tools for browser checks and text edits: `.generate-cache/tools/` (`swipe.mjs URL REF PLAN MODE WxH`, serve `dist/` with `python3 -m http.server`).
 
