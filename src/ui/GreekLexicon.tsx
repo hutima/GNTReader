@@ -1,111 +1,17 @@
-import { memo, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
-import { bookInfo } from '@/io/books';
-import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
-import { entryStrongs, loadGreekLexicon, searchGreekLexicon, type GreekLexiconEntry, type GreekLexiconKind } from '@/io/greekLexicon';
-import { lxxGlossSource } from '@/io/lxxGlosses';
+import { groupHeadwords, kindLabels, type GreekHeadword } from '@/io/greekHeadwords';
+import { loadGreekLexicon, searchGreekLexicon, type GreekLexiconKind } from '@/io/greekLexicon';
 import { firstByLetter, initialGreekLetter } from '@/search/lexemes';
-import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
-
-const kindLabels = { shared: 'Shared', nt: 'NT only', lxx: 'LXX only' };
-
-function EntryBody({ entry }: { entry: GreekLexiconEntry }) {
-  const navigate = useAppStore(s => s.navigate);
-  const nt = entry.nt;
-  const strongs = [...new Set(nt?.[3].map(sourceId => sourceId.split(':')[1]).filter(Boolean))];
-  const lxxCount = entry.lxx.reduce((total, [, , , , books]) =>
-    total + Object.values(books).reduce((sum, [count]) => sum + count, 0), 0);
-  return (
-    <>
-      {nt && (
-        <section aria-label="Greek NT occurrences">
-          <h4>Greek NT · {nt[0].toLocaleString()} {nt[5] ? 'verified occurrences' : 'occurrences'}</h4>
-          <p>MACULA Strong’s {strongs.join(', ') || 'unassigned'}
-            {nt[4] && ` · TBESG ${nt[4]}`}</p>
-          {nt[2].length > 0 && <p>NT glosses · {nt[2].join(' · ')}</p>}
-          <ul className="lxx-nt-refs" aria-label="Example NT passages">
-            {nt[1].map(([book, chapter, verse]) => (
-              <li key={`${book}:${chapter}:${verse}`}>
-                <button className="link" type="button" onClick={() => navigate('gnt', book, chapter, verse)}>
-                  {bookInfo('gnt', book)?.name} {chapter}:{verse}
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-      {entry.lxx.length > 0 && (
-        <section aria-label="Swete LXX occurrences">
-          <h4>Swete LXX · {lxxCount.toLocaleString()} annotated occurrences</h4>
-          {entry.lxx.map(([id, lemma, status, glosses, books]) => (
-            <div key={id}>
-              <p><span className="grc">{lemma}</span> · {id.split('|')[0]?.slice(4)}
-                {status === 'ambiguous' && ' · NT identity unresolved'}
-                {glosses.length > 0 && ` · ${glosses.join(' · ')} (${
-                  lxxGlossSource(id.slice(4)) === 'editorial'
-                    ? 'GNT Reader'
-                    : lxxGlossSource(id.slice(4)) === 'openlxx'
-                      ? 'Open LXX'
-                      : 'TBESG'
-                })`}</p>
-              {Object.entries(books).map(([work, [count, refs]]) => {
-                const bookNum = LXX_WORKS.find(item => item.work === work)?.bookNum;
-                const book = LXX_BOOKS.find(item => item.num === bookNum);
-                if (!book) return null;
-                return (
-                  <div key={work}>
-                    <p>{book.name} · {count.toLocaleString()} · CTS tlg0527.tlg{work}</p>
-                    <ul className="lxx-nt-refs" aria-label={`Example ${book.name} passages`}>
-                      {refs.map(([chapter, chapterLabel, verseLabel]) => (
-                        <li key={`${chapterLabel}:${verseLabel}`}>
-                          <button className="link" type="button"
-                            onClick={() => navigate('ot', book.num, chapter, verseLabel, 'lxx')}>
-                            {chapterLabel ? `${book.name} ${chapterLabel}:${verseLabel}` : `${book.name} ${verseLabel}`}
-                          </button>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                );
-              })}
-            </div>
-          ))}
-        </section>
-      )}
-      <p className="ws-note">Lexicon ID <code>{entry.id}</code></p>
-    </>
-  );
-}
-
-// A row builds its body only once opened. `openIds` outlives the row, which the
-// list unmounts when it is far off screen.
-const EntryRow = memo(function EntryRow({ entry, letter, openIds }: {
-  entry: GreekLexiconEntry; letter?: string; openIds: Set<string>;
-}) {
-  const [open, setOpen] = useState(() => openIds.has(entry.id));
-  const strong = entryStrongs(entry)[0];
-  return (
-    <li id={entry.id} data-letter={letter}>
-      <details className="hit greek-lexicon-entry" open={open} onToggle={event => {
-        const next = event.currentTarget.open;
-        if (next) openIds.add(entry.id);
-        else openIds.delete(entry.id);
-        setOpen(next);
-      }}>
-        <summary>{strong && <span className="hit-ref">{strong}</span>}
-          <strong className="grc">{entry.lemma}</strong> · {kindLabels[entry.kind]}</summary>
-        {open && <EntryBody entry={entry} />}
-      </details>
-    </li>
-  );
-});
+import { GreekEntryModal } from './GreekEntryModal';
 
 export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
   const [query, setQuery] = useState('');
   const [kind, setKind] = useState<GreekLexiconKind | 'all'>('all');
-  const [entries, setEntries] = useState<GreekLexiconEntry[] | null>(null);
+  const [entries, setEntries] = useState<GreekHeadword[] | null>(null);
+  const [opened, setOpened] = useState<GreekHeadword | null>(null);
   const [error, setError] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const scrollRef = useRef<HTMLDivElement | null>(null);
@@ -113,7 +19,7 @@ export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
   useEffect(() => {
     let cancelled = false;
     loadGreekLexicon().then(result => {
-      if (!cancelled) setEntries(result);
+      if (!cancelled) setEntries(groupHeadwords(result));
     }).catch(() => {
       if (!cancelled) setError(true);
     });
@@ -129,7 +35,6 @@ export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
     [browsing, results],
   );
 
-  const openIds = useRef(new Set<string>()).current;
   const revealRef = useRef<(index: number) => void>(() => {});
 
   function jumpToLetter(letter: string) {
@@ -166,10 +71,18 @@ export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
               onClick={() => { setError(false); setAttempt(attempt + 1); }}>Retry</button></div>}
             {!entries && !error && <div className="notice">Loading Greek lexicon…</div>}
             <ChunkedList items={results} scrollRef={scrollRef} revealRef={revealRef}
-              renderRow={entry => <EntryRow key={entry.id} entry={entry} letter={firsts.get(entry)} openIds={openIds} />} />
+              renderRow={entry => (
+                <li key={entry.id} id={entry.id} data-letter={firsts.get(entry)}>
+                  <button type="button" className="hit greek-lexicon-entry" aria-haspopup="dialog" onClick={() => setOpened(entry)}>
+                    {entry.strongs[0] && <span className="hit-ref">{entry.strongs[0]}</span>}
+                    <span><strong className="grc">{entry.lemma}</strong> · {kindLabels[entry.kind]}</span>
+                  </button>
+                </li>
+              )} />
           </div>
         </div>
       </div>
+      {opened && <GreekEntryModal entry={opened} onClose={() => setOpened(null)} />}
     </>
   );
 }

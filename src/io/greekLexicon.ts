@@ -144,7 +144,9 @@ export function entryStrongs({ nt }: Pick<GreekLexiconEntry, 'nt'>): string[] {
   return [nt[4].replace(/^([GH])0+(?=\d)/u, '$1')];
 }
 
-export function searchGreekLexicon(entries: GreekLexiconEntry[], query: string, kind: GreekLexiconKind | 'all') {
+interface Searchable { id: string; kind: GreekLexiconKind; lemma: string; headwords: string[]; strongs: string[] }
+
+export function searchGreekLexicon<T extends Searchable>(entries: readonly T[], query: string, kind: GreekLexiconKind | 'all'): T[] {
   const folded = foldGreekSearch(query.trim());
   const accented = accentedGreekLemma(query);
   // "G1009" or "1009" finds by Strong's number.
@@ -152,7 +154,7 @@ export function searchGreekLexicon(entries: GreekLexiconEntry[], query: string, 
   return entries.flatMap(entry => {
     if (kind !== 'all' && kind !== entry.kind) return [];
     if (!folded) return [{ entry, rank: 1 }];
-    if (number) return entryStrongs(entry).includes(`G${number}`) ? [{ entry, rank: 1 }] : [];
+    if (number) return entry.strongs.includes(`G${number}`) ? [{ entry, rank: 1 }] : [];
     const rank = Math.max(...entry.headwords.map(headword => {
       const head = foldGreekSearch(headword);
       if (accentedGreekLemma(headword) === accented) return 3;

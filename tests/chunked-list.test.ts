@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { entryStrongs, greekLexiconShard, searchGreekLexicon, type GreekLexiconEntry } from '@/io/greekLexicon';
+import { groupHeadwords } from '@/io/greekHeadwords';
 import { chunkWindow } from '@/ui/chunkWindow';
 
 const entry = (lemma: string, ids: string[], tbesg: string | null = null): GreekLexiconEntry => ({
@@ -20,7 +21,7 @@ describe('LXX + NT Strong’s numbers', () => {
   });
 
   it('finds by number as well as by lemma', () => {
-    const find = (query: string) => searchGreekLexicon([bole, two, none], query, 'all').map(e => e.lemma);
+    const find = (query: string) => searchGreekLexicon(groupHeadwords([bole, two, none]), query, 'all').map(e => e.lemma);
     expect(find('G1000')).toEqual(['βολή']);
     expect(find('3057')).toEqual(['λόγος']);
     expect(find('g100')).toEqual([]);

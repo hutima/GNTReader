@@ -960,13 +960,8 @@ button {
   min-height: var(--touch);
 }
 .greek-lexicon-entry {
-  display: block;
-}
-.greek-lexicon-entry code {
-  overflow-wrap: anywhere;
-}
-.greek-lexicon-entry summary {
-  cursor: pointer;
+  display: flex;
+  gap: 0.5rem;
 }
 button.hit:active {
   background: var(--accent-soft);
@@ -1148,9 +1143,6 @@ button.hit:active {
 }
 .chunked-list > li {
   content-visibility: visible;
-}
-.greek-lexicon-entry .hit-ref {
-  margin-inline-end: 0.5rem;
 }
 .check-label {
   display: inline-flex;
@@ -1372,6 +1364,49 @@ button.hit:active {
   max-width: 26rem;
   width: 100%;
   padding: 1.25rem 1.25rem 1rem;
+}
+/* One dictionary word: the heading and Close stay put, the body scrolls. */
+.entry-modal {
+  display: flex;
+  flex-direction: column;
+  max-width: 34rem;
+  max-height: 100%;
+  padding-bottom: 0;
+}
+.entry-modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid var(--line);
+}
+.entry-modal-head .modal-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.entry-modal-body {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-block: 0.75rem 1rem;
+}
+.entry-modal-body h4 {
+  margin: 0.75rem 0 0.25rem;
+}
+.entry-book {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.75rem;
+}
+.entry-modal-body p {
+  margin: 0.25rem 0;
 }
 .modal-title {
   margin: 0 0 0.5rem;
