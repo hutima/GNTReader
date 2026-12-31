@@ -199,3 +199,103 @@ work	ref	index	word	lemma	parsing	pos	confidence	note
 011	13:21	4	τρύγητός	τρύγητος	masc nom sg	noun	high	Initial accent indicates τρύγητος.
 011	14:5	17	Γαβαί	Γάβαι	indeclinable	propernoun	medium	Place opposite Μαχμάς.
 011	14:47	33	Βαιθὼρ	Βαιθώρ	indeclinable	propernoun	high	
+011	14:50	8	Ἀχεινάας	Ἀχεινάας	indeclinable	propernoun	medium	Father’s name following θυγάτηρ.
+011	20:21	11	γοῦζαν	γοῦζα	fem acc sg	noun	medium	Object of εὑρέ with τήν.
+011	20:37	10	οὗ	οὗ		adverb	high	Locative relative referring to τόπου.
+011	30:15	11	γεδδοὺρ	γεδδούρ	indeclinable	noun	high	Raiders as a collective with τὸ … τοῦτο.
+011	30:15	39	γεδδοὺρ	γεδδούρ	indeclinable	noun	high	Raiders as a collective with τὸ … τοῦτο.
+011	30:28	11	Σαφεῖ	Σαφεῖ	indeclinable	propernoun	high	
+012	3:22	15	ἔφεραν	φέρω	imperf ind act 3rd pl	verb	medium	Analogical -αν for -ον alongside παρεγίνοντο.
+012	4:7	23	ἀναφαιροῦσιν	ἀναφαιρέω	pres ind act 3rd pl	verb	medium	Compound parallel to τύπτουσιν and θανατοῦσιν.
+012	5:16	2	Ἐλεισομὰ	Ἐλεισομά	indeclinable	propernoun	high	
+012	6:2	37	χερουβεὶν	Χερούβ	indeclinable	propernoun	high	Invariant plural in -είν.
+012	6:3	27	ἦγαν	ἄγω	imperf ind act 3rd pl	verb	high	Later imperfect ending -αν.
+012	11:8	5	Οὐρείᾳ	Οὐρείας	masc dat sg	propernoun	high	
+012	13:6	32	κολλύρας	κολλύρα	fem acc pl	noun	high	
+012	13:9	11	ἐθέλησεν	θέλω	aor ind act 3rd sg	verb	high	
+012	13:15	15	μείζων	μέγας	fem nom sg comp	adjective	high	Agrees with ἡ κακία.
+012	16:1	34	νέβελ	νέβελ	indeclinable	noun	high	Container with genitive of contents.
+012	17:16	24	καταπείσῃ	καταπείθω	aor subj act 3rd sg	verb	high	μή ποτε introduces a feared outcome.
+012	17:25	20	Ἰσραηλείτης	Ἰσραηλείτης	masc nom sg	propernoun	high	
+012	17:29	8	σαφφὼθ	σαφφώθ	indeclinable	noun	medium	Loanword in the list of provisions.
+012	19:35	16	πονηρόν	πονηρός	neut nom/voc/acc sg	adjective	high	Substantival after εἰς.
+012	21:19	16	βαιθλεεμμείτης	Βαιθλεεμμείτης	masc nom sg	propernoun	high	
+012	22:11	4	χερουβεὶν	Χερούβ	indeclinable	propernoun	high	Invariant plural in -είν.
+012	23:28	3	Ἀωείτης	Ἀωείτης	masc nom sg	propernoun	high	
+012	23:28	6	Ἐντωφατείτης	Ἐντωφατείτης	masc nom sg	propernoun	high	
+012	23:31	3	Βαρδιαμείτης	Βαρδιαμείτης	masc nom sg	propernoun	high	
+012	23:32	3	Σαλαβωνείτης	Σαλαβωνείτης	masc nom sg	propernoun	high	
+012	23:33	3	Ἁρωδείτης	Ἁρωδείτης	masc nom sg	propernoun	high	
+012	23:33	7	Σαραουρείτης	Σαραουρείτης	masc nom sg	propernoun	high	
+012	23:34	4	Ἀσβείτου	Ἀσβείτης	masc gen sg	propernoun	high	
+012	23:34	12	Γελωνείτου	Γελωνείτης	masc gen sg	propernoun	high	
+013	4:10	5	Ρησφαραχεὶν	Ῥησφαραχείν	indeclinable	propernoun	medium	District in the list of officials.
+013	4:14	4	Μααναιεῖον				low	UNSURE: Μααναιεῖον as a neuter district name or a form of Μααναιεῖος.
+013	5:9	34	θέλημάμου				low	SCAN? θέλημά μου
+013	7:16	13	χερουβείν	Χερούβ	indeclinable	propernoun	high	Invariant plural in -είν.
+013	7:32	21	χαλκοῦ	χαλκός	masc gen sg	noun	high	
+013	8:7	3	χερουβεὶν	Χερούβ	indeclinable	propernoun	high	Invariant plural in -είν.
+013	8:7	15	χερουβεὶν	Χερούβ	indeclinable	propernoun	high	Invariant plural in -είν.
+013	12:24l	17	ἄπτους				low	SCAN? ἄρτους
+013	16:33	17	ἐξολοθρευθῆναι	ἐξολοθρεύω	aor inf pass	infinitive	high	
+013	17:9	7	Σειδωνίας	Σειδωνία	fem gen sg	propernoun	high	
+013	19:4	14	ῥαθμέν	ῥαθμέν	indeclinable	noun	medium	Tree name after ὑποκάτω.
+013	22:6	24	ἐπέχω	ἐπέχω	pres subj act 1st sg	verb	high	Deliberative question paired with πορευθῶ.
+013	22:8	33	Ἰεμιάς				low	UNSURE: indeclinable Ἰεμιάς or genitive of Ἰεμιά, as in 22:9.
+013	22:11	6	χαανὰ	Χαανά	indeclinable	propernoun	medium	Father of Σεδεκίας after υἱός.
+014	2:14	20	ἀφφώ	ἀφφώ		particle	medium	Hebrew emphatic particle in a question.
+014	2:20	3	Ἐλεισαῖν	Ἐλεισαῖν	indeclinable	propernoun	medium	Subject of εἶπεν despite final -ν.
+014	4:2	24	οὐθὲν	οὐθείς	neut nom/voc/acc sg	pronoun	high	
+014	5:17	12	γόμορ	γόμορ	indeclinable	noun	high	Measure as subject of δοθήτω.
+014	6:24	18	περιεκύκλωσεν	περικυκλόω	aor ind act 3rd sg	verb	high	
+014	8:8	12	μαανά	μαναά	neut acc sg	noun	medium	Gift as object of λάβε, cf. 8:9.
+014	8:15	8	χαββὰ	χαββά	indeclinable	noun	medium	Object of ἔλαβεν with τόν.
+014	8:22	4	ὑποκάτω	ὑποκάτω		preposition	high	
+014	9:23	14	Ὀχοζεία	Ὀχοζείας	masc voc sg	propernoun	high	
+014	9:25	8	Ῥίψαι				low	UNSURE: ῥίπτω, aorist middle imperative or active infinitive used as a command.
+014	9:27	36	μαγεδαών	Μαγεδαών	indeclinable	propernoun	high	
+014	10:10	2	ἀφφώ	ἀφφώ		particle	medium	Emphatic particle after ἴδετε.
+014	11:2	41	Γοθολίας	Γοθολία	fem gen sg	propernoun	high	
+014	11:8	19	ἀηδὼθ	ἀηδώθ	indeclinable	noun	medium	Transliterated object of εἰς.
+014	11:15	20	ἀσηρώθ	ἀσηρώθ	indeclinable	noun	medium	Loanword for the ranks, cf. 11:8.
+014	12:9	19	ἰαμειβεὶν	ἰαμειβείν	indeclinable	noun	low	Transliterated location after παρά.
+014	13:21	9	ἴδον	ὁράω	aor ind act 3rd pl	verb	high	Short spelling of εἶδον, plural as in ἔρριψαν.
+014	16:10	26	Οὐρείαν	Οὐρείας	masc acc sg	propernoun	high	
+014	17:3	15	μανάχ	μανάχ	indeclinable	noun	medium	Tribute as object of ἐπέστρεψεν.
+014	17:30	7	Ῥοχωβὼθ	Ῥοχωβώθ	indeclinable	propernoun	high	
+014	18:11	16	Ἀβιὼρ	Ἀβιώρ	indeclinable	propernoun	high	
+014	18:17	6	θανθὰν	θανθάν	indeclinable	noun	medium	Assyrian office in a list of emissaries.
+014	18:26	26	Ἰουδαιστί	Ἰουδαιστί		adverb	high	
+014	18:28	7	Ἰουδαιστί	Ἰουδαιστί		adverb	high	
+014	19:15	11	χερουβείν	Χερούβ	indeclinable	propernoun	high	Invariant plural in -είν.
+014	23:4	48	σαλημὼθ	σαλημώθ	indeclinable	noun	low	Location qualified by Κεδρών.
+014	23:5	4	χωμαρεὶμ	χωμαρείμ	indeclinable	noun	medium	Plural referring to priests, with τούς and οὕς.
+014	23:7	6	καδησεὶμ	καδησείμ	indeclinable	noun	medium	Group of persons governed by τῶν.
+014	23:7	17	χεττιεὶν	χεττιείν	indeclinable	noun	medium	Object of ὕφαινον.
+014	23:11	24	φαρουρείμ				low	UNSURE: φαρουρείμ as a term for precincts or Φαρουρείμ as a place name.
+014	23:17	32	ἐτέλεσεν	τελέω	aor ind act 3rd sg	verb	high	
+014	23:31	22	Ἀμειταί	Ἀμειταί	indeclinable	propernoun	high	
+014	25:12	14	ταβείν	ταβείν	indeclinable	noun	medium	Occupation parallel to ἀμπελουργούς.
+014	25:17	24	σακαχαρθαὶ	σακαχαρθαί	indeclinable	noun	low	Architectural term in the description of the capital.
+014	25:17	42	γαβαχά	γαβαχά	indeclinable	noun	medium	Loanword after ἐπὶ τῷ.
+014	25:23	38	Νεφφαθιείτης	Νεφφαθιείτης	masc nom sg	propernoun	high	
+015	1:30	4	Κονδάν	Κονδάν	indeclinable	propernoun	high	
+015	1:32	3	Κεττούρας	Κεττούρα	fem gen sg	propernoun	high	
+015	2:53	10	Ἰμασαραείμ	Ἰμασαραείμ	indeclinable	propernoun	high	
+015	3:24	8	Φορὰ	Φορά	indeclinable	propernoun	high	
+015	4:20	17	Σωάβ	Σωάβ	indeclinable	propernoun	high	
+015	4:21	15	ἐφρὰθ				low	UNSURE: Ἐφράθ as a family name or ἐφράθ in a transliterated occupational phrase with ἁβάκ.
+015	25:6	25	Ἰδειθοὺν	Ἰδειθούν	indeclinable	propernoun	high	
+016	3:7	20	χερουβεὶν	Χερούβ	indeclinable	propernoun	high	Invariant plural in -είν.
+016	3:8	27	χερουβεὶν	Χερούβ	indeclinable	propernoun	high	Invariant plural in -είν.
+016	3:13	5	χερουβεὶν	Χερούβ	indeclinable	propernoun	high	Invariant plural in -είν.
+016	22:1	30	Ἀλειμαζονεῖς	Ἀλειμαζονεύς	masc nom pl	propernoun	medium	Ethnic in -εῖς following οἱ Ἄραβες.
+016	22:8	17	Ὀχοζεία	Ὀχοζείας	masc gen sg	propernoun	high	Possessive genitive after ἀδελφούς.
+016	22:9	43	Ὀχοζεία	Ὀχοζείας	masc gen sg	propernoun	high	Possessive genitive after οἴκῳ.
+016	22:10	5	Ὀχοζεία	Ὀχοζείας	masc gen sg	propernoun	high	Possessive genitive after μήτηρ.
+016	22:11	7	Ὀχοζεία	Ὀχοζείας	masc gen sg	propernoun	high	Possessive genitive after υἱόν.
+016	22:11	46	Γοθολίας	Γοθολία	fem gen sg	propernoun	high	
+016	25:18	12	χοζεὶ	χοζεί	indeclinable	noun	medium	Subject contrasted with the cedar.
+016	33:6	12	Ἐννόμ	Ἑννόμ	indeclinable	propernoun	medium	Valley name with smooth breathing here.
+016	34:9	4	Κελκείαν	Χελκείας	masc acc sg	propernoun	medium	Same priest spelled Χελκείας in 34:22.
+016	34:14	14	Κελκείας	Χελκείας	masc nom sg	propernoun	medium	Same priest spelled Χελκείας in 34:22.
