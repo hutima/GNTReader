@@ -47,6 +47,8 @@ export function bsbChapterUrl(testament: Testament, bookNum: number, chapter: nu
 interface BsbContentPart {
   text?: string;
   poem?: number;
+  descriptive?: boolean;
+  paragraph?: string;
   noteId?: number;
   lineBreak?: boolean;
 }
@@ -77,6 +79,37 @@ function flattenContent(parts: Array<string | BsbContentPart> | undefined): stri
   return chunks.join(' ').replace(/\s+/gu, ' ').replace(/\s+([.,;:!?’”)])/gu, '$1').trim();
 }
 
+type EnglishLine = NonNullable<NonNullable<ReadingVerse['editionText']>['lines']>[number];
+
+/** Adjacent poem parts start separate lines. Plain continuations (e.g. Selah)
+ * stay with the preceding line, and notes never create a line of their own. */
+function verseLines(parts: Array<string | BsbContentPart> = []): EnglishLine[] | undefined {
+  const lines: EnglishLine[] = [];
+  let start = true;
+  let gap = false;
+  for (const part of parts) {
+    const item = typeof part === 'string' ? { text: part } : part;
+    if (item.lineBreak) {
+      start = true;
+      gap ||= Boolean(item.paragraph);
+    }
+    if (!item.text?.trim()) continue;
+    const last = lines[lines.length - 1];
+    if (start || item.poem || item.descriptive || last?.title || !last) {
+      lines.push({
+        text: flattenContent([item]),
+        ...(item.poem && { indent: item.poem }),
+        ...(item.descriptive && { title: true }),
+        ...(gap && lines.length && { gap: true }),
+      });
+    } else {
+      last.text = flattenContent([last.text, item]);
+    }
+    start = gap = false;
+  }
+  return lines.length > 1 || lines[0]?.indent || lines[0]?.title ? lines : undefined;
+}
+
 export function bsbJsonToChapter(
   raw: BsbChapterResponse,
   book: BookInfo,
@@ -89,9 +122,14 @@ export function bsbJsonToChapter(
   const sourceId = bsbSourceId(book.testament);
   const language = book.testament === 'ot' ? 'hbo' : 'grc';
   const verses: ReadingVerse[] = [];
+  let gapBefore = false;
   let pendingHeadings: string[] = [];
 
   for (const item of items) {
+    if (item.type === 'line_break') {
+      gapBefore = verses.length > 0;
+      continue;
+    }
     if (item.type === 'heading' || item.type === 'hebrew_subtitle') {
       const h = flattenContent(item.content);
       if (h) pendingHeadings.push(h);
@@ -101,6 +139,7 @@ export function bsbJsonToChapter(
     const text = flattenContent(item.content);
     if (!text) continue;
     const ref = `${book.name} ${chapter}:${item.number}`;
+    const lines = verseLines(item.content);
     verses.push({
       id: `${sourceId}:${ref}`,
       testament: book.testament,
@@ -114,9 +153,12 @@ export function bsbJsonToChapter(
       editionText: {
         label: String(item.number),
         text,
+        ...(lines && { lines }),
+        ...(gapBefore && { gapBefore }),
         heading: pendingHeadings.join(' — '),
       },
     });
+    gapBefore = false;
     pendingHeadings = [];
   }
   if (!verses.length) {

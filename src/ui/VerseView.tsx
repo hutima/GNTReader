@@ -11,6 +11,7 @@ import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
 import hebrewPoetryLayout from './ot-poetry.json';
 import { lxxLines, missingVersesNote } from './greekLayout';
+import { englishLinePairs } from './englishLines';
 import { BsbInterlinearText } from './BsbInterlinearText';
 import { TokenSpan } from './TokenSpan';
 import { stripLxxEditorialMarks, stripLxxEditorialText } from './lxxEditorial';
@@ -148,14 +149,24 @@ export const VerseView = memo(function VerseView({
   if (verse.editionText) {
     const { label, heading, text } = verse.editionText;
     if (isEnglishSource(verse.id)) {
+      const lines = verse.editionText.lines ?? [{ text }];
+      const groups = bsbPairs && englishLinePairs(lines, bsbPairs);
       return (
         <span className="verse" id={`v-${verse.chapter}-${label}`} dir="ltr" lang="en">
           {!heading && !acrostic && verseBreak(breakBefore)}
           {heading && <span className="bsb-heading">{heading}</span>}
           {acrostic}
-          <sup className="verse-num">{label}</sup>
-          {bsbPairs ? <BsbInterlinearText pairs={bsbPairs} verse={verse} selectedId={selectedId} onSelect={onSelect} />
-            : <span className="bsb-text">{text}</span>}{' '}
+          {lines.map((line, i) => (
+            <Fragment key={i}>
+              {i > 0 && verseBreak(line.gap ? 'paragraph' : 'line')}
+              <span className={line.title ? 'psalm-title' : line.indent ? `poetry-line poetry-line-${line.indent}` : undefined}>
+                {i === 0 && <sup className="verse-num">{label}</sup>}
+                {bsbPairs && groups
+                  ? <BsbInterlinearText pairs={bsbPairs} visible={groups[i]} verse={verse} selectedId={selectedId} onSelect={onSelect} />
+                  : <span className="bsb-text">{line.text}</span>}
+              </span>{' '}
+            </Fragment>
+          ))}
         </span>
       );
     }

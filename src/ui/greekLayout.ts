@@ -25,7 +25,13 @@ const ENGLISH_PSALMS = new Set([19, 1027, 1028, 1035]);
 /** What separates a Greek or English verse from the one before it in the chapter. */
 export function greekBreak(previous: ReadingVerse | undefined, verse: ReadingVerse): 'line' | 'paragraph' | undefined {
   if (!previous) return undefined;
-  if (isEnglishSource(verse.id)) return ENGLISH_PSALMS.has(verse.bookNum) ? 'line' : undefined;
+  if (isEnglishSource(verse.id)) {
+    if (verse.editionText?.gapBefore) return 'paragraph';
+    const first = verse.editionText?.lines?.[0];
+    const prev = previous.editionText?.lines;
+    if (first?.indent || first?.title || prev?.[prev.length - 1]?.indent || ENGLISH_PSALMS.has(verse.bookNum)) return 'line';
+    return undefined;
+  }
   if (verse.language !== 'grc') return undefined;
   if (lxxEntry(verse)?.startsWith('p')) return 'paragraph';
   if (lxxLines(verse)[0] === 1 || lxxLines(previous).length > 0) return 'line';

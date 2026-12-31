@@ -170,6 +170,13 @@ export const ReadingVerseSchema = z.object({
     label: z.string(),
     text: z.string(),
     heading: z.string(),
+    gapBefore: z.boolean().optional(),
+    lines: z.array(z.object({
+      text: z.string(),
+      indent: z.number().optional(),
+      title: z.boolean().optional(),
+      gap: z.boolean().optional(),
+    })).optional(),
     /** Only in LXX chapters saved before v1.2.1, whose `text` was the uncorrected scan. */
     display: z.string().optional(),
   }).optional(),

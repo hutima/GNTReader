@@ -193,12 +193,17 @@ button {
   margin-block: 0.5em;
   color: var(--muted);
 }
+.psalm-title {
+  font-style: italic;
+  color: var(--muted);
+}
 .bsb-text {
   font-family: inherit;
 }
 /* Reverse interlinear: an English phrase over its Greek or Hebrew. */
 /* Two classes, to win over .token's margin and padding. */
 .token.bsb-pair {
+  text-indent: 0;
   max-width: 100%;
   line-height: 1.4;
   margin: 0 0 0.5em;

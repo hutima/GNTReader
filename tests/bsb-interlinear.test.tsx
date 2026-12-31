@@ -2,7 +2,10 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { act, fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import type { ReadingChapter, ReadingToken, ReadingVerse } from '@/domain/schema';
-import { bsbBookCode } from '@/io/bsb';
+import { bookInfo } from '@/io/books';
+import { chapterCacheKey } from '@/persistence/db';
+import { greekBreak } from '@/ui/greekLayout';
+import { bsbJsonToChapter, bsbBookCode } from '@/io/bsb';
 import { loadBsbInterlinear, type BsbPair } from '@/io/bsbInterlinear';
 import { loadChapter } from '@/io/sources';
 import { VerseView } from '@/ui/VerseView';
@@ -70,6 +73,36 @@ describe('BSB reverse interlinear', () => {
     const [a, b] = await Promise.all([loadBsbInterlinear('gnt', 26), loadBsbInterlinear('gnt', 26)]);
     expect(a).toBe(b);
     expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it('keeps the BSB title, lines, indents and stanza in both English views', () => {
+    const chapter = bsbJsonToChapter({ chapter: { content: [
+      { type: 'verse', number: 1, content: [
+        { text: 'A Psalm of David, when he fled from his son Absalom.', descriptive: true },
+        { lineBreak: true }, { text: 'O LORD, how my foes have increased!', poem: 1 },
+        { text: 'How many rise up against me!', poem: 2 },
+      ] },
+      { type: 'line_break' },
+      { type: 'verse', number: 2, content: [{ text: 'Many say of me,', poem: 1 },
+        { text: '“God will not deliver him.”', poem: 2 }, 'Selah', { noteId: 5 }] },
+    ] } }, bookInfo('ot', 19)!, 3);
+    const [verse, next] = chapter.verses;
+    expect(chapterCacheKey(chapter.sourceId, 19, 3)).not.toBe(chapter.sourceId + '/19/3');
+    expect(greekBreak(verse, next!)).toBe('paragraph');
+    expect(next!.editionText!.lines?.[1]?.text).toBe('“God will not deliver him.” Selah');
+    const props = {
+      verse: verse!, mode: 'original', selectedId: null, selectedClauseId: null, syntaxOn: false, vocabOn: false,
+      holdToSelect: true, knownLexemes: new Set<string>(), knownParses: new Set<string>(), onMark: vi.fn(), onSelect: vi.fn(),
+    } as const;
+    const { container, rerender } = render(<VerseView {...props} />);
+    expect(container.querySelector('.psalm-title')).toHaveTextContent('Absalom.');
+    expect(container.querySelector('.poetry-line-1')).toHaveTextContent('O LORD');
+    expect(container.querySelector('.poetry-line-2')).toHaveTextContent('How many');
+    const pairs = read('PSA').chapters['3']!['1']!;
+    rerender(<VerseView {...props} mode="both" bsbPairs={pairs} />);
+    expect(container.querySelectorAll('.bsb-pair')).toHaveLength(pairs.length);
+    expect(container.querySelector('.psalm-title')).toHaveTextContent('Absalom.');
+    expect(container.querySelector('.poetry-line-2 .bsb-pair')).toHaveTextContent('How many');
   });
 
   it('shows the original under each phrase, and plain English without the data', () => {

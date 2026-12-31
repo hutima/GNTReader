@@ -111,10 +111,10 @@ function Pair({ pairs, pair, verse, selectedId, onSelect }: PairProps) {
 }
 
 /** BSB reverse interlinear: each English phrase over its Greek or Hebrew. */
-export function BsbInterlinearText({ pairs, ...rest }: Omit<PairProps, 'pair'>) {
+export function BsbInterlinearText({ pairs, visible = pairs, ...rest }: Omit<PairProps, 'pair'> & { visible?: BsbPair[] }) {
   return (
     <span className="bsb-text">
-      {pairs.map((pair, index) => (
+      {visible.map((pair, index) => (
         <Fragment key={index}>
           <Pair pairs={pairs} pair={pair} {...rest} />
           {pair[0] && ' '}
