@@ -1,0 +1,101 @@
+work	ref	index	word	lemma	parsing	pos	confidence	note
+001	10:17	6	Ἀρουκαῖον	Ἀρουκαῖος	masc acc sg	adjective	high	
+001	10:17	9	Ἁσενναῖον	Ἁσενναῖος	masc acc sg	adjective	high	
+001	13:10	38	Ζόγορα	Ζόγορα	neut acc pl	propernoun	medium	Place after εἰς, treated as a neuter plural.
+001	36:18	15	Ἐλιβέμας	Ἐλιβεμά	fem gen sg	propernoun	medium	The chiefs are her sons, as Ὀλιβέμας at the start confirms.
+002	25:18	2	χεροὺβ	Χερούβ	indeclinable	propernoun	high	
+002	28:19	8	ἀμέθυστος	ἀμέθυστος	fem nom sg	noun	high	
+002	38:7	1	χεροὺβ	Χερούβ	indeclinable	propernoun	high	
+002	40:13	18	χρίσμα	χρῖσμα	neut acc sg	noun	medium	Accusative subject of εἶναι after ὥστε.
+003	2:14	8	ἁπαλόν	ἁπαλός	neut nom/voc/acc sg	adjective	medium	Neuter singular before plural χίδρα, probably a separate offering term.
+003	11:14	5	ἴκτινα	ἰκτῖνος	masc acc sg	noun	medium	Kite in the prohibited bird list, with a shortened accusative.
+004	4:27	33	ἄρτα	ἀρτός	neut acc pl	adjective	medium	Loads to be carried by them, with τὰ and ὑπ’ αὐτῶν.
+004	30:16	4	περιέλῃ	περιαιρέω	aor subj act 3rd sg	verb	high	
+005	2:7	36	ἐπεδεήθης	ἐπιδέω	aor ind pass 2nd sg	verb	high	
+005	11:16	4	ἐμπλησθεὶς	ἐμπίπλημι	aor ptc pass masc nom/voc sg	participle	high	
+005	14:13	6	ἴκτινα	ἰκτῖνος	masc acc sg	noun	medium	Kite in the prohibited bird list, with a shortened accusative.
+005	17:16	15	πληθύνῃ				low	UNSURE: πληθύνω, present or aorist subjunctive active 3rd singular after ὅπως μή.
+005	18:10	20	φαρμακοῖς				low	UNSURE: φαρμακός dative plural as written or φαρμακός nominative singular in the list.
+005	18:19	10	λαλήσῃ	λαλέω	aor subj act 3rd sg	verb	high	
+005	18:20	20	λαλήσῃ	λαλέω	aor subj act 3rd sg	verb	high	
+005	18:22	3	λαλήσῃ	λαλέω	aor subj act 3rd sg	verb	high	
+005	29:23	24	Γόμορρα	Γόμορρα	fem nom sg	propernoun	high	
+006	13:3	38	Εὐαίῳ	Εὑαῖος	masc dat sg	propernoun	high	
+006	13:19	8	Σείων	Σειών	indeclinable	propernoun	medium	Town in Reuben’s allotment beside Σεραδά, distinct from Jerusalem.
+008	1:35	22	Μυρσινῶνι	Μυρσινών	masc dat sg	propernoun	medium	Named location parallel to Θαλαβείν.
+008	2:5	8	Κλαυθμῶνες	Κλαυθμών	masc nom pl	propernoun	medium	Plural name given to the place after the weeping.
+008	5:29	3	ἄρχουσαι	ἄρχω	pres ptc act fem nom/voc pl	participle	high	
+008	6:38	9	ἐξεπίασεν	ἐκπιάζω	aor ind act 3rd sg	verb	high	
+008	8:18	18	ὣς	ὥς		adverb	high	
+008	8:27	6	ἐφώθ	ἐφώθ	indeclinable	noun	medium	Gideon makes an ephod from the gold.
+008	13:8	11	Ἀδωναῖε	Ἀδωναί	masc voc sg	propernoun	medium	Greek vocative ending on the divine title beside κύριε.
+008	14:10	14	ζ'	ζ		numeral	high	
+008	14:16	45	ἀπαγγείλω	ἀπαγγέλλω	aor subj act 1st sg	verb	high	
+008	15:5	15	ἐκάησαν	καίω	aor ind pass 3rd pl	verb	high	
+008	15:19	10	Σιαγόνι	Σιαγών	fem dat sg	propernoun	medium	Place named after the jawbone, here governed by ἐν.
+008	15:19	37	Σιαγόνι	Σιαγών	fem dat sg	propernoun	medium	Place named after the jawbone, here governed by ἐν.
+008	16:7	11	νευρέαις	νευρά	fem dat pl	noun	medium	Expanded stem νευρε- for the bowstrings.
+008	16:9	19	νευρέας	νευρά	fem acc pl	noun	medium	Expanded stem νευρε- for the bowstrings.
+008	16:28	8	Ἀδωναῖε	Ἀδωναί	masc voc sg	propernoun	medium	Greek vocative ending on the divine title beside κύριε.
+008	19:8	23	στράτευσον	στρατεύω	aor imperat act 2nd sg	verb	high	
+008	19:26	23	διαφῶσαι	διαφαύσκω	aor inf act	infinitive	high	
+008	20:6	19	ζέμα	ζέμα	indeclinable	noun	medium	Transliterated offense paired with ἀπόπτωμα.
+008	20:48	25	εὑρισκομένου	εὑρίσκω	pres ptc mid/pass masc/neut gen sg	participle	high	
+008	21:22	38	πλημμελήσατε	πλημμελέω	aor imperat act 2nd pl	verb	medium	Unaugmented form with imperative accent in direct speech.
+011	1:8	8	Ἅννα	Ἅννα	fem voc sg	propernoun	high	
+011	1:25	7	Ἅννα	Ἅννα	fem nom sg	propernoun	high	
+011	2:18	10	βάρ	βάρ	indeclinable	noun	medium	Material of Samuel’s ephod.
+011	5:4	31	ἁμαφὲθ	ἁμαφέθ	indeclinable	noun	medium	Transliterated threshold term in the account of Dagon.
+011	10:5	41	νάβαλ	νάβαλ	indeclinable	noun	medium	Instrument listed with the drum and pipes.
+011	18:28	11	ἠγάπα	ἀγαπάω	imperf ind act 3rd sg	verb	high	
+011	31:2	5	Σαοὐλ	Σαούλ	indeclinable	propernoun	high	
+012	3:15	14	Σέλλης				low	UNSURE: Σέλλης as an indeclinable patronymic or genitive of Σέλλη.
+012	13:28	35	ἐντελλόμενος	ἐντέλλομαι	pres ptc mid/pass masc nom sg	participle	high	
+012	16:23	14	ἐπερωτήσῃ	ἐπερωτάω	aor subj act 3rd sg	verb	high	
+012	17:19	17	ἀραφώθ	ἀραφώθ	indeclinable	noun	medium	Grain spread over the well cover.
+012	20:17	28	Ἰωάβ’	Ἰωάβ	indeclinable	propernoun	high	
+012	23:26	1	Σελλὴς	Σελλής	indeclinable	propernoun	medium	Warrior identified by ὁ Κελωθεί.
+012	24:7	4	Μάψαρ				low	UNSURE: μάψαρ as the fortress of Tyre or Μάψαρ as a place name.
+013	1:44	16	Βαναιοὺ	Βαναιού	indeclinable	propernoun	medium	Accusative role beside υἱόν, matching the attested name in -ού.
+013	2:46n	7	Ἀζαριοὺ	Ἀζαρίας	indeclinable	propernoun	medium	The -ού form is the subject beside υἱός, not a genitive.
+013	6:24	3	χεροὺβ	Χερούβ	indeclinable	propernoun	high	
+013	7:18	8	μεχωνώθ	μεχωνώθ	indeclinable	noun	high	Temple stands, unchanged across cases and numbers.
+013	7:20	9	μεχωνὼθ	μεχωνώθ	indeclinable	noun	high	Temple stands, unchanged across cases and numbers.
+013	7:20	14	μεχωνὼθ	μεχωνώθ	indeclinable	noun	high	Temple stands, unchanged across cases and numbers.
+013	7:21	18	μεχωνώθ	μεχωνώθ	indeclinable	noun	high	Temple stands, unchanged across cases and numbers.
+013	7:29	11	μεχωνώθ	μεχωνώθ	indeclinable	noun	high	Temple stands, unchanged across cases and numbers.
+013	12:24l	13	Ἵωα	Ἰωά	indeclinable	propernoun	medium	Ahijah addresses the woman directly.
+013	22:17	9	διεσπαρμένους	διασπείρω	perf ptc mid/pass masc acc pl	participle	high	
+013	22:24	3	Σεδεκιοὺ	Σεδεκίας	indeclinable	propernoun	medium	The -ού form is the subject with υἱός.
+014	2:8	8	εἴλησεν	εἱλέω	aor ind act 3rd sg	verb	medium	Elijah rolls the cloak before striking the water.
+014	3:18	2	κοῦφος	κοῦφος	fem nom sg	adjective	medium	Predicate with feminine αὕτη, using the common ending -ος.
+014	5:19	14	δεβραθὰ	δεβραθά	indeclinable	noun	medium	Distance expression with τῆς γῆς.
+014	10:8	8	Ἤνεγκα	φέρω	aor ind act 1st sg	verb	high	
+014	10:22	7	μεσθαάλ	μεσθαάλ	indeclinable	noun	medium	Wardrobe term in the order to issue garments.
+014	11:12	11	ἰέζερ	ἰέζερ	indeclinable	noun	medium	Crown placed on the king at his coronation.
+014	12:5	14	βέδεκ	βέδεκ	indeclinable	noun	high	Damage to the temple under repair.
+014	12:5	23	βέδεκ	βέδεκ	indeclinable	noun	high	Damage to the temple under repair.
+014	12:7	21	βέδεκ	βέδεκ	indeclinable	noun	high	Damage to the temple under repair.
+014	12:7	37	βέδεκ	βέδεκ	indeclinable	noun	high	Damage to the temple under repair.
+014	12:12	18	βέδεκ	βέδεκ	indeclinable	noun	high	Damage to the temple under repair.
+014	14:9	12	ἀκὰν	ἀκάν	masc nom sg	noun	medium	Thorn in the fable, with accusative ἀκάνα later in the verse.
+014	14:9	48	ἀκάνα	ἀκάν	masc acc sg	noun	medium	Object of συνεπάτησαν, referring back to ὁ ἀκάν.
+014	15:5	17	ἁφφουσώθ	ἁφφουσώθ	indeclinable	noun	medium	Term for isolation in the king’s separate house.
+014	17:4	19	μαναὰ	μαναά	indeclinable	noun	medium	Tribute withheld from Assyria.
+014	17:6	27	Ὁρὴ				low	UNSURE: Ὀρή as a transliterated geographical term or ὄρη, mountains of the Medes.
+014	18:11	20	Ὀρὴ				low	UNSURE: Ὀρή as a transliterated geographical term or ὄρη, mountains of the Medes.
+014	19:4	38	λήμματος	λῆμμα	neut gen sg	noun	high	
+014	20:12	13	μαναὰν	μαναά	neut acc sg	noun	medium	Gift sent with letters, with added accusative ν.
+014	22:3	21	Ἐλίου				low	UNSURE: Ἐλίου as an indeclinable patronymic or genitive of Ἐλίας.
+014	22:5	28	βέδεκ	βέδεκ	indeclinable	noun	high	Damage to the temple under repair.
+014	22:14	33	μασενά	μασενά	indeclinable	noun	medium	Quarter of Jerusalem where Huldah lived.
+014	23:10	2	μιανεῖτε	μιαίνω	fut ind act 2nd pl	verb	high	
+014	23:30	9	Μακεδών	Μαγεδών	indeclinable	propernoun	medium	Same battlefield as Μαγεδώ in 23:29 and Μαγεδών in 2 Chr 35:22.
+014	25:13	12	μεχωνὼθ	μεχωνώθ	indeclinable	noun	high	Temple stands, unchanged across cases and numbers.
+014	25:16	9	μεχωνὼθ	μεχωνώθ	indeclinable	noun	high	Temple stands, unchanged across cases and numbers.
+014	25:17	12	χωθὰρ	χωθάρ	indeclinable	noun	medium	Capital atop the pillar, unchanged after τό and τοῦ.
+014	25:17	21	χωθὰρ	χωθάρ	indeclinable	noun	medium	Capital atop the pillar, unchanged after τό and τοῦ.
+014	25:17	27	χωθὰρ	χωθάρ	indeclinable	noun	medium	Capital atop the pillar, unchanged after τό and τοῦ.
+015	3:20	4	Ὀσὰ	Ὀσά	indeclinable	propernoun	high	
+015	4:9	20	γάβης				low	UNSURE: γάβης as a word for pain or a second form of the name Ἰγαβής.
+015	4:21	16	ἁβὰκ				low	UNSURE: ἁβάκ as an occupational term or part of a family designation with ἐφράθ.
