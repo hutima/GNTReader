@@ -40,6 +40,11 @@ const SAME = new Map([
   ['χαλκεῖον', 'χαλκίον'], ['ἀπορρίπτω', 'ἀπορίπτω'], ['ἐπιρρίπτω', 'ἐπιρίπτω'], ['γιώρας', 'γειώρας'], ['ἐκλογιστεία', 'ἐκλογιστία'],
   ['ἑστιατορεία', 'ἑστιατορία'], ['λιχήν', 'λειχήν'], ['ναζειραῖος', 'ναζιραῖος'], ['ὀρφανεία', 'ὀρφανία'], ['παρδάλιος', 'παρδάλειος'],
   ['πολυανδρεῖον', 'πολυάνδριον'], ['φυγαδεῖον', 'φυγάδιον'], ['Ἰωάνης', 'Ἰωάννης'], ['Σαδδώκ', 'Σαδώκ'], ['Ἰεροσολυμείτης', 'Ἱεροσολυμίτης'],
+  // One name with two Greek spellings, each read in its verses (`Σαδούχ` is Zadok the priest in 3 Kingdoms 4:4).
+  ['Σαδούχ', 'Σαδώκ'], ['Σαδδούκ', 'Σαδώκ'], ['Βαιθλέεμ', 'Βηθλέεμ'], ['Βεθλέεμ', 'Βηθλέεμ'], ['Φάλεχ', 'Φάλεκ'],
+  ['Ιαρεδ', 'Ἰάρετ'], ['Μαθθουσάλα', 'Μαθουσαλά'], ['Νασσών', 'Ναασσών'], ['Ἀσάβ', 'Ἀσάφ'], ['Ἀχάς', 'Ἀχάζ'],
+  ['Κόρεε', 'Κόρε'], ['Ἐλεισάβεθ', 'Ἐλισάβετ'], ['Ἰωσαφάθ', 'Ἰωσαφάτ'], ['Ὡσή', 'Ὡσηέ'], ['Ῥααμά', 'Ῥαμά'],
+  ['Γούγ', 'Γώγ'],
 ].map(pair => pair.map(lemma => lemma.normalize('NFC')) as [string, string]));
 
 /** Homonyms that the source numbers itself, and their Strong's numbers. */
@@ -91,10 +96,18 @@ const lxxCount = (entry: GreekLexiconEntry) =>
 const stems = (gloss: string) => gloss.toLowerCase().match(/[a-z]{3,}/gu)?.map(word => word.slice(0, 5)) ?? [];
 const agree = (a: string, b: string) => stems(a).some(stem => stems(b).includes(stem));
 
-/** Up to three glosses, leaving out one that repeats a word of an earlier one. */
+/**
+ * Up to three glosses, leaving out one that repeats a word of an earlier one, and the bare
+ * transliteration of a name that already has a gloss (`Sadouch` after `Zadok`).
+ */
 function joinGlosses(parts: readonly GreekLexiconEntry[]): string {
   const glosses: string[] = [];
-  for (const { gloss } of parts) if (gloss && !glosses.some(known => known === gloss || agree(known, gloss))) glosses.push(gloss);
+  for (const part of parts) {
+    const { gloss } = part;
+    if (!gloss || glosses.some(known => known === gloss || agree(known, gloss))) continue;
+    if (glosses.length && isName(part) && gloss === transliterateGreekProperNoun(printed(part.lemma))) continue;
+    glosses.push(gloss);
+  }
   return glosses.slice(0, 3).join('; ');
 }
 

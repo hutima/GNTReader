@@ -48,6 +48,19 @@ describe('dictionary rows', () => {
     }
   });
 
+  it('joins two Greek spellings of one name, but not a different name', () => {
+    for (const [lemma, strong, ...others] of [['Σαδώκ', 'G4524', 'Σαδούχ', 'Σαδδούκ'], ['Βηθλέεμ', 'G965', 'Βαιθλέεμ', 'Βεθλέεμ'], ['Ἰωσαφάτ', 'G2498', 'Ἰωσαφάθ'], ['Ἀχάζ', 'G881', 'Ἀχάς']]) {
+      expect(rows(lemma!)[0]!.strongs, lemma).toEqual([strong]);
+      for (const other of others) {
+        expect(rows(other), other).toEqual([]);
+        expect(rows(lemma!)[0]!.lxx.some(([, spelling]) => spelling.normalize('NFC') === other), other).toBe(true);
+      }
+    }
+    expect(rows('Σαδώκ')[0]!.gloss).toBe('Zadok');
+    expect(rows('Ἀβράμ')).toHaveLength(1);
+    expect(rows('Ἀβραάμ')).toHaveLength(1);
+  });
+
   it('puts LXX uses without a number under the plain word’s number', () => {
     for (const [lemma, strongs] of Object.entries({ ἅγιος: ['G39', 'G40'], καλός: ['G2566', 'G2570'], ἐσθίω: ['G2068', 'G5315'], Ἰησοῦς: ['G2424', 'G2499'] })) {
       expect(rows(lemma).map(row => row.strongs[0]).sort(), lemma).toEqual(strongs);

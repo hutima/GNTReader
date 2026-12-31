@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The dictionary joins 16 more names that Greek spells in two ways: `Σαδούχ` and `Σαδδούκ` are Zadok (`Σαδώκ`), `Βαιθλέεμ` is `Βηθλέεμ`, `Ἰωσαφάθ` is `Ἰωσαφάτ`. The entry still lists each spelling with its places.
 - An LXX word that shares its dictionary entry with an NT word no longer says "NT identity unresolved".
 - The dictionary joins 125 more rows: spellings that differ only in a capital (`σαβαώθ`, `Σαβαώθ`), in ει and ι (`Σειών`, `Σιών`) or in a doubled letter, and LXX words that stood apart from a word with several Strong's numbers (`ἅγιος`). Two Strong's numbers are still two rows.
 - 186 LXX words have a corrected parsing or dictionary form: `ὄψει` as the noun "appearance", `ὄφελον` as "would that", names that were parsed as verbs, frankincense listed as Lebanon, Rome listed as "strength". Six sentences have corrected syntax tags. Corrected by a model in context; no person has checked them.
