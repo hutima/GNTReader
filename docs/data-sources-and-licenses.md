@@ -414,6 +414,12 @@ adapted First1KGreek text. GNTReader added machine-generated syntax, rearranged 
 into headed Lowfat groups and retained positional IDs for reading order. These trees
 are provisional. They are separate from the flat clause and role data in `lxx-syntax`.
 
+`public/lxx-trees/` holds the same trees as one compact JSON file per book, with the reader's
+glosses, Strong's numbers, verse labels and punctuation. The same licenses and credits apply; the
+glosses keep their sources as listed above. Rewrite it with
+`node --import tsx scripts/generate/publish-lxx-trees.ts` after any change to the Greek text,
+the trees or the glosses; it stops if a word or sentence would differ from its source.
+
 Run `node --import tsx scripts/generate/publish-swete.ts` from the project root after
 regenerating the local trial XML. The catalogue lists available works, chapter counts,
 optional labels and per-work revisions. Chapter files use one-based reader chapter

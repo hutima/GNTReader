@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The Swete syntax trees are also published as one compact file per book (`lxx-trees/`, 14.5 MB), with glosses and Strong's numbers, for ScriptureDiagrammer. They will replace `lxx-lowfat/`.
+
 - Greek Psalms: the title of a psalm is set apart from its first line, also where Swete counts it as a verse or prints both in one verse, and 121 stanza gaps are shown, after a διάψαλμα or where the World English Bible leaves one.
 
 - 2 and 4 Maccabees have the word-by-word Gloss view in English, so every World English Bible book now has it. At ten places the English moves to the verse where its Greek stands (for example 2 Maccabees 1:20-21). The links are automatic.
