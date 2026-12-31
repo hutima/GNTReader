@@ -236,7 +236,7 @@ class RealCorpusPlanTests(unittest.TestCase):
             if w == "013":
                 self.assertIn("μεθ’ ὑμῶν", export["base"]["1:33"])
 
-    def test_known_non_gaps_and_030_quarantine(self):
+    def test_known_non_gaps_and_030_labels(self):
         # 004 Numbers and 006 Joshua reordered labels recorded as non_gaps
         for w in ("004", "006"):
             export, plan = self._plan_for(w)
@@ -249,11 +249,11 @@ class RealCorpusPlanTests(unittest.TestCase):
             any(g["kind"] == "reordered_label_present" and g["verse"] == "3:77" for g in dan_th["non_gaps"])
         )
 
-        # 030 Ecclesiastes duplicates quarantined safely with 0 auto_apply
+        # 030 Ecclesiastes: its labels were set from Swete's print (2026-12-31), so nothing is quarantined
         _, eccl = self._plan_for("030")
         self.assertEqual(eccl["counts"]["auto_apply_pairs"], 0)
         quarantined = {u["verse"] for u in eccl["unresolved"] if u["kind"] == "duplicate_label_quarantine"}
-        self.assertEqual(quarantined, {"7:30", "8:2", "8:17"})
+        self.assertEqual(quarantined, set())
         self.assertFalse(any(u["kind"] == "missing_passage" for u in eccl["unresolved"]))
 
     def test_next_wave_sequential_replay(self):

@@ -159,8 +159,8 @@ multiply the batches by that figure and compare that with what is left of the us
 - `tag_lint.py D/BATCH...` finds tags that pass the word count but call a predicate a subject. Run it on every returned batch
   before `wave.py finish`; send flagged sentences back when a batch is well above 5%. Waves 2-4 were shipped without it:
   lint their retagged sentences in the catch-up wave.
-- `finish` prints errors for `030` (7:30, 8:2, 8:17: the source splits each into two pieces under one number) and `028` (14:37 has no word data).
-  Both were so before wave 7. Every other book must print `errors {}`.
+- `finish` prints an error for `028` (14:37 has no word data).
+  It was so before wave 7. Every other book must print `errors {}`.
 - `tag_compare.py WAVE BATCH...` shows where new tags differ from the old ones although only accents changed; `--restore` puts old tags back.
 - User decision (2026-12-30): after `losses.py` is clean and before tagging, run `wave.py reuse WAVE WORK...`. It keeps old tags where only accents
   or capitals changed and punctuation and grammar data match, as an answered `_r0000` batch, and repacks the rest as `_cNNNN` batches.

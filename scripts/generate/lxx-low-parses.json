@@ -3843,7 +3843,11 @@
 "3:7!10": ["σιγᾷν", "σιγάω", "pres inf act", "infinitive"],
 "8:6!3": ["πράγματί", "πρᾶγμα", "neut dat sg", "noun"],
 "9:14!18": ["οἰκοδομήσῃ", "οἰκοδομέω", "aor subj act 3rd sg", "verb"],
-"12:5!12": ["ἀνθήσῃ", "ἀνθέω", "aor subj act 3rd sg", "verb"]
+"12:5!12": ["ἀνθήσῃ", "ἀνθέω", "aor subj act 3rd sg", "verb"],
+"7:1!2": ["περισσὸν", "περισσός", "neut nom/voc/acc sg", "adjective"],
+"8:3!14": ["θελήσει", "θέλω", "fut ind act 3rd sg", "verb"],
+"8:17!2": ["ἴδον", "ὁράω", "aor ind act 1st sg", "verb"],
+"8:17!54": ["ἴδον", "ὁράω", "aor ind act 1st sg", "verb"]
 },
 "031": {
 "5:15!3": ["στύλοι", "στῦλος", "masc nom pl", "noun"],

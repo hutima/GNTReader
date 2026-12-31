@@ -253,7 +253,7 @@ export function loadGapForms(): ReadonlyMap<string, LxxAnnotation> {
 
 /**
  * Low-confidence words read in context by two independent model runs that agreed: work -> `ref!index` -> [word, lemma, parsing, pos].
- * Each replaces a `low` entry only, and only while the word there is unchanged.
+ * Each replaces a `low` or missing entry only, and only while the word there is unchanged.
  */
 export type LowParses = Record<string, Record<string, [string, string, string, string]>>;
 
@@ -460,7 +460,7 @@ export function alignLxxMorphology(
             }
           }
         }
-        const checked = entry?.[3] === 'low' ? lowParses?.[reviewKey] : undefined;
+        const checked = !entry || entry[3] === 'low' ? lowParses?.[reviewKey] : undefined;
         if (checked && spelling(checked[0]) === accented[index]) {
           entry = LxxAnnotationSchema.parse([...checked.slice(1), 'medium']);
         }
