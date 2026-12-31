@@ -4,6 +4,7 @@ import { isBsbSource } from '@/io/bsb';
 import { lxxOpeningText } from '@/io/lxx';
 import { LXX_SOURCE } from '@/io/lxxBooks';
 import { lxxContextTokens } from '@/io/lxxContextGlosses';
+import { lxxMorphGlosses } from '@/io/lxxMorphGloss';
 import { lxxWordParts } from '@/io/lxxMorphology';
 import type { DisplayMode } from '@/state/store';
 import poetryLayout from './gnt-poetry.json';
@@ -91,6 +92,18 @@ interface Props {
   onSelect(token: ReadingToken): void;
 }
 
+const verseGlosses = new WeakMap<ReadingVerse['tokens'], Map<number, string>>();
+
+/** Form glosses depend only on the verse's tokens, so each verse is worked out once. */
+function lxxVerseGlosses(verse: ReadingVerse): Map<number, string> {
+  let glosses = verseGlosses.get(verse.tokens);
+  if (!glosses) {
+    glosses = lxxMorphGlosses(verse.tokens);
+    verseGlosses.set(verse.tokens, glosses);
+  }
+  return glosses;
+}
+
 /**
  * One verse: superscript number + token flow. Hebrew flows right-to-left
  * (dir on the verse text container, not per token) unless gloss mode makes
@@ -131,6 +144,7 @@ export const VerseView = memo(function VerseView({
     const markerLength = marker?.normalize('NFKC') === label ? marker.length : 0;
     const tokens = new Map([...lxxContextTokens(verse, display), ...verse.tokens]
       .map((token) => [token.wordIndex, token]));
+    const formGlosses = lxxVerseGlosses(verse);
     const extraSyntax = verse.lxxExtraSyntax;
     const hasInteractiveTokens = tokens.size > 0 || Boolean(extraSyntax && Object.keys(extraSyntax).length);
     const vocabActive = vocabOn && (mode === 'gloss' || mode === 'both');
@@ -220,6 +234,7 @@ export const VerseView = memo(function VerseView({
                       mode={mode}
                       selected={token.id === selectedId}
                       synClass={synClass}
+                      formGloss={token.lxxContextGloss ? undefined : formGlosses.get(index + 1)}
                       known={vocabOn && markable && isKnown(token, knownLexemes, knownParses)}
                       longPressAction={markable ? longPressAction : 'select'}
                       doubleTapMark={vocabOn && markable}

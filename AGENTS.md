@@ -8,13 +8,13 @@ A reading-focused PWA for the Greek NT, Hebrew OT, and Septuagint (LXX) (Vite + 
 - Read `docs/adr/0001-day-one-decisions.md` (and its amendments) for architecture decisions; see also `docs/config.md` and `docs/data-sources-and-licenses.md`.
 - For the LXX (Swete) correction and syntax project, see the section below.
 
-## LXX correction and syntax project (v1.1 complete, v1.2 in progress)
+## LXX correction and syntax project (v1.1 complete, v1.2 first version)
 
 These instructions apply to every agent runtime. The user switches between Claude, ChatGPT and Gemini, so leave all state on disk and keep this file and `docs/restart.md` current.
 
 LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. Do not repeat the initial tagging or any step of the "QC plan" in `docs/restart.md`; results and leftovers are under "v1.1 QC results" there.
 
-v1.2, LXX glosses that follow the morphology, is in progress (see "v1.2" in `docs/restart.md`). The "Pending browser checks" there are still owed; hotfix what fails. Start no new work at 75% of the five-hour allowance.
+v1.2, LXX glosses that follow the morphology, has a first version (see "v1.2" in `docs/restart.md`). The "Pending browser checks" there are still owed; hotfix what fails. Start no new work at 75% of the five-hour allowance.
 
 - **Resume:** run `python3 -B scripts/generate/swete_wave/wave.py status`, then follow `scripts/generate/swete_wave/README.md`.
 - **Details and history:** `docs/restart.md`, LXX section. Machine-readable progress: `scripts/generate/lxx-syntax-progress.json`.

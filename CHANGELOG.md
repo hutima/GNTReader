@@ -7,6 +7,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 - Fixed stale LXX chapters after syntax updates (FL-009). The reader checks each book’s files on upgrade and retains the previous chapter for offline use. Clear cache & reload now clears saved chapters too.
 
+- LXX glosses follow each word's form (v1.2): "to the house", "he said", "they were writing", "after" or "with" by case. Rough and mechanical; the word panel still shows the dictionary gloss.
 - LXX release v1.1 (2026-12-30): syntax for all 57 works, 601,565 words, after a QC pass. Tags are automated and provisional. [Status and leftovers](docs/restart.md#v11-qc-results-2026-12-30).
   - Swete's alternate verse numbers and leftover chapter numerals are hidden in the reader.
   - Misread punctuation and lost words corrected in 31 books, Psalms included, and only the changed sentences retagged.

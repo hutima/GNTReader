@@ -218,7 +218,7 @@ Everything uses ordinary shell commands, so any agent can do it. You are the onl
    Work in flight is in `.generate-cache/`, on this Mac only (not in git). Never delete it. Never run `resume_luna.py`.
 
 LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. Leftovers are under "v1.1 QC results" below.
-v1.2, LXX glosses that follow the morphology, is in progress (see "v1.2" below).
+v1.2, LXX glosses that follow the morphology, has a first version (see "v1.2" below). Next: the pending browser checks, then the user's feedback on the glosses.
 Do not repeat the initial tagging, the QC plan, or `wave.py reuse` for a finished wave.
 
 ## Cache hotfix and deployment checks (688cf84, 2026-12-30)
@@ -280,7 +280,11 @@ Fix the 106 spacing-breathing words first, then decide on the other missing morp
 
 **Releases (user, 2026-12-30).** Steps 1-6 together are v1.1. Ship all of them before starting v1.2.
 
-**v1.2: LXX glosses that follow the morphology.** **Status: started 2026-12-30.** Rules go in code beside `src/io/lxxGlosses.ts`; the glossary files stay as they are. A large, separate task. The user wants a rough, mechanical rule set keyed on lexeme plus parsing,
+**v1.2: LXX glosses that follow the morphology.** **Status: first version done 2026-12-30.** `src/io/lxxMorphGloss.ts` (rules) and `src/io/englishInflection.ts` (English forms) run
+on each verse when it is shown, from the loaded parsing and syntax tags. The glossary files, search and the detail panel keep the dictionary gloss, so no data
+or cache version changes. About 243,000 of 598,856 words get a changed gloss. Known limits: "he" for any third person singular without a written subject;
+a bare undeclined name gets "of" only after nouns such as "sons" or "house"; odd dictionary glosses stay odd (`διαχωρίζω` "be separated"). Fix a lemma in
+`BASE_OVERRIDES` or its word set, and add a case to `tests/lxx-morph-gloss.test.ts`. Original brief: A large, separate task. The user wants a rough, mechanical rule set keyed on lexeme plus parsing,
 for example a dative noun shows "in X". Generate it by code, with no per-word model calls. The user expects the app to be feature complete across
 Greek NT, LXX and Hebrew after this. Open points to settle at the start: a noun governed by a preposition must not repeat it (`ἐν` + dative should
 not read "in in X"), datives of persons usually read "to X", and an article or adjective in the same phrase should not carry the case word again.
@@ -298,6 +302,9 @@ The user was away and asked to push on green automated checks alone. Check these
 - **Merged lexicon entries.** Search > Lexeme, Greek: "Aaron" shows one `Ἀαρών` (G2) and tapping it finds NT and LXX verses; `νόμος` and `νομός` stay
   separate. English order: no rows start with "a", "an" or "the" (except idioms), and Aaron is under A, not O. Scrolling and the letter rail still work.
   Code: `src/search/lexemes.ts`.
+- **Form-aware LXX glosses (v1.2).** With glosses on, Genesis 1:1 reads "in / beginning / made / the / God / the / heaven", Genesis 12:1 "said / lord / to /
+  Abram", and Psalm 22:4 "I will fear". Longer glosses must not overlap or break lines badly on a phone, in both the gloss and the combined view.
+  Code: `src/ui/VerseView.tsx`, `src/ui/TokenSpan.tsx`.
 - **Corrected LXX text.** Read Ruth 1:3, 3 Kingdoms 1:49, Psalm 2 and Psalm 118 once with syntax colours on.
 
 ## Post-release fixes

@@ -11,6 +11,8 @@ interface Props {
   selected: boolean;
   /** Syntax-role highlight class when this token is in the selected clause. */
   synClass?: string;
+  /** LXX: the gloss adjusted to this word's form and phrase (see lxxMorphGloss.ts). */
+  formGloss?: string;
   /** Vocabulary mode: the reader has marked this word known — hide its gloss. */
   known?: boolean;
   /** Default: native text selection. Opt-in: reveal gloss / mark known. */
@@ -50,6 +52,7 @@ export function TokenSpan({
   selected,
   synClass,
   known,
+  formGloss,
   longPressAction = 'select',
   doubleTapMark = false,
   onMark,
@@ -59,10 +62,10 @@ export function TokenSpan({
   const surface = <span className={token.language}>{printedSurface}</span>;
   const contextual = token.lxxContextGloss;
   const provisionalGloss = !contextual && token.lxxAnnotation?.confidence === 'low'
-    ? inlineLxxProvisionalGlossForToken(token)
+    ? formGloss ?? inlineLxxProvisionalGlossForToken(token)
     : undefined;
   const gloss = contextual?.gloss ?? provisionalGloss ??
-    (token.lxxAnnotation ? inlineLxxGlossForToken(token) : displayGloss(token));
+    (token.lxxAnnotation ? formGloss ?? inlineLxxGlossForToken(token) : displayGloss(token));
   const suppressMark = mode === 'gloss' && token.language === 'hbo' && mark === '־';
   const needSpace = space || (mode === 'gloss' && token.language === 'hbo' && Boolean(gloss));
   const glossLabel = contextual
