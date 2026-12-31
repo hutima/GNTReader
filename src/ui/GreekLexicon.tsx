@@ -147,7 +147,6 @@ export function GreekLexicon({ lexiconSwitch }: { lexiconSwitch: ReactNode }) {
         <div className="lexeme-pane">
           {letters.length > 1 && <AlphaRail letters={letters} onJump={jumpToLetter} />}
           <div className="search-scroll" ref={scrollRef}>
-            <p className="ws-note">SBLGNT and annotated Swete Greek in {LXX_BOOKS.map(book => book.name).join(', ')}.</p>
             {error && <div className="notice" role="alert">Greek lexicon data is unavailable. <button type="button" className="link"
               onClick={() => { setError(false); setAttempt(attempt + 1); }}>Retry</button></div>}
             {!entries && !error && <div className="notice">Loading Greek lexicon…</div>}
