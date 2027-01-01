@@ -8,6 +8,7 @@ import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
 import { loadGreekHeadwords } from '@/io/greekHeadwords';
+import { FamilyList, FamilyToggle } from './FamilyList';
 import { GreekLexicon } from './GreekLexicon';
 import { LexemeWindow, type Lexeme } from './LexemeWindow';
 import { useSheetDrag } from './useSheetDrag';
@@ -29,6 +30,7 @@ export function StrongsPanel() {
   const testament = useAppStore((s) => s.testament);
   const initialQuery = useAppStore((s) => s.strongsQuery);
   const openPanel = useAppStore((s) => s.openPanel);
+  const families = useAppStore((s) => s.wordFamilies);
   const { sheetProps } = useSheetDrag(() => openPanel('none'));
 
   const [language, setLanguage] = useState<ReadingLanguage>(() => {
@@ -187,7 +189,8 @@ export function StrongsPanel() {
                 </button>
               </div>
             </div>
-            {entries && (
+            <FamilyToggle />
+            {entries && !families && (
               <div className="results-count" aria-live="polite">
                 {browsing
                   ? `${results.length.toLocaleString()} entries · Strong’s number order`
@@ -197,7 +200,8 @@ export function StrongsPanel() {
           </div>
 
           <div className="search-body">
-            <div className="lexeme-pane">
+            {families ? <FamilyList language={language} query={query} strongsOnly onOpenStrong={showHebrew} />
+            : <div className="lexeme-pane">
               {browsing && letters.length > 1 && (
                 <AlphaRail letters={letters} onJump={jumpToLetter} />
               )}
@@ -255,7 +259,7 @@ export function StrongsPanel() {
                   </ChunkedList>
                 )}
               </div>
-            </div>
+            </div>}
           </div>
         </>}
         {opened && <LexemeWindow {...opened} onClose={() => setOpened(null)} onOpenStrong={showHebrew} />}

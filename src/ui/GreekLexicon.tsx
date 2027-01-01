@@ -5,6 +5,8 @@ import { searchGreekLexicon, type GreekLexiconKind } from '@/io/greekLexicon';
 import { firstByLetter, initialGreekLetter } from '@/search/lexemes';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
+import { FamilyList, FamilyToggle } from './FamilyList';
+import { useAppStore } from '@/state/store';
 import { GreekEntryModal } from './GreekEntryModal';
 
 export function GreekLexicon({ lexiconSwitch, initialQuery = '', onOpenStrong }: {
@@ -12,6 +14,7 @@ export function GreekLexicon({ lexiconSwitch, initialQuery = '', onOpenStrong }:
   initialQuery?: string;
   onOpenStrong(query: string): void;
 }) {
+  const families = useAppStore(s => s.wordFamilies);
   const [query, setQuery] = useState(initialQuery);
   const [kind, setKind] = useState<GreekLexiconKind | 'all'>('all');
   const [entries, setEntries] = useState<GreekHeadword[] | null>(null);
@@ -68,14 +71,18 @@ export function GreekLexicon({ lexiconSwitch, initialQuery = '', onOpenStrong }:
             </select>
           </label>
         </div>
-        <label className="check-label">
-          <input type="checkbox" checked={namesHidden} onChange={event => setNamesHidden(event.target.checked)} />
-          Exclude proper nouns
-        </label>
-        {entries && <p className="results-count" role="status">{results.length.toLocaleString()} {results.length === 1 ? 'entry' : 'entries'}</p>}
+        <div className="field-row">
+          <label className="check-label">
+            <input type="checkbox" checked={namesHidden} onChange={event => setNamesHidden(event.target.checked)} />
+            Exclude proper nouns
+          </label>
+          <FamilyToggle />
+        </div>
+        {entries && !families && <p className="results-count" role="status">{results.length.toLocaleString()} {results.length === 1 ? 'entry' : 'entries'}</p>}
       </div>
       <div className="search-body">
-        <div className="lexeme-pane">
+        {families ? <FamilyList language="grc" query={query} kind={kind} namesHidden={namesHidden} onOpenStrong={onOpenStrong} />
+        : <div className="lexeme-pane">
           {letters.length > 1 && <AlphaRail letters={letters} onJump={jumpToLetter} />}
           <div className="search-scroll" ref={scrollRef}>
             {error && <div className="notice" role="alert">Greek lexicon data is unavailable. <button type="button" className="link"
@@ -93,7 +100,7 @@ export function GreekLexicon({ lexiconSwitch, initialQuery = '', onOpenStrong }:
                 </li>
               )} />
           </div>
-        </div>
+        </div>}
       </div>
       {opened && <GreekEntryModal entry={opened} onClose={() => setOpened(null)} onOpenStrong={onOpenStrong} />}
     </>

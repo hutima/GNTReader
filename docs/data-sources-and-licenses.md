@@ -274,6 +274,16 @@ NT-only results with a possible LXX match.
 from the pinned macula-hebrew (WLC) files: for each bare Strong’s number its count
 and first three verses in every book of the Hebrew OT.
 
+`npm run generate:roots` emits `public/wordstudy/roots-v1.json`, the words of each
+root. Hebrew: the `etym` links of the Open Scriptures `LexicalIndex.xml` (after BDB),
+then the plain "from" and "corresponding to" of `HebrewStrong.xml`, which also join
+Aramaic words to Hebrew roots (`openscriptures/HebrewLexicon`, CC BY 4.0, pinned as above).
+Greek: Strong's derivations for NT words, kept only where the spelling bears them out;
+other LXX words are grouped by prefix, stem and ending (`scripts/generate/greek-roots.ts`).
+Corrections by hand are in `scripts/generate/greek-roots-review.json`. Words of a root
+count as similar when their English definitions share enough (`scripts/generate/meanings.ts`); for Hebrew the MACULA `english`
+of the words in context count as well.
+
 `npm run generate:lxx-crosswalk` emits three sorted shards under
 `public/wordstudy/greek-lexicon-v1-*.json`. They contain 1,693 shared entries,
 3,911 NT-only entries and 1,610 LXX-only entries in the original pilot.

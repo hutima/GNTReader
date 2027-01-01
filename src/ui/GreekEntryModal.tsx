@@ -1,23 +1,11 @@
-import { GNT_BOOKS } from '@/io/books';
 import { kindLabels, printed, type GreekHeadword } from '@/io/greekHeadwords';
-import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { lxxGlossSource } from '@/io/lxxGlosses';
 import { hebrewLoan } from '@/io/lxxHebrewLoans';
-import type { SearchQuery } from '@/search/morphology';
-import { bookUses, passagesOf, type Passage } from './bookUses';
 import { EntryWindow, Testament } from './EntryWindow';
+import { greekQuery, lxxUses, ntUses } from './greekUses';
 import { HebrewLoan } from './HebrewLoan';
 
 const glossSources = { editorial: 'GNT Reader', openlxx: 'Open LXX', tbesg: 'STEPBible TBESG' } as const;
-
-const lxxUses = (entry: GreekHeadword) => bookUses(LXX_BOOKS, entry.lxx.flatMap(([, , , , works]) =>
-  Object.entries(works).map(([work, [count, refs]]): [number | undefined, number, Passage[]] => [
-    LXX_WORKS.find(item => item.work === work)?.bookNum, count,
-    refs.map(([chapter, chapterLabel, verse]) => ({ chapter, verse, label: chapterLabel ? `${chapterLabel}:${verse}` : verse })),
-  ])));
-
-const ntUses = (entry: GreekHeadword) => bookUses(GNT_BOOKS, entry.nt.flatMap(([, books]) =>
-  Object.entries(books).map(([num, [count, refs]]): [number, number, Passage[]] => [Number(num), count, passagesOf(refs)])));
 
 /** One Greek word: its definition, then its uses in the LXX and the NT. */
 export function GreekEntryModal({ entry, onClose, onOpenStrong }: {
@@ -26,11 +14,7 @@ export function GreekEntryModal({ entry, onClose, onOpenStrong }: {
   const ot = lxxUses(entry);
   const nt = ntUses(entry);
   const used = ot.length + nt.length > 0;
-  const query: SearchQuery = {
-    text: entry.lemma, field: 'lemma',
-    lexemes: [...entry.lxx.map(([id]) => id), ...entry.nt.flatMap(([, , , ids]) => ids)],
-    lexemeBooks: [...ot.map(({ num }) => `lxx:${num}`), ...nt.map(({ num }) => `gnt:${num}`)],
-  };
+  const query = greekQuery(entry.lemma, [entry]);
   const loans = [...new Set(entry.lxx.flatMap(([id]) => hebrewLoan(id.slice(4)) ?? []))];
   const spellings = [...new Set(entry.lxx.map(([, lemma]) => printed(lemma)))].filter(lemma => lemma !== entry.lemma);
   const sources = new Set(entry.lxx.flatMap(([id]) => lxxGlossSource(id.slice(4)) ?? []));

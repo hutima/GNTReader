@@ -22,3 +22,10 @@ export function bookUses(books: readonly { num: number; name: string }[], uses: 
 
 export const passagesOf = (verses: readonly (readonly [chapter: number, verse: number])[]): Passage[] =>
   verses.map(([chapter, verse]) => ({ chapter, verse, label: `${chapter}:${verse}` }));
+
+/** How the word windows name and search each text. */
+export const CORPORA = {
+  lxx: { title: 'Old Testament (LXX)', name: 'Old Testament', whole: 'all-ot', testament: 'ot', edition: 'lxx' },
+  gnt: { title: 'New Testament', name: 'New Testament', whole: 'all-nt', testament: 'gnt', edition: 'hebrew' },
+  hbo: { title: 'Old Testament (Hebrew)', name: 'Old Testament', whole: 'all-hbo', testament: 'ot', edition: 'hebrew' },
+} as const;

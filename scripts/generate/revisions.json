@@ -28,5 +28,10 @@
     "repo": "STEPBible/STEPBible-Data",
     "rev": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
     "license": "CC BY 4.0 (Tyndale House Cambridge and STEPBible.org; redistributed only as transformed brief gloss subset)"
+  },
+  "hebrew-lexicon": {
+    "repo": "openscriptures/HebrewLexicon",
+    "rev": "21c9add13bc727d3a951361778e97e3ff7afd1ce",
+    "license": "CC BY 4.0 (lexical index and Strong's transcription; Strong's text public domain)"
   }
 }

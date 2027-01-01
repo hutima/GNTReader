@@ -206,6 +206,8 @@ describe('SearchPanel modes and scopes', () => {
     const ot = await within(word).findByRole('region', { name: 'Old Testament (Hebrew)' });
     expect(ot).toHaveTextContent('Genesis (5)');
     await user.click(within(ot).getByRole('button', { name: 'All 5 in Genesis' }));
+    // The word's window makes way for the results.
+    expect(screen.queryByRole('dialog', { name: 'שׁוּר' })).not.toBeInTheDocument();
     expect(screen.getByLabelText('Text')).toHaveValue('שׁוּר');
     expect(screen.getByRole('tab', { name: 'Hebrew (OT only)' })).toHaveAttribute('aria-selected', 'true');
     expect(screen.getByLabelText('Book to search')).toHaveValue('1');

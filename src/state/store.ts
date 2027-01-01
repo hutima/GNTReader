@@ -282,6 +282,9 @@ interface AppState {
   panel: PanelView;
   /** Prefill for the Strong's panel (detail-panel click-through). */
   strongsQuery: string;
+  /** Whether word lists show families of words (session only). */
+  wordFamilies: boolean;
+  setWordFamilies: (on: boolean) => void;
   /** One-shot prefill for the search panel ("find occurrences"). */
   searchPrefill: SearchQuery | null;
   /** Where a prefilled search runs at once: `lxx:1`, `gnt:4` or `hbo:1` for a book, or a whole testament. */
@@ -354,6 +357,7 @@ export const useAppStore = create<AppState>((set) => ({
   selectedToken: null,
   panel: 'none',
   strongsQuery: '',
+  wordFamilies: false,
   searchPrefill: null,
   searchTarget: null,
 
@@ -473,6 +477,7 @@ export const useAppStore = create<AppState>((set) => ({
   },
   selectToken: (token) => set({ selectedToken: token }),
   openPanel: (panel) => set({ panel }),
+  setWordFamilies: (on) => set({ wordFamilies: on }),
   openStrongs: (query) => set({ panel: 'strongs', strongsQuery: query }),
   openSearch: (prefill, target) => set({ panel: 'search', searchPrefill: prefill ?? null, searchTarget: target ?? null }),
   openSettings: () => set({ panel: 'settings' }),

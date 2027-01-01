@@ -28,6 +28,7 @@ import {
 import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
+import { FamilyList, FamilyToggle } from './FamilyList';
 import { LexemeWindow, type Lexeme } from './LexemeWindow';
 import { displayGloss, morphChips } from './morph';
 import { useSheetDrag } from './useSheetDrag';
@@ -118,10 +119,12 @@ export function SearchPanel() {
   const currentGreek = testament === 'gnt' || lxx;
   const bookNum = useAppStore((s) => s.bookNum);
   const prefill = useAppStore((s) => s.searchPrefill);
+  const [opened, setOpened] = useState<{ title: string; lexemes: Lexeme[] } | null>(null);
   const searchTarget = useAppStore((s) => s.searchTarget);
   const consumeSearchPrefill = useAppStore((s) => s.consumeSearchPrefill);
   const openPanel = useAppStore((s) => s.openPanel);
   const openStrongs = useAppStore((s) => s.openStrongs);
+  const families = useAppStore((s) => s.wordFamilies);
   const navigate = useAppStore((s) => s.navigate);
   const selectToken = useAppStore((s) => s.selectToken);
   const { sheetProps } = useSheetDrag(() => openPanel('none'));
@@ -162,6 +165,7 @@ export function SearchPanel() {
 
   useEffect(() => {
     if (prefill && searchTarget) {
+      setOpened(null);
       // From a dictionary entry: fill in the word and run it over one book or testament.
       const hebrew = searchTarget === 'all-hbo' || searchTarget.startsWith('hbo:');
       const whole: Record<string, ScopeMode> = { 'all-ot': 'all-ot', 'all-nt': 'all-nt', 'all-hbo': 'all-ot' };
@@ -359,7 +363,6 @@ export function SearchPanel() {
     }
   }
 
-  const [opened, setOpened] = useState<{ title: string; lexemes: Lexeme[] } | null>(null);
 
   /** The words behind a row: a Hebrew row joins its numbers, a Greek one may hold several words. */
   async function openRow(title: string, members: string[], merged?: MergedOriginalLexeme) {
@@ -578,16 +581,19 @@ export function SearchPanel() {
                   />
                 </label>
               </div>
-              {greek && (
-                <label className="check-label">
-                  <input
-                    type="checkbox"
-                    checked={strongsOnly}
-                    onChange={(e) => setStrongsOnly(e.target.checked)}
-                  />
-                  <span>Strong’s words only</span>
-                </label>
-              )}
+              <div className="field-row">
+                {greek && (
+                  <label className="check-label">
+                    <input
+                      type="checkbox"
+                      checked={strongsOnly}
+                      onChange={(e) => setStrongsOnly(e.target.checked)}
+                    />
+                    <span>Strong’s words only</span>
+                  </label>
+                )}
+                <FamilyToggle />
+              </div>
             </>
           )}
         </div>
@@ -749,6 +755,9 @@ export function SearchPanel() {
                 </div>
               )}
             </div>
+          ) : families ? (
+            <FamilyList language={searchLang} query={lexemeFilter} english={lexemeOrder === 'english'}
+              strongsOnly={greek && strongsOnly} onOpenStrong={openStrongs} />
           ) : (
             <div className="lexeme-pane">
               <AlphaRail letters={letters} onJump={jumpToLetter} />

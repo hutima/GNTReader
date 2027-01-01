@@ -1,35 +1,22 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import { missingBooks, type Corpus, type MissingBooks } from '@/io/download';
+import type { Corpus } from '@/io/download';
 import type { SearchQuery } from '@/search/morphology';
 import { useAppStore } from '@/state/store';
-import { EXAMPLES, type BookUse } from './bookUses';
-import { DownloadPrompt } from './DownloadPrompt';
+import { CORPORA, EXAMPLES, type BookUse } from './bookUses';
+import { useTestamentSearch } from './useTestamentSearch';
 
 const hasMore = (book: BookUse) => book.passages.length === EXAMPLES && book.count > EXAMPLES;
-
-const CORPORA = {
-  lxx: { title: 'Old Testament (LXX)', name: 'Old Testament', whole: 'all-ot', testament: 'ot', edition: 'lxx' },
-  gnt: { title: 'New Testament', name: 'New Testament', whole: 'all-nt', testament: 'gnt', edition: 'hebrew' },
-  hbo: { title: 'Old Testament (Hebrew)', name: 'Old Testament', whole: 'all-hbo', testament: 'ot', edition: 'hebrew' },
-} as const;
 
 /** One testament of a word: the arrow folds the list, the title searches the testament, and "All" one book. */
 export function Testament({ corpus, books, query }: { corpus: Corpus; books: BookUse[]; query: SearchQuery }) {
   const navigate = useAppStore(s => s.navigate);
   const openSearch = useAppStore(s => s.openSearch);
   const [open, setOpen] = useState(true);
-  const [missing, setMissing] = useState<MissingBooks | null>(null);
+  const [searchAll, prompt] = useTestamentSearch(corpus);
   if (!books.length) return null;
-  const { title, name, whole, testament, edition } = CORPORA[corpus];
+  const { title, name, testament, edition } = CORPORA[corpus];
   const total = books.reduce((sum, book) => sum + book.count, 0).toLocaleString();
-
-  /** The search reads only the books with the word, so it is slow only if one of those is missing. */
-  async function searchAll() {
-    const found = await missingBooks(corpus);
-    if (books.some(({ num }) => found.books.includes(num))) setMissing(found);
-    else openSearch(query, whole);
-  }
 
   return (
     <section className="entry-testament" aria-label={title}>
@@ -37,7 +24,7 @@ export function Testament({ corpus, books, query }: { corpus: Corpus; books: Boo
         <button type="button" className="entry-fold" aria-expanded={open} aria-label={`${name} books`}
           onClick={() => setOpen(!open)}>{open ? '▾' : '▸'}</button>
         <button type="button" className="link" aria-label={`Search all ${total} in the ${name}`}
-          onClick={() => void searchAll()}>{title} ({total})</button>
+          onClick={() => void searchAll(query)}>{title} ({total})</button>
       </h3>
       {open && books.map(book => (
         <div key={book.num} className="entry-book">
@@ -58,8 +45,7 @@ export function Testament({ corpus, books, query }: { corpus: Corpus; books: Boo
           </ul>
         </div>
       ))}
-      {missing && <DownloadPrompt corpus={corpus} missing={missing} name={title}
-        onSearch={() => openSearch(query, whole)} onClose={() => setMissing(null)} />}
+      {prompt}
     </section>
   );
 }

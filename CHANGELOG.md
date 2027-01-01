@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Word families: tick the box above any word list to see it by family, the words of one root that are close in meaning, Greek and Hebrew (with Aramaic). A family lists its words with their counts; each opens its own window, and the ticked ones can be searched together. The search finds a family by any of its words, with or without accents, in Latin letters, by Strong's number or in English.
+- A word's window opened from "By lexeme" closes when its search starts.
 - The same window now opens from every word list: the Strong's lexicon (Greek and Hebrew) and "By lexeme" in the search, which used to start a search at once. Hebrew words list their uses by book too. An English gloss that stands for several words asks which one.
 - In the LXX + NT dictionary, a word's window has one definition in place of a separate one for each corpus, and lists the Old Testament (LXX) and the New Testament the same way: each book with its count, then up to three examples. Each testament can be folded away. Counts for each New Testament book are new.
 - 48 words that mean something else in the older Greek Old Testament have two definitions, (LXX) and (NT): δύναμις is "army, force; power" in the one and "power; miracle" in the other. The list was written by a model and checked against a sample of the verses.

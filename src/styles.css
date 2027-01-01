@@ -1526,6 +1526,60 @@ button.hit:active {
 .entry-all {
   min-height: var(--touch);
 }
+.family-words {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.family-words li {
+  display: flex;
+  align-items: stretch;
+  border-bottom: 1px solid var(--line);
+}
+.family-words label {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--touch);
+  min-height: var(--touch);
+  margin-left: -0.75rem;
+}
+.hit.family-hit {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.1rem;
+}
+.hit.family-hit .hit-meta {
+  max-width: 100%;
+  margin: 0;
+}
+.family-words .hit {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+}
+.family-more {
+  width: 100%;
+  min-height: var(--touch);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  text-align: start;
+  cursor: pointer;
+}
+.family-search {
+  position: sticky;
+  bottom: -1rem;
+  display: grid;
+  gap: 0.4rem;
+  padding-block: 0.5rem 1rem;
+  background: var(--panel);
+}
 .entry-all {
   font-weight: 600;
 }

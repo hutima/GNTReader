@@ -52,6 +52,7 @@ const PRECACHED_LEXICONS = [
   'wordstudy/greek-lexicon-v1-nt.json',
   'wordstudy/greek-lexicon-v1-lxx.json',
   'wordstudy/hebrew-lexicon-v1.json',
+  'wordstudy/roots-v1.json',
 ].map((file) => new URL(file, self.location.href).pathname);
 
 function isCorpusRequest(url: URL): boolean {
