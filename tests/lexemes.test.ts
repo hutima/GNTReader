@@ -203,7 +203,7 @@ describe('merging lexemes and English glosses', () => {
     expect(mergedOrig).toHaveLength(3);
     const shurWall = mergedOrig.find((r) => r.lemma === 'שׁוּר' && r.gloss === 'wall')!;
     expect(shurWall.strongs).toEqual(['H7791', 'H7792']);
-    expect(formatStrongsPrefix(shurWall.strongs)).toBe('H7791, H7792');
+    expect(formatStrongsPrefix(shurWall.strongs)).toBe('H7791, H7792(A)');
     expect(shurWall.members).toEqual(['H7791', 'H7792']);
 
     const mergedEng = mergeEnglishGlosses(raw, 'hbo');

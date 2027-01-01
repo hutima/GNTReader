@@ -289,7 +289,8 @@ export async function loadChapter(
       : testament === 'gnt' && !bsb
         ? await previousGntChapter(bookNum, chapter)
         : testament === 'ot' && !bsb
-          ? await getCachedChapter(`macula-hebrew-wlc-lowfat-v2/${bookNum}/${chapter}`)
+          ? await getCachedChapter(`macula-hebrew-wlc-lowfat-v3/${bookNum}/${chapter}`) ??
+            await getCachedChapter(`macula-hebrew-wlc-lowfat-v2/${bookNum}/${chapter}`)
           : undefined;
     if (previous) return previous;
     throw error;

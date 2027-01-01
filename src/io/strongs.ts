@@ -1,5 +1,7 @@
 import { foldAccents } from '@/domain/normalize';
 import type { ReadingLanguage } from '@/domain/schema';
+import aramaicGlosses from './aramaicGlosses.json';
+import aramaicStrongs from './aramaicStrongs.json';
 
 /**
  * Strong's lexicon — whole Greek (~5.5k) and Hebrew (~8.7k) dictionaries as
@@ -60,7 +62,7 @@ async function fetchStrongs(language: ReadingLanguage): Promise<StrongsEntry[]> 
     language,
     lemma: v.l,
     translit: v.t,
-    gloss: v.g,
+    gloss: (language === 'hbo' ? editorialGloss(strong) : undefined) ?? v.g,
     kjv: v.k,
   }));
   byNumber.set(language, new Map(entries.map((e) => [normalizeStrong(e.strong), e])));
@@ -77,6 +79,41 @@ export function normalizeStrong(strong: string): string {
 /** A Hebrew number without MACULA's letter suffix ("0871a" → "871"); empty when there is none. */
 export function bareHebrewStrong(strong: string): string {
   return /^[Hh]?0*([1-9]\d*)[a-z]?$/i.exec(strong.trim())?.[1] ?? '';
+}
+
+const ARAMAIC: ReadonlySet<string> = new Set(aramaicStrongs.map(String));
+
+/** MACULA's numbers for the ending "my"; the entry H2967 is another word. */
+const ENDING_MY = /^2967[ab]$/;
+
+/** Whether the entry of a Hebrew-list number is Aramaic ("Chaldee"), whatever text it is used in. */
+export function isAramaicStrong(strong: string): boolean {
+  return !/^[Gg]/.test(strong.trim()) && !ENDING_MY.test(normalizeStrong(strong)) && ARAMAIC.has(bareHebrewStrong(strong));
+}
+
+/** A number as the reader sees it: "H0002" → "H2(A)", as its entry is Aramaic. For display only, never a key. */
+export function strongLabel(strong: string): string {
+  const prefix = /^[GHgh]/.exec(strong.trim())?.[0].toUpperCase() ?? '';
+  return `${prefix}${normalizeStrong(strong)}${prefix === 'H' && isAramaicStrong(strong) ? '(A)' : ''}`;
+}
+
+/** The Aramaic entry that "H2(A)", "2(a)" or "H2A" asks for; undefined for any other text. */
+export function askedAramaicStrong(text: string): string | undefined {
+  const number = /^h?0*([1-9]\d*)(?:a|\s*\(a\))$/i.exec(text.trim())?.[1];
+  return number && ARAMAIC.has(number) ? number : undefined;
+}
+
+/** Whether a word of the text has the number that was typed. */
+export function matchesStrong(language: ReadingLanguage, strong: string, asked: string): boolean {
+  if (normalizeStrong(strong) === normalizeStrong(asked)) return true;
+  return language === 'hbo' && isAramaicStrong(strong) && askedAramaicStrong(asked) === bareHebrewStrong(strong);
+}
+
+const EDITORIAL: Readonly<Partial<Record<string, string>>> = aramaicGlosses;
+
+/** GNT Reader's own meaning for an Aramaic entry where Strong's has none, or one that misleads. */
+export function editorialGloss(strong: string): string | undefined {
+  return EDITORIAL[bareHebrewStrong(strong)];
 }
 
 /** Look up one entry by token Strong's number (lexicon must be loaded). */
@@ -106,6 +143,8 @@ export function searchStrongs(
 ): StrongsEntry[] {
   const q = query.trim();
   if (!q) return [];
+  const aramaic = entries[0]?.language === 'hbo' ? askedAramaicStrong(q) : undefined;
+  if (aramaic) return entries.filter((e) => normalizeStrong(e.strong) === aramaic);
   const digits = q.replace(/^[gh]/i, '').replace(/^0+/, '');
   const numeric = /^\d+[a-z]?$/i.test(digits);
   const needle = foldAccents(q);

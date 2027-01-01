@@ -13,7 +13,7 @@ import {
   LXX_GLOSS_SOURCE_URL, OPEN_LXX_GLOSS_SOURCE_URL,
 } from '@/io/lxxGlosses';
 import { transliterateGreek } from '@/io/transliterate';
-import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
+import { loadStrongs, normalizeStrong, strongLabel, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { useIsMobile } from './useViewport';
 import { chipHelp, describeMorph, displayGloss, expandLxxParsing, morphChips, posHelp, posLabel } from './morph';
@@ -102,8 +102,8 @@ export function DetailPanel() {
   // for the word itself, so the row never repeats the heading.
   const lemmaTranslit =
     token.language === 'grc' || !token.transliteration ? entry?.translit : undefined;
-  const strongLabel = token.strong
-    ? `${token.language === 'hbo' ? 'H' : 'G'}${token.strong}`
+  const strongId = token.strong
+    ? `${token.language === 'hbo' ? 'H' : 'G'}${normalizeStrong(token.strong)}`
     : null;
   const chips = morphChips(token);
   const lxx = token.lxxAnnotation;
@@ -248,9 +248,9 @@ export function DetailPanel() {
           <div className="row">
             <dt>Strong’s</dt>
             <dd>
-              {strongLabel ? (
-                <button type="button" className="link" onClick={() => openStrongs(strongLabel)}>
-                  {strongLabel}
+              {strongId ? (
+                <button type="button" className="link" onClick={() => openStrongs(strongId)}>
+                  {strongLabel(strongId)}
                 </button>
               ) : (
                 '—'

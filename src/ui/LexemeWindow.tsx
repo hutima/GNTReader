@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import type { GreekHeadword } from '@/io/greekHeadwords';
 import type { HebrewWord } from '@/io/hebrewLexicon';
+import { strongLabel } from '@/io/strongs';
 import { EntryWindow } from './EntryWindow';
 import { GreekEntryModal } from './GreekEntryModal';
 import { HebrewEntryModal } from './HebrewEntryModal';
@@ -19,7 +20,7 @@ export function LexemeWindow({ title, lexemes, onClose, onOpenStrong }: {
           {lexemes.map(lexeme => (
             <li key={lexeme.entry.strongs.join() + lexeme.entry.lemma}>
               <button type="button" className="hit greek-lexicon-entry" aria-haspopup="dialog" onClick={() => setChosen(lexeme)}>
-                {lexeme.entry.strongs[0] && <span className="hit-ref">{lexeme.entry.strongs.join(', ')}</span>}
+                {lexeme.entry.strongs[0] && <span className="hit-ref">{lexeme.entry.strongs.map(strongLabel).join(', ')}</span>}
                 <span><strong className={lexeme.language}>{lexeme.entry.lemma}</strong>{lexeme.entry.gloss && ` - ${lexeme.entry.gloss}`}</span>
               </button>
             </li>

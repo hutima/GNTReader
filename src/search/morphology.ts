@@ -7,7 +7,7 @@ import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
 import { lxxGlossForToken } from '@/io/lxxGlosses';
 import { loadChapter } from '@/io/sources';
 import { hebrewSourceId } from '@/io/hebrewLexicon';
-import { normalizeStrong } from '@/io/strongs';
+import { matchesStrong, normalizeStrong } from '@/io/strongs';
 
 /**
  * Morphology/concordance search. Structured fields, no query DSL (reference
@@ -168,7 +168,7 @@ export function matchToken(token: ReadingToken, q: SearchQuery): boolean {
   if (q.strongsOnly && !tokenStrong) return false;
   if (q.strong?.trim()) {
     if (!tokenStrong) return false;
-    if (normalizeStrong(tokenStrong) !== normalizeStrong(q.strong)) return false;
+    if (!matchesStrong(token.language, tokenStrong, q.strong)) return false;
   }
   const hasMultiStrongs = (q.strongs?.length ?? 0) > 0;
   const hasMultiLemmas = (q.lemmas?.length ?? 0) > 0;

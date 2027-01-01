@@ -4,7 +4,7 @@ import { loadHebrewLexicon } from './hebrewLexicon';
 import { pickStrongsDictionaryGloss } from '@/search/lexemes';
 import { LXX_WORKS } from './lxxBooks';
 import revision from './rootsRevision.json';
-import { loadStrongs } from './strongs';
+import { isAramaicStrong, loadStrongs } from './strongs';
 
 /** For each word, the places of the later words close to it in meaning. */
 type Close = number[][];
@@ -79,8 +79,7 @@ export function loadWords(language: 'grc' | 'hbo'): Promise<FamilyWord[]> {
 async function groupWords(language: 'grc' | 'hbo'): Promise<WordFamily[]> {
   const [roots, found] = await Promise.all([loadRoots(), loadWords(language)]);
   if (language === 'grc') return buildFamilies(found, roots.grc.map(([root, keys, close]) => ({ root, keys, close })));
-  const aramaic = new Set(roots.hbo.flatMap(([, , numbers]) => numbers));
-  return buildFamilies(found.map((word) => ({ ...word, aramaic: aramaic.has(word.key) })),
+  return buildFamilies(found.map((word) => ({ ...word, aramaic: isAramaicStrong(word.key) })),
     roots.hbo.map(([root, hebrew, others, close]) => ({ root, keys: [...hebrew, ...others], close })));
 }
 

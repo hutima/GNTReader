@@ -66,7 +66,8 @@ export function SourcesModal({ onClose }: { onClose: () => void }) {
             <h3>Hebrew Old Testament</h3>
             <p className="settings-note">
               Westminster Leningrad Codex, public domain, with grammar, syntax and glosses from{' '}
-              <Link href="https://github.com/Clear-Bible/macula-hebrew">MACULA Hebrew</Link>, {CC_BY}.
+              <Link href="https://github.com/Clear-Bible/macula-hebrew">MACULA Hebrew</Link>, {CC_BY}. The glosses
+              are modified: each English word stands at the part of the Hebrew or Aramaic word it translates.
             </p>
           </section>
 
@@ -102,6 +103,7 @@ export function SourcesModal({ onClose }: { onClose: () => void }) {
               <Link href="https://github.com/biblicalhumanities/Dodson-Greek-Lexicon">Dodson Greek Lexicon</Link>, public domain.
               Hebrew definitions: Brown-Driver-Briggs, public domain, in the{' '}
               <Link href="https://github.com/openscriptures/HebrewLexicon">Open Scriptures edition</Link>, {CC_BY}.
+              Some Aramaic entries have a short meaning made for this app, as their windows say.
             </p>
           </section>
 

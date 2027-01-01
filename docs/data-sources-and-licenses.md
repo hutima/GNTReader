@@ -53,6 +53,23 @@ fetched XML keep the source's text. The World English Bible books are not change
 
 The Sources sheet in Settings (`src/ui/SourcesModal.tsx`) is a short form of this document. Change both together.
 
+## Changes to the Hebrew and Aramaic glosses
+
+MACULA Hebrew divides the English of a written word over its parts from left to right: מַלְכָּ|א is "the | king" and
+אֲב|וּךְ "of | your.father", so the ending has the meaning. `src/io/hebrewGlosses.ts` puts each English word back at the
+part it translates when a chapter is loaded (14,998 written words; 990 are Aramaic). It works from the grammar of the
+parts and the source's own words. It adds only "(the)" for an article without a word of its own, and "(to)" in place of the
+mark "(cmp)" before speech. Seventeen words lose a stray "bring back" and one a repeated "fourth".
+`src/io/hebrewSilentStems.json` is a GNT Reader list of literal senses for eight words that an
+idiom leaves without a gloss, such as "(face)" in לִפְנֵי. The fetched XML keeps the source's text.
+
+`src/io/aramaicGlosses.json` has GNT Reader meanings for 99 Aramaic entries of Strong's dictionary whose short gloss is
+missing, cut off ("properly") or misleading. They were written by a model, compared with the Open Scriptures lexical index
+(after BDB) and the translations in the text: `docs/review/aramaic-glosses.tsv`. Word windows name GNT Reader as their source.
+
+`npm run generate:aramaic-strongs` writes `src/io/aramaicStrongs.json`, the 683 entries shown with (A): those that the
+Open Scriptures `LexicalIndex.xml` (CC BY 4.0, pinned as above) has in its Aramaic part only.
+
 ## Greek OT chapter switching
 
 The LXX reader uses Swete's chapter and verse labels. The chapter-opening crosswalk
