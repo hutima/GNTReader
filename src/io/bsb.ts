@@ -1,5 +1,6 @@
 import type { ReadingChapter, ReadingVerse, Testament } from '@/domain/schema';
 import type { BookInfo } from './books';
+import { lowercaseDivinePronouns, newSentenceState } from './divinePronouns';
 
 /**
  * Berean Standard Bible (BSB) — public domain English translation
@@ -114,6 +115,28 @@ function verseLines(parts: Array<string | BsbContentPart> = []): EnglishLine[] |
   return lines.length > 1 || lines[0]?.indent || lines[0]?.title ? lines : undefined;
 }
 
+/** Divine pronouns in lowercase (divinePronouns.ts). Section headings are in title case and stay as they are. */
+export function restyleBsbChapter(chapter: ReadingChapter): ReadingChapter {
+  const state = newSentenceState();
+  return {
+    ...chapter,
+    verses: chapter.verses.map((verse) => {
+      if (!verse.editionText) return verse;
+      const { text, lines } = verse.editionText;
+      const linesOut = lines && lowercaseDivinePronouns(lines.map((line) => line.text), { ...state, parentheses: [...state.parentheses] });
+      const [textOut] = lowercaseDivinePronouns([text], state);
+      return {
+        ...verse,
+        editionText: {
+          ...verse.editionText,
+          text: textOut!,
+          ...(lines && { lines: lines.map((line, i) => ({ ...line, text: linesOut![i]! })) }),
+        },
+      };
+    }),
+  };
+}
+
 export function bsbJsonToChapter(
   raw: BsbChapterResponse,
   book: BookInfo,
@@ -168,7 +191,7 @@ export function bsbJsonToChapter(
   if (!verses.length) {
     throw new Error(`Missing BSB verses for ${book.name} ${chapter}.`);
   }
-  return {
+  return restyleBsbChapter({
     sourceId,
     testament: book.testament,
     language,
@@ -176,5 +199,5 @@ export function bsbJsonToChapter(
     bookNum: book.num,
     chapter,
     verses,
-  };
+  });
 }

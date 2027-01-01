@@ -14,6 +14,7 @@ import { useSheetDrag } from './useSheetDrag';
 import { KnownWordsModal } from './KnownWordsModal';
 import { ProgressModal } from './ProgressModal';
 import { AboutModal } from './AboutModal';
+import { SourcesModal } from './SourcesModal';
 
 const THEMES: { id: ThemeChoice; label: string }[] = [
   { id: 'system', label: 'System' },
@@ -62,6 +63,7 @@ export function SettingsPanel() {
   const [showKnown, setShowKnown] = useState(false);
   const [showProgress, setShowProgress] = useState(false);
   const [showAbout, setShowAbout] = useState(false);
+  const [showSources, setShowSources] = useState(false);
   const { status, updateAvailable, checkForUpdate, clearCachesAndReload } = usePwa();
   const { canInstall, isStandalone, isIos, promptInstall } = useInstallPrompt();
   const [showIosHelp, setShowIosHelp] = useState(false);
@@ -525,6 +527,9 @@ export function SettingsPanel() {
               <button type="button" className="mini" onClick={() => setShowAbout(true)}>
                 About the author
               </button>
+              <button type="button" className="mini" onClick={() => setShowSources(true)}>
+                Sources
+              </button>
             </div>
           </section>
         </div>
@@ -532,6 +537,7 @@ export function SettingsPanel() {
       </div>
       {showKnown && <KnownWordsModal onClose={() => setShowKnown(false)} />}
       {showProgress && <ProgressModal onClose={() => setShowProgress(false)} />}
+      {showSources && <SourcesModal onClose={() => setShowSources(false)} />}
       {showAbout && <AboutModal onClose={() => setShowAbout(false)} />}
     </>
   );

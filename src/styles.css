@@ -200,6 +200,10 @@ button {
 .bsb-text {
   font-family: inherit;
 }
+/* The ORD of LORD: typed in capitals, drawn as small capitals (DivineName.tsx). */
+.divine-name {
+  font-variant-caps: all-small-caps;
+}
 /* Reverse interlinear: an English phrase over its Greek or Hebrew. */
 /* Two classes, to win over .token's margin and padding. */
 .token.bsb-pair {
@@ -216,8 +220,11 @@ button {
 .bsb-text .bsb-pair .under {
   font-size: 0.8em;
 }
+/* A traditional square face: Arial Hebrew, in the .hbo list, looks like the sans-serif English above it. */
 .bsb-text .bsb-pair .under.hbo {
   direction: rtl;
+  font-family: 'SBL Hebrew', 'Ezra SIL', 'Taamey Frank CLM', 'Times New Roman', serif;
+  font-style: normal; /* not slanted under an italic psalm title */
 }
 /* A word the BSB leaves untranslated: a dash, drawn here so that it is never copied. */
 .bsb-pair.untranslated > :first-child::before {
@@ -501,6 +508,11 @@ button {
   direction: ltr;
   unicode-bidi: isolate;
   padding-inline: 0.2em;
+}
+/* English glosses are in the sans-serif face, to set them apart from the Greek or Hebrew. */
+.token-gloss,
+.gloss-bubble {
+  font-family: 'Source Sans 3', 'Source Sans Pro', system-ui, sans-serif;
 }
 .sentinel {
   height: 1px;
@@ -1627,6 +1639,9 @@ button.hit:active {
   font-size: 0.85rem;
   line-height: 1.45;
   margin: 0;
+}
+.sources .settings-note strong {
+  color: var(--fg);
 }
 .settings-note a {
   color: var(--accent);

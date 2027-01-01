@@ -4,6 +4,7 @@ import type { BsbPair } from '@/io/bsbInterlinear';
 import { lookupBsbToken } from '@/io/bsbWordMatch';
 import { lxxOfEnglish } from '@/io/englishLxx';
 import { loadChapter } from '@/io/sources';
+import { DivineName } from './DivineName';
 
 const LONG_PRESS_MS = 450;
 const MOVE_CANCEL_PX = 10;
@@ -96,7 +97,7 @@ function Pair({ pairs, pair, verse, selectedId, onSelect }: PairProps) {
         }
       }}
     >
-      <span>{english}</span>
+      <span><DivineName text={english} /></span>
       <span className={`under ${hebrew ? 'hbo' : 'grc'}`} lang={hebrew ? 'he' : 'el'}>
         {original.split(' ').map((word, i) => (
           <Fragment key={i}>

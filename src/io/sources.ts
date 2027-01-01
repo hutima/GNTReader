@@ -2,11 +2,12 @@ import type { ReadingChapter, Testament } from '@/domain/schema';
 import { chapterCacheKey, getCachedChapter, putCachedChapters } from '@/persistence/db';
 import { otChapterFile, type BookInfo } from './books';
 import { englishLxxBook, loadEnglishLxxChapter, readerBook } from './englishLxx';
-import { bsbChapterUrl, bsbJsonToChapter, bsbSourceId, type BsbSourceId } from './bsb';
+import { bsbChapterUrl, bsbJsonToChapter, bsbSourceId, restyleBsbChapter, type BsbSourceId } from './bsb';
 import { LXX_CACHE_SOURCE, LXX_SOURCE, lxxAssetVersion, LXX_WORKS, lxxBookUrl, type OtEdition } from './lxxBooks';
 import { LxxMorphologySchema, type LxxMorphology } from './lxxMorphology';
 import { LxxSyntaxSchema, type LxxSyntax } from './lxxSyntax';
 import { sweteXmlToChapters } from './lxx';
+import { restyleGreekGlosses } from './divinePronouns';
 import { greekXmlToChapters, hebrewXmlToChapters } from './lowfat';
 
 /**
@@ -136,10 +137,11 @@ async function loadBsbChapterFile(book: BookInfo, chapter: number): Promise<void
     // Offline after an update: show the copy an older version saved, but do not
     // store it under the new key, so its lines are read again when online.
     const id = bsbSourceId(book.testament);
-    const saved = await getCachedChapter(`${id}-lines-v1/${book.num}/${chapter}`) ??
+    const saved = await getCachedChapter(`${id}-lines-v2/${book.num}/${chapter}`) ??
+      await getCachedChapter(`${id}-lines-v1/${book.num}/${chapter}`) ??
       await getCachedChapter(`${id}/${book.num}/${chapter}`);
     if (!saved) throw error;
-    remember([saved], false);
+    remember([restyleBsbChapter(saved)], false);
   }
 }
 
@@ -214,6 +216,12 @@ async function loadLxxBook(book: BookInfo): Promise<void> {
   remember(chapters, Boolean(morphology) || !work?.annotations);
 }
 
+/** Offline after an update: the copy an older version saved, not stored again, so the book is read anew when online. */
+async function previousGntChapter(bookNum: number, chapter: number): Promise<ReadingChapter | undefined> {
+  const saved = await getCachedChapter(`macula-greek-sblgnt-lowfat/${bookNum}/${chapter}`);
+  return saved && restyleGreekGlosses([saved])[0];
+}
+
 /** Load one chapter (memory-cached; fetches/parses on miss). */
 export async function loadChapter(
   testament: Testament,
@@ -274,7 +282,9 @@ export async function loadChapter(
     // An offline upgrade can use either the previous annotated or reading-only chapter.
     const previous = lxx
       ? await previousLxxChapter(bookNum, chapter)
-      : undefined;
+      : testament === 'gnt' && !bsb
+        ? await previousGntChapter(bookNum, chapter)
+        : undefined;
     if (previous) return previous;
     throw error;
   }
@@ -282,7 +292,13 @@ export async function loadChapter(
   let loaded = memory.get(key);
   if (!loaded && testament === 'gnt' && !bsb) {
     // Book was served by the partial fixture; fetch the real book file.
-    await track(loadGntBook(book, { skipFixture: true }));
+    try {
+      await track(loadGntBook(book, { skipFixture: true }));
+    } catch (error) {
+      const previous = await previousGntChapter(bookNum, chapter);
+      if (previous) return previous;
+      throw error;
+    }
     loaded = memory.get(key);
   }
   if (!loaded) {

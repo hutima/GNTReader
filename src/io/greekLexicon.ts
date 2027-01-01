@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { foldGreekSearch } from '@/domain/normalize';
+import { lowercaseListedGloss } from './divinePronouns';
 import { accentedGreekLemma } from './greekLexicalKey';
 import { LXX_BOOKS, LXX_WORKS } from './lxxBooks';
 import revisions from './greekLexiconRevision.json';
@@ -47,7 +48,10 @@ export function loadGreekLexicon(): Promise<GreekLexiconEntry[]> {
     const response = await fetch(`${base}/wordstudy/greek-lexicon-v1-${kind}.json?rev=${revisions[kind]}`);
     if (!response.ok) throw new Error('Greek lexicon HTTP ' + response.status);
     return readShard(await response.json()).map(([id, [lemma, nt, lxx, gloss]]) => ({
-      id, kind, lemma, nt, lxx, gloss,
+      id, kind, lemma, lxx,
+      // Only New Testament glosses capitalize pronouns; "Our" in an LXX entry is the place Ur.
+      nt: nt && ([nt[0], nt[1], nt[2].map(lowercaseListedGloss), nt[3], nt[4], nt[5]] as typeof nt),
+      gloss: nt ? lowercaseListedGloss(gloss) : gloss,
       headwords: [...new Set([lemma, ...lxx.map(([, head]) => head),
         ...(nt?.[3].map(sourceId => sourceId.slice(sourceId.indexOf('|') + 1)) ?? [])])],
     }));

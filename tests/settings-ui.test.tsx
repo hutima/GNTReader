@@ -93,6 +93,19 @@ describe('settings sheet', () => {
     expect(screen.queryByRole('dialog', { name: 'About the author' })).not.toBeInTheDocument();
   });
 
+  it('opens the Sources sheet, which says that the BSB text is modified, and closes only that sheet', async () => {
+    const user = userEvent.setup();
+    render(<App />);
+    await user.click(screen.getByRole('button', { name: 'Settings' }));
+    await user.click(await screen.findByRole('button', { name: 'Sources' }));
+    const dialog = screen.getByRole('dialog', { name: 'Sources' });
+    expect(dialog).toHaveTextContent('The BSB text shown here is modified.');
+    for (const link of within(dialog).getAllByRole('link')) expect(link).toHaveAttribute('target', '_blank');
+    await user.click(within(dialog).getByRole('button', { name: 'Close sources' }));
+    expect(screen.queryByRole('dialog', { name: 'Sources' })).not.toBeInTheDocument();
+    expect(screen.getByRole('dialog', { name: 'Settings' })).toBeInTheDocument();
+  });
+
   it('dismisses the About the author modal on backdrop click', async () => {
     const user = userEvent.setup();
     const { container } = render(<App />);

@@ -235,7 +235,7 @@ export function TokenSpan({
         )}
         {showGloss && (
           <span className="gloss-bubble" role="tooltip">
-            {gloss ?? token.surface}
+            {gloss ?? <span className={token.language}>{token.surface}</span>}
           </span>
         )}
       </span>

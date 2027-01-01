@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import type { Testament } from '@/domain/schema';
 import { bsbBookCode } from './bsb';
+import { lowercaseDivinePronouns, newSentenceState } from './divinePronouns';
 import { englishLxxBook, loadEnglishLxxInterlinear } from './englishLxx';
 
 /**
@@ -19,6 +20,26 @@ const BsbInterlinearSchema = z.object({
 export type BsbPair = z.infer<typeof PairSchema>;
 export type BsbInterlinear = z.infer<typeof BsbInterlinearSchema>;
 
+/** The same change of case as in the running text (divinePronouns.ts), phrase by phrase. */
+export function restyleBsbInterlinear(data: BsbInterlinear): BsbInterlinear {
+  const chapters: BsbInterlinear['chapters'] = {};
+  for (const [chapter, verses] of Object.entries(data.chapters)) {
+    const state = newSentenceState();
+    chapters[chapter] = {};
+    // Keys that are whole numbers come in numeric order.
+    for (const [verse, pairs] of Object.entries(verses)) {
+      const spoken = pairs.filter(([english]) => english);
+      const texts = lowercaseDivinePronouns(spoken.map(([english]) => english), state);
+      let next = 0;
+      chapters[chapter]![verse] = pairs.map((pair): BsbPair => {
+        const [english, original, ...places] = pair;
+        return english ? [texts[next++]!, original, ...places] : pair;
+      });
+    }
+  }
+  return { ...data, chapters };
+}
+
 const books = new Map<string, Promise<BsbInterlinear>>();
 
 /** Load one book's file; each is fetched once per session (the service worker keeps it offline). */
@@ -35,7 +56,7 @@ export function loadBsbInterlinear(testament: Testament, bookNum: number): Promi
     if (!res.ok) throw new Error(`Could not load the ${code} interlinear (HTTP ${res.status}).`);
     const data = BsbInterlinearSchema.parse(await res.json());
     if (data.book !== code) throw new Error(`Expected the ${code} interlinear, got ${data.book}.`);
-    return data;
+    return restyleBsbInterlinear(data);
   })();
   books.set(code, load);
   // A failed load (offline) must be retried on the next visit.

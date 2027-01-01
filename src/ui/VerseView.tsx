@@ -13,6 +13,7 @@ import hebrewPoetryLayout from './ot-poetry.json';
 import { ENGLISH_PSALMS, lxxLines, lxxTitleWords, missingVersesNote } from './greekLayout';
 import { englishLinePairs } from './englishLines';
 import { BsbInterlinearText } from './BsbInterlinearText';
+import { DivineName } from './DivineName';
 import { TokenSpan } from './TokenSpan';
 import { stripLxxEditorialMarks, stripLxxEditorialText } from './lxxEditorial';
 import { roleClass } from './syntax';
@@ -154,7 +155,7 @@ export const VerseView = memo(function VerseView({
       return (
         <span className="verse" id={`v-${verse.chapter}-${label}`} dir="ltr" lang="en">
           {!heading && !acrostic && verseBreak(breakBefore)}
-          {heading && <span className="bsb-heading">{heading}</span>}
+          {heading && <span className="bsb-heading"><DivineName text={heading} /></span>}
           {acrostic}
           {lines.map((line, i) => i > 0 && groups && !groups[i]?.length ? null : (
             <Fragment key={i}>
@@ -163,7 +164,7 @@ export const VerseView = memo(function VerseView({
                 {i === 0 && <sup className="verse-num">{label}</sup>}
                 {bsbPairs && groups
                   ? <BsbInterlinearText pairs={bsbPairs} visible={groups[i]} verse={verse} selectedId={selectedId} onSelect={onSelect} />
-                  : <span className="bsb-text">{line.text}</span>}
+                  : <span className="bsb-text"><DivineName text={line.text} /></span>}
               </span>{' '}
             </Fragment>
           ))}

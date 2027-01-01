@@ -23,12 +23,34 @@ is included, and none may be added except the BSB, the ASV, the World English Bi
 | Lines and paragraphs of the Greek text | Lines: the `<l>` elements of the First1KGreek Swete text. Paragraphs: World English Bible Updated (`engwebu`, as below) | CC BY-SA 4.0; public domain | `scripts/generate/lxx_layout.py` writes `src/ui/greek-layout.json`. Psalm titles and turned-over line ends are joined again; paragraphs open only at the start of a verse, matched by meaning. About 2,100 verses that Swete prints as prose (poetry of the Prophets, Baruch 3:9-5:9) get lines by a punctuation rule of GNT Reader. |
 | English of the Greek only books | [World English Bible Updated with Deuterocanon](https://ebible.org/bible/details.php?id=engwebu) (`engwebu`, USFM of 2026-12-25, SHA-256 `fed2d450e61f0deeb22cd003042b3aa9b27ee0864b461f2b493eb7afaf017064`) | Public domain; the name is a trademark for the unaltered text | `scripts/generate/english_lxx.py` writes `public/english-lxx/*.json`. The words are unchanged; the verses carry Swete's numbers. |
 | English of Tobit (Sinaiticus), Odes, Psalms of Solomon and the Old Greek of Daniel, Susanna and Bel | Machine translation of the app's Greek, made for GNT Reader in December 2026 and not checked by a person | Follows the Greek it is made from (CC BY-SA 4.0) | Same script and folder. A warning floats over the text while it is open. |
+| Berean Standard Bible running text (English edition) | [Berean Standard Bible](https://berean.bible/), through the [Free Use Bible API](https://bible.helloao.org/) | Public domain | Fetched per chapter on demand. The displayed text is modified: see "Changes to the BSB text" |
 | BSB reverse interlinear (English edition, Gloss mode) | [Berean Standard Bible translation tables](https://berean.bible/downloads.htm), English phrases and their Greek/Hebrew words | Public domain | `scripts/generate/bsb_interlinear.py` writes `public/bsb-interlinear/*.json`, one file per book, loaded at runtime |
 | English glosses / transliterations | Token-level `gloss`/`english`/`transliteration` attributes inside the MACULA files above | Same as their containing corpus (CC BY 4.0) | Gloss display mode; token detail panel |
 | Gentium Book Plus (scripture face — Greek) | SIL International, via the `@fontsource/gentium-book-plus` package | SIL Open Font License 1.1 (`src/fonts/Gentium-Book-Plus-OFL.txt`) | Vendored woff2 (greek + greek-ext subsets, weights 400/700) in `src/fonts/`; scripture text and the logo Α/Ω |
 | Source Sans 3 / Source Sans Pro (UI face) | Adobe / SIL, via the `@fontsource/source-sans-3` package | SIL Open Font License 1.1 (`src/fonts/Source-Sans-3-OFL.txt`) | Vendored woff2 (latin + latin-ext subsets, weights 400/600/700) in `src/fonts/`; all non-scripture UI text |
 | Word-study gloss distribution (Berean `@gloss`) | [Clear-Bible/macula-greek](https://github.com/Clear-Bible/macula-greek) `SBLGNT/lowfat/`, `@gloss` attribute only | Berean Interlinear Bible, public domain since 2023-04-30 | Generated at build time (`scripts/generate/wordstudy.ts` → `public/wordstudy/gnt.json`); the token-level display gloss elsewhere in the app uses the SAME attribute. The sibling `@english` attribute (Cherith, CC BY 4.0) is a different translation and is never read by the generator, so word-study stats stay invariant to it |
 | Word-study derivation (Strong's Greek dictionary) | [morphgnt/strongs-dictionary-xml](https://github.com/morphgnt/strongs-dictionary-xml) `strongsgreek.xml`, by Dr. Ulrik Sandborg-Petersen | CC0 waiver (README.md: "To the extent possible under law, Ulrik Sandborg-Petersen has waived all copyright and related or neighboring rights to *Strong's Dictionary in XML with real Greek*") | Generated at build time into the same `public/wordstudy/gnt.json` (`d`/`dt`/`r` fields) — a handful of entries derive from a Hebrew-language `<strongsref>` (transliterated proper nouns); those are kept in the flattened text but excluded from the clickable derivation list (see `scripts/generate/wordstudy.ts`) |
+
+## Changes to the BSB text
+
+The BSB capitalizes pronouns for God. The reader shows them in lowercase unless they start a sentence, by the user's
+wish (2027-01-01). Only case changes, in 11,321 words; every other character is the publisher's.
+
+- `src/io/divinePronouns.ts` does this when a chapter or interlinear file is loaded. The files in
+  `public/bsb-interlinear/` and the cached API responses keep the publisher's text, so regenerating them needs no extra step.
+- A capital stays at the start of a sentence or quotation, and after a colon when a full clause follows, as the BSB
+  does for other pronouns. A comma, semicolon, dash, new poetry line or new verse does not start a sentence.
+- "One" stays in titles (Holy One, Mighty One) and in "the LORD is One". It is lowercase in "the one who sent me".
+- Names keep their capitals ("The LORD Is My Banner", "Not My People"). So do section headings, which are in title case.
+- `src/ui/DivineName.tsx` draws LORD and GOD in small capitals; the characters do not change.
+
+The word glosses of the Greek New Testament (MACULA `@gloss`, Berean Interlinear) get the same change, in 4,693 words.
+Greek has no quotation marks, so a capital stays after a full stop, question mark or raised dot, and after an
+untranslated ὅτι that introduces speech. In the word-study chart and the lexicon, which list glosses outside a
+sentence, these pronouns are always lowercase. The Hebrew glosses have no such capitals. The generated files and the
+fetched XML keep the source's text. The World English Bible books are not changed.
+
+The Sources sheet in Settings (`src/ui/SourcesModal.tsx`) is a short form of this document. Change both together.
 
 ## Greek OT chapter switching
 

@@ -6,6 +6,7 @@ import type {
   Testament,
 } from '@/domain/schema';
 import type { BookInfo } from './books';
+import { restyleGreekGlosses } from './divinePronouns';
 
 /**
  * MACULA Lowfat XML → reading model. Reads the `<w>` leaves plus a LIGHT slice
@@ -360,7 +361,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
 
 /** SBLGNT Lowfat book XML → chapters (whole book; slice as needed). */
 export function greekXmlToChapters(xml: string, opts: LowfatReadOptions): ReadingChapter[] {
-  return readChapters(xml, greekReader, opts);
+  return restyleGreekGlosses(readChapters(xml, greekReader, opts));
 }
 
 /** macula-hebrew WLC Lowfat chapter XML → chapters (normally length 1). */

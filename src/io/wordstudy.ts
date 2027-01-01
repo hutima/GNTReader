@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import type { ReadingToken } from '@/domain/schema';
+import { lowercaseListedGloss } from './divinePronouns';
 import { normalizeStrong } from './strongs';
 
 /**
@@ -69,7 +70,11 @@ export async function loadWordStudy(): Promise<WordStudyData | null> {
     const res = await fetch(`${wordStudyBase()}gnt.json`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const raw: unknown = await res.json();
-    cache = WordStudySchema.parse(raw);
+    const data = WordStudySchema.parse(raw);
+    for (const entries of [data.strongs, data.lemmas]) {
+      for (const entry of Object.values(entries)) entry.g = entry.g.map(([gloss, count]) => [lowercaseListedGloss(gloss), count]);
+    }
+    cache = data;
   } catch {
     cache = null;
   }
