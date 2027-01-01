@@ -19,6 +19,8 @@ interface Props {
   omitSpace?: boolean;
   /** LXX: the gloss adjusted to this word's form and phrase (see lxxMorphGloss.ts). */
   formGloss?: string;
+  /** Variant letters, after the word and its punctuation, on the same line. */
+  notes?: ReactNode;
   /** Vocabulary mode: the reader has marked this word known — hide its gloss. */
   known?: boolean;
   /** Default: native text selection. Opt-in: reveal gloss / mark known. */
@@ -50,6 +52,7 @@ export function TokenSpan({
   omitSpace,
   known,
   formGloss,
+  notes,
   longPressAction = 'select',
   doubleTapMark = false,
   onMark,
@@ -185,7 +188,7 @@ export function TokenSpan({
   };
 
   // Keeps punctuation on the same line as its word, and inside the closing bracket.
-  const unit = !suppressMark && mark && mark !== '־';
+  const unit = Boolean(notes) || (!suppressMark && mark !== '' && mark !== '־');
   const word = (
     <>
       <span
@@ -239,6 +242,7 @@ export function TokenSpan({
         )}
       </span>
       {!suppressMark && mark && <span className={`after ${token.language}`}>{mark}</span>}
+      {notes}
     </>
   );
   return (

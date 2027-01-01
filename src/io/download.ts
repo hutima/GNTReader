@@ -2,6 +2,7 @@ import type { Testament } from '@/domain/schema';
 import { booksOf, type BookInfo } from '@/io/books';
 import { LXX_BOOKS } from '@/io/lxxBooks';
 import { isBookDownloaded, loadChapter } from '@/io/sources';
+import { loadVariants } from '@/io/variants';
 
 /**
  * "Download the whole corpus for offline" — warms the EXISTING loader
@@ -85,7 +86,8 @@ function gntTask(book: BookInfo): DownloadTask {
     label: book.name,
     failure: { testament: 'gnt', bookNum: book.num, bookName: book.name },
     run: async () => {
-      await loadChapter('gnt', book.num, book.chapters);
+      // The variant notes come along; the book stands without them.
+      await Promise.all([loadChapter('gnt', book.num, book.chapters), loadVariants(book.num)]);
     },
   };
 }

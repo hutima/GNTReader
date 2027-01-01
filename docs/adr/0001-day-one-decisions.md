@@ -221,3 +221,9 @@ User decision: the "BSB or ASV only" rule stands for the 66 books. For the LXX b
 (public domain, words unchanged, verses numbered as in Swete). Where that has no text (Tobit in Sinaiticus, Odes, Psalms of Solomon, and the Old Greek of
 Daniel, Susanna and Bel) it is a machine translation of the app's Greek, and a warning floats over the text while it is open.
 Plan and state: `docs/plans/english-deuterocanon.md`.
+
+## Amendment — 2027-01-01: textual variant notes
+
+User decision: the Greek New Testament shows the SBLGNT apparatus (CC BY 4.0) as lettered notes. It compares printed editions, not manuscripts,
+and the app neither translates nor judges the readings. The files are generated once and committed (`scripts/generate/sbl-variants.py`), and
+fetched per book, so that no shell or book download grows for those who turn the notes off.

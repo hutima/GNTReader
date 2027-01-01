@@ -53,6 +53,11 @@ describe('PWA config invariants', () => {
     expect(swSource).toMatch(/isCorpusRequest[\s\S]*lxx-syntax/);
   });
 
+  it('keeps the variant notes offline without precaching them', () => {
+    expect(viteConfig).toContain("'variants/**'");
+    expect(swSource).toMatch(/isCorpusRequest[\s\S]*variants/);
+  });
+
   it('runtime corpus cache name is versioned (docs/config.md)', () => {
     expect(swSource).toMatch(/CORPUS_CACHE = 'corpus-v\d+'/);
   });
@@ -88,6 +93,7 @@ describe('build output invariants (skipped when dist/ absent)', () => {
       expect(url).not.toBe('wordstudy/gnt.json');
       expect(url).not.toMatch(/^(lxx|lxx-morph|bsb-interlinear)\//);
       expect(url).not.toMatch(/^lxx-syntax\//);
+      expect(url).not.toMatch(/^variants\//);
       expect(url).not.toMatch(/\.xml$/);
       expect(url).not.toMatch(/^\//); // absolute-root would break Pages subpath
     }

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { ReadingChapter, ReadingToken } from '@/domain/schema';
 import { ScrollRest } from '@/ui/scrollRest';
 import { englishLxxBook, readerBook } from '@/io/englishLxx';
@@ -17,6 +17,8 @@ import {
 import type { WidthAnchor } from './anchor';
 import { greekBreak } from './greekLayout';
 import { VerseView } from './VerseView';
+import { loadVariants, type BookVariants } from '@/io/variants';
+import { shownVariants, type ShownVariant } from './variants';
 import { copyReaderSelection } from './textSelection';
 import { lexemeKey, parseKey } from './vocab';
 
@@ -78,6 +80,7 @@ export function Reader() {
   const knownParses = useAppStore((s) => s.knownParses);
   const markKnown = useAppStore((s) => s.markKnown);
   const unmarkKnown = useAppStore((s) => s.unmarkKnown);
+  const variantNotes = useAppStore((s) => s.variantNotes);
   const selectedClauseId = selectedToken?.syntax?.clauseId ?? null;
   const selectedSentence = selectedToken?.syntax?.sentence;
 
@@ -358,8 +361,28 @@ export function Reader() {
     compensatedScrollTopRef.current = scroller.scrollTop;
   }, []);
 
+  // Variant letters, Greek New Testament only: one file per book. The chapter never waits for it.
+  const variantsOn = testament === 'gnt' && edition !== 'bsb' && variantNotes !== 'off';
+  const [variantBook, setVariantBook] = useState<{ bookNum: number; data?: BookVariants }>();
+  useEffect(() => {
+    if (!variantsOn) return;
+    let cancelled = false;
+    void loadVariants(bookNum).then((data) => { if (!cancelled) setVariantBook({ bookNum, data }); });
+    return () => { cancelled = true; };
+  }, [variantsOn, bookNum, chapter]);
+  const variantData = variantsOn && variantBook?.bookNum === bookNum ? variantBook.data : undefined;
+  const variants = useMemo(
+    () => (variantData ? shownVariants(variantData, variantNotes) : undefined),
+    [variantData, variantNotes],
+  );
+  const bookName = book?.name ?? '';
+  const showVariant = useCallback(
+    (shown: ShownVariant) => useAppStore.getState().openVariant(bookName, shown),
+    [bookName],
+  );
+
   // Original/Gloss changes every line's height: stay at the same verse.
-  useLayoutEffect(restoreMiddleVerse, [mode, interlinear, restoreMiddleVerse]);
+  useLayoutEffect(restoreMiddleVerse, [mode, interlinear, variants, restoreMiddleVerse]);
 
   // Keep the anchored chapter visually fixed across prepends and trims.
   useLayoutEffect(() => {
@@ -592,6 +615,8 @@ export function Reader() {
                         holdToSelect={holdToSelect}
                         knownLexemes={knownLexemes}
                         knownParses={knownParses}
+                        variants={data.bookNum === bookNum ? variants?.get(`${v.chapter}:${v.verse}`) : undefined}
+                        onVariant={showVariant}
                         onMark={toggleKnown}
                         onSelect={tapToken}
                       />

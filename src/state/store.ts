@@ -1,3 +1,4 @@
+import type { ShownVariant, VariantSetting } from '@/ui/variants';
 import { create } from 'zustand';
 import { z } from 'zod';
 import type { ReadingToken, Testament } from '@/domain/schema';
@@ -34,6 +35,7 @@ const MODE_KEY = 'gr:displayMode';
 const THEME_KEY = 'gr:theme';
 const SCALE_KEY = 'gr:readingScale';
 const SYNTAX_KEY = 'gr:syntax';
+const VARIANTS_KEY = 'gr:variants';
 const VOCAB_KEY = 'gr:vocab';
 const VOCAB_MARK_KEY = 'gr:vocabMarkLexeme';
 const HOLD_SELECT_KEY = 'gr:holdToSelect';
@@ -120,6 +122,15 @@ function loadSyntax(): boolean {
     return localStorage.getItem(SYNTAX_KEY) !== 'off';
   } catch {
     return true;
+  }
+}
+
+function loadVariantNotes(): VariantSetting {
+  try {
+    const saved = localStorage.getItem(VARIANTS_KEY);
+    return saved === 'off' || saved === 'all' ? saved : 'main';
+  } catch {
+    return 'main';
   }
 }
 
@@ -243,7 +254,7 @@ export function applyReadingScale(scale: number): void {
   document.documentElement.style.setProperty('--reading-scale', String(scale));
 }
 
-export type PanelView = 'none' | 'picker' | 'search' | 'strongs' | 'settings' | 'colors';
+export type PanelView = 'none' | 'picker' | 'search' | 'strongs' | 'settings' | 'colors' | 'variant';
 
 interface AppState {
   testament: Testament;
@@ -263,6 +274,10 @@ interface AppState {
   readingScale: number;
   /** Highlight a tapped word's clause, coloured by grammatical role. */
   syntaxHighlight: boolean;
+  /** Which textual variants of the Greek New Testament get a letter. */
+  variantNotes: VariantSetting;
+  /** The note open in its sheet, with its book's name. */
+  variant: { book: string; shown: ShownVariant } | null;
   /** Vocabulary mode: hide the gloss under known words in Both mode. */
   vocabMode: boolean;
   /** When true, a long-press marks the whole lexeme known; else just the parse. */
@@ -305,6 +320,8 @@ interface AppState {
   setTheme(theme: ThemeChoice): void;
   setReadingScale(scale: number): void;
   setSyntaxHighlight(on: boolean): void;
+  setVariantNotes(setting: VariantSetting): void;
+  openVariant(book: string, shown: ShownVariant): void;
   setVocabMode(on: boolean): void;
   setVocabMarkLexeme(on: boolean): void;
   setHoldToSelect(on: boolean): void;
@@ -351,6 +368,8 @@ export const useAppStore = create<AppState>((set) => ({
   theme: loadTheme(),
   readingScale: loadScale(),
   syntaxHighlight: loadSyntax(),
+  variantNotes: loadVariantNotes(),
+  variant: null,
   vocabMode: loadVocab(),
   vocabMarkLexeme: loadVocabMarkLexeme(),
   holdToSelect: loadHoldToSelect(),
@@ -424,6 +443,11 @@ export const useAppStore = create<AppState>((set) => ({
     safeSet(SYNTAX_KEY, on ? 'on' : 'off');
     set({ syntaxHighlight: on });
   },
+  setVariantNotes(setting) {
+    safeSet(VARIANTS_KEY, setting);
+    set({ variantNotes: setting });
+  },
+  openVariant: (book, shown) => set({ panel: 'variant', variant: { book, shown } }),
   setVocabMode(on) {
     safeSet(VOCAB_KEY, on ? 'on' : 'off');
     set({ vocabMode: on });
