@@ -227,6 +227,75 @@ work	ref	verdict	english	confidence	reason
 022	14:13	fix	And{1}|he cared for them in their old age{2,3}|with honor,{4}|and{5}|buried{6}|them{7}|in{8}|Ecbatana{9}|of Media,{10,11}|and{12}|he inherited{13}|the house{14,15}|of Raguel{16}|and{17}|that of Tobit{18}|his father.{19,20,21}	high	The care in old age is expressed by ἐγηροβόσκησεν and ἐντίμως means “with honor.”
 022	14:14	keep		high	
 022	14:15	keep		high	
+028	1:1	keep		high	
+028	1:2	keep		high	
+028	1:3	keep		high	
+028	1:4	keep		high	
+028	1:5	keep		high	
+028	1:6	keep		high	
+028	1:7	keep		high	
+028	1:8	keep		high	
+028	1:9	keep		high	
+028	1:10	keep		high	
+028	1:11	keep		high	
+028	1:12	keep		high	
+028	1:13	keep		medium	The motion toward the holy dwelling can be understood from the opening verb of guidance.
+028	1:14	keep		high	
+028	1:15	keep		high	
+028	1:16	keep		high	
+028	1:17	fix	Bring them in{1}|and plant{2}|them{3}|in{4}|the mountain{5}|of your inheritance,{6,7}|in{8}|your{11}|prepared{9}|dwelling place,{10}|which{12}|you have made,{13}|the sanctuary,{14}|Lord,{15}|which{16}|your hands{18,19,20}|have prepared.{17}	high	The possessive for the dwelling is σου at 11.
+028	1:18	fix	Lord,{1}|you reign{2}|forever{3,4}|and{5}|ever{6,7}|and{8}|beyond.”{9}	high	The vocative Κύριε addresses the Lord directly.
+028	1:19	fix	For{1}|Pharaoh’s{4}|horse{3}|went{2}|with{5}|his chariots{6,9}|and{7}|riders{8}|into{10}|the sea,{11}|and{12}|the Lord{16}|brought{13}|upon{14}|them{15}|the water{17,18}|of the sea,{19,20}|but{22}|the sons{21,23}|of Israel{24}|walked{25}|across{26}|dry ground{27}|in{28}|the midst{29}|of the sea.{30,31}	medium	The singular ἵππος agrees with the singular verb though it could stand for cavalry.
+028	2:1	keep		high	
+028	2:2	keep		high	
+028	2:3	keep		high	
+028	2:4	keep		high	
+028	2:5	keep		medium	The dative αὐτῷ can express possession with τέκνα.
+028	2:6	fix	Do you repay{3}|the Lord{2}|for these things{1}|in this way,{4}|you foolish{6}|and{7}|unwise{8,9}|people?{5}|Is not{10}|he himself{11}|the one{12}|who is your father?{13,14}|He acquired{15}|you{16}|and{17}|made{18}|you{19}|and{20}|created{21}|you.{22}	medium	The adverb οὕτω supplies “in this way” separately from the object ταῦτα.
+028	2:7	fix	Remember{1}|the days{2}|of old,{3}|consider{4}|the years{5}|of generation after generation.{6,7}|Ask{8}|your father,{9,10,11}|and{12}|he will tell{13}|you,{14}|your elders,{15,16,17}|and{18}|they will say{19}|to you.{20}	high	The singular γενεᾶς and plural γενεῶν form one expression with the numbers previously reversed.
+028	2:8	unsure		low	SCAN? ὡς would give “when” where the printed οὓς means “whom.”
+028	2:9	keep		high	
+028	2:10	keep		high	
+028	2:11	fix	like{1}|an eagle{2}|that would shelter{3}|its nest{4,5}|and{6}|yearned{11}|over{7}|its young.{8,9,10}|Spreading{12}|its wings,{13,14,15}|it received{16}|them{17}|and{18}|lifted{19}|them{20}|onto{21}|its back.{22,23,24}	high	The upward motion belongs to ἀνέλαβεν and ἐπί specifies the position on the back.
+028	2:12	keep		high	
+028	2:13	fix	He brought them up{1,2}|onto{3}|the strength{4,5}|of the land.{6,7}|He fed{8}|them{9}|the produce{10}|of the fields.{11}|They sucked{12}|honey{13}|out of{14}|the rock{15}|and{16}|oil{17}|out of{18}|the hard{19}|rock,{20}	high	The upward motion comes from ἀνεβίβασεν and the preposition ἐπί marks the destination.
+028	2:14	fix	butter{1}|of cows{2}|and{3}|milk{4}|of sheep,{5}|with{6}|the fat{7}|of lambs{8}|and{9}|rams,{10}|of the young{11}|of bulls{12}|and{13}|goats,{14}|with{15}|the fat{16}|of kernels{17}|of wheat,{18}|and{19}|they drank{22}|wine,{23}|the blood{20}|of the grape.{21}	medium	The kidney image refers to the kernels of wheat in this list of foods.
+028	2:15	keep		high	
+028	2:16	keep		high	
+028	2:17	keep		high	
+028	2:18	keep		high	
+028	2:19	fix	The Lord{2}|saw{1}|and{3}|was jealous,{4}|and{5}|he was provoked{6}|through{7}|anger{8}|at his sons{9,10}|and{11}|daughters,{12}	high	The first καί joins seeing and becoming jealous.
+028	2:20	fix	and{1}|said,{2}|‘I will turn{3}|my face{4,5,6}|away from{7}|them,{8}|and{9}|I will show{10}|what{11}|will happen{12}|to them{13}|at{14}|the last,{15}|for{16}|it is{19}|a perverse{18}|generation,{17}|sons{20}|in whom{21,25,26}|there is{23}|no{22}|faithfulness.{24}	high	The preposition ἐν at 25 belongs in the phrase “in whom.”
+028	2:21	keep		high	
+028	2:22	keep		high	
+028	2:23	keep		high	
+028	2:24	fix	They will waste away{1}|with famine{2}|and{3}|be devoured{4}|by birds,{5}|and{6}|suffer incurable{8}|convulsions that arch the back.{7}|The teeth{9}|of wild beasts{10}|I will send{11}|upon{12}|them,{13}|with{14}|the fury{15}|of creatures that drag themselves{16}|upon{17}|the ground.{18}	medium	The opening describes what happens to the victims and ὀπισθότονος specifies backward arching.
+028	2:25	fix	Outside,{1}|the sword{4}|will leave them childless,{2,3}|and{5}|from{6}|the inner rooms,{7,8}|terror,{9}|the young man{10}|with{11}|the virgin,{12}|the nursing child{13}|with{14}|the aged{15}|elder.{16}	high	The verb ἀτεκνώσει expresses loss of children and αὐτούς is its object.
+028	2:26	fix	I said,{1}|‘I will scatter{2}|them,{3}|indeed{5}|I will erase{4}|their memory{8,9,10}|from among{6}|people,’{7}	high	The particle δή adds emphasis while the verb καταπαύσω carries the future tense.
+028	2:27	keep		medium	The condition continues the preceding threat and the repeated warnings follow the Greek.
+028	2:28	keep		high	
+028	2:29	keep		high	
+028	2:30	keep		high	
+028	2:31	keep		high	
+028	2:32	keep		high	
+028	2:33	keep		high	
+028	2:34	keep		high	
+028	2:35	keep		high	
+028	2:36	keep		high	
+028	2:37	fix	And{1}|the Lord{3}|said,{2}|‘Where{4}|are{5}|their gods,{6,7,8}|in{9,12}|whom{10,13}|they trusted,{11}	high	The resumed phrase ἐπʼ αὐτοῖς contributes to the same “in whom” as the relative.
+028	2:38	fix	the fat{2,3}|of whose{1,6}|sacrifices{4,5}|you ate,{7}|and{8}|you drank{9}|the wine{10,11}|of their drink offerings?{12,13,14}|Let them rise up{15}|and{16}|help{17}|you,{18}|and{19}|let them be{20}|your{21}|protectors.{22}	high	The resumed possessive αὐτῶν at 6 belongs with the relative “whose.”
+028	2:39	keep		high	
+028	2:40	keep		high	
+028	2:41	fix	for{1}|I will whet{2}|my sword{5,6,7}|like{3}|lightning,{4}|and{8}|my hand{11,12,13}|will take hold{9}|of judgment,{10}|and{14}|it will take vengeance{15}|and{16}|render{17}|justice{18}|to my enemies,{19,20}|and{21}|those who{22}|hate me{23}|it will repay.{24}	high	The third-person verbs continue with the hand as their subject.
+028	2:42	keep		medium	The collective “captivity” refers to those taken captive in battle.
+028	2:43	fix	Rejoice,{1}|you heavens,{2}|together with{3}|him,{4}|and{5}|let all{8}|the angels{9,10}|of God{11}|worship{6}|him.{7}|Rejoice,{12}|you nations,{13}|with{14}|his people,{15,16,17}|and{18}|let all{21}|the sons{22}|of God{23}|give strength{19}|to him,{20}|for{24}|the blood{25,26}|of his sons{27,28,29}|is being avenged,{30}|and{31}|he will take vengeance{32}|and{33}|render{34}|justice{35}|to his enemies,{36,37}|and{38}|those who{39}|hate him{40}|he will repay{41}|with justice,{42}|and{43}|the Lord{45}|will cleanse{44}|the land{46,47}|of his people.”{48,49,50}	medium	The active imperative ἐνισχυσάτωσαν calls on the sons of God to lend him strength.
+028	3:1	keep		high	
+028	3:2	keep		high	
+028	3:3	keep		high	
+028	3:4	keep		high	
+028	3:5	keep		medium	The phrase παρῆκαν γῆν can describe leaving the land despite the unexpected image.
+028	3:6	keep		high	
+028	3:7	keep		high	
 028	8:9	keep		high	
 028	8:10	fix	I am bent down{1}|by a heavy{2}|chain{3}|of iron,{4}|so that{5,6}|I{8}|lift my head{7}|because of{9}|my sins,{10,11}|and{12}|there is{14}|no{13}|relief{16}|for me,{15}|because{17}|I provoked{18}|your wrath{19,20,21}|and{22}|did{27}|what is evil{23,24}|before you,{25,26}|setting up{28}|abominations{29}|and{30}|multiplying{31}|offenses.{32}	low	The verb ἀνανεῦσαί suggests raising the head despite the preceding reference to bending down.
 028	8:11	keep		high	
