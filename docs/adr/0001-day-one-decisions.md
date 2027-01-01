@@ -169,7 +169,8 @@ else the nearest role-bearing `<wg>`) and its innermost **clause** (id + rule).
   `<sentence>`: its range, the word's clause, where that clause begins and ends, and its
   subject (the verb's `subjref`, else the subject in the clause, through `referent`).
   Tapping a word brackets each clause of the sentence; the tapped one has the role tints,
-  the others are yellow, stronger where the subject is the same. Clause depth is not shown: the tree can
+  the others are yellow, stronger where the subject is the same, with Greek finite verbs in
+  orange (read from the parsing; Hebrew has none, by the user's choice). Clause depth is not shown: the tree can
   set a dependent clause beside the main one (Hebrews 1:3 ἐκάθισεν).
   In the Hebrew source a sentence is one verse, its links are `subjref` and `participantref`,
   and one to another chapter has no word to show. The LXX sentences are those its tags were
