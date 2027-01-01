@@ -1406,6 +1406,38 @@ button.hit:active {
   font-weight: 600;
   color: var(--fg);
 }
+/* Color guide (src/ui/ColorGuide.tsx). */
+.guide-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin: 0;
+}
+.guide-row {
+  display: grid;
+  grid-template-columns: 8.4rem 1fr;
+  gap: 0.75rem;
+  align-items: baseline;
+}
+.guide-row dd {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.guide-example {
+  margin: 0;
+  font-size: 1.35rem;
+  line-height: 1.8;
+}
+.guide-word {
+  position: relative;
+  border-radius: 6px;
+  padding: 0 0.08em;
+}
+.guide-tapped {
+  background: var(--accent-soft);
+  box-shadow: 0 0 0 1.5px var(--accent);
+}
 .clause-order {
   color: var(--muted);
 }

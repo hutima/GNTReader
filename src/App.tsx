@@ -4,6 +4,7 @@ import { counterpartStart, type OtEdition } from '@/io/lxxBooks';
 import { useAppStore } from '@/state/store';
 import { usePwa } from '@/pwa/pwa';
 import { BookPicker } from '@/ui/BookPicker';
+import { ColorGuide } from '@/ui/ColorGuide';
 import { DetailPanel } from '@/ui/DetailPanel';
 import { OutdatedNotice } from '@/ui/OutdatedNotice';
 import { Reader } from '@/ui/Reader';
@@ -78,6 +79,18 @@ export default function App() {
             : 'GNT Reader'} <span className="chev">▾</span>
         </button>
         <div className="header-spacer" />
+        <button
+          type="button"
+          className="icon-button"
+          aria-label="Highlight colors"
+          aria-haspopup="dialog"
+          onClick={() => openPanel('colors')}
+        >
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5" />
+            <path d="M12 11v6M12 7.2v.1" />
+          </svg>
+        </button>
         <button
           type="button"
           className="icon-button"
@@ -156,6 +169,7 @@ export default function App() {
       {panel === 'search' && <SearchPanel />}
       {panel === 'strongs' && <StrongsPanel />}
       {panel === 'settings' && <SettingsPanel />}
+      {panel === 'colors' && <ColorGuide />}
 
       <TutorialModal />
       <UpdateModal />
