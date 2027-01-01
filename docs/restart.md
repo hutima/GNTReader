@@ -1,6 +1,6 @@
 # restart.md — project state and reference
 
-Last updated 2026-12-31. **The planned work is finished and live. Nothing is open, and there are no next steps.** Start new work only when the user asks for it.
+Last updated 2027-01-01. **The planned work is finished and live. Nothing is open.** Start new work only when the user asks for it. One wish is kept for a future run: see “For later”.
 The full work log, with the finished plans and prompts, is in git: `git show 16162c0:docs/restart.md`.
 
 ## What this project is
@@ -15,6 +15,14 @@ Decisions: `docs/adr/0001-day-one-decisions.md` and its amendments. Sources: `do
 - **English:** the BSB, with a word-by-word Gloss mode. Books the BSB lacks use the World English Bible, linked to the Greek, or a proofread machine translation with a warning (six books).
 - **Dictionary:** LXX and NT in one list; spellings of one word are one row, and two Strong's numbers are always two rows (user rule).
 - **Shared data:** `public/lxx-trees/` (diagrams) and `public/lxx-verse-map.json` (Greek verse to English verse).
+
+## For later (a wish of the user, 2027-01-01; do not start it unasked)
+
+**Remove what depends on Wong's LXX-Swete-1930, which is GPL v3, by going back to the original scans of Swete on archive.org.** They are public domain; volumes [II](https://archive.org/details/oldtestamenting02swet) and [III](https://archive.org/details/oldtestamenting03swet) are already cited in `docs/data-sources-and-licenses.md`.
+
+- **Text taken from Wong:** 1 Kingdoms 4:22 and 8:22, 2 Kingdoms 23:30, 3 Kingdoms 1:49 and 18:9 (lost clauses), the additions in Wisdom 3:5–3:17, and the closing clause of Jeremiah 45:6. Type each from the scan. The printed Swete skips 2 Kingdoms 23:30, so that verse needs another public domain edition, or a note that Swete leaves it out.
+- **Text only compared with Wong:** the correction waves below used Wong as the first witness. Find out which corrections rest on Wong alone, and check only those against the scans. Do not read the rest again.
+- **Then:** retag only sentences whose words changed, republish `public/lxx-trees/`, drop Wong from `SourcesModal.tsx` and `docs/data-sources-and-licenses.md`, and make the scans the first witness in “Changing LXX text or data”.
 
 ## Architecture map (src/)
 
