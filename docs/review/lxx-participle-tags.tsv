@@ -1,0 +1,498 @@
+kind	work	sentence	ref	word	verdict	tags	confidence	note
+B	001	121	3:16	Πληθύνων	fix	- 1io 1io 1v 2v 3v 3o 3o 3o 3o 3o 3o 3o	high	Heads its own clause.
+A	001	463	13:10	ἐπάρας	fix	- 1v 2s 1o 1o 1o 2v 2o 2o 2o 2o 2o - 3s 3vc 3p 4adv 4adv 4v 4s 4s 4o 4o 4o - 5s 5s 5s 5s - - 6s 6s 6s - 7v 7adv 7adv	high	Heads its own clause.
+A	001	483	14:7	ἀναστρέψαντες	fix	- 1v 2v 2adv 2adv 2adv 2adv 2adv 3s 3vc 3p - 4v 4o 4o 4o 4o 4o 4o 4o 4o 4o 4adv 4adv 4adv	high	Heads its own clause.
+A	001	490	14:13	παραγενόμενος	fix	1v - 2s 2s 2s 2v 2io 2io 2io	high	Heads its own clause.
+B	001	528	15:13	Γινώσκων	fix	- 1v 1io 1io 2v 3v - 4p 4vc 4s 4s 4s 4adv 4adv 4adv 4adv - 5v 5o - 6v 6o - 7v 7o 7adv 7adv	high	Heads its own clause.
+A	001	568	17:3	λέγων	fix	- 1v 1s 1adv 1adv 1adv - 2v 2io 2s 2s 3v - 4s - 4s 4s 4s 4p 4p	high	Heads its own clause.
+A	001	630	18:16	Ἐξαναστάντες	fix	1v - 1adv 2s 2s 2v 2adv 2adv 2adv - 2adv	high	Heads its own clause.
+A	001	687	19:15	λέγοντες	fix	1adv - 1s 1v 2v 2s 2s 2o 2o 3v 4v 5v 5o 5o 5o - 5o 5o 5o 5o 6o 6v - 7v - 8adv 8v 8adv 8adv 8adv 8adv	high	Heads its own clause.
+A	001	687	19:15	Ἀναστὰς	fix	1adv - 1s 1v 2v 2s 2s 2o 2o 3v 4v 5v 5o 5o 5o - 5o 5o 5o 5o 6o 6v - 7v - 8adv 8v 8adv 8adv 8adv 8adv	high	Heads its own clause.
+B	001	689	19:17	Σώζων	fix	- 1v 1s 1s 1o 1o 1o - 1o 1o 1o 1o 1o - 1o 1o 1o 1o 1o 1o 2adv 2adv 2v 2s 2o - 3v 4adv 4v 4o 4adv - 5v 6v 7v 7o 7o 7o	high	Heads its own clause.
+A	001	795	21:22	λέγων	fix	1v - 1adv 1adv 1adv 1adv - 2v 2s - 2s 2s 2s 2s - 2s 2s 2s 2s 2s 2s 2adv 2adv 3v 4s 4s 4p 4p 4adv 4adv 5o - 5v	high	Heads its own clause.
+A	001	829	22:8	πορευθέντες	fix	1v - 2s 2s 2v 2adv 2adv 2adv 3o 3v 3io 3s 3s	high	Heads its own clause.
+A	001	841	22:17	εὐλογῶν	fix	- 1v 1s 1s 1o 1o 1adv 1adv 1adv 1adv 2v 3adv 3adv 3v 4v 4s 5adv 5adv 5v 5o 5o 5o 5o 6adv 6v 6o 6o 6o 6o 6o 6adv 6adv - - 7v 8v 8o - 9v 10v 10o 10o 10o 10adv 10adv 10adv 10adv 10adv - - 10adv 10adv 10adv 10adv 10adv 10adv 10adv 10adv	high	Heads its own clause.
+A	001	841	22:17	πληθύνων	fix	- 1v 1s 1s 1o 1o 1adv 1adv 1adv 1adv 2v 3adv 3adv 3v 4v 4s 5adv 5adv 5v 5o 5o 5o 5o 6adv 6v 6o 6o 6o 6o 6o 6adv 6adv - - 7v 8v 8o - 9v 10v 10o 10o 10o 10adv 10adv 10adv 10adv 10adv - - 10adv 10adv 10adv 10adv 10adv 10adv 10adv 10adv	high	Heads its own clause.
+A	001	1398	31:36	ἀποκριθεὶς	fix	1v - 2s 2v 2io 2io 3p 3s 3s 3s - 3p 3s 3s 3s - 4v 4adv 4adv - - 5v 5o 5o 5o 5o 5o 5o	high	Heads its own clause.
+A	001	1411	31:43	ἀποκριθεὶς	fix	1v - 2s 2v 2io 2io 3s 3s 3s 3p 3p - 3s 3s 3s 3p 3p - 3s 3s 3s 3p 3p - 4o 4o 4s 4v 5p 5vc	high	Heads its own clause.
+A	001	1434	32:1	ἀναβλέψας	fix	- 1v 1adv 1adv 2v 2o 2o 2o - 3v 3io 3s 3s 3s 3s	high	Heads its own clause.
+A	001	1437	32:4	λέγων	fix	1v - 1s 1o 1adv 1adv 1o 1o 1o 1adv 1adv 1adv 1adv 1adv 1adv - 2v 2io 3v 4adv 4v 4io 4io 4io 4adv 5adv 5v 5s 5s 5s 5s 6adv 6adv 6v - 7v 7adv 7adv 7adv	high	Heads its own clause.
+A	001	1464	32:22	Ἀναστὰς	fix	1v - 1adv 1adv 1adv 2v 2o 2o 2o - 2o 2o 2o - 2o 2o 2o 2o - 3v 3o 3o 3o 3o - 4v 4o - 5v 5o 5o - 6v 6o 6o 6o	medium	Heads its own clause. The night phrase could also go with ἔλαβεν.
+A	001	1487	33:4	περιλαβὼν	fix	- 1v 1s 1adv 1adv 1io - 2v 2o 3v - 4v 4adv 4adv 4adv 4adv	high	Heads its own clause.
+A	001	1544	34:20	λέγοντες	fix	1v - 1s - 1s 1s 1s 1s 1adv 1adv 1adv 1adv 1adv 1adv - 2v 2adv 2adv 2adv 2adv 2adv 2adv 3v 4s 4s 4s 4p 4vc	high	Heads its own clause.
+A	001	1559	35:1	Ἀναστὰς	fix	1v - 1s 1s 1adv 1adv 2v 3v 3adv 3adv 3adv 3adv - 4v 4adv	high	Heads its own clause.
+A	001	1579	35:16	Ἀπάρας	fix	- 1v 1s 1o 1o 1o 1o 1adv 1adv 2v 2adv 2adv 2adv 2s 2s 2s 3v - 4s 3adv 3adv 4v 4o 4o 4o 4adv 4adv 4adv 4adv	high	Heads its own clause.
+A	001	1599	35:29	ἐκλιπὼν	fix	- 1v 2v - 3v 3adv 3adv 3adv 3adv 3p - 3p 3p	high	Heads its own clause.
+A	001	1654	36:35	ἐκκόψας	fix	1v - 1s - 2v 2adv 2adv 2s 2s 2s 2s 3v 3o 3adv 3adv 3adv 3adv	high	Heads its own clause.
+A	001	1673	37:5	ἐνυπνιασθεὶς	fix	1v - 2s 1o 2v 2o 2io 2io 2io - 3v 3io 4v 4o 4o 4o 5o 5v	high	Heads its own clause.
+A	001	1677	37:8	βασιλεύων	fix	1v - 1io 1s 1s 2adv 3v 2v 2adv 2adv - 4v 5v 5o	high	Heads its own clause.
+A	001	1677	37:8	κυριεύων	fix	1v - 1io 1s 1s 2adv 3v 2v 2adv 2adv - 4v 5v 5o	high	Heads its own clause.
+A	001	1689	37:14	Πορευθεὶς	fix	1v - 1io 1s 2v 3v - 4v 4s 4s 4s - 4s 4s - 5v 5io	high	Heads its own clause.
+B	001	1730	37:35	πενθῶν	fix	- 1adv 1v 1v 2v - 3v 3adv 3adv 3adv 3adv 4v 3adv 3adv	high	Heads its own clause.
+A	001	1764	38:19	ἀναστᾶσα	fix	- 1v 2v - 3v 3o 3o 3adv 3adv - 4v 4o 4o 4o 4o 4o	high	Heads its own clause.
+A	001	1780	38:28	λαβοῦσα	fix	1v - 2s 2s 2v 2adv 2adv 2adv 2adv 2o 3v 4s 4v 4p	high	Heads its own clause.
+A	001	1916	41:48	Ὢν	fix	1o 1o 1o 1o 1o 1o 1o 1o 1o 1v 1adv 1adv	high	Ὢν is the city of On (Swete prints a capital), not a participle; its parsing is wrong.
+A	001	1966	42:22	ἀποκριθεὶς	fix	1v - 2s 2v 2io 3adv 3v 3io 4v 5adv 5v 5o 5o	high	Heads its own clause.
+A	001	1997	43:3	λέγων	fix	1v - 1io 1s 2v 3adv 3v 3io 4s 4s 4v 5adv 5v 5o 5o 5o - - 6s 6s 6s 6s 6s 6v 6adv 6adv	high	Heads its own clause.
+A	001	2002	43:7	Ἐρωτῶν	fix	1s - 1v 2v 3v 3o 3s 3s - 3o 3o 3o 4v - 5adv 5s 5s 5s 5v	high	Heads its own clause.
+A	001	2002	43:7	λέγων	fix	1s - 1v 2v 3v 3o 3s 3s - 3o 3o 3o 4v - 5adv 5s 5s 5s 5v	high	Heads its own clause.
+A	001	2006	43:8	ἀναστάντες	fix	1v - 1s 1adv 1adv 1o 1o 1o 2v 2o 2o 2adv 2adv - 3v 4v - 5v - - 6v - 6s - 6s - 6s 6s 6s	high	Heads its own clause.
+A	001	2019	43:15	ἀναστάντες	fix	- 1v 2v 2adv 2adv - 3v 3adv 3adv	high	Heads its own clause.
+A	001	2041	43:28	κύψαντες	fix	- 1v 2v	high	Heads its own clause.
+A	001	2046	43:31	ἐξελθὼν	fix	- 1v 1o 1o 2v 3v - 4v 5v 5o	high	Heads its own clause.
+A	001	2127	45:13	ταχύναντες	fix	1v - 1io 1io 1io 1o 1o 1o 1o 1o 1adv 1adv - 2o 2v - 3v 4v 4o 4o 4o 4adv	high	Heads its own clause.
+A	001	2210	46:31	Ἀναβὰς	fix	1v - 1s 1adv 1adv 1adv 1adv 2v 3v 3io 3io - 4v 4io 5s 5s 5s - 5s 5s 5s 5s 5s 5s 5vc 5p 5p 5p 6v 6adv 6adv	high	Heads its own clause.
+A	001	2279	48:2	λέγοντες	fix	1v - 1io 1io 2v - 3s 3s 3s 3s 3v 3adv 3adv	high	Heads its own clause.
+A	001	2293	48:13	λαβὼν	fix	1v - 2s 1o 1o 1o 1o 1o - 1o 1adv 1adv 1adv 1adv 1adv - 1adv 1o - 1o 1adv 1adv 1adv 1adv - 1adv 2v 2o 2io	high	Both sons are the object of λαβών; Ἰσραήλ depends on ἀριστερῶν and δεξιῶν.
+A	001	2304	48:20	λέγων	fix	- 1v 1o 1adv 1adv 1adv 1adv 2v 3adv 3adv 3v 3s 4v 5v 5o 5s 5s - 5adv - - 5adv	high	Heads its own clause.
+A	001	2304	48:20	λέγοντες	fix	- 1v 1o 1adv 1adv 1adv 1adv 2v 3adv 3adv 3v 3s 4v 5v 5o 5s 5s - 5adv - - 5adv	high	Heads its own clause.
+B	001	2327	49:10	ἡγούμενος	keep		high	Noun: ruler.
+B	002	125	4:14	λαλῶν	fix	1v - 2v 3v 3s 3io	high	Heads its own clause.
+B	002	133	4:18	ὑγιαίνων	fix	- 1v 1s 1io 2v 3v	high	Heads its own clause.
+A	002	423	11:9	πληθύνων	fix	1v - 1s 1adv 1adv 2adv 2v 2o 2s - 3v 4v 4o 4o 4o - 4o 4o 4adv 4adv 4adv	high	Heads its own clause.
+A	002	826	21:5	ἀποκριθεὶς	fix	- - 1v 2v 2s 2s 3v 3o 3o 3o 3o 3o 3o 3o 3o 3o 4adv 4v 4p	high	Heads its own clause.
+B	002	879	22:17	ἀνανεύων	fix	- - 1v 2v - 3adv 3v 3s 3s 3s 4v 4o 4io 4o2 5o 5v 5io 5io - 6p 6vc 6s 6s 6s 6s	high	Heads its own clause.
+B	002	939	23:23	ἡγούμενος	fix	1v - 1s 1s 1s 2v 2o - 3v 3o 3adv 3adv 3adv - 3adv - 3adv - 3adv - 3adv - 3adv - 3adv - 4v 4o	high	Heads its own clause.
+B	002	981	25:1	λέγων	fix	- 1v 1s 1adv 1adv 2v 3v 3io 3io 3io - 4v 4o 4adv 4adv 5io 5adv 5v 5s 5s	high	Heads its own clause.
+A	002	1161	28:31	ἐξιόντι	fix	- 1vc 2s 2adv 2adv 2v 1p 1s 1s 1s 3v 3adv 3adv 3adv 3adv 3adv - 4v - 5adv 5v	high	Heads its own clause.
+B	002	1290	31:1	λέγων	fix	- 1v 1s 1adv 1adv 2v 3adv 3v 3adv 3adv 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o - 4v 4o 4o 4o 4o - 4o - 4o 4adv 4adv 4adv 5v - 5v 5v 5o 5o - 5o 5o - 5o 5o - 5o 5o - 5o 5o - 5o 5o 5o 5o - 5o 5o - 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5v 5adv 5adv 5adv 5adv	high	Heads its own clause.
+B	002	1295	31:12	λέγων	fix	- 1v 1s 1adv 1adv 2v - 3s 3v 3io 3io 3io 4v 5v - 6o 6o 6o 6v 7p 7vc 7adv 7adv - 7adv 7adv 7adv 7adv 7adv 7adv - 8v - 9s 9p 9s 9s 9s	high	Heads its own clause.
+B	002	1295	31:13	λέγων	fix	- 1v 1s 1adv 1adv 2v - 3s 3v 3io 3io 3io 4v 5v - 6o 6o 6o 6v 7p 7vc 7adv 7adv - 7adv 7adv 7adv 7adv 7adv 7adv - 8v - 9s 9p 9s 9s 9s	high	Heads its own clause.
+B	002	1314	32:7	λέγων	fix	- 1v 1s 1adv 1adv 2v 3v 3o 3o 3adv 4v	high	Heads its own clause.
+A	002	1405	34:8	σπεύσας	fix	- 1v 2s 3v 3adv 3adv 3adv 2v - 4v - 5v 5o 5adv 5adv 6v 6s 6s 6s 6adv 6adv	high	Heads its own clause.
+A	002	1405	34:8	κύψας	fix	- 1v 2s 3v 3adv 3adv 3adv 2v - 4v - 5v 5o 5adv 5adv 6v 6s 6s 6s 6adv 6adv	medium	Heads its own clause. The ground phrase could also go with προσεκύνησεν.
+A	002	1445	34:33	λαλῶν	fix	- 1v 1io 1o 2o 2v 2s 2adv 2adv 2adv 2adv 2adv 2adv - - 3v 4v 4adv 4adv 5v 5adv 5adv 5adv 5adv 5o	high	Heads its own clause.
+A	002	1454	35:4	λέγων	fix	- 1v 1s 1io 1io 1io 1io 1io 2v 2o 2o 2o 3o 3v 3s 4v 5v 5adv 5adv 5adv 5o 5io	high	Heads its own clause.
+A	002	1456	35:9	ἐλθὼν	fix	- 1s 1s 1adv 1adv 1adv 1adv 2v 1v 1o 3o 3v 3s 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o 1o	high	Heads its own clause.
+A	002	1465	35:24	ἀφαιρῶν	fix	- 1s 1s 2v 2o 2o 1v 1o 1o 1o 1o 1o 1io	high	Heads its own clause.
+A	002	1470	35:29	εἰσελθόντα	fix	- 1s 1s 1s 1s 2o 2v 2s 2s 2s 3v 4v 4o 4o 4o 5o 5v 5s 6v 6o 7adv 7adv 1v 1s 1s 1s 1o 1io	high	Heads its own clause.
+A	002	1475	36:2	βουλομένους	fix	- 1v 1s 1o 1o 1o 1o 1o 1o 2v 2o 2o 3io 3v 3s 3s 3o 3adv 3adv 3adv 1o 1o 1o 4adv 4v 5v 5adv 5adv 5adv - 6v 6o	high	Heads its own clause.
+A	003	141	6:2	παριδὼν	fix	- 1v 1s 1adv 1adv 2v 3s - 3v - 4v 5v 5o 5o 5o - 6v 6o 6adv 6adv 6adv 6adv 6adv - 6adv 6adv - 6adv 6adv - 7v 7o 7o 7o - 8v 8o - 9v 9adv 9adv - 10v 10adv 10adv 10adv 10adv 10adv 11o - 11v 11s 11s - 12v 12adv 12adv - 13vc 13p - 14v - 15v - 16v 16o 16o 17o 17v - 16o 16o 18o 18v - 16o 16o 19s 19v 19io - 16o 16o 20o 20v	high	Heads its own clause.
+A	003	203	7:8	φαγὼν	fix	- - 1v 2v 2o 2o 2o 2adv 2adv 2adv 2adv 3adv 3v 3io 3io 3io 3o 4adv 4v 4io 5p 5vc	high	Heads its own clause.
+A	003	264	8:31	λέγων	fix	- 1v 1s 1adv 1adv - 1io 1io 1io 2v 2o 2o 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv - 3adv 3v 3o - 3o 3o 3adv 3adv 3adv 3adv 3adv 4o 4adv 4v 4io 5v 6s 6s 6s 6s 6s 6v 6o	high	Heads its own clause.
+A	003	297	9:22	ἐξάρας	fix	- 1v 2s 1o 1o 1adv 1adv 1adv 2v 2o - 3v 4v 4o 4o 4o 4o - 4o 4o - 4o 4o 4o	high	Heads its own clause.
+A	003	298	9:23	ἐξελθόντες	fix	- 1v 1s - 1s 1adv 1adv 1adv 1adv 1adv - 2v 3v 3o 3o 3o	high	Heads its own clause.
+A	003	302	10:1	λαβόντες	fix	- 1v 2s 2s 2s 2s 2s 2s 2s 2s 1o 1o 1o 2v 3adv 3adv 3o - 4v 4adv 4adv 4o - 5v 5adv 5adv 5o 5o 6o 6adv 6v 6s 6io	high	Heads its own clause.
+A	003	304	10:3	λέγων	fix	- 1v 1s 1adv 1adv 2s 2vc 3o 3v 3s 4v 5adv 5adv 5adv 5io 5v - 6adv 6adv 6adv 6v	high	Heads its own clause.
+B	003	324	10:16	ζητῶν	fix	- 1o 1o 1o 1o 1o 1o 2v 1v 1s - 3s 3v	high	Heads its own clause.
+A	003	354	11:25	αἴρων	fix	1s 1s 1v 1o 1o 1o 1p 1adv 1adv - 2s 2s 3v 3o 3o 3o 2v 2o 2o - 4p 4vc 4adv 4adv	high	Heads its own clause.
+A	003	378	11:40	ἐσθίων	fix	- 1s 2v 2adv 2adv 2adv 2adv 1v 1o 1o - 3p 3vc 3adv 3adv	high	Heads its own clause.
+B	003	417	13:14	ζῶν	keep		high	Attributive: living flesh.
+B	003	444	13:38	αὐγάζοντα	keep		high	Attributive with αὔγασμα.
+B	003	444	13:38	λευκαθίζοντα	keep		high	Attributive with αὔγασμα.
+B	003	453	13:46	κεχωρισμένος	fix	1v 2v 3adv 3adv 3adv 3adv 3vc 3p 3p	high	Heads its own clause.
+B	003	688	19:8	ἔσθων	keep		high	Articular subject, ὁ δὲ ἔσθων.
+B	003	1075	27:10	ἀλλάσσων	fix	- - 1v 2v 2o 2o 2adv 3vc 3s 3s 3s 3s 3p	high	Heads its own clause.
+B	003	1079	27:13	λυτρούμενος	fix	- - 1v 2v 2o 3v 3o 3o 3adv 3adv 3adv 3adv	high	Heads its own clause.
+B	004	746	16:30	ζῶντες	fix	- - 1adv 1adv 1v 1s - 2v 3s 3s 2o 2o 2o 3v 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 4s 4vc 4io - 5v 6v 5adv 5adv - 7v - 8v 8s 8s 8s 8o 8o	high	Heads its own clause.
+B	004	1382	30:6	ἀνανεύων	fix	- - 1v 2v 2s 2s 2s 3adv - 3adv 3v 3o 3o 3o 3o 3o 3o 3o 4o 4v 4adv 4adv 4adv 4adv 5adv 5v	high	Heads its own clause.
+B	004	1386	30:9	ἀνανεύων	fix	- - 1v 2v 2s 2s 2s 3adv - 3adv 3v 4s 4s 4s 4s 4s 4s 4s 4s 5o 5v 5adv 5adv 5adv 5adv 4adv 4v - 6s 6s 6v 6adv 6adv	high	Heads its own clause.
+B	004	1391	30:13	περιελὼν	fix	- - 1v 2v 2s 2s 2s 3adv 3adv 3adv 3v 4s 5s 5adv 5v 5adv 5adv 5adv 5adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4v 4io	high	Heads its own clause.
+B	004	1394	30:15	σιωπῶν	fix	- - 1v 2v 2io 2adv 2adv 2adv - 3v 3io 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 4v 4io - 5v 5io 5adv 5adv 6adv 6v	high	Heads its own clause.
+B	004	1395	30:16	περιελὼν	fix	- - 1v 2v 2o 2adv 2adv 2adv 3adv 3v - 4v 4o 4o 4o	high	Heads its own clause.
+B	004	1473	32:29	ἐνωπλισμένος	keep		high	Attributive with πᾶς.
+B	005	719	23:1	ἀποκεκομμένος	keep		high	Noun use, beside θλαδίας.
+B	005	736	23:17	πορνεύων	keep		high	Noun use as subject.
+B	005	737	23:17	τελισκόμενος	keep		high	Noun use as subject.
+B	005	1118	33:12	Ἠγαπημένος	keep		high	Noun use as subject: the beloved of the Lord.
+B	006	69	3:10	ὀλεθρεύων	fix	1adv 1adv 1v - 2s 2s 2p 2p - 3v 4v 4adv 4adv 4adv 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o 4o	high	Heads its own clause.
+B	006	339	10:28	διασεσωσμένος	keep		high	Attributive with οὐδείς.
+B	006	342	10:30	διασεσωσμένος	keep		high	Noun use as subject: no survivor.
+B	006	351	10:37	διασεσωσμένος	keep		medium	Noun use as subject: no survivor. Could also be periphrastic.
+B	008	46	1:28	ἐξαίρων	fix	- 1v - 2v 2s - 3v 3o 3o 3o2 3o2 - 4v 5adv 5v 5o	high	Heads its own clause.
+B	008	404	9:8	πορευόμενα	fix	1v 2v 2s 2s 3adv 3v 3adv 3adv 3o - 4v 4io 4io 5v 5adv 5adv	high	Heads its own clause.
+B	008	530	11:27	κρίνων	keep		medium	Title beside κύριος: the Lord who judges. Could also be circumstantial.
+B	011	56	2:5	ἀσθενοῦντες	keep		high	Noun use as subject: the weak.
+B	011	102	2:33	περισσεύων	keep		high	Attributive with πᾶς.
+B	011	181	4:18	ἐχόμενος	fix	- 1v - 2v 2o 2o 2o 2o - 3v 3adv 3adv 3adv 3adv 4v 4o 4o - 5v 5s 5s 5s - 6v - 7p 7s 7s - 7p	high	Heads its own clause.
+B	011	284	8:9	διαμαρτυρόμενος	fix	- 1adv 1v 1o 1o 1o - - 2v 3v 3io - 4v 4io 4o 4o 4o 4o 5s 5v 5adv 5adv	high	Heads its own clause.
+A	011	371	10:16	ἀπαγγέλλων	fix	- 1v 1s 1adv 1adv 1adv 1adv 2v 3v 2io - 4v 4s 4s	high	Heads its own clause.
+A	011	373	10:18	λέγων	fix	- 1v 1s 1io 1io 1io 1adv 1adv 1adv 1adv - 2v 2adv 2adv 2adv 3o 3v 3s 3s 3s 3s 4v 5s 5v 5o 5o 5o 5adv 5adv - 6v 6o 6adv 6adv 6adv 6adv 6adv - 6adv 6adv 6adv 6adv 6adv 6adv 6o	high	Heads its own clause.
+B	011	478	13:17	διαφθείρων	keep		medium	Noun use as subject: the destroyer. Could also be circumstantial.
+B	011	537	14:30	ἔσθων	fix	- - 1v 2v 1s 1s 1adv 1adv 1adv 1adv 1adv 1adv 3adv 3v - 4adv 4adv 4p 4s 4s 4s 4adv 4adv 4adv	high	Heads its own clause.
+A	011	542	14:33	λέγοντες	fix	- 1v 1s 2v 3v 3s 3s 3io 3io 4v 4adv 4adv 4adv	high	Heads its own clause.
+A	011	542	14:33	φαγὼν	fix	- 1v 1s 2v 3v 3s 3s 3io 3io 4v 4adv 4adv 4adv	high	Heads its own clause.
+B	011	569	14:43	Γευόμενος	fix	- 1v 1io 1s - 2v 3v 4v 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4o 4o - 5s 5v	high	Heads its own clause.
+A	011	580	14:48	καταπατούντων	fix	- 1v 1o 1o - 2v 2o 2o - 3v 3o 3o 3adv 3adv 3adv 4v 4o	high	Heads its own clause.
+B	011	636	15:32	τρέμων	fix	- 1v 1adv 1adv 1s 2v	high	Heads its own clause.
+B	011	764	19:3	ἐχόμενος	fix	- 1s 1v - 2v 3v 3o 3o 3o 2adv 2adv 4adv - 4v 4adv - 5s 5v 5adv 5adv 5adv 5adv 5adv 5adv	high	Heads its own clause.
+B	011	903	22:8	πονῶν	fix	- 1v 1s 1s 1adv 1adv - 2adv 2v 2s 2s 2s 2s 2s 3adv 3adv 3v 3o 3o 3o 3o 3adv 3adv 3adv 3adv - 4adv 4v 5v 5adv 5adv 4adv 4adv - 6v 6o 6o 6o - 7v 7s 7s 7s 7o 7o 7o 7adv 7adv 7adv 7p 7adv 7adv 7adv 7adv	high	Heads its own clause.
+B	011	903	22:8	ἀποκαλύπτων	fix	- 1v 1s 1s 1adv 1adv - 2adv 2v 2s 2s 2s 2s 2s 3adv 3adv 3v 3o 3o 3o 3o 3adv 3adv 3adv 3adv - 4adv 4v 5v 5adv 5adv 4adv 4adv - 6v 6o 6o 6o - 7v 7s 7s 7s 7o 7o 7o 7adv 7adv 7adv 7p 7adv 7adv 7adv 7adv	high	Heads its own clause.
+B	011	924	22:22	ἀπαγγέλλων	fix	- 1v 1s 1io 1io 2v - 3adv 3adv 3adv 3adv - 3s 3s 3s - 4v 3v 3io 3io	high	Heads its own clause.
+B	011	930	23:2	λέγων	fix	- 1v 1s 1adv 1adv 1adv 2v - 3v - 4v 4o 4o 4o	high	Heads its own clause.
+B	011	943	23:10	ἀκούων	fix	- 1v 1s 2adv 2adv 2adv 2adv 3v 2v 2s 2s 2s - 4v 4s 5v 5adv 5adv 6v 6o 6o 6adv 6adv	high	Heads its own clause.
+B	011	1012	24:21	βασιλεύων	fix	- 1adv 1adv 1s 1v - 2v 3v - 4v 4adv 4adv 4adv 4s 4s	high	Heads its own clause.
+B	011	1059	25:29	καταδιώκων	fix	- 1v 1s 2v 2o - 3v 3o 3o 3o - 4v 4s 4s 4s 4p 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv - 5o 5o 5o 5v 5adv 5adv 5adv 5adv	high	Heads its own clause.
+B	011	1128	26:25	ποιῶν	fix	- 1v 1s 1adv 1adv 2p 2s 2adv - 3v 4v - 5v 6v	high	Heads its own clause.
+B	011	1128	26:25	δυνάμενος	fix	- 1v 1s 1adv 1adv 2p 2s 2adv - 3v 4v - 5v 6v	high	Heads its own clause.
+B	011	1148	27:12	αἰσχυνόμενος	fix	- 1v 1s 1adv 1adv 1adv 1adv 2v 3v 4v 3adv 3adv 3adv 3adv 3adv 3adv	high	Heads its own clause.
+B	011	1259	31:9	εὐαγγελίζοντες	fix	- 1v 1o - 2v 2o 2o 2o - 3v 3o 3adv 3adv 3adv 3adv 4v 4io 4io 4io - 4io 4io	high	Heads its own clause.
+B	012	23	1:15	Προσελθὼν	fix	- 1v 1s 1o 1o 1o 1o - 2v 3v 4v 4io	high	Heads its own clause.
+B	012	143	3:38	ἡγούμενος	keep		high	Noun: leader.
+A	012	171	5:8	τύπτων	fix	- 1v 1s 1adv 1adv 1adv 2s 3v 3o 2v 2adv 2adv - 4o 4o - 4o 4o - 4o 4v 4o 4o 4o	high	Heads its own clause.
+B	012	229	7:7	λαλῶν	fix	1adv 1adv 2adv 2v 2adv 2adv 2adv - 3v 1v 1adv 1adv 1adv 1adv 1adv 4io 4v 5v 5o 5o 5o 5o 6v - 7adv 7v 7io 7o 7o	high	Heads its own clause.
+B	012	285	9:1	ὑπολελειμμένος	keep		high	Noun use as subject: anyone left.
+A	012	297	9:7	ποιῶν	fix	- 1v 1io 1s 2adv 2v - 3v 4v 4adv 4adv 4o 4adv 4adv 4adv 4adv 4adv - 5v 5io 5o 5o 5o 5o 5o 5o 5o - 6s 6v 6o 6adv 6adv 6adv 6adv 6adv 6adv	high	Heads its own clause.
+A	012	408	12:14	παροξύνων	fix	- - 1v 2v 2o 2o 2o 2adv 2adv 2adv 2adv - - 3s 3s 3s 3s 3s 3io 3adv 3v	high	Heads its own clause.
+B	012	578	15:8	ἐπιστρέφων	fix	- 1o 1v 1s 1s 1s 1adv 1adv 2v 2s 2adv 2adv 2adv 2adv 3v - 4v 5v 5o 5s 5adv 5adv - 6v 6io 6io	high	Heads its own clause.
+B	012	594	15:18	ἐχόμενος	fix	- 1s 1s 1s 1v 2v 2o 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s 1s - 3v 3adv 3adv 3adv	high	Heads its own clause.
+B	012	718	18:2	Ἐξελθὼν	fix	- 1v 1s 1io 1io 1io 2v 3v 3s 3s 3s 3adv 3adv	high	Heads its own clause.
+A	012	782	19:2	λέγων	fix	- 1v 1s 1s 1adv 1adv 1adv 1adv 1adv 1adv 1io 1io 1io - 2v 2s 2s 2adv 2adv 2adv 2adv 3v - 4v 4s 4s 4adv 4adv 4adv 4adv	high	Heads its own clause.
+A	012	887	20:18	λέγουσα	fix	- 1v 2v 3o 3v 3adv 3adv 4v 5p 5v 5adv 5adv 5adv - 6adv 6adv - 6v 7o 7v 7s 7s 7s 7s	high	Heads its own clause.
+B	012	901	21:1	ἐχόμενος	keep		high	Attributive with ἐνιαυτός: year after year.
+A	012	1108	24:24	κτώμενος	fix	- 1v 1s 1s 1io 1io 2adv - - 3v 4v 4adv 4adv 4adv 4adv - 5adv 5v 5io 5io 5io 5io 5io 5o 5adv	high	Heads its own clause.
+B	013	1172	22:28	ἐπιστρέφων	fix	- 1v 1s - 2v 3v 3adv 3adv 4adv 4v 4s 4adv 4adv	high	Heads its own clause.
+B	015	722	17:6	λαλῶν	keep		high	Already reviewed on 2026-12-31 and kept then.
+B	015	836	21:17	κακοποιῶν	keep		high	Already reviewed on 2026-12-31 with this tag.
+A	016	222	10:6	λέγων	fix	- 1v 1s 1s 1s 1o 1o 2o 2v 2adv 2adv 2adv 2adv 2adv 3adv 3adv 3v 3s 4v 5adv 5s 5v 6adv 6v 6io 6io 6io 6o	high	Heads its own clause.
+A	016	437	18:27	ἐπιστρέφων	fix	- 1v 1s - 2v 3v 3adv 3adv 4adv 4v 4s 4adv 4adv 5v 5adv 5adv	high	Heads its own clause.
+A	016	491	20:21	αἰνοῦντας	fix	- 1v 1adv 1adv 1adv - 2v 2o 2o 2o 3v - 4v 4o 4o 5adv 5adv 5v 5adv 5adv 5adv	high	Second object of ἔστησεν.
+B	016	497	20:24	σωζόμενος	keep		high	Noun use as subject: no one saved.
+A	017	402	8:82	ἰσχύσαντες	fix	- 1adv 1o 1o 1o 1adv 1v 1io 1io 1io - 2o 2o 2o 2adv 2v 2io 2io 2io - 3adv 3v 4v 4o 4o 4o 4adv 4adv 4adv - 5v 6v 6o 6o 6o 6o - 7v 7io 7io 7io 7adv 7adv	high	Heads its own clause.
+A	018	486	17:3	ἐγρηγορούντων	fix	- 1v 1io 2adv 2v 2s 2s - 3adv 3adv 3adv - 4adv 4s 4v 5v 5s 5s - 6v	high	Heads its own clause.
+B	018	643	20:28	συνίων	keep		high	Under the article of ὁ εἰδώς.
+A	019	96	4:1	ἐκπηδήσας	fix	1s - 1s 2v 3o 3v 1v 1o 1o 1o - 4v 4o - 5v 5o - 6v 6adv 6adv 6adv 6adv 6adv 7v 7adv 7adv 8v 8s 8s 9v	high	Heads its own clause.
+A	019	117	4:16	Βαδίσας	fix	- 1v 1s 1o 2v 2adv 2adv 2adv 2adv 3v 4v 5v 5o 5o 5o 5o 5o - 6v 6adv 6adv - 7adv 7v - 8v 8adv 8adv 8adv 8adv 8adv 8adv	high	Heads its own clause.
+A	019	204	6:13	πεσὼν	fix	- 1v 1adv 1adv 1s 1s 1s 1s 1s - 2adv 2adv 2adv 2s 2v 3v 3adv 3adv 4v 5v	high	Heads its own clause.
+A	022	91	3:17	θέλοντας	fix	1o 2v 2o 2o 2adv 2adv 2adv 2adv - 3v 3adv 3adv 3o 3o 3o 3o - 4io 4io 4io 4v 4o 4io 4io 4io 4io 4o - 5v 5o 5o 5o 5o 5o 5adv 5adv - 6io 6v 7v 7o 7adv 7adv 7adv 8v 9v 9o	high	Heads its own clause.
+A	022	132	5:10	ἀποκριθεὶς	fix	- 1v 2s 2v 2io 3s 3io 3adv 3v 4v	high	Heads its own clause.
+A	022	158	5:17	ὑγιαίνων	fix	- 1v 2v 2o 2o 2o - 3v 3o 3o 3o 3o 3o 3o - 4v 4io 4s 5v 6v	high	Heads its own clause.
+A	022	163	5:21	ὑγιαίνων	fix	- 1v 1io 2adv 2o 2v 3v 4v 4s 4s 4s - 5v 6v 6adv 6adv - 7s 7s 7s 7v 7adv 7adv 7adv 8adv - 8v 8adv 8adv 9v	high	Heads its own clause.
+A	022	183	6:12	ὄντα	fix	- 1s 1s 1adv 1s 1v 1io 1adv 1adv 1adv - 2s 2p 2p 2vc 2adv 2adv 2adv 3v 3o 3o 3s 4v 4io 4io 4io 5io 5v 6v	high	Heads its own clause.
+B	023	103	2:27	ἱστῶν	keep		high	Under the article of ὁ ζηλῶν.
+B	023	215	3:45	ἐκπορευόμενος	keep		high	Under the article of ὁ εἰσπορευόμενος.
+A	023	549	8:26	πολεμοῦσιν	fix	- 1io 2v 1adv 1v - 3v 1o 1o 1o 1o - 4v 4io	high	Heads its own clause.
+B	023	690	10:43	ὀφίλων	fix	- 1s - 1v 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 2v 2o - 2o 2o 3v - 4s 5s 5vc 5io 5p 5p 5p 5p	high	Heads its own clause.
+A	024	12	1:10	ὄντι	fix	- 1s 1s 1s 1s 1s 1s 1s 1s 1s 1io 1io 1io 1io 1io 2vc - 2p 2p 2p 2p 2p 2p 2p 1io 1io 1io 1io 1v - 3v	high	Heads its own clause.
+A	024	24	1:22	ὤν	fix	- - 1v - 1s 2v 3s - 3s 3v 4p 4vc 5v 5s 5s - 6v 6s	high	Heads its own clause.
+A	024	40	2:1	μεταγενομένους	fix	1v - 1adv 1adv 1adv 1s 1s 1s - 2v 3o 3o 3v 3s 4v - 5v	high	Heads its own clause.
+A	024	54	2:15	ἀποκομιοῦντας	fix	1o - - 1o 1v 2o 3v 3io 2v	high	Heads its own clause.
+A	024	86	3:15	νομοθετήσαντα	fix	1s - 1s 1adv 1adv 1adv 1adv 1adv 1adv 1adv 2v 2o 3v 3adv 3adv 3o 4adv 4adv 4v 5io 6v 5o 5o 5v	high	Heads its own clause.
+A	024	86	3:15	παρακαταθεμένοις	fix	1s - 1s 1adv 1adv 1adv 1adv 1adv 1adv 1adv 2v 2o 3v 3adv 3adv 3o 4adv 4adv 4v 5io 6v 5o 5o 5v	high	Heads its own clause.
+A	024	91	3:19	ὑπεζωσμέναι	fix	1v - 1adv 1adv 1adv 2s 2s 1o 2adv 2adv 2adv 2v	high	Heads its own clause.
+A	024	107	3:32	γενόμενος	fix	1p - 1vc 2s 2s 3adv 3adv 3o 3s 3s 3v 3o 3o 3adv 3adv 3adv 4adv 4adv 4adv 4v 2v 2o 2adv 2adv 2adv 2adv 2adv	high	Heads its own clause.
+A	024	108	3:33	στάντες	fix	1v - 1s 1s 1o 1o 2s 2s 2s 2adv 2v 2io 2io 2adv 2adv 2adv 2adv 3v - 4v 5v 6o 6io 6io 6io 6o 6v 7adv - 7adv 7io 7v 8o 8v 7s	high	Heads its own clause.
+A	024	114	3:39	τύπτων	fix	1s - 1s 2o 2o 2o 2v 1p 1vc 1p 1p 1p 1p 1p - 3o 3v 3adv 3adv 4v 5v	high	Heads its own clause.
+A	024	140	4:27	ἐπηγγελμένων	fix	1s - 1s 1o - 1o 1v 2o - 3v 3io 3io 2o 2o 2v	high	Heads its own clause.
+A	024	147	4:32	νομίσας	fix	1v - 2s 2s 3v 3o 3o 4o 4o 4o 4o 4o 4v 2v 2io 2io - 5o 5v 5v 5adv - 5adv - 5adv 5adv 5adv	high	Heads its own clause.
+A	024	147	4:32	πεπρακὼς	keep		high	Supplementary participle with ἐτύγχανεν, one predicate (periphrastic).
+A	024	157	4:41	δρασσόμενοι	fix	1v - - 1o 1o 1o 1o 2v 2s - 2o 2s - 2o 2o 2s - 3adv 3adv 4v 3adv 3v 5adv 5v 5adv 5adv 5adv 5adv 5adv	high	Heads its own clause.
+A	024	161	4:45	λελιμμένος	fix	1adv - 1v 2s 2s 2v 2o 2o 2io 2io 2io 3adv 3adv 3v 3o 3o	high	Heads its own clause.
+A	024	170	5:5	παραλαβὼν	fix	1v - 1s 1s - 2v 2s 2o 2o 3v 4s 4s 3adv 3o 3o 3o 4adv 4adv 4adv 4adv 4v 4o	high	Heads its own clause.
+A	024	172	5:6	δοκῶν	fix	1s - 1s 1v 1o 1o 1o 1o 1o 1adv 2adv 2v 3s 3s 3s 3s 3s 3p 3vc 3p 3p 4v - 5o - 5o 5o 5o 5v	high	Heads its own clause.
+A	024	194	5:25	λαβὼν	fix	- 1v 2v 1o 1o 3io 3io 3io 3o 4v - 5o 5v 5o 5adv 5adv 5adv 6v - 7adv 7adv 7adv 7adv 7adv 7adv 7v 8o 8v 8o	high	Heads its own clause.
+A	024	198	6:2	οἰκοῦντες	fix	1v - - 1o 1o 1o 1o - 2v 2o 2o - 2o 2o 2o - 3v 3s 4o 4o 4v 3o 3o	high	Heads its own clause.
+A	024	205	6:9	προαιρουμένους	fix	1s - 1v 1adv 1adv 1adv 1adv 1adv 2s 2v 3o 3o 3o 3adv 3adv 3adv 3v - 4v 4o - 5adv 5v 6v 6adv 6adv 6adv 7v	high	Heads its own clause.
+A	024	211	6:13	δυσσεβοῦντας	fix	- - 1s 1adv 1adv 1adv 1v 1s 2v - 3adv 3v 3io 3io 3io 3io 1p 1vc	high	Heads its own clause.
+A	024	212	6:14	καταντήσαντας	fix	1adv - - 1adv 1adv 1adv 1adv 1adv 1v 2v 1s 1s - 3adv 4v 3o 4adv 4adv 4adv 3v 5adv - 5adv 5adv 5v 6vc	high	Heads its own clause.
+A	024	227	7:1	συλλημφθέντας	fix	1v - - 2s 2s 3adv 3adv 3adv 3v 2v 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 4v 4adv 4adv 4adv 5v	high	Heads its own clause.
+A	024	231	7:4	περισκυθίσαντας	fix	1s - 1adv 1v 2o 2v 2s 2o 3v 4v - 5v 6v 7s 7s 7s 7s 7s 7s 7v	high	Heads its own clause.
+A	024	239	7:10	αἰτηθεὶς	fix	1adv - 1adv 1s 1s 1v - 2o 2o 2v 3adv 3v - 4o 4o 4adv 4v	high	Heads its own clause.
+A	024	245	7:16	ἔχων	fix	1s - 2adv 2adv 2v 1v 3o 3adv 3adv 3v 4o 4v 5v 6p 6vc	high	Heads its own clause.
+A	024	278	8:3	καταβοώντων	fix	1v - 1adv 1o 2v 1o 1o 3v 3p 3v - 4o 5v 5adv 5adv 4o 4v	high	Heads its own clause.
+A	024	284	8:8	Συνορῶν	fix	1v - 2s 2s 3adv 3adv 3adv 3adv 3v 3o 3o 3adv - 4adv 4adv 4adv 4v 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 2v 5v 5io 5io 5io 5io	high	Heads its own clause.
+A	024	300	8:25	συνδιώξαντες	fix	1o - 1o 2s 2v 2adv 2adv 2adv 2adv 1v 3v - 3o 3adv 3adv 4v 4adv 4adv 4adv 5v	high	Heads its own clause.
+A	024	308	8:33	ἄγοντες	fix	1o - 1v 1adv 1adv 1adv 2o 3v 3o 3o 3o - 2o 2v 4adv 4adv 4v	high	Heads its own clause.
+A	024	313	9:2	λεγομένην	fix	1v - 1adv 1adv 2v 1adv - 3v 4v - 5o 5o 5v	high	Heads its own clause.
+B	024	323	9:8	ἀντιδοκῶν	keep		high	Already reviewed on 2026-12-31 and kept then; articular.
+A	024	324	9:9	ζῶντος	fix	- 1adv 1adv 1adv 1adv 1adv 1adv 1s 1v - 2v 2adv 2adv 2adv 2adv 3s 3s 3s 3v 4adv - 4adv 4adv 4adv 4s 4s 4s 4v 4adv 4adv	medium	Heads its own clause. The phrase of pain could also go with διαπίπτειν.
+A	024	385	11:5	ἀπέχοντι	fix	1v - 1adv 1adv 1adv - 2v 2io 3vc - 3p 3p 4adv - 4v 4adv 4adv 4adv 5s 5v	high	Heads its own clause.
+A	024	408	11:25	αἱρούμενοι	fix	1v - - 2s 2s 2s 2p 2p 2vc 3v 4s - 4s 4v 4io - 5v 5adv 5adv 5adv 5adv 5adv 5adv 5adv	high	Heads its own clause.
+A	024	429	12:4	ἀχθέντας	fix	1adv - 1adv 1adv 1adv 1adv 1adv - 2s 2v - - 3v 2v - 4o 4o 4v 5v 6o 6v 7vc 7adv 7p 7p 7p	high	Heads its own clause.
+A	024	430	12:6	συμφυγόντας	fix	1v - 1s 1s 1o 2v 2adv 2adv 2adv 1o 3v 3io 3io 3io 3io - 4v 4o 4o 4o2 4o2 5v 5adv 5adv 5adv 5adv 5adv 6o - 6o 6adv 6v - 7o 7o 7v 8o - 9adv 9v 8v	high	Heads its own clause.
+A	024	469	12:42	γεγονὸς	fix	1s - 2v 2o 2o 2o 2o 3s 3o 3o 3o 3v 3adv 3adv 1v 4v 5s 6v 5s 5adv 5v	high	Heads its own clause.
+A	024	472	12:44	προπεπτωκότας	fix	- 1adv - 2s 3v 2v 1v 4p - 4p 4adv 4adv 4v	high	Heads its own clause.
+A	024	474	12:45	τεθνηκότων	fix	1adv 1adv 1adv 2v 1o 1o 1v 3adv 3adv 3v	high	Heads its own clause.
+A	024	477	13:4	ἀγαγόντας	fix	1s - 1s 1s 1s 1v 1o 1o 1o 1o 1adv 1adv 1adv - 2s 2v 3s 3p 3p 3p 3vc - 4o 4v - 5p 5vc 5adv 5adv 5adv 6v 7v 7adv 7adv	high	Heads its own clause.
+A	024	480	13:7	τυγχάνοντα	fix	1adv 1adv 2s 2s 1v 2v 3adv 3o 3o 3v 2s	high	Heads its own clause.
+A	024	506	14:7	λέγων	fix	1adv 2v 2o 2o 2o 3v - 3o 3o 4adv 4adv 4v 4adv - 4adv 4adv 5v 5io 5io 4adv 5v 4adv - - 6adv 6adv 6adv 6v	high	Heads its own clause.
+A	024	538	14:35	ὑπάρχων	fix	1s - 1s 2v 2o 2o 2adv 2adv 2adv 1v 1o 1o 1o 1o 1o 1o 1o 3o 3v 4s 4adv 5p 5p 5p 5vc 4v 6o 6o 6o 6o 6adv 6adv 6v	high	Heads its own clause.
+A	024	549	14:46	ἐπικαλεσάμενος	fix	- 1v 1o 2v 2o 2o - 2o 2o 3o 3o 3io 3adv 3v 4adv 4adv 4adv 4v	high	Heads its own clause.
+A	025	2	1:2	διανοηθείς	fix	1s - 1s 2v 2o 2o 3v 4v 4o 5v 5io 4o 4o 4o 4o 1v 1adv 1adv 1adv 1adv 1adv 1adv - 6s 6v 6o - 6adv 6adv 7v 7o 7o	high	Heads its own clause.
+A	025	4	1:4	ἐρρωμένων	fix	1v - 1s 1s - 2s 2s 2adv 2v 2io 2io 3adv 3s 3s 4v 4o 4o 3v 3adv 3adv 3adv 3adv 5o 5o 5v 6v 6io 6io 6io 6io 6io 6io 6io 6io 6adv 7v 8v 9v 9s 9s 9o 9o	high	Heads its own clause.
+A	025	4	1:4	λελυμένη	fix	1v - 1s 1s - 2s 2s 2adv 2v 2io 2io 3adv 3s 3s 4v 4o 4o 3v 3adv 3adv 3adv 3adv 5o 5o 5v 6v 6io 6io 6io 6io 6io 6io 6io 6io 6adv 7v 8v 9v 9s 9s 9o 9o	high	Heads its own clause.
+A	025	10	1:11	εἰπόντων	fix	1s - 1v 2adv 2v 3v 3s 2adv 2adv - 4io 4io 4v - 4adv 4adv 4adv - - 4io 4io 5v 5o 4io - 4io 4adv 4adv 4adv 6s - 6adv 6v	high	Heads its own clause.
+A	025	21	1:23	ἀποτραπέντες	fix	1v - 2o 2o 2adv 2adv 2adv 2v - 3adv 3adv 3adv 3adv 3adv 3v 1o 4v 1adv 1adv 1adv 1o 5adv - 5adv - 5adv 5adv - 5adv 5adv 5v 6adv 6adv 6adv 6adv 6adv 6v 6adv	high	Heads its own clause.
+A	025	25	1:27	ἔχοντα	fix	1o - - 1s 1s 1s 2vc 2v 1v 3adv 3adv 3adv 3adv 3adv 3v 3o 4o 4o 4v 5io 6v 5v 7adv 7v 7o 7o - 7o 7o	high	Heads its own clause.
+A	025	33	2:6	δοκιμάσας	fix	1s 2o 2o 2o 3v 3o 3o 3o 3o 3o 3o 2adv - 2adv 2v 2adv 1v 1o 1o 1o 4adv 4adv 4v 4o 4o 4o 4o	high	Heads its own clause.
+A	025	37	2:10	ἀγαπῶν	fix	- 1v 1o 1o 1o 1o 2v - - 3v 3s 3s - 4v 4o 4s - 5v 5adv 5adv 5adv 5adv 6v 7v 7o 7o 7o	high	Heads its own clause.
+A	025	50	2:24	θέμενος	fix	1adv - 1adv 2v 2o 1adv 1adv 1adv 1adv 1v 3v 3adv 4o - 4o 4v 5v	high	Heads its own clause.
+A	025	61	3:1	σπεύδοντας	fix	1o - 2v 1s 1s 1adv 1adv 1v - 3adv 3adv 3o 3adv 3adv 3v - - 4o 4adv 4adv 4adv 4adv 4v - 5v 6v 7v 7o 7adv 7adv 7adv - 8adv 8adv 9adv 9v 8v	high	Heads its own clause.
+A	025	69	3:7	τυχόντι	fix	- 1adv 1adv 2v 1v 1adv	high	Heads its own clause.
+A	025	77	3:14	γενομένης	fix	1s 2adv 2adv 2adv 2v 2io 1s 3o 3v - 3s 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1v 4v 4adv 4adv 4adv 4adv - 4adv 4adv 4adv 5v 5o 6v 6adv 6adv 6adv 6adv 5o 7adv 7v 7adv	high	Heads its own clause.
+A	025	80	3:19	ὑψαυχενοῦντες	fix	1o - 1o 1adv 1adv 1o 1p 1v - 2p 2p 2p 2io - 2io 2io 2io 2v 3o 3o 4v 3v	high	Heads its own clause.
+A	025	82	3:21	γνωρίζοντες	fix	1adv - 1adv 1adv 1adv 1adv 1adv 1o 1io 1v 2adv - 2adv 2adv - 2o 2v 2adv 2adv 2io 2adv 2o 2o 3v 4v - 5o 5o 5o 5v - 5p 5o 5adv 5o 5v	medium	Heads its own clause. ἐν τούτοις could also go with ἐβουλήθημεν.
+A	025	85	3:25	ἐννεμομένους	fix	1v 2adv 2adv 2v 2s 2s 2s 3adv 3o 4v 5adv 5adv 5adv - 5adv 5adv 5adv - 5adv 3v 3adv 3adv 3adv 3adv 3adv 3adv 6v 6adv 6p - 6p 6v 6io 3o	high	Heads its own clause.
+A	025	89	3:29	σκεπαζόμενος	fix	1s - 1s 2adv - 2v 2adv 2adv 3v 2s 1p - 1p 1vc - 4io 4io 4io 4adv 4adv 4p 4v 4adv 4adv 4adv 4adv	high	Heads its own clause.
+A	025	100	4:10	ἐσκοτισμένοι	fix	1s - 2adv 2adv 2adv 2adv 2v 2o 2o 1s - 3o 3o 3adv 3v 3adv 3adv 3adv 4adv 4adv 4adv 4adv 4v - 5adv 5v 5o 5o 5o 5o 6adv 6adv 6adv 6adv 6v	high	Heads its own clause.
+A	025	101	4:11	ἀχθέντων	fix	1s - 1adv 1adv 2v 2o 1v - 3s 3s 3v - 4vc 4p 4adv 4adv 5v 5o 6adv 6adv 6adv 6adv 6adv 6adv 6v 6adv 7v 7adv 7adv 7adv 7adv 7adv 7adv 8v 8io 8io 8v 8adv 8adv 8adv - 9io 10adv 10adv 10adv 10adv 10adv 10v 10adv 10adv	high	Heads its own clause.
+B	025	123	5:14	τεταγμένος	keep		high	Already reviewed on 2026-12-31 with this tag; articular.
+A	025	127	5:18	προσκαλεσάμενος	fix	1adv 1adv - 2v 2s 2s 3o 3o 3v 4s 4s 4adv 4adv 4adv 4v 5adv 5adv 5adv 5v 5s 5s 6adv 6v 6adv 6v	high	Heads its own clause.
+A	025	131	5:21	συναινέσαντες	fix	1v - 1s 1s 2adv 2s 2adv 2adv 2s 3v 3adv 4v 5adv 5adv 5adv 5adv 5s 5v	high	Heads its own clause.
+A	025	137	5:27	κεκρατημένος	fix	1s - 1v - 1v 1adv 1adv 1adv 1adv 2adv 2adv 2adv 2v 3v - 4s 4s 4adv 4adv 4adv 4adv 4v	high	Heads its own clause.
+A	025	149	5:40	προστάσσων	fix	1s - 2v 1s 2o 2o 2o 2o 2v 1v 1o 1adv 3adv 3adv 3adv 3o 3v 4v 4adv 4adv 5o 5v - 6adv 6adv 6adv 6adv 6adv 6adv 6v 6o 6o 7v	high	Heads its own clause.
+A	025	156	5:49	τραπέντες	fix	- - 1s 1s 1v 1adv 1adv - 2s 2v 2s 2s 2s - 2s 2s 2s 3o 3v - 4o 4o 4v 5s 5s 6s 6s 6s 6io 6s 7v 6vc 6p 6p 6p 6p 6p 8adv 8adv - 8adv 8v 5v 5o 9v 9io 9io 9adv 9adv 9adv 10v 10s 10io - 10s 10io	high	Heads its own clause.
+B	025	168	6:12	ἔχων	keep		high	Already reviewed on 2026-12-31 with this tag; articular vocative.
+A	025	173	6:15	ὄντων	fix	- - 1v 2adv 3p 3p 3p 3p 3p 3p 3vc 2v 2o 4adv 4v 4adv	medium	Heads its own clause. αὐτῶν could also be the subject.
+A	025	176	6:18	δεδοξασμένοι	fix	1adv 1s 1s 1s 1s 1s 1s 1s 2v 2o 2o 2o 2o 1v 1o 1o 1o 3adv 3adv 4v 5s 5s 5s 5v 5p 5io 5adv 5io 5io - 6v - 7o 7o 7o 7o 7v 7adv 7adv 7adv - 8adv 8v 8adv	high	Heads its own clause.
+A	025	194	6:34	τιθέμενοι	fix	1s - 2adv 2adv 2adv 2p - 2p 2v 3v - 4adv 4adv 4v 1v 1o 1adv 1adv 5v - 6o 6o 6adv 6v	high	Heads its own clause.
+A	025	194	6:34	ἐσβεσμένοι	fix	1s - 2adv 2adv 2adv 2p - 2p 2v 3v - 4adv 4adv 4v 1v 1o 1adv 1adv 5v - 6o 6o 6adv 6v	high	Heads its own clause.
+A	025	210	7:9	ἀντικείμενον	fix	1v - - 2adv 2adv - 2o 2v 2o - 3v 3o 3adv 3adv 4adv 4o - 4o 4o 5v 5o 4o 4o 6v 6io 6adv 6adv 6adv 6adv 4adv 4adv 4adv 4adv 4adv 4v	high	Heads its own clause.
+A	025	214	7:12	παραβεβηκότας	fix	1s - 2o 2s 2v 1v - 3v 4v 4io 4o 4o - 5o 6v 6o 6o 6o 6o 5v 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv - 5adv	high	Heads its own clause.
+A	026	1	1:1	μέλλων	fix	1o 1o 1v 2v - 3p 3vc 3o 3o 3s 3s 3s 4v 4adv 4io 4adv - 5adv 5v 5o 5o	high	Heads its own clause.
+A	026	14	1:11	θαυμασθέντες	fix	1v - 2s 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv - 1adv 1adv 3s 3v 2p 2v 4adv 4v 4s 4s 4s 4s 4s 5v 5o 5o 5adv 5adv - 6v 6adv 6adv 6s 6s	high	Heads its own clause.
+A	026	90	4:1	προδώσων	fix	1s - 1s 2adv 2adv 2v 2o 2adv 2o 2o 2v 2adv 2adv 2p 2p 2p 2p - 3adv 3adv 3v 3adv 3adv 3adv 1adv 1v 4v 5p 5v 6o 6o 6v	high	Heads its own clause.
+A	026	92	4:6	προσελθών	fix	- 1v 1o 1o 1o 1o 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2v 3adv 3adv 3adv 3adv 3v 4v - 5o 5o 5o 5o 5v 5o	high	Heads its own clause.
+A	026	97	4:12	ἡμαρτηκώς	fix	1v - 2v - - 3v 4p 4vc 5io 5adv 5io 6v 7v 7o 7o 7o 7o 7o	high	Heads its own clause.
+A	026	130	5:25	πιστεύοντες	fix	1v - 2adv 2v 2s 2s 3v - - 4adv 4adv 4io 4v 5v 5s 5s 5s 5s	high	Heads its own clause.
+A	026	131	5:26	ἐναντιωθησόμενα	fix	1o - 2v 1o 1io 1io 1v 3v 4o - 5v 4v 6v	high	Heads its own clause.
+A	026	149	6:10	τυπτόμενος	fix	1s - 1v 1o 1o - 2v 2o 2o - 3v 3o 3o - - 4s 4s 5v 4v 4o 6v 4s 4s	high	Heads its own clause.
+A	026	212	8:21	ἀπειθοῦντες	fix	- 1v - 2v 3v	high	Heads its own clause.
+A	026	235	9:14	λέγων	fix	- 1adv 1adv 1adv 1v 2v 3v 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 5adv 5v 5o 5o 4v 4adv 4adv 4adv 6v - 7o 7o 7v	high	Heads its own clause.
+A	026	293	11:20	κληθέντες	fix	1s - 2v 3adv 3adv 3adv 1v 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1s 1s 4v 5adv 5v	high	Heads its own clause.
+A	026	350	14:5	τρέχοντες	fix	- 1s 2adv 2adv 2adv 2o 2v 1adv 1adv 1adv 1adv 1adv 1adv 1v	high	Heads its own clause.
+A	026	374	15:7	ἠναγκασμένην	fix	- 1adv 1adv 1adv 1adv 1adv 1adv 1adv 2v 3adv 3adv 3v 3o 1adv 1adv 1adv 1adv 1adv 1adv 1v 1o 1o 1o 1o 1o	high	Heads its own clause.
+A	026	388	15:19	θεωροῦσα	fix	- 1o 1o 1o 1o 1v 2adv 2adv 2adv 2adv 2v 2o 2o 2o - 1o 1o 3v 3o 3o 3o 4adv 4v	high	Heads its own clause.
+A	026	456	18:5	ἀποθανὼν	fix	- 1s 1s 1s - 1adv 1adv 1v - 2v 3v	high	Heads its own clause.
+A	026	457	18:6	ἀπάρας	fix	- - 1s 1adv 1v 2v 2o 2o 3v - 3o 3o 3o 3v 4adv - 5v 5adv 5adv 5adv 4v 4adv 4adv	high	Heads its own clause.
+B	027	61	5:5	πονηρευόμενος	keep		high	Noun use as subject: an evildoer.
+A	027	119	8:3	θηλαζόντων	fix	1adv 1adv 1adv 1adv 1adv 1v 1o 1adv 1adv 1adv 1adv 2adv 2v 2o - 2o	high	Noun use, joined to νηπίων under στόματος.
+A	027	158	9:24	ἀδικῶν	fix	- 1v 1s 1s 1adv 1adv 1adv 1adv 1adv 1adv - 2s 3v 2v	high	Heads its own clause.
+B	027	226	13:3	ποιῶν	fix	1s 1v 2adv 2v 3adv 3v 4v 4o 5adv 5v 5adv 5adv	high	Heads its own clause.
+A	027	338	17:49	ἐπανιστανομένων	fix	1adv 1adv 2v 2adv 2adv 1v 1o 1adv 1adv 1adv 3v 3o	high	Heads its own clause.
+A	027	499	26:2	θλίβοντές	fix	1adv 1adv 1v 1adv 1adv 2v 2adv 3v 3o 3o 3o 4s 5v 5o 6s 6s 6s 6s 6s 6v - 7v	high	Heads its own clause.
+A	027	621	31:10	ἐλπίζοντα	fix	1p 1s 1s 1s 1s 2o - 3v 3adv 3adv 2s 2v	high	Heads its own clause.
+A	027	668	33:22	μισοῦντες	fix	1s 1s 1p - 2s 3v 3o 3o 2v	high	Heads its own clause.
+A	027	739	36:20	ἐκλιπόντες	fix	- 1s 1s 1v 2s - 2s 2s 2s 3adv 3adv 3v 3s - 4v 5v 2adv 2adv 2v	high	Heads its own clause.
+B	027	1097	52:3	συνίων	fix	1s 1s 1adv 1adv 1adv 1v 1adv 1adv 1adv 1adv 1adv 2adv 2v - 3v 4v - 5v 5o 5o	high	Heads its own clause.
+B	027	1097	52:3	ἐκζητῶν	fix	1s 1s 1adv 1adv 1adv 1v 1adv 1adv 1adv 1adv 1adv 2adv 2v - 3v 4v - 5v 5o 5o	high	Heads its own clause.
+B	027	1098	52:4	ποιῶν	keep		high	Noun use as subject, whole phrase: one who does good.
+B	027	1568	73:21	τεταπεινωμένος	keep		high	Noun use as subject: the humbled and shamed.
+B	027	1568	73:21	κατῃσχυμμένος	keep		high	Noun use as subject: the humbled and shamed.
+A	027	1900	88:24	μισοῦντας	fix	- 1v 1o 1o 1o 1adv 1adv 1adv - 2o 3v 3o 2v	high	Heads its own clause.
+A	027	2094	100:5	καταλαλοῦντα	fix	1o 2v 2adv 2o 2o 2o 1o 1v	high	Heads its own clause.
+A	027	2571	118:74	φοβούμενοί	fix	1s 2v 2o 1v 1o - 3v - 4adv 4adv 4adv 4adv 4v	high	Heads its own clause.
+A	027	2742	125:5	σπείροντες	fix	1s 2v 2adv 2adv 1adv 1adv 1v	high	Heads its own clause.
+A	027	2896	138:21	μισοῦντάς	fix	1adv 1o 2v 2o 1adv 1v - 3adv 3adv 3adv 3adv 3v	high	Heads its own clause.
+B	027	2950	142:2	ζῶν	keep		high	Attributive with πᾶς.
+A	028	105	3:4	ἀσθενοῦντες	fix	1s 1s 1v - 2s 2v 2o	high	Noun use as subject, as in the same line at 1 Kingdoms 2:5.
+A	028	240	8:13	μηνίσας	fix	1v 2v 2o 3v 3io 3adv 4v 4io 5adv 5v 5o 5adv 5adv 5adv - 6adv 6adv 6adv 7v 6v 6o 6o 6io - 8v 8o 8adv 8adv 8adv 8adv 8adv	high	Heads its own clause.
+B	028	256	9:38	ἡγούμενος	keep		high	Noun: leader.
+A	029	169	6:31	δοὺς	fix	- - 1v 2v 2o - 3o 3o 4v 4s 3v 5v 5o	high	Heads its own clause.
+A	029	250	9:16	λέγουσα	fix	1io - 1io 1v 2v 3o 3o 3adv 3v 3o 3o 3o 3o	high	Heads its own clause.
+B	029	259	10:4a	πεπαιδευμένος	keep		high	Attributive with υἱός.
+A	029	343	12:18	λέγοντες	fix	1vc 2s 3v 2v 2s 4s - 4s 4v	high	Heads its own clause.
+B	029	378	13:20	συμπορευόμενος	fix	1v 1io 2p 2vc 3s - 4v 4io 3v	high	Heads its own clause.
+B	029	474	16:17	ἀγαπῶν	fix	1s 1v 1o 1o 1o 2v 2o 2o 2o 3v - 3o 3o 4v 4o 4o	high	Heads its own clause.
+A	029	583	20:4	ὀνειδιζόμενος	fix	1v 2s 2adv 2v 3adv - 4s 5v 5o 5adv 5adv	high	Heads its own clause.
+A	029	862	26:18	ἰώμενοι	fix	- 1s 2v 1v 1o 1adv 1adv 3s - 4v 4io 4io 3p 3v	high	Heads its own clause.
+A	029	862	26:18	ἀπαντήσας	fix	- 1s 2v 1v 1o 1adv 1adv 3s - 4v 4io 4io 3p 3v	high	Heads its own clause.
+A	029	891	27:14	καταρωμένου	fix	1s - 1v 1o 1adv 1adv 1adv 1adv 1adv 2v 3adv 3v 4v	high	Heads its own clause.
+B	030	100	4:1	παρακαλῶν	keep		high	Noun use as subject: a comforter.
+B	030	100	4:1	παρακαλῶν	keep		high	Noun use as subject: a comforter.
+B	030	141	5:9	ἀγαπῶν	fix	1v 1o 2adv 2v 2o	high	Heads its own clause.
+A	030	177	7:3	ζῶν	fix	1p 2v 2adv 2adv 2adv 1p - 3v 3adv 3adv 3adv - 4s 4p 4p 4p - 5s 6v 5v 5o 5adv 5adv 5adv	high	Heads its own clause.
+B	030	210	7:27	ἁμαρτάνων	keep		high	Noun use as subject: a sinner.
+B	030	223	8:7	γινώσκων	keep		high	Noun use as subject: one who knows.
+A	030	230	8:11	γινομένη	fix	- 1adv 1vc 2v 1s 1adv 3s 3v 3o 3o 2adv 4adv 4adv 4v 4s 4s 4s 4s 4adv 4adv 5adv 5v 5o 5o	high	Heads its own clause.
+A	030	272	9:18	ἁμαρτάνων	fix	1p 1s 1p 1p 1p - 2s 2s 2v 2o 2o	high	Attributive with εἷς.
+A	030	313	12:3	βλέπουσαι	fix	1adv 1adv 2adv - 2v 2s 2s 2s - 3v 3s 3s 3s - 4v 5s 5v - 6v - 7v 7s 8v 8adv 8adv 8adv	high	Heads its own clause.
+A	030	315	12:5	κοπτόμενοι	fix	- 1v 1s 1s - 2v 2s 2s - 3v 3s 3s - 4v 4s 4s 4adv 4adv 4adv 4adv - 5v 5adv 5adv 5s 6v	high	Heads its own clause.
+B	032	273	10:7	ἐξαιρούμενος	keep		high	Articular phrase, ὁ … ἐξαιρούμενος.
+B	032	530	19:25	μέλλων	keep		high	Articular phrase, ὁ … μέλλων.
+A	032	616	22:12	φερομένους	fix	1adv 1adv 1s 2o 2o 2v 1v 3o - 4adv 4v 3v	high	Heads its own clause.
+A	032	623	22:19	ἰδόντες	fix	- 1o 1v 1io 1s 1s 2s - 2v 2o 2o 2o 2adv 3s - 3s 3p 3p 3p 4v 5s 5v 6s - 6v	high	Heads its own clause.
+A	032	882	32:7	λαλῶν	fix	1v - - 2adv 2s 2s 2vc 2p 3v 4adv 4adv - 4adv 4adv 4v 4o	high	Heads its own clause.
+B	032	990	35:15	ἐπισκεπτόμενος	keep		high	Noun use as subject, whole phrase.
+B	032	1120	39:32	ἐλέγχων	keep		high	Noun use as subject, whole phrase: he who reproves God.
+A	033	3	1:2	ἀπιστοῦσιν	fix	- 1v 1io 2adv 2v 2o 3v - 3io 4adv 4v 4o	high	Heads its own clause.
+A	033	8	1:7	συνέχον	fix	- 1s 1s 1v 1o 1o - 2s 3v 3o 3o 2o 2v 2o	high	Heads its own clause.
+A	033	9	1:8	ἐλέγχουσα	fix	1adv 1adv 2v 2o 1s 1adv 1v - - 3v 3o 4v 3s 3s	high	Heads its own clause.
+A	033	66	4:4	βεβηκότα	fix	- - 1adv 1adv 1adv 1adv 1v 2adv 2v 3adv 3adv 3v - 4adv 4adv 4adv 4v	high	Heads its own clause.
+A	033	70	4:10	ζῶν	fix	1p 1p 1p 1v 2v - 3v 3adv 3adv 4v	high	Heads its own clause.
+A	033	180	9:1	ποιήσας	fix	1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 2v 2o 2o 2adv 2adv 2adv - 1adv 1adv 1adv 1v 1o - 3v 3o 3o 3o 4v 3o - 5v 5o 5o 5adv 5adv 5adv 5adv 5adv 5adv 5adv 5adv 6o 6v	high	Heads its own clause.
+A	033	187	9:10	συνπαροῦσά	fix	- 1v 1io 2v - 3v 4p 4p 4vc 4adv 4adv	high	Heads its own clause.
+A	033	225	11:9	κρινόμενοι	fix	- - 1v - 2adv 2adv 2v 3v 4adv 5adv 5adv 5v 4s 4v	high	Heads its own clause.
+A	033	232	11:15	πλανηθέντες	fix	1adv - 1adv 1adv 1o 1o 2adv 2adv 2v 3v 3o 3o - 3o 3o 1v 1io 1o 1o 1o 1adv 1adv - 4v - 5adv 5adv 5s 5v 6adv 6adv 6v	medium	Heads its own clause. ἐν οἷς could also go with ἐθρήσκευον.
+A	033	241	11:25	κληθὲν	fix	1adv - 1v 1adv 1s - 2adv 2s 2v - 3s 4adv 4v 4adv 4adv 3v	high	Heads its own clause.
+A	033	244	12:2	ἀπαλλαγέντες	fix	- 1o 2v 1adv 1adv 1v - 3adv 3adv 3v 4v 5v - 6v 6adv 6adv 7v 7adv 7adv 7adv	high	Heads its own clause.
+A	033	248	12:11	εὐλαβούμενός	fix	- 1v 1o 2adv 2adv 2v 3o 3v	high	Heads its own clause.
+A	033	267	12:27	ἰδόντες	fix	1adv 1adv - 1s 2v 1v 1adv 1adv 3o 3v 3o2 3adv 3adv 4v 5v 6o 6adv 6v 7v 8o 8v 8o2	high	Heads its own clause.
+A	033	269	13:1	ὄντα	fix	1p - - 1s 1s 1adv 2io 2v 2o 2s - 3adv 3adv 3adv 3adv 3adv 3v 4v 4o 5v - 6o 6o 6v 7v 7o 7o	high	Heads its own clause.
+A	033	281	13:13	λαβὼν	fix	1o - 1o 1o 1o 1o 1o 1o 1o 1o - 1adv 2v 3v 4v 4adv 4adv 4adv 4adv - 5adv 5adv 5v 5o 6v 6o 6io 6io - 6io 6io 6io 7v 7o 8v 8adv - 8adv 9v 9o 9o - 10o 10o 10o 10adv 10adv 11v - 12v 12io 12io 12o 12o 12adv 12adv 13v 13o 14v 14adv	high	Heads its own clause.
+A	033	330	15:13	δημιουργῶν	fix	1s - 1adv 1adv 1v - 2v 3adv 3adv 3o 3o - 3o 3v	high	Heads its own clause.
+A	033	343	16:4	τυραννοῦσι	fix	1v - 1io 2s 2s 2v 3v 4io - 4adv 4v 5adv 5s 5s 5s 5v - - - 6io 6s 6v 6s 6s 7adv - 7adv 7v 7s 7adv 7adv 7adv 8v 8s 8s 8s	high	Heads its own clause.
+A	033	352	16:14	ἐξελθὸν	fix	1s - 1v - 1adv 1adv 1adv 2v - 3s 3adv 3v - 4v 4o 5v	high	Heads its own clause.
+A	033	356	16:18	βλέποντες	fix	1adv - - 1v 1s - 2adv 2v 2s 2adv 2adv 3v 2s - 4s 5v 4v - 6adv 6adv 6v	high	Heads its own clause.
+A	033	360	16:21	ὑπηρετῶν	fix	1s - - 1s 1s 1o 1o 1o 1adv 1adv 1v 2o - 2o 3v 2o 2v 4adv 5adv 5s 5v 4v	high	Heads its own clause.
+A	033	378	17:8	νοσούσης	fix	1s - 2v 2o - 2o 3v 3adv 4v 1s 1o 1o 1v	high	Heads its own clause.
+A	033	379	17:10	ἀρνούμενοι	fix	- - - 1s 1o 1s 1v 2adv 2adv - 2adv 2adv 3v 2v 2p - 4o 4adv 4o 4o 5v 6v	high	Heads its own clause.
+A	033	395	18:5	βουλευσαμένους	fix	1v 1s 2o 2o 2o 2v 2o 3adv 3adv 3v 3adv 3adv 4v 5adv 5adv 5o 5o 5v 5o 5o - 6adv 6v 6adv 6adv 6adv	medium	Heads its own clause. αὐτούς could also be the object of ἀπώλεσας.
+A	033	404	18:13	ἀπιστοῦντες	fix	1o - 1v 1adv 1adv 1adv 2adv 2adv 2adv 2adv 2adv 2v 3p 3s 3p 3vc	high	Heads its own clause.
+A	033	405	18:14	μεσαζούσης	fix	1s - 1s 1v 1o 1o - 2s 2adv 2adv 2adv 2v 2o 2o 3s 3s 3s 3s 3adv 3adv 3adv 3adv 3adv 3p 3p 3adv 3adv 3adv 3adv 3v 3adv	high	Heads its own clause.
+A	033	406	18:16	στὰς	fix	1o 1o 1o 1o 1o 1o 2v - 3v 4v 4o 4o 4o	high	Heads its own clause.
+A	033	409	18:19	ἀγνοοῦντες	fix	1s - 1s 2v 2o 1o 1v - 3adv 4v 5adv 5adv 5adv 5v 3v	high	Heads its own clause.
+A	034	228	7:34	πενθούντων	fix	1adv 1v 1adv 1adv - 2adv 2adv 2v	high	Noun use under μετά, like ἀπὸ κλαιόντων before it.
+B	034	526	17:28	ζῶν	keep		high	Noun use as subject, with ὑγιής.
+B	034	592	19:25	διαστρέφων	fix	1v 1s 1s - 2s 2p - 3v 4v 4o 2adv 2v 2o	high	Heads its own clause.
+B	034	593	19:26	πονηρευόμενος	keep		high	Noun use as subject: a wrongdoer.
+B	034	598	20:1	σιωπῶν	keep		high	Noun use as subject: one who is silent.
+B	034	601	20:5	σιωπῶν	keep		high	Noun use as subject: one who is silent.
+B	034	602	20:6	σιωπῶν	keep		high	Noun use as subject: one who is silent.
+B	034	602	20:6	σιωπῶν	keep		high	Noun use as subject: one who is silent.
+B	034	619	20:21	κωλυόμενος	keep		high	Noun use as subject: one kept from sinning.
+B	034	620	20:22	ἀπολλύων	fix	1vc 2v 2o 2o 2o 2adv 2adv - 3adv 3adv 3adv 3v 3o	high	Heads its own clause.
+B	034	621	20:23	ἐπαγγελλόμενος	fix	1vc 2adv 2adv 2v 2io - 3v 3o 3o2 3adv	high	Heads its own clause.
+B	034	679	22:18	κείμενοι	keep		high	Attributive with χάρακες.
+A	034	782	25:18	ἀκούσας	fix	1adv 1adv 1adv 1adv 1adv 1v 1s 1s 1s - 2v 3v 3adv	high	Heads its own clause.
+B	034	802	26:12	διψῶν	keep		high	Attributive with ὁδοιπόρος.
+A	034	813	27:1	ζητῶν	fix	1adv 1adv 1s 1v - 2s 3v 4v 2v 2o	high	Heads its own clause.
+B	034	836	27:22	διανεύων	keep		high	Noun use as subject, whole phrase.
+A	034	845	28:1	διαστηριῶν	fix	1s 2v 2adv 2adv 1v 1o 1o 1o 1o 1o 3v 4v	high	Heads its own clause.
+A	034	849	28:6	ἐχθραίνων	fix	1v 1o 1o - 2v 3v 2o 2o 2o - 4v 4o	high	Heads its own clause.
+A	034	869	28:23	καταλείποντες	fix	1s 2v 2o 1v 1adv 1adv - 3adv 3adv 3v - 4adv 4adv 4v	high	Heads its own clause.
+A	034	1007	33:1	φοβουμένῳ	fix	1io 2v 2o 1adv 1v 1s - 3adv 3adv - 3adv 3v	high	Heads its own clause.
+B	034	1068	34:28	οἰκοδομῶν	keep		high	Noun use, εἷς with each participle.
+B	034	1068	34:28	καθαιρῶν	keep		high	Noun use, εἷς with each participle.
+B	034	1117	36:30	πλανώμενος	fix	- 1adv 1adv 1vc 1s 2v 3v	medium	Heads its own clause. Could also be the subject: the wanderer.
+B	034	1125	37:7	συμβουλεύων	fix	1s 1s 1v 1o - 2vc 3v 3adv 3adv	high	Heads its own clause.
+B	034	1134	37:20	σοφιζόμενος	keep		high	Noun use as subject: the clever talker.
+A	035	230	12:4	φοβουμένων	fix	1v 1s 1s 1adv 1adv 1o 1o 1adv 1adv - 2v 2s 2s 2adv 3v 3o 2adv 2adv 2adv 4s 4s 4v 4adv 4adv	high	Heads its own clause.
+A	036	8	1:6	ἀντιτασσόμενος	fix	- 1v 1io 2v 2o 2o 2o 2o 2o - 3adv 3adv 3v 3adv 4v 4o 4o 4o - - 5v 6v 6o	high	Heads its own clause.
+B	036	60	4:15	Ὤν	keep		high	Ὤν is the place name On, not a participle; its parsing is wrong.
+B	036	76	5:8	Ὤν	keep		high	Ὤν is the place name On, not a participle; its parsing is wrong.
+A	036	157	9:4	ἔσθοντες	fix	1s 1s 1s - 1p 1p 1adv 2s 2s 3v 3o 2v - 4s 4s 4s 4adv 4adv 4adv 4adv 4v 4adv 4adv 4adv 4adv	high	Heads its own clause.
+B	036	259	13:4	σώζων	keep		high	Noun use as subject: a saviour.
+B	037	5	1:5	Ὤν	keep		high	Ὤν is the place name On, not a participle; its parsing is wrong.
+A	037	22	2:8	δεσμεύοντες	fix	- 1o 1o 1o 1v 1adv 2o 2v 3v 3o 3o - 4o 4o 4o 4v 4adv 4adv 4adv 4adv 4adv 4adv	high	Heads its own clause.
+A	037	28	2:12	λέγοντες	fix	- 1v 2o 2v 1o - 3io 3io 3v 4v 5adv 5adv 5v	high	Heads its own clause.
+A	037	68	5:5	αἰχμαλωτευομένη	fix	- 1adv 1v 1o - 2adv 2adv 2adv 2v - 3adv 3adv 3adv 3adv 3adv 3adv 3v - 4s 5v 4v - 6s 6vc - 7adv 7vc	high	Heads its own clause.
+B	038	115	7:2	κατορθῶν	keep		high	Noun use as subject: an upright one.
+A	042	34	2:9	φεύγοντες	fix	- 1s - 2p 2p 2s 2s 2s - 3s 4v 3adv 3v - 5adv 5vc 5s 5v	medium	Heads its own clause. Could also be the predicate of αὐτοί.
+A	043	31	2:2	ἀναγινώσκων	fix	- 1v 1adv 1adv 1s - 2v 3v 3o - 4adv 4adv 4adv 5adv 5v 5s 6v 6o	high	Heads its own clause.
+A	043	33	2:3	ἐρχόμενος	fix	- 1v 2v 2o - 3v 4v - 5adv 5adv 5v	high	Heads its own clause.
+A	043	43	2:7	δάκνοντες	fix	- 1adv 1v 2v 2o - 3v 3s 3s 3s - 4vc 4p 4p 4io	medium	Heads its own clause. Could also be the subject: the biters.
+A	043	56	2:17	κατοικούντων	fix	- 1s 1s 1s 1v 1o - 2s 2s 2v 2o 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 3v 3o	high	Heads its own clause.
+A	043	58	2:18	πλάσας	fix	1v 1o 1o 1o 1o - 2v 2s 3v 2adv 2adv 2adv 2adv 4adv 4v 4o 4o	high	Heads its own clause.
+A	043	82	3:9	ἐντείνων	fix	1v 2v 2o 2o 2adv 2adv 3v 3s	high	Heads its own clause.
+A	044	40	3:1	διαπορευόμενος	fix	1s 1s 2v 2adv 2adv 1v - 3v 3o 3o 3o	high	Heads its own clause.
+B	045	25	2:13	μεμιαμμένος	keep		high	Noun use as subject: one defiled.
+A	046	131	8:21	κατοικοῦντες	fix	1o 1v 1s 1s 2adv 2v 2s 2s 2s 3v 3o 3o - 4v 5v 5o 5o 4adv 4adv 4adv 6v 7v 8v 8adv 8adv 8adv - 9v 9o 9o 9o 9o	high	Heads its own clause.
+A	046	206	12:3	ἐμπαίζων	fix	1s 2s 2v 2o 3v 4v - 5v 5adv 5adv 5s 5s 5s 5s 5s	high	Heads its own clause.
+A	047	65	2:17	ποιῶν	fix	1adv 1adv 2v 2s 3s 4v 4o 3p 3adv 3adv - 3adv 3adv 3s 3v	high	Heads its own clause.
+A	048	155	6:9	βλέποντες	fix	- 1v 2v - 3v 3io 3io 3io 4adv 4v - 5adv 5adv 5v - 6v 7v - 8adv 8adv 8v	high	Heads its own clause.
+A	048	199	8:9	ἰσχυκότες	fix	1v 1adv - 2v 3v 3adv 3adv 3adv 3adv 3adv 4v 5v	high	Heads its own clause.
+A	048	217	8:22	ὢν	fix	- 1adv 1s 1s 1s 1s 1s 1s 1s 1s 1s - 2adv 2v - 3adv 3v 3s 4p 4p 4vc 3adv 3adv	high	Heads its own clause.
+B	048	222	9:4	κείμενος	keep		high	Articular attributive with ζυγός.
+B	048	242	9:20	ἔσθων	fix	1s 1o 1o 1o 1adv 1v - 2v 2adv 2adv 2adv - 3v - 4v 4adv 4adv 4adv - 5adv 5adv 5v 5s 6v 6o 6o 6o 6o 6o	high	Heads its own clause.
+A	048	259	10:12	ποιῶν	fix	- 1v - 2v 2s 3o 3v 3adv 3adv 3adv 3adv - 3adv 4v 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv - 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv	high	Heads its own clause.
+A	048	263	10:15	κόπτοντος	fix	1adv 1v 1s 1adv 1adv 2v 2adv 2adv	high	Heads its own clause.
+A	048	264	10:15	ἕλκοντος	fix	- 1v 1s 1adv 1adv 2v 2o	high	Heads its own clause.
+B	048	355	14:12	ἀνατέλλων	keep		high	Articular attributive with ἑωσφόρος.
+A	048	498	21:6	Βαδίσας	fix	1v 2adv 2adv 2v 2o - 3adv 3v 3adv 3adv 3s 4v 5adv 5v 5o - 6o 6adv 6v 7v	high	Heads its own clause.
+B	048	557	23:16	ἐπιλελησμένη	keep		high	Attributive in the vocative πόλις πόρνη.
+B	048	575	24:12	ἐγκαταλελιμμένοι	keep		high	Attributive with οἶκοι.
+B	048	587	24:20	κραιπαλῶν	keep		high	Under the article of ὁ μεθύων.
+B	048	613	26:2	φυλάσσων	fix	1v 1o 2v 2s 3v 3o - 4v 4o 5v 5o - 6v 6o	high	Heads its own clause.
+B	048	613	26:2	φυλάσσων	fix	1v 1o 2v 2s 3v 3o - 4v 4o 5v 5o - 6v 6o	high	Heads its own clause.
+B	048	613	26:3	ἀντιλαμβανόμενος	fix	1v 1o 2v 2s 3v 3o - 4v 4o 5v 5o - 6v 6o	high	Heads its own clause.
+B	048	613	26:3	φυλάσσων	fix	1v 1o 2v 2s 3v 3o - 4v 4o 5v 5o - 6v 6o	high	Heads its own clause.
+B	048	653	27:8	μαχόμενος	fix	1v - 2v 3v 3o	high	Heads its own clause.
+B	048	653	27:8	ὀνειδίζων	fix	1v - 2v 3v 3o	high	Heads its own clause.
+B	048	734	29:24	πλανώμενοι	fix	- 1v 2v 2adv 2adv 1o 3s - 3s 3v 4v - 5s 5s 5s 5s 5v 6v 6o	high	Heads its own clause.
+A	048	744	30:8	καθίσας	fix	1adv - 2v 1v 1adv 1adv 1o - 1adv 1adv - 3vc 3p 3p 3s 3adv - 3adv 3adv 3adv 3adv	high	Heads its own clause.
+B	048	768	30:27	καιόμενος	keep		high	Attributive with θυμός.
+B	048	789	31:9	φεύγων	keep		high	Articular subject, ὁ δέ φεύγων.
+B	048	792	32:2	φερόμενος	keep		high	Attributive with ποταμός.
+B	048	805	32:14	ἐγκαταλελιμμένοι	keep		high	Attributive with οἶκοι.
+B	048	1148	43:11	σώζων	keep		high	Noun use as subject: a saviour.
+B	048	1150	43:13	ἐξαιρούμενος	keep		high	Articular phrase, ὁ … ἐξαιρούμενος.
+B	048	1275	48:1	μιμνησκόμενοι	keep		high	Part of the long vocative that opens with οἱ κεκλημένοι.
+B	048	1702	65:20	ἀποθνήσκων	keep		high	Articular subject, ὁ δὲ ἀποθνήσκων.
+B	049	160	5:1	ποιῶν	fix	1v 1adv 1adv 1adv 1adv - 2v - 3v - 4v 4adv 4adv 4adv 4adv - 5v - 6v 7v 7o - 8v 8o - 9p 9vc 9io 10v 10s	high	Heads its own clause.
+B	049	160	5:1	ζητῶν	fix	1v 1adv 1adv 1adv 1adv - 2v - 3v - 4v 4adv 4adv 4adv 4adv - 5v - 6v 7v 7o - 8v 8o - 9p 9vc 9io 10v 10s	high	Heads its own clause.
+A	049	255	7:5	διορθοῦντες	fix	- - 1v 2v 2o 2o 2o 2o 2o 2o 2o - 3v 4v 4o 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv - 5o 5o 5o 5o 5o 5adv 5v - 6o 6o 6adv 6v 6adv 6adv 6adv 6adv - 7adv 7adv 7adv 7adv 7v 7adv 7adv 7io	high	Heads its own clause.
+A	049	255	7:5	ποιοῦντες	fix	- - 1v 2v 2o 2o 2o 2o 2o 2o 2o - 3v 4v 4o 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv - 5o 5o 5o 5o 5o 5adv 5v - 6o 6o 6adv 6v 6adv 6adv 6adv 6adv - 7adv 7adv 7adv 7adv 7v 7adv 7adv 7io	high	Heads its own clause.
+B	049	289	8:6	μετανοῶν	fix	1adv 1adv 1v 2adv 2v 2s 3v 3adv 3adv 3adv 3adv 4v 5o 5v 6v 6s 6s 6adv 6adv 6adv 6adv - 7adv 7adv 7adv 7adv 7adv	high	Heads its own clause.
+B	049	355	10:15	ἐνπεπαιγμένα	keep		high	Attributive with ἔργα.
+A	049	667	22:4	ποιοῦντες	fix	- - 1v 2v 2o 2o 2o - 3v 3adv 3adv 3adv 3adv 3adv 3adv 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s 3s	high	Heads its own clause.
+B	049	667	22:4	καθήμενοι	keep		high	Noun phrase as subject: kings who sit on the throne.
+A	049	728	23:27	λογιζομένων	fix	- 1adv 1v 1adv 1adv 1adv 1adv 1adv 1adv 1o 2adv 2adv 2v 2s 2o 2o 2o 2o 1adv 3v 4adv 4v 4o 4o 4o 5adv 5adv 5adv 5adv 5o 5v 5s 5io 5io 5io - 6v 6s 6s 6s 6o 6o 6o 6adv 6adv 6adv	high	Heads its own clause.
+A	049	740	23:38	λέγων	fix	1adv 1adv 1adv 1v 1s 1s 1s 1s - - 2v 2o 2o 2o 2o 2o - 3v 3adv 3adv 4v 5adv 5v 5o 5o	high	Heads its own clause.
+B	049	847	27:29	ἀνασωζόμενος	keep		high	Noun use as subject: one who escapes.
+B	049	913	28:31	διώκων	keep		high	Noun use as subject: a runner.
+B	049	980	30:1	παραλημψόμενος	keep		high	Noun use as subject: an heir.
+B	049	1030	31:18	καθημένη	keep		medium	Vocative: you who sit there. Could also be circumstantial.
+B	049	1033	31:19	καθημένη	keep		high	Vocative: you who sit in Aroer.
+A	049	1110	34:10	λέγων	fix	- 1adv 1adv 1adv 1adv 1v 1adv 1adv 1adv 1adv 1adv 2v 3v 3o 3o 3o - 4v 4io 4io 4io	high	Heads its own clause.
+A	049	1113	34:13	λεγόντων	fix	1io - 1io 1io 1io 1io - 1io 1io 1v 2v 3adv 3v 3s 4adv 4v 4o 4o 4o 4o 4o 5v 5io 6v 7adv 7s 7s 7s 7v 7adv 7adv - 8adv 8s 8v 8io	high	Heads its own clause.
+A	049	1149	36:31	λέγων	fix	- 1v 1s 1s 1adv 1adv 2v 3v 3adv 3adv 3adv 4v 5adv 5v 5s 5adv 5adv 5adv 5adv - 6v 6io 6s - 7s 7adv 7v 7o - 8v 8v 8o 8adv 8adv 9adv 9adv 9adv 9v 9s 10adv 10s 10v 10adv 10adv 10adv 10adv 10adv 10adv 10adv - 11adv 11v 11s 11s 11adv 11adv 11adv 12adv 12v 12o 12o 13o 13s 13v 13io	high	Heads its own clause.
+A	049	1357	45:3	Παραδιδομένη	fix	- 1adv 1v 1s 2v 3v 3s 3s 3s 3adv 3adv 3adv 3adv 3adv - 4v 4o	high	Heads its own clause.
+B	049	1445	49:17	σωζόμενος	keep		high	Attributive with οὐθείς.
+B	049	1468	51:14	σεσωσμένος	keep		high	Attributive with οὐθείς.
+A	051	34	1:12	παραπορευόμενοι	fix	1s 1s 1s 1s 2v 2adv 1v - 3v - 4vc 4s 4p 4p 4p 4p 5s 5v	high	Heads its own clause.
+B	051	128	2:22	ἀνασωζόμενος	keep		high	Noun use as subject: a survivor.
+B	051	128	2:22	καταλελειμμένος	keep		high	Noun use as subject: a survivor.
+A	052	30	27	ταριχεύουσαι	fix	1adv - - 1s 1s 2adv 2adv 2v - 3io - 3io 3adv 3v	high	Heads its own clause.
+A	052	31	28	ἀποκαθημένη	fix	1o 1o 1o 2s - 2s 2v	high	Noun use as subject, beside λεχώς.
+B	053	36	2:5	παραπικραίνων	fix	- 1adv 1v - 2v - 3p 3p 3vc - 4v - 5p 5vc 5s 5adv 5adv 5adv	high	Attributive with the predicate οἶκος: a rebellious house.
+B	053	39	2:6	παραπικραίνων	fix	1o 1o 1o 1adv 1v - 2adv 2adv 2adv 2adv 2v - 3p 3p 3vc	high	Attributive with the predicate οἶκος: a rebellious house.
+B	053	40	2:7	παραπικραίνων	fix	- 1v 1o 1o 1o 1adv 1adv - 2adv 2v - 3v - 4p 4p 4vc	high	Attributive with the predicate οἶκος: a rebellious house.
+A	053	49	3:6	ὄντας	fix	- 1v 1adv 1adv 1adv 1adv 2v - 3v 3adv 3adv 3adv 3adv 3adv - 4v 4o 4o 4o 4adv 4adv - 5adv 5adv 5adv 5adv 5s 5v 5adv 5adv 5adv 5adv 5adv - 5adv 5adv 5adv 5adv - 5adv - 6p 6p 6p 6vc 7o 7adv 7v 7o 7o	high	Heads its own clause.
+B	053	71	3:26	παραπικραίνων	fix	- 1o 1o 1o 1v - 2v - 3adv 3vc 3io 3p 3p 3p - 4p 4p 4vc	high	Attributive with the predicate οἶκος: a rebellious house.
+B	053	72	3:27	παραπικραίνων	fix	- 1adv 1adv 2v 2s 2adv 2adv 1v 1o 1o 1o - 3v 3adv 3adv 4o 4v 4s 5s 5s 5v - 6s 6s 6v - 7p 7p 7vc	high	Attributive with the predicate οἶκος: a rebellious house.
+A	053	258	12:7	κεκρυμμένος	fix	- 1v 1adv 1adv 1adv 2o 2v 2io - 3o 3v 3o 3adv - 3adv 4v 4io 4o 4o - 5v 6v	high	Heads its own clause.
+A	053	402	17:4	τετειχισμένην	fix	1v - 2v 2o 2adv 2adv 2adv 3adv 3adv 3adv 3v 3o	high	Attributive with πόλιν.
+A	053	437	18:6	οὖσαν	fix	1s - 1s 2s 2vc 2p 1s 3v 3o 3adv 3adv 3adv 1adv 1v - 4o 4o 4o 4adv 4adv 4v 4adv 4adv 4adv 4adv 4adv - 5o 5o 5o 5o 5o 5adv 5adv 5v - 6adv 6adv 7p 7p 7vc 6adv 6v - 8o 8adv 8adv 8v 9o 9v 10v - 11o 11adv 11v 12o 12o 12o 12io 12io 12v - 13o 13v	high	Heads its own clause.
+A	053	650	23:40	ἐρχομένοις	fix	- - 1adv 1v 1adv 1adv 1adv 1adv 1adv - - 2io 2io 2io 3v 3adv 4io 4o 4v 4adv 4adv - 5adv 5adv 5v 5s 5adv 6v - 7v 7o 7o 7o - 8v 8adv - 9v 9adv 9adv 9adv - 10s 10v 10adv 10adv 10adv	high	Heads its own clause.
+B	053	745	27:19	εἰργασμένος	keep		high	Attributive with σίδηρος.
+A	053	885	32:30	καταβαίνοντες	fix	1p 1s 1s 1s 1s 1s 1s 1s 2s 3v 2p 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2adv 2v 2p 2adv 2adv 2adv - 4v 4o 4o 4o 4adv 4adv 4adv 4adv 4adv	high	Heads its own clause.
+A	053	892	33:6	ἐλθοῦσα	fix	- 1s 1s - 2v 2o 2o 3v - 4adv 4v 4adv 4adv - 5s 5s 5adv 5v - 6v 7s 7s 7v 7adv 7adv 7o	high	Heads its own clause.
+B	053	1004	36:35	ἠφανισμέναι	keep		high	Under the article of αἱ ἔρημοι.
+B	053	1004	36:35	κατεσκαμμέναι	keep		high	Under the article of αἱ ἔρημοι.
+A	054	16	1:23	πράξασαν	fix	1p - 2s 2adv 3v 2v 2adv 2adv 2adv 2adv - 4v 4adv 4adv	high	Heads its own clause.
+A	054	25	1:34	ἀναστάντες	fix	1v - 2s 2s - 2s 2v 2o 2o 2o 2adv 2adv 2adv 2adv	high	Heads its own clause.
+A	054	60	1:60	ἐξαγαγόντες	fix	- 1v 1o - 2v 3v 3adv 3adv	high	Heads its own clause.
+A	055	68	1:57	φοβούμεναι	fix	1adv 1v 1io 1io - 2s 3v 2v 2io	high	Heads its own clause.
+A	056	92	3:6	πεσὼν	fix	- 1s 2s 2adv 2adv 3v 2v 2o 2adv 2adv 1v 1o 1adv 1adv 1adv 1adv 1adv 1adv 1adv	high	Heads its own clause.
+A	056	96	3:10	πεσὼν	fix	1s 1adv 1v - 2v - 3s 3s 3s 3adv 3v 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 4v 5v 5o 5o 5o 5o - 6s 6adv 6adv 7v 6v 8v 8adv 8adv 8adv 8adv 8adv 8adv 8adv	high	Heads its own clause.
+A	056	96	3:11	πεσὼν	fix	1s 1adv 1v - 2v - 3s 3s 3s 3adv 3v 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o 4v 5v 5o 5o 5o 5o - 6s 6adv 6adv 7v 6v 8v 8adv 8adv 8adv 8adv 8adv 8adv 8adv	high	Heads its own clause.
+A	056	103	3:15	πεσόντες	fix	- 1adv - - 1v 1adv 1adv 2adv 2v 2o 2o 2o 2o 2o 2o 2o 2o 2o 2o 2o 2o 2o 2o 2o 2o 3v 4v 4o 4o 4o 4o 5o 5v	high	Heads its own clause.
+A	056	106	3:16	ἀποκριθέντες	fix	1v - 2s 2s 2s 2v 2io 2io 2io 2adv 3adv 3o 3v 3s 3adv 3adv 3adv 3adv 4v 4io 5vc - 5s 5adv 5adv 5p 5p 5p 6o 6v 7s 7vc 7p 8v 8o 8adv 8adv 8adv 8adv 8adv 8adv 8adv	high	Heads its own clause.
+A	056	111	3:22	προχειρισθέντες	fix	- 1s 1s 1s 1s 1v - 2s 2s 2v 2adv 2adv 2adv 2adv - 3s 3s 3s 4v 5v 5o - 6v 6o 6o 3v 3adv 3adv	high	Heads its own clause.
+A	056	111	3:22	συμποδίσαντες	fix	- 1s 1s 1s 1s 1v - 2s 2s 2v 2adv 2adv 2adv 2adv - 3s 3s 3s 4v 5v 5o - 6v 6o 6o 3v 3adv 3adv	high	Heads its own clause.
+A	056	111	3:22	προσαγαγόντες	fix	- 1s 1s 1s 1s 1v - 2s 2s 2v 2adv 2adv 2adv 2adv - 3s 3s 3s 4v 5v 5o - 6v 6o 6o 3v 3adv 3adv	high	Heads its own clause.
+A	056	114	3:25	στὰς	fix	1v - 2s 2v 2adv - 3v 3o 3o 3o 4v 4o 4o 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv 5v 5s 5s 5adv 5adv 5adv 5adv	high	Heads its own clause.
+B	056	127	3:38	ἡγούμενος	keep		high	Noun: leader.
+A	056	139	3:51	Ἀναλαβόντες	fix	1v - 2s 2s 2adv 2adv 2adv 2adv 2v - 3v - 4v - 5v 5o 5o 5adv 5adv 5adv 6v 7p 7vc 7adv 7s 7s 7s 7s 7s - 7p - 7p 7adv 7adv 7adv	high	Heads its own clause.
+B	056	143	3:55	καθήμενος	fix	1p 1vc 1s 1s 1o 2v 2adv 2adv - 1p - 1p 1adv 1adv 1adv	high	Heads its own clause.
+A	056	213	3:91	ἑστὼς	fix	- 1v 1adv 1adv 2v 2s 2s 3v 3o - 4v 5v 5o 5p	high	Heads its own clause.
+A	056	214	3:91	σπεύσας	fix	1adv 1s 1s 1s 1v - 2v 3v - 4v 4io 4io 4io 5adv 5o 5o 5v 5adv 5adv 5adv 5adv 5o	high	Heads its own clause.
+A	056	217	3:93	προσελθὼν	fix	- 1v 2s 2s 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 2v 2o 2adv 2adv 2o 2o	high	Heads its own clause.
+A	056	252	4:19	ὄντας	fix	1s 1adv 1v 1adv 1adv 1adv 1adv 1adv 2v 2adv 2adv 2adv 2adv 2adv 3v 3s 3s 3s 3adv - 3adv 4adv 4adv 4adv 4adv - 4o 4o 4o	high	Heads its own clause.
+A	056	278	4:30c	λέγων	fix	- 1v 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv 1adv - 2adv 2s 2s 2v 2o 2adv 2adv 2adv 3v 4adv 4v 4adv 4adv 4adv 4adv 5adv 5adv - 5v 5o 5adv 5adv	high	Heads its own clause.
+A	056	285	4:34a	λαλοῦντές	fix	- 1s 1v 1adv 1adv 1adv 1adv 1adv - 2s 2adv 2v 3v 3o 4o 4v 4adv	high	Heads its own clause.
+A	056	296	4:34c	γενηθέντων	fix	- 1v 1o 1adv 1adv 1adv 2v 2io 2adv 2adv 2adv 2adv 1io 1io 1io 1io 3v 3adv 3adv 3adv 3adv	high	Heads its own clause.
+A	056	299	4:34c	ἐνυψούμενος	fix	1adv 1adv 1adv 1adv 1s 2v 2adv 2adv 2adv - 3v 1v 4o 4o 4o 4o 4o 4o 4o - 4o 4adv 4adv 4adv 4adv - 4io 4io 4io 4io 4adv 4v 4o	high	Heads its own clause.
+A	056	299	4:34c	καυχώμενος	fix	1adv 1adv 1adv 1adv 1s 2v 2adv 2adv 2adv - 3v 1v 4o 4o 4o 4o 4o 4o 4o - 4o 4adv 4adv 4adv 4adv - 4io 4io 4io 4io 4adv 4v 4o	high	Heads its own clause.
+A	056	316	5:13	ἀποκριθεὶς	fix	1adv 1s 1v 1adv 1adv 1adv - 2v 3s 3s 3v 3io 4adv 4adv 4v 4io 5v 5o 5o 5o 5o	high	Heads its own clause.
+A	056	337	6:11	εὐχόμενον	fix	- 1s 1v 1o 1o - 2v 2o 3v 3adv 3adv 3adv 3adv 3adv 3adv	high	Heads its own clause.
+A	056	351	6:19	πορευθεὶς	fix	- 1s 1s 1s 1v 1adv - 2v 2adv 2adv 2o 2o - 3v 4v 4adv 4adv 4adv 4adv 4adv 4adv 4adv	high	Heads its own clause.
+A	056	377	7:9	ἔχων	fix	1v - - 2s 2v - 3s 3s 3v 4v 4o 4adv 4adv - 5s 5s 5s 5s 5s 5adv 5p 5p 5p	high	Heads its own clause.
+A	056	391	7:16	ἀποκριθεὶς	fix	1v - 2v 2io - 3o 3o 3o 3o 3v 3io 4s 4s 4s 4s 4s 4vc 4p 4p 5s 5v 5adv 5adv 5adv	high	Heads its own clause.
+A	056	405	8:3	ἀναβλέψας	fix	1v 2v 2o 2o 2o 2o 2adv 2adv 2adv - 3v 3o 3o 3o 3o 3p	high	Heads its own clause.
+A	056	430	8:16	ἀναβοήσας	fix	- 1v 2v 2s 2s 3adv 3adv 3adv 3adv 3s 3s	high	Heads its own clause.
+B	056	431	8:17	ἐχόμενός	fix	- 1v - 2v 3v 3o 3o 3o	high	Heads its own clause.
+A	056	439	8:23	διανοούμενος	fix	- 1adv 1adv 1adv 1adv 1adv 1v 1s 1s 1s 2v 2s 2p 2adv 3v 3o	high	Heads its own clause.
+A	056	445	8:27	ἀναστὰς	fix	- 1v 2v 2adv 2o - 3v 3adv 3adv 3adv - 4s 4v 4s 4s	high	Heads its own clause.
+A	056	472	9:20	προσευχόμενος	fix	- 1s 1v 2v - 3v 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o - 4v 4adv 4adv 4adv 4adv 4adv 4adv 4adv - 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv	high	Heads its own clause.
+A	056	472	9:20	ἐξομολογούμενος	fix	- 1s 1v 2v - 3v 3o 3o 3o 3o 3o 3o 3o 3o 3o 3o - 4v 4adv 4adv 4adv 4adv 4adv 4adv 4adv - 4adv 4adv 4adv 4adv 4adv 4adv 4adv 4adv	high	Heads its own clause.
+B	056	473	9:21	φερόμενος	fix	- 1adv 1v 1s 1adv 1adv 1adv 1adv - 2adv 2s 2s 3o 3v 3adv 3adv 3adv 3adv 3o 3o 3o 4adv 4v 2v 2io 2adv 2adv 2adv 2adv	high	Heads its own clause.
+B	056	489	10:5	ἐνδεδυμένος	fix	- 1v 1o 1o 1o - 2v - 2adv 2s 2s 3v 3o - 4o 4o 4v 4adv - 5adv 5adv 5adv 5s	high	Heads its own clause.
+B	056	489	10:5	περιεζωσμένος	fix	- 1v 1o 1o 1o - 2v - 2adv 2s 2s 3v 3o - 4o 4o 4v 4adv - 5adv 5adv 5adv 5s	high	Heads its own clause.
+A	056	497	10:11	τρέμων	fix	- 1adv 1adv 1v 1s 1adv 1adv 1o 1o 1o 2v 3v	high	Heads its own clause.
+B	056	575	11:42	διασωζόμενος	keep		high	Noun use as subject: one who escapes.
+B	056	579	11:45	βοηθῶν	fix	- 1v 1s 1s 1s 1s - 2adv 2v 3v 3io	high	Heads its own clause.
+B	057	126	3:38	ἡγούμενος	keep		high	Noun: leader.
+A	058	19	1:11	κερασθεὶς	fix	- 1v 1s 1s 1adv 1adv 1adv 1adv 1adv 1adv - 2s 3v 4v - 5v 5io 5io	high	Heads its own clause.
+A	058	35	1:21	εἰσπορευόμενοι	fix	- 1v 1s 1io 1io 1o 1o 2adv 2adv 2v 3s 3s 3v 3o 4v 4io 4io	high	Heads its own clause.

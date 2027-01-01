@@ -78,7 +78,7 @@ Decisions: `docs/adr/0001-day-one-decisions.md` and its amendments. Sources: `do
 - **Judges 9:35:** the archive.org scan has Γάλα, our file and Wong Γάλααδ, perhaps another printing. Left.
 - **No Greek in Swete, not a loss:** Exodus 4:26, Deuteronomy 23:2, 23:12 and 25:16, Psalms 43:8 and 54:6.
 - **Words the verse does not settle:** Joshua 15:4 Σελμῶναν, 1 Kingdoms 1:1 Ἠλείου, 2 Kingdoms 3:15 Σέλλης, 3 Kingdoms 4:14 Μααναιεῖον, 4 Kingdoms 22:3 Ἐλίου, 1 Esdras 5:20 Χαδιάσαι and 5:53 χάρα, 4 Maccabees 15:4 τα, Job 41:20 σφυρά, Wisdom 17:21 ἐπέτατο.
-- **Syntax:** what `tag_lint.py` still flags is lists, headings, damaged text or defensible. 27 doubtful sentences are marked `unsure` in `docs/review/lxx-syntax-flags-answers.tsv`; 24 articles before a participle can be read two ways.
+- **Syntax:** what `tag_lint.py` still flags is lists, headings, damaged text or defensible. 27 doubtful sentences are marked `unsure` in `docs/review/lxx-syntax-flags-answers.tsv`; 24 articles before a participle can be read two ways. 497 suspect participles were judged one by one: see `docs/review/lxx-participle-tags.tsv`.
 - **Verse map:** doubtful are Greek Exodus 38:9 and 40:6 and 3 Kingdoms 10:23; 3 Kingdoms 2:46a-i has no English by design. Proverbs 17:12 keeps its English.
 - **Machine translation:** 17 verses are `unsure` in `docs/review/lxx-machine-english-answers.tsv`, because the Greek is unclear. The 13 words marked `SCAN?` there have the same spelling in Wong.
 - **Poetry:** Haggai and Ecclesiastes stay prose.
