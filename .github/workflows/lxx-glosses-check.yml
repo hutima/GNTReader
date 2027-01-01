@@ -13,10 +13,11 @@ on:
       - '.github/workflows/lxx-glosses-check.yml'
 permissions:
   contents: read
+# Three jobs side by side, each with its own install: the run takes as long as the slowest.
 jobs:
   checks:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -27,6 +28,17 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test
+
+  lxx-data:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
       - run: node --import tsx --test scripts/generate/lxx-glosses.test.mjs
       - run: node --import tsx --test scripts/generate/lxx-crosswalk.test.mjs
       - run: npm run generate:lxx
@@ -35,6 +47,17 @@ jobs:
       - run: git diff --exit-code -- src/io/lxx-glosses
       - run: npm run generate:lxx-crosswalk
       - run: git diff --exit-code -- src/io/lxxCrosswalkData.json docs/verification/lxx-crosswalk-coverage.json docs/verification/lxx-unlinked-lemmas.json public/wordstudy/greek-lexicon-v1-*.json src/io/greekLexiconRevision.json
+
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
       - run: npm run build
       - name: Prepare pinned corpus mirrors
         run: |
@@ -49,5 +72,8 @@ jobs:
             curl -fLsS --retry 3 "https://raw.githubusercontent.com/Clear-Bible/macula-hebrew/47db250bd55d0d8577f2a94fba114ef16c35b23c/WLC/lowfat/${name}" -o "dist/ot/${name}"
           done
       - run: npm install --no-save --package-lock=false playwright-core@1.51.1
-      - run: npx playwright-core install --with-deps chromium
+      # The runner's own Chrome: downloading a browser once took over five minutes.
+      - run: google-chrome --version
       - run: node docs/verification/lxx-glosses-smoke.mjs
+        env:
+          CHROMIUM_PATH: /usr/bin/google-chrome
