@@ -296,6 +296,75 @@ work	ref	verdict	english	confidence	reason
 028	3:5	keep		medium	The phrase παρῆκαν γῆν can describe leaving the land despite the unexpected image.
 028	3:6	keep		high	
 028	3:7	keep		high	
+028	3:8	keep		high	
+028	3:9	keep		high	
+028	3:10	keep		high	
+028	iva:1	keep		high	
+028	iva:2	fix	And{1}|I put a fence around it,{2,3}|and{4}|they planted{5}|a vine{6}|in{7}|Sorek,{8}|and{9}|I built{10}|a tower{11}|in{12}|the middle{13}|of it,{14}|and{15}|I dug{17}|a wine vat{16}|in{18}|it,{19}|and{20}|I waited{21}|for it to{22}|produce{23}|grapes,{24}|but{26}|it produced{25}|thorns.{27}	high	The printed ἐφύτευσαν is third person plural even though the surrounding verbs are first person singular.
+028	iva:3	fix	And{1}|now,{2}|man{3}|of{4}|Judah{5}|and{6}|you who live{7,8}|in{9}|Jerusalem,{10}|judge{11}|between{12,15,16}|me{13}|and{14}|my vineyard.{17,18,19}	high	The singular ἄνθρωπος addresses one man and ἀνὰ μέσον contributes to “between.”
+028	iva:4	fix	What{1}|more{6}|shall I do{2}|for my vineyard{3,4,5}|that{7}|I have not{8}|done{9}|for it?{10}|Why{11}|did I wait{12}|for it to{13}|produce{14}|grapes,{15}|yet{17}|it produced{16}|thorns?{18}	medium	The interrogative sense of διότι fits the second question and avoids a dangling “because” clause.
+028	iva:5	fix	But{2}|now{1}|I will tell{3}|you{4}|what{5}|I will do{6}|to my vineyard.{7,8,9}|I will take away{10}|its{13}|fence,{11,12}|and{14}|it will be{15}|for{16}|trampling.{17}|And{18}|I will pull down{19}|its{22}|wall,{20,21}|and{23}|it will be{24}|for{25}|trampling.{26}	high	Both occurrences of καταπάτημα refer to trampling.
+028	iva:6	keep		high	
+028	iva:7	keep		high	
+028	iva:8	fix	And{1}|as for those who{2}|join{3}|house{4}|to{5}|house{6}|and{7}|bring one field near{8,11}|to{9}|another,{10}|so that{12}|they may take something away{15}|from their{13}|neighbor,{14}|surely you do not expect to live{16,17}|alone{18}|upon{19}|the earth?{20,21}	high	The Greek opens with “and” rather than a curse and μή signals a question expecting a negative answer.
+028	iva:9	keep		high	
+028	ivb:9	keep		high	
+028	ivb:10	fix	For{2}|the ungodly one{3,4}|has come to an end.{1}|He will never{5,6}|learn{7}|righteousness{8}|upon{9}|the earth,{10,11}|he will never{13,14}|practice{15}|truth.{12}|Let the ungodly one{17,18}|be taken away,{16}|so that{19}|he may not{20}|see{21}|the glory{22,23}|of the Lord.{24}	high	The word “one” belongs with ὁ ἀσεβής rather than the verb πέπαυται.
+028	ivb:11	keep		high	
+028	ivb:12	keep		high	
+028	ivb:13	fix	Lord{1}|our God,{2,3,4}|take possession of{5}|us.{6}|Lord,{7}|besides{8}|you{9}|we know{12}|no other.{10,11}|We name{16}|your name.{13,14,15}	high	The negative οὐκ supplies “no” in “no other.”
+028	ivb:14	keep		high	
+028	ivb:15	keep		high	
+028	ivb:16	keep		medium	SCAN? The article and sense suggest παιδεία for παιδία.
+028	ivb:17	fix	And{1}|as{2}|a woman in labor{3,4}|draws near{5}|to{6}|giving birth{7}|and{8}|cries out{13}|in{9}|her{12}|birth pangs,{10,11}|so{14}|we were{15}|in the eyes of your beloved.{16,17,18}	medium	The phrase “we became to your beloved” leaves the comparison unintelligible in English.
+028	ivb:18	keep		high	
+028	ivb:19	keep		high	
+028	ivb:20	keep		high	
+028	5:3	keep		high	
+028	5:4	keep		high	
+028	5:5	keep		high	
+028	5:6	keep		medium	The adjective ἐσχάτη can describe the abyss despite its distance from the noun.
+028	5:7	keep		high	
+028	5:8	keep		high	
+028	5:9	keep		high	
+028	5:10	keep		high	
+028	6:1	keep		high	
+028	6:2	keep		high	
+028	6:3	keep		high	
+028	6:4	keep		medium	The unusual language about love of strength reflects the Greek genitive.
+028	6:5	keep		high	
+028	6:6	keep		medium	SCAN? The phrase about eternal journeys suggests πορείας for πορίας.
+028	6:7	keep		high	
+028	6:8	fix	Surely you were not angry{1,4}|with{2}|the rivers,{3}|Lord?{5}|Surely your anger was not{6,9,10,11}|against{7}|the rivers,{8}|or{12}|your{17}|rushing assault{15,16}|against{13}|the sea?{14}|For{18}|you will mount{19}|upon{20}|your{23}|horses,{21,22}|and{24}|your{27}|riding{25,26}|is salvation.{28}	high	The repeated μή makes both questions expect a negative reply.
+028	6:9	keep		high	
+028	6:10	fix	Peoples{5}|will see{1}|you{2}|and{3}|be in anguish.{4}|As he scattered{6}|the waters{7}|on his{9}|journey,{8}|the deep{11,12}|gave forth{10}|its{14}|voice,{13}|the height{15}|of its{17}|appearance{16}|was raised up.{18}	medium	SCAN? The form πορίας may stand for πορείας, and αὐτοῦ means “his.”
+028	6:11	fix	The sun{1,2}|and{3}|the moon{4,5}|stood still{6}|in{7}|the moon’s{10}|appointed place.{8,9}|Your{14}|arrows{13}|will go{15}|as{11}|light,{12}|as{16}|the brightness{17}|of the lightning{18}|of your weapons.{19,20}	medium	The feminine singular αὐτῆς points to the moon rather than to both heavenly bodies.
+028	6:12	keep		high	
+028	6:13	keep		high	
+028	6:14	keep		medium	The strange image of opening bridles follows χαλινοὺς in the text.
+028	6:15	fix	And{1}|you drove{2}|your{7}|horses{5,6}|into{3}|the sea,{4}|churning up{8}|many{10}|waters.{9}	high	The causative verb ἐπεβίβασας conveys driving the horses and σου means only “your.”
+028	6:16	keep		high	
+028	6:17	keep		medium	The unexpected reference to atonement is explicit in ἐξιλάσεως.
+028	6:18	keep		high	
+028	6:19	fix	The Lord{1}|my God{2,3,4}|is my strength,{5,6}|and{7}|he will set{8}|my feet{9,10,11}|for{12}|completion.{13}|He makes me go up{17,18}|upon{14}|the high places,{15,16}|that I may conquer{19,20}|by{21}|his{24}|song.”{22,23}	high	The first μου identifies the Lord as “my God.”
+028	7:10	keep		high	
+028	7:11	keep		high	
+028	7:12	keep		high	
+028	7:13	keep		high	
+028	7:14	keep		high	
+028	7:16	fix	For{5}|you were told{6,7}|about{3}|this{4}|too,{2}|Lord,{1}|and{8}|you revived{9}|my{10}|breath,{11,12}|and{13}|being comforted{14}|I came to life.{15}	high	The connective γάρ was linked to “it was” instead of expressing the reason.
+028	7:17	keep		high	
+028	7:18	keep		high	
+028	7:19	keep		high	
+028	7:20	keep		high	
+028	8:1	fix	“Lord{1}|Almighty,{2}|heavenly{3}|God{4,5}|of our fathers,{6,7,8}|of Abraham{9,10}|and{11}|Isaac{12}|and{13}|Jacob{14}|and{15}|of their{16,18}|righteous{19,20}|offspring,{17}	high	The possessive “their” must be linked to αὐτῶν.
+028	8:2	keep		high	
+028	8:3	fix	who{1}|shackled{2}|the sea{3,4}|by the word{5,6}|of your command,{7,8,9}|who{10}|shut{11}|the abyss{12,13}|and{14}|sealed it{15}|with your{16,21}|fearsome{17}|and{18}|glorious{19}|name,{20}	high	The possessive “your” belongs with σου.
+028	8:4	keep		high	
+028	8:5	keep		high	
+028	8:6	keep		high	
+028	8:7	keep		high	
+028	8:8	keep		high	
 028	8:9	keep		high	
 028	8:10	fix	I am bent down{1}|by a heavy{2}|chain{3}|of iron,{4}|so that{5,6}|I{8}|lift my head{7}|because of{9}|my sins,{10,11}|and{12}|there is{14}|no{13}|relief{16}|for me,{15}|because{17}|I provoked{18}|your wrath{19,20,21}|and{22}|did{27}|what is evil{23,24}|before you,{25,26}|setting up{28}|abominations{29}|and{30}|multiplying{31}|offenses.{32}	low	The verb ἀνανεῦσαί suggests raising the head despite the preceding reference to bending down.
 028	8:11	keep		high	
