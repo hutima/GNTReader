@@ -33,4 +33,39 @@ describe('lowfat syntax read', () => {
     // At least one clause groups multiple words.
     expect([...counts.values()].some((n) => n > 1)).toBe(true);
   });
+
+  const read = (body: string) =>
+    greekXmlToChapters(
+      `<book><chapter><sentence>${body}</sentence></chapter></book>`,
+      { sourceId: 'test', book: bookInfo('gnt', 4)! },
+    ).flatMap((c) => c.verses.flatMap((v) => v.tokens));
+  const w = (n: number, text: string, attrs = '') =>
+    `<w ref="JHN 1:1!${n}" xml:id="n${n}" ${attrs}>${text}</w>`;
+  const ptcp = (c = 'nominative') => `class="verb" mood="participle" case="${c}"`;
+  const finite = 'class="verb" mood="indicative" role="v"';
+
+  it('keeps a clause that opens with another clause apart from it', () => {
+    const [a, b, c] = read(
+      `<wg class="cl" rule="ADV-V-O"><wg class="cl" role="adv" rule="V-O">${w(1, 'κρατήσας', `${ptcp()} role="v"`)}${w(2, 'χεῖρα', 'role="o"')}</wg>${w(3, 'λέγει', finite)}</wg>`,
+    );
+    expect(a!.syntax!.clauseId).toBe(b!.syntax!.clauseId);
+    expect(c!.syntax!.clauseId).not.toBe(a!.syntax!.clauseId);
+    expect(a!.syntax!.participle).toEqual({ use: 'adverbial' });
+  });
+
+  it('reads what a participle does from the groups above its clause', () => {
+    const noun = read(
+      `<wg class="cl" rule="S-V"><wg class="cl" role="s" rule="DetCL">${w(1, 'ὁ')}<wg class="cl" rule="V-ADV">${w(2, 'πιστεύων', `${ptcp()} role="v"`)}${w(3, 'νῦν', 'role="adv"')}</wg></wg>${w(4, 'ἔχει', finite)}</wg>`,
+    );
+    expect(noun[1]!.syntax!.participle).toEqual({ use: 'noun', role: 's' });
+    const absolute = read(
+      `<wg class="cl" rule="ADV-V"><wg class="cl" role="adv" rule="S-V">${w(1, 'αὐτοῦ', 'case="genitive" role="s"')}${w(2, 'λαλοῦντος', `${ptcp('genitive')} role="v"`)}</wg>${w(3, 'ἦλθεν', finite)}</wg>`,
+    );
+    expect(absolute[1]!.syntax!.participle).toEqual({ use: 'genitive-absolute' });
+    const oneWord = read(
+      `<wg class="cl" rule="ADV-V">${w(1, 'ἀκούσας', `${ptcp()} role="v" rule="v2cl"`)}${w(2, 'ἐταράχθη', finite)}</wg>`,
+    );
+    expect(oneWord[0]!.syntax).toMatchObject({ role: 'adv', participle: { use: 'adverbial' } });
+    expect(oneWord[1]!.syntax!.participle).toBeUndefined();
+  });
 });

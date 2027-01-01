@@ -85,7 +85,7 @@ const POS_HELP: Record<PartOfSpeech, string> = {
   propernoun: 'A name — a specific person or place.',
   pronoun: 'Stands in for a noun (I, you, he, this, who).',
   verb: 'Expresses an action or a state of being.',
-  participle: 'A verbal adjective (an “-ing/-ed” form) that can modify a noun.',
+  participle: 'A verbal adjective (“-ing/-ed”). It can describe a noun, stand as one (“the one who…”), or set the scene for a main verb.',
   infinitive: 'The unmarked verbal noun (“to …”).',
   adjective: 'Describes or qualifies a noun.',
   adverb: 'Modifies a verb, an adjective, or another adverb.',
@@ -285,7 +285,7 @@ const CHIP_HELP: Record<string, string> = {
   opt: 'Optative mood — wish, prayer (“may it be …”), or remote possibility.',
   impv: 'Imperative mood — direct command, request, or entreaty.',
   inf: 'Infinitive — verbal noun (“to …”) expressing purpose, result, or verbal complement.',
-  ptcp: 'Participle — verbal adjective (“-ing/-ed”) modifying a noun or expressing circumstance.',
+  ptcp: 'Participle — verbal adjective (“-ing/-ed”): describes a noun, stands as one (“the one who…”), or sets the scene for a main verb, sometimes with its own subject in the genitive.',
   // Person, gender, number, degree
   '1': '1st person — speaker (“I” / “we”).',
   '2': '2nd person — addressee (“you”).',

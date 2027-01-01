@@ -177,6 +177,13 @@ interface TokenSyntax {
   role?: string;
   clauseId?: string;
   clauseRule?: string;
+  participle?: { use: string; role?: string };
+}
+
+/** Ids given to clauses so far, and how many clauses wanted each one. */
+interface ClauseIds {
+  byClause: Map<Element, string>;
+  uses: Map<string, number>;
 }
 
 function isWg(el: Element): boolean {
@@ -209,7 +216,11 @@ function firstWordXmlId(el: Element): string | undefined {
  * role-bearing `<wg>`) and its innermost clause (`<wg class="cl">`). `clauseIds`
  * caches a stable id per clause element so clause-mates share it.
  */
-function syntaxOf(w: Element, clauseIds: Map<Element, string>): TokenSyntax | undefined {
+function syntaxOf(
+  w: Element,
+  clauseIds: ClauseIds,
+  participle?: TokenSyntax['participle'],
+): TokenSyntax | undefined {
   let role = cleanRole(w.getAttribute('role'));
   let clauseEl: Element | null = null;
   for (let el = w.parentElement; el; el = el.parentElement) {
@@ -224,20 +235,102 @@ function syntaxOf(w: Element, clauseIds: Map<Element, string>): TokenSyntax | un
   let clauseId: string | undefined;
   let clauseRule: string | undefined;
   if (clauseEl) {
-    clauseId = clauseIds.get(clauseEl);
+    clauseId = clauseIds.byClause.get(clauseEl);
     if (!clauseId) {
-      clauseId = xmlIdOf(clauseEl) ?? firstWordXmlId(clauseEl);
-      if (clauseId) clauseIds.set(clauseEl, clauseId);
+      // Most clauses have no id and borrow their first word's. A clause that opens
+      // with another clause borrows the same one, so it gets a number as well.
+      const base = xmlIdOf(clauseEl) ?? firstWordXmlId(clauseEl);
+      if (base) {
+        const n = (clauseIds.uses.get(base) ?? 0) + 1;
+        clauseIds.uses.set(base, n);
+        clauseId = n > 1 ? `${base}~${n}` : base;
+        clauseIds.byClause.set(clauseEl, clauseId);
+      }
     }
     clauseRule = clauseEl.getAttribute('rule') ?? undefined;
   }
 
   if (!role && !clauseId && !clauseRule) return undefined;
+  // A one-word participle clause carries "v" for itself but stands in the larger
+  // clause, where its place is usually adverbial (Matthew 2:3).
+  const parent = w.parentElement;
+  if (participle && parent && w.getAttribute('rule') === 'v2cl') {
+    role = roleByPlace(w, parent) ?? (participle.use === 'adverbial' ? 'adv' : role);
+  }
   return {
     ...(role ? { role } : {}),
     ...(clauseId ? { clauseId } : {}),
     ...(clauseRule ? { clauseRule } : {}),
+    ...(participle ? { participle } : {}),
   };
+}
+
+const childrenOf = (el: Element) =>
+  Array.from(el.children).filter((c) => isWg(c) || c.tagName.toLowerCase() === 'w');
+
+/** A child's role from its place in an order rule: 2nd of "ADV-S-V" is "s". */
+function roleByPlace(child: Element, parent: Element): string | undefined {
+  const parts = (parent.getAttribute('rule') ?? '').split('-');
+  const children = childrenOf(parent);
+  if (parts.length < 2 || parts.length !== children.length) return undefined;
+  const part = parts[children.indexOf(child)];
+  return part && /^(S|V|VC|O|O2|IO|P|ADV)$/.test(part) ? part.toLowerCase() : undefined;
+}
+
+const wordsIn = (el: Element): Element[] =>
+  el.tagName.toLowerCase() === 'w' ? [el] : childrenOf(el).flatMap(wordsIn);
+const isFinite = (w: Element) =>
+  /^(indicative|subjunctive|optative|imperative)$/.test(w.getAttribute('mood') ?? '');
+
+/**
+ * What a Greek participle does, read from the groups above its own clause:
+ * `noun` ("the one who…", with the role it has), `attributive`, `adverbial`,
+ * `genitive-absolute`, `periphrastic` (with εἰμί), `object` (completing a verb) or
+ * `predicate`. Undefined where the tree does not say; finer shades (time, cause,
+ * attendant circumstance) are judgements it does not make.
+ */
+function participleUse(w: Element): TokenSyntax['participle'] {
+  let clause: Element | undefined;
+  let articular = false;
+  const absolute = () =>
+    !articular && w.getAttribute('case') === 'genitive' && !!clause
+    && childrenOf(clause).some((c) => c !== w && (cleanRole(c.getAttribute('role')) ?? roleByPlace(c, clause!)) === 's'
+      && wordsIn(c).some((x) => x.getAttribute('case') === 'genitive'));
+  const inRole = (role: string): TokenSyntax['participle'] => {
+    if (articular) return /^(s|o|o2|io|p|adv)$/.test(role) ? { use: 'noun', role } : { use: 'noun' };
+    if (role === 'adv') return { use: absolute() ? 'genitive-absolute' : 'adverbial' };
+    if (role === 'o' || role === 'o2') return { use: 'object' };
+    if (role === 'p') return { use: 'predicate' };
+    return role === 's' || role === 'io' ? { use: 'noun', role } : undefined;
+  };
+
+  for (let child = w, el = w.parentElement; el && isWg(el); child = el, el = el.parentElement) {
+    const rule = el.getAttribute('rule') ?? '';
+    const place = roleByPlace(child, el);
+    if (!clause) {
+      if (/BeVerb|VerbBe/.test(rule)) return { use: 'periphrastic' };
+      // A participle that is a clause by itself stands straight in the larger one.
+      if (child === w && w.getAttribute('rule') === 'v2cl' && place && place !== 'v') return inRole(place);
+      if (hasClass(el, 'cl')) clause = el;
+    } else if (!cleanRole(child.getAttribute('role'))) {
+      if (place) return place === 'v' ? undefined : inRole(place);
+    }
+    if (rule === 'DetCL') articular = true;
+    const head = child.getAttribute('head') === 'true';
+    if (!head && /^(NpAdjp|AdjpNp|Np-Appos)$/.test(rule)) return { use: 'attributive' };
+    if (!head && rule === 'NPofNP') return { use: 'noun' };
+    if (hasClass(el, 'pp')) return { use: 'noun', role: 'pp' };
+    const role = cleanRole(el.getAttribute('role'));
+    if (role && role !== 'v' && role !== 'vc') return inRole(role);
+    // Joined to a clause with a finite verb, it does not share that clause's role.
+    const ownClause = child === w && w.getAttribute('rule') === 'v2cl' && !rule.includes('-');
+    if (clause && (el !== clause || ownClause) && childrenOf(el).some((c) => c !== child && wordsIn(c).some(isFinite))) {
+      if (articular) return { use: 'noun' }; // named first, then taken up: John 14:21
+      if (absolute()) return { use: 'genitive-absolute' };
+      return w.getAttribute('case') === 'nominative' ? { use: 'adverbial' } : undefined;
+    }
+  }
+  return articular ? { use: 'noun' } : undefined;
 }
 
 // --- Conversion ----------------------------------------------------------------
@@ -287,7 +380,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
 
   const chapters = new Map<number, Map<number, ReadingToken[]>>();
   const subCounter = new Map<string, number>();
-  const clauseIds = new Map<Element, string>();
+  const clauseIds: ClauseIds = { byClause: new Map(), uses: new Map() };
 
   for (const [id, w] of words) {
     const ref = w.getAttribute('ref');
@@ -319,7 +412,10 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
       strong: reader.strongOf(w),
       pos: reader.posOf(w),
       morphology: reader.morphOf(w),
-      syntax: syntaxOf(w, clauseIds),
+      syntax: syntaxOf(
+        w, clauseIds,
+        reader.language === 'grc' && w.getAttribute('mood') === 'participle' ? participleUse(w) : undefined,
+      ),
       sourceRef: ref ?? undefined,
       provenance: 'given',
     };

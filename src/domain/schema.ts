@@ -133,6 +133,11 @@ export const ReadingTokenSchema = z.object({
       clauseId: z.string().optional(),
       /** The clause's constituent-order rule, e.g. "S-VC-P". */
       clauseRule: z.string().optional(),
+      /**
+       * What a Greek participle's whole clause does, where the source tree says:
+       * `role` above is then only its place inside that clause (usually "v").
+       */
+      participle: z.object({ use: z.string(), role: z.string().optional() }).optional(),
     })
     .optional(),
   lxxContextGloss: z.object({

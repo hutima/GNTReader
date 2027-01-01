@@ -19,7 +19,7 @@ import { useIsMobile } from './useViewport';
 import { chipHelp, describeMorph, displayGloss, expandLxxParsing, morphChips, posHelp, posLabel } from './morph';
 import { HelpTerm } from './HelpTerm';
 import { useSheetDrag } from './useSheetDrag';
-import { humanizeClauseRule, roleClass, roleLabel } from './syntax';
+import { humanizeClauseRule, participleUse, roleClass, roleLabel } from './syntax';
 import { lexemeKey, parseKey } from './vocab';
 import { GntLxxSection } from './GntLxxSection';
 import { LxxNtSection } from './LxxNtSection';
@@ -108,6 +108,8 @@ export function DetailPanel() {
   const contextual = token.lxxContextGloss;
   const openLxx = contextual?.source === 'openlxx';
   const isLxx = Boolean(lxx || contextual || token.sourceId === LXX_SOURCE);
+  const ptcpUse = participleUse(token.syntax?.participle);
+  const clauseOrder = humanizeClauseRule(token.syntax?.clauseRule, isLxx);
   const ntMatch = ntLexemeForLxxToken(token);
   const lxxGloss = lxxGlossForToken(token);
   const provisionalGloss = lxxProvisionalGlossForToken(token);
@@ -262,18 +264,18 @@ export function DetailPanel() {
             )}
           </dd>
         </div>
-        {token.syntax?.role && (
+        {(token.syntax?.role || ptcpUse) && (
           <div className="row">
             <dt>Syntax</dt>
             <dd>
-              <span className={`syn-chip ${roleClass(token.syntax.role)}`}>
-                {roleLabel(token.syntax.role)}
-              </span>
-              {token.syntax.clauseRule && (
-                <span className="clause-structure">
-                  {humanizeClauseRule(token.syntax.clauseRule)}
+              {ptcpUse ? (
+                <HelpTerm label={ptcpUse.label} help={ptcpUse.help} className={`syn-chip ${ptcpUse.cls}`} />
+              ) : (
+                <span className={`syn-chip ${roleClass(token.syntax?.role)}`}>
+                  {roleLabel(token.syntax?.role, isLxx)}
                 </span>
               )}
+              {clauseOrder && <span className="clause-structure">{clauseOrder}</span>}
               {isLxx && (
                 <span className="definition-source"> — Automated · provisional</span>
               )}
