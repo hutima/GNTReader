@@ -21,5 +21,8 @@
   {"ref": "21:21", "index": 5, "word": "Ὀρνᾶν", "annotation": ["Ὀρνά", "masc acc sg", "propernoun"], "note": "After πρός, followed by nominative Ὀρνά."},
   {"ref": "25:6", "index": 23, "word": "Ἀσαφ", "annotation": ["Ἀσάφ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "1:1", "index": 1, "word": "Ἀδάμ", "annotation": ["Ἀδάμ", "", "propernoun"], "note": "Parsing kept after an accent or breathing repair."},
-  {"ref": "2:54", "index": 11, "word": "Μαλαθεί", "annotation": ["Μαλαθεί", "indeclinable", "propernoun"], "note": "Parsing kept after an accent or breathing repair."}
+  {"ref": "2:54", "index": 11, "word": "Μαλαθεί", "annotation": ["Μαλαθεί", "indeclinable", "propernoun"], "note": "Parsing kept after an accent or breathing repair."},
+  {"ref": "4:9", "index": 20, "word": "γάβης", "annotation": ["γάβης", "indeclinable", "noun"], "note": "Hebrew word in Greek letters that explains the name Ἰγαβής, printed without a capital."},
+  {"ref": "4:21", "index": 15, "word": "ἐφρὰθ", "annotation": ["ἐφράθ", "indeclinable", "noun"], "note": "Hebrew word in Greek letters, printed without a capital."},
+  {"ref": "4:21", "index": 16, "word": "ἁβὰκ", "annotation": ["ἁβάκ", "indeclinable", "noun"], "note": "Hebrew word in Greek letters, printed without a capital."}
 ]

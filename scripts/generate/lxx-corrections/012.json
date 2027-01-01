@@ -46,5 +46,6 @@
   {"ref": "16:23", "index": 14, "word": "ἐπερωτήσῃ", "annotation": ["ἐπερωτάω", "aor subj act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "17:19", "index": 17, "word": "ἀραφώθ", "annotation": ["ἀραφώθ", "indeclinable", "noun"], "note": "Grain spread over the well cover."},
   {"ref": "20:17", "index": 28, "word": "Ἰωάβ’", "annotation": ["Ἰωάβ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
-  {"ref": "23:26", "index": 1, "word": "Σελλὴς", "annotation": ["Σελλής", "indeclinable", "propernoun"], "note": "Warrior identified by ὁ Κελωθεί."}
+  {"ref": "23:26", "index": 1, "word": "Σελλὴς", "annotation": ["Σελλής", "indeclinable", "propernoun"], "note": "Warrior identified by ὁ Κελωθεί."},
+  {"ref": "24:7", "index": 4, "word": "Μάψαρ", "annotation": ["Μάψαρ", "indeclinable", "propernoun"], "note": "Printed as a place name; Hebrew for a fortress."}
 ]

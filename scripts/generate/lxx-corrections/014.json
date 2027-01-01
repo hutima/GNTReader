@@ -60,5 +60,9 @@
   {"ref": "25:16", "index": 9, "word": "μεχωνὼθ", "annotation": ["μεχωνώθ", "indeclinable", "noun"], "note": "Temple stands, unchanged across cases and numbers."},
   {"ref": "25:17", "index": 12, "word": "χωθὰρ", "annotation": ["χωθάρ", "indeclinable", "noun"], "note": "Capital atop the pillar, unchanged after τό and τοῦ."},
   {"ref": "25:17", "index": 21, "word": "χωθὰρ", "annotation": ["χωθάρ", "indeclinable", "noun"], "note": "Capital atop the pillar, unchanged after τό and τοῦ."},
-  {"ref": "25:17", "index": 27, "word": "χωθὰρ", "annotation": ["χωθάρ", "indeclinable", "noun"], "note": "Capital atop the pillar, unchanged after τό and τοῦ."}
+  {"ref": "25:17", "index": 27, "word": "χωθὰρ", "annotation": ["χωθάρ", "indeclinable", "noun"], "note": "Capital atop the pillar, unchanged after τό and τοῦ."},
+  {"ref": "9:25", "index": 8, "word": "Ῥίψαι", "annotation": ["ῥίπτω", "aor inf act", "verb"], "note": "A command with the object αὐτόν; the next verse has the active ῥῖψον."},
+  {"ref": "17:6", "index": 27, "word": "Ὁρὴ", "annotation": ["Ὀρή", "indeclinable", "propernoun"], "note": "Printed as a name beside Ἁλάε and Ἁβώρ; ὄρη (mountains) does not fit after ἐν."},
+  {"ref": "18:11", "index": 20, "word": "Ὀρὴ", "annotation": ["Ὀρή", "indeclinable", "propernoun"], "note": "Printed as a name beside Ἁλάε; ὄρη (mountains) does not fit after ἐν."},
+  {"ref": "23:11", "index": 24, "word": "φαρουρείμ", "annotation": ["φαρουρείμ", "indeclinable", "noun"], "note": "Hebrew word in Greek letters, printed without a capital."}
 ]

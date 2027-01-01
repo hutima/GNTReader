@@ -166,5 +166,6 @@
   {"ref": "10:17", "index": 6, "word": "Ἀρουκαῖον", "annotation": ["Ἀρουκαῖος", "masc acc sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "10:17", "index": 9, "word": "Ἁσενναῖον", "annotation": ["Ἁσενναῖος", "masc acc sg", "adjective"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "36:18", "index": 15, "word": "Ἐλιβέμας", "annotation": ["Ἐλιβεμά", "fem gen sg", "propernoun"], "note": "The chiefs are her sons, as Ὀλιβέμας at the start confirms."},
-  {"ref": "38:1", "index": 22, "word": "Εἱρᾶς", "annotation": ["Εἱρᾶς", "masc nom sg", "propernoun"], "note": "Scan error repaired in the text (checked against Wong)."}
+  {"ref": "38:1", "index": 22, "word": "Εἱρᾶς", "annotation": ["Εἱρᾶς", "masc nom sg", "propernoun"], "note": "Scan error repaired in the text (checked against Wong)."},
+  {"ref": "13:10", "index": 38, "word": "Ζόγορα", "annotation": ["Ζόγορα", "indeclinable", "propernoun"], "note": "Zoar: a Hebrew name after εἰς, not declined (Ζόγορ in Jeremiah 31:34)."}
 ]

@@ -25,5 +25,6 @@
   {"ref": "5:9", "index": 34, "word": "θέλημά", "annotation": ["θέλημα", "neut acc sg", "noun"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
   {"ref": "5:9", "index": 35, "word": "μου", "annotation": ["ἐγώ", "1st gen sg", "pronoun"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
   {"ref": "12:24l", "index": 13, "word": "Ἵνα", "annotation": ["ἵνα", "", "conjunction"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
-  {"ref": "12:24l", "index": 17, "word": "ἄρτους", "annotation": ["ἄρτος", "masc acc pl", "noun"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."}
+  {"ref": "12:24l", "index": 17, "word": "ἄρτους", "annotation": ["ἄρτος", "masc acc pl", "noun"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
+  {"ref": "22:8", "index": 33, "word": "Ἰεμιάς", "annotation": ["Ἰεμιάς", "indeclinable", "propernoun"], "note": "The acute accent excludes a genitive; Ἰεμιά in 22:9."}
 ]

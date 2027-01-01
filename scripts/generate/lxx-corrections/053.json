@@ -23,5 +23,7 @@
   {"ref": "41:3", "index": 11, "word": "αἲλ", "annotation": ["αἴλ", "indeclinable", "noun"], "note": "Doorpost measured after τὸ, as in 40:48."},
   {"ref": "41:6", "index": 2, "word": "πλευρὰ", "annotation": ["πλευρόν", "neut nom/voc/acc pl", "noun"], "note": "Neuter plural followed by distributive πλευρὸν ἐπὶ πλευρόν."},
   {"ref": "16:30", "index": 16, "word": "πόρνης", "annotation": ["πόρνη", "fem gen sg", "noun"], "note": "Conjecture approved by the user: scan error repaired without confirmation by a second transcription."},
-  {"ref": "16:30", "index": 2, "word": "διαθῶ", "annotation": ["διατίθημι", "aor subj act 1st sg", "verb"], "note": "Kept after the repair of πόρνης: the seed reads διαθέω."}
+  {"ref": "16:30", "index": 2, "word": "διαθῶ", "annotation": ["διατίθημι", "aor subj act 1st sg", "verb"], "note": "Kept after the repair of πόρνης: the seed reads διαθέω."},
+  {"ref": "27:19", "index": 6, "word": "τροχίας", "annotation": ["τροχίας", "masc nom sg", "noun"], "note": "Nominative beside σίδηρος; not a form of τροχιά."},
+  {"ref": "39:12", "index": 14, "word": "τέ", "annotation": ["Τέ", "indeclinable", "propernoun"], "note": "The name after κληθήσεται, not the particle."}
 ]

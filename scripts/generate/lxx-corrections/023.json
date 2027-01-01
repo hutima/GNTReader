@@ -28,5 +28,6 @@
   {"ref": "13:13", "index": 5, "word": "Ἁδίδοις", "annotation": ["Ἁδιδά", "neut dat pl", "propernoun"], "note": "Greek plural ending on the place called Ἁδιδά in 12:38."},
   {"ref": "15:11", "index": 10, "word": "Δωρὰ", "annotation": ["Δωρά", "indeclinable", "propernoun"], "note": "Dora, the coastal city under siege."},
   {"ref": "15:13", "index": 5, "word": "Δωρά", "annotation": ["Δωρά", "indeclinable", "propernoun"], "note": "Dora, the coastal city under siege."},
-  {"ref": "15:25", "index": 7, "word": "Δωρὰ", "annotation": ["Δωρά", "indeclinable", "propernoun"], "note": "Dora, the coastal city under siege."}
+  {"ref": "15:25", "index": 7, "word": "Δωρὰ", "annotation": ["Δωρά", "indeclinable", "propernoun"], "note": "Dora, the coastal city under siege."},
+  {"ref": "6:1", "index": 14, "word": "Ἐλύμαις", "annotation": ["Ἐλύμαι", "fem dat pl", "propernoun"], "note": "After ἐν, with the accent of a dative plural."}
 ]

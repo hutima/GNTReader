@@ -9,5 +9,7 @@
   {"ref": "18:19", "index": 10, "word": "λαλήσῃ", "annotation": ["λαλέω", "aor subj act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "18:20", "index": 20, "word": "λαλήσῃ", "annotation": ["λαλέω", "aor subj act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "18:22", "index": 3, "word": "λαλήσῃ", "annotation": ["λαλέω", "aor subj act 3rd sg", "verb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
-  {"ref": "29:23", "index": 24, "word": "Γόμορρα", "annotation": ["Γόμορρα", "fem nom sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
+  {"ref": "29:23", "index": 24, "word": "Γόμορρα", "annotation": ["Γόμορρα", "fem nom sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
+  {"ref": "17:16", "index": 15, "word": "πληθύνῃ", "annotation": ["πληθύνω", "aor subj act 3rd sg", "verb"], "note": "After ὅπως μή, beside the aorist ἀποστρέψῃ."},
+  {"ref": "18:10", "index": 20, "word": "φαρμακοῖς", "annotation": ["φαρμακός", "masc dat pl", "noun"], "note": "As printed: the accent is that of φαρμακός, sorcerer."}
 ]
