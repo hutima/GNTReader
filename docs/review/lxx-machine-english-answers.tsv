@@ -891,3 +891,87 @@ work	ref	verdict	english	confidence	reason
 056	9:20	keep		high	
 056	9:21	keep		high	
 056	9:22	keep		high	
+056	9:23	keep		high	
+056	9:24	fix	Seventy{1}|weeks{2}|have been decreed{3}|for{4}|your{7}|people{5,6}|and{8}|for{9}|the{10}|city{11}|Zion,{12}|for sin{14,15}|to be brought to an end{13}|and{16}|wrongdoings{17,18}|to be made scarce,{19}|and{20}|to wipe away{21}|the{22}|wrongdoings,{23}|and{24}|for the{26}|vision{27}|to be understood,{25}|and{28}|for everlasting{31}|righteousness{30}|to be given,{29}|and{32}|for the{34}|visions{35}|and{36}|prophet{37}|to be brought to completion,{33}|and{38}|to gladden{39}|a holy one{40}|of holy ones.{41}	high	The conjunction at 38 introduces the final infinitive and belongs after the prophet.
+056	9:25	keep		medium	The infinitive ἀποκριθῆναι can express the purpose of the commands.
+056	9:26	unsure		low	The last clause is obscure and the subject of πολεμηθήσεται is uncertain.
+056	9:27	fix	And{1}|the{3}|covenant{4}|will hold sway{2}|over{5}|many,{6}|and{7}|it will return{9}|again{8}|and{10}|will be rebuilt{11}|to{12}|breadth{13}|and{14}|length.{15}|And{16}|at{17}|the completion{18}|of times,{19}|and{20}|after{21}|seven{22}|and{23}|seventy{24}|times{25}|and{26}|sixty-two{27}|years,{28}|until{29}|the time{30}|of the completion{31}|of war,{32}|the{35}|desolation{36}|also{33}|will be removed{34}|when{37,38}|the{40}|covenant{41}|prevails{39}|for{42}|many{43}|weeks.{44}|And{45}|at{46}|the{47}|end{48}|of the{49}|week{50}|the sacrifice{52,53}|and{54}|the drink offering{55,56}|will be taken away,{51}|and{57}|on{58}|the{59}|temple{60}|there will be{64}|an abomination{61}|of{62}|desolations{63}|until{65}|the completion,{66}|and{67}|completion{68}|will be given{69}|upon{70}|the{71}|desolation.”{72}	high	The word “also” translates καί at 33 and needs its own alignment.
+056	10:1	fix	In{1}|the{2,4}|first{5}|year{3}|of Cyrus{6}|king{7,8}|of the Persians,{9}|a command{10}|was shown{11}|to{12}|Daniel,{13}|who{14}|had been given{15}|the{16}|name{17}|Belteshazzar,{18}|and{19}|the{21}|vision{22}|and{23}|the{24}|command{25}|were true.{20}|And{26}|the{27}|strong{29,30}|multitude{28}|will understand{31}|the{32}|command.{33}|And{34}|I understood{35}|it{36}|in{37}|a vision.{38}	high	The conjunction at 26 begins a new clause with πλῆθος as its subject.
+056	10:2	keep		high	
+056	10:3	keep		high	
+056	10:4	keep		high	
+056	10:5	fix	And{1}|I lifted up{2}|my{5}|eyes{3,4}|and{6}|saw,{7}|and{8}|look,{9}|one{11}|man{10}|clothed{12}|in linen,{13}|and{14}|girded around{17}|his waist{15,16}|with fine linen,{18}|and{19}|from{20}|the midst{21}|of him{22}|came light.{23}	high	The participle περιεζωσμένος supplies “girded” while βυσσίνῳ specifies the fabric.
+056	10:6	keep		medium	The unusual comparison with the sea follows the printed στόμα.
+056	10:7	keep		high	
+056	10:8	keep		medium	The direction of the spirit's turning is explicit but the sense of φθορά is broad.
+056	10:9	keep		high	
+056	10:10	keep		high	
+056	10:11	keep		high	
+056	10:12	fix	And{1}|he said{2}|to{3}|me,{4}|“Do not{5}|fear,{6}|Daniel,{7}|because{8}|from{9}|the{10}|first{12,13}|day{11}|on which{14}|you set{15}|your{18}|face{16,17}|to understand{19}|and{20}|to humble yourself{21}|before{22}|the Lord{23}|your{26}|God,{24,25}|your{30}|word{28,29}|was heard,{27}|and{31}|I{32}|came{33}|because of your word.{34,35,36}	high	The causal sense comes from the dative phrase rather than from σου alone.
+056	10:13	fix	And{1}|the{2}|commander{3}|of the king{4}|of the Persians{5}|stood opposed{6}|to{7}|me{8}|for twenty-one{9,10,11}|days,{12}|and{13}|look,{14}|Michael,{15}|one{16}|of the{17}|chief{19,20}|rulers,{18}|came{21}|to help{22}|me,{23}|and{24}|I left{27}|him{25}|there{26}|with{28}|the{29}|commander{30}|of the{31}|king{32}|of the Persians.{33}	high	The rulers are ἄρχοντες at 18 while ἐπῆλθε at 21 means “came.”
+056	10:14	fix	And{1}|he said{2}|to me,{3}|“I have come{4}|to show{5}|you{6}|what{7}|will befall{8}|your{11}|people{9,10}|at{12}|the end{13}|of the{14}|days,{15}|for{17}|there is still{16}|a time{18}|for{19}|days to come.”{20}	medium	The reference to future days supports a broader sense of ὥρα than a single hour.
+056	10:15	keep		high	
+056	10:16	unsure		low	The repeated ἐπί phrases leave the direction of the vision unclear and ἦν is past.
+056	10:17	fix	And{1}|how{2}|will the servant be able{3,4,5}|to speak{6}|with{7}|his{10}|lord?{8,9}|And{11}|I{12}|became weak,{13}|and{14}|there is{16}|no{15}|strength{19}|in{17}|me,{18}|and{20}|no{22}|breath{21}|was left{23}|in{24}|me.”{25}	high	The future auxiliary belongs with δυνήσεται rather than the servant’s article.
+056	10:18	keep		high	
+056	10:19	fix	And{1}|he said{2}|to me,{3}|“You are{6}|a man{4}|to be shown mercy.{5}|Do not{7}|fear.{8}|Be well,{9}|take courage{10}|and{11}|be strong.”{12}|And{13}|when{14,15}|he{17}|spoke{16}|with{18}|me,{19}|I became strong{20}|and{21}|said,{22}|“Let my lord speak,{23,24,25,26}|for{27}|he has strengthened{28}|me.”{29}	high	The command “let … speak” comes from the imperative and ἀνδρίζου calls for courage.
+056	10:20	keep		high	
+056	10:21	fix	And{1}|indeed{2}|I will show{3}|you{4}|the{5}|first things{6}|in{7}|a record{8}|of truth,{9}|and{10}|there was{12}|no one{11}|who{13}|gave help{14}|alongside{15}|me{16}|in these matters{17,18}|except{19,20}|Michael{21}|the{22}|angel,{23}	medium	The phrase μετʼ ἐμοῦ expresses participation with the speaker and ὑπέρ introduces the matter at issue.
+056	11:1	keep		medium	The traditional expression of manliness conveys the call to courage here.
+056	11:2	keep		high	
+056	11:3	keep		high	
+056	11:4	fix	And{1}|when{2,3}|he{5}|has arisen,{4}|his{9}|kingdom{7,8}|will be broken{6}|and{10}|will be divided{11}|toward{12}|the{13}|four{14}|winds{15}|of{16}|heaven,{17}|not{18}|according to{19}|his{22}|might{20,21}|nor{23}|according to{24}|his{27}|dominion{25,26}|with which{28}|he ruled,{29}|because{30}|his{34}|kingdom{32,33}|will be removed,{31}|and{35}|he will teach{37}|others{36}|these things.{38}	high	The genitive αὐτοῦ at 27 qualifies the dominion and cannot be the subject of “ruled.”
+056	11:5	fix	And{1}|he will strengthen{2}|the kingdom{3}|of Egypt,{4}|and{5}|one{6}|of{7}|the{8}|rulers{9}|will overpower{10}|him,{11}|and{12}|his{18}|dominion{16,17}|will prevail{13}|with great{15}|power.{14}	medium	The final noun phrase supplies the subject of δυναστεύσει and the article at 16 adds no second statement of greatness.
+056	11:6	keep		medium	The final ὥρας could also denote a less precise span of time.
+056	11:7	keep		high	
+056	11:8	keep		medium	The change to plural ἀποίσουσιν allows the carriers of the treasure to differ from the king.
+056	11:9	keep		high	
+056	11:10	keep		high	
+056	11:11	keep		high	
+056	11:12	keep		high	
+056	11:13	keep		medium	The wording follows the unusual genitive πόλεως with the gathering.
+056	11:14	keep		high	
+056	11:15	keep		high	
+056	11:16	keep		high	
+056	11:17	keep		medium	The woman is a plausible subject for the refusal but the Greek leaves it implicit.
+056	11:18	keep		medium	The Greek itself repeats the word for reproach with different possessives.
+056	11:19	keep		high	
+056	11:20	keep		medium	The noun ἀνάστασις may refer to the restoration of royal power.
+056	11:21	keep		high	
+056	11:22	keep		high	
+056	11:23	fix	And{1}|with{2}|the{3}|covenant{4}|and{5}|a people{6}|allied{7}|with{8}|him,{9}|he will practice{10}|deceit,{11}|even{12}|against{13}|a strong{15}|nation{14}|with{16}|a very small{17}|nation.{18}	medium	The participle συνταγέντος describes the people joining forces with him.
+056	11:24	keep		high	
+056	11:25	keep		high	
+056	11:26	fix	And{1}|his{5}|anxieties{4}|will consume{2}|him,{3}|and{6}|they will turn him back,{7,8}|and{9}|they will pass by,{10}|and{11}|he will sweep away,{12}|and{13}|many{16}|wounded{15}|will fall.{14}	medium	The word “back” belongs to ἀποστρέψουσιν rather than the following καί.
+056	11:27	keep		high	
+056	11:28	keep		high	
+056	11:29	fix	At{1}|the appointed time{2}|he will return{3}|and{4}|will enter{5}|into{6}|Egypt,{7}|and{8}|the last time{14,15,16}|will not be{9,10}|like{11}|the first.{12,13}	high	The future verb ἔσται at 10 supplies “will” and the article at 12 goes with “first.”
+056	11:30	fix	And{1}|the Romans{3}|will come{2}|and{4}|drive him out{5,6}|and{7}|rebuke him sternly,{8,9}|and{10}|he will turn back,{11}|and{12}|they will be enraged{13}|against{14}|the{15}|covenant{16}|of the{17}|holy one,{18}|and{19}|he will act{20}|and{21}|return{22}|and{23}|plot{24}|against{25}|them,{26}|because{27,28}|they forsook{29}|the{30}|covenant{31}|of the{32}|holy one.{33}	high	The particle “out” completes the verb at 5 and καί at 7 means “and.”
+056	11:31	keep		high	
+056	11:32	fix	And{1}|by{2}|sins{3}|against the covenant{4}|they will defile it{5}|among{6}|a hardened{7}|people,{8}|and{9}|the{10}|people{11}|who{12}|know{13}|these things{14}|will prevail{15}|and{16}|act.{17}	medium	The active verb μιανοῦσιν likely continues the preceding defilement of the sanctuary.
+056	11:33	fix	And{1}|the discerning{2}|of the{3}|nation{4}|will give understanding{5}|to{6}|many,{7}|and{8}|they will stumble{9}|by the sword{10}|and{11}|wear away{12}|under{13}|it,{14}|and{15}|in{16}|captivity{17}|and{18}|amid{19}|plunder{20}|for days{21}|they will be defiled.{22}	medium	The genitive ἡμερῶν most likely gives the duration of the ordeal.
+056	11:34	keep		medium	The comparison with an inheritance is terse in the Greek as well.
+056	11:35	fix	And{1}|some of{2}|the{3}|discerning{4}|will resolve{5}|to{6,7}|cleanse{8}|themselves{9}|and{10}|to{11,12}|be chosen{13}|and{14}|to{15,16}|be purified{17}|until{18}|the time{19}|of the end,{20}|for{22}|there is still{21}|time{23}|until{24}|the appointed hours.{25}	medium	The closing expression points forward to the hours that must still come.
+056	11:36	keep		high	
+056	11:37	fix	And{1}|for{2}|the{3}|gods{4}|of{5}|his{7}|fathers{6}|he will have no{8,9}|regard,{10}|and{11}|for{12}|the desire{13}|of a woman{14}|he will have no{15,16}|regard,{17}|because{18}|in{19}|everything{20}|he will be exalted,{21}|and{22}|strong{26}|nations{25}|will be subjected{23}|to him.{24}	high	The genitive γυναικός is singular.
+056	11:38	keep		medium	The opening verb of movement leaves its object implicit.
+056	11:39	fix	He will deal with{1}|cities,{2}|and{3}|he will come{7}|to{4}|a strong{6}|fortress{5}|with{8}|a foreign{10}|god.{9}|Whomever{11,12}|he acknowledges,{13}|he will multiply{14}|his glory{15}|and{16}|will rule over{17}|him{18}|to{19}|a great extent,{20}|and{21}|he will distribute{23}|land{22}|as{24}|a gift.{25}	high	The genitive αὐτοῦ identifies the one ruled by the king.
+056	11:40	keep		high	
+056	11:41	keep		high	
+056	11:42	fix	And{1}|he will stretch out{2}|his{4}|hand{3}|in{5}|the{6}|lands,{7}|and{8}|in{9}|the land{10}|of Egypt{11}|there will be{13}|no one{12}|in{14}|it{15}|who escapes.{16}	high	The verb ἔσται supplies “will be” and ἐν at 14 supplies only “in.”
+056	11:43	keep		high	
+056	11:44	keep		high	
+056	11:45	fix	And{1}|he will pitch{2}|his{3}|tent{4,5}|then{6}|between{7,8}|the{9}|seas{10}|and{11}|the{12}|mountain{13}|of{14}|delight{15}|of the{16}|Holy One,{17}|and{18}|the hour{20}|of{21}|his{23}|end{22}|will come,{19}|and{24}|there will be{26}|no{25}|one to help{27}|him.{28}	high	The possessive αὐτοῦ at 3 is translated as “his” and needs its own alignment.
+056	12:1	keep		high	
+056	12:2	keep		high	
+056	12:3	keep		medium	The participle κατισχύοντες can describe upholding the speaker's words.
+056	12:4	keep		high	
+056	12:5	keep		high	
+056	12:6	keep		high	
+056	12:7	unsure		low	The chain of genitives beginning with χειρῶν leaves the role of the people's release uncertain.
+056	12:8	keep		high	
+056	12:9	keep		high	
+056	12:10	keep		high	
+056	12:11	keep		high	
+056	12:12	keep		medium	The number of days supports reading συνάξει εἰς as reaching a total.
+056	12:13	keep		high	
