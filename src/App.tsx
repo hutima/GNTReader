@@ -5,6 +5,7 @@ import { useAppStore } from '@/state/store';
 import { usePwa } from '@/pwa/pwa';
 import { BookPicker } from '@/ui/BookPicker';
 import { ColorGuide } from '@/ui/ColorGuide';
+import { VariantSheet } from '@/ui/VariantSheet';
 import { DetailPanel } from '@/ui/DetailPanel';
 import { OutdatedNotice } from '@/ui/OutdatedNotice';
 import { Reader } from '@/ui/Reader';
@@ -170,6 +171,7 @@ export default function App() {
       {panel === 'strongs' && <StrongsPanel />}
       {panel === 'settings' && <SettingsPanel />}
       {panel === 'colors' && <ColorGuide />}
+      {panel === 'variant' && <VariantSheet />}
 
       <TutorialModal />
       <UpdateModal />

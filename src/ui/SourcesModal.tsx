@@ -60,6 +60,12 @@ export function SourcesModal({ onClose }: { onClose: () => void }) {
               <Link href="https://github.com/Clear-Bible/macula-greek">MACULA Greek</Link>, {CC_BY}. The glosses are
               modified: pronouns for God are in lowercase, as in the BSB text above.
             </p>
+            <p className="settings-note">
+              Variant notes from the apparatus of the{' '}
+              <Link href="https://github.com/LogosBible/SBLGNT">SBL Greek New Testament</Link>, © Society of Biblical
+              Literature and Logos Bible Software, {CC_BY}. They are modified: rearranged into one file per book, with
+              the names of the editions and the words “adds” and “leaves out” written out.
+            </p>
           </section>
 
           <section className="settings-section">

@@ -53,6 +53,8 @@ export function SettingsPanel() {
   const setLxxBrackets = useAppStore((s) => s.setLxxBrackets);
   const syntaxHighlight = useAppStore((s) => s.syntaxHighlight);
   const setSyntaxHighlight = useAppStore((s) => s.setSyntaxHighlight);
+  const variantNotes = useAppStore((s) => s.variantNotes);
+  const setVariantNotes = useAppStore((s) => s.setVariantNotes);
   const holdToSelect = useAppStore((s) => s.holdToSelect);
   const setHoldToSelect = useAppStore((s) => s.setHoldToSelect);
   const vocabMode = useAppStore((s) => s.vocabMode);
@@ -295,6 +297,25 @@ export function SettingsPanel() {
                 >
                   On
                 </button>
+              </div>
+            </div>
+            <div className="settings-row">
+              <div className="label">
+                <span>Variant notes</span>
+                <small>Small letters in the Greek New Testament where printed editions differ. Main: where Westcott-Hort, Tregelles or Nestle-Aland has another reading. All: also where only other texts differ, mostly the Byzantine</small>
+              </div>
+              <div className="segmented" role="group" aria-label="Variant notes">
+                {(['off', 'main', 'all'] as const).map((setting) => (
+                  <button
+                    key={setting}
+                    type="button"
+                    aria-pressed={variantNotes === setting}
+                    className={variantNotes === setting ? 'on' : ''}
+                    onClick={() => setVariantNotes(setting)}
+                  >
+                    {setting === 'off' ? 'Off' : setting === 'main' ? 'Main' : 'All'}
+                  </button>
+                ))}
               </div>
             </div>
           </section>

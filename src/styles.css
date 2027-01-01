@@ -488,6 +488,50 @@ button {
   -webkit-user-select: none;
   user-select: none;
 }
+/* Variant note letters: italic and grey, unlike the red digits of verse numbers. Raised
+   without changing the line height; ::before carries the letter, ::after the tap area. */
+.variant-mark {
+  position: relative;
+  top: -0.65em;
+  margin: 0 -0.15em 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: italic 400 0.6em/1 system-ui, sans-serif;
+  vertical-align: baseline;
+  /* Only ::after takes the pointer, so the box itself covers no part of a word. */
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+.variant-mark::before {
+  content: attr(data-letter);
+}
+.variant-mark::after {
+  content: '';
+  position: absolute;
+  inset: -0.6em -0.4em -0.7em 0.15em;
+  pointer-events: auto;
+  cursor: pointer;
+}
+/* Punctuation already stands between the word and the letter. */
+.after + .variant-mark::after {
+  left: 0;
+}
+/* Two letters on a word: their tap areas meet, without overlap. */
+.variant-mark + .variant-mark {
+  margin-inline-start: 0.35em;
+}
+.variant-mark:has(+ .variant-mark)::after {
+  right: -0.15em;
+}
+.variant-note p {
+  margin: 0.2rem 0;
+}
 .token:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;

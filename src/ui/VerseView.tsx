@@ -1,3 +1,4 @@
+import type { ShownVariant, VerseVariants } from './variants';
 import { Fragment, memo, type ReactNode } from 'react';
 import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { acrosticLetter } from '@/ui/acrostic';
@@ -106,6 +107,9 @@ interface Props {
   knownLexemes: Set<string>;
   knownParses: Set<string>;
   /** Toggle a word known (double-tap, or opt-in long-press in Gloss/Both). */
+  /** This verse's variant letters, by word. */
+  variants?: VerseVariants;
+  onVariant?(shown: ShownVariant): void;
   onMark(token: ReadingToken): void;
   onSelect(token: ReadingToken): void;
 }
@@ -183,6 +187,8 @@ export const VerseView = memo(function VerseView({
   holdToSelect,
   knownLexemes,
   knownParses,
+  variants,
+  onVariant,
   onMark,
   onSelect,
 }: Props) {
@@ -406,6 +412,17 @@ export const VerseView = memo(function VerseView({
         opensClause={inSentence && sentence?.opens}
         closesClause={inSentence && sentence?.closes}
         omitSpace={sentence && index === run.length - 1}
+        notes={variants?.get(token.wordIndex)?.map((shown) => (
+          <button
+            key={shown.letter}
+            type="button"
+            className="variant-mark"
+            // Drawn by CSS, so the letter is no part of the text: not selected, copied or searched.
+            data-letter={shown.letter}
+            aria-label={`Variant ${shown.letter}, verse ${shown.ref}`}
+            onClick={() => onVariant?.(shown)}
+          />
+        ))}
         known={vocabOn && isKnown(token, knownLexemes, knownParses)}
         longPressAction={longPressAction}
         doubleTapMark={vocabOn}
