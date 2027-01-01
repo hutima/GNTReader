@@ -86,6 +86,18 @@ describe('sentence shading', () => {
       .toEqual(['finite-verb', 'finite-verb', 'infinitive-verb', 'participle-verb', undefined]);
   });
 
+  it('outlines what the tapped pronoun refers to, in any sentence, beside its other marks', () => {
+    const draw = (syntaxOn: boolean) => render(<>{verses.map((verse) => (
+      <VerseView
+        key={verse.id} verse={verse} mode="original" selectedId="n22" selectedClauseId={null}
+        selectedRefersTo={[{ word: 'n11', text: 'α', ref: '1:1' }, { text: 'β', ref: '1:2' }]} syntaxOn={syntaxOn} vocabOn={false} holdToSelect
+        knownLexemes={new Set()} knownParses={new Set()} onMark={vi.fn()} onSelect={vi.fn()}
+      />
+    ))}</>).container;
+    expect([...draw(true).querySelectorAll('.antecedent')].map((el) => el.textContent?.trim())).toEqual(['α']);
+    expect(draw(false).querySelector('.antecedent')).toBeNull();
+  });
+
   it('follows the syntax highlight setting', () => {
     expect(shaded(render(view('n11', false)).container)).toEqual([]);
   });

@@ -1457,6 +1457,11 @@ button.hit:active {
   /* Keep the selection ring dominant over any role tint. */
   box-shadow: 0 0 0 1.5px var(--accent);
 }
+/* The word a tapped pronoun refers to. An outline, so that it goes with any fill or underline. */
+.antecedent {
+  outline: 2px solid color-mix(in srgb, #3b82f6 80%, var(--fg));
+  outline-offset: 0;
+}
 /* Detail-panel role chip: same hues, pill-shaped. */
 .syn-chip {
   display: inline-block;

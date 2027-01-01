@@ -14,7 +14,7 @@ describe('color guide', () => {
     await user.click(screen.getByRole('button', { name: 'Highlight colors' }));
     const dialog = screen.getByRole('dialog', { name: 'Highlight colors' });
     const roles = ['s', 'v', 'o', 'io', 'p', 'vc', 'adv', 'pp', 'aux', 'unknown'].map((role) => roleClass(role)!);
-    for (const cls of [...roles, 'finite-verb', 'participle-verb', 'infinitive-verb', 'clause', 'same-subject']) {
+    for (const cls of [...roles, 'finite-verb', 'participle-verb', 'infinitive-verb', 'antecedent', 'clause', 'same-subject']) {
       expect(dialog.querySelector(`.syn-chip.${cls}`), cls).not.toBeNull();
     }
     expect(dialog).not.toHaveTextContent('Highlighting is off');

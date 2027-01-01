@@ -99,6 +99,8 @@ interface Props {
   selectedClauseId: string | null;
   /** Place of the selected token in its sentence; the sentence's clauses are bracketed. */
   selectedSentence?: Sentence;
+  /** What the selected pronoun refers to; those words get an outline. */
+  selectedRefersTo?: ReadingToken['refersTo'];
   /** Whether clause/role highlighting is enabled (Settings). */
   syntaxOn: boolean;
   /** Vocabulary mode: hide glosses for known words (Both mode only). */
@@ -106,10 +108,10 @@ interface Props {
   holdToSelect: boolean;
   knownLexemes: Set<string>;
   knownParses: Set<string>;
-  /** Toggle a word known (double-tap, or opt-in long-press in Gloss/Both). */
   /** This verse's variant letters, by word. */
   variants?: VerseVariants;
   onVariant?(shown: ShownVariant): void;
+  /** Toggle a word known (double-tap, or opt-in long-press in Gloss/Both). */
   onMark(token: ReadingToken): void;
   onSelect(token: ReadingToken): void;
 }
@@ -182,6 +184,7 @@ export const VerseView = memo(function VerseView({
   selectedId,
   selectedClauseId,
   selectedSentence,
+  selectedRefersTo,
   syntaxOn,
   vocabOn,
   holdToSelect,
@@ -194,8 +197,12 @@ export const VerseView = memo(function VerseView({
 }: Props) {
   const shaded = (sentence?: Sentence) =>
     Boolean(syntaxOn && sentence && sentence.id === selectedSentence?.id);
-  /** A word's role tint. */
+  /** A word's role tint, and the outline of a pronoun's antecedent. */
   const tintOf = (token: ReadingToken) => {
+    const tint = roleTintOf(token);
+    return syntaxOn && selectedRefersTo?.some(({ word }) => word === token.id) ? `${tint ? `${tint} ` : ''}antecedent` : tint;
+  };
+  const roleTintOf = (token: ReadingToken) => {
     const { syntax } = token;
     if (syntax?.sentence) {
       return shaded(syntax.sentence) && selectedSentence ? roleTint(token, syntax.sentence, selectedSentence) : undefined;
