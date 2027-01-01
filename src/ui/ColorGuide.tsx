@@ -94,6 +94,16 @@ export function ColorGuide() {
           </section>
 
           <section className="settings-section">
+            <h3>Who a pronoun refers to</h3>
+            <p className="settings-note">
+              Tap a pronoun in the Greek New Testament, such as <Greek>αὐτός</Greek> “he” or <Greek>ὅς</Greek> “who”. Where the source links it to the
+              word it stands for (its antecedent), the word details name that word and its verse under “Refers to”. In <Greek>αὐτοῖς</Greek> “to
+              them” in Mark 9:4, that is Jesus, Peter, James and John. The link is the source editors’ reading. That word
+              gets no color of its own in the text: yellow shows clauses, not what a pronoun refers to.
+            </p>
+          </section>
+
+          <section className="settings-section">
             <h3>Finding the main verb in Greek</h3>
             <p className="settings-note">
               Start with the verbs filled in orange, and the red or purple one if the tapped clause has a finite verb. Set aside those in clauses that
