@@ -75,6 +75,82 @@ work	ref	verdict	english	confidence	reason
 022	5:12	keep		high	
 022	5:13	keep		high	
 022	5:14	keep		high	
+022	5:15	keep		high	
+022	5:16	keep		high	
+022	5:17	keep		high	
+022	5:18	keep		high	
+022	5:19	keep		medium	The wish to forgo more money fits the mother's concern for her child.
+022	5:20	keep		high	
+022	5:21	keep		high	
+022	5:22	keep		high	
+022	6:1	keep		high	
+022	6:2	keep		high	
+022	6:3	keep		high	
+022	6:4	keep		high	
+022	6:5	fix	And{1}|the angel{4,5}|said{2}|to him,{3}|“Cut open{6}|the fish{7,8}|and{9}|take out{10}|its{19}|gall{11,12}|and{13}|heart{14,15}|and{16}|liver,{17,18}|and{20}|keep{21}|them{22}|with{23}|you,{24}|and{25}|throw away{28}|the entrails,{26,27}|for{30}|its{42}|gall{34,35}|and{36}|heart{37,38}|and{39}|liver{40,41}|are{29}|useful{33}|as{31}|medicine.”{32}	high	The idea of setting aside belongs to ἀπόθες while μετά means “with.”
+022	6:6	keep		high	
+022	6:7	keep		high	
+022	6:8	keep		high	
+022	6:9	fix	And{1}|as for the gall,{2,3}|use it to anoint{4}|the eyes{6}|of a person{5}|on{10}|whose{7}|eyes{11}|white films{8}|have formed,{9}|then blow{12}|on{13}|them,{14}|on{15}|the white films,{16,17}|and{18}|they recover.”{19}	high	The pronoun at 11 refers to the eyes and λευκώματα means only the white films.
+022	6:10	keep		high	
+022	6:11	keep		high	
+022	6:12	keep		high	
+022	6:13	fix	And{1}|he said,{2}|“You have the right{3,4}|to take{5}|her.{6}|And{7}|listen{8}|to me,{9}|brother,{10}|and{11}|I will speak{12}|to her father{13,14}|about{15}|the girl{16,17}|this very night,{18,19,20}|so that{21}|we may take{22}|her{24}|for you{23}|as a bride.{25}|And{26}|when{27}|we return{28}|from{29}|Raguel,{30}|we will celebrate{31}|her wedding.{32,33,34}|And{35}|I know{36}|that{37}|Raguel{41}|will certainly not{38,39}|be able{40}|to keep{42}|her{43}|from{44}|you{45}|or{46}|to betroth her{47}|to another,{48}|or he would incur{49}|death{50}|according to{51}|the judgment{52,53}|of the book{54,55}|of Moses,{56}|and{57}|because{58,59}|he knows{60}|that{61}|the right of inheritance{63}|belongs{64}|to you{62}|to take{65}|his daughter{66,67,68}|ahead of{69}|every{70}|man.{71}|And{72}|now{73}|listen{74}|to me,{75}|brother,{76}|and{77}|let us speak{78}|about{79}|the girl{80,81}|this very night,{82,83,84}|and{85}|we will betroth{86}|her{88}|to you.{87}|And{89}|when{90}|we return{91}|from{92}|Rhages,{93}|we will take{94}|her{95}|and{96}|lead{97}|her{98}|with{99}|us{100}|to{101}|your house.”{102,103,104}	high	The single infinitive at 65 means taking his daughter by right of inheritance and 86 supplies the betrothal.
+022	6:14	keep		high	
+022	6:15	fix	And{1}|now{2}|I{4}|am afraid,{3}|because{5}|it does not{7}|harm{8}|her,{6}|but{9}|whoever{10,11}|wishes{12}|to come near{13}|her,{14}|it kills{15}|him.{16}|I am{18}|the only child{17}|of my father.{19,20,21}|I fear I may{22}|die{23}|and{24}|bring down{25}|the life{26,27}|of my father{28,29,30}|and{31}|my mother{32,33,34}|to{39}|their grave{40,41,42}|with{35}|anguish{36}|over{37}|me,{38}|and{43}|they have{47,48}|no{46}|other{45}|son{44}|to{49}|bury{50}|them.”{51}	high	The verb κατάξω means “bring down” and εἰς introduces the destination.
+022	6:16	keep		high	
+022	6:17	keep		high	
+022	6:18	fix	And{1}|the demon{3,4}|will smell it{2}|and{5}|flee,{6}|and{7}|will never{9}|again{8}|appear{10}|around{11}|her{12}|for all time.{13,14,15}|And{16}|when{17}|you are about{18}|to be{19}|with{20}|her,{21}|first{23}|both of you{24}|get up,{22}|and{25}|pray{26}|and{27}|implore{28}|the Lord{29,30}|of heaven{31,32}|that{33}|mercy{34}|and{36}|salvation{37}|may come{35}|upon{38}|you.{39}|And{40}|do not{41}|be afraid,{42}|for{44}|she is{45}|allotted{46}|to you{43}|from before{47}|the ages;{48,49}|and{50}|you{51}|will save{53}|her,{52}|and{54}|she will go{57}|with{55}|you.{56}|And{58}|I suppose{59}|that{60}|you will have{61,62}|children{65}|by{63}|her,{64}|and{66}|they will be{67}|to you{68}|like{69}|brothers.{70}|Do not{71}|worry.”{72,73}|And{74}|when{75}|Tobias{77}|heard{76}|the words{78,79}|of Raphael,{80}|and{81}|that{82}|she is{83}|a sister to him,{84,85}|from{86}|the seed{87,88}|of the house{89,90}|of his father,{91,92,93}|he loved{95}|her{96}|very much,{94}|and{97}|his heart{98,99,100}|clung{101}|to{102}|her.{103}	high	The whole expression of duration includes πάντα at 14 meaning “all.”
+022	7:1	keep		medium	The welcome conveys the pleasure implied by καλῶς ἤλθατε ὑγιαίνοντες.
+022	7:2	keep		medium	Raguel is recognizing the resemblance to the father later named Tobit.
+022	7:3	fix	And{1}|Edna{4}|asked{2}|them{3}|and{5}|said{6}|to them,{7}|“Where are you from,{8,9}|brothers?”{10}|And{11}|they said{12}|to her,{13}|“We{18}|are of{14}|the sons{15,16}|of Naphtali{17}|who{19}|were taken captive{20}|in{21}|Nineveh.”{22}	high	The question word includes “from” and the aorist participle describes being taken captive.
+022	7:4	keep		high	
+022	7:5	keep		high	
+022	7:6	keep		high	
+022	7:7	keep		high	
+022	7:8	keep		high	
+022	7:9	keep		high	
+022	7:10	keep		high	
+022	7:11	fix	I have given{1}|her{2}|to seven{3}|men{4}|from among our relatives,{5,6,7}|and{8}|all{9}|died{10}|on the night{11,12}|when{13}|they went in{14}|to{15}|her.{16}|But{17}|now,{18}|child,{19}|eat{20}|and{21}|drink,{22}|and{23}|the Lord{24}|will act{25}|on your behalf.”{26,27}|And{28}|Tobias{30}|said,{29}|“I will certainly not{31,32}|eat{33}|anything here{34}|or{35,36}|drink{37}|until{38,39}|you settle{40}|the matter{41}|that concerns me.”{42,43}|And{44}|Raguel{47}|said{45}|to him,{46}|{48}|“I will do so.{49}|And{50}|she{51}|is given{52}|to you{53}|according to{54}|the judgment{55,56}|of the book{57,58}|of Moses,{59}|and{60}|from{61}|heaven{62,63}|it has been decreed{64}|that she be given{66}|to you.{65}|Take{67}|your sister.{68,69,70}|From{71}|now{72,73}|you{74}|are{76}|her{77}|brother{75}|and{78}|she{79}|is your sister.{80,81}|She has been given{82}|to you{83}|from{84}|today{85,86}|and{87}|for{88}|ever.{89,90}|And{91}|the Lord{92,93}|of heaven{94,95}|will prosper{96}|you,{97}|child,{98}|this night,{99,100,101}|and{102}|may he show{103}|you{104,105}|mercy{106}|and{107}|peace.”{108}	high	The seven men were relatives themselves and ἐντεῦθεν adds where Tobias refuses to eat.
+022	7:12	fix	And{1}|Raguel{3}|called{2}|Sarah{4}|his daughter,{5,6,7}|and{8}|she came{9}|to{10}|him,{11}|and{12}|taking{13}|her{16}|by the hand{14,15}|he gave{17}|her{18}|to him{19}|and{20}|said,{21}|“Take her{22}|according to{23}|the law{24,25}|and{26}|according to{27}|the ruling{28,29}|written{30,31}|in{32}|the book{33,34}|of Moses{35}|that she be given{36}|to you{37}|as your wife.{38,39}|Keep her,{40}|and{41}|take her{42}|to{43}|your father{44,45,46}|in good health.{47}|And{48}|may the God{49,50}|of heaven{51,52}|grant{53}|you{54}|peace.”{55}	medium	The dangling “to give you the wife” obscures the content of the ruling.
+022	7:13	keep		high	
+022	7:14	keep		high	
+022	7:15	keep		high	
+022	7:16	keep		high	
+022	7:17	keep		high	
+022	8:1	fix	And{1}|when{2}|they had finished{3}|eating{4,5}|and{6}|drinking,{7}|they wished{8}|to go to bed,{9}|and{10}|they led away{11}|the young man{12,13}|and{14}|brought{15}|him{16}|into{17}|the room.{18,19}	high	The verb at 11 includes “away” and καί at 14 means “and.”
+022	8:2	keep		high	
+022	8:3	fix	And{1}|the smell{2,3}|of the fish{4,5}|held off{6}|the demon,{9,10}|and{7}|it ran away{8}|up{11}|into{12}|the regions{13,14}|of Egypt.{15}|And{16}|Raphael{18}|went{17}|and tied its feet together{19,20}|there{21}|and{22}|bound it{23}|at once.{24}	high	The verb συνεπόδισεν refers to binding the feet while ἐκεῖ only means “there.”
+022	8:4	keep		high	
+022	8:5	keep		high	
+022	8:6	keep		high	
+022	8:7	keep		high	
+022	8:8	keep		high	
+022	8:9	keep		high	
+022	8:10	keep		high	
+022	8:11	keep		high	
+022	8:12	fix	and{1}|said,{2}|“Send{3}|one{4}|of the maids,{5,6}|and{7}|let her go in{8}|and see{9}|whether{10}|he is alive,{11}|and{12}|if{13}|he is dead,{14}|we can then{15,16}|bury{17}|him{18}|so that{19}|no one{20}|may know.”{21}	medium	The English needs a main clause after the condition about his death.
+022	8:13	keep		high	
+022	8:14	keep		high	
+022	8:15	keep		high	
+022	8:16	keep		high	
+022	8:17	fix	And{1}|blessed{2}|are you,{3}|because{4}|you have had mercy on{5}|two{6}|only children.{7}|Show{8}|them,{9}|Master,{10}|mercy{11}|and{12}|salvation,{13}|and{14}|complete{15}|their life{16,17,18}|with{19}|gladness{20}|and{21}|mercy.”{22}	high	The entire idea of bringing to completion belongs to συντέλεσον at 15.
+022	8:18	keep		high	
+022	8:19	keep		medium	Preparing the animals for the feast can include slaughtering them.
+022	8:20	keep		high	
+022	8:21	fix	And{1}|of all that{2}|I{3}|own,{4}|take{5}|at once{6}|the half{7,8}|and{9}|go{10}|in good health{11}|to{12}|your father.{13,14,15}|And{16}|the other{17,18}|half,{19}|when{20}|both{23}|I{22}|and{24}|my wife{25,26,27}|die,{21}|is{29}|yours.{28}|Take courage,{30}|child.{31}|I am{32}|your{33}|father{34,35}|and{36}|Edna{37}|is your mother,{38,39,40}|and{41}|we{46}|are{45}|with{42}|you{43}|now{44}|and{47}|with your sister.{48,49,50}|From{51}|now on{52,53}|we will be with you{54}|forever.{55,56,57}|Take courage,{58}|child.”{59}	medium	The Greek repeats “now” and “we are” and explicitly joins the sister with καί at 47.
+022	9:1	keep		high	
+022	9:2	keep		high	
+022	9:4	keep		high	
+022	9:3	keep		high	
+022	9:5	keep		high	
+022	9:6	keep		medium	The final pronoun most likely refers back to the father whom Tobias resembles.
+022	10:1	fix	Now{2}|day by day{1,3,4,5}|Tobit{7}|was counting{6}|the days,{8,9}|in{10}|how many{11}|he would get there{12}|and{13}|in{14}|how many{15}|he would return.{16}|And{17}|when{18}|the days{20,21}|were completed{19}|and{22}|his son{23,24,25}|had not{26}|arrived,{27}	high	The repeated expression for each day belongs together since Ἑκάστην alone means “each.”
+022	10:2	fix	he said,{1}|“Can it be{2,3}|that he has been detained{4}|there?{5}|Or{6}|can it be that{7,8}|Gabael{10,11}|has died,{9}|and{12}|no one{13}|is giving{15}|him{14}|the money?”{16,17}	high	The article at 10 belongs with Gabael and cannot supply “that.”
+022	10:3	keep		high	
+022	10:4	keep		high	
+022	10:5	keep		high	
+022	10:6	fix	And{1}|Tobit{2}|kept saying{3}|to her,{4}|“Hush,{5}|do not{6}|worry,{7,8}|my sister.{9}|He is well.{10}|And{11}|surely{12}|some distraction{13}|has come upon{15}|them{14}|there.{16}|And{17}|the man{18,19}|who{20}|went{21}|with{22}|him{23}|is{25}|trustworthy,{24}|and{26}|is one{27}|of our brothers.{28,29,30}|Do not{31}|grieve{32}|over{33}|him,{34}|my sister,{35}|soon{36}|he will be here.”{37}	medium	The adverb μάλα can affirm the explanation and does not directly modify the noun as “great.”
 035	1:1	keep		high	
 035	1:2	keep		high	
 035	1:3	keep		high	
