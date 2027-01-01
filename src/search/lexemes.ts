@@ -1,6 +1,6 @@
 import { foldAccents, foldGreekSearch } from '@/domain/normalize';
 import type { GreekLexiconEntry } from '@/io/greekLexicon';
-import { normalizeStrong, type StrongsEntry } from '@/io/strongs';
+import { normalizeStrong, strongLabel, type StrongsEntry } from '@/io/strongs';
 
 /**
  * Dictionary-grade gloss cleanup and lexeme merging for the Search panel's
@@ -486,8 +486,8 @@ export function mergeEnglishGlosses(
 /** Format Strong's prefix for an original-language lexeme row ("G746", "G39, G40", "G3778 (+11)"). */
 export function formatStrongsPrefix(strongs: string[]): string {
   if (strongs.length === 0) return '';
-  if (strongs.length <= 2) return strongs.join(', ');
-  return `${strongs[0]} (+${strongs.length - 1})`;
+  if (strongs.length <= 2) return strongs.map(strongLabel).join(', ');
+  return `${strongLabel(strongs[0]!)} (+${strongs.length - 1})`;
 }
 
 /** Format compact lemma preview for a merged English gloss row. */

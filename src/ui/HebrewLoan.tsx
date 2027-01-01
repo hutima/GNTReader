@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { loadStrongs, strongsEntry, type StrongsEntry } from '@/io/strongs';
+import { loadStrongs, strongLabel, strongsEntry, type StrongsEntry } from '@/io/strongs';
 
 /** A Hebrew Strong's entry behind an LXX word: the number opens it in the lexicon. */
 export function HebrewLoan({ number, onOpen }: { number: string; onOpen: (query: string) => void }) {
@@ -16,7 +16,7 @@ export function HebrewLoan({ number, onOpen }: { number: string; onOpen: (query:
 
   return (
     <>
-      <button type="button" className="link" onClick={() => onOpen(number)}>{number}</button>
+      <button type="button" className="link" onClick={() => onOpen(number)}>{strongLabel(number)}</button>
       {entry && <> <span className="hbo" lang="he" dir="rtl">{entry.lemma}</span>
         {entry.translit && <> <span lang="hbo-Latn">{entry.translit}</span></>}</>}
     </>

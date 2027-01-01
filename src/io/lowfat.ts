@@ -7,6 +7,7 @@ import type {
 } from '@/domain/schema';
 import type { BookInfo } from './books';
 import { restyleGreekGlosses } from './divinePronouns';
+import { placeGlosses } from './hebrewGlosses';
 import { placeWords, type SentencePlace } from './sentences';
 
 /**
@@ -478,6 +479,8 @@ interface WordReader {
   morphOf(w: Element): Morphology | undefined;
   strongOf(w: Element): string | undefined;
   translitOf(w: Element): string | undefined;
+  /** Glosses that the source puts at the wrong part of a word, by word id. */
+  glossesOf?(words: readonly (readonly [string, Element])[]): ReadonlyMap<string, string>;
 }
 
 const greekReader: WordReader = {
@@ -498,6 +501,23 @@ const hebrewReader: WordReader = {
   morphOf: hboMorphOf,
   strongOf: (w) => w.getAttribute('strongnumberx') ?? undefined,
   translitOf: (w) => w.getAttribute('transliteration') ?? undefined,
+  glossesOf(words) {
+    const placed = new Map<string, string>();
+    for (let from = 0, to = 0; from < words.length; from = to) {
+      // The parts of one written word have one ref.
+      const ref = words[from]![1].getAttribute('ref');
+      while (to < words.length && words[to]![1].getAttribute('ref') === ref) to++;
+      const parts = words.slice(from, to);
+      placeGlosses(parts.map(([, w]) => ({
+        kind: classOf(w),
+        type: w.getAttribute('type') ?? undefined,
+        strong: w.getAttribute('strongnumberx') ?? undefined,
+        gloss: w.getAttribute('gloss') ?? '',
+        english: w.getAttribute('english') ?? undefined,
+      }))).forEach((gloss, i) => placed.set(parts[i]![0], gloss));
+    }
+    return placed;
+  },
 };
 
 function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions): ReadingChapter[] {
@@ -513,6 +533,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
   const subCounter = new Map<string, number>();
   const clauseIds: ClauseIds = { byClause: new Map(), uses: new Map() };
   const sentences = sentencesByWord(words);
+  const glosses = reader.glossesOf?.(words);
 
   for (const [id, w] of words) {
     const ref = w.getAttribute('ref');
@@ -546,7 +567,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
       after: w.getAttribute('after') ?? undefined,
       lemma: w.getAttribute('lemma') ?? undefined,
       transliteration: reader.translitOf(w),
-      gloss: w.getAttribute('gloss') ?? w.getAttribute('english') ?? undefined,
+      gloss: glosses?.get(id) ?? w.getAttribute('gloss') ?? w.getAttribute('english') ?? undefined,
       strong: reader.strongOf(w),
       pos: reader.posOf(w),
       morphology: reader.morphOf(w),

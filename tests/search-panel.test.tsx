@@ -179,7 +179,7 @@ describe('SearchPanel modes and scopes', () => {
     const list = screen.getByRole('list');
     expect(list).toHaveTextContent('H430 - אֱלֹהִים - God');
     expect(list).toHaveTextContent('H1254 - בָּרָא - create');
-    expect(list).toHaveTextContent('H7791, H7792 - שׁוּר - wall');
+    expect(list).toHaveTextContent('H7791, H7792(A) - שׁוּר - wall');
 
     await user.click(screen.getByRole('tab', { name: 'English gloss' }));
     const buttons = within(list).getAllByRole('button');

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { OT_BOOKS } from '@/io/books';
 import { hebrewSourceId, loadHebrewLexicon, type HebrewLexicon, type HebrewWord } from '@/io/hebrewLexicon';
-import { bareHebrewStrong } from '@/io/strongs';
+import { bareHebrewStrong, editorialGloss, strongLabel } from '@/io/strongs';
 import { bookUses, passagesOf, type Passage } from './bookUses';
 import { EntryWindow, Testament } from './EntryWindow';
 
@@ -27,7 +27,7 @@ export function HebrewEntryModal({ word, onClose }: { word: HebrewWord; onClose(
 
   return (
     <EntryWindow label={word.lemma} onClose={onClose} heading={<>
-      <span className="hit-ref">{word.strongs.join(', ')}</span>
+      <span className="hit-ref">{word.strongs.map(strongLabel).join(', ')}</span>
       <span className="hbo" lang="he" dir="rtl">{word.lemma}</span>
     </>}>
       <p>(OT) - {word.gloss}</p>
@@ -39,7 +39,7 @@ export function HebrewEntryModal({ word, onClose }: { word: HebrewWord; onClose(
         lexemes: numbers.map(hebrewSourceId),
         lexemeBooks: books.map(({ num }) => `hbo:${num}`),
       }} />
-      {lexicon && <p className="hint">{books.length ? 'Each book lists up to three examples.' : 'This number is not used in the text of this app.'} Definition: Strong’s.</p>}
+      {lexicon && <p className="hint">{books.length ? 'Each book lists up to three examples.' : 'This number is not used in the text of this app.'} Definition: {numbers.some(editorialGloss) ? 'GNT Reader' : 'Strong’s'}.</p>}
     </EntryWindow>
   );
 }

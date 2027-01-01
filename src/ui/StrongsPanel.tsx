@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { ReadingLanguage } from '@/domain/schema';
-import { loadStrongs, searchStrongs, type StrongsEntry } from '@/io/strongs';
+import { loadStrongs, searchStrongs, strongLabel, type StrongsEntry } from '@/io/strongs';
 import { lxxLoansOf } from '@/io/lxxHebrewLoans';
 import { preloadLexicons } from '@/io/preloadLexicons';
 import { firstByLetter, initialGreekLetter, initialHebrewLetter } from '@/search/lexemes';
@@ -228,8 +228,7 @@ export function StrongsPanel() {
                       >
                         <div className="hit strongs-hit" onClick={() => void openEntry(e)}>
                           <span className="hit-ref">
-                            {e.language === 'hbo' ? 'H' : 'G'}
-                            {e.strong}
+                            {strongLabel(`${e.language === 'hbo' ? 'H' : 'G'}${e.strong}`)}
                           </span>
                           <span className={`hit-surface ${e.language}`}>{e.lemma}</span>
                           <span className={`hit-meta${e.language === 'hbo' && lxxLoansOf(e.strong).length ? ' has-loan' : ''}`}>

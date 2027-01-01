@@ -1,5 +1,6 @@
 import type { GreekLexiconKind } from '@/io/greekLexicon';
 import { foldAccents, foldGreekSearch } from '@/domain/normalize';
+import { askedAramaicStrong } from '@/io/strongs';
 import { transliterated } from './transliteration';
 
 /** A dictionary word as the family view needs it. `key` is a `GreekHeadword.id` or a bare Hebrew Strong's number. */
@@ -78,6 +79,8 @@ const latin = (text: string) => foldAccents(text.normalize('NFC').replace(/ç/gi
 
 /** How well a word answers a query: 5 the word itself, 4 its meaning, 3 another rendering, 2 its beginning, 1 the beginning of its meaning. */
 function rank(word: FamilyWord, query: string): number {
+  const aramaic = askedAramaicStrong(query);
+  if (aramaic) return word.language === 'hbo' && word.key === aramaic ? 5 : 0;
   const number = /^[gh]?0*(\d+)$/iu.exec(query)?.[1];
   if (number) return word.strongs.some((strong) => strong.slice(1) === number && (!/^[gh]/iu.test(query) || strong[0] === query[0]!.toUpperCase())) ? 5 : 0;
   const script = /[\u0370-\u03ff\u1f00-\u1fff\u0590-\u05ff]/u.test(query);

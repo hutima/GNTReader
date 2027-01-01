@@ -47,8 +47,8 @@ export function chapterCacheKey(sourceId: string, bookNum: number, chapter: numb
   if (sourceId.startsWith('berean-standard-bible-')) return `${sourceId}-lines-v3/${bookNum}/${chapter}`;
   // v2: divine pronouns in lowercase in the glosses. v3: one id per clause, participle uses. v4: sentences. v5: the word that stands for a subject. v6: words that introduce a clause.
   if (sourceId === 'macula-greek-sblgnt-lowfat') return `${sourceId}-v6/${bookNum}/${chapter}`;
-  // v2: one id per clause. v3: sentences.
-  if (sourceId.startsWith('macula-hebrew')) return `${sourceId}-v3/${bookNum}/${chapter}`;
+  // v2: one id per clause. v3: sentences. v4: glosses at the part of the word they translate.
+  if (sourceId.startsWith('macula-hebrew')) return `${sourceId}-v4/${bookNum}/${chapter}`;
   if (sourceId !== LXX_SOURCE) return `${sourceId}/${bookNum}/${chapter}`;
   const revision = LXX_WORKS.find((work) => work.bookNum === bookNum)?.morphologyRevision;
   const source = revision ? `${LXX_SOURCE}-v${revision}` : LXX_CACHE_SOURCE;
