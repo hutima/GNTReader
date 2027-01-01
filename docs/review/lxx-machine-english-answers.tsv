@@ -559,6 +559,52 @@ work	ref	verdict	english	confidence	reason
 035	18:12	keep		medium	SCAN? The course of the lights suggests πορείᾳ for πορίᾳ.
 035	18:13	fix	In{1}|the fear{2}|of God{3}|is their way{4,5,6}|every{7,8}|day,{9}|from{10}|the day{12}|when{11}|God{15,16}|created{13}|them,{14}|and{17}|to{18}|eternity.{19}	high	The relative ἧς introduces the creation clause and should be linked separately from God.
 035	18:14	keep		high	
+054	1:1	keep		high	
+054	1:2	keep		high	
+054	1:3	keep		high	
+054	1:4	keep		medium	The form προσήγοντο permits a passive reading, though the visitors may have come on their own.
+054	1:5	keep		high	
+054	1:6	keep		high	
+054	1:7	fix	These men{1}|saw{2}|a woman{3}|beautiful{4}|in{5}|appearance,{6}|the wife{7}|of a brother{8}|of theirs{9}|from{10}|the sons{11,12}|of Israel,{13}|Susanna{15}|by name,{14}|daughter{16}|of Hilkiah{17}|and wife{18}|of Joakim,{19}|walking{20}|in{21}|her{26}|husband’s{24,25}|garden{22,23}|toward evening.{27,28}	high	The singular ἀδελφοῦ supplies “a brother” and αὐτῶν supplies only the possessive.
+054	1:8	keep		high	
+054	1:9	keep		high	
+054	1:10	keep		high	
+054	1:12	fix	And{1}|when{2}|it was{3}|early morning,{4}|they would come,{5}|deceiving{6}|each other,{7}|racing to see{8}|which of them{9}|would be the first{12}|to appear{10}|before her{11}|and{13}|speak{14}|to{15}|her.{16}	medium	The direct object ἀλλήλους makes each man the target of the other’s deceit.
+054	1:13	fix	And{1}|look,{2}|she{3}|was walking,{7}|as{4,5}|was her custom,{6}|and{8}|one{9,10}|of the elders{11,12}|had arrived,{13}|and{14}|look,{15}|the other{16,17}|came,{18}|and{19}|one{20}|questioned{23}|the other,{21,22}|saying,{24}|“Why{25}|have you{26}|gone out{29}|so{27}|early{28}|without{30}|taking me along?”{31,32}	high	The action of taking someone along belongs to παραλαβών rather than to με alone.
+054	1:14	keep		high	
+054	1:19	keep		high	
+054	1:22	fix	And{1}|the{4}|Jewish woman{5}|said{2}|to them,{3}|“I know{6}|that{7}|if{8}|I do{9}|this,{10}|it is{13}|death{11}|for me,{12}|and{14}|if{15}|I do not{16}|do it,{17}|I will not{18}|escape{19}|your{22}|hands.{20,21}	high	The second πράξω supplies “do it” while οὐκ negates escape.
+054	1:23	keep		high	
+054	1:28	fix	But{2}|the{1}|lawless{3}|men{4}|turned away,{5}|muttering threats{6}|to{7}|themselves{8}|and{9}|lying in wait{10}|so that{11}|they might kill{12}|her.{13}|And{14}|they came{15}|to{16}|the assembly{17,18}|of the city{19,20}|where{21}|they were living,{22}|and{23}|all{28}|the{29}|sons{30}|of Israel{31}|who were{25,26}|there{27}|sat in council.{24}	high	The verb θανατώσουσιν conveys killing and αὐτήν means only “her.”
+054	1:29	keep		high	
+054	1:30	fix	And{2}|when{1}|the{4}|woman{5}|arrived{3}|with{6}|her{9}|father{7,8}|and{10}|mother,{11,12}|her{19}|male servants{14,15}|and{16}|maidservants,{17,18}|numbering{20,21,22}|five hundred,{23}|also{13}|came,{24}|as did{25}|Susanna’s{28}|four{29}|little children.{26,27}	high	The participle ὄντες goes with the count of servants and παρεγένοντο says they came.
+054	1:31	keep		high	
+054	1:32	keep		medium	The chain of genitives permits reading her beauty as the object of desire.
+054	1:33	keep		high	
+054	1:34	keep		high	
+054	1:35	fix	But{2}|her{4}|heart{1,3}|trusted{5}|in{6}|the Lord{7}|her{10}|God,{8,9}|and{11}|she looked up{12}|and wept{13}|within{14}|herself,{15}|saying,{16}	medium	The pluperfect ἐπεποίθει describes her continuing trust at the time of the prayer.
+054	1:35a	keep		high	
+054	1:36	keep		high	
+054	1:37	keep		medium	The context of the charge supports reading ὁμιλοῦντας as intimate contact.
+054	1:38	keep		high	
+054	1:39	keep		high	
+054	1:40	keep		high	
+054	1:41	keep		high	
+054	1:44	fix	And{1}|look,{2}|as she{5}|was being led out{6}|to die,{7}|there was an angel{3}|of the Lord!{4}|And{8}|the{10}|angel{11}|gave,{9}|just as{12}|he had been commanded,{13}|a spirit{14}|of understanding{15}|to Daniel,{18}|who was{17}|a young man.{16}	high	The participle ὄντι describes Daniel’s age and does not mean “named.”
+054	1:48	keep		medium	Susanna is still alive, so “condemned to death” conveys the force of Daniel’s accusation.
+054	1:51	keep		high	
+054	1:51a	keep		high	
+054	1:52	keep		high	
+054	1:53	fix	You were entrusted{1}|to hear{2}|and{3}|judge{4}|cases{5}|that carried{7}|the death penalty,{6}|and{8,10}|you condemned{12}|the{9}|innocent{11}|but{14}|released{16}|the{13}|guilty,{15}|although the{17}|Lord{18}|says,{19}|‘You shall not{23}|put to death{24}|an innocent{20}|and{21}|righteous person.’{22}	high	The article τούς belongs with “guilty” and ἠφίεις supplies the entire act of release.
+054	1:54	keep		high	
+054	1:55	keep		high	
+054	1:56	fix	And{1}|after removing{3}|this man,{2}|he said{4}|to bring{5}|the{7}|other{8}|to him,{6}|and{9}|he said{12}|to this one{10}|also,{11}|“Why{13,14}|is your{18}|seed{16,17}|corrupt,{15}|like that{19}|of Sidon{20}|and{21}|not{22}|like that of{23}|Judah?{24}|Beauty{25,26}|deceived{28}|you{27}|— that petty{29,30}|lust.{31}	high	The word “also” belongs with the connective δέ rather than the question διὰ τί.
+054	1:57	keep		high	
+054	1:58	keep		high	
+054	1:59	fix	And{1}|Daniel{3}|said,{2}|“Sinner!{4}|Now{5}|the{6}|angel{7}|of the Lord{8}|stands{11}|holding{12}|the{9}|sword,{10}|until{13}|the{14}|people{15}|destroy{16}|you both,{17}|so that{18}|he may saw you in two.”{19,20}	high	The links for καί and εἶπεν were reversed, and ὑμᾶς addresses both men before the singular σε.
+054	1:60	keep		high	
+054	1:62a	keep		high	
+054	1:62b	unsure		low	The phrase εἰς υἱοὺς δυνατοὺς νεωτέρους may describe the young sons directly rather than what they should become.
 056	1:1	keep		high	
 056	1:2	fix	And{1}|the Lord{4}|handed it over{2,3}|into{5}|his{7}|hands,{6}|and{8}|Joakim{9}|the king{10,11}|of Judah,{12,13}|and{14}|some{16}|portion{15}|of the{17}|sacred{18}|vessels{19}|of the Lord,{20,21}|and{22}|he took{23}|them{24}|to{25}|Babylon,{26}|to{27}|the land{28}|of Shinar,{29}|into{30}|the house{31}|of his{34}|god,{32,33}|and{35}|as for the vessels,{36,37}|he also{38}|deposited{39}|them{40}|in{41}|his{44}|idol temple.{42,43}	high	The article τοῦ at position 20 belongs with the Lord, and both verb particles were attached to prepositions.
 056	1:3	keep		high	
