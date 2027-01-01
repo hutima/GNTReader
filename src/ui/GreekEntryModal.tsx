@@ -40,14 +40,24 @@ const ntUses = (entry: GreekHeadword) => bookUses(GNT_BOOKS, entry.nt.flatMap(([
     Number(num), count, refs.map(([chapter, verse]) => ({ chapter, verse, label: `${chapter}:${verse}` })),
   ])));
 
-function Testament({ title, books, onOpen }: {
-  title: string; books: BookUse[]; onOpen(book: number, passage: Passage): void;
+/** The generator keeps three verses for each book, so a book with more uses than that may have further verses. */
+const hasMore = (book: BookUse) => book.passages.length >= 3 && book.count > book.passages.length;
+
+function Testament({ title, name, books, onOpen, onSearch }: {
+  title: string; name: string; books: BookUse[]; onOpen(book: number, passage: Passage): void;
+  /** Searches one book, or the testament. */
+  onSearch(book?: number): void;
 }) {
   if (!books.length) return null;
   const total = books.reduce((sum, book) => sum + book.count, 0);
   return (
     <details className="entry-testament" open>
       <summary>{title} ({total.toLocaleString()})</summary>
+      {books.length > 1 && books.some(hasMore) && (
+        <button className="link entry-all" type="button" onClick={() => onSearch()}>
+          All {total.toLocaleString()} in the {name}
+        </button>
+      )}
       {books.map(book => (
         <div key={book.num} className="entry-book">
           <h4>{book.name} ({book.count.toLocaleString()})</h4>
@@ -58,6 +68,12 @@ function Testament({ title, books, onOpen }: {
                   onClick={() => onOpen(book.num, passage)}>{passage.label}</button>
               </li>
             ))}
+            {hasMore(book) && (
+              <li>
+                <button className="link entry-all" type="button" aria-label={`All ${book.count.toLocaleString()} in ${book.name}`}
+                  onClick={() => onSearch(book.num)}>All {book.count.toLocaleString()}</button>
+              </li>
+            )}
           </ul>
         </div>
       ))}
@@ -67,6 +83,14 @@ function Testament({ title, books, onOpen }: {
 
 function EntryBody({ entry, onOpenStrong }: { entry: GreekHeadword; onOpenStrong(query: string): void }) {
   const navigate = useAppStore(s => s.navigate);
+  const openSearch = useAppStore(s => s.openSearch);
+  const ot = lxxUses(entry);
+  const nt = ntUses(entry);
+  const search = (target: string) => openSearch({
+    text: entry.lemma, field: 'lemma',
+    lexemes: [...entry.lxx.map(([id]) => id), ...entry.nt.flatMap(([, , , ids]) => ids)],
+    lexemeBooks: [...ot.map(({ num }) => `lxx:${num}`), ...nt.map(({ num }) => `gnt:${num}`)],
+  }, target);
   const loans = [...new Set(entry.lxx.flatMap(([id]) => hebrewLoan(id.slice(4)) ?? []))];
   const spellings = [...new Set(entry.lxx.map(([, lemma]) => printed(lemma)))].filter(lemma => lemma !== entry.lemma);
   const sources = new Set(entry.lxx.flatMap(([id]) => lxxGlossSource(id.slice(4)) ?? []));
@@ -78,9 +102,11 @@ function EntryBody({ entry, onOpenStrong }: { entry: GreekHeadword; onOpenStrong
       {loans.map(loan => <p key={loan}>From Hebrew: <HebrewLoan number={loan} onOpen={onOpenStrong} /></p>)}
       {!entry.nt.length && entry.lxx.some(([, , status]) => status === 'ambiguous') &&
         <p className="hint">NT identity unresolved</p>}
-      <Testament title="Old Testament (LXX)" books={lxxUses(entry)}
+      <Testament title="Old Testament (LXX)" name="Old Testament" books={ot}
+        onSearch={book => search(book === undefined ? 'all-ot' : `lxx:${book}`)}
         onOpen={(book, { chapter, verse }) => navigate('ot', book, chapter, verse, 'lxx')} />
-      <Testament title="New Testament" books={ntUses(entry)}
+      <Testament title="New Testament" name="New Testament" books={nt}
+        onSearch={book => search(book === undefined ? 'all-nt' : `gnt:${book}`)}
         onOpen={(book, { chapter, verse }) => navigate('gnt', book, chapter, verse)} />
       <p className="hint">Each book lists its first few verses.{sources.size > 0 &&
         ` Definition: ${[...sources].map(source => glossSources[source]).join(', ')}.`}</p>

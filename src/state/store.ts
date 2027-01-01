@@ -284,6 +284,8 @@ interface AppState {
   strongsQuery: string;
   /** One-shot prefill for the search panel ("find occurrences"). */
   searchPrefill: SearchQuery | null;
+  /** Where a prefilled Greek search runs at once: `lxx:1` or `gnt:4` for a book, or a whole testament. */
+  searchTarget: string | null;
 
   navigate(testament: Testament, bookNum: number, chapter: number, verse?: number | string, edition?: OtEdition): void;
   /**
@@ -322,7 +324,7 @@ interface AppState {
   selectToken(token: ReadingToken | null): void;
   openPanel(panel: PanelView): void;
   openStrongs(query: string): void;
-  openSearch(prefill?: SearchQuery): void;
+  openSearch(prefill?: SearchQuery, target?: string): void;
   openSettings(): void;
   consumeSearchPrefill(): void;
 }
@@ -353,6 +355,7 @@ export const useAppStore = create<AppState>((set) => ({
   panel: 'none',
   strongsQuery: '',
   searchPrefill: null,
+  searchTarget: null,
 
   navigate(testament, bookNum, chapter, verse, edition = 'hebrew') {
     chapter = clampChapter(testament, bookNum, chapter, edition);
@@ -471,7 +474,7 @@ export const useAppStore = create<AppState>((set) => ({
   selectToken: (token) => set({ selectedToken: token }),
   openPanel: (panel) => set({ panel }),
   openStrongs: (query) => set({ panel: 'strongs', strongsQuery: query }),
-  openSearch: (prefill) => set({ panel: 'search', searchPrefill: prefill ?? null }),
+  openSearch: (prefill, target) => set({ panel: 'search', searchPrefill: prefill ?? null, searchTarget: target ?? null }),
   openSettings: () => set({ panel: 'settings' }),
-  consumeSearchPrefill: () => set({ searchPrefill: null }),
+  consumeSearchPrefill: () => set({ searchPrefill: null, searchTarget: null }),
 }));

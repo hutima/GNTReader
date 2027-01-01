@@ -47,6 +47,21 @@ describe('dictionary entry window', () => {
     expect([ot!.open, nt!.open]).toEqual([true, true]);
   });
 
+  it('searches a book or a testament for every use, only where there are more', () => {
+    const openSearch = vi.fn();
+    useAppStore.setState({ openSearch } as never);
+    const many: GreekHeadword['lxx'] = [[lxx[0]![0], 'σαβαώθ', 'matched', [],
+      { '001': [2, [[1, '1', '1'], [1, '1', '2']]], '048': [57, [[1, '1', '9'], [1, '1', '24'], [2, '2', '12']]] }]];
+    render(<GreekEntryModal entry={{ ...row, lxx: many }} onClose={() => {}} onOpenStrong={() => {}} />);
+    expect(screen.getAllByRole('button', { name: /^All/ }).map(item => item.getAttribute('aria-label') ?? item.textContent))
+      .toEqual(['All 59 in the Old Testament', 'All 57 in Isaiah']);
+    screen.getByRole('button', { name: 'All 57 in Isaiah' }).click();
+    screen.getByRole('button', { name: 'All 59 in the Old Testament' }).click();
+    expect(openSearch.mock.calls.map(call => call[1])).toEqual(['lxx:23', 'all-ot']);
+    expect(openSearch.mock.calls[0]![0]).toEqual({ text: 'Σαβαώθ', field: 'lemma',
+      lexemes: ['lxx:propernoun|σαβαώθ', 'nt:G4519:propernoun|Σαβαώθ'], lexemeBooks: ['lxx:1', 'lxx:23', 'gnt:6', 'gnt:20'] });
+  });
+
   it('links a Hebrew word in Greek letters to its Hebrew entry', () => {
     const opened: string[] = [];
     const briers: GreekHeadword['lxx'] = [['lxx:noun|ἁβαρκηνείν', 'ἁβαρκηνείν', 'unmatched', ['brier'], { '008': [1, [[8, '8', '7']]] }]];

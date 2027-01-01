@@ -1508,6 +1508,12 @@ button.hit:active {
   font-weight: 600;
   line-height: var(--touch);
 }
+.entry-testament > .entry-all {
+  min-height: var(--touch);
+}
+.entry-all {
+  font-weight: 600;
+}
 .entry-book h4 {
   margin: 0.4rem 0 0;
   font-weight: 500;

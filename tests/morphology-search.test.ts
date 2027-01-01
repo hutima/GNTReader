@@ -28,6 +28,12 @@ describe('morphology search on fixtures', () => {
     expect(r.filter((t) => t.verse === 1)).toHaveLength(3);
   });
 
+  it('a dictionary search finds its own entry only, whatever the text says', () => {
+    const r = hits(john1, { text: 'not read', field: 'lemma', lexemes: ['nt:G3056:noun|λόγοσ'] });
+    expect(r).toEqual(hits(john1, { text: 'λόγος', field: 'lemma' }));
+    expect(hits(john1, { lexemes: ['lxx:noun|λόγοσ'] })).toEqual([]);
+  });
+
   it('gloss search works', () => {
     const r = hits(john1, { text: 'beginning', field: 'gloss' });
     expect(r.length).toBeGreaterThanOrEqual(2); // 1:1, 1:2 ἀρχή

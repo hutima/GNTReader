@@ -2,6 +2,7 @@ import { foldAccents, foldGreekSearch, tidyGloss } from '@/domain/normalize';
 import type { ReadingToken, ReadingVerse, Testament } from '@/domain/schema';
 import { booksOf } from '@/io/books';
 import { LXX_BOOKS, type OtEdition } from '@/io/lxxBooks';
+import { greekLexicalKey } from '@/io/greekLexicalKey';
 import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
 import { lxxGlossForToken } from '@/io/lxxGlosses';
 import { loadChapter } from '@/io/sources';
@@ -24,6 +25,13 @@ export interface SearchQuery {
   strongs?: string[];
   /** Optional list of lemmas (OR-matched, exact accent-folded, e.g. from a merged lexeme or English gloss). */
   lemmas?: string[];
+  /**
+   * One dictionary word, by the source ids of its uses (`lxx:noun|ἀρχή`, `nt:G746:noun|ἀρχή`). Finds
+   * exactly the uses that the dictionary counts; `text` then only shows the word. Not capped.
+   */
+  lexemes?: string[];
+  /** The only books that hold `lexemes` (`lxx:1`, `gnt:4`), so that a testament search skips the rest. */
+  lexemeBooks?: string[];
   /** Restrict matches to tokens carrying a Strong's number (or verified NT crosswalk). */
   strongsOnly?: boolean;
   pos?: string;
@@ -42,6 +50,7 @@ export function isEmptyQuery(q: SearchQuery): boolean {
     q.strong?.trim() ||
     (q.strongs && q.strongs.length > 0) ||
     (q.lemmas && q.lemmas.length > 0) ||
+    (q.lexemes && q.lexemes.length > 0) ||
     q.strongsOnly ||
     q.pos ||
     q.case ||
@@ -125,8 +134,17 @@ export function parseLxxMorphologyFeatures(parsing: string): LxxParsedFeatures {
   return features;
 }
 
+/** The id under which the dictionary counts a Greek word; none for an uncertain parsing, which it leaves out. */
+function dictionarySourceId(token: ReadingToken): string | undefined {
+  if (token.language !== 'grc' || !token.lemma || !token.pos) return undefined;
+  const key = greekLexicalKey(token.lemma, token.pos);
+  if (token.lxxAnnotation) return token.lxxAnnotation.confidence === 'low' ? undefined : `lxx:${key}`;
+  return `nt:${token.strong ? `G${normalizeStrong(token.strong)}` : ''}:${key}`;
+}
+
 export function matchToken(token: ReadingToken, q: SearchQuery): boolean {
-  const text = q.text?.trim();
+  if (q.lexemes?.length && !q.lexemes.includes(dictionarySourceId(token) ?? '')) return false;
+  const text = q.lexemes?.length ? undefined : q.text?.trim();
   if (text) {
     const needle = foldGreekSearch(text);
     const field = q.field ?? 'any';
@@ -191,6 +209,10 @@ export interface SearchHit {
 }
 
 export const SEARCH_RESULT_CAP = 300;
+const defaultCap = (query: SearchQuery) => query.lexemes?.length ? Infinity : SEARCH_RESULT_CAP;
+
+const booksWith = <T extends { num: number }>(query: SearchQuery, corpus: 'lxx' | 'gnt', books: T[]): T[] =>
+  query.lexemeBooks ? books.filter((book) => query.lexemeBooks!.includes(`${corpus}:${book.num}`)) : books;
 
 /** Running text of a verse trimmed to ~9 words centered on the hit. */
 export function contextLine(verse: ReadingVerse, hit: ReadingToken): string {
@@ -247,7 +269,7 @@ export async function searchScope(
     cap?: number;
   } = {},
 ): Promise<SearchResult> {
-  const cap = opts.cap ?? SEARCH_RESULT_CAP;
+  const cap = opts.cap ?? defaultCap(query);
   const hits: SearchHit[] = [];
   const failedChapters: number[] = [];
   const total = scope.endChapter - scope.startChapter + 1;
@@ -307,9 +329,10 @@ export async function searchTestament(
 
   if (isEmptyQuery(query)) return { hits, capped, failedChapters };
 
-  const cap = opts?.cap ?? SEARCH_RESULT_CAP;
+  const cap = opts?.cap ?? defaultCap(query);
   const edition = opts?.edition;
-  const books = testament === 'ot' && edition === 'lxx' ? LXX_BOOKS : booksOf(testament);
+  const books = testament === 'ot' && edition === 'lxx' ? booksWith(query, 'lxx', LXX_BOOKS)
+    : testament === 'gnt' ? booksWith(query, 'gnt', booksOf('gnt')) : booksOf(testament);
   const chaptersTotal = books.reduce((sum, b) => sum + b.chapters, 0);
   let done = 0;
 
@@ -356,9 +379,9 @@ export async function searchAllGreek(
 
   if (isEmptyQuery(query)) return { hits, capped, failedChapters };
 
-  const cap = opts?.cap ?? SEARCH_RESULT_CAP;
-  const gntBooks = booksOf('gnt');
-  const lxxBooks = LXX_BOOKS;
+  const cap = opts?.cap ?? defaultCap(query);
+  const gntBooks = booksWith(query, 'gnt', booksOf('gnt'));
+  const lxxBooks = booksWith(query, 'lxx', LXX_BOOKS);
   const chaptersTotal =
     gntBooks.reduce((sum, b) => sum + b.chapters, 0) +
     lxxBooks.reduce((sum, b) => sum + b.chapters, 0);

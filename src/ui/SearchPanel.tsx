@@ -29,6 +29,7 @@ import {
 } from '@/search/morphology';
 import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
+import { ChunkedList } from './ChunkedList';
 import { displayGloss, morphChips } from './morph';
 import { useSheetDrag } from './useSheetDrag';
 
@@ -65,6 +66,9 @@ const POS = [
 type SearchMode = 'word' | 'lexeme';
 type SearchLang = 'grc' | 'hbo';
 type LexemeOrder = 'original' | 'english';
+/** Clears a search for one merged entry, back to the plain fields. */
+const withoutGroup = { strongs: undefined, lemmas: undefined, lexemes: undefined, lexemeBooks: undefined } satisfies SearchQuery;
+
 type ScopeMode = 'book' | 'all-ot' | 'all-nt' | 'all-greek';
 
 function defaultGreekBookKey(testament: 'gnt' | 'ot', edition: string, bookNum: number): string {
@@ -115,6 +119,7 @@ export function SearchPanel() {
   const currentGreek = testament === 'gnt' || lxx;
   const bookNum = useAppStore((s) => s.bookNum);
   const prefill = useAppStore((s) => s.searchPrefill);
+  const searchTarget = useAppStore((s) => s.searchTarget);
   const consumeSearchPrefill = useAppStore((s) => s.consumeSearchPrefill);
   const openPanel = useAppStore((s) => s.openPanel);
   const openStrongs = useAppStore((s) => s.openStrongs);
@@ -143,6 +148,9 @@ export function SearchPanel() {
   const [progress, setProgress] = useState<SearchProgress | null>(null);
   const [running, setRunning] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
+  const resultScrollRef = useRef<HTMLDivElement | null>(null);
+  /** Set while a search that a dictionary entry asked for has yet to show its results. */
+  const revealResultsRef = useRef(false);
   const lexemeScrollRef = useRef<HTMLDivElement | null>(null);
 
   const greek = searchLang === 'grc';
@@ -154,7 +162,20 @@ export function SearchPanel() {
   }, [greek, scope]);
 
   useEffect(() => {
-    if (prefill) {
+    if (prefill && searchTarget) {
+      // From a dictionary entry: fill in the word and run it over one book or testament.
+      const target: ScopeMode = searchTarget === 'all-ot' || searchTarget === 'all-nt' ? searchTarget : 'book';
+      const bookKey = target === 'book' ? searchTarget : selectedGreekBookKey;
+      setMode('word');
+      setSearchLang('grc');
+      setQ({ field: 'any', ...prefill });
+      setActiveGroupLabel(prefill.text ?? null);
+      setScope(target);
+      setSelectedGreekBookKey(bookKey);
+      consumeSearchPrefill();
+      revealResultsRef.current = true;
+      void runQuery(prefill, target, { greek: true, bookKey });
+    } else if (prefill) {
       setMode('word');
       setSearchLang(currentGreek ? 'grc' : 'hbo');
       setQ({ field: 'any', ...prefill });
@@ -167,6 +188,7 @@ export function SearchPanel() {
       }
       consumeSearchPrefill();
     }
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- runs once per prefill, with that render's runQuery
   }, [prefill, currentGreek, testament, edition, bookNum, consumeSearchPrefill]);
 
   useEffect(() => preloadLexicons(searchLang), [searchLang]);
@@ -194,6 +216,14 @@ export function SearchPanel() {
   }, [mode, greek]);
 
   useEffect(() => () => abortRef.current?.abort(), []);
+
+  // On a phone the form fills the sheet: bring the progress bar, then the results, into view.
+  const searching = progress !== null;
+  useEffect(() => {
+    if (!revealResultsRef.current) return;
+    resultScrollRef.current?.querySelector(result ? '.results' : '.progress')?.scrollIntoView({ block: 'start' });
+    if (result) revealResultsRef.current = false;
+  }, [searching, result]);
 
   const scopedRawLexemes = useMemo(() => {
     if (!rawLexemes) return null;
@@ -241,19 +271,24 @@ export function SearchPanel() {
   }, []);
 
   const patch = (p: Partial<SearchQuery>) => {
-    if ('text' in p || 'strong' in p) {
+    if ('text' in p || 'strong' in p || 'field' in p) {
       setActiveGroupLabel(null);
-      setQ((prev) => ({ ...prev, strongs: undefined, lemmas: undefined, ...p }));
+      setQ((prev) => ({ ...prev, ...withoutGroup, ...p }));
     } else {
       setQ((prev) => ({ ...prev, ...p }));
     }
   };
 
-  async function runQuery(targetQuery: SearchQuery, targetScope: ScopeMode) {
+  async function runQuery(
+    targetQuery: SearchQuery,
+    targetScope: ScopeMode,
+    { greek, bookKey } = { greek: searchLang === 'grc', bookKey: selectedGreekBookKey },
+  ) {
     if (running) return;
     const effectiveQuery: SearchQuery =
       greek && strongsOnly ? { ...targetQuery, strongsOnly: true } : targetQuery;
-    abortRef.current = new AbortController();
+    const controller = new AbortController();
+    abortRef.current = controller;
     setRunning(true);
     setResult(null);
     setProgress(null);
@@ -271,33 +306,33 @@ export function SearchPanel() {
               endChapter: targetBook.chapters,
             },
             effectiveQuery,
-            { signal: abortRef.current.signal, onProgress: setProgress },
+            { signal: controller.signal, onProgress: setProgress },
           );
         } else {
           r = await searchTestament('ot', effectiveQuery, {
             edition: 'hebrew',
-            signal: abortRef.current.signal,
+            signal: controller.signal,
             onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
           });
         }
       } else if (targetScope === 'all-greek') {
         r = await searchAllGreek(effectiveQuery, {
-          signal: abortRef.current.signal,
+          signal: controller.signal,
           onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
         });
       } else if (targetScope === 'all-ot') {
         r = await searchTestament('ot', effectiveQuery, {
           edition: 'lxx',
-          signal: abortRef.current.signal,
+          signal: controller.signal,
           onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
         });
       } else if (targetScope === 'all-nt') {
         r = await searchTestament('gnt', effectiveQuery, {
-          signal: abortRef.current.signal,
+          signal: controller.signal,
           onProgress: (p) => setProgress({ chaptersDone: p.chaptersDone, chaptersTotal: p.chaptersTotal }),
         });
       } else {
-        const [prefix, numStr] = selectedGreekBookKey.split(':');
+        const [prefix, numStr] = bookKey.split(':');
         const targetNum = Number(numStr);
         const targetIsLxx = prefix === 'lxx';
         const targetBook = targetIsLxx
@@ -312,12 +347,12 @@ export function SearchPanel() {
             endChapter: targetBook.chapters,
           },
           effectiveQuery,
-          { signal: abortRef.current.signal, onProgress: setProgress },
+          { signal: controller.signal, onProgress: setProgress },
         );
       }
-      setResult(r);
+      if (abortRef.current === controller) setResult(r);
     } finally {
-      setRunning(false);
+      if (abortRef.current === controller) setRunning(false);
     }
   }
 
@@ -582,7 +617,7 @@ export function SearchPanel() {
 
         <div className="search-body">
           {mode === 'word' ? (
-            <div className="search-scroll">
+            <div className="search-scroll" ref={resultScrollRef}>
               <form
                 className="search-form"
                 onSubmit={(e) => {
@@ -672,7 +707,7 @@ export function SearchPanel() {
                     className="link-btn"
                     onClick={() => {
                       setActiveGroupLabel(null);
-                      setQ((prev) => ({ ...prev, strongs: undefined, lemmas: undefined }));
+                      setQ((prev) => ({ ...prev, ...withoutGroup }));
                     }}
                   >
                     Clear
@@ -690,13 +725,15 @@ export function SearchPanel() {
               {result && (
                 <div className="results">
                   <p className="results-count" role="status">
-                    {result.hits.length}
+                    {result.hits.length.toLocaleString()}
                     {result.capped ? '+' : ''} result{result.hits.length === 1 ? '' : 's'}
                     {result.failedChapters.length > 0 &&
                       ` · ${result.failedChapters.length} chapter(s) unavailable`}
                   </p>
-                  <ul className="hit-list">
-                    {result.hits.map((hit) => (
+                  <ChunkedList
+                    items={result.hits}
+                    scrollRef={resultScrollRef}
+                    renderRow={(hit) => (
                       <li key={hit.token.id}>
                         <button type="button" className="hit" onClick={() => openHit(hit)}>
                           <span className="hit-ref">{hit.ref}</span>
@@ -716,8 +753,8 @@ export function SearchPanel() {
                           <span className={`hit-context ${hit.token.language}`}>{hit.context}</span>
                         </button>
                       </li>
-                    ))}
-                  </ul>
+                    )}
+                  />
                 </div>
               )}
             </div>

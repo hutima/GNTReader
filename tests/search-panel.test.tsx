@@ -63,6 +63,21 @@ afterEach(() => {
 });
 
 describe('SearchPanel modes and scopes', () => {
+  it('fills in and runs a search that a dictionary entry asks for, even from the Hebrew text', async () => {
+    useAppStore.setState({ testament: 'ot', edition: 'hebrew', bookNum: 1, chapter: 1, panel: 'search' });
+    useAppStore.getState().openSearch(
+      { text: 'λόγος', field: 'lemma', lexemes: ['nt:G3056:noun|λόγοσ'], lexemeBooks: ['gnt:4'] }, 'gnt:4');
+    render(<SearchPanel />);
+    expect(screen.getByLabelText('Text')).toHaveValue('λόγος');
+    expect(screen.getByLabelText('Book to search')).toHaveValue('gnt:4');
+    expect(screen.getByRole('tab', { name: 'Greek' })).toHaveAttribute('aria-selected', 'true');
+    expect(await screen.findByText(/^\d+ results?/)).toBeInTheDocument();
+    expect(useAppStore.getState().searchPrefill).toBeNull();
+    // Editing the word goes back to a plain search.
+    await userEvent.type(screen.getByLabelText('Text'), 'α');
+    expect(screen.queryByText(/Searching merged entry/)).not.toBeInTheDocument();
+  });
+
   it('opens the dictionary from a button above the first field', async () => {
     useAppStore.setState({ testament: 'gnt', edition: 'hebrew', bookNum: 4, chapter: 1, panel: 'search' });
     render(<SearchPanel />);
