@@ -610,6 +610,7 @@ export function Reader() {
                         selectedId={selectedToken?.id ?? null}
                         selectedClauseId={selectedClauseId}
                         selectedSentence={selectedSentence}
+                        selectedRefersTo={selectedToken?.refersTo}
                         syntaxOn={syntaxHighlight}
                         vocabOn={vocabMode}
                         holdToSelect={holdToSelect}

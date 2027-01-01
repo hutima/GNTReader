@@ -16,7 +16,7 @@ export function loadVariants(bookNum: number): Promise<BookVariants | undefined>
   let book = books.get(bookNum);
   if (!book) {
     const base = import.meta.env.BASE_URL ?? '/';
-    const url = `${base.endsWith('/') ? base : `${base}/`}variants/${String(bookNum).padStart(2, '0')}.json?v=1`;
+    const url = `${base.endsWith('/') ? base : `${base}/`}variants/${String(bookNum).padStart(2, '0')}.json?v=2`;
     book = (async () => {
       try {
         const res = await fetch(url);

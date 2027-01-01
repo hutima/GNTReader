@@ -443,7 +443,7 @@ function antecedents(w: Element, byId: Map<string, Element>): ReadingToken['refe
       const text = subjectText(el);
       if (!found.has(text)) {
         const gloss = classOf(el) === 'verb' ? el.getAttribute('gloss') : bareGloss(el.getAttribute('gloss') ?? '');
-        found.set(text, { text, ...(gloss ? { gloss } : {}), ref: `${ref.chapter}:${ref.verse}` });
+        found.set(text, { word: id, text, ...(gloss ? { gloss } : {}), ref: `${ref.chapter}:${ref.verse}` });
       }
     }
     ids = next;

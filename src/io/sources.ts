@@ -220,7 +220,8 @@ async function loadLxxBook(book: BookInfo): Promise<void> {
 /** Offline after an update: the copy an older version saved, not stored again, so the book is read anew when online. */
 async function previousGntChapter(bookNum: number, chapter: number): Promise<ReadingChapter | undefined> {
   // v4 is left out: its sentences no longer fit the schema.
-  const saved = await getCachedChapter(`macula-greek-sblgnt-lowfat-v6/${bookNum}/${chapter}`) ??
+  const saved = await getCachedChapter(`macula-greek-sblgnt-lowfat-v7/${bookNum}/${chapter}`) ??
+    await getCachedChapter(`macula-greek-sblgnt-lowfat-v6/${bookNum}/${chapter}`) ??
     await getCachedChapter(`macula-greek-sblgnt-lowfat-v5/${bookNum}/${chapter}`) ??
     await getCachedChapter(`macula-greek-sblgnt-lowfat-v3/${bookNum}/${chapter}`) ??
     await getCachedChapter(`macula-greek-sblgnt-lowfat/${bookNum}/${chapter}`);

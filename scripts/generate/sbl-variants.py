@@ -17,6 +17,9 @@ BOOKS = ('Matt Mark Luke John Acts Rom 1Cor 2Cor Gal Eph Phil Col 1Thess 2Thess 
          '1Pet 2Pet 1John 2John 3John Jude Rev').split()
 EDITION = r'(?:⟦WH⟧|(?:WHmarg|WHapp|WH|Tregmarg|Treg|NA28|NA27|RP|TR|NIV|Holmes|Greeven|em)(?![A-Za-z0-9]))'
 EDITIONS = re.compile(rf'^(.*?)(?<!\S)({EDITION}(?:\s+{EDITION})*)\.?$')
+# "+ x; y" where y is added too, and the source leaves its "+" to be understood. Read by hand: in
+# the other notes of this form, y stands in place of the noted text.
+ALSO_ADDED = {('Mark', '1:1', 'υἱοῦ τοῦ θεοῦ'), ('Mark', '1:40', 'αὐτὸν καὶ'), ('Heb', '9:19', 'καὶ τράγων')}
 # The only English words inside readings, read by hand; each is rewritten in plain words.
 ENGLISH = {'+ 9–20': '+ verses 9–20', '+ Intermediate ending and 9–20': '+ the intermediate ending and verses 9–20'}
 # Matthew 23:12: an editor's aside about verse numbers, not part of the reading.
@@ -138,6 +141,8 @@ def main(source, macula):
                 text, editions, readings = parse_note(note)
             except ValueError as error:
                 sys.exit(f'{where}: {error}')
+            readings = [(f'+ {r}' if (name, at, r) in ALSO_ADDED else r, who) for r, who in readings]
+            count['plus supplied'] += sum((name, at, r.removeprefix('+ ')) in ALSO_ADDED for r, _ in readings)
             span = [w for _, _, w in flat[index[at, first]:index[end] + 1]]
             if not matches(text, span):
                 count['mismatched'] += 1

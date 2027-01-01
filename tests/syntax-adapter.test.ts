@@ -75,7 +75,7 @@ describe('lowfat syntax read', () => {
       + `${w(3, 'ἡμεῖς', 'class="pron" referent="n1 n2"')}${w(4, 'ἡμῖν', 'class="pron" referent="n3"')}${w(5, 'ὁ', 'class="det" referent="n1"')}`
       + `${w(6, 'τοῦτο', 'class="pron" referent="n5"')}${w(7, 'ἐμός', 'class="adj" type="possessive" referent="n1"')}${w(8, 'αὐτός', 'class="pron" referent="n1 n9"')}${w(9, 'ἔχει', finite)}</wg>`,
     ).map((t) => t.refersTo);
-    const both = [{ text: 'Παῦλος', gloss: 'Paul', ref: '1:1' }, { text: 'Σιλᾶς', gloss: 'Silas', ref: '1:1' }];
+    const both = [{ word: 'n1', text: 'Παῦλος', gloss: 'Paul', ref: '1:1' }, { word: 'n2', text: 'Σιλᾶς', gloss: 'Silas', ref: '1:1' }];
     expect(out).toEqual([undefined, undefined, both, both, undefined, undefined, both.slice(0, 1), undefined, undefined]);
     expect(read(`<wg class="cl">${w(1, 'Παῦλος', 'class="noun"')}${w(2, 'αὐτός', 'class="pron" referent="n1 gone"')}</wg>`)[1]!.refersTo).toBeUndefined();
   });

@@ -100,10 +100,13 @@ export function ColorGuide() {
               word it stands for (its antecedent), the word details name that word and its verse under “Refers to”. In <Greek>αὐτοῖς</Greek> “to
               them” in Mark 9:4, that is Jesus, Peter, James and John. The link is the source editors’ reading.
             </p>
+            <dl className="guide-list">
+              <Row swatch="antecedent" label="Blue outline">
+                The word the tapped pronoun refers to. Tap <Greek>ὅς</Greek> “who” in Hebrews 1:3, and <Greek>υἱῷ</Greek> “Son” in 1:2 is outlined.
+              </Row>
+            </dl>
             <p className="settings-note">
-              When the pronoun is the subject of the tapped clause, that word is also blue in the text if it stands in the same
-              sentence: tap <Greek>ὅς</Greek> “who” in Hebrews 1:3, and <Greek>υἱῷ</Greek> “Son” in 1:2 is blue. For a pronoun in any other
-              role, only the details name it.
+              If the pronoun is also the subject of its clause, that word is filled in blue too when it stands in the same sentence.
             </p>
           </section>
 

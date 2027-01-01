@@ -164,8 +164,8 @@ export const ReadingTokenSchema = z.object({
       }).optional(),
     })
     .optional(),
-  /** Greek NT: whom or what a pronoun stands for, as the source links it. */
-  refersTo: z.array(z.object({ text: z.string(), gloss: z.string().optional(), ref: z.string() })).optional(),
+  /** Greek NT: whom or what a pronoun stands for, as the source links it. `word` is the token's id. */
+  refersTo: z.array(z.object({ word: z.string().optional(), text: z.string(), gloss: z.string().optional(), ref: z.string() })).optional(),
   lxxContextGloss: z.object({
     gloss: z.string(),
     source: z.enum(['brenton', 'openlxx']),
