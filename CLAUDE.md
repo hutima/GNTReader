@@ -1,8 +1,8 @@
 # GNT Reader — working notes for AI sessions
 
-LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. Do not repeat the tagging or the QC plan. v1.2, LXX glosses that follow the morphology, has a first version (see "v1.2" in `docs/restart.md`). v1.2.1 is live (2026-12-30): a transliteration in the word panel, a full-screen book selector, and LXX corrections saved in `public/lxx/*.xml` (edit the text there with `scripts/generate/lxx_text.py`; nothing corrects it at runtime). Since then (all live): grammar data for 2,060 more words, 2,669 low-confidence parses rechecked, syntax tags corrected in the worst flagged books, a BSB reverse interlinear in the English edition's Gloss mode, and a fixed alphabet rail in the Strong's lookup, tapping a BSB phrase to open its Greek or Hebrew word, lexeme lists installed with the app, a second and third round of tag corrections, Swete's verse numbers in all LXX books, and an LXX + NT dictionary with one glossed row per word that opens in its own window (two Strong's numbers always stay two rows), 186 corrected parsings, English for the Greek only books (World English Bible, or machine translation with a warning), and lines and paragraphs in the Greek text. Next is refining tags, morphology and glosses, the five-hour limit may be used up fully; start no new agent from 95% of the weekly limit and wrap up before it runs out (user, 2026-12-31) with at most 3 agents (progress and "Next." are in "After v1.2.1" in `docs/restart.md`). At either limit start nothing new and save the state. See [restart instructions](docs/restart.md#active-lxx-assignments).
+The planned work is finished and live (2026-12-31). There are no open tasks: start new work only when the user asks for it.
 
-See `AGENTS.md` for the agent-agnostic overview and `docs/restart.md` for cold-session continuation.
+See `AGENTS.md` for the agent-agnostic overview and `docs/restart.md` for the state, reference notes and settled readings.
 
 A reading-focused PWA for the Greek NT / Hebrew OT (Vite + React + TS). Data is
 MACULA Lowfat XML; see `docs/adr/0001-day-one-decisions.md` (+ its amendments),
@@ -57,5 +57,3 @@ The mobile/touch context matters: the sheet grabber is hidden ≥768px
   buttons there still tap; text fields never start one. Touch capture events bubble from the touched element: unit tests cannot show this, so drive real touch events.
 - The grabber is a tall, full-width hit target with a small visual pill
   (`.grabber` / `.grabber::before`) — don't shrink the hit area back to the pill.
-
-For the current deuterocanon handoff, see [restart](docs/restart.md#deuterocanon-handoff) and [English plan](docs/plans/english-deuterocanon.md).

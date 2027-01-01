@@ -1,5 +1,7 @@
 # English for the books the BSB lacks
 
+**Finished 2026-12-31. Kept as a record of how it was made; there is nothing left to do here.**
+
 Goal (user, 2026-12-31): the same functions as the BSB has, for every LXX book that the BSB does not cover. Where no free translation exists, a machine
 translation made for this app, with a floating warning while it is on screen.
 
@@ -22,7 +24,7 @@ translation made for this app, with a floating warning while it is on screen.
 - **Machine translation** from the app's Greek (about 29,000 words): Tobit in Sinaiticus, Odes, Psalms of Solomon, and the Old Greek of Susanna, Daniel and Bel.
 - **Still the BSB**: Judges (Alexandrinus) and 2 Esdras, as now. The BSB translates the Hebrew there.
 
-## Steps (1 to 3 done 2026-12-31)
+## Steps (all done 2026-12-31)
 
 1. Machine translation: `.generate-cache/english/` (`brief.md`, `in/`, `out/`, `check.py`). Every Greek word is placed exactly once. The lead samples each part.
 2. `scripts/generate/english_lxx.py` writes `public/english-lxx/*.json` from the WEB files and `out/`. About 45 chapters number their verses differently (Sirach 30-36, Greek Esther, 1 Esdras, Daniel 3-4): a map per chapter, checked by comparing
@@ -31,7 +33,3 @@ translation made for this app, with a floating warning while it is on screen.
 4. Interlinear for the WEB books (about 113,800 Greek words), done. Workers link each English phrase to its Greek words: `.generate-cache/english/align-brief.md`, `todo/`, `link/`, `check_link.py` (the English must come back
    letter for letter and every Greek word be placed once). `english_lxx.py` takes a book in as soon as all its parts are there. Launch one agent (Sonnet) per 3-4 parts;
    each costs about 4% of a five-hour limit. An average above 1.8 Greek words per phrase is rejected as too coarse.
-
-## Deuterocanon handoff
-
-Finished 2026-12-31: every World English Bible book is linked to its Greek words, with lines, indents and stanza gaps. The Greek content words without an English phrase in Sirach and 1 Maccabees were read: the English leaves them out. For the rest see "Next." in `docs/restart.md`.

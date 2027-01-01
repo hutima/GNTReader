@@ -10,9 +10,9 @@ records the differences from the scan (nothing replays it). To read or edit a ve
 Run everything from the repository root. All in-progress state is on disk under `.generate-cache/lxx-syntax/`
 (git-ignored, on this machine only), so one agent can stop and another can continue.
 
-The "QC plan" in `docs/restart.md` is finished. Do not repeat it or the initial tagging. Use this procedure only for new, confirmed text or tag errors.
+The tagging and its QC are finished. Do not repeat them. Use this procedure only for new, confirmed text or tag errors.
 
-LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional. See docs/restart.md for the next session.
+LXX syntax release and its QC are complete on main (v1.1, 2026-12-30, cf10854): all 57 works, 601,565 words. Tags are automated and provisional.
 
 ## Release cache check
 
@@ -21,7 +21,7 @@ Generate all assets before building. Check both the Pages run and an upgraded
 reader using the smoke steps in docs/restart.md. A successful push alone
 does not establish that the live site has updated.
 
-## Pick up where the last agent stopped
+## Check for an unfinished wave first
 
 ```bash
 git status -sb && git log -n 5 --oneline
@@ -29,7 +29,7 @@ python3 -B scripts/generate/swete_wave/wave.py status
 ```
 
 `status` lists each unfinished wave and the batches that still lack a valid `.out.json`. Progress by book is in
-`docs/restart.md` (LXX section) and `lxx-syntax-progress.json` (`swete.waves`, `swete.next`).
+`docs/restart.md` (the record at the end) and `lxx-syntax-progress.json` (`swete.waves`, `swete.next`).
 Uncommitted changes in `public/lxx/`, `scripts/generate/lxx-scan-corrections.json` or `public/lxx-morph/` belong to the open wave. Do not discard them:
 finish that wave. Run only one orchestrating agent at a time, and at most 3 workers in total, with no nested workers.
 
