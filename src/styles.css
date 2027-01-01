@@ -1503,12 +1503,27 @@ button.hit:active {
   margin-top: 0.5rem;
   border-top: 1px solid var(--line);
 }
-.entry-testament summary {
-  cursor: pointer;
-  font-weight: 600;
-  line-height: var(--touch);
+.entry-testament h3 {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  font-size: 1rem;
 }
-.entry-testament > .entry-all {
+.entry-testament h3 button {
+  min-height: var(--touch);
+  font-weight: 600;
+}
+.entry-testament .entry-fold {
+  min-width: var(--touch);
+  margin-left: -0.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.entry-all {
   min-height: var(--touch);
 }
 .entry-all {

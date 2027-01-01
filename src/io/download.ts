@@ -1,7 +1,7 @@
 import type { Testament } from '@/domain/schema';
 import { booksOf, type BookInfo } from '@/io/books';
 import { LXX_BOOKS } from '@/io/lxxBooks';
-import { loadChapter } from '@/io/sources';
+import { isBookDownloaded, loadChapter } from '@/io/sources';
 
 /**
  * "Download the whole corpus for offline" — warms the EXISTING loader
@@ -41,6 +41,33 @@ export interface DownloadResult {
   completed: number;
   failed: DownloadFailure[];
   aborted: boolean;
+}
+
+/** The Greek Old Testament or the Greek New Testament. */
+export type Corpus = 'lxx' | 'gnt';
+
+/** What fetching every book takes, compressed: LXX text, morphology and syntax, or the MACULA files (measured 2027-01). */
+const CORPUS_MEGABYTES: Record<Corpus, number> = { lxx: 6.7, gnt: 12.3 };
+
+export interface MissingBooks {
+  /** Numbers of the books that are not on the device. */
+  books: number[];
+  total: number;
+  /** Estimated download for them, in whole megabytes. */
+  megabytes: number;
+}
+
+export async function missingBooks(corpus: Corpus): Promise<MissingBooks> {
+  const all = corpus === 'lxx' ? LXX_BOOKS : booksOf('gnt');
+  const here = await Promise.all(all.map((book) =>
+    corpus === 'lxx' ? isBookDownloaded('ot', book.num, 'lxx') : isBookDownloaded('gnt', book.num)));
+  const missing = all.filter((_, index) => !here[index]);
+  const chapters = (books: typeof all) => books.reduce((sum, book) => sum + book.chapters, 0);
+  return {
+    books: missing.map((book) => book.num),
+    total: all.length,
+    megabytes: Math.max(1, Math.round(CORPUS_MEGABYTES[corpus] * chapters(missing) / chapters(all))),
+  };
 }
 
 /** One unit of work in the flat task list. */
@@ -85,21 +112,21 @@ function lxxTask(book: BookInfo): DownloadTask {
   };
 }
 
-function buildTasks(): { tasks: DownloadTask[]; total: number } {
+function buildTasks(corpus?: Corpus): { tasks: DownloadTask[]; total: number } {
   const tasks: DownloadTask[] = [];
   let total = 0;
 
-  for (const book of booksOf('gnt')) {
+  for (const book of corpus === 'lxx' ? [] : booksOf('gnt')) {
     tasks.push(gntTask(book));
     total += book.chapters;
   }
-  for (const book of booksOf('ot')) {
+  for (const book of corpus ? [] : booksOf('ot')) {
     for (let chapter = 1; chapter <= book.chapters; chapter++) {
       tasks.push(otTask(book, chapter));
     }
     total += book.chapters;
   }
-  for (const book of LXX_BOOKS) {
+  for (const book of corpus === 'gnt' ? [] : LXX_BOOKS) {
     tasks.push(lxxTask(book));
     total += book.chapters;
   }
@@ -114,11 +141,13 @@ function buildTasks(): { tasks: DownloadTask[]; total: number } {
  * never aborts the rest of the download.
  */
 export async function downloadAllScripture(opts?: {
+  /** Only these books; everything when left out. */
+  corpus?: Corpus;
   signal?: AbortSignal;
   onProgress?: (p: DownloadProgress) => void;
   concurrency?: number;
 }): Promise<DownloadResult> {
-  const { tasks, total } = buildTasks();
+  const { tasks, total } = buildTasks(opts?.corpus);
   const signal = opts?.signal;
   const onProgress = opts?.onProgress;
   const concurrency = Math.max(1, opts?.concurrency ?? 4);

@@ -326,6 +326,14 @@ export function prefetchAdjacent(testament: Testament, bookNum: number, chapter:
   }
 }
 
+/** Whether a whole Greek book is on the device. The last chapter tells: John's first alone is bundled. */
+export async function isBookDownloaded(testament: Testament, bookNum: number, edition?: OtEdition): Promise<boolean> {
+  const book = readerBook(testament, bookNum, edition ?? 'hebrew');
+  if (!book) return false;
+  const key = chapterKey(testament, bookNum, book.chapters, edition);
+  return memory.has(key) || await getCachedChapter(key) !== undefined;
+}
+
 /** Synchronous cache peek (used by search over already-loaded scope). */
 export function peekChapter(
   testament: Testament,

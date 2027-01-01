@@ -1,17 +1,22 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { GNT_BOOKS } from '@/io/books';
+import { missingBooks, type Corpus, type MissingBooks } from '@/io/download';
 import { kindLabels, printed, type GreekHeadword } from '@/io/greekHeadwords';
 import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { lxxGlossSource } from '@/io/lxxGlosses';
 import { hebrewLoan } from '@/io/lxxHebrewLoans';
 import { useAppStore } from '@/state/store';
+import { DownloadPrompt } from './DownloadPrompt';
 import { HebrewLoan } from './HebrewLoan';
 
 const glossSources = { editorial: 'GNT Reader', openlxx: 'Open LXX', tbesg: 'STEPBible TBESG' } as const;
 
 interface Passage { label: string; chapter: number; verse: number | string }
 interface BookUse { num: number; name: string; count: number; passages: Passage[] }
+
+/** Verses shown for a book; the search finds the rest, so the data holds no more than these. */
+const EXAMPLES = 3;
 
 const byPlace = (a: Passage, b: Passage) => a.chapter - b.chapter ||
   String(a.verse).localeCompare(String(b.verse), 'en', { numeric: true });
@@ -26,7 +31,7 @@ function bookUses(books: readonly { num: number; name: string }[], uses: Iterabl
     for (const passage of passages) if (!book.passages.some(known => known.label === passage.label)) book.passages.push(passage);
   }
   return [...found.values()].filter(book => book.count > 0)
-    .map(book => ({ ...book, passages: book.passages.sort(byPlace) }));
+    .map(book => ({ ...book, passages: book.passages.sort(byPlace).slice(0, EXAMPLES) }));
 }
 
 const lxxUses = (entry: GreekHeadword) => bookUses(LXX_BOOKS, entry.lxx.flatMap(([, , , , works]) =>
@@ -40,25 +45,25 @@ const ntUses = (entry: GreekHeadword) => bookUses(GNT_BOOKS, entry.nt.flatMap(([
     Number(num), count, refs.map(([chapter, verse]) => ({ chapter, verse, label: `${chapter}:${verse}` })),
   ])));
 
-/** The generator keeps three verses for each book, so a book with more uses than that may have further verses. */
-const hasMore = (book: BookUse) => book.passages.length >= 3 && book.count > book.passages.length;
+const hasMore = (book: BookUse) => book.passages.length === EXAMPLES && book.count > EXAMPLES;
 
+/** The arrow folds the list; the title searches the testament, and "All" one book. */
 function Testament({ title, name, books, onOpen, onSearch }: {
   title: string; name: string; books: BookUse[]; onOpen(book: number, passage: Passage): void;
-  /** Searches one book, or the testament. */
   onSearch(book?: number): void;
 }) {
+  const [open, setOpen] = useState(true);
   if (!books.length) return null;
-  const total = books.reduce((sum, book) => sum + book.count, 0);
+  const total = books.reduce((sum, book) => sum + book.count, 0).toLocaleString();
   return (
-    <details className="entry-testament" open>
-      <summary>{title} ({total.toLocaleString()})</summary>
-      {books.length > 1 && books.some(hasMore) && (
-        <button className="link entry-all" type="button" onClick={() => onSearch()}>
-          All {total.toLocaleString()} in the {name}
-        </button>
-      )}
-      {books.map(book => (
+    <section className="entry-testament" aria-label={title}>
+      <h3>
+        <button type="button" className="entry-fold" aria-expanded={open} aria-label={`${name} books`}
+          onClick={() => setOpen(!open)}>{open ? '▾' : '▸'}</button>
+        <button type="button" className="link" aria-label={`Search all ${total} in the ${name}`}
+          onClick={() => onSearch()}>{title} ({total})</button>
+      </h3>
+      {open && books.map(book => (
         <div key={book.num} className="entry-book">
           <h4>{book.name} ({book.count.toLocaleString()})</h4>
           <ul className="lxx-nt-refs" aria-label={`Example ${book.name} passages`}>
@@ -77,7 +82,7 @@ function Testament({ title, name, books, onOpen, onSearch }: {
           </ul>
         </div>
       ))}
-    </details>
+    </section>
   );
 }
 
@@ -91,6 +96,15 @@ function EntryBody({ entry, onOpenStrong }: { entry: GreekHeadword; onOpenStrong
     lexemes: [...entry.lxx.map(([id]) => id), ...entry.nt.flatMap(([, , , ids]) => ids)],
     lexemeBooks: [...ot.map(({ num }) => `lxx:${num}`), ...nt.map(({ num }) => `gnt:${num}`)],
   }, target);
+  const [prompt, setPrompt] = useState<{ corpus: Corpus; missing: MissingBooks } | null>(null);
+  const target = (corpus: Corpus) => corpus === 'lxx' ? 'all-ot' : 'all-nt';
+  /** A testament search reads only the books with the word, so it is slow only if one of those is missing. */
+  async function searchTestament(corpus: Corpus) {
+    const missing = await missingBooks(corpus);
+    const needed = corpus === 'lxx' ? ot : nt;
+    if (needed.some(({ num }) => missing.books.includes(num))) setPrompt({ corpus, missing });
+    else search(target(corpus));
+  }
   const loans = [...new Set(entry.lxx.flatMap(([id]) => hebrewLoan(id.slice(4)) ?? []))];
   const spellings = [...new Set(entry.lxx.map(([, lemma]) => printed(lemma)))].filter(lemma => lemma !== entry.lemma);
   const sources = new Set(entry.lxx.flatMap(([id]) => lxxGlossSource(id.slice(4)) ?? []));
@@ -109,12 +123,15 @@ function EntryBody({ entry, onOpenStrong }: { entry: GreekHeadword; onOpenStrong
       {!entry.nt.length && entry.lxx.some(([, , status]) => status === 'ambiguous') &&
         <p className="hint">NT identity unresolved</p>}
       <Testament title="Old Testament (LXX)" name="Old Testament" books={ot}
-        onSearch={book => search(book === undefined ? 'all-ot' : `lxx:${book}`)}
+        onSearch={book => book === undefined ? void searchTestament('lxx') : search(`lxx:${book}`)}
         onOpen={(book, { chapter, verse }) => navigate('ot', book, chapter, verse, 'lxx')} />
       <Testament title="New Testament" name="New Testament" books={nt}
-        onSearch={book => search(book === undefined ? 'all-nt' : `gnt:${book}`)}
+        onSearch={book => book === undefined ? void searchTestament('gnt') : search(`gnt:${book}`)}
         onOpen={(book, { chapter, verse }) => navigate('gnt', book, chapter, verse)} />
-      <p className="hint">Each book lists its first few verses.{sources.size > 0 &&
+      {prompt && <DownloadPrompt corpus={prompt.corpus} missing={prompt.missing}
+        name={prompt.corpus === 'lxx' ? 'Old Testament (LXX)' : 'New Testament'}
+        onSearch={() => search(target(prompt.corpus))} onClose={() => setPrompt(null)} />}
+      <p className="hint">Each book lists up to three examples.{sources.size > 0 &&
         ` Definition${entry.senses ? 's' : ''}: ${[...sources].map(source => glossSources[source]).join(', ')}.`}</p>
     </>
   );

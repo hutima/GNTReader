@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { render, screen, within } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
 import { describe, expect, it, vi } from 'vitest';
 import type { GreekHeadword } from '@/io/greekHeadwords';
 import loans from '@/io/lxxHebrewLoans.json';
@@ -25,7 +26,7 @@ describe('dictionary entry window', () => {
     expect(screen.getByText(/NT identity unresolved/)).toBeTruthy();
   });
 
-  it('shows one definition, and both testaments as foldable lists of books', () => {
+  it('shows one definition, and both testaments as foldable lists of books', async () => {
     const navigate = vi.fn();
     useAppStore.setState({ navigate } as never);
     const spelled: GreekHeadword['lxx'] = [...lxx, ['lxx:propernoun|σαβαωθ', 'Σαβαωθ', 'ambiguous', ['Sabaoth'],
@@ -34,9 +35,9 @@ describe('dictionary entry window', () => {
     expect(screen.getByText('(Both) - hosts')).toBeTruthy();
     expect(screen.queryByText(/of Hosts/)).toBeNull();
 
-    const [ot, nt] = [/^Old Testament/, /^New Testament/].map(name => screen.getByText(name).closest('details')!);
-    expect(within(ot!).getAllByRole('heading').map(item => item.textContent)).toEqual(['1 Kingdoms (1)', 'Isaiah (3)']);
-    expect(within(nt!).getAllByRole('heading').map(item => item.textContent)).toEqual(['Romans (1)', 'James (1)']);
+    const [ot, nt] = [/^Old Testament/, /^New Testament/].map(name => screen.getByRole('region', { name }));
+    expect(within(ot!).getAllByRole('heading', { level: 4 }).map(item => item.textContent)).toEqual(['1 Kingdoms (1)', 'Isaiah (3)']);
+    expect(within(nt!).getAllByRole('heading', { level: 4 }).map(item => item.textContent)).toEqual(['Romans (1)', 'James (1)']);
     // Two spellings of one word give each verse once, in order.
     expect(within(within(ot!).getByRole('list', { name: 'Example Isaiah passages' })).getAllByRole('button')
       .map(item => item.textContent)).toEqual(['1:2', '1:9']);
@@ -44,7 +45,9 @@ describe('dictionary entry window', () => {
     within(ot!).getByRole('button', { name: 'Isaiah 1:9' }).click();
     within(nt!).getByRole('button', { name: 'Romans 9:29' }).click();
     expect(navigate.mock.calls).toEqual([['ot', 23, 1, '9', 'lxx'], ['gnt', 6, 9, 29]]);
-    expect([ot!.open, nt!.open]).toEqual([true, true]);
+    await userEvent.click(screen.getByRole('button', { name: 'Old Testament books' }));
+    expect(screen.queryByText('Isaiah (3)')).toBeNull();
+    expect(screen.getByText('Romans (1)')).toBeTruthy();
   });
 
   it('shows a definition for each testament when the word changed its meaning', () => {
@@ -54,16 +57,19 @@ describe('dictionary entry window', () => {
     expect(screen.queryByText(/\(Both\)/)).toBeNull();
   });
 
-  it('searches a book or a testament for every use, only where there are more', () => {
+  it('searches a book or a testament for every use, only where there are more', async () => {
     const openSearch = vi.fn();
     useAppStore.setState({ openSearch } as never);
     const many: GreekHeadword['lxx'] = [[lxx[0]![0], 'σαβαώθ', 'matched', [],
-      { '001': [2, [[1, '1', '1'], [1, '1', '2']]], '048': [57, [[1, '1', '9'], [1, '1', '24'], [2, '2', '12']]] }]];
+      { '001': [2, [[1, '1', '1'], [1, '1', '2']]], '048': [57, [[1, '1', '9'], [1, '1', '24'], [2, '2', '12'], [3, '3', '1']]] }]];
     render(<GreekEntryModal entry={{ ...row, lxx: many }} onClose={() => {}} onOpenStrong={() => {}} />);
-    expect(screen.getAllByRole('button', { name: /^All/ }).map(item => item.getAttribute('aria-label') ?? item.textContent))
-      .toEqual(['All 59 in the Old Testament', 'All 57 in Isaiah']);
+    expect(screen.getAllByRole('button', { name: /^(All|Search all)/ }).map(item => item.getAttribute('aria-label') ?? item.textContent))
+      .toEqual(['Search all 59 in the Old Testament', 'All 57 in Isaiah', 'Search all 2 in the New Testament']);
+    expect(within(screen.getByRole('list', { name: 'Example Isaiah passages' })).getAllByRole('button').map(item => item.textContent))
+      .toEqual(['1:9', '1:24', '2:12', 'All 57']);
     screen.getByRole('button', { name: 'All 57 in Isaiah' }).click();
-    screen.getByRole('button', { name: 'All 59 in the Old Testament' }).click();
+    screen.getByRole('button', { name: 'Search all 59 in the Old Testament' }).click();
+    (await screen.findByRole('button', { name: 'Search anyway' })).click();
     expect(openSearch.mock.calls.map(call => call[1])).toEqual(['lxx:23', 'all-ot']);
     expect(openSearch.mock.calls[0]![0]).toEqual({ text: 'Σαβαώθ', field: 'lemma',
       lexemes: ['lxx:propernoun|σαβαώθ', 'nt:G4519:propernoun|Σαβαώθ'], lexemeBooks: ['lxx:1', 'lxx:23', 'gnt:6', 'gnt:20'] });
