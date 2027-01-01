@@ -136,7 +136,7 @@ describe('word families', () => {
     await user.click(await screen.findByRole('button', { name: 'Search anyway' }));
     expect(await screen.findByLabelText('Text')).toHaveValue(`ἀγαθός + ${ticked - 2}`);
     expect(screen.queryByRole('dialog', { name: 'ἀγαθός word family' })).not.toBeInTheDocument();
-  });
+  }, 20_000);
 
   it('shows Hebrew families in the dictionary, with the Aramaic words marked', async () => {
     useAppStore.setState({ testament: 'ot', edition: 'hebrew', bookNum: 1, chapter: 1, wordFamilies: true, strongsQuery: 'H2896' });

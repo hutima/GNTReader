@@ -47,7 +47,7 @@ export interface DownloadResult {
 export type Corpus = 'lxx' | 'gnt' | 'hbo';
 
 /** What fetching every book takes, compressed: LXX text, morphology and syntax, and the MACULA files (measured 2027-01). */
-const CORPUS_MEGABYTES: Record<Corpus, number> = { lxx: 6.7, gnt: 12.3, hbo: 47 };
+export const CORPUS_MEGABYTES: Record<Corpus, number> = { lxx: 6.7, gnt: 12.3, hbo: 47 };
 
 export interface MissingBooks {
   /** Numbers of the books that are not on the device. */
@@ -134,6 +134,16 @@ function buildTasks(corpus?: Corpus): { tasks: DownloadTask[]; total: number } {
   return { tasks, total };
 }
 
+/** Tasks for some chapters only; a Greek book is one file, so it is fetched whole. */
+function buildSomeTasks(only: Record<Corpus, Map<number, number[]>>): { tasks: DownloadTask[]; total: number } {
+  const tasks = [
+    ...booksOf('gnt').filter((book) => only.gnt.has(book.num)).map(gntTask),
+    ...booksOf('ot').flatMap((book) => (only.hbo.get(book.num) ?? []).map((chapter) => otTask(book, chapter))),
+    ...LXX_BOOKS.filter((book) => only.lxx.has(book.num)).map(lxxTask),
+  ];
+  return { tasks, total: tasks.reduce((sum, task) => sum + task.weight, 0) };
+}
+
 /**
  * Warm every chapter of both testaments through `loadChapter` so the whole
  * corpus is available offline. Runs a fixed-size worker pool over a flat
@@ -143,11 +153,13 @@ function buildTasks(corpus?: Corpus): { tasks: DownloadTask[]; total: number } {
 export async function downloadAllScripture(opts?: {
   /** Only these books; everything when left out. */
   corpus?: Corpus;
+  /** Only these chapters, by corpus and book. */
+  only?: Record<Corpus, Map<number, number[]>>;
   signal?: AbortSignal;
   onProgress?: (p: DownloadProgress) => void;
   concurrency?: number;
 }): Promise<DownloadResult> {
-  const { tasks, total } = buildTasks(opts?.corpus);
+  const { tasks, total } = opts?.only ? buildSomeTasks(opts.only) : buildTasks(opts?.corpus);
   const signal = opts?.signal;
   const onProgress = opts?.onProgress;
   const concurrency = Math.max(1, opts?.concurrency ?? 4);

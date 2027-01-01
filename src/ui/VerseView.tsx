@@ -121,7 +121,7 @@ function roleTint(token: ReadingToken, sentence: Sentence, selected: Sentence): 
   return selected.subject?.word === token.id ? roleClass('s') : undefined;
 }
 
-/** Shade of a clause in the tapped word's sentence: darker where the subject is the tapped clause's. */
+/** Shade of a clause in the tapped word's sentence: stronger where the subject is the tapped clause's. */
 function clauseShade(sentence: Sentence, selected: Sentence | undefined): string {
   if (sentence.clause === selected?.clause) return 'clause current';
   const [a, b] = [sentence.subject, selected?.subject];
@@ -162,7 +162,7 @@ function lxxVerseGlosses(verse: ReadingVerse): Map<number, string> {
  * the running text English. When a word is selected and syntax highlighting
  * is on, every token sharing its clause is tinted by grammatical role. The
  * rest of its sentence is shown too: brackets around each clause, and the other
- * clauses in grey, darker where they share the word's clause's subject.
+ * clauses in yellow, stronger where they share the word's clause's subject.
  */
 export const VerseView = memo(function VerseView({
   verse,

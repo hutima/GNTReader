@@ -11,6 +11,9 @@
   --touch: 44px;
   /* Reading font-size multiplier (Settings → reading size; not viewport zoom). */
   --reading-scale: 1;
+  /* Strength of the yellow on the other clauses of a sentence (.clause). */
+  --clause-tint: 20%;
+  --same-subject-tint: 46%;
   color-scheme: light dark;
 }
 
@@ -24,6 +27,8 @@
   --accent: #f06a86;
   --accent-soft: #3a1622;
   --panel: #1f2933;
+  --clause-tint: 11%;
+  --same-subject-tint: 27%;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -35,6 +40,8 @@
     --accent: #f06a86;
     --accent-soft: #3a1622;
     --panel: #1f2933;
+    --clause-tint: 11%;
+    --same-subject-tint: 27%;
     color-scheme: dark;
   }
 }
@@ -125,6 +132,31 @@ button {
   gap: 0.45rem;
   padding: 0.25rem 0.75rem;
   border-bottom: 1px solid var(--line);
+}
+.outdated-notice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--accent-soft);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.outdated-notice p {
+  flex: 1 1 16rem;
+  margin: 0;
+}
+.outdated-notice.in-settings {
+  margin-block: 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.outdated-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
 }
 .ot-edition-label {
   color: var(--muted);
@@ -1319,14 +1351,14 @@ button.hit:active {
 .syn-other {
   background: color-mix(in srgb, var(--fg) 14%, transparent);
 }
-/* Greek NT: the other clauses of the tapped word's sentence, in grey; darker where
-   the subject is the same. The tapped clause has the role tints above. */
+/* The other clauses of the tapped word's sentence, in yellow, which no role has; stronger
+   where the subject is the same. The tapped clause has the role tints above. */
 .clause {
-  --bracket: color-mix(in srgb, var(--fg) 50%, transparent);
-  background: color-mix(in srgb, var(--fg) 6%, transparent);
+  --bracket: #b59a00;
+  background: color-mix(in srgb, #ffe600 var(--clause-tint), transparent);
 }
 .clause.same-subject {
-  background: color-mix(in srgb, var(--fg) 15%, transparent);
+  background: color-mix(in srgb, #ffe600 var(--same-subject-tint), transparent);
 }
 .clause.current {
   --bracket: var(--fg);

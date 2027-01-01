@@ -5,6 +5,7 @@ import { useAppStore } from '@/state/store';
 import { usePwa } from '@/pwa/pwa';
 import { BookPicker } from '@/ui/BookPicker';
 import { DetailPanel } from '@/ui/DetailPanel';
+import { OutdatedNotice } from '@/ui/OutdatedNotice';
 import { Reader } from '@/ui/Reader';
 import { SearchPanel } from '@/ui/SearchPanel';
 import { SettingsPanel } from '@/ui/SettingsPanel';
@@ -145,6 +146,7 @@ export default function App() {
         </div>
       </div>
 
+      <OutdatedNotice />
       <div className="content">
         <Reader key={edition} />
         <DetailPanel />

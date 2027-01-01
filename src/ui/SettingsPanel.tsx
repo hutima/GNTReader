@@ -11,6 +11,7 @@ import {
   type ThemeChoice,
 } from '@/state/store';
 import { useSheetDrag } from './useSheetDrag';
+import { OutdatedNotice } from './OutdatedNotice';
 import { KnownWordsModal } from './KnownWordsModal';
 import { ProgressModal } from './ProgressModal';
 import { AboutModal } from './AboutModal';
@@ -275,7 +276,7 @@ export function SettingsPanel() {
             <div className="settings-row">
               <div className="label">
                 <span>Syntax highlight</span>
-                <small>Tint a tapped word&apos;s clause by grammatical role, and bracket the other clauses of its sentence (in Hebrew, its verse), darker where the subject is the same</small>
+                <small>Tint a tapped word&apos;s clause by grammatical role, and bracket the other clauses of its sentence (in Hebrew, its verse), stronger where the subject is the same</small>
               </div>
               <div className="segmented" role="group" aria-label="Syntax highlight">
                 <button
@@ -403,6 +404,7 @@ export function SettingsPanel() {
               Download the entire Greek New Testament and Hebrew Old Testament to this device so it
               works with no connection. This can take a few minutes and use tens of MB.
             </p>
+            <OutdatedNotice inSettings />
             {dl ? (
               <>
                 <div className="progress" role="status">
