@@ -165,3 +165,86 @@ work	ref	verdict	english	confidence	reason
 035	8:30	keep		high	
 035	8:31	fix	our eyes{2,3,4}|have seen{1}|your judgments,{5,6,7}|O God.{8,9}|We have justified{10}|your{13}|honored{14,15}|name{11,12}|for{16}|ages,{17}	high	The second “your” belongs with σου at 13.
 035	8:32	keep		high	
+035	8:33	keep		high	
+035	8:34	keep		high	
+035	8:35	keep		high	
+035	8:36	keep		high	
+035	8:37	keep		high	
+035	8:38	keep		high	
+035	8:39	fix	May your favor{6,7}|rest on us{1}|and{2}|our children{3,4,5}|forever.{8,9,10}|Lord{11}|our Savior,{12,13}|we will not{14}|be shaken{15}|again{16}|for all time.{17,18,19}	high	The article ἡ belongs with εὐδοκία and does not mean “be.”
+035	8:40	keep		high	
+035	9:1	keep		high	
+035	9:2	keep		high	
+035	9:3	keep		high	
+035	9:4	keep		high	
+035	9:5	keep		high	
+035	9:6	keep		high	
+035	9:7	keep		high	
+035	9:8	keep		high	
+035	9:9	keep		high	
+035	9:10	keep		high	
+035	9:11	keep		high	
+035	9:12	fix	He will cleanse{1}|a soul{4}|in{2}|sin{3}|through{5}|confession,{6}|through{7}|open admissions.{8}	medium	The repeated ἐν introduces the soul’s condition and the means of cleansing.
+035	9:13	keep		high	
+035	9:14	keep		high	
+035	9:15	keep		high	
+035	9:16	keep		high	
+035	9:17	keep		high	
+035	9:18	keep		high	
+035	9:19	keep		high	
+035	9:20	fix	May the mercy{3,4}|of the Lord{1,2}|be upon{5}|the house{6}|of Israel{7}|forever{8,9,10}|and{11}|beyond.{12}	high	The article ἡ goes with mercy and cannot supply the verb by itself.
+035	10:1	keep		high	
+035	10:2	keep		high	
+035	10:3	unsure		low	SCAN? “Distort” would fit διαστρέψει, but the printed διαπρέψει means “stand out.”
+035	10:4	keep		high	
+035	10:5	keep		high	
+035	10:6	keep		high	
+035	10:7	keep		high	
+035	10:8	keep		high	
+035	10:9	keep		high	
+035	11:1	keep		medium	The genitive ἁγίων can refer to holy people or holy things.
+035	11:2	keep		high	
+035	11:3	fix	Stand,{1}|O Jerusalem,{2}|upon{3}|a height,{4}|and{5}|see{6}|your children{7,8,9}|from{10}|the east{11}|and{12}|the west,{13}|gathered{14}|all at once{15,16}|by{17}|the Lord.{18}	medium	The expression εἰς ἅπαξ conveys a single gathering and should be linked as a unit.
+035	11:4	keep		high	
+035	11:5	fix	He has brought low{3}|high{2}|mountains{1}|to make{4}|level ground{5}|for him.{6}	high	The pronoun αὐτῷ is singular.
+035	11:6	keep		high	
+035	11:7	fix	God{6,7}|made every fragrant tree spring up{1,2,3,4}|for them,{5}|so that{8}|Israel{10}|might pass by{9}|under{11}|the watch{12}|of the glory{13}|of their{15}|God.{14}	high	The action of springing up belongs to ἀνέτειλεν rather than to the noun for tree.
+035	11:8	keep		high	
+035	11:9	keep		high	
+035	12:1	keep		high	
+035	12:2	keep		medium	The unusual image of fire consuming a people’s beauty follows the printed Greek.
+035	12:3	unsure		low	The feminine participle φλογιζούσης could describe the gladness or refer back to the tongue.
+035	12:4	fix	to throw into confusion{1}|lawless{3}|households{2}|by{4}|war{5}|with slanderous{7}|lips.{6}|May God{9,10}|remove{8}|far from{11}|the innocent{12}|the lips{13}|of the lawless{14}|in{15}|distress,{16}|and{17}|may the bones{19}|of slanderers{20}|be scattered{18}|away from{21}|those who fear{22}|the Lord.{23}	medium	The confusion belongs to συνχέαι and the Greek does not say God brings them to poverty.
+035	12:5	keep		high	
+035	12:6	keep		high	
+035	12:7	keep		high	
+035	12:8	keep		high	
+035	13:1	keep		high	
+035	13:2	keep		high	
+035	13:3	keep		high	
+035	13:4	keep		high	
+035	13:5	fix	because{1}|terrible{2}|is the overthrow{3,4}|of the sinner,{5,6}|yet{7}|none{8,11}|of{12}|all{13}|these things{14}|will touch{9}|the righteous.{10}	high	The negative οὐχ belongs with οὐδέν in “none.”
+035	13:6	fix	Furthermore,{1}|the discipline{4,5}|of the righteous{6,7}|for{8}|things done in ignorance{9}|and{10}|the overthrow{11,12}|of the sinner{13,14}|are not{2}|alike.{3}	high	The opening ἔτι adds a point and καί joins the two things compared.
+035	13:7	keep		medium	The context of avoiding a sinner’s gloating supports the sense of concealment.
+035	13:8	keep		high	
+035	13:9	keep		high	
+035	13:10	keep		high	
+035	13:11	keep		medium	The repeated mercy can be read as the subject of a parallel clause.
+035	14:1	keep		high	
+035	14:2	keep		high	
+035	14:3	keep		high	
+035	14:4	keep		medium	The difficult phrase μικρότητι σαπρίας allows a reference to the short duration of decay.
+035	14:5	keep		high	
+035	14:6	keep		high	
+035	15:1	keep		high	
+035	15:2	keep		high	
+035	15:3	fix	For{2}|who{1}|has the strength to do anything,{3}|O God,{4,5}|except{6,7}|give thanks{8}|to you{9}|in{10}|truth?{11}	medium	The infinitive limits what a person has strength to do.
+035	15:4	keep		high	
+035	15:5	keep		high	
+035	15:6	fix	the one who{1}|does{2}|these things{3}|will never{4,6,7,8}|be shaken{5}|by{9}|evil.{10}|Flame{11}|of fire{12}|and{13}|wrath{14}|against the unrighteous{15}|will not{16}|touch{17}|him,{18}	high	The phrase εἰς τὸν αἰῶνα contributes to “never” and does not describe evil.
+035	15:7	keep		high	
+035	15:8	keep		high	
+035	15:9	keep		high	
+035	15:10	keep		high	
+035	15:11	keep		high	
+035	15:12	keep		high	
