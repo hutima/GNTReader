@@ -725,3 +725,86 @@ work	ref	verdict	english	confidence	reason
 056	3:94	fix	And{1}|the{3}|high officials,{4}|local governors,{5}|and{6}|heads of families{7}|and{8}|the{9}|friends{10}|of the{11}|king{12}|gathered together,{2}|and{13}|they observed{14}|those{17}|men,{15,16}|seeing that{18}|the{21}|fire{22}|had not{19}|touched{20}|their{25}|bodies,{23,24}|and{26}|their{29}|hair{27,28}|was not{30}|singed,{31}|and{32}|their{35}|trousers{33,34}|were not{36}|altered,{37}|nor{38}|was{42}|there any smell{39}|of{40}|fire{41}|on{43}|them.{44}	medium	The Greek mentions their hair without specifying their heads and ὕπατοι need not denote Roman consuls.
 056	3:95	fix	And{2}|King{4,5}|Nebuchadnezzar{3}|answered{1}|and said,{6}|“Blessed{7}|is the Lord{8}|of{9}|Shadrach,{10}|Meshach,{11}|and Abednego,{12}|who{13}|sent{14}|his{17}|angel{15,16}|and{18}|saved{19}|his{22}|servants{20,21}|who{23}|had hoped{24}|in{25}|him.{26}|For{28}|they set aside{32}|the{27}|command{29}|of the{30}|king{31}|and{33}|gave up{34}|their{37}|bodies{35,36}|to{38}|burning,{39}|so that{40}|they would not{41}|serve{42}|or{43}|worship{44}|any other{46}|god{45}|but{47,48}|their{51}|God.{49,50}	high	The expression ἀλλ ἢ supplies “but” together and ἀλλ should be included.
 056	3:96	fix	And{1}|now{2}|I{3}|decree{4}|that{5}|among every{6}|nation{7}|and{8}|all{9}|tribes{10}|and{11}|all{12}|language groups,{13}|whoever{14,15}|blasphemes{16}|against{17}|the{18}|Lord{19}|God{20,21}|of Shadrach,{22}|Meshach,{23}|and Abednego,{24}|shall be torn limb from limb,{25}|and{26}|his{29}|house{27,28}|shall be confiscated,{30}|because{31}|there is{33}|no{32}|other{35}|god{34}|who{36}|will be able{37}|to rescue{38}|like this.”{39}	medium	The singular offender is punishable and the opening list identifies the peoples covered by the decree.
+056	3:97	fix	So{1}|then{2}|the{3}|king,{4}|giving{10}|Shadrach,{5,6}|Meshach,{7}|and Abednego{8}|authority{9}|over{11}|the whole{12,13}|country,{14}|appointed{15}|them{16}|rulers.{17}	high	The translated article τῆς belongs with “the whole.”
+056	3:98	keep		high	
+056	3:99	keep		high	
+056	3:100	keep		high	
+056	4:1	keep		high	
+056	4:2	keep		high	
+056	4:7	keep		high	
+056	4:9	keep		high	
+056	4:8	keep		high	
+056	4:10	keep		high	
+056	4:11	fix	And{1}|he called{2}|and{3}|said{4}|to him,{5}|‘Cut it down{6,7}|and{8}|destroy{9}|it,{10}|for{12}|it has been commanded{11}|by{13}|the Most High{14,15}|to root it out{16}|and{17}|make it useless.’{18,19}	high	The verb ἐκκόψατε supplies “cut down” and ἀχρειῶσαι supplies “make useless.”
+056	4:12	keep		high	
+056	4:13	keep		high	
+056	4:14	keep		high	
+056	4:14a	keep		medium	The changing actions of the tree and the prisoner reflect the dream’s shifting imagery.
+056	4:15	keep		high	
+056	4:16	keep		high	
+056	4:17	keep		high	
+056	4:18	keep		medium	The abrupt list of the birds and the peoples reflects the Greek construction.
+056	4:19	keep		high	
+056	4:20	keep		high	
+056	4:21	keep		high	
+056	4:22	fix	They will lead you away{3,4}|to{1}|prison{2}|and{5}|send{9}|you{10}|to{6}|a desolate{8}|place.{7}	high	The verb ἀπάξουσί supplies “away” and εἰς marks the destination.
+056	4:23	fix	And{1}|as for the{2}|root{3}|of the{4}|tree{5}|that{6}|was left,{7}|since{8}|it was not{9}|rooted out,{10}|the{11}|place{12}|of your{15}|throne{13,14}|will be preserved{17}|for you{16}|until{18}|a time{19}|and{20}|an hour.{21}|Look,{22}|they are preparing{25}|against{23}|you,{24}|and{26}|they will scourge{27}|you{28}|and{29}|bring{30}|upon{33}|you{34}|what{31}|has been decreed.{32}|The Lord{35}|lives{36}|in{37}|heaven,{38}|and{39}|his{42}|authority{40,41}|is over{43}|all{44}|the{45}|earth.{46}	high	The preposition ἐπί in “upon you” was left unlinked.
+056	4:24	keep		high	
+056	4:25	keep		high	
+056	4:26	fix	And{1}|after{2}|twelve{4}|months{3}|the{5}|king{6}|was walking{17}|on{7}|the{8}|walls{9}|of the{10}|city{11}|with{12}|all{13}|his{16}|glory,{14,15}|and{18}|was walking along{23}|on{19}|its{22}|towers.{20,21}	medium	The repeated ἐπί locates the king on the towers as well as on the walls.
+056	4:27	keep		high	
+056	4:28	fix	While the word was still{1,2,3,9}|in{4}|the king’s{7,8}|mouth,{5,6}|and{10}|at{11}|the end{12}|of his{15}|speech,{13,14}|he heard{20}|a voice{16}|from{17}|heaven.{18,19}|‘To you{21}|it is said,{22}|King{24}|Nebuchadnezzar,{23}|the kingdom{25,26}|of Babylon{27}|has been taken away{28}|from you{29}|and{30}|is given{32}|to another,{31}|a despised{33}|man{34}|in{35}|your{38}|house.{36,37}|Look,{39}|I{40}|am appointing{41}|him{42}|over{43}|your{46}|kingdom,{44,45}|and{47}|your{50}|authority{48,49}|and{51}|your{54}|glory{52,53}|and{55}|your{58}|luxury{56,57}|he will receive,{59}|so that{60}|you may recognize{61}|that{62}|the{65}|God{66}|of{67}|heaven{68}|has{64}|authority{63}|over{69}|the{70}|kingdom{71}|of{72}|men,{73}|and{74}|to whomever{75,76}|he wishes{77}|he will give{78}|it.{79}|And{81}|by{80}|sunrise{82,83}|another{85}|king{84}|will rejoice{86}|in{87}|your{90}|house,{88,89}|and{91}|will take possession{92}|of your{95}|glory{93,94}|and{96}|your{99}|strength{97,98}|and{100}|your{103}|authority.{101,102}	high	The adverb ἔτι means “still” and was separated from its English equivalent.
+056	4:29	keep		medium	The emphatic negatives apply within the seven years specified at the start.
+056	4:30	keep		high	
+056	4:30a	keep		high	
+056	4:30b	fix	And{1}|my{4}|hair{2,3}|became{5}|like{6}|the wings{7}|of an eagle,{8}|my{11}|nails{9,10}|like{12}|those of a lion.{13}|My{17}|flesh{15,16}|and{18}|my{21}|heart{19,20}|were changed.{14}|Naked{22}|I walked about{23}|with{24}|the{25}|wild animals{26}|of the{27}|earth.{28}|I saw{30}|a dream,{29}|and{31}|forebodings{32}|have taken hold{34}|of me,{33}|and{35}|after{36}|a time{37}|a deep{41}|sleep{38}|took{40}|me,{39}|and{42}|drowsiness{43}|fell{44}|upon me.{45}	high	The adjective γυμνός means “naked” and does not supply “too” in the preceding clause.
+056	4:30c	keep		medium	The unusual phrase about sins coming to fullness follows ἐπληρώθησαν.
+056	4:33	keep		high	
+056	4:34	keep		high	
+056	4:34a	fix	From{1}|now on{2,3}|I will serve{5}|him,{4}|and{6}|from{7}|fear{8,9}|of him{10}|trembling{11}|has seized{12}|me,{13}|and{14}|I praise{18}|all{15}|the holy ones.{16,17}|For{20}|the{19}|gods{21}|of the{22}|nations{23}|do not{24}|have{25}|in{26}|themselves{27}|strength{28}|to turn over{29}|the kingdom{30}|of a king{31}|to{32}|another{33}|king,{34}|and{35}|to kill{36}|and{37}|to make{39}|alive,{38}|and{40}|to do{41}|signs{42}|and{43}|wonders{44}|great{45}|and{46}|fearful,{47}|and{48}|to change{49}|exceedingly great{50}|matters,{51}|as{52}|the{56}|God{57}|of{58}|heaven{59}|has done{53}|to{54}|me,{55}|and{60}|he has changed{61}|great{64}|things{65}|for{62}|me.{63}|I,{66}|all{67}|the{68}|days{69}|of my{72}|reign,{70,71}|for{73}|my{76}|life,{74,75}|will offer{80}|sacrifices{79}|to the{77}|Most High{78}|for{81}|a pleasing{83}|aroma{82}|to the{84}|Lord.{85}|And{86}|I{92}|and{93}|my{96}|people,{94,95}|the nation{97,98}|and{99}|my{102}|countries{100,101}|that{103}|are under{104}|my{107}|authority,{105,106}|will do{91}|what{87}|is pleasing{88}|before{89}|him.{90}|And{108}|as many as{109}|have spoken{110}|against{111}|the{112}|God{113}|of{114}|heaven,{115}|and{116}|all who{117,118}|are caught{119}|saying{120}|anything,{121}|these{122}|I will condemn{123}|to death.”{124}	high	The opening “on” belongs with “now” and “I” was repeated under καί.
+056	4:34b	keep		high	
+056	4:34c	fix	“King{2}|Nebuchadnezzar{1}|to all{3}|the{4}|nations{5}|and{6}|all{7}|the{8}|countries{9}|and{10}|all{11}|those{12}|who dwell{13}|in them.{14}|May peace{15}|be multiplied{17}|to you{16}|at{18}|all{19}|times.{20}|And{21}|now{22}|I will show{23}|you{24}|the{25}|deeds{26}|that{27}|the{31}|great{33,34}|God{32}|has done{28}|with{29}|me.{30}|Moreover,{36}|it seemed good{35}|to me{37}|to show{38}|you{39}|and{40}|your{43}|sages{41,42}|that{44}|there is{45}|a God,{46}|and{47}|his{50}|wonderful works{48,49}|are great.{51}|His{54}|royal rule{52,53}|is a royal rule{55}|forever,{56,57,58}|his{61}|authority{59,60}|is from{62}|generations{63}|to{64}|generations.”{65}|And{66}|he sent{67}|letters{68}|concerning{69}|everything{70}|that{71}|had happened{72}|to him{73}|in{74}|his{77}|kingdom{75,76}|to all{78}|the{79}|nations{80}|that{81}|were{82}|under{83}|his{86}|kingdom.{84,85}|King{88,89}|Belshazzar{87}|made{90}|a great{92}|feast{91}|on{93}|the day{94}|of the dedication{95}|of his{98}|palace.{96,97}|He invited{99}|two thousand{101}|men.{100}|On{102}|that{105}|day,{103,104}|Belshazzar,{106}|exalted{107}|by{108}|the{109}|wine{110}|and{111}|boasting,{112}|praised{113}|all{114}|the{115}|gods{116}|of the{117}|nations,{118}|the{119}|molten{120}|and{121}|carved ones,{122}|in{123}|his{126}|place,{124,125}|and{127}|to the{128,130}|Most High{131}|God{129}|he gave{133}|no{132}|praise.{134}|In{135}|that very{136,137}|night{138}|there came out{139}|fingers{140}|like those{141}|of a man{142}|and{143}|wrote{144}|on{145}|the{146}|wall{147}|of his{149}|house,{148}|on{150}|the{151}|plaster{152}|opposite{153}|the{154}|lamps.{155}|Mene,{156}|Peres,{157}|Tekel.{158}|And{160}|their{163}|interpretation{161,162}|is{159}|Mene,{164}|it has been numbered,{165}|Peres,{166}|it has been taken away,{167}|Tekel,{168}|it has been weighed.{169}	medium	SCAN? The article τοῦ suggests λύχνου for λύχνους, and “moreover” belongs to δέ.
+056	5:1	keep		high	
+056	5:2	keep		high	
+056	5:3	keep		high	
+056	5:4	keep		high	
+056	5:5	keep		high	
+056	5:6	fix	And{1}|his{4}|appearance{2,3}|was changed,{5}|and{6}|fears{7}|and{8}|forebodings{9}|pressed hard upon{11}|him.{10}|So{13}|the{14}|king{15}|hurried{12}|and{16}|rose up{17}|and{18}|looked at{19}|that{22}|writing,{20,21}|and{23}|the companions{24,25}|around{26}|him{27}|were boasting.{28}	high	The pronoun αὐτοῦ goes with “around him” and ἐκαυχῶντο supplies only the boasting.
+056	5:7	keep		high	
+056	5:8	fix	And{1}|the{3}|enchanters{4}|and{5}|sorcerers{6}|and{7}|astrologers{8}|came in,{2}|and{9}|no one{10,12}|was able{11}|to declare{17}|the{13}|interpretation{14}|of the{15}|writing.{16}	high	The two negatives οὐκ and οὐδείς together supply “no one.”
+056	5:9	keep		high	
+056	5:10	fix	Then{1}|the{2}|queen{3}|spoke{4}|to{5}|him{6}|about{7}|Daniel,{8,9}|who{10}|was{11}|one of{12}|the captives{13,14}|from Judah,{15,16}	medium	The phrase “mentioned to him concerning” lacks the object required by the English verb.
+056	5:11	keep		high	
+056	5:12	keep		high	
+056	5:13	keep		high	
+056	5:16	keep		high	
+056	5:17	keep		high	
+056	5:23	fix	O king,{1}|you{2}|held{3}|a banquet{4}|for{5}|your{7}|friends{6}|and{8}|drank{9}|wine,{10}|and{11}|the{12}|vessels{13}|of the{14}|house{15}|of the{16}|living{18,19}|God{17}|were brought{20}|to you,{21}|and{22}|you drank{23}|from{24}|them,{25}|you{26}|and{27}|your{30}|nobles,{28,29}|and{31}|you praised{32}|all{33}|the{34}|idols{35}|handcrafted{36,37}|by people,{38,39}|but{40}|the{41,43}|living{44}|God{42}|you did not{45}|bless,{46}|and{47}|your{50}|spirit{48,49}|is in{51}|his{54}|hand,{52,53}|and{55}|he himself{59}|gave{60}|you{61}|your{58}|kingdom,{56,57}|and{62}|you did not{63}|bless{64}|him{65}|or{66}|praise{67}|him.{68}	high	The idea of making by hand comes from χειροποίητα rather than ἀνθρώπων.
+056	5:26	keep		high	
+056	5:27	keep		high	
+056	5:28	keep		high	
+056	5:29	keep		high	
+056	5:30	keep		high	
+056	5:31	keep		high	
+056	6:1	keep		high	
+056	6:2	keep		high	
+056	6:3	keep		high	
+056	6:4	keep		high	
+056	6:5	fix	and{1}|they said,{2}|“Come,{3}|let us establish{4}|a decree{5}|binding on{6}|ourselves{7}|that{8}|no{9,11}|man{10}|shall make{12}|a request{13}|or{14}|ever{15,16}|pray{17}|a prayer{18}|to{19}|any{20}|god{21}|for{22}|thirty{24}|days,{23}|except{25,26}|to{27}|King{29,30}|Darius,{28}|and if{31,32}|not,{33}|he shall die,”{34}|so that{35}|they might defeat{36}|Daniel{37,38}|before{39}|the{40}|king{41}|and{42}|he might be thrown{43}|into{44}|the{45}|den{46}|of{47}|lions.{48}|For{50}|they knew{49}|that{51}|Daniel{52}|prayed{53}|and{54}|made supplication{55}|to the Lord{56}|his{59}|God{57,58}|three times{60}|a{61}|day.{62}	medium	The phrase καθʼ ἑαυτῶν directs the decree against the speakers themselves.
+056	6:6	keep		high	
+056	6:7	keep		high	
+056	6:9	keep		high	
+056	6:10	keep		high	
+056	6:11	keep		high	
+056	6:12	keep		high	
+056	6:12a	keep		high	
+056	6:13	keep		high	
+056	6:14	fix	And{1}|the{3}|king,{4}|grieved,{2}|ordered that{5}|Daniel{7,8}|be thrown{6}|into{9}|the{10}|den{11}|of{12}|lions{13}|according to{14}|the{15}|decree{16}|that{17}|he had established{18}|against{19}|him.{20}|Then{21}|the{22}|king{23}|was greatly{24}|grieved{25}|over{26}|Daniel{27,28}|and{29}|until{34}|the setting{35}|of the sun{36}|he tried to help{30}|to{31}|rescue{32}|him{33}|from{37}|the{38}|hands{39}|of the{40}|satraps.{41}	high	The article τὸν goes with Daniel and does not introduce the command.
+056	6:15	keep		high	
+056	6:16	fix	But{2}|King{4,5}|Darius{3}|cried out{1}|and said{6}|to{7}|Daniel,{8}|“Your{11}|God,{9,10}|whom{12}|you{13}|serve{14}|continually{15}|three times{16}|a{17}|day,{18}|he himself{19}|will rescue{20}|you{21}|from{22}|the power{23}|of the{24}|lions.{25}|Until{26}|morning{27}|take courage.”{28}	high	The article Ὁ was linked only to a quotation mark instead of to God.
+056	6:17	fix	Then{1}|Daniel{2}|was thrown{3}|into{4}|the{5}|den{6}|of{7}|lions,{8}|and{9}|a stone{11}|was brought{10}|and{12}|placed{13}|at{14}|the{15}|mouth{16}|of the{17}|den,{18}|and{19}|the{21}|king{22}|sealed it{20}|with{23}|his own{26}|ring{24,25}|and{27}|with{28}|the{29}|rings{30}|of{31}|his{33}|nobles,{32}|so that{34}|Daniel{39,40}|might not{35}|be taken away{38}|from{36}|them{37}|or{41}|the{42}|king{43}|pull him up{44,45}|out of{46}|the{47}|den.{48}	high	The upward motion belongs to ἀνασπάσῃ and ἐκ supplies “out of.”
+056	6:18	keep		high	
+056	6:19	fix	And{1}|King{2,3}|Darius{4}|rose early{5}|in the morning{6}|and{7}|took{8}|with{9}|him{10}|the{11}|satraps{12}|and{13}|went{14}|and stood{15}|at{16}|the{17}|mouth{18}|of the{19}|den{20}|of{21}|lions.{22}	high	The name Darius was linked to the article instead of Δαρεῖος.
+056	6:20	keep		high	
+056	6:21	keep		high	
+056	6:22	fix	“O king,{1}|I am{3}|still{2}|alive,{4}|and{5}|God{8,9}|has saved{6}|me{7}|from{10}|the{11}|lions,{12}|because{13}|righteousness{14}|was found{17}|in{15}|me{16}|before{18}|him.{19}|And{20}|before{21}|you{23}|too,{22}|O king,{24}|neither{25}|fault{26}|nor{27}|sin{28}|was found{29}|in{30}|me.{31}|But{33}|you{32}|listened to{34}|men{35}|who mislead{36}|kings,{37}|and{38}|you threw{39}|me{40}|into{41}|the{42}|den{43}|of{44}|lions{45}|for{46}|destruction.”{47}	high	The participle πλανώντων means “who mislead” and βασιλεῖς supplies only “kings.”
