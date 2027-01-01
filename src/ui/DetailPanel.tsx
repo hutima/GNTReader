@@ -18,6 +18,7 @@ import { useAppStore } from '@/state/store';
 import { useIsMobile } from './useViewport';
 import { chipHelp, describeMorph, displayGloss, expandLxxParsing, morphChips, posHelp, posLabel } from './morph';
 import { HelpTerm } from './HelpTerm';
+import { AbbottSenses } from './AbbottSenses';
 import { useSheetDrag } from './useSheetDrag';
 import { diagramLink } from './diagramLink';
 import { peekChapter } from '@/io/sources';
@@ -47,6 +48,7 @@ export function DetailPanel() {
   const hidden = useAppStore((s) => s.detailHidden);
   const hideDetail = useAppStore((s) => s.hideDetail);
   const openStrongs = useAppStore((s) => s.openStrongs);
+  const navigate = useAppStore((s) => s.navigate);
   const vocabMode = useAppStore((s) => s.vocabMode);
   const knownLexemes = useAppStore((s) => s.knownLexemes);
   const knownParses = useAppStore((s) => s.knownParses);
@@ -135,6 +137,12 @@ export function DetailPanel() {
   const glossSource = lxxKey ? lxxGlossSource(lxxKey) : undefined;
 
   const loan = isLxx && lxxKey ? hebrewLoan(lxxKey) : undefined;
+
+  // Abbott-Smith is a New Testament lexicon: a Septuagint word has it only through its sure NT match.
+  const sensesWord = isLxx ? ntMatch
+    : token.testament === 'gnt' && token.language === 'grc' && token.lemma && token.strong
+      ? { lemma: token.lemma, strong: token.strong }
+      : undefined;
 
   const lexKey = lexemeKey(token);
   const pKey = parseKey(token);
@@ -242,6 +250,17 @@ export function DetailPanel() {
               <span className="definition-source"> — {definition.source}</span>
             </dd>
           </div>
+        )}
+        {sensesWord && (
+          <AbbottSenses
+            lemma={sensesWord.lemma}
+            strong={sensesWord.strong}
+            definition={definition?.text}
+            onVerse={(bookNum, chapter, verse) => {
+              setExpandedFor(null); // a full-height sheet would hide the passage
+              navigate('gnt', bookNum, chapter, verse);
+            }}
+          />
         )}
         {vocabMode && (!isLxx || (lxx !== undefined && lxx.confidence !== 'low')) && (
           <div className="row">

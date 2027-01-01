@@ -111,6 +111,12 @@ export function SourcesModal({ onClose }: { onClose: () => void }) {
               <Link href="https://github.com/openscriptures/HebrewLexicon">Open Scriptures edition</Link>, {CC_BY}.
               Some Aramaic entries have a short meaning made for this app, as their windows say.
             </p>
+            <p className="settings-note">
+              Greek senses: G. Abbott-Smith, A Manual Greek Lexicon of the New Testament (1922), public domain, from the{' '}
+              <Link href="https://github.com/translatable-exegetical-tools/Abbott-Smith">digital edition of Translatable Exegetical Tools</Link>.
+              The entries were condensed by machine, then checked and corrected. The English is lightly modernized, some verses
+              and details are left out, and a few entries with dated or disputed judgments show only the short definition.
+            </p>
           </section>
 
           <section className="settings-section">

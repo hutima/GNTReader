@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The word details of a Greek New Testament word, and of a Septuagint word with a sure New Testament match, list its senses from Abbott-Smith's lexicon (1922, public domain) below the definition, with verses that open on a tap. The English is lightly modernized, some verses and details are left out, and a few entries with dated or disputed judgments show only the short definition.
 - Participles and infinitives in the tapped word's clause are underlined too, over their role color: with ὅς tapped in Hebrews 1:3, ὢν has its solid line.
 - Variant notes of Mark 1:1, 1:40 and Hebrews 9:19: the Byzantine text adds its words too; the notes read as if it had them in place of the word printed here.
 - Tapping a pronoun in the Greek New Testament puts a blue outline around the word it refers to, whatever the pronoun's role: ὃν in Hebrews 1:2 outlines υἱῷ. It follows the "Syntax highlight" setting, and the highlight guide (ⓘ) explains it.

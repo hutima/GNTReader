@@ -75,7 +75,7 @@ export default defineConfig({
         ],
         // greek-lexicon-v1-lxx.json is about 2.7 MB; the default limit is 2 MiB.
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
-        globIgnores: ['fixtures/**', 'progress/**', 'wordstudy/gnt.json', 'lxx/**', 'lxx-morph/**', 'lxx-syntax/**', 'bsb-interlinear/**', 'variants/**'],
+        globIgnores: ['fixtures/**', 'progress/**', 'wordstudy/gnt.json', 'wordstudy/abbott-smith.json', 'lxx/**', 'lxx-morph/**', 'lxx-syntax/**', 'bsb-interlinear/**', 'variants/**'],
       },
       devOptions: {
         enabled: false,

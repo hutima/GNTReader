@@ -3,6 +3,7 @@ import { booksOf, type BookInfo } from '@/io/books';
 import { LXX_BOOKS } from '@/io/lxxBooks';
 import { isBookDownloaded, loadChapter } from '@/io/sources';
 import { loadVariants } from '@/io/variants';
+import { loadAbbottSmith } from '@/io/abbottSmith';
 
 /**
  * "Download the whole corpus for offline" — warms the EXISTING loader
@@ -47,8 +48,8 @@ export interface DownloadResult {
 /** The Greek Old Testament, the Greek New Testament or the Hebrew Old Testament. */
 export type Corpus = 'lxx' | 'gnt' | 'hbo';
 
-/** What fetching every book takes, compressed: LXX text, morphology and syntax, and the MACULA files (measured 2027-01). */
-export const CORPUS_MEGABYTES: Record<Corpus, number> = { lxx: 6.7, gnt: 12.3, hbo: 47 };
+/** What fetching every book takes, compressed: LXX text, morphology and syntax, the MACULA files, and the senses with the NT (measured 2027-01). */
+export const CORPUS_MEGABYTES: Record<Corpus, number> = { lxx: 6.7, gnt: 12.6, hbo: 47 };
 
 export interface MissingBooks {
   /** Numbers of the books that are not on the device. */
@@ -86,8 +87,13 @@ function gntTask(book: BookInfo): DownloadTask {
     label: book.name,
     failure: { testament: 'gnt', bookNum: book.num, bookName: book.name },
     run: async () => {
-      // The variant notes come along; the book stands without them.
-      await Promise.all([loadChapter('gnt', book.num, book.chapters), loadVariants(book.num)]);
+      // The variant notes and the lexicon's senses (one file, fetched once) come along;
+      // the book stands without them.
+      await Promise.all([
+        loadChapter('gnt', book.num, book.chapters),
+        loadVariants(book.num),
+        loadAbbottSmith().catch(() => undefined),
+      ]);
     },
   };
 }

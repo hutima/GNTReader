@@ -227,3 +227,10 @@ Plan and state: `docs/plans/english-deuterocanon.md`.
 User decision: the Greek New Testament shows the SBLGNT apparatus (CC BY 4.0) as lettered notes. It compares printed editions, not manuscripts,
 and the app neither translates nor judges the readings. The files are generated once and committed (`scripts/generate/sbl-variants.py`), and
 fetched per book, so that no shell or book download grows for those who turn the notes off.
+
+## Amendment — 2027-01-01: senses from Abbott-Smith
+
+The Greek word details show the senses of Abbott-Smith's lexicon (1922, public domain) below the Dodson definition, which stays.
+The entries were condensed by machine, then checked and corrected: the English is lightly modernized, some verses and details are
+left out, and a few entries with dated or disputed judgments show only the short definition. One generated file
+(`scripts/generate/abbott-smith.py`), fetched on demand and not precached.
