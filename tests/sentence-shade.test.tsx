@@ -2,6 +2,7 @@ import { render } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { bookInfo } from '@/io/books';
 import { greekXmlToChapters } from '@/io/lowfat';
+import { isFiniteVerb } from '@/ui/syntax';
 import { VerseView } from '@/ui/VerseView';
 
 const w = (verse: number, n: number, text: string) =>
@@ -53,6 +54,35 @@ describe('sentence shading', () => {
     );
     expect([...container.querySelectorAll('.token[class*=syn-]')].map((el) => [el.textContent, /syn-\w+/.exec(el.className)?.[0]]))
       .toEqual([['α', 'syn-v'], ['β', 'syn-o'], ['δ', 'syn-s']]);
+  });
+
+  it('marks finite verbs in the other clauses, not participles or infinitives', () => {
+    const verb = (n: number, mood: string) =>
+      `<wg class="cl" rule="V"><w ref="HEB 1:1!${n}" xml:id="f${n}" class="verb" role="v" mood="${mood}">${mood}</w></wg>`;
+    const [verse] = greekXmlToChapters(
+      `<book><sentence><wg>${['indicative', 'indicative', 'participle', 'infinitive', 'subjunctive', 'imperative'].map((m, i) => verb(i + 1, m)).join('')}</wg></sentence></book>`,
+      { sourceId: 'test', book: bookInfo('gnt', 19)! },
+    )[0]!.verses;
+    const show = (syntaxOn: boolean) => render(
+      <VerseView
+        verse={verse!} mode="original" selectedId="f1" selectedClauseId={null}
+        selectedSentence={verse!.tokens[0]!.syntax!.sentence} syntaxOn={syntaxOn} vocabOn={false} holdToSelect
+        knownLexemes={new Set()} knownParses={new Set()} onMark={vi.fn()} onSelect={vi.fn()}
+      />,
+    ).container;
+    const root = show(true);
+    expect([...root.querySelectorAll('.finite-verb')].map((el) => el.textContent)).toEqual(['indicative', 'subjunctive', 'imperative']);
+    expect(root.querySelector('.syn-v')?.textContent).toBe('indicative'); // the tapped clause keeps its roles
+    expect(show(false).querySelector('.finite-verb')).toBeNull();
+  });
+
+  it('knows finite verbs in the Septuagint by their parsing, and marks none in Hebrew', () => {
+    const token = verses[0]!.tokens[0]!;
+    expect(isFiniteVerb({ ...token, language: 'hbo', morphology: { extra: { type: 'qatal' } } })).toBe(false);
+    const lxx = (parsing: string) =>
+      isFiniteVerb({ ...token, morphology: undefined, lxxAnnotation: { parsing, confidence: 'high', verseLabel: '1' } });
+    expect(['aor act ind 3rd sg', 'pres act imperat 2nd sg', 'aor act inf', 'pres act part nom sg masc', ''].map(lxx))
+      .toEqual([true, true, false, false, false]);
   });
 
   it('follows the syntax highlight setting', () => {

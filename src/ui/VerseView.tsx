@@ -17,7 +17,7 @@ import { DivineName } from './DivineName';
 import { spaceAfter } from './afterWord';
 import { TokenSpan } from './TokenSpan';
 import { stripLxxEditorialMarks, stripLxxEditorialText } from './lxxEditorial';
-import { roleClass } from './syntax';
+import { isFiniteVerb, roleClass } from './syntax';
 import { isKnown } from './vocab';
 
 const lineIndents: Readonly<Partial<Record<string, number>>> = { ...poetryLayout, ...hebrewPoetryLayout };
@@ -115,10 +115,12 @@ type Sentence = NonNullable<NonNullable<ReadingToken['syntax']>['sentence']>;
 /** Words of the LXX in one clause, or one word outside any sentence. */
 interface LxxRun { sentence?: Sentence; words: ReactNode[] }
 
-/** Role tint: the words of the tapped clause, and its subject wherever that stands. */
+/** Role tint: the words of the tapped clause, and its subject wherever that stands. Finite verbs without one are marked too. */
 function roleTint(token: ReadingToken, sentence: Sentence, selected: Sentence): string | undefined {
-  if (sentence.clause === selected.clause) return sentence.joins ? undefined : roleClass(token.syntax?.role);
-  return selected.subject?.word === token.id ? roleClass('s') : undefined;
+  const role = sentence.clause === selected.clause
+    ? sentence.joins ? undefined : roleClass(token.syntax?.role)
+    : selected.subject?.word === token.id ? roleClass('s') : undefined;
+  return role ?? (isFiniteVerb(token) ? 'finite-verb' : undefined);
 }
 
 /** Shade of a clause in the tapped word's sentence: stronger where the subject is the tapped clause's. */
@@ -162,7 +164,8 @@ function lxxVerseGlosses(verse: ReadingVerse): Map<number, string> {
  * the running text English. When a word is selected and syntax highlighting
  * is on, every token sharing its clause is tinted by grammatical role. The
  * rest of its sentence is shown too: brackets around each clause, and the other
- * clauses in yellow, stronger where they share the word's clause's subject.
+ * clauses in yellow, stronger where they share the word's clause's subject, with their
+ * finite verbs in orange in Greek.
  */
 export const VerseView = memo(function VerseView({
   verse,
