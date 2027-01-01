@@ -18,9 +18,9 @@ const hebrewLexicon = {
 };
 
 const combinedShared = {
-  'nt:G3056': ['λόγος', [1, [], ['word'], ['nt:G3056:noun|λόγος'], 'G3056', false], [], 'word'],
-  'nt:G5622': ['ὠφέλεια', [1, [], ['benefit'], ['nt:G5622:noun|ὠφέλεια'], 'G5622', false], [], 'benefit'],
-  'nt:G1': ['ἄλφα', [1, [], ['alpha'], ['nt:G1:noun|ἄλφα'], 'G0001', false], [], 'alpha'],
+  'nt:G3056': ['λόγος', [1, {}, ['word'], ['nt:G3056:noun|λόγος'], 'G3056', false], [], 'word'],
+  'nt:G5622': ['ὠφέλεια', [1, {}, ['benefit'], ['nt:G5622:noun|ὠφέλεια'], 'G5622', false], [], 'benefit'],
+  'nt:G1': ['ἄλφα', [1, {}, ['alpha'], ['nt:G1:noun|ἄλφα'], 'G0001', false], [], 'alpha'],
 };
 
 function railLetters(): string[] {

@@ -5,7 +5,7 @@ import { groupHeadwords } from '@/io/greekHeadwords';
 import { chunkWindow } from '@/ui/chunkWindow';
 
 const entry = (lemma: string, ids: string[], tbesg: string | null = null): GreekLexiconEntry => ({
-  id: lemma, kind: 'nt', lemma, nt: [1, [], [], ids, tbesg, false], lxx: [], gloss: '', headwords: [lemma],
+  id: lemma, kind: 'nt', lemma, nt: [1, {}, [], ids, tbesg, false], lxx: [], gloss: '', headwords: [lemma],
 });
 
 describe('LXX + NT Strong’s numbers', () => {

@@ -5,10 +5,10 @@ import { accentedGreekLemma } from './greekLexicalKey';
 import { LXX_BOOKS, LXX_WORKS } from './lxxBooks';
 import revisions from './greekLexiconRevision.json';
 
-const ntRef = z.tuple([z.number(), z.number(), z.number()]);
+const ntRef = z.tuple([z.number(), z.number()]);
 const lxxRef = z.tuple([z.number(), z.string(), z.string()]);
 const nt = z.tuple([
-  z.number(), z.array(ntRef), z.array(z.string()), z.array(z.string()), z.string().nullable(), z.boolean(),
+  z.number(), z.record(z.tuple([z.number(), z.array(ntRef)])), z.array(z.string()), z.array(z.string()), z.string().nullable(), z.boolean(),
 ]);
 const lxx = z.tuple([
   z.string(), z.string(), z.enum(['matched', 'unmatched', 'ambiguous']), z.array(z.string()),

@@ -57,6 +57,18 @@ describe('dictionary rows', () => {
     expect(rows('ἁμαρτωλός')[0]!.gloss).toBe('sinful; sinner');
   });
 
+  it('adds a different LXX meaning to the one definition, but no repeat', () => {
+    expect(rows('δέ')[0]!.gloss).toBe('then; but');
+    expect(rows('ὡς').map(row => row.gloss)).not.toContain('as/when; as; as');
+    for (const { gloss } of groups) expect(new Set(gloss.split('; ')).size, gloss).toBe(gloss.split('; ').length);
+  });
+
+  it('gives each NT word its count for every book', () => {
+    for (const { nt, id } of entries) {
+      if (nt) expect(Object.values(nt[1]).reduce((sum, [count]) => sum + count, 0), id).toBe(nt[0]);
+    }
+  });
+
   it('joins spellings that differ in a capital, or in ει and ι', () => {
     for (const [lemma, strong, other] of [['Σαβαώθ', 'G4519', 'σαβαώθ'], ['Χριστός', 'G5547', 'χριστός'], ['οἶκος', 'G3624', 'Οἶκος'],
       ['Σιών', 'G4622', 'Σειών'], ['Λευί', 'G3017', 'Λευεί'], ['σάπφιρος', 'G4552', 'σάπφειρος'], ['Ἐλαιῶν', 'G1638', 'ἐλαιών']]) {

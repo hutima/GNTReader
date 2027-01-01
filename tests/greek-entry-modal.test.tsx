@@ -1,27 +1,50 @@
 import { readFileSync } from 'node:fs';
-import { render, screen } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { render, screen, within } from '@testing-library/react';
+import { describe, expect, it, vi } from 'vitest';
 import type { GreekHeadword } from '@/io/greekHeadwords';
 import loans from '@/io/lxxHebrewLoans.json';
 import { lxxLoansOf } from '@/io/lxxHebrewLoans';
+import { useAppStore } from '@/state/store';
 import { GreekEntryModal } from '@/ui/GreekEntryModal';
 
 const lxx: GreekHeadword['lxx'] = [['lxx:propernoun|σαβαώθ', 'σαβαώθ', 'ambiguous', ['Sabaoth'], { '048': [1, [[1, '1', '9']]] }]];
 const row: GreekHeadword = {
   id: 'nt:G4519', lemma: 'Σαβαώθ', kind: 'shared', gloss: 'hosts', name: true, strongs: ['G4519'], headwords: ['Σαβαώθ'], lxx,
-  nt: [[2, [[45, 9, 29]], ['of Hosts'], ['nt:G4519:propernoun|Σαβαώθ'], 'G4519', false]],
+  nt: [[2, { 6: [1, [[9, 29]]], 20: [1, [[5, 4]]] }, ['of Hosts'], ['nt:G4519:propernoun|Σαβαώθ'], 'G4519', false]],
 };
 
 describe('dictionary entry window', () => {
   it('does not call the NT identity unresolved when the row has an NT word', () => {
     render(<GreekEntryModal entry={row} onClose={() => {}} onOpenStrong={() => {}} />);
-    expect(screen.getByText(/Swete LXX/)).toBeTruthy();
+    expect(screen.getByText('Old Testament (LXX) (1)')).toBeTruthy();
     expect(screen.queryByText(/NT identity unresolved/)).toBeNull();
   });
 
   it('still says so for an LXX word that has no NT word', () => {
     render(<GreekEntryModal entry={{ ...row, kind: 'lxx', nt: [], strongs: [] }} onClose={() => {}} onOpenStrong={() => {}} />);
     expect(screen.getByText(/NT identity unresolved/)).toBeTruthy();
+  });
+
+  it('shows one definition, and both testaments as foldable lists of books', () => {
+    const navigate = vi.fn();
+    useAppStore.setState({ navigate } as never);
+    const spelled: GreekHeadword['lxx'] = [...lxx, ['lxx:propernoun|σαβαωθ', 'Σαβαωθ', 'ambiguous', ['Sabaoth'],
+      { '048': [2, [[1, '1', '9'], [1, '1', '2']]], '011': [1, [[1, '1', '3']]] }]];
+    render(<GreekEntryModal entry={{ ...row, lxx: spelled }} onClose={() => {}} onOpenStrong={() => {}} />);
+    expect(screen.getByText('(Both) - hosts')).toBeTruthy();
+    expect(screen.queryByText(/of Hosts/)).toBeNull();
+
+    const [ot, nt] = [/^Old Testament/, /^New Testament/].map(name => screen.getByText(name).closest('details')!);
+    expect(within(ot!).getAllByRole('heading').map(item => item.textContent)).toEqual(['1 Kingdoms (1)', 'Isaiah (3)']);
+    expect(within(nt!).getAllByRole('heading').map(item => item.textContent)).toEqual(['Romans (1)', 'James (1)']);
+    // Two spellings of one word give each verse once, in order.
+    expect(within(within(ot!).getByRole('list', { name: 'Example Isaiah passages' })).getAllByRole('button')
+      .map(item => item.textContent)).toEqual(['1:2', '1:9']);
+
+    within(ot!).getByRole('button', { name: 'Isaiah 1:9' }).click();
+    within(nt!).getByRole('button', { name: 'Romans 9:29' }).click();
+    expect(navigate.mock.calls).toEqual([['ot', 23, 1, '9', 'lxx'], ['gnt', 6, 9, 29]]);
+    expect([ot!.open, nt!.open]).toEqual([true, true]);
   });
 
   it('links a Hebrew word in Greek letters to its Hebrew entry', () => {

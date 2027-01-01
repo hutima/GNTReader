@@ -69,7 +69,7 @@ const PRINCIPAL = new Set(`G40 G159 G301 G680 G942 G1487 G2068 G2424 G2570 G3173
 const RESPELLED: Readonly<Record<string, string>> = { 'nt:G5100:pronoun|τίσ': 'τις', 'nt:G3756:adverb|οὗ': 'οὐ' };
 
 /** A headword as printed: `Ἁδασάν (II)`, `γηράσκω/γηράω` and `ια᾽` lose the source's own marks. */
-const printed = (lemma: string) =>
+export const printed = (lemma: string) =>
   lemma.normalize('NFC').replace(/ \([IV]+\)$/u, '').replace(/\/.*$/u, '').replace(/᾽$/u, '').replace(/o/gu, 'ο').trim();
 
 /**
@@ -105,17 +105,26 @@ const lxxCount = (entry: GreekLexiconEntry) =>
 /** Compared by their first letters, so that `anointing` and `anointment` agree. */
 const stems = (gloss: string) => gloss.toLowerCase().match(/[a-z]{3,}/gu)?.map(word => word.slice(0, 5)) ?? [];
 const agree = (a: string, b: string) => stems(a).some(stem => stems(b).includes(stem));
+/** Whether a gloss already stands in another as a whole word (`as` in `as/just as`), however short it is. */
+const contains = (known: string, gloss: string) =>
+  ` ${known.toLowerCase().replace(/[^a-z]+/gu, ' ')} `.includes(` ${gloss.toLowerCase().replace(/[^a-z]+/gu, ' ').trim()} `);
 
 /**
- * Up to three glosses, leaving out one that repeats a word of an earlier one, and the bare
+ * The one definition of a row: up to three glosses, each entry's own before the further ones of
+ * its LXX uses (`then; but` for `δέ`), leaving out one that repeats a word of an earlier one, and the bare
  * transliteration of a name that already has a gloss (`Sadouch` after `Zadok`).
  */
 function joinGlosses(parts: readonly GreekLexiconEntry[]): string {
   const glosses: string[] = [];
-  for (const part of parts) {
-    const { gloss } = part;
-    if (!gloss || glosses.some(known => known === gloss || agree(known, gloss))) continue;
-    if (glosses.length && isName(part) && gloss === transliterateGreekProperNoun(printed(part.lemma))) continue;
+  const candidates = [
+    ...parts.map(part => [part.gloss, part.lemma, isName(part)] as const),
+    // A name's further glosses are only other spellings of it.
+    ...parts.filter(part => !isName(part)).flatMap(part => part.lxx.flatMap(([, lemma, , found]) =>
+      found.map(gloss => [gloss, lemma, false] as const))),
+  ];
+  for (const [gloss, lemma, name] of candidates) {
+    if (!gloss || glosses.some(known => contains(known, gloss) || agree(known, gloss))) continue;
+    if (glosses.length && name && gloss === transliterateGreekProperNoun(printed(lemma))) continue;
     glosses.push(gloss);
   }
   return glosses.slice(0, 3).join('; ');

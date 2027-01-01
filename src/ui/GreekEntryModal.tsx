@@ -1,78 +1,89 @@
 import { useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
-import { bookInfo } from '@/io/books';
-import { kindLabels, type GreekHeadword } from '@/io/greekHeadwords';
+import { GNT_BOOKS } from '@/io/books';
+import { kindLabels, printed, type GreekHeadword } from '@/io/greekHeadwords';
 import { LXX_BOOKS, LXX_WORKS } from '@/io/lxxBooks';
 import { lxxGlossSource } from '@/io/lxxGlosses';
 import { hebrewLoan } from '@/io/lxxHebrewLoans';
 import { useAppStore } from '@/state/store';
 import { HebrewLoan } from './HebrewLoan';
 
-const glossSources = { editorial: 'GNT Reader', openlxx: 'Open LXX' } as const;
+const glossSources = { editorial: 'GNT Reader', openlxx: 'Open LXX', tbesg: 'STEPBible TBESG' } as const;
 
-const occurrences = (count: number, verified?: boolean) =>
-  `${count.toLocaleString()} ${verified ? 'verified ' : ''}occurrence${count === 1 ? '' : 's'}`;
+interface Passage { label: string; chapter: number; verse: number | string }
+interface BookUse { num: number; name: string; count: number; passages: Passage[] }
+
+const byPlace = (a: Passage, b: Passage) => a.chapter - b.chapter ||
+  String(a.verse).localeCompare(String(b.verse), 'en', { numeric: true });
+
+/** Adds up the uses of each book over the spellings and parts of speech of one word. */
+function bookUses(books: readonly { num: number; name: string }[], uses: Iterable<[num: number | undefined, count: number, passages: Passage[]]>): BookUse[] {
+  const found = new Map<number, BookUse>(books.map(({ num, name }) => [num, { num, name, count: 0, passages: [] }]));
+  for (const [num, count, passages] of uses) {
+    const book = num === undefined ? undefined : found.get(num);
+    if (!book) continue;
+    book.count += count;
+    for (const passage of passages) if (!book.passages.some(known => known.label === passage.label)) book.passages.push(passage);
+  }
+  return [...found.values()].filter(book => book.count > 0)
+    .map(book => ({ ...book, passages: book.passages.sort(byPlace) }));
+}
+
+const lxxUses = (entry: GreekHeadword) => bookUses(LXX_BOOKS, entry.lxx.flatMap(([, , , , works]) =>
+  Object.entries(works).map(([work, [count, refs]]): [number | undefined, number, Passage[]] => [
+    LXX_WORKS.find(item => item.work === work)?.bookNum, count,
+    refs.map(([chapter, chapterLabel, verse]) => ({ chapter, verse, label: chapterLabel ? `${chapterLabel}:${verse}` : verse })),
+  ])));
+
+const ntUses = (entry: GreekHeadword) => bookUses(GNT_BOOKS, entry.nt.flatMap(([, books]) =>
+  Object.entries(books).map(([num, [count, refs]]): [number, number, Passage[]] => [
+    Number(num), count, refs.map(([chapter, verse]) => ({ chapter, verse, label: `${chapter}:${verse}` })),
+  ])));
+
+function Testament({ title, books, onOpen }: {
+  title: string; books: BookUse[]; onOpen(book: number, passage: Passage): void;
+}) {
+  if (!books.length) return null;
+  const total = books.reduce((sum, book) => sum + book.count, 0);
+  return (
+    <details className="entry-testament" open>
+      <summary>{title} ({total.toLocaleString()})</summary>
+      {books.map(book => (
+        <div key={book.num} className="entry-book">
+          <h4>{book.name} ({book.count.toLocaleString()})</h4>
+          <ul className="lxx-nt-refs" aria-label={`Example ${book.name} passages`}>
+            {book.passages.map(passage => (
+              <li key={passage.label}>
+                <button className="link" type="button" aria-label={`${book.name} ${passage.label}`}
+                  onClick={() => onOpen(book.num, passage)}>{passage.label}</button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </details>
+  );
+}
 
 function EntryBody({ entry, onOpenStrong }: { entry: GreekHeadword; onOpenStrong(query: string): void }) {
   const navigate = useAppStore(s => s.navigate);
+  const loans = [...new Set(entry.lxx.flatMap(([id]) => hebrewLoan(id.slice(4)) ?? []))];
+  const spellings = [...new Set(entry.lxx.map(([, lemma]) => printed(lemma)))].filter(lemma => lemma !== entry.lemma);
+  const sources = new Set(entry.lxx.flatMap(([id]) => lxxGlossSource(id.slice(4)) ?? []));
+  if (entry.nt.length) sources.add('tbesg');
   return (
     <>
-      {entry.nt.map(([count, refs, glosses, sources, tbesg, verified]) => {
-        const strongs = [...new Set(sources.map(source => source.split(':')[1]).filter(Boolean))];
-        const forms = [...new Set(sources.map(source => source.split(':')[2]?.split('|')[0]).filter(Boolean))];
-        return (
-          <section key={sources.join()} aria-label="Greek NT occurrences">
-            <h4>Greek NT · {occurrences(count, verified)}</h4>
-            <p>{[forms.join(', '), glosses.join(' · ')].filter(Boolean).join(' · ')}</p>
-            <p className="hint">MACULA Strong’s {strongs.join(', ') || 'unassigned'}{tbesg && ` · TBESG ${tbesg}`}</p>
-            <ul className="lxx-nt-refs" aria-label="Example NT passages">
-              {refs.map(([book, chapter, verse]) => (
-                <li key={`${book}:${chapter}:${verse}`}>
-                  <button className="link" type="button" onClick={() => navigate('gnt', book, chapter, verse)}>
-                    {bookInfo('gnt', book)?.name} {chapter}:{verse}
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </section>
-        );
-      })}
-      {entry.lxx.map(([id, lemma, status, glosses, books]) => {
-        const source = lxxGlossSource(id.slice(4));
-        const loan = hebrewLoan(id.slice(4));
-        const total = Object.values(books).reduce((sum, [count]) => sum + count, 0);
-        return (
-          <section key={id} aria-label="Swete LXX occurrences">
-            <h4>Swete LXX · {occurrences(total)}</h4>
-            <p>{lemma !== entry.lemma && <><span className="grc">{lemma}</span> · </>}{id.split('|')[0]?.slice(4)}
-              {glosses.length > 0 && ` · ${glosses.join(' · ')} (${
-                source === 'editorial' || source === 'openlxx' ? glossSources[source] : 'TBESG'})`}
-              {status === 'ambiguous' && entry.nt.length === 0 && ' · NT identity unresolved'}</p>
-            {loan && <p>From Hebrew: <HebrewLoan number={loan} onOpen={onOpenStrong} /></p>}
-            {Object.entries(books).map(([work, [count, refs]]) => {
-              const bookNum = LXX_WORKS.find(item => item.work === work)?.bookNum;
-              const book = LXX_BOOKS.find(item => item.num === bookNum);
-              if (!book) return null;
-              return (
-                <div key={work} className="entry-book">
-                  <span>{book.name} · {count.toLocaleString()}</span>
-                  <ul className="lxx-nt-refs" aria-label={`Example ${book.name} passages`}>
-                    {refs.map(([chapter, chapterLabel, verseLabel]) => (
-                      <li key={`${chapterLabel}:${verseLabel}`}>
-                        <button className="link" type="button"
-                          aria-label={`${book.name} ${chapterLabel ? `${chapterLabel}:` : ''}${verseLabel}`}
-                          onClick={() => navigate('ot', book.num, chapter, verseLabel, 'lxx')}>
-                          {chapterLabel ? `${chapterLabel}:${verseLabel}` : verseLabel}
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              );
-            })}
-          </section>
-        );
-      })}
+      <p>({kindLabels[entry.kind]}){entry.gloss && ` - ${entry.gloss}`}</p>
+      {spellings.length > 0 && <p>Also spelled <span className="grc">{spellings.join(', ')}</span></p>}
+      {loans.map(loan => <p key={loan}>From Hebrew: <HebrewLoan number={loan} onOpen={onOpenStrong} /></p>)}
+      {!entry.nt.length && entry.lxx.some(([, , status]) => status === 'ambiguous') &&
+        <p className="hint">NT identity unresolved</p>}
+      <Testament title="Old Testament (LXX)" books={lxxUses(entry)}
+        onOpen={(book, { chapter, verse }) => navigate('ot', book, chapter, verse, 'lxx')} />
+      <Testament title="New Testament" books={ntUses(entry)}
+        onOpen={(book, { chapter, verse }) => navigate('gnt', book, chapter, verse)} />
+      <p className="hint">Each book lists its first few verses.{sources.size > 0 &&
+        ` Definition: ${[...sources].map(source => glossSources[source]).join(', ')}.`}</p>
     </>
   );
 }
@@ -110,7 +121,6 @@ export function GreekEntryModal({ entry, onClose, onOpenStrong }: {
           <button type="button" className="mini" ref={closeRef} onClick={onClose}>Close</button>
         </div>
         <div className="entry-modal-body">
-          <p>({kindLabels[entry.kind]}){entry.gloss && ` - ${entry.gloss}`}</p>
           <EntryBody entry={entry} onOpenStrong={onOpenStrong} />
         </div>
       </div>

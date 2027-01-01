@@ -227,7 +227,7 @@ describe('LXX and reverse GNT->LXX word study sections', () => {
     const shared = {
       'nt:G746': [
         'ἀρχή',
-        [55, [[40, 19, 4]], ['beginning'], ['nt:G746:noun|ἀρχή'], 'G0746', false],
+        [55, { 1: [55, [[19, 4]]] }, ['beginning'], ['nt:G746:noun|ἀρχή'], 'G0746', false],
         [[
           'lxx:noun|ἀρχή',
           'ἀρχή',

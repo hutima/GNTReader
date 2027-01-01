@@ -248,8 +248,8 @@ glosses for known gaps and tagging differences. Editorial entries key on
 accented lemma and lexical POS, for example `pronoun|τίσ` and `pronoun|τισ`.
 Low-confidence morphology and unresolved source identities continue to
 limit coverage. Editorial English is independent of the evidence used to
-create cross-corpus links. The combined lexicon displays the gloss source
-and its stable lexicon ID alongside source IDs and verse references.
+create cross-corpus links. The combined lexicon shows one definition per word
+and names the sources of its glosses.
 
 | Work | Glossed occurrences before → after | Share of annotated words before → after | Share of all Swete words before → after |
 | --- | ---: | ---: | ---: |
@@ -262,8 +262,9 @@ and its stable lexicon ID alongside source IDs and verse references.
 
 Open Settings → Browse Strong’s lexicon → LXX + NT. Searches accept accented
 and plain Greek. Exact accented matches rank first. Counts and links are
-corpus-specific, with up to three verse examples per covered LXX work or per
-NT entry. The LXX denominator is eligible annotated words. An LXX-only
+corpus-specific, with up to three verse examples per entry for each LXX work
+and each NT book. An entry window groups them by testament and book, and adds up
+the spellings and parts of speech of the word. The LXX denominator is eligible annotated words. An LXX-only
 result can have an NT candidate awaiting review. The same applies to some
 NT-only results with a possible LXX match.
 

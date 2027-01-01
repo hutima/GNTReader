@@ -8,7 +8,7 @@ function compare(a, b) {
 }
 
 function account(entries, id, lemma) {
-  if (!entries.has(id)) entries.set(id, { id, lemma, count: 0, members: new Set(), refs: [], glosses: new Map() });
+  if (!entries.has(id)) entries.set(id, { id, lemma, count: 0, members: new Set(), books: new Map(), glosses: new Map() });
   const entry = entries.get(id);
   entry.count++;
   return entry;
@@ -18,6 +18,16 @@ function addExample(refs, ref) {
   if (refs.length < 3 && !refs.some(example => example.join(':') === ref.join(':'))) refs.push(ref);
 }
 
+/** Count a use under its book and keep the first three verses as examples. */
+function addToBook(books, book, ref) {
+  if (!books.has(book)) books.set(book, { count: 0, refs: [] });
+  const record = books.get(book);
+  record.count++;
+  addExample(record.refs, ref);
+}
+
+const bookRecord = books => Object.fromEntries([...books].map(([book, { count, refs }]) => [book, [count, refs]]));
+
 export function collectLxxLexicon(entries, { token, work, strong, gloss, status }) {
   const key = greekLexicalKey(token.lemma, token.pos);
   const sourceId = 'lxx:' + key;
@@ -26,11 +36,7 @@ export function collectLxxLexicon(entries, { token, work, strong, gloss, status 
   const entry = account(entries.get(id), sourceId, token.lemma);
   entry.status = status;
   if (gloss) entry.glosses.set(gloss, 1);
-  entry.works ??= new Map();
-  if (!entry.works.has(work)) entry.works.set(work, { count: 0, refs: [] });
-  const record = entry.works.get(work);
-  record.count++;
-  addExample(record.refs, [token.chapter, token.lxxAnnotation.chapterLabel, token.lxxAnnotation.verseLabel]);
+  addToBook(entry.books, work, [token.chapter, token.lxxAnnotation.chapterLabel, token.lxxAnnotation.verseLabel]);
 }
 
 export function buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewedTokens, shortGloss = () => '' }) {
@@ -52,7 +58,7 @@ export function buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewed
     const id = shared ? 'nt:G' + shared : sourceId;
     const entry = account(nt, id, targets[shared]?.[0] ?? token.lemma);
     entry.members.add(sourceId);
-    addExample(entry.refs, [token.bookNum, token.chapter, token.verse]);
+    addToBook(entry.books, token.bookNum, [token.chapter, token.verse]);
     if (token.gloss) entry.glosses.set(token.gloss, (entry.glosses.get(token.gloss) ?? 0) + 1);
   }
 
@@ -78,10 +84,10 @@ export function buildCombinedLexicon({ tokens, targets, lxx, wordStudy, reviewed
     const short = gloss.replace(/^(?:an?|of(?= [A-Z])) (?=\w)/u, '');
     result[kind][id] = [
       lemma,
-      ntEntry ? [ntEntry.count, target?.[3] ?? ntEntry.refs, ntGlosses.slice(0, 3).map(([gloss]) => gloss),
+      ntEntry ? [ntEntry.count, bookRecord(ntEntry.books), ntGlosses.slice(0, 3).map(([gloss]) => gloss),
         [...ntEntry.members].sort(compare), target?.[1] ?? null, Boolean(target?.[5])] : null,
       lxxEntries.map(entry => [entry.id, entry.lemma, entry.status, [...entry.glosses.keys()].sort(compare),
-        Object.fromEntries([...entry.works].map(([work, { count, refs }]) => [work, [count, refs]]))]),
+        bookRecord(entry.books)]),
       short,
     ];
   }
