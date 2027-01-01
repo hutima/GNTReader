@@ -5,6 +5,9 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The machine-translated books (Tobit in the Sinaiticus text, Odes, Psalms of Solomon, and the Old Greek Susanna, Daniel and Bel) were proofread against the Greek: 267 verses are corrected, in the wording or in the links between words.
+- Nine verses of the Greek Old Testament now point to the right English verses, for example Exodus 25:34-35, Joshua 6:4 and 1 Kingdoms 20:38.
+
 - In Swete's 3 Kingdoms 2, four verse letters misread in the scan are corrected: 35I is now 35i, the second 35i is 35l, 46n is 46h and 46j is 46k; the Greek does not change.
 
 - 345 more sentences of the Greek Old Testament, over a third of them in 1 and 2 Kingdoms, have corrected syntax tags and diagrams, reviewed by a model.
