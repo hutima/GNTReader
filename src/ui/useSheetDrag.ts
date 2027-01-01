@@ -22,14 +22,23 @@ const TEXT_FIELDS = 'input, select, textarea';
 /**
  * Drag a bottom sheet down by its top strip to dismiss, or release early to
  * snap it back. Buttons in the strip still tap: a drag begins after SLOP px.
+ *
+ * With `setExpanded` the sheet has two heights, set as `max-height` in CSS: a drag up opens
+ * the full one, a drag down from there returns to the normal one, and a long one dismisses.
  */
-export function useSheetDrag(onDismiss: () => void, opts?: { threshold?: number }): SheetDrag {
+export function useSheetDrag(
+  onDismiss: () => void,
+  opts?: { threshold?: number; expanded?: boolean; setExpanded?: (expanded: boolean) => void },
+): SheetDrag {
   const threshold = opts?.threshold ?? DEFAULT_THRESHOLD;
   const [offset, setOffset] = useState(0);
   const [dragging, setDragging] = useState(false);
   const cleanupDrag = useRef<(() => void) | null>(null);
   const onDismissRef = useRef(onDismiss);
   onDismissRef.current = onDismiss;
+  const optsRef = useRef(opts);
+  optsRef.current = opts;
+  const [height, setHeight] = useState(0);
 
   useEffect(() => () => cleanupDrag.current?.(), []);
 
@@ -44,6 +53,10 @@ export function useSheetDrag(onDismiss: () => void, opts?: { threshold?: number 
     if (!grabber || getComputedStyle(grabber).display === 'none') return;
 
     const { pointerId, clientX: startX, clientY: startY } = e;
+    const { expanded, setExpanded } = opts ?? {};
+    const startHeight = sheet.clientHeight;
+    // Nothing to open when the whole content already shows.
+    const canExpand = Boolean(setExpanded) && !expanded && sheet.scrollHeight > startHeight + 1;
     let moved = false;
     let last = { y: startY, time: e.timeStamp };
     let velocity = 0;
@@ -71,6 +84,7 @@ export function useSheetDrag(onDismiss: () => void, opts?: { threshold?: number 
         }
       }
       setOffset(Math.max(0, ev.clientY - startY));
+      setHeight(canExpand && ev.clientY < startY ? startHeight + startY - ev.clientY : 0);
     }
 
     function end(ev: PointerEvent) {
@@ -78,14 +92,19 @@ export function useSheetDrag(onDismiss: () => void, opts?: { threshold?: number 
       cleanupDrag.current?.();
       setDragging(false);
       setOffset(0);
+      setHeight(0);
       if (moved) swallowClick();
 
       if (ev.type !== 'pointerup') return;
       const distance = ev.clientY - startY;
       const pause = ev.timeStamp - last.time;
-      const flick = distance >= MIN_FLICK_DISTANCE
-        && ev.clientY >= last.y && pause <= FLICK_MAX_PAUSE && velocity > FLICK_VELOCITY;
-      if (distance >= threshold || flick) onDismissRef.current();
+      const flicked = (way: 1 | -1) => way * distance >= MIN_FLICK_DISTANCE
+        && way * (ev.clientY - last.y) >= 0 && pause <= FLICK_MAX_PAUSE && way * velocity > FLICK_VELOCITY;
+      if (canExpand && (-distance >= threshold || flicked(-1))) optsRef.current?.setExpanded?.(true);
+      else if (distance >= threshold || flicked(1)) {
+        if (expanded && distance < startHeight / 2) optsRef.current?.setExpanded?.(false);
+        else onDismissRef.current();
+      }
     }
 
     // A touch is first captured by the element under it. When the sheet takes
@@ -114,7 +133,8 @@ export function useSheetDrag(onDismiss: () => void, opts?: { threshold?: number 
       onPointerDown,
       style: {
         transform: offset ? `translateY(${offset}px)` : undefined,
-        transition: dragging ? 'none' : 'transform 0.2s ease',
+        maxHeight: height || undefined,
+        transition: dragging ? 'none' : 'transform 0.2s ease, max-height 0.2s ease',
       },
     },
     dragging,

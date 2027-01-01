@@ -32,6 +32,12 @@ describe('word detail heading', () => {
     expect(el.querySelector('[lang="hbo-Latn"]')).not.toBeNull();
   });
 
+  it('names whom a pronoun refers to', () => {
+    const refersTo = [{ text: 'Παῦλος', gloss: 'Paul', ref: '1:1' }, { text: 'Σιλᾶς', ref: '1:1' }];
+    const row = heading({ ...base, surface: 'ἡμεῖς', refersTo }).closest('.detail, body')!;
+    expect(row.textContent).toContain('Refers toΠαῦλος “Paul” 1:1; Σιλᾶς 1:1');
+  });
+
   it('shows a Hebrew word alone when the source has none', () => {
     expect(heading({ ...base, language: 'hbo', surface: 'בָּרָא' }).textContent).toBe('בָּרָא');
   });

@@ -19,6 +19,8 @@ import { useIsMobile } from './useViewport';
 import { chipHelp, describeMorph, displayGloss, expandLxxParsing, morphChips, posHelp, posLabel } from './morph';
 import { HelpTerm } from './HelpTerm';
 import { useSheetDrag } from './useSheetDrag';
+import { diagramLink } from './diagramLink';
+import { peekChapter } from '@/io/sources';
 import { humanizeClauseRule, ownClausePart, participleUse, roleClass, roleLabel } from './syntax';
 import { lexemeKey, parseKey } from './vocab';
 import { GntLxxSection } from './GntLxxSection';
@@ -51,7 +53,14 @@ export function DetailPanel() {
   const markKnown = useAppStore((s) => s.markKnown);
   const unmarkKnown = useAppStore((s) => s.unmarkKnown);
   const mobile = useIsMobile();
-  const { sheetProps } = useSheetDrag(hideDetail);
+  // Swiped up to its full height, for this word only: the next one starts low, in view of the text.
+  const [expandedFor, setExpandedFor] = useState<string | null>(null);
+  const expanded = Boolean(token) && expandedFor === token?.id;
+  const open = Boolean(token) && !hidden;
+  useEffect(() => {
+    if (!open) setExpandedFor(null);
+  }, [open]);
+  const { sheetProps } = useSheetDrag(hideDetail, { expanded, setExpanded: (full) => setExpandedFor(full && token ? token.id : null) });
   const [entry, setEntry] = useState<StrongsEntry | null>(null);
   const [definition, setDefinition] = useState<SupplementalDefinition | null>(null);
   const [activeChip, setActiveChip] = useState<string | null>(null);
@@ -114,6 +123,8 @@ export function DetailPanel() {
   const openLxx = contextual?.source === 'openlxx';
   const isLxx = Boolean(lxx || contextual || token.sourceId === LXX_SOURCE);
   const sentence = token.syntax?.sentence;
+  const diagram = diagramLink(token, lxx && peekChapter('ot', token.bookNum, token.chapter, 'lxx')
+    ?.verses.find((v) => v.editionText?.label === lxx.verseLabel));
   const ptcpUse = participleUse(token.syntax?.participle);
   const clauseOrder = humanizeClauseRule(token.syntax?.clauseRule, isLxx);
   const ownPart = sentence?.joins ? -1 : ownClausePart(token.syntax?.clauseRule, token.syntax?.role);
@@ -172,6 +183,21 @@ export function DetailPanel() {
               <dd>{displayGloss(token)}</dd>
             </div>
           </>
+        )}
+        {token.refersTo && (
+          <div className="row">
+            <dt>Refers to</dt>
+            <dd>
+              {token.refersTo.map(({ text, gloss, ref }, i) => (
+                <span key={text} className="refers-to">
+                  {i > 0 && '; '}
+                  <span className="grc" lang="grc">{text}</span>
+                  {gloss && ` “${gloss}”`}
+                  <span className="definition-source"> {ref}</span>
+                </span>
+              ))}
+            </dd>
+          </div>
         )}
         {contextual && (
           <div className="row">
@@ -316,6 +342,14 @@ export function DetailPanel() {
             <dd>{sentence.range}</dd>
           </div>
         )}
+        {diagram && (
+          <div className="row">
+            <dt>Diagram</dt>
+            <dd>
+              <a href={diagram} target="_blank" rel="noopener noreferrer">Open the sentence in Scripture Diagrammer</a>
+            </dd>
+          </div>
+        )}
         <div className="row">
           <dt>Parsing</dt>
           <dd>
@@ -403,7 +437,7 @@ export function DetailPanel() {
     // the detail is open. Closing is via the ✕, the grabber, or tapping a new
     // word — a scroll never closes it.
     <div className="sheet-backdrop detail-backdrop">
-      <section className="detail sheet" role="dialog" aria-label="Word details" {...sheetProps}>
+      <section className={expanded ? 'detail sheet expanded' : 'detail sheet'} role="dialog" aria-label="Word details" {...sheetProps}>
         <div className="detail-top">
           <div className="grabber" />
           {head}
