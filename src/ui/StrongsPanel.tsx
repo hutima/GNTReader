@@ -7,7 +7,9 @@ import { firstByLetter, initialGreekLetter, initialHebrewLetter } from '@/search
 import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
+import { loadGreekHeadwords } from '@/io/greekHeadwords';
 import { GreekLexicon } from './GreekLexicon';
+import { LexemeWindow, type Lexeme } from './LexemeWindow';
 import { useSheetDrag } from './useSheetDrag';
 
 function compareStrongNumber(a: StrongsEntry, b: StrongsEntry): number {
@@ -21,14 +23,12 @@ function compareStrongNumber(a: StrongsEntry, b: StrongsEntry): number {
  * Strong's lexicon browser/search: blank search browses the entire lexicon in
  * Strong's-number order; a query searches by number, lemma, transliteration,
  * gloss, or KJV rendering. Browsing adds a letter rail beside the list.
- * "Occurrences" hands the entry to the morphology search scoped to the current
- * book.
+ * A row opens the word's window, with its uses by book.
  */
 export function StrongsPanel() {
   const testament = useAppStore((s) => s.testament);
   const initialQuery = useAppStore((s) => s.strongsQuery);
   const openPanel = useAppStore((s) => s.openPanel);
-  const openSearch = useAppStore((s) => s.openSearch);
   const { sheetProps } = useSheetDrag(() => openPanel('none'));
 
   const [language, setLanguage] = useState<ReadingLanguage>(() => {
@@ -82,8 +82,23 @@ export function StrongsPanel() {
   );
   const scrollRef = useRef<HTMLDivElement | null>(null);
 
-  function findOccurrences(entry: StrongsEntry) {
-    openSearch({ strong: entry.strong });
+  const [opened, setOpened] = useState<{ title: string; lexemes: Lexeme[] } | null>(null);
+
+  async function openEntry(entry: StrongsEntry) {
+    const gloss = entry.gloss ?? entry.kjv ?? '';
+    if (entry.language === 'hbo') {
+      setOpened({ title: entry.lemma, lexemes: [{ language: 'hbo', entry: { strongs: [`H${entry.strong}`], lemma: entry.lemma, gloss } }] });
+      return;
+    }
+    const strong = `G${entry.strong}`;
+    const words = (await loadGreekHeadwords().catch(() => null))?.filter((word) => word.strongs.includes(strong));
+    if (!words) {
+      setError('The Greek dictionary could not be loaded. Check your connection and try again.');
+      return;
+    }
+    // A number that neither text uses still has its definition.
+    setOpened({ title: entry.lemma, lexemes: words.length ? words.map((word) => ({ language: 'grc', entry: word }))
+      : [{ language: 'grc', entry: { id: strong, members: [], kind: 'nt', lemma: entry.lemma, gloss, name: false, strongs: [strong], nt: [], lxx: [], headwords: [entry.lemma] } }] });
   }
 
   const revealRef = useRef<(index: number) => void>(() => {});
@@ -97,6 +112,7 @@ export function StrongsPanel() {
 
   // Between an LXX word written from Hebrew and its Hebrew entry, both ways.
   function showHebrew(number: string) {
+    setOpened(null);
     setCombined(false);
     setLanguage('hbo');
     setQuery(number);
@@ -203,7 +219,7 @@ export function StrongsPanel() {
                         key={`${e.language}${e.strong}`}
                         data-letter={browsing ? firsts.get(e) : undefined}
                       >
-                        <div className="hit strongs-hit">
+                        <div className="hit strongs-hit" onClick={() => void openEntry(e)}>
                           <span className="hit-ref">
                             {e.language === 'hbo' ? 'H' : 'G'}
                             {e.strong}
@@ -215,24 +231,20 @@ export function StrongsPanel() {
                             {e.language === 'hbo' && lxxLoansOf(e.strong).map((lemma) => (
                               <span key={lemma}>
                                 {' · LXX '}
-                                <button type="button" className="link grc" onClick={() => showGreek(lemma)}>{lemma}</button>
+                                <button type="button" className="link grc" onClick={(event) => { event.stopPropagation(); showGreek(lemma); }}>{lemma}</button>
                               </span>
                             ))}
                           </span>
-                          {/* Occurrence search runs over the CURRENT book — only
-                              offered when the entry's language matches it, so a
-                              Hebrew number is never counted against Greek tokens. */}
-                          {((e.language === 'grc') === (testament === 'gnt')) && (
-                            <button
-                              type="button"
-                              className="link strongs-occurrences"
-                              aria-label={`Occurrences of ${e.lemma}`}
-                              title="Occurrences"
-                              onClick={() => findOccurrences(e)}
-                            >
-                              »
-                            </button>
-                          )}
+                          {/* The keyboard's way in; a tap anywhere on the row does the same. */}
+                          <button
+                            type="button"
+                            className="link strongs-occurrences"
+                            aria-haspopup="dialog"
+                            aria-label={`Occurrences of ${e.lemma}`}
+                            title="Occurrences"
+                          >
+                            »
+                          </button>
                         </div>
                       </li>
                     )}
@@ -246,6 +258,7 @@ export function StrongsPanel() {
             </div>
           </div>
         </>}
+        {opened && <LexemeWindow {...opened} onClose={() => setOpened(null)} onOpenStrong={showHebrew} />}
       </section>
     </div>
   );

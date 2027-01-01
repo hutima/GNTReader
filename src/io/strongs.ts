@@ -74,6 +74,11 @@ export function normalizeStrong(strong: string): string {
   return m ? `${m[1]}${m[2]!.toLowerCase()}` : strong.trim();
 }
 
+/** A Hebrew number without MACULA's letter suffix ("0871a" → "871"); empty when there is none. */
+export function bareHebrewStrong(strong: string): string {
+  return /^[Hh]?0*([1-9]\d*)[a-z]?$/i.exec(strong.trim())?.[1] ?? '';
+}
+
 /** Look up one entry by token Strong's number (lexicon must be loaded). */
 export function strongsEntry(
   language: ReadingLanguage,

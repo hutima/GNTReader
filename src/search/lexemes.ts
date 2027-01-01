@@ -1,7 +1,6 @@
 import { foldAccents, foldGreekSearch } from '@/domain/normalize';
 import type { GreekLexiconEntry } from '@/io/greekLexicon';
 import { normalizeStrong, type StrongsEntry } from '@/io/strongs';
-import type { SearchQuery } from './morphology';
 
 /**
  * Dictionary-grade gloss cleanup and lexeme merging for the Search panel's
@@ -165,6 +164,8 @@ export interface RawLexemeItem {
 
 export interface MergedOriginalLexeme {
   id: string;
+  /** Ids of the merged items. */
+  members: string[];
   strongs: string[];
   lemma: string;
   gloss: string;
@@ -177,6 +178,8 @@ export interface MergedOriginalLexeme {
 
 export interface MergedEnglishGloss {
   id: string;
+  /** Ids of the merged items. */
+  members: string[];
   gloss: string;
   foldedGloss: string;
   letter: string;
@@ -251,6 +254,7 @@ export function buildRawHebrewLexemes(entries: StrongsEntry[]): RawLexemeItem[] 
 const MAX_DISPLAY_GLOSSES = 3;
 
 interface OriginalGroup {
+  members: string[];
   lemma: string;
   strongs: Set<string>;
   glosses: string[];
@@ -320,6 +324,7 @@ function foldSpellingVariants(groups: Map<string, OriginalGroup>): void {
       if (key === primaryKey) continue;
       const variant = groups.get(key)!;
       if (!isSpellingVariant(primary, variant)) continue;
+      primary.members.push(...variant.members);
       primary.hasUnnumbered ||= variant.hasUnnumbered;
       for (const gloss of variant.glosses) {
         const gk = gloss.toLowerCase();
@@ -352,6 +357,7 @@ export function mergeOriginalLexemes(
     let group = groups.get(key);
     if (!group) {
       group = {
+        members: [],
         lemma: item.lemma,
         strongs: new Set(),
         glosses: [],
@@ -360,6 +366,7 @@ export function mergeOriginalLexemes(
       };
       groups.set(key, group);
     }
+    group.members.push(item.id);
     if (item.strong) group.strongs.add(item.strong);
     else group.hasUnnumbered = true;
 
@@ -384,6 +391,7 @@ export function mergeOriginalLexemes(
     const gloss = g.glosses.slice(0, MAX_DISPLAY_GLOSSES).join('; ');
     rows.push({
       id: `${lang}:${key}`,
+      members: g.members,
       strongs,
       lemma: g.lemma,
       gloss,
@@ -418,6 +426,7 @@ export function mergeEnglishGlosses(
   const groups = new Map<
     string,
     {
+      members: string[];
       gloss: string;
       lemmas: Set<string>;
       strongs: Set<string>;
@@ -431,6 +440,7 @@ export function mergeEnglishGlosses(
     let group = groups.get(key);
     if (!group) {
       group = {
+        members: [],
         gloss: item.gloss,
         lemmas: new Set(),
         strongs: new Set(),
@@ -440,6 +450,7 @@ export function mergeEnglishGlosses(
     } else {
       group.gloss = preferDisplayCase(group.gloss, item.gloss);
     }
+    group.members.push(item.id);
     group.lemmas.add(item.lemma);
     if (item.strong) group.strongs.add(item.strong);
     else group.unnumberedLemmas.add(item.lemma);
@@ -453,6 +464,7 @@ export function mergeEnglishGlosses(
     const unnumberedLemmas = [...g.unnumberedLemmas].sort((a, b) => a.localeCompare(b, locale));
     rows.push({
       id: `en:${lang}:${key}`,
+      members: g.members,
       gloss: g.gloss,
       foldedGloss: key,
       letter: initialEnglishLetter(g.gloss),
@@ -469,36 +481,6 @@ export function mergeEnglishGlosses(
     return a.gloss.localeCompare(b.gloss, 'en');
   });
   return rows;
-}
-
-/** Build a SearchQuery for clicking a merged original-language lexeme row. */
-export function queryForOriginalLexeme(row: MergedOriginalLexeme): SearchQuery {
-  if (row.strongs.length === 1 && !row.hasUnnumbered) {
-    return { field: 'lemma', strong: row.strongs[0] };
-  }
-  if (row.strongs.length === 0) {
-    return { field: 'lemma', text: row.lemma };
-  }
-  return {
-    field: 'lemma',
-    strongs: row.strongs,
-    ...(row.hasUnnumbered ? { lemmas: [row.lemma] } : {}),
-  };
-}
-
-/** Build a SearchQuery for clicking a merged English dictionary gloss row. */
-export function queryForEnglishGloss(row: MergedEnglishGloss): SearchQuery {
-  if (row.strongs.length === 1 && row.unnumberedLemmas.length === 0) {
-    return { field: 'lemma', strong: row.strongs[0] };
-  }
-  if (row.strongs.length === 0 && row.unnumberedLemmas.length === 1) {
-    return { field: 'lemma', text: row.unnumberedLemmas[0] };
-  }
-  return {
-    field: 'lemma',
-    ...(row.strongs.length > 0 ? { strongs: row.strongs } : {}),
-    ...(row.unnumberedLemmas.length > 0 ? { lemmas: row.unnumberedLemmas } : {}),
-  };
 }
 
 /** Format Strong's prefix for an original-language lexeme row ("G746", "G39, G40", "G3778 (+11)"). */

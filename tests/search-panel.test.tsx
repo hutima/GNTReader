@@ -2,6 +2,7 @@ import { fireEvent, render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { clearGreekLexiconCache } from '@/io/greekLexicon';
+import { clearHebrewLexiconCache } from '@/io/hebrewLexicon';
 import { clearStrongsCache } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { SearchPanel } from '@/ui/SearchPanel';
@@ -35,7 +36,13 @@ const HEBREW_STRONGS = {
   '7792': { l: 'שׁוּר', t: 'shur', g: 'a wall' },
 };
 
+const HEBREW_BOOKS = {
+  '7791': { '1': [4, [[49, 22], [49, 23], [49, 24]]] },
+  '7792': { '1': [1, [[50, 1]]] },
+};
+
 beforeEach(() => {
+  clearHebrewLexiconCache();
   clearGreekLexiconCache();
   clearStrongsCache();
   vi.stubGlobal('fetch', async (input: RequestInfo | URL) => {
@@ -48,6 +55,9 @@ beforeEach(() => {
     }
     if (url.pathname.endsWith('greek-lexicon-v1-lxx.json')) {
       return { ok: true, status: 200, json: async () => LXX_SHARD } as unknown as Response;
+    }
+    if (url.pathname.endsWith('hebrew-lexicon-v1.json')) {
+      return { ok: true, status: 200, json: async () => HEBREW_BOOKS } as unknown as Response;
     }
     if (url.pathname.endsWith('lexicon/strongs-hebrew.json')) {
       return { ok: true, status: 200, json: async () => HEBREW_STRONGS } as unknown as Response;
@@ -106,15 +116,14 @@ describe('SearchPanel modes and scopes', () => {
     await user.selectOptions(bookSelect, 'lxx:2');
     expect(bookSelect.value).toBe('lxx:2');
 
+    await user.click(within(scopeBar).getByRole('tab', { name: 'All Greek OT/NT' }));
+    expect(screen.getByText(/Download all books to cache/i)).toBeInTheDocument();
+
     await user.click(screen.getByRole('tab', { name: 'By lexeme' }));
     await screen.findByText(/2 lexemes/);
 
-    // Note appears on All Greek OT/NT in By lexeme mode
-    expect(screen.queryByText(/Download all books to cache/i)).not.toBeInTheDocument();
-    const lexemeScopeBar = screen.getByRole('tablist', { name: 'Scope' });
-    await user.click(within(lexemeScopeBar).getByRole('tab', { name: 'All Greek OT/NT' }));
-    expect(screen.getByText(/Download all books to cache/i)).toBeInTheDocument();
-    expect(screen.queryByLabelText('Book to search')).not.toBeInTheDocument();
+    // The word's window chooses where to search, so this list has no scope of its own.
+    expect(screen.queryByRole('tablist', { name: 'Scope' })).not.toBeInTheDocument();
 
     const list = screen.getByRole('list');
     expect(list).toHaveTextContent('G746 - ἀρχή - beginning');
@@ -169,6 +178,52 @@ describe('SearchPanel modes and scopes', () => {
     await user.click(screen.getByRole('tab', { name: 'English gloss' }));
     const buttons = within(list).getAllByRole('button');
     expect(buttons.map((b) => b.querySelector('span')?.textContent)).toEqual(['create', 'God', 'wall']);
+  });
+
+  it('opens the word with its books from the lexeme list, and searches only from there', async () => {
+    useAppStore.setState({ testament: 'gnt', edition: 'hebrew', bookNum: 4, chapter: 1 });
+    const user = userEvent.setup();
+    render(<SearchPanel />);
+    await user.click(screen.getByRole('tab', { name: 'By lexeme' }));
+    await user.click(await screen.findByRole('button', { name: /G746 - ἀρχή/ }));
+    const word = await screen.findByRole('dialog', { name: 'ἀρχή' });
+    expect(within(word).getByRole('region', { name: 'Old Testament (LXX)' })).toHaveTextContent('Genesis (14)');
+    expect(within(word).getByRole('region', { name: 'New Testament' })).toHaveTextContent('Matthew (55)');
+    expect(screen.getByRole('tab', { name: 'By lexeme' })).toHaveAttribute('aria-selected', 'true');
+    // The window warns before a slow search.
+    await user.click(within(word).getByRole('button', { name: /^Search all .* New Testament/ }));
+    expect(await screen.findByText('This search will be slow')).toBeInTheDocument();
+  });
+
+  it('opens a Hebrew word with the uses of all its numbers, and runs its search in Hebrew', async () => {
+    useAppStore.setState({ testament: 'gnt', edition: 'hebrew', bookNum: 4, chapter: 1 });
+    const user = userEvent.setup();
+    render(<SearchPanel />);
+    await user.click(screen.getByRole('tab', { name: 'Hebrew (OT only)' }));
+    await user.click(screen.getByRole('tab', { name: 'By lexeme' }));
+    await user.click(await screen.findByRole('button', { name: /H7791, H7792/ }));
+    const word = await screen.findByRole('dialog', { name: 'שׁוּר' });
+    const ot = await within(word).findByRole('region', { name: 'Old Testament (Hebrew)' });
+    expect(ot).toHaveTextContent('Genesis (5)');
+    await user.click(within(ot).getByRole('button', { name: 'All 5 in Genesis' }));
+    expect(screen.getByLabelText('Text')).toHaveValue('שׁוּר');
+    expect(screen.getByRole('tab', { name: 'Hebrew (OT only)' })).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByLabelText('Book to search')).toHaveValue('1');
+    expect(await screen.findByText(/^\d+ results?/)).toBeInTheDocument();
+  });
+
+  it('offers a choice where an English gloss stands for several words', async () => {
+    useAppStore.setState({ testament: 'ot', edition: 'hebrew', bookNum: 1, chapter: 1 });
+    const user = userEvent.setup();
+    render(<SearchPanel />);
+    await user.click(screen.getByRole('tab', { name: 'By lexeme' }));
+    await user.click(screen.getByRole('tab', { name: 'English gloss' }));
+    await user.click(await screen.findByRole('button', { name: /^wall/ }));
+    const choice = await screen.findByRole('dialog', { name: '“wall”' });
+    await user.click(within(choice).getByRole('button', { name: /H7791/ }));
+    expect(await screen.findByRole('dialog', { name: 'שׁוּר' })).toBeInTheDocument();
+    await user.click(screen.getByRole('button', { name: 'Close' }));
+    expect(screen.getByRole('dialog', { name: '“wall”' })).toBeInTheDocument();
   });
 
   it('scrubs through letters when dragging a pointer vertically across the left letter rail', async () => {

@@ -60,7 +60,7 @@ export function DownloadPrompt({ corpus, name, missing, onSearch, onClose }: {
         ) : (
           <>
             <p className="hint">{failed > 0
-              ? `${failed} ${failed === 1 ? 'book' : 'books'} could not be downloaded. Check your connection.`
+              ? `${failed} ${corpus === 'hbo' ? 'chapter' : 'book'}${failed === 1 ? '' : 's'} could not be downloaded. Check your connection.`
               : `${missing.books.length} of the ${missing.total} ${name} books are not downloaded, so the search has to fetch them one by one. Download them all first (${size})? They then stay on this device, also offline.`}</p>
             <div className="modal-actions">
               <button type="button" className="mini accept" ref={firstRef} onClick={() => void download()}>

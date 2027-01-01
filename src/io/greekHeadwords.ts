@@ -1,4 +1,4 @@
-import { entryStrongs, type GreekLexiconEntry, type GreekLexiconKind } from './greekLexicon';
+import { entryStrongs, loadGreekLexicon, type GreekLexiconEntry, type GreekLexiconKind } from './greekLexicon';
 import { transliterateGreekProperNoun } from './lxxGlosses';
 import differentSenses from './lxxNtSenses.json';
 
@@ -7,6 +7,8 @@ export const kindLabels: Record<GreekLexiconKind, string> = { shared: 'Both', nt
 /** One dictionary row: every entry written with the same headword, whatever its part of speech or corpus. */
 export interface GreekHeadword {
   id: string;
+  /** Ids of the lexicon entries in this row. */
+  members: string[];
   kind: GreekLexiconKind;
   lemma: string;
   /** Short meanings, of the commonest entry first; for a name without one, its transliteration. */
@@ -198,7 +200,7 @@ export function groupHeadwords(entries: readonly GreekLexiconEntry[]): GreekHead
     const strongs = [...new Set(parts.flatMap(entryStrongs))];
     const senses = nt.length && lxx.length ? SENSES.get(`${strongs.join()} ${printed(first.lemma)}`) : undefined;
     return {
-      id: first.id, lemma: printed(first.lemma), nt, lxx,
+      id: first.id, members: parts.map(part => part.id), lemma: printed(first.lemma), nt, lxx,
       kind: nt.length ? lxx.length ? 'shared' : 'nt' : 'lxx',
       gloss: joinGlosses(parts) || (name ? transliterateGreekProperNoun(printed(first.lemma)) : ''),
       name,
@@ -207,4 +209,14 @@ export function groupHeadwords(entries: readonly GreekLexiconEntry[]): GreekHead
       headwords: [...new Set(parts.flatMap(part => part.headwords))],
     };
   });
+}
+
+const grouped = new WeakMap<readonly GreekLexiconEntry[], GreekHeadword[]>();
+
+/** The rows of the whole dictionary, grouped once for each load of the lexicon. */
+export async function loadGreekHeadwords(): Promise<GreekHeadword[]> {
+  const entries = await loadGreekLexicon();
+  const rows = grouped.get(entries) ?? groupHeadwords(entries);
+  grouped.set(entries, rows);
+  return rows;
 }

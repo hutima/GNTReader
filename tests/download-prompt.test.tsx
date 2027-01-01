@@ -10,7 +10,7 @@ import { GreekEntryModal } from '@/ui/GreekEntryModal';
 vi.mock('@/io/sources', () => ({ isBookDownloaded: vi.fn(), loadChapter: vi.fn() }));
 
 const entry: GreekHeadword = {
-  id: 'x', lemma: 'λόγος', kind: 'shared', gloss: 'word', name: false, strongs: ['G3056'], headwords: ['λόγος'],
+  id: 'x', members: ['x'], lemma: 'λόγος', kind: 'shared', gloss: 'word', name: false, strongs: ['G3056'], headwords: ['λόγος'],
   nt: [[1, { 4: [1, [[1, 1]]] }, ['word'], ['nt:G3056:noun|λόγοσ'], null, false]],
   lxx: [['lxx:noun|λόγοσ', 'λόγος', 'matched', ['word'], { '001': [1, [[4, '4', '23']]] }]],
 };

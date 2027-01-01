@@ -10,7 +10,7 @@ import { GreekEntryModal } from '@/ui/GreekEntryModal';
 
 const lxx: GreekHeadword['lxx'] = [['lxx:propernoun|σαβαώθ', 'σαβαώθ', 'ambiguous', ['Sabaoth'], { '048': [1, [[1, '1', '9']]] }]];
 const row: GreekHeadword = {
-  id: 'nt:G4519', lemma: 'Σαβαώθ', kind: 'shared', gloss: 'hosts', name: true, strongs: ['G4519'], headwords: ['Σαβαώθ'], lxx,
+  id: 'nt:G4519', members: ['nt:G4519'], lemma: 'Σαβαώθ', kind: 'shared', gloss: 'hosts', name: true, strongs: ['G4519'], headwords: ['Σαβαώθ'], lxx,
   nt: [[2, { 6: [1, [[9, 29]]], 20: [1, [[5, 4]]] }, ['of Hosts'], ['nt:G4519:propernoun|Σαβαώθ'], 'G4519', false]],
 };
 
@@ -44,7 +44,7 @@ describe('dictionary entry window', () => {
 
     within(ot!).getByRole('button', { name: 'Isaiah 1:9' }).click();
     within(nt!).getByRole('button', { name: 'Romans 9:29' }).click();
-    expect(navigate.mock.calls).toEqual([['ot', 23, 1, '9', 'lxx'], ['gnt', 6, 9, 29]]);
+    expect(navigate.mock.calls).toEqual([['ot', 23, 1, '9', 'lxx'], ['gnt', 6, 9, 29, 'hebrew']]);
     await userEvent.click(screen.getByRole('button', { name: 'Old Testament books' }));
     expect(screen.queryByText('Isaiah (3)')).toBeNull();
     expect(screen.getByText('Romans (1)')).toBeTruthy();

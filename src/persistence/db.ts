@@ -74,6 +74,16 @@ export async function getCachedChapter(key: string, allowStale = false): Promise
   }
 }
 
+/** Keys of the stored chapters, without reading them. */
+export async function getCachedKeys(): Promise<Set<IDBValidKey>> {
+  if (!hasIndexedDb()) return new Set();
+  try {
+    return new Set(await (await db()).getAllKeys(CHAPTERS));
+  } catch {
+    return new Set();
+  }
+}
+
 export async function putCachedChapters(chapters: ReadingChapter[]): Promise<void> {
   if (!hasIndexedDb() || chapters.length === 0) return;
   try {

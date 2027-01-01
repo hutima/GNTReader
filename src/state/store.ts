@@ -284,7 +284,7 @@ interface AppState {
   strongsQuery: string;
   /** One-shot prefill for the search panel ("find occurrences"). */
   searchPrefill: SearchQuery | null;
-  /** Where a prefilled Greek search runs at once: `lxx:1` or `gnt:4` for a book, or a whole testament. */
+  /** Where a prefilled search runs at once: `lxx:1`, `gnt:4` or `hbo:1` for a book, or a whole testament. */
   searchTarget: string | null;
 
   navigate(testament: Testament, bookNum: number, chapter: number, verse?: number | string, edition?: OtEdition): void;

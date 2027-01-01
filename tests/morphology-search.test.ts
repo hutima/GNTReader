@@ -1,7 +1,9 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { greekXmlToChapters, hebrewXmlToChapters } from '@/io/lowfat';
 import { GNT_BOOKS, OT_BOOKS } from '@/io/books';
 import { contextLine, matchToken, parseLxxMorphologyFeatures, type SearchQuery } from '@/search/morphology';
+import { bareHebrewStrong } from '@/io/strongs';
 import { LXX_SOURCE } from '@/io/lxxBooks';
 import type { ReadingToken } from '@/domain/schema';
 import { fixtureXml } from './fixtures';
@@ -32,6 +34,18 @@ describe('morphology search on fixtures', () => {
     const r = hits(john1, { text: 'not read', field: 'lemma', lexemes: ['nt:G3056:noun|λόγοσ'] });
     expect(r).toEqual(hits(john1, { text: 'λόγος', field: 'lemma' }));
     expect(hits(john1, { lexemes: ['lxx:noun|λόγοσ'] })).toEqual([]);
+  });
+
+  it('a Hebrew dictionary search finds the uses that the index counts, with or without a letter suffix', () => {
+    const index = JSON.parse(readFileSync('public/wordstudy/hebrew-lexicon-v1.json', 'utf8')) as Record<string, Record<string, [number, [number, number][]]>>;
+    expect(hits(gen1, { lexemes: ['hbo:H7225'] })).toHaveLength(1);
+    expect(index['7225']!['1']![1][0]).toEqual([1, 1]);
+    const inGenesis1 = new Set(gen1.verses.flatMap((v) => v.tokens.flatMap((t) => (t.strong ? [bareHebrewStrong(t.strong)] : []))));
+    for (const strong of inGenesis1) {
+      const first = index[strong]!['1']![1].filter(([chapter]) => chapter === 1).map(([, verse]) => verse);
+      const verses = [...new Set(hits(gen1, { lexemes: [`hbo:H${strong}`] }).map((t) => t.verse))];
+      expect(verses.slice(0, 3), strong).toEqual(first);
+    }
   });
 
   it('gloss search works', () => {

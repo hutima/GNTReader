@@ -1,5 +1,5 @@
 import type { ReadingChapter, Testament } from '@/domain/schema';
-import { chapterCacheKey, getCachedChapter, putCachedChapters } from '@/persistence/db';
+import { chapterCacheKey, getCachedChapter, getCachedKeys, putCachedChapters } from '@/persistence/db';
 import { otChapterFile, type BookInfo } from './books';
 import { englishLxxBook, loadEnglishLxxChapter, readerBook } from './englishLxx';
 import { bsbChapterUrl, bsbJsonToChapter, bsbSourceId, restyleBsbChapter, type BsbSourceId } from './bsb';
@@ -326,10 +326,18 @@ export function prefetchAdjacent(testament: Testament, bookNum: number, chapter:
   }
 }
 
-/** Whether a whole Greek book is on the device. The last chapter tells: John's first alone is bundled. */
+/**
+ * Whether a whole book is on the device. A Greek book comes as one file, so its last chapter tells
+ * (John's first alone is bundled); the Hebrew comes chapter by chapter.
+ */
 export async function isBookDownloaded(testament: Testament, bookNum: number, edition?: OtEdition): Promise<boolean> {
   const book = readerBook(testament, bookNum, edition ?? 'hebrew');
   if (!book) return false;
+  if (testament === 'ot' && edition !== 'lxx') {
+    const saved = await getCachedKeys();
+    return Array.from({ length: book.chapters }, (_, i) => chapterKey(testament, bookNum, i + 1, edition))
+      .every((key) => memory.has(key) || saved.has(key));
+  }
   const key = chapterKey(testament, bookNum, book.chapters, edition);
   return memory.has(key) || await getCachedChapter(key) !== undefined;
 }

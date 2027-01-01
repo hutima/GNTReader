@@ -270,6 +270,10 @@ the spellings and parts of speech of the word. The LXX denominator is eligible a
 result can have an NT candidate awaiting review. The same applies to some
 NT-only results with a possible LXX match.
 
+`npm run generate:hebrew-lexicon` emits `public/wordstudy/hebrew-lexicon-v1.json`
+from the pinned macula-hebrew (WLC) files: for each bare Strong’s number its count
+and first three verses in every book of the Hebrew OT.
+
 `npm run generate:lxx-crosswalk` emits three sorted shards under
 `public/wordstudy/greek-lexicon-v1-*.json`. They contain 1,693 shared entries,
 3,911 NT-only entries and 1,610 LXX-only entries in the original pilot.

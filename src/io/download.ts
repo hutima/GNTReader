@@ -43,11 +43,11 @@ export interface DownloadResult {
   aborted: boolean;
 }
 
-/** The Greek Old Testament or the Greek New Testament. */
-export type Corpus = 'lxx' | 'gnt';
+/** The Greek Old Testament, the Greek New Testament or the Hebrew Old Testament. */
+export type Corpus = 'lxx' | 'gnt' | 'hbo';
 
-/** What fetching every book takes, compressed: LXX text, morphology and syntax, or the MACULA files (measured 2027-01). */
-const CORPUS_MEGABYTES: Record<Corpus, number> = { lxx: 6.7, gnt: 12.3 };
+/** What fetching every book takes, compressed: LXX text, morphology and syntax, and the MACULA files (measured 2027-01). */
+const CORPUS_MEGABYTES: Record<Corpus, number> = { lxx: 6.7, gnt: 12.3, hbo: 47 };
 
 export interface MissingBooks {
   /** Numbers of the books that are not on the device. */
@@ -58,9 +58,9 @@ export interface MissingBooks {
 }
 
 export async function missingBooks(corpus: Corpus): Promise<MissingBooks> {
-  const all = corpus === 'lxx' ? LXX_BOOKS : booksOf('gnt');
+  const all = corpus === 'lxx' ? LXX_BOOKS : booksOf(corpus === 'gnt' ? 'gnt' : 'ot');
   const here = await Promise.all(all.map((book) =>
-    corpus === 'lxx' ? isBookDownloaded('ot', book.num, 'lxx') : isBookDownloaded('gnt', book.num)));
+    isBookDownloaded(corpus === 'gnt' ? 'gnt' : 'ot', book.num, corpus === 'lxx' ? 'lxx' : 'hebrew')));
   const missing = all.filter((_, index) => !here[index]);
   const chapters = (books: typeof all) => books.reduce((sum, book) => sum + book.chapters, 0);
   return {
@@ -116,17 +116,17 @@ function buildTasks(corpus?: Corpus): { tasks: DownloadTask[]; total: number } {
   const tasks: DownloadTask[] = [];
   let total = 0;
 
-  for (const book of corpus === 'lxx' ? [] : booksOf('gnt')) {
+  for (const book of corpus && corpus !== 'gnt' ? [] : booksOf('gnt')) {
     tasks.push(gntTask(book));
     total += book.chapters;
   }
-  for (const book of corpus ? [] : booksOf('ot')) {
+  for (const book of corpus && corpus !== 'hbo' ? [] : booksOf('ot')) {
     for (let chapter = 1; chapter <= book.chapters; chapter++) {
       tasks.push(otTask(book, chapter));
     }
     total += book.chapters;
   }
-  for (const book of corpus === 'gnt' ? [] : LXX_BOOKS) {
+  for (const book of corpus && corpus !== 'lxx' ? [] : LXX_BOOKS) {
     tasks.push(lxxTask(book));
     total += book.chapters;
   }

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { foldAccents, foldGreekSearch } from '@/domain/normalize';
 import { booksOf } from '@/io/books';
+import { loadGreekHeadwords } from '@/io/greekHeadwords';
 import { loadGreekLexicon } from '@/io/greekLexicon';
 import { LXX_BOOKS, LXX_SOURCE } from '@/io/lxxBooks';
 import { loadStrongs } from '@/io/strongs';
@@ -12,9 +13,6 @@ import {
   formatStrongsPrefix,
   mergeEnglishGlosses,
   mergeOriginalLexemes,
-  queryForEnglishGloss,
-  queryForOriginalLexeme,
-  type MergedEnglishGloss,
   type MergedOriginalLexeme,
   type RawLexemeItem,
 } from '@/search/lexemes';
@@ -30,6 +28,7 @@ import {
 import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
+import { LexemeWindow, type Lexeme } from './LexemeWindow';
 import { displayGloss, morphChips } from './morph';
 import { useSheetDrag } from './useSheetDrag';
 
@@ -164,17 +163,21 @@ export function SearchPanel() {
   useEffect(() => {
     if (prefill && searchTarget) {
       // From a dictionary entry: fill in the word and run it over one book or testament.
-      const target: ScopeMode = searchTarget === 'all-ot' || searchTarget === 'all-nt' ? searchTarget : 'book';
-      const bookKey = target === 'book' ? searchTarget : selectedGreekBookKey;
+      const hebrew = searchTarget === 'all-hbo' || searchTarget.startsWith('hbo:');
+      const whole: Record<string, ScopeMode> = { 'all-ot': 'all-ot', 'all-nt': 'all-nt', 'all-hbo': 'all-ot' };
+      const target = whole[searchTarget] ?? 'book';
+      const bookKey = target === 'book' && !hebrew ? searchTarget : selectedGreekBookKey;
+      const hebrewBook = target === 'book' && hebrew ? Number(searchTarget.slice(4)) : selectedHebrewBookNum;
       setMode('word');
-      setSearchLang('grc');
+      setSearchLang(hebrew ? 'hbo' : 'grc');
       setQ({ field: 'any', ...prefill });
       setActiveGroupLabel(prefill.text ?? null);
       setScope(target);
       setSelectedGreekBookKey(bookKey);
+      setSelectedHebrewBookNum(hebrewBook);
       consumeSearchPrefill();
       revealResultsRef.current = true;
-      void runQuery(prefill, target, { greek: true, bookKey });
+      void runQuery(prefill, target, { greek: !hebrew, bookKey, hebrewBook });
     } else if (prefill) {
       setMode('word');
       setSearchLang(currentGreek ? 'grc' : 'hbo');
@@ -282,7 +285,7 @@ export function SearchPanel() {
   async function runQuery(
     targetQuery: SearchQuery,
     targetScope: ScopeMode,
-    { greek, bookKey } = { greek: searchLang === 'grc', bookKey: selectedGreekBookKey },
+    { greek, bookKey, hebrewBook } = { greek: searchLang === 'grc', bookKey: selectedGreekBookKey, hebrewBook: selectedHebrewBookNum },
   ) {
     if (running) return;
     const effectiveQuery: SearchQuery =
@@ -296,7 +299,7 @@ export function SearchPanel() {
       let r: SearchResult;
       if (!greek) {
         if (targetScope === 'book') {
-          const targetBook = otBooks.find((b) => b.num === selectedHebrewBookNum) ?? otBooks[0]!;
+          const targetBook = otBooks.find((b) => b.num === hebrewBook) ?? otBooks[0]!;
           r = await searchScope(
             {
               testament: 'ot',
@@ -356,28 +359,18 @@ export function SearchPanel() {
     }
   }
 
-  function selectOriginalLexeme(row: MergedOriginalLexeme) {
-    const nextQuery = queryForOriginalLexeme(row);
-    const isMulti = Boolean(nextQuery.strongs || nextQuery.lemmas);
-    setActiveGroupLabel(
-      isMulti
-        ? `${row.lemma}${row.strongs.length > 0 ? ` (${formatStrongsPrefix(row.strongs)})` : ''}`
-        : null,
-    );
-    setMode('word');
-    setQ(nextQuery);
-    void runQuery(nextQuery, scope);
-  }
+  const [opened, setOpened] = useState<{ title: string; lexemes: Lexeme[] } | null>(null);
 
-  function selectEnglishGloss(row: MergedEnglishGloss) {
-    const nextQuery = queryForEnglishGloss(row);
-    const isMulti = Boolean(nextQuery.strongs || nextQuery.lemmas);
-    setActiveGroupLabel(
-      isMulti ? `“${row.gloss}” (${row.lemmas.length} lexemes)` : null,
-    );
-    setMode('word');
-    setQ(nextQuery);
-    void runQuery(nextQuery, scope);
+  /** The words behind a row: a Hebrew row joins its numbers, a Greek one may hold several words. */
+  async function openRow(title: string, members: string[], merged?: MergedOriginalLexeme) {
+    if (!greek) {
+      const rows = merged ? [merged] : rawLexemes!.filter((item) => members.includes(item.id))
+        .map((item) => ({ strongs: [item.strong!], lemma: item.lemma, gloss: item.gloss }));
+      setOpened({ title, lexemes: rows.map(({ strongs, lemma, gloss }) => ({ language: 'hbo', entry: { strongs, lemma, gloss } })) });
+      return;
+    }
+    const words = (await loadGreekHeadwords()).filter((word) => word.members.some((id) => members.includes(id)));
+    setOpened({ title, lexemes: words.map((entry) => ({ language: 'grc', entry })) });
   }
 
   function openHit(hit: SearchHit) {
@@ -585,31 +578,15 @@ export function SearchPanel() {
                   />
                 </label>
               </div>
-              <div className="field-row">
-                {scopeSelector}
-                {greek && (
-                  <label className="check-label">
-                    <input
-                      type="checkbox"
-                      checked={strongsOnly}
-                      onChange={(e) => setStrongsOnly(e.target.checked)}
-                    />
-                    <span>Strong’s words only</span>
-                  </label>
-                )}
-              </div>
-              {greek && scope === 'all-greek' && (
-                <p className="search-scope-note">
-                  Download all books to cache in{' '}
-                  <button
-                    type="button"
-                    className="link-btn"
-                    onClick={() => openPanel('settings')}
-                  >
-                    Settings
-                  </button>{' '}
-                  to speed up search.
-                </p>
+              {greek && (
+                <label className="check-label">
+                  <input
+                    type="checkbox"
+                    checked={strongsOnly}
+                    onChange={(e) => setStrongsOnly(e.target.checked)}
+                  />
+                  <span>Strong’s words only</span>
+                </label>
               )}
             </>
           )}
@@ -699,6 +676,20 @@ export function SearchPanel() {
                 </div>
               </form>
 
+              {greek && scope === 'all-greek' && (
+                <p className="search-scope-note">
+                  Download all books to cache in{' '}
+                  <button
+                    type="button"
+                    className="link-btn"
+                    onClick={() => openPanel('settings')}
+                  >
+                    Settings
+                  </button>{' '}
+                  to speed up search.
+                </p>
+              )}
+
               {activeGroupLabel && (
                 <div className="notice" role="status">
                   Searching merged entry: <strong>{activeGroupLabel}</strong>{' '}
@@ -781,7 +772,7 @@ export function SearchPanel() {
                             const isFirst = firstIndexByLetter.get(row.letter) === idx;
                             return (
                               <li key={row.id} data-letter={isFirst ? row.letter : undefined}>
-                                <button type="button" className="hit" onClick={() => selectEnglishGloss(row)}>
+                                <button type="button" className="hit" aria-haspopup="dialog" onClick={() => void openRow(`“${row.gloss}”`, row.members)}>
                                   <span>{row.gloss}</span>
                                   <span className={`hit-meta ${greek ? 'grc' : 'hbo'}`}>
                                     {formatLemmaPreview(row.lemmas)}
@@ -795,7 +786,7 @@ export function SearchPanel() {
                             const strongPrefix = formatStrongsPrefix(row.strongs);
                             return (
                               <li key={row.id} data-letter={isFirst ? row.letter : undefined}>
-                                <button type="button" className="hit" onClick={() => selectOriginalLexeme(row)}>
+                                <button type="button" className="hit" aria-haspopup="dialog" onClick={() => void openRow(row.lemma, row.members, row)}>
                                   <span>
                                     {strongPrefix ? `${strongPrefix} - ` : ''}
                                     <span className={greek ? 'grc' : 'hbo'}>{row.lemma}</span>
@@ -812,6 +803,7 @@ export function SearchPanel() {
             </div>
           )}
         </div>
+        {opened && <LexemeWindow {...opened} onClose={() => setOpened(null)} onOpenStrong={openStrongs} />}
       </section>
     </div>
   );

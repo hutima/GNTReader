@@ -13,8 +13,6 @@ import {
   normalizeEnglishHeadword,
   pickGreekDictionaryGloss,
   pickStrongsDictionaryGloss,
-  queryForEnglishGloss,
-  queryForOriginalLexeme,
 } from '@/search/lexemes';
 
 describe('cleanDictionaryGloss & normalizeEnglishHeadword', () => {
@@ -124,7 +122,7 @@ describe('folding Greek spelling variants', () => {
     const rows = merge(['Ααρων', ''], ['Ἀαρών', 'Aaron', 'G2']);
     expect(rows).toHaveLength(1);
     expect(rows[0]).toMatchObject({ lemma: 'Ἀαρών', strongs: ['G2'], gloss: 'Aaron', hasUnnumbered: true });
-    expect(queryForOriginalLexeme(rows[0]!)).toEqual({ field: 'lemma', strongs: ['G2'], lemmas: ['Ἀαρών'] });
+    expect(rows[0]!.members.sort()).toEqual(['0', '1']);
     expect(merge(['ληστής', 'robber'], ['λῃστής', 'robbers', 'G3027'])[0]!.lemma).toBe('λῃστής');
     expect(merge(['Σίλας', 'Silas', 'G4609'], ['Σιλᾶς', 'Silas', 'G4609'])).toHaveLength(1);
   });
@@ -181,22 +179,14 @@ describe('merging lexemes and English glosses', () => {
     expect(heos.strongs).toEqual(['G2193']);
     expect(heos.gloss).toBe('until');
     expect(heos.hasUnnumbered).toBe(true);
-    expect(queryForOriginalLexeme(heos)).toEqual({
-      field: 'lemma',
-      strongs: ['G2193'],
-      lemmas: ['ἕως'],
-    });
+    expect(heos.members).toHaveLength(raw.filter((item) => item.lemma === 'ἕως').length);
 
     const mergedEng = mergeEnglishGlosses(raw, 'grc');
     expect(mergedEng).toHaveLength(1);
     expect(mergedEng[0]!.gloss).toBe('until');
     expect(mergedEng[0]!.strongs).toEqual(['G891', 'G2193']);
     expect(mergedEng[0]!.unnumberedLemmas).toEqual(['ἕως']);
-    expect(queryForEnglishGloss(mergedEng[0]!)).toEqual({
-      field: 'lemma',
-      strongs: ['G891', 'G2193'],
-      lemmas: ['ἕως'],
-    });
+    expect(mergedEng[0]!.members).toEqual(raw.map((item) => item.id));
   });
 
   it('merges Hebrew same-lemma same-gloss duplicates while preserving homographs', () => {
@@ -214,10 +204,7 @@ describe('merging lexemes and English glosses', () => {
     const shurWall = mergedOrig.find((r) => r.lemma === 'שׁוּר' && r.gloss === 'wall')!;
     expect(shurWall.strongs).toEqual(['H7791', 'H7792']);
     expect(formatStrongsPrefix(shurWall.strongs)).toBe('H7791, H7792');
-    expect(queryForOriginalLexeme(shurWall)).toEqual({
-      field: 'lemma',
-      strongs: ['H7791', 'H7792'],
-    });
+    expect(shurWall.members).toEqual(['H7791', 'H7792']);
 
     const mergedEng = mergeEnglishGlosses(raw, 'hbo');
     expect(mergedEng.map((r) => r.gloss)).toEqual(['Shur', 'wall']);

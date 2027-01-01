@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- The same window now opens from every word list: the Strong's lexicon (Greek and Hebrew) and "By lexeme" in the search, which used to start a search at once. Hebrew words list their uses by book too. An English gloss that stands for several words asks which one.
 - In the LXX + NT dictionary, a word's window has one definition in place of a separate one for each corpus, and lists the Old Testament (LXX) and the New Testament the same way: each book with its count, then up to three examples. Each testament can be folded away. Counts for each New Testament book are new.
 - 48 words that mean something else in the older Greek Old Testament have two definitions, (LXX) and (NT): δύναμις is "army, force; power" in the one and "power; miracle" in the other. The list was written by a model and checked against a sample of the verses.
 - Where a book has more than the verses shown, "All" opens the search filled in with the word and lists every use in that book; a tap on the testament's title does the same for the testament, and first offers to download the books if some are missing, with the size. These searches find exactly the uses that the dictionary counts and have no limit of 300 results.

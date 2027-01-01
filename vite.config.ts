@@ -70,6 +70,7 @@ export default defineConfig({
           'icons/*.png',
           'lexicon/strongs-{greek,hebrew}.json',
           'wordstudy/greek-lexicon-v1-{shared,nt,lxx}.json',
+          'wordstudy/hebrew-lexicon-v1.json',
         ],
         // greek-lexicon-v1-lxx.json is about 2.7 MB; the default limit is 2 MiB.
         maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,

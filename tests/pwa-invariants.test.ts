@@ -29,9 +29,10 @@ describe('PWA config invariants', () => {
     expect(viteConfig).toMatch(/globIgnores:\s*\[[^\]]*'fixtures\/\*\*'/);
   });
 
-  it('precaches the five lexeme files and only those data files', () => {
+  it('precaches the six lexeme files and only those data files', () => {
     expect(viteConfig).toContain("'lexicon/strongs-{greek,hebrew}.json'");
     expect(viteConfig).toContain("'wordstudy/greek-lexicon-v1-{shared,nt,lxx}.json'");
+    expect(viteConfig).toContain("'wordstudy/hebrew-lexicon-v1.json'");
     expect(viteConfig).toContain('maximumFileSizeToCacheInBytes');
     expect(swSource).toContain('ignoreURLParametersMatching: [/^utm_/, /^fbclid$/, /^rev$/]');
     expect(swSource).toMatch(/PRECACHED_LEXICONS\.includes\(p\)\) return false/);

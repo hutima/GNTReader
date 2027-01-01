@@ -6,6 +6,7 @@ import { greekLexicalKey } from '@/io/greekLexicalKey';
 import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
 import { lxxGlossForToken } from '@/io/lxxGlosses';
 import { loadChapter } from '@/io/sources';
+import { hebrewSourceId } from '@/io/hebrewLexicon';
 import { normalizeStrong } from '@/io/strongs';
 
 /**
@@ -26,11 +27,11 @@ export interface SearchQuery {
   /** Optional list of lemmas (OR-matched, exact accent-folded, e.g. from a merged lexeme or English gloss). */
   lemmas?: string[];
   /**
-   * One dictionary word, by the source ids of its uses (`lxx:noun|ἀρχή`, `nt:G746:noun|ἀρχή`). Finds
+   * One dictionary word, by the source ids of its uses (`lxx:noun|ἀρχή`, `nt:G746:noun|ἀρχή`, `hbo:H7225`). Finds
    * exactly the uses that the dictionary counts; `text` then only shows the word. Not capped.
    */
   lexemes?: string[];
-  /** The only books that hold `lexemes` (`lxx:1`, `gnt:4`), so that a testament search skips the rest. */
+  /** The only books that hold `lexemes` (`lxx:1`, `gnt:4`, `hbo:1`), so that a testament search skips the rest. */
   lexemeBooks?: string[];
   /** Restrict matches to tokens carrying a Strong's number (or verified NT crosswalk). */
   strongsOnly?: boolean;
@@ -134,9 +135,10 @@ export function parseLxxMorphologyFeatures(parsing: string): LxxParsedFeatures {
   return features;
 }
 
-/** The id under which the dictionary counts a Greek word; none for an uncertain parsing, which it leaves out. */
+/** The id under which the dictionary counts a word; none for an uncertain parsing, which it leaves out. */
 function dictionarySourceId(token: ReadingToken): string | undefined {
-  if (token.language !== 'grc' || !token.lemma || !token.pos) return undefined;
+  if (token.language === 'hbo') return token.strong && hebrewSourceId(token.strong);
+  if (!token.lemma || !token.pos) return undefined;
   const key = greekLexicalKey(token.lemma, token.pos);
   if (token.lxxAnnotation) return token.lxxAnnotation.confidence === 'low' ? undefined : `lxx:${key}`;
   return `nt:${token.strong ? `G${normalizeStrong(token.strong)}` : ''}:${key}`;
@@ -211,7 +213,7 @@ export interface SearchHit {
 export const SEARCH_RESULT_CAP = 300;
 const defaultCap = (query: SearchQuery) => query.lexemes?.length ? Infinity : SEARCH_RESULT_CAP;
 
-const booksWith = <T extends { num: number }>(query: SearchQuery, corpus: 'lxx' | 'gnt', books: T[]): T[] =>
+const booksWith = <T extends { num: number }>(query: SearchQuery, corpus: 'lxx' | 'gnt' | 'hbo', books: T[]): T[] =>
   query.lexemeBooks ? books.filter((book) => query.lexemeBooks!.includes(`${corpus}:${book.num}`)) : books;
 
 /** Running text of a verse trimmed to ~9 words centered on the hit. */
@@ -332,7 +334,7 @@ export async function searchTestament(
   const cap = opts?.cap ?? defaultCap(query);
   const edition = opts?.edition;
   const books = testament === 'ot' && edition === 'lxx' ? booksWith(query, 'lxx', LXX_BOOKS)
-    : testament === 'gnt' ? booksWith(query, 'gnt', booksOf('gnt')) : booksOf(testament);
+    : booksWith(query, testament === 'gnt' ? 'gnt' : 'hbo', booksOf(testament));
   const chaptersTotal = books.reduce((sum, b) => sum + b.chapters, 0);
   let done = 0;
 

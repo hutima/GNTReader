@@ -1,7 +1,7 @@
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
-import { groupHeadwords, kindLabels, type GreekHeadword } from '@/io/greekHeadwords';
-import { loadGreekLexicon, searchGreekLexicon, type GreekLexiconKind } from '@/io/greekLexicon';
+import { kindLabels, loadGreekHeadwords, type GreekHeadword } from '@/io/greekHeadwords';
+import { searchGreekLexicon, type GreekLexiconKind } from '@/io/greekLexicon';
 import { firstByLetter, initialGreekLetter } from '@/search/lexemes';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
@@ -23,8 +23,8 @@ export function GreekLexicon({ lexiconSwitch, initialQuery = '', onOpenStrong }:
 
   useEffect(() => {
     let cancelled = false;
-    loadGreekLexicon().then(result => {
-      if (!cancelled) setEntries(groupHeadwords(result));
+    loadGreekHeadwords().then(result => {
+      if (!cancelled) setEntries(result);
     }).catch(() => {
       if (!cancelled) setError(true);
     });

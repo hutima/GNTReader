@@ -1,6 +1,7 @@
 import { fireEvent, render, screen, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { clearGreekLexiconCache } from '@/io/greekLexicon';
+import { clearHebrewLexiconCache } from '@/io/hebrewLexicon';
 import { clearStrongsCache } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { StrongsPanel } from '@/ui/StrongsPanel';
@@ -104,6 +105,36 @@ describe('Strong’s lexicon browser', () => {
     expect(railLetters()).toEqual(['א', 'ת']);
     expect(jump('א')).toContain('H1');
     expect(jump('ת')).toContain('H2');
+  });
+
+  it('opens a word with its books from a Strong’s row, Greek and Hebrew', async () => {
+    clearGreekLexiconCache();
+    clearHebrewLexiconCache();
+    vi.stubGlobal('fetch', vi.fn(async (input: RequestInfo | URL) => ({
+      ok: true,
+      json: async () => {
+        const url = String(input);
+        if (url.includes('hebrew-lexicon')) return { 1: { 1: [2, [[2, 24], [4, 20]]] } };
+        if (url.includes('greek-lexicon-v1-shared')) return { 'nt:G3056': ['λόγος', [1, { 4: [1, [[1, 1]]] }, ['word'], ['nt:G3056:noun|λόγος'], 'G3056', false], [], 'word'] };
+        if (url.includes('greek-lexicon')) return {};
+        return url.includes('hebrew') ? hebrewLexicon : greekLexicon;
+      },
+    })) as unknown as typeof fetch);
+    render(<StrongsPanel />);
+    fireEvent.click(await screen.findByText('G3056'));
+    expect(await screen.findByRole('dialog', { name: 'λόγος' })).toHaveTextContent('New Testament (1)John (1)1:1');
+    fireEvent.click(screen.getByRole('button', { name: 'Close' }));
+    // A number that the texts do not use still shows its definition.
+    fireEvent.click(screen.getByText('G5622'));
+    expect(await screen.findByRole('dialog', { name: 'ὠφέλεια' })).toHaveTextContent('benefit');
+    fireEvent.click(screen.getByRole('button', { name: 'Close' }));
+
+    fireEvent.click(screen.getByRole('tab', { name: 'Hebrew' }));
+    fireEvent.click(await screen.findByText('H1'));
+    const father = await screen.findByRole('dialog', { name: 'אָב' });
+    await waitFor(() => expect(father).toHaveTextContent('Old Testament (Hebrew) (2)Genesis (2)2:244:20'));
+    clearGreekLexiconCache();
+    clearHebrewLexiconCache();
   });
 
   it('offers every letter in the LXX + NT list, but not during a search', async () => {
