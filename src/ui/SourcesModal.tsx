@@ -108,7 +108,7 @@ export function SourcesModal({ onClose }: { onClose: () => void }) {
           <section className="settings-section">
             <h3>Fonts</h3>
             <p className="settings-note">
-              Gentium Book Plus (SIL International) and Source Sans 3 (Adobe), SIL Open Font License 1.1.
+              Gentium Book Plus (SIL International), Noto Serif Hebrew (The Noto Project) and Source Sans 3 (Adobe), SIL Open Font License 1.1.
             </p>
           </section>
 

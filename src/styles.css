@@ -75,18 +75,22 @@ button {
   -webkit-tap-highlight-color: transparent;
 }
 
-/* Scripture text: Gentium Book Plus (self-hosted) first, then legible
-   diacritic / vowel-point fallbacks. Gentium covers Greek; Hebrew falls
-   through to a Hebrew face per glyph. */
+/* Scripture text: Gentium Book Plus for Greek and Noto Serif Hebrew for Hebrew
+   (both self-hosted), then legible diacritic / vowel-point fallbacks. */
 .grc {
   font-family: 'Gentium Book Plus', 'SBL Greek', 'Gentium Plus', Gentium, 'Palatino Linotype',
     Palatino, Georgia, serif;
 }
 .hbo {
-  font-family: 'Gentium Book Plus', 'SBL Hebrew', 'Ezra SIL', 'Taamey Frank CLM', 'Arial Hebrew',
+  font-family: 'Noto Serif Hebrew', 'Gentium Book Plus', 'SBL Hebrew', 'Ezra SIL', 'Arial Hebrew',
     'Times New Roman', serif;
   direction: rtl;
   unicode-bidi: isolate;
+}
+/* Slightly heavier than regular: the thin strokes are easier to read on small screens. */
+.token .hbo,
+.after.hbo {
+  font-weight: 500;
 }
 
 /* --- Shell -------------------------------------------------------------- */
@@ -200,9 +204,11 @@ button {
 .bsb-text {
   font-family: inherit;
 }
-/* The ORD of LORD: typed in capitals, drawn as small capitals (DivineName.tsx). */
+/* The ORD of LORD: capitals drawn smaller (DivineName.tsx). The browser's own small capitals look thin and tiny
+   in a sans-serif face; the stroke brings the lines back to the thickness of the text around them. */
 .divine-name {
-  font-variant-caps: all-small-caps;
+  font-size: 0.84em;
+  -webkit-text-stroke: 0.016em currentColor;
 }
 /* Reverse interlinear: an English phrase over its Greek or Hebrew. */
 /* Two classes, to win over .token's margin and padding. */
@@ -220,10 +226,10 @@ button {
 .bsb-text .bsb-pair .under {
   font-size: 0.8em;
 }
-/* Sans-serif: the thin strokes of a serif Hebrew face are hard to read at this size. */
 .bsb-text .bsb-pair .under.hbo {
   direction: rtl;
-  font-family: 'Arial Hebrew', 'Noto Sans Hebrew', Arial, sans-serif;
+  font-size: 0.9em;
+  font-weight: 600; /* keeps the thin strokes visible at this size */
   font-style: normal; /* not slanted under an italic psalm title */
 }
 /* A word the BSB leaves untranslated: a dash, drawn here so that it is never copied. */

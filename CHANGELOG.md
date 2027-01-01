@@ -5,8 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
-- In the English Bible (BSB), pronouns for God are in lowercase unless they start a sentence: "may your blessing be on your people" (Psalm 3:8). "I", names and titles keep their capitals, and LORD is set in small capitals. The word glosses under the Greek New Testament follow the same rule.
-- English glosses of Greek and Hebrew words are in the sans-serif face, to set them apart from the original text. In the English Bible's Gloss mode the small Hebrew words are sans-serif too, which is easier to read at that size.
+- In the English Bible (BSB), pronouns for God are in lowercase unless they start a sentence: "may your blessing be on your people" (Psalm 3:8). "I", names and titles keep their capitals, and LORD is set in small capitals, drawn as thick as the text around them. The word glosses under the Greek New Testament follow the same rule.
+- English glosses of Greek and Hebrew words are in the sans-serif face, to set them apart from the original text. Hebrew is now in Noto Serif Hebrew on every device, a little heavier than regular for small screens; until now it depended on the fonts installed.
 - Settings has a Sources sheet with the origin and licence of each text, and what this app changes in it.
 
 - The machine-translated books (Tobit in the Sinaiticus text, Odes, Psalms of Solomon, and the Old Greek Susanna, Daniel and Bel) were proofread against the Greek: 267 verses are corrected, in the wording or in the links between words.

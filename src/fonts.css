@@ -1,6 +1,6 @@
 /*
  * Self-hosted webfonts — this is an offline-first PWA, so no external CDN.
- * Vendored from the SIL @fontsource packages (SIL OFL 1.1; see the .txt
+ * Vendored from the @fontsource packages (SIL OFL 1.1; see the .txt
  * licenses in ./fonts/ and docs/data-sources-and-licenses.md). Only the
  * subsets the app actually renders are shipped, keeping the service-worker
  * precache small.
@@ -8,6 +8,8 @@
  *   Gentium Book Plus -> scripture text (Greek). Biblical Greek is polytonic,
  *     so both the base Greek block (U+0370-03FF) and the Greek Extended
  *     accents (U+1F00-1FFF) are included.
+ *   Noto Serif Hebrew -> scripture text (Hebrew), with vowels and accents. Gentium
+ *     has no Hebrew. One variable file covers all weights.
  *   Source Sans 3 (a.k.a. Source Sans Pro) -> all UI / non-scripture text.
  */
 
@@ -43,6 +45,17 @@
   font-weight: 700;
   src: url('./fonts/gentium-book-plus-greek-ext-700-normal.woff2') format('woff2');
   unicode-range: U+1F00-1FFF;
+}
+
+/* --- Noto Serif Hebrew (scripture) --------------------------------------- */
+@font-face {
+  font-family: 'Noto Serif Hebrew';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('./fonts/noto-serif-hebrew-hebrew-wght-normal.woff2') format('woff2');
+  unicode-range: U+0591-05C7, U+05D0-05EA, U+05EF-05F4, U+200C-200F, U+25CC, U+FB1D-FB36, U+FB38-FB3C,
+    U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F;
 }
 
 /* --- Source Sans 3 (UI) --------------------------------------------------- */
