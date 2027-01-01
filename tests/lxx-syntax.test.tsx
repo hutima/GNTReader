@@ -14,7 +14,7 @@ import {
 } from '@/io/lxxSyntax';
 import { useAppStore } from '@/state/store';
 import { DetailPanel } from '@/ui/DetailPanel';
-import { humanizeClauseRule } from '@/ui/syntax';
+import { humanizeClauseRule, participleUse, roleLabel } from '@/ui/syntax';
 import { VerseView } from '@/ui/VerseView';
 
 afterEach(() => {
@@ -59,6 +59,10 @@ describe('LXX syntax schema and helpers', () => {
 
   it('humanizes clause rules containing numbered roles like O2', () => {
     expect(humanizeClauseRule('V-S-O-O2')).toBe('Verb · Subject · Object · Second obj');
+    expect(humanizeClauseRule('DetCL')).toBe('');
+    expect(roleLabel('aux', true)).toBe('Auxiliary');
+    expect(roleLabel('aux')).toBe('Outside the clause');
+    expect(participleUse({ use: 'noun', role: 's' })?.label).toBe('Used as a noun: subject');
   });
 
   it('attaches syntax to annotated tokens and lxxExtraSyntax to un-lemmatized words', () => {

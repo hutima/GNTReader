@@ -161,6 +161,10 @@ else the nearest role-bearing `<wg>`) and its innermost **clause** (id + rule).
   and groups plus clause constituency — enough to label a word's function and
   highlight its clause-mates in the reader, at negligible cost (an ancestor
   walk during the existing DOM parse).
+- 2027-01-01: Greek participles also carry `participle = { use, role? }`, read from
+  the groups above their own clause, because `role` is then only "v". It states what
+  the MACULA tree marks; time, cause and the like are left to the reader. The LXX
+  tags are not covered.
 - Model impact: `ReadingToken.syntax = { role?, clauseId?, clauseRule? }`
   (optional, open role codes). IndexedDB `DB_VERSION` bumped 1 → 2 so cached
   chapters re-parse (raw XML is SW-cached, so offline-safe).

@@ -1429,6 +1429,10 @@ button.hit:active {
   font: inherit;
   color: inherit;
 }
+.help-term.syn-chip {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
 .help-term.mono {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
