@@ -42,6 +42,8 @@ import { WordStudySection } from './WordStudySection';
 export function DetailPanel() {
   const token = useAppStore((s) => s.selectedToken);
   const selectToken = useAppStore((s) => s.selectToken);
+  const hidden = useAppStore((s) => s.detailHidden);
+  const hideDetail = useAppStore((s) => s.hideDetail);
   const openStrongs = useAppStore((s) => s.openStrongs);
   const vocabMode = useAppStore((s) => s.vocabMode);
   const knownLexemes = useAppStore((s) => s.knownLexemes);
@@ -49,7 +51,7 @@ export function DetailPanel() {
   const markKnown = useAppStore((s) => s.markKnown);
   const unmarkKnown = useAppStore((s) => s.unmarkKnown);
   const mobile = useIsMobile();
-  const { sheetProps } = useSheetDrag(() => selectToken(null));
+  const { sheetProps } = useSheetDrag(hideDetail);
   const [entry, setEntry] = useState<StrongsEntry | null>(null);
   const [definition, setDefinition] = useState<SupplementalDefinition | null>(null);
   const [activeChip, setActiveChip] = useState<string | null>(null);
@@ -92,7 +94,7 @@ export function DetailPanel() {
     };
   }, [token]);
 
-  if (!token) return null;
+  if (!token || (mobile && hidden)) return null;
 
   const surfaceTranslit =
     token.language === 'grc' ? transliterateGreek(token.surface) : token.transliteration;

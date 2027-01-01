@@ -279,6 +279,8 @@ interface AppState {
   /** Whether the tutorial overlay is currently showing (first run, or replay). */
   tutorialOpen: boolean;
   selectedToken: ReadingToken | null;
+  /** The details sheet was swiped away; its word stays selected and highlighted. */
+  detailHidden: boolean;
   panel: PanelView;
   /** Prefill for the Strong's panel (detail-panel click-through). */
   strongsQuery: string;
@@ -325,6 +327,9 @@ interface AppState {
    */
   markTutorialSeen(): void;
   selectToken(token: ReadingToken | null): void;
+  /** A tap on a word in the text: selects it, or clears it when it is the selected one. */
+  tapToken(token: ReadingToken): void;
+  hideDetail(): void;
   openPanel(panel: PanelView): void;
   openStrongs(query: string): void;
   openSearch(prefill?: SearchQuery, target?: string): void;
@@ -355,6 +360,7 @@ export const useAppStore = create<AppState>((set) => ({
   tutorialSeen: tutorialSeenInitial,
   tutorialOpen: !tutorialSeenInitial,
   selectedToken: null,
+  detailHidden: false,
   panel: 'none',
   strongsQuery: '',
   wordFamilies: false,
@@ -475,7 +481,12 @@ export const useAppStore = create<AppState>((set) => ({
     safeSet(TUTORIAL_KEY, 'on');
     set({ tutorialSeen: true });
   },
-  selectToken: (token) => set({ selectedToken: token }),
+  selectToken: (token) => set({ selectedToken: token, detailHidden: false }),
+  tapToken: (token) => set((s) => ({
+    selectedToken: s.selectedToken?.id === token.id ? null : token,
+    detailHidden: false,
+  })),
+  hideDetail: () => set({ detailHidden: true }),
   openPanel: (panel) => set({ panel }),
   setWordFamilies: (on) => set({ wordFamilies: on }),
   openStrongs: (query) => set({ panel: 'strongs', strongsQuery: query }),

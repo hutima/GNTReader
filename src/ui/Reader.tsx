@@ -67,7 +67,7 @@ export function Reader() {
   const interlinearOn = edition === 'bsb' && mode !== 'original';
   const interlinearOnRef = useRef(interlinearOn);
   const [interlinear, setInterlinear] = useState<{ testament: string; bookNum: number; data: BsbInterlinear | null }>();
-  const selectToken = useAppStore((s) => s.selectToken);
+  const tapToken = useAppStore((s) => s.tapToken);
   const clearTargetVerse = useAppStore((s) => s.clearTargetVerse);
   const syntaxHighlight = useAppStore((s) => s.syntaxHighlight);
   const holdToSelect = useAppStore((s) => s.holdToSelect);
@@ -593,7 +593,7 @@ export function Reader() {
                         knownLexemes={knownLexemes}
                         knownParses={knownParses}
                         onMark={toggleKnown}
-                        onSelect={selectToken}
+                        onSelect={tapToken}
                       />
                     );
                   });
