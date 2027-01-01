@@ -1,5 +1,5 @@
-// Real mobile Chromium against a production build, with pinned Swete and Matthew XML
-// mirrored into dist/ (see the PR validation workflow).
+// Real mobile Chromium against a production build, with pinned MACULA XML mirrored
+// into dist/ (see the PR validation workflow). The Swete text is the app's own, corrected copy.
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { chromium } from 'playwright-core';
@@ -27,6 +27,18 @@ try {
   const pageErrors=[];
   page.on('pageerror', error=>pageErrors.push(String(error)));
   await page.goto(url);
+  // A chapter moves while its neighbours load, and a scroll cancels a waiting tap.
+  async function settled() {
+    await page.evaluate(async () => {
+      const scroller = document.querySelector('.reader');
+      for (let last = NaN, still = 0, i = 0; still < 6 && i < 100; i++) {
+        still = scroller.scrollTop === last ? still + 1 : 0;
+        last = scroller.scrollTop;
+        await new Promise(resolve => setTimeout(resolve, 100));
+      }
+    });
+  }
+  const withoutLabel = async locator => (await locator.textContent()).trimStart().replace(/^\d+/u, '');
   async function checkBook(name, opening) {
     const chapter=page.locator('#ch-1');
     await chapter.getByRole('heading',{name:name+' 1',exact:true}).waitFor();
@@ -68,7 +80,7 @@ try {
   }
   await checkGenesisBrackets();
   await page.locator('#v-1-10 .token').filter({ hasText: 'συστήματα' })
-    .getByText('collection', { exact: true }).waitFor();
+    .getByText('collections', { exact: true }).waitFor();
   await page.locator('#v-1-11 .token').filter({ hasText: 'καθ’' })
     .getByText('according to', { exact: true }).waitFor();
   console.log('PASS restored Genesis words preserve brackets and have one gloss and one tap target');
@@ -98,6 +110,7 @@ try {
       const target = document.querySelector('#v-19-4')?.getBoundingClientRect();
       return target && target.top >= 0 && target.bottom <= innerHeight;
     });
+    await settled();
     return occurrence;
   }
   await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
@@ -135,11 +148,13 @@ try {
     await picker.getByRole('tab',{name:'Greek OT (LXX)'}).tap();
     await picker.getByRole('button',{name,exact:true}).tap();
     await picker.getByRole('button',{name:String(chapter),exact:true}).tap();
+    await page.locator(`#ch-${chapter} .token`).first().waitFor();
+    await settled();
   }
   await chooseBook('Jonah');
   await checkBook('Jonah', /Καὶ\s+ἐγένετο/u);
   const command = page.locator('#v-1-2 .token-stack').filter({ hasText: 'Ἀνάστηθι' });
-  await command.getByText('to arise', { exact: true }).tap();
+  await command.getByText('arise', { exact: true }).tap();
   await detail.getByText('Jonah 1:2', { exact: true }).waitFor();
   await detail.getByText('aorist imperative active 2nd singular', { exact: true }).waitFor();
   await detail.getByRole('button', { name: 'Close details' }).tap();
@@ -163,7 +178,7 @@ try {
   for (const [label, firstWord] of [[5, 'καὶ'], [8, 'ἐν'], [10, 'ἐγὼ']]) {
     const verse = page.locator('#v-2-' + label);
     assert.equal(await verse.locator('.verse-num').textContent(), String(label));
-    assert.ok((await verse.locator('.grc').first().textContent()).trimStart().startsWith(firstWord));
+    assert.ok((await withoutLabel(verse.locator('.grc').first())).startsWith(firstWord));
   }
   await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
   await page.locator('#v-2-1 .hbo').first().waitFor();
@@ -188,7 +203,7 @@ try {
   const nahumOpening = page.locator('#v-2-1');
   await nahumOpening.locator('.token').getByText('Συντετέλεσται', { exact: true }).tap();
   assert.equal(await nahumOpening.locator('.verse-num').textContent(), '1');
-  assert.ok((await nahumOpening.locator(':scope > .grc').textContent()).trimStart().startsWith('Συντετέλεσται'));
+  assert.ok((await withoutLabel(nahumOpening.locator(':scope > .grc'))).startsWith('Συντετέλεσται'));
   await detail.getByText('Nahum 2:1', { exact: true }).waitFor();
   await detail.getByText('perfect indicative middle/passive 3rd singular', { exact: true }).waitFor();
   await detail.getByRole('region', { name: 'Also in the Greek NT' }).getByText(/G4931 · 6 occurrences/u).waitFor();
@@ -228,16 +243,16 @@ try {
   await checkBook('Habakkuk', /Τὸ\s+λῆμμα/u);
   await chooseBook('Habakkuk', 2);
   await page.getByRole('tab', { name: 'Original', exact: true }).tap();
-  await page.locator('#v-2-4 .token').getByText('πίστεως', { exact: true }).tap();
+  await page.locator('#v-2-4 .token').getByText('πίστεώς', { exact: true }).tap();
   await detail.getByText('Habakkuk 2:4', { exact: true }).waitFor();
   await detail.getByText('feminine genitive singular', { exact: true }).waitFor();
   await detail.getByRole('region', { name: 'Also in the Greek NT' }).getByText(/G4102 ·/u).waitFor();
   await detail.getByRole('button', { name: 'Close details' }).tap();
   await page.getByRole('tab', { name: 'Gloss', exact: true }).tap();
-  await page.locator('#v-2-5 .token').getByText('arrogant', { exact: true }).tap();
-  await detail.getByText('Contextual gloss', { exact: true }).waitFor();
-  await detail.getByText('Unverified', { exact: true }).waitFor();
-  await detail.getByRole('link', { name: 'Brenton LXX, Habakkuk 2:5' }).waitFor();
+  await page.locator('#v-2-5 .token').getByText('being arrogant', { exact: true }).tap();
+  await detail.getByText('Dictionary gloss', { exact: true }).waitFor();
+  await detail.getByText('present ptc middle/passive masculine nominative singular', { exact: true }).waitFor();
+  await detail.getByText('Reviewed for Swete', { exact: true }).waitFor();
   assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
   await detail.getByRole('button', { name: 'Close details' }).tap();
   await page.getByRole('tab', { name: 'Original', exact: true }).tap();
@@ -246,7 +261,7 @@ try {
   await prayer.waitFor();
   const habVerse = page.locator('#v-3-3');
   assert.equal(await habVerse.locator('.verse-num').textContent(), '3');
-  assert.match(await habVerse.locator(':scope > .grc').textContent(), /^ὁ θεὸς/u);
+  assert.match(await withoutLabel(habVerse.locator(':scope > .grc')), /^ὁ θεὸς/u);
   await habVerse.locator('.token').getByText(/^δι[άά]ψαλμα$/u).waitFor();
   await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
   const hebrewPrayer = page.locator('#v-3-1 .hbo').first();
@@ -275,9 +290,9 @@ try {
   const zephaniahGreek = page.locator('#ch-3 .verse-num');
   await zephaniahGreek.last().waitFor();
   assert.deepEqual(await zephaniahGreek.allTextContents(),
-    Array.from({ length: 20 }, (_, i) => String(i + 1)).filter(label => label !== '13'));
+    Array.from({ length: 20 }, (_, i) => String(i + 1)));
   assert.doesNotMatch(await page.locator('#v-3-12 > .grc').textContent(), /¹³/u);
-  await page.locator('#v-3-12 .token').getByText('κατάλοιποι', { exact: true }).waitFor();
+  await page.locator('#v-3-13 .token').getByText('κατάλοιποι', { exact: true }).waitFor();
   await page.getByRole('button', { name: 'Hebrew', exact: true }).tap();
   const nineveh = page.locator('#v-2-15 .hbo').first();
   await nineveh.waitFor();
@@ -312,13 +327,12 @@ try {
   console.log('PASS Baruch Swete reference, parsing, NT link, and Hebrew picker fallback');
   await checkBook('Psalms',/Μακάριος/u);
   await chooseBook('Genesis', 13);
-  const contextualVerb = page.locator('#v-13-2 .token').filter({ hasText: 'ἢν' });
-  await contextualVerb.getByText('was', { exact: true }).tap();
-  await detail.getByText('Unverified', { exact: true }).waitFor();
-  await detail.getByRole('link', { name: 'Open LXX, Genesis 13:2' }).waitFor();
-  assert.equal(await detail.getByRole('region', { name: 'Also in the Greek NT' }).count(), 0);
+  // Swete's print has ἢν; the corrected text gives the word its parsing and NT link.
+  await page.locator('#v-13-2 .token').filter({ hasText: 'ἦν' }).getByText('was', { exact: true }).tap();
+  await detail.getByText('imperfect indicative active 3rd singular', { exact: true }).waitFor();
+  await detail.getByRole('region', { name: 'Also in the Greek NT' }).getByText(/G1510 · 2,458 occurrences/u).waitFor();
   await detail.getByRole('button', { name: 'Close details' }).tap();
-  console.log('PASS Open LXX contextual gloss, attribution, and unverified parsing');
+  console.log('PASS corrected Genesis 13:2 verb has its parsing and NT link');
   await chooseBook('Jeremiah');
   await checkBook('Jeremiah',/Τὸ/u);
   await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
@@ -338,19 +352,23 @@ try {
   }
   const lexicon = await openLexicon();
   await lexicon.getByRole('searchbox', { name: 'Greek lemma' }).fill('αρχη');
-  await lexicon.getByText('ἀρχή · Shared', { exact: true }).tap();
-  await lexicon.getByRole('heading', { name: 'Greek NT · 55 occurrences' }).waitFor();
-  await lexicon.getByRole('heading', { name: /^Swete LXX · \d+ annotated occurrences$/u }).waitFor();
-  await lexicon.getByRole('button', { name: 'Baruch 3:26', exact: true }).waitFor();
-  await lexicon.getByRole('button', { name: 'Genesis 1:1', exact: true }).press('Enter');
+  await lexicon.getByRole('button', { name: /^G746 ἀρχή \(Both\)/u }).tap();
+  const entry = page.getByRole('dialog', { name: 'ἀρχή', exact: true });
+  await entry.getByRole('button', { name: 'Search all 55 in the New Testament' }).waitFor();
+  await entry.getByRole('button', { name: /^Search all \d+ in the Old Testament$/u }).waitFor();
+  await entry.getByRole('button', { name: 'Baruch 3:26', exact: true }).waitFor();
+  await entry.getByRole('button', { name: 'Genesis 1:1', exact: true }).press('Enter');
   await lexicon.waitFor({ state: 'hidden' });
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
   const separate = await openLexicon();
   await separate.getByRole('searchbox', { name: 'Greek lemma' }).fill('πᾶς');
-  await separate.getByText('πᾶς · LXX only', { exact: true }).first().tap();
-  await separate.getByText(/NT identity unresolved/u).first().waitFor();
-  await separate.getByLabel('Corpus').selectOption('nt');
-  await separate.getByText('πᾶς · NT only', { exact: true }).first().waitFor();
+  const shared = separate.getByRole('button', { name: /^G3956 πᾶς \(Both\)/u });
+  const lxxOnly = separate.getByRole('button', { name: /^πάσσαλος \(LXX\)/u });
+  await shared.waitFor();
+  await lxxOnly.waitFor();
+  await separate.getByLabel('Corpus').selectOption({ label: 'Both' });
+  await lxxOnly.waitFor({ state: 'hidden' });
+  await shared.waitFor();
   await page.locator('.sheet-backdrop').tap({ position: { x: 5, y: 5 } });
   await separate.waitFor({ state: 'hidden' });
   await chooseBook('Jeremiah');
@@ -377,7 +395,7 @@ try {
   await page.getByRole('heading', { name: 'Jonah 1', exact: true }).waitFor();
   await page.reload();
   await checkBook('Jonah', /Καὶ\s+ἐγένετο/u);
-  await command.getByText('to arise', { exact: true }).tap();
+  await command.getByText('arise', { exact: true }).tap();
   await detail.getByText('Jonah 1:2', { exact: true }).waitFor();
   await detail.getByRole('button', { name: 'Close details' }).tap();
   await chooseBook('Baruch');
@@ -391,10 +409,10 @@ try {
   assert.match(await page.locator('#ch-1 .verse').first().innerText(),/Τὸ/u);
   const offlineLexicon = await openLexicon();
   await offlineLexicon.getByRole('searchbox', { name: 'Greek lemma' }).fill('ἀρχή');
-  await offlineLexicon.getByText('ἀρχή · Shared', { exact: true }).tap();
-  await offlineLexicon.getByRole('button', { name: 'Genesis 1:1', exact: true }).tap();
+  await offlineLexicon.getByRole('button', { name: /^G746 ἀρχή \(Both\)/u }).tap();
+  await entry.getByRole('button', { name: 'Genesis 1:1', exact: true }).tap();
   await page.getByRole('heading', { name: 'Genesis 1', exact: true }).waitFor();
-  console.log('PASS combined lexicon Greek search, unresolved entries and cached Swete links offline');
+  console.log('PASS combined lexicon Greek search, corpus filter and cached Swete links offline');
   await page.reload();
   await page.locator('#v-1-22 .token').first().waitFor();
   await checkGenesisBrackets();
