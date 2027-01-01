@@ -18,6 +18,7 @@ interface RootsFile {
 
 let cache: Promise<RootsFile> | undefined;
 const families = new Map<'grc' | 'hbo', Promise<WordFamily[]>>();
+const words = new Map<'grc' | 'hbo', Promise<FamilyWord[]>>();
 
 function loadRoots(): Promise<RootsFile> {
   const base = import.meta.env.BASE_URL.replace(/\/$/u, '');
@@ -34,14 +35,15 @@ function loadRoots(): Promise<RootsFile> {
 export function clearRootsCache(): void {
   cache = undefined;
   families.clear();
+  words.clear();
 }
 
 const sum = (numbers: number[]) => numbers.reduce((total, n) => total + n, 0);
 
-async function greekFamilies(): Promise<WordFamily[]> {
-  const [roots, rows] = await Promise.all([loadRoots(), loadGreekHeadwords()]);
+async function greekWords(): Promise<FamilyWord[]> {
+  const rows = await loadGreekHeadwords();
   const works = new Set<string>(LXX_WORKS.map(({ work }) => work));
-  const words = rows.map((row): FamilyWord => ({
+  return rows.map((row): FamilyWord => ({
     key: row.id, language: 'grc', lemma: row.lemma, name: row.name, strongs: row.strongs, kind: row.kind,
     gloss: row.senses ? `(LXX) ${row.senses.lxx} (NT) ${row.senses.nt}` : row.gloss,
     counts: {
@@ -49,27 +51,44 @@ async function greekFamilies(): Promise<WordFamily[]> {
       gnt: sum(row.nt.flatMap(([, books]) => Object.values(books).map(([count]) => count))),
     },
   }));
-  return buildFamilies(words, roots.grc.map(([root, keys, close]) => ({ root, keys, close })));
 }
 
-async function hebrewFamilies(): Promise<WordFamily[]> {
-  const [roots, strongs, lexicon] = await Promise.all([loadRoots(), loadStrongs('hbo'), loadHebrewLexicon()]);
-  const aramaic = new Set(roots.hbo.flatMap(([, , numbers]) => numbers));
-  const words = strongs.filter(({ strong }) => lexicon[strong]).map(({ strong, lemma, gloss, kjv, translit }): FamilyWord => ({
-    key: strong, language: 'hbo', lemma, strongs: [`H${strong}`], translit, aramaic: aramaic.has(strong),
+async function hebrewWords(): Promise<FamilyWord[]> {
+  const [strongs, lexicon] = await Promise.all([loadStrongs('hbo'), loadHebrewLexicon()]);
+  return strongs.filter(({ strong }) => lexicon[strong]).map(({ strong, lemma, gloss, kjv, translit }): FamilyWord => ({
+    key: strong, language: 'hbo', lemma, strongs: [`H${strong}`], translit,
     gloss: pickStrongsDictionaryGloss({ gloss, kjv }) || gloss || kjv || '', also: kjv,
     // Strong's has no mark for a name other than its capital.
     name: /^\p{Lu}/u.test(gloss ?? ''),
     counts: { hbo: sum(Object.values(lexicon[strong]!).map(([count]) => count)) },
   }));
-  return buildFamilies(words, roots.hbo.map(([root, hebrew, others, close]) => ({ root, keys: [...hebrew, ...others], close })));
+}
+
+/** Every word of the dictionary that the texts use. */
+export function loadWords(language: 'grc' | 'hbo'): Promise<FamilyWord[]> {
+  const known = words.get(language);
+  if (known) return known;
+  const loading = (language === 'grc' ? greekWords() : hebrewWords()).catch((error: unknown) => {
+    words.delete(language);
+    throw error;
+  });
+  words.set(language, loading);
+  return loading;
+}
+
+async function groupWords(language: 'grc' | 'hbo'): Promise<WordFamily[]> {
+  const [roots, found] = await Promise.all([loadRoots(), loadWords(language)]);
+  if (language === 'grc') return buildFamilies(found, roots.grc.map(([root, keys, close]) => ({ root, keys, close })));
+  const aramaic = new Set(roots.hbo.flatMap(([, , numbers]) => numbers));
+  return buildFamilies(found.map((word) => ({ ...word, aramaic: aramaic.has(word.key) })),
+    roots.hbo.map(([root, hebrew, others, close]) => ({ root, keys: [...hebrew, ...others], close })));
 }
 
 /** Every word of the dictionary, those close in root and meaning together. */
 export function loadFamilies(language: 'grc' | 'hbo'): Promise<WordFamily[]> {
   const known = families.get(language);
   if (known) return known;
-  const loading = (language === 'grc' ? greekFamilies() : hebrewFamilies()).catch((error: unknown) => {
+  const loading = groupWords(language).catch((error: unknown) => {
     families.delete(language);
     throw error;
   });

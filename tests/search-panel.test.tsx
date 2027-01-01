@@ -3,6 +3,7 @@ import userEvent from '@testing-library/user-event';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { clearGreekLexiconCache } from '@/io/greekLexicon';
 import { clearHebrewLexiconCache } from '@/io/hebrewLexicon';
+import { clearRootsCache } from '@/io/roots';
 import { clearStrongsCache } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { SearchPanel } from '@/ui/SearchPanel';
@@ -42,6 +43,8 @@ const HEBREW_BOOKS = {
 };
 
 beforeEach(() => {
+  clearRootsCache();
+  useAppStore.setState({ wordFamilies: false });
   clearHebrewLexiconCache();
   clearGreekLexiconCache();
   clearStrongsCache();
@@ -55,6 +58,9 @@ beforeEach(() => {
     }
     if (url.pathname.endsWith('greek-lexicon-v1-lxx.json')) {
       return { ok: true, status: 200, json: async () => LXX_SHARD } as unknown as Response;
+    }
+    if (url.pathname.endsWith('roots-v1.json')) {
+      return { ok: true, status: 200, json: async () => ({ grc: [], hbo: [['שור', ['7791', '7792'], [], [[1], []]]] }) } as unknown as Response;
     }
     if (url.pathname.endsWith('hebrew-lexicon-v1.json')) {
       return { ok: true, status: 200, json: async () => HEBREW_BOOKS } as unknown as Response;
@@ -212,6 +218,53 @@ describe('SearchPanel modes and scopes', () => {
     expect(screen.getByRole('tab', { name: 'Hebrew (OT only)' })).toHaveAttribute('aria-selected', 'true');
     expect(screen.getByLabelText('Book to search')).toHaveValue('1');
     expect(await screen.findByText(/^\d+ results?/)).toBeInTheDocument();
+  });
+
+  it('asks which word a transliteration means, searches it, and keeps English as English', async () => {
+    useAppStore.setState({ testament: 'ot', edition: 'hebrew', bookNum: 1, chapter: 1 });
+    const user = userEvent.setup();
+    render(<SearchPanel />);
+    await user.type(screen.getByLabelText('Text'), 'shoor');
+    await user.click(screen.getByRole('button', { name: 'Search' }));
+    const asking = await screen.findByRole('dialog', { name: 'Did you mean' });
+    expect(within(asking).getByRole('list', { name: 'Closest match' })).toHaveTextContent('שׁוּר');
+    expect(within(asking).getByRole('list', { name: 'Other close matches' })).toHaveTextContent('שׁוּר');
+    expect(screen.queryByText(/^\d+ results?/)).not.toBeInTheDocument();
+
+    await user.click(within(within(asking).getByRole('list', { name: 'Closest match' })).getByRole('button'));
+    expect(screen.queryByRole('dialog', { name: 'Did you mean' })).not.toBeInTheDocument();
+    expect(await screen.findByText(/^\d+ results?/)).toBeInTheDocument();
+    expect(screen.getByText(/^Searching for/)).toHaveTextContent('שׁוּר');
+    expect(screen.getByLabelText('Text')).toHaveValue('shoor');
+
+    // The answer holds for the same text, and can be changed.
+    await user.click(screen.getByRole('button', { name: 'Search' }));
+    expect(screen.queryByRole('dialog', { name: 'Did you mean' })).not.toBeInTheDocument();
+    await user.click(await screen.findByRole('button', { name: 'Change' }));
+    await user.click(screen.getByRole('button', { name: 'Search “shoor” as typed' }));
+    expect(screen.queryByText(/^Searching for/)).not.toBeInTheDocument();
+
+    await user.clear(screen.getByLabelText('Text'));
+    await user.type(screen.getByLabelText('Text'), 'wall');
+    await user.click(await screen.findByRole('button', { name: 'Search' }));
+    expect(await screen.findByText(/^\d+ results?/)).toBeInTheDocument();
+    expect(screen.queryByRole('dialog', { name: 'Did you mean' })).not.toBeInTheDocument();
+  });
+
+  it('searches a whole word family by word, at once for its own letters', async () => {
+    useAppStore.setState({ testament: 'ot', edition: 'hebrew', bookNum: 1, chapter: 1 });
+    const user = userEvent.setup();
+    render(<SearchPanel />);
+    await user.click(screen.getByLabelText('Word families'));
+    await user.type(screen.getByLabelText('Text'), 'שור');
+    await user.click(screen.getByRole('button', { name: 'Search' }));
+    expect(await screen.findByText(/^\d+ results?/)).toBeInTheDocument();
+    expect(screen.getByText(/^Searching the word family of/)).toHaveTextContent('(2 words)');
+
+    await user.clear(screen.getByLabelText('Text'));
+    await user.type(screen.getByLabelText('Text'), 'shoor');
+    await user.click(screen.getByRole('button', { name: 'Search' }));
+    expect(await screen.findByRole('dialog', { name: 'Did you mean' })).toHaveTextContent('2 words · OT 5');
   });
 
   it('offers a choice where an English gloss stands for several words', async () => {

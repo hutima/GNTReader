@@ -4,6 +4,7 @@ import { loadStrongs, searchStrongs, type StrongsEntry } from '@/io/strongs';
 import { lxxLoansOf } from '@/io/lxxHebrewLoans';
 import { preloadLexicons } from '@/io/preloadLexicons';
 import { firstByLetter, initialGreekLetter, initialHebrewLetter } from '@/search/lexemes';
+import { withTransliterated } from '@/search/transliteration';
 import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
@@ -71,7 +72,9 @@ export function StrongsPanel() {
   );
 
   const results = useMemo(
-    () => (entries ? (browsing ? browseEntries : searchStrongs(entries, query)) : []),
+    () => (entries ? (browsing ? browseEntries : withTransliterated(searchStrongs(entries, query), entries, query, (e) => ({
+      lemma: e.lemma, translit: e.translit, name: /^\p{Lu}/u.test(e.gloss ?? ''), meaning: `${e.gloss ?? ''} ${e.kjv ?? ''}`,
+    }))) : []),
     [browseEntries, browsing, entries, query],
   );
 

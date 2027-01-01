@@ -1,5 +1,6 @@
 import type { GreekLexiconKind } from '@/io/greekLexicon';
 import { foldAccents, foldGreekSearch } from '@/domain/normalize';
+import { transliterated } from './transliteration';
 
 /** A dictionary word as the family view needs it. `key` is a `GreekHeadword.id` or a bare Hebrew Strong's number. */
 export interface FamilyWord {
@@ -40,6 +41,8 @@ export const familyUses = ({ words }: WordFamily) => words.reduce((total, word) 
 export function buildFamilies(words: readonly FamilyWord[], roots: readonly RootWords[]): WordFamily[] {
   const byKey = new Map(words.map((word) => [word.key, word]));
   const placed = new Set<string>();
+  /** An index may list the same words under two roots spelled alike. */
+  const seen = new Set<string>();
   const families = roots.flatMap(({ root, keys, close }, rootIndex) => {
     const all = keys.flatMap((key, i) => { const word = byKey.get(key); return word ? [{ word, i }] : []; })
       .sort((a, b) => Number(a.word.name) - Number(b.word.name) || totalUses(b.word) - totalUses(a.word));
@@ -50,6 +53,9 @@ export function buildFamilies(words: readonly FamilyWord[], roots: readonly Root
       rest = later.filter((item) => !near.includes(item));
       if (!near.length) continue;
       const family = [head!, ...near];
+      const same = family.map(({ word }) => word.key).sort().join();
+      if (seen.has(same)) continue;
+      seen.add(same);
       for (const { word } of family) placed.add(word.key);
       found.push({
         id: `${rootIndex}:${head!.word.key}`, root,
@@ -87,21 +93,31 @@ function rank(word: FamilyWord, query: string): number {
   return english && plain(word.gloss).includes(english) ? 1 : 0;
 }
 
+/** Whether `query` is this very word, by its letters or its Strong's number. */
+export const isWord = (word: FamilyWord, query: string) => rank(word, query.trim()) === 5;
+
+/** What the matcher of transliterations needs to know of a word. */
+export const soundingOf = (word: FamilyWord) => ({
+  lemma: word.lemma, translit: word.translit, uses: totalUses(word), name: word.name, meaning: `${word.gloss} ${word.name ? '' : word.also ?? ''}`,
+});
+
 /**
  * Finds a family by any of its words; the word itself, if that was asked for, then leads its family.
  * Whole words come before beginnings of words; among them counts how common the word asked for is, or how
- * much of the family has the meaning asked for.
+ * much of the family has the meaning asked for. A transliteration finds the nearest words first.
  */
 export function searchFamilies(families: readonly WordFamily[], query: string): WordFamily[] {
   const asked = query.trim();
   if (!asked) return [...families];
+  const near = transliterated([...new Map(families.flatMap(({ words }) => words).map((word) => [word.key, word])).values()], asked, soundingOf).map(({ key }) => key);
   return families.map((family) => {
-    const ranks = family.words.map((word) => rank(word, asked));
+    const sounding = near.find((key) => family.words.some((word) => word.key === key));
+    const ranks = family.words.map((word) => sounding ? word.key === sounding ? 5 : 0 : rank(word, asked));
     const found = Math.max(...ranks);
     const at = found === 5 ? ranks.indexOf(5) : 0;
     const share = ranks.reduce((sum, n) => sum + (n >= 4 ? 1 : n === 3 ? 0.5 : n === found ? 1 : 0), 0) / ranks.length;
     const asWord = family.words.reduce((sum, word, i) => sum + (ranks[i] === 5 ? totalUses(word) : 0), 0);
-    const order = (found >= 3 ? 100 : 0) + Math.max(asWord && Math.log(asWord + 2), share * Math.log(familyUses(family) + 2));
+    const order = sounding ? 200 - near.indexOf(sounding) : (found >= 3 ? 100 : 0) + Math.max(asWord && Math.log(asWord + 2), share * Math.log(familyUses(family) + 2));
     return { found, order, family: at ? { ...family, words: [family.words[at]!, ...family.words.filter((_, i) => i !== at)] } : family };
   })
     .filter(({ found }) => found > 0)

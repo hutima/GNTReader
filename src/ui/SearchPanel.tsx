@@ -4,7 +4,7 @@ import { booksOf } from '@/io/books';
 import { loadGreekHeadwords } from '@/io/greekHeadwords';
 import { loadGreekLexicon } from '@/io/greekLexicon';
 import { LXX_BOOKS, LXX_SOURCE } from '@/io/lxxBooks';
-import { loadStrongs } from '@/io/strongs';
+import { loadStrongs, strongsEntry } from '@/io/strongs';
 import { preloadLexicons } from '@/io/preloadLexicons';
 import {
   buildRawGreekLexemes,
@@ -25,10 +25,15 @@ import {
   type SearchQuery,
   type SearchResult,
 } from '@/search/morphology';
+import { loadFamilies, loadWords } from '@/io/roots';
+import { isWord, searchFamilies, soundingOf, type WordFamily } from '@/search/families';
+import { isLatinWord, transliterated, withTransliterated } from '@/search/transliteration';
 import { useAppStore } from '@/state/store';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
 import { FamilyList, FamilyToggle } from './FamilyList';
+import { DidYouMean } from './DidYouMean';
+import { queryFor } from './wordQuery';
 import { LexemeWindow, type Lexeme } from './LexemeWindow';
 import { displayGloss, morphChips } from './morph';
 import { useSheetDrag } from './useSheetDrag';
@@ -112,6 +117,13 @@ function Select({
   );
 }
 
+const MAX_CHOICES = 5;
+
+/** The words that a spelling in Latin letters stands for; none if it is English or the dictionary is missing. */
+const wordsFor = (language: SearchLang, spelling: string): Promise<WordFamily[]> => isLatinWord(spelling)
+  ? loadWords(language).then((words) => transliterated(words, spelling, soundingOf).map((word) => ({ id: word.key, words: [word], others: [] })), () => [])
+  : Promise.resolve([]);
+
 export function SearchPanel() {
   const testament = useAppStore((s) => s.testament);
   const edition = useAppStore((s) => s.edition);
@@ -150,6 +162,10 @@ export function SearchPanel() {
   const [progress, setProgress] = useState<SearchProgress | null>(null);
   const [running, setRunning] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
+  /** What the text may stand for, while the reader is asked; then what the search took it for. */
+  const [choices, setChoices] = useState<WordFamily[] | null>(null);
+  const [taken, setTaken] = useState<{ option: WordFamily; options: WordFamily[] } | null>(null);
+  const [familyError, setFamilyError] = useState(false);
   const resultScrollRef = useRef<HTMLDivElement | null>(null);
   /** Set while a search that a dictionary entry asked for has yet to show its results. */
   const revealResultsRef = useRef(false);
@@ -166,6 +182,8 @@ export function SearchPanel() {
   useEffect(() => {
     if (prefill && searchTarget) {
       setOpened(null);
+      setTaken(null);
+      setChoices(null);
       // From a dictionary entry: fill in the word and run it over one book or testament.
       const hebrew = searchTarget === 'all-hbo' || searchTarget.startsWith('hbo:');
       const whole: Record<string, ScopeMode> = { 'all-ot': 'all-ot', 'all-nt': 'all-nt', 'all-hbo': 'all-ot' };
@@ -199,6 +217,46 @@ export function SearchPanel() {
   }, [prefill, currentGreek, testament, edition, bookNum, consumeSearchPrefill]);
 
   useEffect(() => preloadLexicons(searchLang), [searchLang]);
+
+  // A word is taken for the text as it stands, in this language, alone or with its family.
+  useEffect(() => setTaken(null), [searchLang, families]);
+
+  /** Searches for a word of the dictionary or a family, with the other fields of the form as they stand. */
+  async function searchOption(option: WordFamily, options: WordFamily[]) {
+    setChoices(null);
+    setTaken({ option, options });
+    revealResultsRef.current = true;
+    await runQuery({ ...q, strong: undefined, ...await queryFor(option.words) }, scope);
+  }
+
+  function searchAsTyped() {
+    setChoices(null);
+    setTaken(null);
+    return runQuery(q, scope);
+  }
+
+  async function submit() {
+    setFamilyError(false);
+    if (taken) return searchOption(taken.option, taken.options);
+    const text = (q.text ?? '').trim();
+    const asked = text || (q.strong ?? '').trim();
+    if (q.lexemes || !asked) return searchAsTyped();
+    if (!families) {
+      // "In: gloss" keeps the text English.
+      const options = q.field === 'gloss' ? [] : await wordsFor(searchLang, text);
+      return options.length ? setChoices(options) : searchAsTyped();
+    }
+    let found: WordFamily[];
+    try {
+      found = searchFamilies(await loadFamilies(searchLang), asked);
+    } catch {
+      return setFamilyError(true);
+    }
+    const exact = /\p{Script=Latin}{2}/u.test(asked) ? [] : found.filter(({ words }) => words.some((word) => isWord(word, asked)));
+    if (exact.length === 1) return searchOption(exact[0]!, exact);
+    const options = (exact.length ? exact : found).slice(0, MAX_CHOICES);
+    return options.length ? setChoices(options) : searchAsTyped();
+  }
 
   useEffect(() => {
     if (mode !== 'lexeme') return;
@@ -245,12 +303,16 @@ export function SearchPanel() {
     if (!raw) return merged;
     const folded = greek ? foldGreekSearch(raw) : foldAccents(raw);
     const lower = raw.toLowerCase();
-    return merged.filter(
+    const found = merged.filter(
       (row) =>
         row.foldedLemma.includes(folded) ||
         row.foldedGloss.includes(lower) ||
         row.strongs.some((s) => s.toLowerCase().includes(lower)),
     );
+    return withTransliterated(found, merged, raw, (row) => ({
+      lemma: row.lemma, meaning: row.gloss, name: /^\p{Lu}/u.test(row.gloss),
+      translit: greek ? undefined : strongsEntry('hbo', row.strongs[0] ?? '')?.translit,
+    }));
   }, [scopedRawLexemes, lexemeOrder, searchLang, lexemeFilter, greek]);
 
   const filteredEnglishGlosses = useMemo(() => {
@@ -280,6 +342,7 @@ export function SearchPanel() {
   const patch = (p: Partial<SearchQuery>) => {
     if ('text' in p || 'strong' in p || 'field' in p) {
       setActiveGroupLabel(null);
+      setTaken(null);
       setQ((prev) => ({ ...prev, ...withoutGroup, ...p }));
     } else {
       setQ((prev) => ({ ...prev, ...p }));
@@ -605,7 +668,7 @@ export function SearchPanel() {
                 className="search-form"
                 onSubmit={(e) => {
                   e.preventDefault();
-                  void runQuery(q, scope);
+                  void submit();
                 }}
               >
                 <div className="field-row">
@@ -614,7 +677,7 @@ export function SearchPanel() {
                     <input
                       type="search"
                       value={q.text ?? ''}
-                      placeholder={greek ? 'λογος, λέγω, word…' : 'ברא, אלהים, God…'}
+                      placeholder={greek ? 'λογος, logos, word…' : 'חסד, hesed, mercy…'}
                       onChange={(e) => patch({ text: e.target.value })}
                     />
                   </label>
@@ -669,6 +732,7 @@ export function SearchPanel() {
                       <span>Strong’s words only</span>
                     </label>
                   )}
+                  <FamilyToggle />
                   <div className="grow" />
                   {running ? (
                     <button type="button" className="button" onClick={() => abortRef.current?.abort()}>
@@ -694,6 +758,19 @@ export function SearchPanel() {
                   </button>{' '}
                   to speed up search.
                 </p>
+              )}
+
+              {familyError && <p className="notice" role="alert">Word families are unavailable. Untick “Word families” to search for the text alone.</p>}
+
+              {taken && (
+                <div className="notice" role="status">
+                  Searching {taken.option.words.length > 1 ? 'the word family of' : 'for'}{' '}
+                  <strong className={searchLang}>{taken.option.words[0]!.lemma}</strong>
+                  {taken.option.words.length > 1 && ` (${taken.option.words.length} words)`}{' '}
+                  {taken.options.length > 1 && (
+                    <button type="button" className="link-btn" disabled={running} onClick={() => setChoices(taken.options)}>Change</button>
+                  )}
+                </div>
               )}
 
               {activeGroupLabel && (
@@ -812,6 +889,8 @@ export function SearchPanel() {
             </div>
           )}
         </div>
+        {choices && <DidYouMean asked={(q.text || q.strong || '').trim()} options={choices} onClose={() => setChoices(null)}
+          onPick={(option) => void searchOption(option, choices)} onAsTyped={() => void searchAsTyped()} />}
         {opened && <LexemeWindow {...opened} onClose={() => setOpened(null)} onOpenStrong={openStrongs} />}
       </section>
     </div>

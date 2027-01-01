@@ -1526,6 +1526,16 @@ button.hit:active {
 .entry-all {
   min-height: var(--touch);
 }
+.hit-list.near-first,
+.near-first .hit {
+  margin-top: 0;
+  border-top: 0;
+}
+.near-title {
+  margin: 1rem 0 0.25rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
 .family-words {
   margin: 0;
   padding: 0;

@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Transliterations in every word search: `hesed`, `chesed` or `khesed` finds חֶסֶד, `psyche` or `psuche` ψυχή. Search by word asks "Did you mean…" with the closest words, unless the text is an English meaning.
+- "Word families" in Search by word: finds a word and the words of its family together, with the other fields and the scope as set.
 - Word families: tick the box above any word list to see it by family, the words of one root that are close in meaning, Greek and Hebrew (with Aramaic). A family lists its words with their counts; each opens its own window, and the ticked ones can be searched together. The search finds a family by any of its words, with or without accents, in Latin letters, by Strong's number or in English.
 - A word's window opened from "By lexeme" closes when its search starts.
 - The same window now opens from every word list: the Strong's lexicon (Greek and Hebrew) and "By lexeme" in the search, which used to start a search at once. Hebrew words list their uses by book too. An English gloss that stands for several words asks which one.

@@ -3,6 +3,7 @@ import type { ReactNode } from 'react';
 import { kindLabels, loadGreekHeadwords, type GreekHeadword } from '@/io/greekHeadwords';
 import { searchGreekLexicon, type GreekLexiconKind } from '@/io/greekLexicon';
 import { firstByLetter, initialGreekLetter } from '@/search/lexemes';
+import { withTransliterated } from '@/search/transliteration';
 import { AlphaRail } from './AlphaRail';
 import { ChunkedList } from './ChunkedList';
 import { FamilyList, FamilyToggle } from './FamilyList';
@@ -36,8 +37,11 @@ export function GreekLexicon({ lexiconSwitch, initialQuery = '', onOpenStrong }:
 
   // Deferred so typing stays responsive while the long list re-renders.
   const shownQuery = useDeferredValue(query);
-  const results = useMemo(() => entries
-    ? searchGreekLexicon(entries, shownQuery, kind).filter(entry => !namesHidden || !entry.name) : [],
+  const results = useMemo(() => {
+    const shown = (entries ?? []).filter(entry => !namesHidden || !entry.name);
+    return withTransliterated(searchGreekLexicon(shown, shownQuery, kind), shown.filter(entry => kind === 'all' || entry.kind === kind), shownQuery,
+      entry => ({ lemma: entry.lemma, name: entry.name, meaning: entry.gloss }));
+  },
   [entries, shownQuery, kind, namesHidden]);
   const browsing = shownQuery.trim().length === 0;
   const { letters, firsts } = useMemo(

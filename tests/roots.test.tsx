@@ -104,6 +104,8 @@ describe('word families', () => {
     expect(searchFamilies(hebrewWords, 'king')[0]!.words[0]!.key).toBe('4428');
     expect(leads('shalom')).toContain('7965');
     expect(leads('chesed')).toContain('2617');
+    const sets = hebrewWords.map(({ words }) => words.map(({ key }) => key).sort().join());
+    expect(new Set(sets).size).toBe(sets.length);
     expect(searchFamilies(greek, 'love').slice(0, 2).map(({ words }) => words[0]!.lemma).sort()).toEqual(['φιλέω', 'ἀγαπάω'].sort());
     for (const query of ['מלך', 'H4428', 'melek']) expect(searchFamilies(hebrewWords, query)[0]!.words.map(({ key }) => key), query).toEqual(expect.arrayContaining(['4428', '4427', '4430']));
   });
