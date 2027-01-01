@@ -1,4 +1,80 @@
 work	ref	verdict	english	confidence	reason
+022	1:1	keep		high	
+022	1:2	keep		medium	The wording about sunset gives a westward direction despite the awkward phrasing.
+022	1:3	keep		high	
+022	1:4	keep		medium	The choice of the city is implicit in the phrase about all the tribes.
+022	1:5	keep		high	
+022	1:6	fix	But I{1}|went{3}|all alone,{2}|many times,{4}|to{5}|Jerusalem{6}|at{7}|the feasts,{8,9}|as{10}|it is written{11}|for{12}|all{13}|Israel{14}|in{15}|an everlasting ordinance.{16,17}|I would hurry off{34}|to{35}|Jerusalem,{36}|taking with me{33}|the firstfruits{18,19}|and{20}|the first of the harvest{21,22}|and{23}|the tithes{24,25}|of the cattle{26,27}|and{28}|the first shearings{29,30}|of the sheep.{31,32}	medium	The phrase “firstborn produce” confuses agricultural produce with offspring.
+022	1:7	keep		high	
+022	1:8	keep		high	
+022	1:9	keep		high	
+022	1:10	fix	After{1}|being taken captive{2,3}|to{4}|the Assyrians,{5}|and{6}|when{7}|I was taken prisoner,{8}|I was traveling{11}|to{9}|Nineveh;{10}|and{12}|all{13}|my brothers{14,15,16}|and{17}|those{18}|of{19}|my kindred{20,21,22}|ate{23}|of{24}|the bread{25,26}|of the Gentiles.{27,28}	medium	The journey to Nineveh describes the deportation rather than a travel habit.
+022	1:11	keep		high	
+022	1:12	keep		high	
+022	1:13	keep		high	
+022	1:14	keep		medium	The second dative name leaves the exact family relationship uncertain.
+022	1:15	keep		high	
+022	1:16	keep		high	
+022	1:17	keep		high	
+022	1:18	keep		high	
+022	1:19	fix	And{1}|one{3,4}|of those{5}|from{6}|Nineveh{7,8}|went{2}|and{9}|informed{10}|the king{11,12}|about{13}|me,{14}|that{15}|I{16}|was burying{17}|them,{18}|and{19}|I went into hiding.{20}|And{21}|when{22}|I learned{23}|that{24}|the king{28,29}|knew{25}|about{26}|me,{27}|and{30}|that{31}|I was being sought{32}|to be put to death,{33,34}|I was afraid{35}|and{36}|ran away.{37}	high	The word “from” translates ἐκ at position 6.
+022	1:20	fix	And{1}|everything{3}|that{4}|I had{5,6}|was seized,{2}|and{7}|nothing{8,11}|was left{9}|to me{10}|that{12}|was not{13}|taken{14}|into{15}|the royal treasury,{16,17}|except{18}|Anna{19}|my wife{20,21,22}|and{23}|Tobias{24}|my son.{25,26,27}	high	The relative pronoun and both negatives were linked to the wrong phrases.
+022	1:21	keep		high	
+022	1:22	fix	Then{1}|Ahikar{3}|made a request{2}|on{4}|my behalf,{5}|and{6}|I came down{7}|to{8}|Nineveh.{9,10}|For{12}|Ahikar{11}|was{13}|the chief cupbearer,{14,15}|and{16}|keeper{17}|of the signet,{18,19}|and{20}|administrator{21}|and{22}|treasurer{23}|under{24}|Sennacherib{25}|king of the Assyrians,{26,27}|and{28}|Esarhaddon{31}|appointed{29}|him{30}|a second time.{32,33}|And{35}|he was{34}|my nephew{36,37}|and{38}|one of{39}|my kindred.{40,41,42}	medium	The phrase ἐκ δευτέρας indicates renewed appointment under a new king.
+022	2:1	keep		high	
+022	2:2	keep		high	
+022	2:3	keep		high	
+022	2:4	keep		high	
+022	2:5	keep		high	
+022	2:6	keep		high	
+022	2:7	keep		high	
+022	2:8	unsure		low	SCAN? The neighbors’ speech suggests ἐπεζητήθη where the printed ἐπεζητήθην means “I was sought.”
+022	2:9	fix	And{1}|that same night{2,3,4}|I washed{5}|and{6}|went{7}|into{8}|my courtyard{9,10,11}|and{12}|slept{13}|beside{14}|the wall{15,16}|of the courtyard,{17,18}|with{19}|my face{20,21,22}|uncovered{23}|because of{24}|the heat.{25,26}	high	The English “with” introduces the accompanying circumstance marked by καί.
+022	2:10	keep		high	
+022	2:11	keep		high	
+022	2:12	keep		high	
+022	2:13	fix	And{1}|when{2}|it came in{3}|to{4}|me,{5}|the kid{6,7}|began{8}|to bleat,{9}|and{10}|I called{11}|her{12}|and{13}|said,{14}|“Where did this young goat come from?{15,16,17,18}|Could it be{19}|that it is{21}|stolen?{20}|Return{22}|it{23}|to its owners,{24,25,26}|for{28}|we{31}|have{30}|no{27}|right{29}|to eat{32}|anything{33}|stolen.”{34}	high	The source question and the command to return the goat split their verbs across unrelated Greek words.
+022	2:14	keep		high	
+022	3:1	keep		high	
+022	3:2	keep		high	
+022	3:3	fix	And{1}|now,{2}|Lord,{4}|you{3}|remember{5}|me{6}|and{7}|look upon me,{8}|and{9}|do not{10}|punish{12}|me{11}|for my sins{13,14,15}|and{16}|for{17}|my errors of ignorance{18,19,20}|and{21}|those of my fathers.{22,23,24}|I sinned{25}|before{26}|you,{27}	medium	The following first-person παρήκουσα favors reading ἥμαρτον as “I sinned.”
+022	3:4	fix	and{1}|I disobeyed{2}|your commandments,{3,4,5}|and{6}|you gave{7}|us{8}|over{9}|to plunder{10}|and{11}|captivity{12}|and{13}|death,{14}|and{15}|to be{16}|a proverb{17}|and{18}|a byword{19}|and{20}|a reproach{21}|among{22}|all{23}|the nations{24,25}|among{26}|which{27}|you have scattered{29}|us.{28}	high	The first-person singular παρήκουσα identifies Tobit as the one who disobeyed.
+022	3:5	keep		high	
+022	3:6	keep		medium	The final negative follows μή despite the awkward contrast with the earlier plea.
+022	3:7	keep		high	
+022	3:8	keep		high	
+022	3:9	keep		high	
+022	3:10	fix	On{1}|that day{2,3,4}|she was grieved{5}|in{6}|soul{7,8}|and{9}|wept,{10}|and{11}|going up{12}|to{13}|her father’s{16,17,18}|upper room,{14,15}|she wished{19}|to hang herself.{20}|But{21}|she thought it over{23}|again{22}|and{24}|said,{25}|“May it never happen{26,27}|that they reproach{28}|my father{29,30,31}|and{32}|say{33}|to him,{34}|‘You had{36,37}|one{35}|beloved{39}|daughter,{38}|and{40}|she{41}|hanged herself{42}|because of{43}|her troubles.’{44,45}|And{46}|I would bring down{47}|my father’s{50,51,52}|old age{48,49}|to{55}|Hades{56}|with{53}|sorrow.{54}|It is{59}|better{57}|for me{58}|not{60}|to hang myself,{61}|but{62}|to pray{63}|to the Lord{64,65}|that{66}|I may die{67}|and{68}|no longer{69}|hear{71}|reproaches{70}|in{72}|my life.”{73,74,75}	high	The downward motion belongs to κατάξω and εἰς marks the destination.
+022	3:11	keep		high	
+022	3:12	keep		high	
+022	3:13	keep		high	
+022	3:14	keep		high	
+022	3:15	keep		high	
+022	3:16	keep		high	
+022	3:17	keep		medium	The English omits the redundant pronoun after identifying Sarah by name.
+022	4:1	keep		high	
+022	4:2	keep		high	
+022	4:3	keep		high	
+022	4:4	fix	Remember{1}|her,{2}|child,{3}|because{4}|she has seen{7}|many{6}|dangers{5}|for{8}|you{9}|while you were in{10}|her womb.{11,12,13}|And{14}|when{15}|she dies,{16}|bury{17}|her{18}|beside{19}|me{20}|in{21}|one{22}|grave.{23}	high	The genitive αὐτῆς is the object of the command to remember.
+022	4:5	keep		high	
+022	4:6	keep		high	
+022	4:19	keep		high	
+022	4:20	keep		medium	The name Argi follows the printed Ἄργοις despite the different place name in verse 1.
+022	4:21	keep		high	
+022	5:1	keep		high	
+022	5:2	keep		high	
+022	5:3	fix	Then{1}|Tobit{3}|answered{2}|and said{4}|to Tobias{5}|his son,{6,7,8}|“He gave{11}|me{12}|his signed note,{9,10}|and{13}|I gave{15}|him{16}|a signed note,{14}|and{17}|I divided it{18}|into{19}|two,{20}|and{21}|each of us{23}|took{22}|one,{24}|and{25}|I placed it{26}|with{27}|the money.{28,29}|And{30}|now,{31}|look,{32}|it is twenty years{33,34}|since{35,36}|I{41}|deposited{37}|this money.{38,39,40}|And{42}|now,{43}|child,{44}|seek out{45}|for yourself{46}|a trustworthy{48}|man{47}|who{49}|will go{50}|with{51}|you,{52}|and{53}|we will pay{54}|him{55}|a wage{56}|until{57,58}|you return;{59}|and{60}|get{61}|this money{64,65,66}|from{62}|him.”{63}	high	The verb “took” translates ἐλάβομεν and “each” translates ἑκάτερος.
+022	5:4	keep		high	
+022	5:5	keep		high	
+022	5:6	fix	And{1}|he said{2}|to him,{3}|“Yes,{4}|I{6}|have been{7}|there{8}|many times,{5}|and{9}|I am acquainted with{10}|and{11}|know{12}|all{15}|the roads.{13,14}|I have traveled{17}|to{18}|Media{19}|quite often{16}|and{20}|lodged{21}|with{22}|Gabael{23}|our brother,{24,25,26}|who{27}|lives{28}|in{29}|Ecbatana{30}|of Media.{31,32}|And{33}|it is{34}|a journey{35}|of two{37}|set{38}|days{36}|from{39}|Ecbatana{40}|to{41}|Garras,{42}|for{44}|it lies{43}|in{45}|the hill country,{46,47}|and Ecbatana{48}|in{49}|the middle of{50}|the plain.”{51,52}	medium	The two locations distinguish Garras in the hills from Ecbatana on the plain.
+022	5:7	keep		high	
+022	5:8	keep		high	
+022	5:9	unsure		low	SCAN? The context suggests ἐπιγνῶ where the printed ἐπιγνῷ means “he may learn.”
+022	5:10	keep		high	
+022	5:11	keep		high	
+022	5:12	keep		high	
+022	5:13	keep		high	
+022	5:14	keep		high	
 035	1:1	keep		high	
 035	1:2	keep		high	
 035	1:3	keep		high	
