@@ -612,6 +612,11 @@ button {
   max-height: 45vh;
   max-height: 45svh;
 }
+/* Swiped up (useSheetDrag.ts); the top bar stays in view above it. */
+.detail.sheet.expanded {
+  max-height: 88vh;
+  max-height: calc(100svh - env(safe-area-inset-top) - 4rem);
+}
 .detail-backdrop {
   background: transparent;
   pointer-events: none;
@@ -619,7 +624,7 @@ button {
 .detail-backdrop .detail.sheet {
   pointer-events: auto;
 }
-/* A sheet's whole top strip drags it down (useSheetDrag.ts): the grabber and
+/* A sheet's whole top strip drags it (useSheetDrag.ts): the grabber and
    the header below it. The strip never scrolls, so the browser must not pan it. */
 .grabber,
 .search-frozen,

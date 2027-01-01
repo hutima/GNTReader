@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- On phones, swipe up on the top of the word details to open them to nearly the full screen. Swipe down once for the normal height, and again, or in one long swipe, to close.
 - The word details have a link that opens the word's sentence as a diagram in Scripture Diagrammer, for Greek, Hebrew and the Septuagint.
 - The word details of a pronoun in the Greek New Testament say whom or what it refers to, with the verse where that word stands: αὐτῷ in Matthew 19:3 refers to Ἰησοῦς "Jesus" in 19:1. This covers αὐτός, ἐγώ, σύ, οὗτος, ὅς and the like, and possessives such as ἐμός, wherever the source (MACULA) links them; the links are its editors' reading. Books are read again from their stored files.
 - An ⓘ button beside the search opens a guide to the highlight colors: what each one means, with an example from Ephesians 1:13, and how to find the main verb in Greek.

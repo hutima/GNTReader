@@ -53,7 +53,14 @@ export function DetailPanel() {
   const markKnown = useAppStore((s) => s.markKnown);
   const unmarkKnown = useAppStore((s) => s.unmarkKnown);
   const mobile = useIsMobile();
-  const { sheetProps } = useSheetDrag(hideDetail);
+  // Swiped up to its full height, for this word only: the next one starts low, in view of the text.
+  const [expandedFor, setExpandedFor] = useState<string | null>(null);
+  const expanded = Boolean(token) && expandedFor === token?.id;
+  const open = Boolean(token) && !hidden;
+  useEffect(() => {
+    if (!open) setExpandedFor(null);
+  }, [open]);
+  const { sheetProps } = useSheetDrag(hideDetail, { expanded, setExpanded: (full) => setExpandedFor(full && token ? token.id : null) });
   const [entry, setEntry] = useState<StrongsEntry | null>(null);
   const [definition, setDefinition] = useState<SupplementalDefinition | null>(null);
   const [activeChip, setActiveChip] = useState<string | null>(null);
@@ -430,7 +437,7 @@ export function DetailPanel() {
     // the detail is open. Closing is via the ✕, the grabber, or tapping a new
     // word — a scroll never closes it.
     <div className="sheet-backdrop detail-backdrop">
-      <section className="detail sheet" role="dialog" aria-label="Word details" {...sheetProps}>
+      <section className={expanded ? 'detail sheet expanded' : 'detail sheet'} role="dialog" aria-label="Word details" {...sheetProps}>
         <div className="detail-top">
           <div className="grabber" />
           {head}

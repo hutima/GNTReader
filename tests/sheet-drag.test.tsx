@@ -76,6 +76,34 @@ describe('useSheetDrag', () => {
     expect(onDismiss).not.toHaveBeenCalled();
   });
 
+  it('opens to the full height on a drag up, and comes back before it closes', () => {
+    const onDismiss = vi.fn();
+    const setExpanded = vi.fn();
+    const Tall = ({ expanded }: { expanded: boolean }) => {
+      const { sheetProps } = useSheetDrag(onDismiss, { expanded, setExpanded });
+      return <section data-testid="sheet" {...sheetProps}><div className="grabber" data-testid="grabber" /></section>;
+    };
+    const { rerender } = render(<Tall expanded={false} />);
+    const size = (clientHeight: number, scrollHeight: number) => Object.entries({ clientHeight, scrollHeight })
+      .forEach(([key, value]) => Object.defineProperty(screen.getByTestId('sheet'), key, { value, configurable: true }));
+    const g = screen.getByTestId('grabber');
+    size(300, 300);
+    drag(g, { clientY: -200 });
+    expect(setExpanded).not.toHaveBeenCalled(); // all of it shows already
+    size(300, 900);
+    drag(g, { clientY: -20 });
+    expect(setExpanded).not.toHaveBeenCalled();
+    drag(g, { clientY: -200 });
+    expect(setExpanded).toHaveBeenLastCalledWith(true);
+    rerender(<Tall expanded />);
+    size(700, 900);
+    drag(g, { clientY: 200 });
+    expect(setExpanded).toHaveBeenLastCalledWith(false);
+    expect(onDismiss).not.toHaveBeenCalled();
+    drag(g, { clientY: 400 });
+    expect(onDismiss).toHaveBeenCalledTimes(1);
+  });
+
   const drag = (el: Element, to: { clientX?: number; clientY: number }) => {
     fireEvent.pointerDown(el, { clientX: 0, clientY: 0, pointerId: 1, isPrimary: true });
     fireEvent.pointerMove(window, { clientX: 0, ...to, pointerId: 1 });
