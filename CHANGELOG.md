@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Participles and infinitives in the tapped word's clause are underlined too, over their role color: with ὅς tapped in Hebrews 1:3, ὢν has its solid line.
 - Variant notes of Mark 1:1, 1:40 and Hebrews 9:19: the Byzantine text adds its words too; the notes read as if it had them in place of the word printed here.
 - Tapping a pronoun in the Greek New Testament puts a blue outline around the word it refers to, whatever the pronoun's role: ὃν in Hebrews 1:2 outlines υἱῷ. It follows the "Syntax highlight" setting, and the highlight guide (ⓘ) explains it.
 - On phones, swipe up on the top of the word details to open them to nearly the full screen. Swipe down once for the normal height, and again, or in one long swipe, to close.

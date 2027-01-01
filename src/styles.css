@@ -559,10 +559,10 @@ button {
   pointer-events: none;
 }
 .token:active {
-  background: var(--accent-soft);
+  background-color: var(--accent-soft);
 }
 .token.selected {
-  background: var(--accent-soft);
+  background-color: var(--accent-soft);
   box-shadow: 0 0 0 1.5px var(--accent);
 }
 .token-gloss {
@@ -1419,10 +1419,17 @@ button.hit:active {
 }
 /* The other verb forms, in the same color but underlined, so that the finite ones stand out. */
 .participle-verb {
-  background: linear-gradient(var(--verb-line), var(--verb-line)) bottom / 100% 0.16em no-repeat;
+  background-image: linear-gradient(var(--verb-line), var(--verb-line));
 }
 .infinitive-verb {
-  background: repeating-linear-gradient(90deg, var(--verb-line) 0 0.28em, transparent 0.28em 0.46em) bottom / 100% 0.16em no-repeat;
+  background-image: repeating-linear-gradient(90deg, var(--verb-line) 0 0.28em, transparent 0.28em 0.46em);
+}
+/* Image only, never the `background` shorthand here or on `.selected`: the line goes over any fill. */
+.participle-verb,
+.infinitive-verb {
+  background-position: bottom;
+  background-size: 100% 0.16em;
+  background-repeat: no-repeat;
 }
 .clause.current {
   --bracket: var(--fg);
@@ -1500,7 +1507,7 @@ button.hit:active {
   padding: 0 0.08em;
 }
 .guide-tapped {
-  background: var(--accent-soft);
+  background-color: var(--accent-soft);
   box-shadow: 0 0 0 1.5px var(--accent);
 }
 .clause-order {
