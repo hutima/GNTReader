@@ -1,0 +1,84 @@
+work	ref	verdict	english	confidence	reason
+035	1:1	keep		high	
+035	1:2	keep		high	
+035	1:3	keep		high	
+035	1:4	keep		high	
+035	1:5	fix	They were exalted{1}|to{2}|the stars;{3,4}|they said{5}|they would never fall.{6,7,8}	high	The third-person verb πέσωσιν fits indirect speech.
+035	1:6	keep		high	
+035	1:7	keep		high	
+035	1:8	keep		high	
+035	2:1	keep		high	
+035	2:2	keep		high	
+035	2:3	keep		high	
+035	2:4	fix	Because of{1}|these things{2}|he said,{3}|“Cast{4}|them{5}|far{6}|from{7}|me.”{8}|He did not{9}|give success{10}|to them.{11}|The beauty{12,13}|of his glory{14,15,16}	medium	The switch from me to he signals a return to narration.
+035	2:5	keep		high	
+035	2:6	keep		high	
+035	2:7	keep		high	
+035	2:8	keep		high	
+035	2:9	keep		high	
+035	2:10	keep		high	
+035	2:11	keep		high	
+035	2:12	fix	And{1}|the earth{3,4}|will know{2}|all{8}|your{7}|righteous{9,10}|judgments,{5,6}|O God.{11,12}	high	The possessive σου belongs with “your.”
+035	2:13	keep		medium	The phrase ἀντὶ πορνῶν may indicate either recompense or substitution.
+035	2:14	keep		high	
+035	2:15	keep		medium	The sexual sense of ἀναμίξεως is plausible in context.
+035	2:16	keep		high	
+035	2:17	keep		high	
+035	2:18	keep		high	
+035	2:19	keep		high	
+035	2:20	fix	For{2}|the nations{3}|reviled{1}|Jerusalem,{4}|trampling her down;{5,6}|he pulled down{7}|her beauty{8,9,10}|from{11}|the throne{12}|of glory.{13}	medium	The active verb κατέσπασεν supplies a singular actor.
+035	2:21	keep		high	
+035	2:22	keep		high	
+035	2:23	keep		high	
+035	2:24	fix	And{1}|I{2}|saw,{3}|and{4}|I entreated{5}|the face{6,7}|of the Lord{8}|and{9}|said,{10}|“Let it be enough,{11}|Lord,{12}|that{13}|your hands{15,16}|have been so heavy{14}|upon{17}|Israel{18}|in{19}|bringing the nations upon them.{20,21}	high	The noun χεῖράς is plural.
+035	2:25	keep		high	
+035	2:26	fix	and{1}|they will be wiped out{2}|unless{3,4}|you,{5}|Lord,{6}|rebuke{7}|them{8}|in{9}|your wrath.{10,11}	high	The future passive συντελεσθήσονται describes what will happen to the victims.
+035	2:27	keep		high	
+035	2:28	keep		high	
+035	2:29	fix	to speak{1,2}|of the arrogance{3,4}|of the dragon{5,6}|with{7}|contempt.”{8}	medium	The infinitive εἰπεῖν denotes speaking.
+035	2:30	fix	And{1}|I did not{2}|wait long{3}|before{4}|God{7,8}|showed{5}|me{6}|his humiliation:{9,10,11}|he lay pierced{12}|on{13}|the mountains{14,15}|of Egypt,{16}|despised{19}|more than{17}|the least{18}|on{20}|land{21}|and{22}|sea;{23}	medium	The noun ὕβριν describes the humiliation suffered by the pierced man.
+035	2:31	keep		high	
+035	2:32	keep		medium	God is a plausible implied subject of the first verb.
+035	2:33	keep		high	
+035	2:34	keep		high	
+035	2:35	keep		high	
+035	2:36	keep		high	
+035	2:37	keep		high	
+035	2:38	keep		high	
+035	2:39	keep		high	
+035	2:40	keep		high	
+035	2:41	keep		high	
+035	3:1	keep		high	
+035	3:2	keep		high	
+035	3:3	keep		medium	The noun δικαιώσει can stand parallel to ἐξομολογήσει here.
+035	3:4	keep		high	
+035	3:5	keep		high	
+035	3:6	fix	he watches{1}|for the place from which{2}|salvation{4}|will come{3}|to him.{5}	high	The word ὅθεν conveys both place and direction.
+035	3:7	keep		high	
+035	3:8	keep		high	
+035	3:9	fix	He made atonement{1}|for{2}|sins of ignorance{3}|by{4}|fasting{5}|and{6}|will humble{7}|his soul,{8,9}	medium	The accusative ψυχὴν favors reading ταπεινώσει as a future verb following an aorist.
+035	3:10	keep		high	
+035	3:11	fix	The sinner{2}|stumbled{1}|and{3}|curses{4}|his life,{5,6}|the day{7,8}|of his birth,{9,10}|and{11}|his mother’s{13}|birth pangs.{12}	medium	The aorist προσέκοψεν parallels the earlier stumble in verse 5.
+035	3:12	fix	He added{1}|sins{2}|upon{3}|sins{4}|to his life;{5,6,7}	medium	The verb προσέθηκεν recounts an action in the aorist.
+035	3:13	fix	he fell—{1}|for{2}|grievous{3}|is his fall—{4,5,6}|and{7}|will not{8}|rise again.{9}|The destruction{10,11}|of the sinner{12,13}|is forever,{14,15,16}	medium	The aorist ἔπεσεν parallels the fall in verse 5.
+035	3:14	keep		high	
+035	3:15	keep		high	
+035	3:16	keep		high	
+035	4:1	fix	Why{1,2}|do you{3}|sit,{5}|you profane man,{4}|in{6}|a holy{8}|council,{7}|when{9}|your heart{10,11,12}|has withdrawn{14}|far{13}|from{15}|the Lord,{16,17}|provoking{20}|the God{21,22}|of Israel{23}|with{18}|lawless acts?{19}	high	The adjective ὁσίῳ describes the council itself.
+035	4:2	keep		medium	Outward display is a possible sense of σημειώσει in this portrait.
+035	4:3	keep		medium	The adjective ἁμαρτωλῶν can refer to sinful acts here.
+035	4:4	keep		high	
+035	4:5	keep		high	
+035	4:6	keep		high	
+035	4:7	fix	May God{2,3}|remove{1}|those who{4}|live{7}|in{5}|hypocrisy{6}|among{8}|the devout;{9}|may he end his life{16,17,18}|with{10}|decay{11}|of his flesh{12,13}|and{14}|poverty.{15}	medium	The second object needs the governing verb repeated in English.
+035	4:8	fix	May God{2,3}|expose{1}|the deeds{4,5}|of people{6}|who seek human approval;{7}|may his deeds{12,13,14}|be met with{8}|ridicule{9}|and{10}|scorn,{11}	medium	The change to singular leaves the second clause unclear without an implied verb.
+035	4:9	keep		high	
+035	4:10	keep		high	
+035	4:11	fix	And{1}|their eyes{2,3,4}|are on{5}|the house{6}|of a man{7}|who lives in{8}|stability,{9}|like{10}|a serpent,{11}|to break down{12}|one another’s{14}|wisdom{13}|with{15}|the words{16}|of lawless people.{17}	high	The genitive παρανόμων identifies whose words they are.
+035	4:12	fix	His words{1,2,3}|are deceptions{4}|meant to fulfill{5,6}|the desire{7}|of unjust people.{8}	high	The plural ἀδίκων identifies those who have the desire.
+035	4:13	keep		high	
+035	4:14	keep		high	
+035	4:15	keep		high	
+035	4:16	keep		high	
+035	4:17	keep		high	
+035	4:18	fix	May sleep{2}|be taken away{1}|from{3}|his temples{4,5}|at{6}|night;{7}|may they fall away{8}|from{9}|every{10}|work{11}|of his hands.{12,13}	low	The optative ἀποπέσοιεν is plural but its subject is unclear.
