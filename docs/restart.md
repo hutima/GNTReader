@@ -1,6 +1,6 @@
 # restart.md — project state and reference
 
-Last updated 2027-01-01. **The planned work is finished and live. Nothing is open.** Start new work only when the user asks for it. One wish is kept for a future run: see “For later”.
+Last updated 2027-01-01. **Two pieces of work are open, in this order: the dictionary, then the removal of Wong's text.** See “Open work”. Start anything else only when the user asks for it.
 The full work log, with the finished plans and prompts, is in git: `git show 16162c0:docs/restart.md`.
 
 ## What this project is
@@ -16,9 +16,28 @@ Decisions: `docs/adr/0001-day-one-decisions.md` and its amendments. Sources: `do
 - **Dictionary:** LXX and NT in one list; spellings of one word are one row, and two Strong's numbers are always two rows (user rule).
 - **Shared data:** `public/lxx-trees/` (diagrams) and `public/lxx-verse-map.json` (Greek verse to English verse).
 
-## For later (a wish of the user, 2027-01-01; do not start it unasked)
+## Open work (asked for by the user, 2027-01-01)
 
-**Remove what depends on Wong's LXX-Swete-1930, which is GPL v3, by going back to the original scans of Swete on archive.org.** They are public domain; volumes [II](https://archive.org/details/oldtestamenting02swet) and [III](https://archive.org/details/oldtestamenting03swet) are already cited in `docs/data-sources-and-licenses.md`.
+How the user wants it done:
+
+- Finish 1 before starting 2. Commit each piece, and merge it to live as it passes its checks; then check the live site.
+- At 95% of the 5-hour limit start nothing new, write the state here, and schedule a restart for when the limit resets.
+- Orchestrate: hand work to at most two subagents at a time, cheaper models where accuracy allows. Cost matters more than speed, accuracy more than both.
+- Bring a decision to the user with the current and the proposed text side by side.
+
+### 1. Abbott-Smith's lexicon in the word details
+
+The senses of Abbott-Smith (1922, public domain), lightly modernized, go below today's definition. The user wants all words in, and every entry checked against the original first.
+
+- **Files** (git-ignored, on the user's computer): `.generate-cache/abbott-smith/`. `abbott-work/entries.json` is the condensed lexicon (5,407 entries). `abbott-work/review/001.md` to `014.md` set each entry's SOURCE beside PROPOSED; `simple.md` has 1,803 one-gloss entries that a script compared. `abbott/src` is the original XML. `samples.md` shows the form.
+- **Checking:** readers go through the sheets in order and write corrected entries to `abbott-work/fixes/NAME.json` ({key: entry}), with `.tsv` (error, current, corrected), `-pattern.md` (repeated script errors) and `-progress.md` (where they stopped). About three sheets to a reader. The first has 001 to 003. Then audit a sample of each reader's work.
+- **Display:** branch `abbott-smith`: `scripts/generate/abbott-smith.py` joins entries and fixes into `public/wordstudy/abbott-smith.json`; a “Senses” row in `DetailPanel.tsx`; credits, tests.
+- **Decided, and approved by the user:** no senses, only today's definition, for Ἰουνία, ἀρσενοκοίτης, μαλακός and Φοίβη; left out: σάρξ 3b and γυνή 3 (“a deaconess”). διάκονος, δικαιόω, αἷμα and the ἱλασ- words stay as the lexicon has them.
+- **Done when** all sheets are read, patterns are fixed in the script, corrections are in, and the release is live.
+
+### 2. Remove what depends on Wong
+
+Replace what comes from Wong's LXX-Swete-1930, which is GPL v3, by going back to the original scans of Swete on archive.org. They are public domain; volumes [II](https://archive.org/details/oldtestamenting02swet) and [III](https://archive.org/details/oldtestamenting03swet) are already cited in `docs/data-sources-and-licenses.md`.
 
 - **Text taken from Wong:** 1 Kingdoms 4:22 and 8:22, 2 Kingdoms 23:30, 3 Kingdoms 1:49 and 18:9 (lost clauses), the additions in Wisdom 3:5–3:17, and the closing clause of Jeremiah 45:6. Type each from the scan. The printed Swete skips 2 Kingdoms 23:30, so that verse needs another public domain edition, or a note that Swete leaves it out.
 - **Corrections that rest on Wong alone:** find them first by comparing text files and git history, without opening a scan. Where First1KGreek or Jasinski has the same reading, no scan is needed.
