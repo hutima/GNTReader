@@ -14,6 +14,8 @@
   /* Strength of the yellow on the other clauses of a sentence (.clause). */
   --clause-tint: 20%;
   --same-subject-tint: 46%;
+  /* Under participles and infinitives. */
+  --verb-line: #ea580c;
   color-scheme: light dark;
 }
 
@@ -29,6 +31,7 @@
   --panel: #1f2933;
   --clause-tint: 11%;
   --same-subject-tint: 27%;
+  --verb-line: #fb923c;
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -42,6 +45,7 @@
     --panel: #1f2933;
     --clause-tint: 11%;
     --same-subject-tint: 27%;
+    --verb-line: #fb923c;
     color-scheme: dark;
   }
 }
@@ -1363,6 +1367,13 @@ button.hit:active {
 /* Greek: finite verbs in the other clauses, to find the main verb. No role has orange. */
 .finite-verb {
   background: color-mix(in srgb, #f97316 55%, transparent);
+}
+/* The other verb forms, in the same color but underlined, so that the finite ones stand out. */
+.participle-verb {
+  background: linear-gradient(var(--verb-line), var(--verb-line)) bottom / 100% 0.16em no-repeat;
+}
+.infinitive-verb {
+  background: repeating-linear-gradient(90deg, var(--verb-line) 0 0.28em, transparent 0.28em 0.46em) bottom / 100% 0.16em no-repeat;
 }
 .clause.current {
   --bracket: var(--fg);

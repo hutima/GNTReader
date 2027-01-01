@@ -2,7 +2,7 @@ import { render } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { bookInfo } from '@/io/books';
 import { greekXmlToChapters } from '@/io/lowfat';
-import { isFiniteVerb } from '@/ui/syntax';
+import { verbFormClass } from '@/ui/syntax';
 import { VerseView } from '@/ui/VerseView';
 
 const w = (verse: number, n: number, text: string) =>
@@ -56,7 +56,7 @@ describe('sentence shading', () => {
       .toEqual([['α', 'syn-v'], ['β', 'syn-o'], ['δ', 'syn-s']]);
   });
 
-  it('marks finite verbs in the other clauses, not participles or infinitives', () => {
+  it('marks the verbs of the other clauses by their form', () => {
     const verb = (n: number, mood: string) =>
       `<wg class="cl" rule="V"><w ref="HEB 1:1!${n}" xml:id="f${n}" class="verb" role="v" mood="${mood}">${mood}</w></wg>`;
     const [verse] = greekXmlToChapters(
@@ -72,17 +72,18 @@ describe('sentence shading', () => {
     ).container;
     const root = show(true);
     expect([...root.querySelectorAll('.finite-verb')].map((el) => el.textContent)).toEqual(['indicative', 'subjunctive', 'imperative']);
+    expect([...root.querySelectorAll('.participle-verb, .infinitive-verb')].map((el) => el.textContent)).toEqual(['participle', 'infinitive']);
     expect(root.querySelector('.syn-v')?.textContent).toBe('indicative'); // the tapped clause keeps its roles
     expect(show(false).querySelector('.finite-verb')).toBeNull();
   });
 
-  it('knows finite verbs in the Septuagint by their parsing, and marks none in Hebrew', () => {
+  it('knows verb forms in the Septuagint by their parsing, and marks none in Hebrew', () => {
     const token = verses[0]!.tokens[0]!;
-    expect(isFiniteVerb({ ...token, language: 'hbo', morphology: { extra: { type: 'qatal' } } })).toBe(false);
+    expect(verbFormClass({ ...token, language: 'hbo', morphology: { mood: 'indicative' } })).toBeUndefined();
     const lxx = (parsing: string) =>
-      isFiniteVerb({ ...token, morphology: undefined, lxxAnnotation: { parsing, confidence: 'high', verseLabel: '1' } });
-    expect(['aor act ind 3rd sg', 'pres act imperat 2nd sg', 'aor act inf', 'pres act part nom sg masc', ''].map(lxx))
-      .toEqual([true, true, false, false, false]);
+      verbFormClass({ ...token, morphology: undefined, lxxAnnotation: { parsing, confidence: 'high', verseLabel: '1' } });
+    expect(['aor act ind 3rd sg', 'pres act imperat 2nd sg', 'aor act inf', 'pres act ptc nom sg masc', ''].map(lxx))
+      .toEqual(['finite-verb', 'finite-verb', 'infinitive-verb', 'participle-verb', undefined]);
   });
 
   it('follows the syntax highlight setting', () => {

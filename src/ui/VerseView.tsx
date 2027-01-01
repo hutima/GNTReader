@@ -17,7 +17,7 @@ import { DivineName } from './DivineName';
 import { spaceAfter } from './afterWord';
 import { TokenSpan } from './TokenSpan';
 import { stripLxxEditorialMarks, stripLxxEditorialText } from './lxxEditorial';
-import { isFiniteVerb, roleClass } from './syntax';
+import { roleClass, verbFormClass } from './syntax';
 import { isKnown } from './vocab';
 
 const lineIndents: Readonly<Partial<Record<string, number>>> = { ...poetryLayout, ...hebrewPoetryLayout };
@@ -115,12 +115,12 @@ type Sentence = NonNullable<NonNullable<ReadingToken['syntax']>['sentence']>;
 /** Words of the LXX in one clause, or one word outside any sentence. */
 interface LxxRun { sentence?: Sentence; words: ReactNode[] }
 
-/** Role tint: the words of the tapped clause, and its subject wherever that stands. Finite verbs without one are marked too. */
+/** Role tint: the words of the tapped clause, and its subject wherever that stands. Greek verbs without one are marked by their form. */
 function roleTint(token: ReadingToken, sentence: Sentence, selected: Sentence): string | undefined {
   const role = sentence.clause === selected.clause
     ? sentence.joins ? undefined : roleClass(token.syntax?.role)
     : selected.subject?.word === token.id ? roleClass('s') : undefined;
-  return role ?? (isFiniteVerb(token) ? 'finite-verb' : undefined);
+  return role ?? verbFormClass(token);
 }
 
 /** Shade of a clause in the tapped word's sentence: stronger where the subject is the tapped clause's. */
@@ -165,7 +165,7 @@ function lxxVerseGlosses(verse: ReadingVerse): Map<number, string> {
  * is on, every token sharing its clause is tinted by grammatical role. The
  * rest of its sentence is shown too: brackets around each clause, and the other
  * clauses in yellow, stronger where they share the word's clause's subject, with their
- * finite verbs in orange in Greek.
+ * Greek verbs in orange: finite ones filled, participles and infinitives underlined.
  */
 export const VerseView = memo(function VerseView({
   verse,
