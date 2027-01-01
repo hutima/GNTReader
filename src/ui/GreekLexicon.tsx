@@ -86,7 +86,9 @@ export function GreekLexicon({ lexiconSwitch, initialQuery = '', onOpenStrong }:
                 <li key={entry.id} id={entry.id} data-letter={firsts.get(entry)}>
                   <button type="button" className="hit greek-lexicon-entry" aria-haspopup="dialog" onClick={() => setOpened(entry)}>
                     {entry.strongs[0] && <span className="hit-ref">{entry.strongs[0]}</span>}
-                    <span><strong className="grc">{entry.lemma}</strong> ({kindLabels[entry.kind]}){entry.gloss && ` - ${entry.gloss}`}</span>
+                    <span><strong className="grc">{entry.lemma}</strong> {entry.senses
+                      ? `(LXX) - ${entry.senses.lxx} (NT) - ${entry.senses.nt}`
+                      : `(${kindLabels[entry.kind]})${entry.gloss && ` - ${entry.gloss}`}`}</span>
                   </button>
                 </li>
               )} />

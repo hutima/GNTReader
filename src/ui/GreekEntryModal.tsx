@@ -95,9 +95,15 @@ function EntryBody({ entry, onOpenStrong }: { entry: GreekHeadword; onOpenStrong
   const spellings = [...new Set(entry.lxx.map(([, lemma]) => printed(lemma)))].filter(lemma => lemma !== entry.lemma);
   const sources = new Set(entry.lxx.flatMap(([id]) => lxxGlossSource(id.slice(4)) ?? []));
   if (entry.nt.length) sources.add('tbesg');
+  if (entry.senses) {
+    sources.clear();
+    sources.add('editorial');
+  }
   return (
     <>
-      <p>({kindLabels[entry.kind]}){entry.gloss && ` - ${entry.gloss}`}</p>
+      {entry.senses
+        ? <><p>(LXX) - {entry.senses.lxx}</p><p>(NT) - {entry.senses.nt}</p></>
+        : <p>({kindLabels[entry.kind]}){entry.gloss && ` - ${entry.gloss}`}</p>}
       {spellings.length > 0 && <p>Also spelled <span className="grc">{spellings.join(', ')}</span></p>}
       {loans.map(loan => <p key={loan}>From Hebrew: <HebrewLoan number={loan} onOpen={onOpenStrong} /></p>)}
       {!entry.nt.length && entry.lxx.some(([, , status]) => status === 'ambiguous') &&
@@ -109,7 +115,7 @@ function EntryBody({ entry, onOpenStrong }: { entry: GreekHeadword; onOpenStrong
         onSearch={book => search(book === undefined ? 'all-nt' : `gnt:${book}`)}
         onOpen={(book, { chapter, verse }) => navigate('gnt', book, chapter, verse)} />
       <p className="hint">Each book lists its first few verses.{sources.size > 0 &&
-        ` Definition: ${[...sources].map(source => glossSources[source]).join(', ')}.`}</p>
+        ` Definition${entry.senses ? 's' : ''}: ${[...sources].map(source => glossSources[source]).join(', ')}.`}</p>
     </>
   );
 }

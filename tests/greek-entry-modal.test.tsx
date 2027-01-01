@@ -47,6 +47,13 @@ describe('dictionary entry window', () => {
     expect([ot!.open, nt!.open]).toEqual([true, true]);
   });
 
+  it('shows a definition for each testament when the word changed its meaning', () => {
+    render(<GreekEntryModal entry={{ ...row, senses: { lxx: 'army', nt: 'miracle' } }} onClose={() => {}} onOpenStrong={() => {}} />);
+    expect(screen.getByText('(LXX) - army')).toBeTruthy();
+    expect(screen.getByText('(NT) - miracle')).toBeTruthy();
+    expect(screen.queryByText(/\(Both\)/)).toBeNull();
+  });
+
   it('searches a book or a testament for every use, only where there are more', () => {
     const openSearch = vi.fn();
     useAppStore.setState({ openSearch } as never);

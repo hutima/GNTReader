@@ -6,6 +6,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 ## [Unreleased]
 
 - In the LXX + NT dictionary, a word's window has one definition in place of a separate one for each corpus, and lists the Old Testament (LXX) and the New Testament the same way: each book with its count, then its first verses. Each testament can be folded away. Counts for each New Testament book are new.
+- 48 words that mean something else in the older Greek Old Testament have two definitions, (LXX) and (NT): δύναμις is "army, force; power" in the one and "power; miracle" in the other. The list was written by a model and checked against a sample of the verses.
 - Where a book has more than the verses shown, "All" opens the search filled in with the word and lists every use in that book; another "All" does the same for the testament. These searches find exactly the uses that the dictionary counts and have no limit of 300 results.
 - In the English Bible (BSB), pronouns for God are in lowercase unless they start a sentence: "may your blessing be on your people" (Psalm 3:8). "I", names and titles keep their capitals, and LORD is set in small capitals, drawn as thick as the text around them. The word glosses under the Greek New Testament follow the same rule.
 - English glosses of Greek and Hebrew words are in the sans-serif face, to set them apart from the original text. Hebrew is now in Noto Serif Hebrew on every device, a little heavier than regular for small screens; until now it depended on the fonts installed.

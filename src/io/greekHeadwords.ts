@@ -1,5 +1,6 @@
 import { entryStrongs, type GreekLexiconEntry, type GreekLexiconKind } from './greekLexicon';
 import { transliterateGreekProperNoun } from './lxxGlosses';
+import differentSenses from './lxxNtSenses.json';
 
 export const kindLabels: Record<GreekLexiconKind, string> = { shared: 'Both', nt: 'NT', lxx: 'LXX' };
 
@@ -10,6 +11,8 @@ export interface GreekHeadword {
   lemma: string;
   /** Short meanings, of the commonest entry first; for a name without one, its transliteration. */
   gloss: string;
+  /** For a word that means something else in the older text (`δύναμις`, army and power): one definition for each. */
+  senses?: { lxx: string; nt: string };
   /** Whether every entry is a proper noun. */
   name: boolean;
   /** Strong's numbers of the NT entries, e.g. `G1009`. */
@@ -18,6 +21,9 @@ export interface GreekHeadword {
   lxx: GreekLexiconEntry['lxx'];
   headwords: string[];
 }
+
+/** Reviewed by a model against the verses; near-synonyms and words with one meaning are left out on purpose. */
+const SENSES = new Map(Object.entries(differentSenses).map(([key, [lxx, nt]]) => [key.normalize('NFC'), { lxx: lxx!, nt: nt! }]));
 
 /** Different words that a spelling without accents would confuse; reviewed by hand. */
 const DIFFERENT = new Set(`εἶμι εἷς ἕκτος ἦ κάλως νομός ὅρος οὗ ποῦ ὠμός ἄρα ἆρα θέα πότε πῶς τις ὤ καμπή ἄγνος
@@ -189,12 +195,15 @@ export function groupHeadwords(entries: readonly GreekLexiconEntry[]): GreekHead
     const name = parts.every(isName);
     const nt = parts.flatMap(part => part.nt ? [part.nt] : []);
     const lxx = parts.flatMap(part => part.lxx);
+    const strongs = [...new Set(parts.flatMap(entryStrongs))];
+    const senses = nt.length && lxx.length ? SENSES.get(`${strongs.join()} ${printed(first.lemma)}`) : undefined;
     return {
       id: first.id, lemma: printed(first.lemma), nt, lxx,
       kind: nt.length ? lxx.length ? 'shared' : 'nt' : 'lxx',
       gloss: joinGlosses(parts) || (name ? transliterateGreekProperNoun(printed(first.lemma)) : ''),
       name,
-      strongs: [...new Set(parts.flatMap(entryStrongs))],
+      ...(senses && { senses }),
+      strongs,
       headwords: [...new Set(parts.flatMap(part => part.headwords))],
     };
   });

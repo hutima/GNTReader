@@ -249,7 +249,9 @@ accented lemma and lexical POS, for example `pronoun|τίσ` and `pronoun|τισ
 Low-confidence morphology and unresolved source identities continue to
 limit coverage. Editorial English is independent of the evidence used to
 create cross-corpus links. The combined lexicon shows one definition per word
-and names the sources of its glosses.
+and names the sources of its glosses. Words whose meaning differs between the LXX
+and the NT have one for each, from `src/io/lxxNtSenses.json`: GNT Reader glosses,
+written by a model and checked against a sample of their verses.
 
 | Work | Glossed occurrences before → after | Share of annotated words before → after | Share of all Swete words before → after |
 | --- | ---: | ---: | ---: |

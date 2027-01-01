@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { groupHeadwords } from '@/io/greekHeadwords';
+import senses from '@/io/lxxNtSenses.json';
 import { entryStrongs, type GreekLexiconEntry, type GreekLexiconKind } from '@/io/greekLexicon';
 
 const kinds: GreekLexiconKind[] = ['shared', 'nt', 'lxx'];
@@ -61,6 +62,13 @@ describe('dictionary rows', () => {
     expect(rows('δέ')[0]!.gloss).toBe('then; but');
     expect(rows('ὡς').map(row => row.gloss)).not.toContain('as/when; as; as');
     for (const { gloss } of groups) expect(new Set(gloss.split('; ')).size, gloss).toBe(gloss.split('; ').length);
+  });
+
+  it('has a separate LXX and NT definition for every word on the list, and for no other', () => {
+    const split = groups.filter(row => row.senses);
+    expect(split.map(row => `${row.strongs.join()} ${row.lemma}`).sort()).toEqual(Object.keys(senses).map(key => key.normalize('NFC')).sort());
+    expect(rows('δύναμις')[0]!.senses).toEqual({ lxx: 'army, force; power', nt: 'power; miracle' });
+    expect(rows('διαθήκη')[0]!.senses).toBeUndefined();
   });
 
   it('gives each NT word its count for every book', () => {
