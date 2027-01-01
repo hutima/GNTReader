@@ -1370,6 +1370,12 @@ button.hit:active {
   font-weight: 600;
   color: var(--fg);
 }
+.clause-order {
+  color: var(--muted);
+}
+.clause-order strong {
+  color: var(--fg);
+}
 .clause-structure {
   margin-left: 0.6rem;
   color: var(--muted);

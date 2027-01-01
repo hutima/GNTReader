@@ -92,4 +92,15 @@ describe('lowfat syntax read', () => {
     expect(out.map((s) => s.subject!.text)).toEqual(['θεὸς', 'θεὸς', 'θεὸς', 'θεὸς', 'θεὸς', 'λόγον', 'λόγον', 'λόγον']);
     expect(out.map((s) => `${s.opens ? '[' : ''}${s.closes ? ']' : ''}`)).toEqual(['[', '[', '', ']', ']', '[', '', ']']);
   });
+
+  it('shows a subject named in an earlier sentence by the word that stands for it', () => {
+    const out = read(
+      `<wg class="cl" rule="V-O">${w(1, 'λέγω', finite)}${w(2, 'ἁγίοις', 'class="adj" lemma="ἅγιος" role="o"')}</wg></sentence><sentence>`
+      + `<wg class="cl" rule="S-ADV-V"><wg class="np" role="s" rule="AdvpNp">${w(3, 'καὶ', 'class="adv"')}${w(4, 'ὑμεῖς', 'class="pron" referent="n2"')}</wg>`
+      + `<wg class="cl" role="adv" rule="V-O">${w(5, 'ἀκούσαντες', `${ptcp()} role="v" subjref="n2"`)}${w(6, 'λόγον', 'role="o"')}</wg>`
+      + `${w(7, 'ἐσφραγίσθητε', finite)}</wg></sentence><sentence><wg class="cl" rule="V">${w(8, 'ἔχετε', `${finite} subjref="n2"`)}</wg>`,
+    );
+    for (const t of out.slice(2, 7)) expect(t.syntax!.sentence!.subject).toEqual({ id: 'n2', word: 'n4', text: 'ὑμεῖς', ref: '1:1' });
+    expect(out[7]!.syntax!.sentence!.subject).toEqual({ id: 'n2', word: 'n2', text: 'ἅγιος', ref: '1:1' });
+  });
 });

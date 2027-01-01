@@ -368,30 +368,45 @@ function headWord(el: Element): Element | undefined {
   if (!isWg(el)) return el;
   const children = childrenOf(el);
   const head = children.find((c) => c.getAttribute('head') === 'true')
-    ?? children.find((c) => c.getAttribute('class') !== 'det') ?? children[0];
+    ?? children.find((c) => /^(np|noun|pron)$/.test(c.getAttribute('class') ?? ''))
+    ?? children.find((c) => !/^(det|adv|advp|conj|ptcl|prep|pp)$/.test(c.getAttribute('class') ?? '')) ?? children[0];
   return head && headWord(head);
 }
 
-/**
- * The subject of a clause: the word its verb points to (`subjref`), else the subject
- * that stands in it. A pronoun gives way to the word it refers to, where the source says.
- */
+const target = (w: Element, name: string, byId: Map<string, Element>) =>
+  byId.get(w.getAttribute(name)?.trim().split(/\s+/)[0] ?? '');
+
+/** The word a pronoun refers to, where the source says; else the word itself. */
+function referentOf(word: Element, byId: Map<string, Element>): Element {
+  let w = word;
+  for (const seen = new Set<Element>(); !seen.has(w);) {
+    seen.add(w);
+    w = target(w, 'referent', byId) ?? w;
+  }
+  return w;
+}
+
+/** A noun in its dictionary form, as the word may stand in another case: ἅγιος for τοῖς ἁγίοις. */
+function subjectText(w: Element): string {
+  const lemma = /^(noun|adj)$/.test(w.getAttribute('class') ?? '') ? w.getAttribute('lemma') : null;
+  return lemma || (w.textContent ?? '').trim();
+}
+
+/** The subject that stands in a clause. */
+function statedSubject(clause: Element): Element | undefined {
+  const child = isWg(clause) ? childrenOf(clause)
+    .find((c) => (cleanRole(c.getAttribute('role')) ?? roleByPlace(c, clause)) === 's') : undefined;
+  return child && headWord(child);
+}
+
+/** The subject of a clause: the word its verb points to (`subjref`), else the one that stands in it. */
 function subjectOf(clause: Element, own: Element[], byId: Map<string, Element>): Element | undefined {
-  const target = (w: Element, name: string) => byId.get(w.getAttribute(name)?.trim().split(/\s+/)[0] ?? '');
   let subject: Element | undefined;
   for (const w of own) {
-    if (w.getAttribute('class') === 'verb') subject ??= target(w, 'subjref');
+    if (w.getAttribute('class') === 'verb') subject ??= target(w, 'subjref', byId);
   }
-  if (!subject && isWg(clause)) {
-    const child = childrenOf(clause)
-      .find((c) => (cleanRole(c.getAttribute('role')) ?? roleByPlace(c, clause)) === 's');
-    subject = child && headWord(child);
-  }
-  for (const seen = new Set<Element>(); subject && !seen.has(subject);) {
-    seen.add(subject);
-    subject = target(subject, 'referent') ?? subject;
-  }
-  return subject;
+  subject ??= statedSubject(clause);
+  return subject && referentOf(subject, byId);
 }
 
 /** Word xml:id → its place in its `<sentence>`: range, clause and the clause's subject. */
@@ -422,6 +437,12 @@ function sentencesByWord(words: [string, Element][]): Map<string, SentencePlace>
     for (let i = 0; i < group.length; i++) clauses[i] ??= clauses[i - 1] ?? sentence;
 
     const range = verseRange(group[0]!.ref, group[group.length - 1]!.ref);
+    // A subject named in an earlier sentence is shown by the word that stands for it here:
+    // ὑμεῖς for the saints of Ephesians 1:1 in 1:13.
+    const inSentence = new Set(group.map(({ w }) => w));
+    const stated = [...new Set(clauses)].map((clause) => statedSubject(clause!)).filter((w) => w !== undefined);
+    const shownBy = (subject: Element) => inSentence.has(subject)
+      ? subject : stated.find((w) => inSentence.has(w) && referentOf(w, byId) === subject) ?? subject;
     const details = new Map<Element, { clause: number; subject?: SentencePlace['subject'] }>();
     group.forEach(({ id }, i) => {
       const clause = clauses[i]!;
@@ -429,10 +450,12 @@ function sentencesByWord(words: [string, Element][]): Map<string, SentencePlace>
       if (!detail) {
         detail = { clause: details.size + 1 };
         const subject = subjectOf(clause, group.filter((_, j) => clauses[j] === clause).map(({ w }) => w), byId);
-        const ref = subject && parseLowfatRef(subject.getAttribute('ref'));
-        if (subject && ref) {
+        const word = subject && shownBy(subject);
+        const ref = word && parseLowfatRef(word.getAttribute('ref'));
+        if (subject && word && ref) {
           detail.subject = {
-            id: xmlIdOf(subject)!, text: (subject.textContent ?? '').trim(), ref: `${ref.chapter}:${ref.verse}`,
+            id: xmlIdOf(subject)!, word: xmlIdOf(word)!,
+            text: subjectText(word), ref: `${ref.chapter}:${ref.verse}`,
           };
         }
         details.set(clause, detail);

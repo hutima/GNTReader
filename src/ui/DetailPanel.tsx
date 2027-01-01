@@ -1,7 +1,7 @@
 import { BRENTON_SOURCE_URL, OPEN_LXX_SOURCE_URL } from '@/io/lxxContextGlosses';
 import { hebrewLoan } from '@/io/lxxHebrewLoans';
 import { LXX_SOURCE } from '@/io/lxxBooks';
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 import {
   loadSupplementalDefinition,
   type SupplementalDefinition,
@@ -19,7 +19,7 @@ import { useIsMobile } from './useViewport';
 import { chipHelp, describeMorph, displayGloss, expandLxxParsing, morphChips, posHelp, posLabel } from './morph';
 import { HelpTerm } from './HelpTerm';
 import { useSheetDrag } from './useSheetDrag';
-import { humanizeClauseRule, participleUse, roleClass, roleLabel } from './syntax';
+import { humanizeClauseRule, ownClausePart, participleUse, roleClass, roleLabel } from './syntax';
 import { lexemeKey, parseKey } from './vocab';
 import { GntLxxSection } from './GntLxxSection';
 import { LxxNtSection } from './LxxNtSection';
@@ -111,6 +111,7 @@ export function DetailPanel() {
   const sentence = token.syntax?.sentence;
   const ptcpUse = participleUse(token.syntax?.participle);
   const clauseOrder = humanizeClauseRule(token.syntax?.clauseRule, isLxx);
+  const ownPart = sentence?.joins ? -1 : ownClausePart(token.syntax?.clauseRule, token.syntax?.role);
   const ntMatch = ntLexemeForLxxToken(token);
   const lxxGloss = lxxGlossForToken(token);
   const provisionalGloss = lxxProvisionalGlossForToken(token);
@@ -276,10 +277,22 @@ export function DetailPanel() {
                   {roleLabel(token.syntax?.role, isLxx)}
                 </span>
               )}
-              {clauseOrder && <span className="clause-structure">{clauseOrder}</span>}
               {isLxx && (
                 <span className="definition-source"> — Automated · provisional</span>
               )}
+            </dd>
+          </div>
+        )}
+        {token.syntax?.role && clauseOrder && (
+          <div className="row">
+            <dt>Clause order</dt>
+            <dd className="clause-order">
+              {clauseOrder.split(' · ').map((part, i) => (
+                <Fragment key={i}>
+                  {i > 0 && ' · '}
+                  {i === ownPart ? <strong>{part}</strong> : part}
+                </Fragment>
+              ))}
             </dd>
           </div>
         )}

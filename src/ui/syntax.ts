@@ -77,6 +77,14 @@ export function humanizeClauseRule(rule: string | undefined, isLxx = false): str
   return RULE_PART[rule] ?? '';
 }
 
+/** Index of a word's own part in its clause order; -1 when its role is not there just once. */
+export function ownClausePart(rule: string | undefined, role: string | undefined): number {
+  const parts = rule?.split('-') ?? [];
+  const own = role?.toUpperCase();
+  const at = own ? parts.indexOf(own) : -1;
+  return at === parts.lastIndexOf(own ?? '') ? at : -1;
+}
+
 const PARTICIPLE_USE: Record<string, { label: string; cls: string; help: string }> = {
   noun: { label: 'Used as a noun', cls: 'syn-other', help: 'Stands for a person or thing: “the one who…”, “what is…”.' },
   attributive: { label: 'Describes a noun', cls: 'syn-other', help: 'Works like an adjective or a “who/which” clause on a nearby noun.' },

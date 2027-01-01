@@ -115,7 +115,7 @@ type Sentence = NonNullable<NonNullable<ReadingToken['syntax']>['sentence']>;
 /** Role tint: the words of the tapped clause, and its subject wherever that stands. */
 function roleTint(token: ReadingToken, sentence: Sentence, selected: Sentence): string | undefined {
   if (sentence.clause === selected.clause) return sentence.joins ? undefined : roleClass(token.syntax?.role);
-  return selected.subject?.id === token.id ? roleClass('s') : undefined;
+  return selected.subject?.word === token.id ? roleClass('s') : undefined;
 }
 
 /** Shade of a clause in the tapped word's sentence: darker where the subject is the tapped clause's. */

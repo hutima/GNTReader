@@ -154,8 +154,8 @@ export const ReadingTokenSchema = z.object({
         closes: z.boolean().optional(),
         /** The word only joins or introduces its clause (καί, ἵνα) and has no role in it. */
         joins: z.boolean().optional(),
-        /** The clause's subject, maybe in another clause or sentence. */
-        subject: z.object({ id: z.string(), text: z.string(), ref: z.string() }).optional(),
+        /** The clause's subject, maybe in another clause or sentence; `word` is the one to show for it. */
+        subject: z.object({ id: z.string(), word: z.string(), text: z.string(), ref: z.string() }).optional(),
       }).optional(),
     })
     .optional(),

@@ -14,7 +14,7 @@ import {
 } from '@/io/lxxSyntax';
 import { useAppStore } from '@/state/store';
 import { DetailPanel } from '@/ui/DetailPanel';
-import { humanizeClauseRule, participleUse, roleLabel } from '@/ui/syntax';
+import { humanizeClauseRule, ownClausePart, participleUse, roleLabel } from '@/ui/syntax';
 import { VerseView } from '@/ui/VerseView';
 
 afterEach(() => {
@@ -60,6 +60,9 @@ describe('LXX syntax schema and helpers', () => {
   it('humanizes clause rules containing numbered roles like O2', () => {
     expect(humanizeClauseRule('V-S-O-O2')).toBe('Verb · Subject · Object · Second obj');
     expect(humanizeClauseRule('DetCL')).toBe('');
+    expect(ownClausePart('V-O', 'v')).toBe(0);
+    expect(ownClausePart('ADV-ADV-V', 'adv')).toBe(-1); // either of the two
+    expect(ownClausePart('V-O', undefined)).toBe(-1);
     expect(roleLabel('aux', true)).toBe('Auxiliary');
     expect(roleLabel('aux')).toBe('Outside the clause');
     expect(participleUse({ use: 'noun', role: 's' })?.label).toBe('Used as a noun: subject');
@@ -182,8 +185,10 @@ describe('LXX colored syntax highlighting and DetailPanel provenance', () => {
       useAppStore.getState().selectToken(tokens[0]!);
     });
     const { rerender } = render(<DetailPanel />);
-    expect(screen.getByText('Verb')).toBeInTheDocument();
-    expect(screen.getByText('Verb · Subject')).toBeInTheDocument();
+    expect(screen.getByText('Verb', { selector: '.syn-chip' })).toBeInTheDocument();
+    const order = screen.getByText('Clause order').nextElementSibling!;
+    expect(order).toHaveTextContent('Verb · Subject');
+    expect(order.querySelector('strong')).toHaveTextContent('Verb');
     expect(screen.getByText(/Automated · provisional/)).toBeInTheDocument();
 
     const gntToken: ReadingToken = {
