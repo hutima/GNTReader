@@ -227,6 +227,75 @@ work	ref	verdict	english	confidence	reason
 022	14:13	fix	And{1}|he cared for them in their old age{2,3}|with honor,{4}|and{5}|buried{6}|them{7}|in{8}|Ecbatana{9}|of Media,{10,11}|and{12}|he inherited{13}|the house{14,15}|of Raguel{16}|and{17}|that of Tobit{18}|his father.{19,20,21}	high	The care in old age is expressed by ἐγηροβόσκησεν and ἐντίμως means “with honor.”
 022	14:14	keep		high	
 022	14:15	keep		high	
+028	8:9	keep		high	
+028	8:10	fix	I am bent down{1}|by a heavy{2}|chain{3}|of iron,{4}|so that{5,6}|I{8}|lift my head{7}|because of{9}|my sins,{10,11}|and{12}|there is{14}|no{13}|relief{16}|for me,{15}|because{17}|I provoked{18}|your wrath{19,20,21}|and{22}|did{27}|what is evil{23,24}|before you,{25,26}|setting up{28}|abominations{29}|and{30}|multiplying{31}|offenses.{32}	low	The verb ἀνανεῦσαί suggests raising the head despite the preceding reference to bending down.
+028	8:11	keep		high	
+028	8:12	keep		high	
+028	8:13	keep		high	
+028	8:14	fix	and{1}|in{2}|me{3}|may you show{4}|your goodness,{5,6,7}|for{8}|unworthy{9}|as I am,{10}|you will save{11}|me{12}|according to{13}|your{17}|great{14,15}|mercy,{16}	medium	The subjunctive δείξῃς expresses a request in this prayer.
+028	8:15	keep		high	
+028	9:26	keep		high	
+028	9:27	keep		high	
+028	9:28	keep		high	
+028	9:29	keep		high	
+028	9:30	keep		high	
+028	9:31	keep		high	
+028	9:32	keep		high	
+028	9:33	keep		high	
+028	9:34	keep		high	
+028	9:35	keep		high	
+028	9:36	fix	to whom{1}|you spoke,{2}|saying{5}|to{3}|them{4}|that you would multiply{6}|their offspring{7,8,9}|like{10}|the stars{11,12}|of heaven{13,14}|and{15}|like{16}|the sand{17,18}|that is by{19,20}|the shore{21,22}|of the sea.{23,24}	high	The preposition πρὸς was left empty despite the phrase “to them.”
+028	9:37	keep		high	
+028	9:38	keep		high	
+028	9:39	keep		high	
+028	9:40	keep		medium	The infinitive ἐκτελέσαι can express a wish to follow fully.
+028	9:41	keep		high	
+028	9:42	keep		high	
+028	9:43	fix	And{2}|deliver{3}|us{4}|according to{5}|your wonderful works,{6,7,8}|and{9}|give{10}|glory{11}|to your name,{12,13,14}|Lord.{15}	high	The supplied Greek starts at 2 and the English links were all one position early.
+028	9:44	keep		medium	The preposition ἀπό may imply separation from power in this appeal.
+028	9:45	keep		high	
+028	10:51	keep		high	
+028	10:52	keep		high	
+028	10:53	keep		high	
+028	10:54	keep		high	
+028	10:55	keep		high	
+028	10:56	keep		high	
+028	10:57	keep		high	
+028	10:58	keep		high	
+028	10:59	keep		high	
+028	10:60	keep		high	
+028	10:61	keep		high	
+028	10:62	keep		high	
+028	10:63	keep		high	
+028	10:64	keep		high	
+028	10:65	keep		high	
+028	10:66	keep		high	
+028	10:67	keep		high	
+028	10:68	keep		high	
+028	10:71	keep		high	
+028	10:72	keep		high	
+028	10:69	keep		high	
+028	10:70	keep		high	
+028	10:73	keep		high	
+028	10:74	keep		high	
+028	10:75	keep		high	
+028	10:76	keep		high	
+028	10:77	keep		high	
+028	10:78	keep		high	
+028	10:79	keep		high	
+028	10:80	keep		high	
+028	10:81	keep		high	
+028	10:82	keep		high	
+028	10:83	keep		high	
+028	10:84	keep		high	
+028	10:85	keep		high	
+028	10:86	keep		high	
+028	10:87	keep		high	
+028	10:88	keep		high	
+028	11:46	keep		high	
+028	11:47	keep		high	
+028	11:48	keep		high	
+028	11:49	keep		high	
 035	1:1	keep		high	
 035	1:2	keep		high	
 035	1:3	keep		high	
