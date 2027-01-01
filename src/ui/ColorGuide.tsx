@@ -5,7 +5,7 @@ import { useSheetDrag } from './useSheetDrag';
 /** The reader's own classes, so that the guide always shows the colors in use. */
 const ROLES: readonly (readonly [cls: string, label: string, help: string])[] = [
   ['syn-s', 'Subject', 'Who or what the clause is about. Colored also where it stands in another clause, if the source links it.'],
-  ['syn-v', 'Verb', 'The verb of the tapped clause. It can be a participle or an infinitive.'],
+  ['syn-v', 'Verb', 'The verb of the tapped clause. It can be a participle or an infinitive, which is then underlined too.'],
   ['syn-o', 'Object', 'Whom or what the verb acts on.'],
   ['syn-io', 'Indirect object', 'To or for whom.'],
   ['syn-p', 'Predicate', 'What the subject is or is like; also a linking verb, “is”.'],
@@ -57,13 +57,13 @@ export function ColorGuide() {
                 <Word cls="opens-clause">ἐν</Word> ᾧ καὶ <Word cls="syn-s closes-clause">ὑμεῖς</Word>
               </span>{' '}
               <span className="clause current">
-                <Word cls="opens-clause guide-tapped">ἀκούσαντες</Word> <Word cls="syn-o">τὸν</Word>{' '}
+                <Word cls="opens-clause participle-verb guide-tapped">ἀκούσαντες</Word> <Word cls="syn-o">τὸν</Word>{' '}
                 <Word cls="syn-o closes-clause">λόγον</Word>
               </span>{' … '}
               <span className="clause same-subject"><Word cls="finite-verb">ἐσφραγίσθητε</Word></span>
             </p>
             <p className="settings-note">
-              From Ephesians 1:13, with <Greek>ἀκούσαντες</Greek> “having heard” tapped. Its clause has the object in green. The subject,
+              From Ephesians 1:13, with <Greek>ἀκούσαντες</Greek> “having heard” tapped: a participle, so it is underlined. Its clause has the object in green. The subject,{' '}
               <Greek>ὑμεῖς</Greek> “you”, stands in the clause around it, whose verb is orange: “you were sealed”.
             </p>
           </section>
@@ -84,8 +84,8 @@ export function ColorGuide() {
               <Row swatch="finite-verb" label="Finite verb">
                 A verb with a person of its own, such as “he said”. The main verb is one of these. Greek only, like the next two.
               </Row>
-              <Row swatch="participle-verb" label="Participle">“Saying”, “the one who says”: it goes with a noun or with another verb.</Row>
-              <Row swatch="infinitive-verb" label="Infinitive">“To say”: it usually completes or explains another word.</Row>
+              <Row swatch="participle-verb" label="Participle">“Saying”, “the one who says”: it goes with a noun or with another verb. Underlined in the tapped clause too.</Row>
+              <Row swatch="infinitive-verb" label="Infinitive">“To say”: it usually completes or explains another word. Underlined in the tapped clause too.</Row>
               <div className="guide-row">
                 <dt><strong>[ ]</strong></dt>
                 <dd>Where a clause begins and ends. One clause can stand inside another.</dd>

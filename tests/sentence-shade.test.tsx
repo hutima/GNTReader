@@ -77,6 +77,23 @@ describe('sentence shading', () => {
     expect(show(false).querySelector('.finite-verb')).toBeNull();
   });
 
+  it('underlines the participles and infinitives of the tapped clause over their role', () => {
+    const word = (n: number, mood: string) => `<w ref="HEB 1:1!${n}" xml:id="g${n}" class="verb" role="v" mood="${mood}">${mood}</w>`;
+    const [verse] = greekXmlToChapters(
+      `<book><sentence><wg class="cl" rule="V">${['participle', 'infinitive', 'indicative'].map((m, i) => word(i + 1, m)).join('')}</wg></sentence></book>`,
+      { sourceId: 'test', book: bookInfo('gnt', 19)! },
+    )[0]!.verses;
+    const { container } = render(
+      <VerseView
+        verse={verse!} mode="original" selectedId="g1" selectedClauseId={null}
+        selectedSentence={verse!.tokens[0]!.syntax!.sentence} syntaxOn vocabOn={false} holdToSelect
+        knownLexemes={new Set()} knownParses={new Set()} onMark={vi.fn()} onSelect={vi.fn()}
+      />,
+    );
+    const marks = [...container.querySelectorAll('.token')].map((el) => el.className.match(/syn-\w+|[a-z]+-verb/g));
+    expect(marks).toEqual([['syn-v', 'participle-verb'], ['syn-v', 'infinitive-verb'], ['syn-v']]);
+  });
+
   it('knows verb forms in the Septuagint by their parsing, and marks none in Hebrew', () => {
     const token = verses[0]!.tokens[0]!;
     expect(verbFormClass({ ...token, language: 'hbo', morphology: { mood: 'indicative' } })).toBeUndefined();

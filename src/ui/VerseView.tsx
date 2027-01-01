@@ -121,12 +121,15 @@ type Sentence = NonNullable<NonNullable<ReadingToken['syntax']>['sentence']>;
 /** Words of the LXX in one clause, or one word outside any sentence. */
 interface LxxRun { sentence?: Sentence; words: ReactNode[] }
 
-/** Role tint: the words of the tapped clause, and its subject wherever that stands. Greek verbs without one are marked by their form. */
+/** Role tint: the words of the tapped clause, and its subject wherever that stands. Greek verbs without one are marked by their form; participles and infinitives with one too. */
 function roleTint(token: ReadingToken, sentence: Sentence, selected: Sentence): string | undefined {
   const role = sentence.clause === selected.clause
     ? sentence.joins ? undefined : roleClass(token.syntax?.role)
     : selected.subject?.word === token.id ? roleClass('s') : undefined;
-  return role ?? verbFormClass(token);
+  const form = verbFormClass(token);
+  if (!role) return form;
+  // Their marks are underlines, which go with the role's fill; a finite verb's is a fill of its own.
+  return form && form !== 'finite-verb' ? `${role} ${form}` : role;
 }
 
 /** Shade of a clause in the tapped word's sentence: stronger where the subject is the tapped clause's. */
