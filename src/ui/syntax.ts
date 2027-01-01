@@ -46,12 +46,14 @@ const RULE_PART: Record<string, string> = {
   AUX: 'Auxiliary',
 };
 
-/** A Greek verb form with a person of its own: no participle or infinitive. */
-export function isFiniteVerb({ morphology, lxxAnnotation, language }: ReadingToken): boolean {
-  if (language !== 'grc') return false;
-  if (morphology) return /^(indicative|subjunctive|optative|imperative)$/.test(morphology.mood ?? '');
+/** CSS class for the form of a Greek verb: finite (with a person of its own), participle or infinitive. */
+export function verbFormClass({ morphology, lxxAnnotation, language, pos }: ReadingToken): string | undefined {
+  if (language !== 'grc') return undefined;
   // Of several possible parsings the first is the one shown in the glosses.
-  return /\b(?:ind|subj|opt|imperat)\b/u.test(lxxAnnotation?.parsing.split(' or ')[0] ?? '');
+  const form = morphology ? morphology.mood ?? '' : lxxAnnotation?.parsing.split(' or ')[0] ?? '';
+  if (/\b(?:ind|indicative|subj|subjunctive|opt|optative|imperat|imperative)\b/u.test(form)) return 'finite-verb';
+  if (pos === 'participle' || /\b(?:ptc|participle)\b/u.test(form)) return 'participle-verb';
+  return /\b(?:inf|infinitive)\b/u.test(form) ? 'infinitive-verb' : undefined;
 }
 
 /** CSS class for a role's highlight colour, or undefined when absent. */

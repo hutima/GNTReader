@@ -276,7 +276,7 @@ export function SettingsPanel() {
             <div className="settings-row">
               <div className="label">
                 <span>Syntax highlight</span>
-                <small>Tint a tapped word&apos;s clause by grammatical role, and bracket the other clauses of its sentence (in Hebrew, its verse), stronger where the subject is the same, with finite verbs in orange in Greek</small>
+                <small>Tint a tapped word&apos;s clause by grammatical role, and bracket the other clauses of its sentence (in Hebrew, its verse), stronger where the subject is the same, with their verbs in orange in Greek</small>
               </div>
               <div className="segmented" role="group" aria-label="Syntax highlight">
                 <button

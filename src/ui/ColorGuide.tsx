@@ -81,9 +81,11 @@ export function ColorGuide() {
             <dl className="guide-list">
               <Row swatch="clause same-subject" label="Strong yellow">A clause with the same subject as the tapped one.</Row>
               <Row swatch="clause" label="Pale yellow">A clause with another subject, or one the source does not name.</Row>
-              <Row swatch="finite-verb" label="Orange">
-                A finite verb: one with a person, such as “he said”, not a participle or an infinitive. Greek only.
+              <Row swatch="finite-verb" label="Finite verb">
+                A verb with a person of its own, such as “he said”. The main verb is one of these. Greek only, like the next two.
               </Row>
+              <Row swatch="participle-verb" label="Participle">“Saying”, “the one who says”: it goes with a noun or with another verb.</Row>
+              <Row swatch="infinitive-verb" label="Infinitive">“To say”: it usually completes or explains another word.</Row>
               <div className="guide-row">
                 <dt><strong>[ ]</strong></dt>
                 <dd>Where a clause begins and ends. One clause can stand inside another.</dd>
@@ -94,7 +96,7 @@ export function ColorGuide() {
           <section className="settings-section">
             <h3>Finding the main verb in Greek</h3>
             <p className="settings-note">
-              Start with the orange verbs, and the red or purple one if the tapped clause has a finite verb. Set aside those in clauses that
+              Start with the verbs filled in orange, and the red or purple one if the tapped clause has a finite verb. Set aside those in clauses that
               open with a word such as <Greek>ὅτι</Greek> “that”, <Greek>ἵνα</Greek> “so that”, <Greek>εἰ</Greek> “if”, <Greek>ὅτε</Greek> “when” or <Greek>ὅς</Greek> “who”: these depend on another
               clause. What is left is usually the main verb. A sentence can have several, or none where “is” is left out.
             </p>
