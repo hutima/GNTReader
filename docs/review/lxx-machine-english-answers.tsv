@@ -82,3 +82,86 @@ work	ref	verdict	english	confidence	reason
 035	4:16	keep		high	
 035	4:17	keep		high	
 035	4:18	fix	May sleep{2}|be taken away{1}|from{3}|his temples{4,5}|at{6}|night;{7}|may they fall away{8}|from{9}|every{10}|work{11}|of his hands.{12,13}	low	The optative ἀποπέσοιεν is plural but its subject is unclear.
+035	4:19	keep		high	
+035	4:20	keep		high	
+035	4:21	keep		high	
+035	4:22	keep		high	
+035	4:23	fix	because{1}|he laid waste to{2}|many{4}|homes{3}|of people{5}|in{6}|dishonor{7}|and{8}|scattered them{9}|in his lust,{10}	high	Both verbs are singular despite the plural in the surrounding lines.
+035	4:24	keep		high	
+035	4:25	keep		high	
+035	4:26	keep		high	
+035	4:27	keep		high	
+035	4:28	keep		high	
+035	4:29	keep		high	
+035	5:1	fix	Lord{1}|God,{2,3}|I will praise{4}|your name{5,6,7}|with{8}|exultation{9}|in{10}|the midst{11}|of those who know{12}|your{15}|righteous{16,17}|judgments,{13,14}	high	The second “your” belongs to σου at 15.
+035	5:2	keep		medium	The refuge of the poor can describe the God addressed in the preceding line.
+035	5:3	fix	When{1,2}|I{4}|cry{3}|to{5}|you,{6}|do not{7}|remain silent{8}|toward{9}|me.{10}	high	The verb for keeping silent is at 8 and the preposition at 9 cannot mean “pass.”
+035	5:4	keep		high	
+035	5:5	keep		high	
+035	5:6	keep		high	
+035	5:7	fix	When{1,2}|we{4}|are afflicted,{3}|we will call upon you{5}|for{6}|help,{7}|and{8}|you{9}|will not{10}|turn away{11}|our petition,{12,13,14}|because{15}|you{16}|are{20}|our God.{17,18,19}	high	The implied object “you” belongs with the verb of calling and εἰς means “for.”
+035	5:8	fix	Do not{1}|let your hand weigh heavily{2,3,4,5}|upon{6}|us,{7}|so that{8}|we may not{9}|sin{12}|under{10}|compulsion.{11}	high	The article at 3 belongs with the hand and the verb at 2 expresses making heavy.
+035	5:9	keep		high	
+035	5:10	keep		high	
+035	5:11	keep		high	
+035	5:12	keep		high	
+035	5:13	keep		high	
+035	5:14	keep		high	
+035	5:15	unsure		low	The elliptical phrase ἡ αὔριον mentions tomorrow but leaves the idea of waiting uncertain.
+035	5:16	keep		high	
+035	5:17	keep		high	
+035	5:18	keep		high	
+035	5:19	keep		high	
+035	5:20	keep		high	
+035	5:21	keep		high	
+035	5:22	keep		high	
+035	6:1	keep		high	
+035	6:2	keep		high	
+035	6:3	keep		high	
+035	6:4	keep		high	
+035	6:5	keep		high	
+035	6:6	fix	He rose{1}|from{2}|his sleep{3,4}|and{5}|blessed{6}|the name{7,8}|of the Lord;{9}	medium	The two aorists begin a sequence of completed actions.
+035	6:7	fix	in{1}|the steadfastness{2}|of his heart{3,4}|he sang praise{5}|to the name{6,7}|of God{8,9}|and{10}|sought{11}|the face{12,13}|of the Lord{14}|for{15}|all{16}|his household.{17,18,19}	medium	The aorists continue the past account of the man’s prayer.
+035	6:8	fix	And{1}|the Lord{2}|heard{3}|the prayer{4}|of everyone{5}|who lives in{6}|the fear{7}|of God,{8}|and{9}|every{10}|request{11}|of the soul{12}|that hopes{13}|in{14}|him{15}|the Lord{17,18}|fulfills.{16}	medium	The Greek shifts from aorist εἰσήκουσεν to present ἐπιτελεῖ.
+035	6:9	keep		high	
+035	7:1	keep		high	
+035	7:2	keep		high	
+035	7:3	keep		high	
+035	7:4	keep		high	
+035	7:5	keep		high	
+035	7:6	keep		high	
+035	7:7	keep		high	
+035	7:8	keep		medium	SCAN? παιδείας would explain “discipline” where the text has παιδίας.
+035	7:9	fix	You will set us straight{1,2}|in{3}|the time{4}|of your help,{5,6}|to show mercy{7,8}|to the house{9,10}|of Jacob{11}|on{12}|the day{13}|on which{14,15}|you made a promise{16}|to them.{17}	high	The preposition ἐν at 14 belongs with the relative pronoun at 15.
+035	8:1	keep		high	
+035	8:2	keep		high	
+035	8:3	fix	And{1}|I said{2}|in my heart,{3,4,5}|“Where{6}|then{7}|will God{10,11}|judge{8}|it?”{9}	high	The dative of heart supplies “in” while μου supplies only “my.”
+035	8:4	keep		high	
+035	8:5	keep		high	
+035	8:6	keep		high	
+035	8:7	keep		high	
+035	8:8	keep		high	
+035	8:9	keep		high	
+035	8:10	fix	A son{1}|with{2}|his mother{3}|and{4}|a father{5}|with{6}|his daughter{7}|had sexual relations;{8}	medium	The context of adultery points to sexual union in συνεφύροντο.
+035	8:11	keep		high	
+035	8:12	keep		high	
+035	8:13	fix	They trampled{1}|the altar{2,3}|of the Lord{4}|after coming from{5}|every kind of{6}|uncleanness,{7}|and{8}|with{9}|the menstrual flow{10}|of blood{11}|they defiled{12}|the sacrifices{13,14}|as though they were{15}|profane{17}|meat.{16}	medium	The term ἀφέδρῳ specifies menstrual discharge.
+035	8:14	keep		high	
+035	8:15	keep		medium	The wandering can describe the people going astray as in verse 22.
+035	8:16	keep		high	
+035	8:17	keep		high	
+035	8:18	keep		medium	The greeting can express a blessing on the visitor’s journey.
+035	8:19	keep		medium	The preparation of the roads supports reading the entry as still ahead.
+035	8:20	keep		high	
+035	8:21	keep		high	
+035	8:22	fix	because{1}|God{2,3}|led{4}|him{5}|in{6}|safety{7}|while{8}|they{11}|were going astray.{9,10}	high	The temporal sense of “while” belongs with ἐν at 8.
+035	8:23	keep		high	
+035	8:24	fix	He led away{1}|their{7}|sons{2,3}|and{4}|daughters,{5,6}|whom{8}|they had borne{9}|in{10}|defilement.{11}	high	The possessive “their” belongs to αὐτῶν at 7.
+035	8:25	keep		high	
+035	8:26	fix	he defiled{1}|Jerusalem{2}|and{3}|the things{4}|consecrated{5}|to the name{6,7}|of God.{8,9}	high	The verb ἐμίανεν has a singular subject.
+035	8:27	keep		high	
+035	8:28	keep		high	
+035	8:29	keep		high	
+035	8:30	keep		high	
+035	8:31	fix	our eyes{2,3,4}|have seen{1}|your judgments,{5,6,7}|O God.{8,9}|We have justified{10}|your{13}|honored{14,15}|name{11,12}|for{16}|ages,{17}	high	The second “your” belongs with σου at 13.
+035	8:32	keep		high	
