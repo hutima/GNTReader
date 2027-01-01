@@ -243,7 +243,7 @@ export function applyReadingScale(scale: number): void {
   document.documentElement.style.setProperty('--reading-scale', String(scale));
 }
 
-export type PanelView = 'none' | 'picker' | 'search' | 'strongs' | 'settings';
+export type PanelView = 'none' | 'picker' | 'search' | 'strongs' | 'settings' | 'colors';
 
 interface AppState {
   testament: Testament;

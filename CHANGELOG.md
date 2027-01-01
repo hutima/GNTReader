@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- An ⓘ button beside the search opens a guide to the highlight colors: what each one means, with an example from Ephesians 1:13, and how to find the main verb in Greek.
 - In the Greek New Testament and the Septuagint, tapping a word marks the finite verbs in the other clauses of its sentence in orange, so that the main verb is easier to find. Participles and infinitives stay yellow. Adverbials, which were orange, are now pink-purple in every text.
 - In the Hebrew and Aramaic Old Testament, each English gloss stands at the part of the word it translates. The source divides the English over the parts from left to right, so that the meaning often stood at an ending: in Daniel 2:23 the word for "fathers" had only "of" and its ending "my fathers"; now they have "of fathers" and "my". This corrects 990 Aramaic words (one in five of all nouns, verbs and adjectives there showed only "of", "the" or the like) and 14,008 Hebrew ones ("he | put.him" is now "he put | him", "the.burnt | offering" is "the | burnt offering"). Only the place of the English words changes. Words that an idiom leaves out have their literal sense in brackets: לִפְנֵי is "before (face)". Saved chapters are read again; no new download is needed if the book is still stored.
 - Strong's numbers of Aramaic entries end in (A), as in H2(A), wherever they are shown. The search finds them by `H2`, `2`, `H2(A)` and `H2A`. Numbers in the word details no longer start with zeros (H2, not H0002).
