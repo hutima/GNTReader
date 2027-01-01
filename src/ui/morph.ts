@@ -272,6 +272,7 @@ const CHIP_HELP: Record<string, string> = {
   fut: 'Future — action expected or promised in the future.',
   aor: 'Aorist — summary/undefined aspect viewing the action as a whole (usually past in the indicative).',
   pf: 'Perfect — completed action with continuing results or state.',
+  futperf: 'Future perfect — action that will stand completed at a future time.',
   plpf: 'Pluperfect — completed action whose resulting state existed in past time.',
   // Greek voices
   act: 'Active voice — the subject performs the action.',
@@ -334,11 +335,38 @@ const CHIP_HELP: Record<string, string> = {
   aphel: 'Aphel stem — Aramaic causative stem (equivalent to Hebrew Hiphil).',
   hithpeel: 'Hithpeel stem — Aramaic passive/reflexive of Peal.',
   hithpaal: 'Hithpaal stem — Aramaic passive/reflexive of Pael.',
+  // Rarer Hebrew stems
+  qalpassive: 'Qal passive stem — passive counterpart to Qal.',
+  poel: 'Poel stem — active stem, a variant of Piel with a long first vowel.',
+  poal: 'Poal stem — passive counterpart to Poel.',
+  palel: 'Palel stem — rare variant of Piel that repeats the last root letter.',
+  pilel: 'Pilel stem — rare variant of Piel that repeats the last root letter.',
+  pulal: 'Pulal stem — rare passive stem that repeats the last root letter.',
+  pealal: 'Pealal stem — rare stem that repeats the last two root letters.',
+  pilpel: 'Pilpel stem — counterpart to Piel that repeats a two-letter root.',
+  polpal: 'Polpal stem — passive counterpart to Pilpel.',
+  hithpalpel: 'Hithpalpel stem — reflexive/reciprocal counterpart to Pilpel.',
+  nithpael: 'Nithpael stem — rare passive/reflexive stem blending Niphal and Hithpael.',
+  // Rarer Aramaic stems
+  peil: 'Peil stem — Aramaic passive counterpart to Peal.',
+  shaphel: 'Shaphel stem — Aramaic causative stem formed with sh- (similar to Haphel).',
+  saphel: 'Saphel stem — Aramaic causative stem formed with s- (similar to Haphel).',
+  hishtaphel: 'Hishtaphel stem — Aramaic passive/reflexive of Shaphel.',
+  ithpeel: 'Ithpeel stem — Aramaic passive/reflexive of Peal (variant of Hithpeel).',
+  ithpaal: 'Ithpaal stem — Aramaic passive/reflexive of Pael (variant of Hithpaal).',
+  ithpoel: 'Ithpoel stem — rare Aramaic passive/reflexive stem, a variant of Ithpaal.',
+  // Non-verbal types the source gives to a few words it classes as verbs
+  common: 'Common noun — the source tags this form as a noun.',
+  proper: 'Proper noun — the source tags this form as a name.',
+  adjective: 'Adjective — the source tags this form as an adjective.',
+  relative: 'Relative — the source tags this form as a relative word (“who / which”).',
 };
 
 /** Brief plain-language explanation for a parsing chip (handles slash-joined alternatives). */
 export function chipHelp(chip: string): string {
-  const lower = chip.toLowerCase();
+  // MACULA Hebrew spells some values with a space ("infinitive construct").
+  const lower = chip.toLowerCase().replace(/\s+/gu, '');
+  if (lower.startsWith('unknown:')) return 'The source data does not identify this part of the parsing.';
   if (CHIP_HELP[lower]) return CHIP_HELP[lower]!;
   if (lower.includes('/')) {
     const parts = lower.split('/').map((p) => CHIP_HELP[p]).filter(Boolean);

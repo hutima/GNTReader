@@ -86,4 +86,22 @@ describe('detail-panel help terms', () => {
     expect(chipHelp('hiphil')).toMatch(/Hiphil/i);
     expect(chipHelp('cstr')).toMatch(/Construct state/i);
   });
+
+  // Every stem and conjugation on a verb in the MACULA Hebrew WLC files, spelled as there.
+  it.each([
+    'qatal', 'yiqtol', 'wayyiqtol', 'weqatal', 'jussive', 'cohortative', 'imperative',
+    'infinitive construct', 'infinitive absolute', 'participle active', 'participle passive',
+    'common', 'proper', 'adjective', 'relative',
+    'qal', 'qal passive', 'niphal', 'piel', 'pual', 'hiphil', 'hophal', 'hithpael', 'nithpael',
+    'polel', 'polal', 'hithpolel', 'poel', 'poal', 'palel', 'pilel', 'pulal', 'pealal',
+    'pilpel', 'polpal', 'hithpalpel',
+    'peal', 'peil', 'pael', 'haphel', 'aphel', 'shaphel', 'saphel', 'hishtaphel',
+    'hithpeel', 'hithpaal', 'ithpeel', 'ithpaal', 'ithpoel', 'unknown: x',
+  ])('explains the Hebrew/Aramaic verb tag "%s"', (tag) => {
+    expect(chipHelp(tag)).not.toBe('');
+  });
+
+  it('explains the LXX future perfect', () => {
+    expect(chipHelp('futperf')).toMatch(/Future perfect/);
+  });
 });
