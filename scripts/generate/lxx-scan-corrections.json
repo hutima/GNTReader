@@ -1,7 +1,7 @@
 {
 "note": "Every difference between public/lxx/*.xml and the pinned scan (GNTReader 912e2fa, public/lxx). A record only: nothing replays it. corrections: verse to [before, after] pairs, applied in order after the opening typography. restored: [verse before it, label, text]. relabelled: [verse before it, old label, new label]. opening: the capital opening words and their normal form; other capital openings were put in lower case by rule.",
 "scan": "OpenGreekAndLatin/First1KGreek eb81494731fd632f582c4b94634127bdbd596b43",
-"conjectures": {"note": "Approved by the user 2026-12-31: best guesses for suspect words, not confirmed by a second transcription.", "words": ["008 3:31 ἄνδρας", "008 9:33 ἂν εὕρῃ", "013 5:9 θέλημά μου", "013 12:24l Ἵνα", "013 12:24l ἄρτους", "053 16:30 πόρνης"]},
+"conjectures": {"note": "Approved by the user 2026-12-31 as best guesses; all six then confirmed on the printed page (archive.org oldtestamenting01swet pp. 483, 502, 683-684, 709 and oldtestamenting03swet p. 412).", "words": ["008 3:31 ἄνδρας", "008 9:33 ἂν εὕρῃ", "013 5:9 θέλημά μου", "013 12:24l Ἵνα", "013 12:24l ἄρτους", "053 16:30 πόρνης"]},
 "works": {
   "001": {
     "opening": {"source": "ΕΝ ΑΡΧΗ", "display": "Ἐν ἀρχῇ"},
