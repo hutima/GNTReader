@@ -13,7 +13,7 @@ import {
   LXX_GLOSS_SOURCE_URL, OPEN_LXX_GLOSS_SOURCE_URL,
 } from '@/io/lxxGlosses';
 import { transliterateGreek } from '@/io/transliterate';
-import { loadStrongs, normalizeStrong, strongLabel, strongsEntry, type StrongsEntry } from '@/io/strongs';
+import { hebrewEntryOf, loadStrongs, normalizeStrong, strongLabel, strongsEntry, type StrongsEntry } from '@/io/strongs';
 import { useAppStore } from '@/state/store';
 import { useIsMobile } from './useViewport';
 import { chipHelp, describeMorph, displayGloss, expandLxxParsing, morphChips, posHelp, posLabel } from './morph';
@@ -60,9 +60,12 @@ export function DetailPanel() {
     setActiveChip(null);
   }, [token?.id]);
 
+  // The article, prefixes and endings of Hebrew words have numbers of the source only, no dictionary entry.
+  const hasEntry = Boolean(token?.strong && (token.language !== 'hbo' || hebrewEntryOf(token)));
+
   useEffect(() => {
     setEntry(null);
-    if (!token?.strong) return;
+    if (!token?.strong || !hasEntry) return;
     let cancelled = false;
     loadStrongs(token.language)
       .then(() => {
@@ -75,11 +78,11 @@ export function DetailPanel() {
     return () => {
       cancelled = true;
     };
-  }, [token]);
+  }, [token, hasEntry]);
 
   useEffect(() => {
     setDefinition(null);
-    if (!token?.strong) return;
+    if (!token?.strong || !hasEntry) return;
     let cancelled = false;
     loadSupplementalDefinition(token.language, token.strong)
       .then((next) => {
@@ -92,7 +95,7 @@ export function DetailPanel() {
     return () => {
       cancelled = true;
     };
-  }, [token]);
+  }, [token, hasEntry]);
 
   if (!token || (mobile && hidden)) return null;
 
@@ -102,7 +105,7 @@ export function DetailPanel() {
   // for the word itself, so the row never repeats the heading.
   const lemmaTranslit =
     token.language === 'grc' || !token.transliteration ? entry?.translit : undefined;
-  const strongId = token.strong
+  const strongId = token.strong && hasEntry
     ? `${token.language === 'hbo' ? 'H' : 'G'}${normalizeStrong(token.strong)}`
     : null;
   const chips = morphChips(token);
@@ -252,9 +255,7 @@ export function DetailPanel() {
                 <button type="button" className="link" onClick={() => openStrongs(strongId)}>
                   {strongLabel(strongId)}
                 </button>
-              ) : (
-                '—'
-              )}
+              ) : token.strong ? 'No entry of its own' : '—'}
             </dd>
           </div>
         )}

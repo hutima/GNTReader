@@ -33,11 +33,12 @@ describe('searching with (A)', () => {
   });
 
   it('matches the words of the text', () => {
-    expect(matchesStrong('hbo', '0002', 'H2(A)')).toBe(true);
-    expect(matchesStrong('hbo', '1799a', '1799(A)')).toBe(true);
-    expect(matchesStrong('hbo', '1254a', '1254a')).toBe(true);
-    expect(matchesStrong('hbo', '2967b', '2967(A)')).toBe(false);
-    expect(matchesStrong('grc', '2', '2(A)')).toBe(false);
+    const matches = (language: 'hbo' | 'grc', strong: string, asked: string) => matchesStrong({ language, strong, pos: 'noun' }, asked);
+    expect(matches('hbo', '0002', 'H2(A)')).toBe(true);
+    expect(matches('hbo', '1799a', '1799(A)')).toBe(true);
+    expect(matches('hbo', '1254a', '1254a')).toBe(true);
+    expect(matches('hbo', '2967b', '2967(A)')).toBe(false);
+    expect(matches('grc', '2', '2(A)')).toBe(false);
   });
 
   it('finds a word family', () => {

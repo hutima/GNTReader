@@ -289,7 +289,11 @@ NT-only results with a possible LXX match.
 
 `npm run generate:hebrew-lexicon` emits `public/wordstudy/hebrew-lexicon-v1.json`
 from the pinned macula-hebrew (WLC) files: for each bare Strong’s number its count
-and first three verses in every book of the Hebrew OT.
+and first three verses in every book of the Hebrew OT. MACULA gives the article, prefixes and
+endings numbers of its own with a letter (`0001b`), unrelated to the entry of the same number. They are told
+from real words with a letter (`1254a`) by part of speech (`isGrammaticalPart` in `src/io/strongs.ts`, with its
+exceptions) and not counted. The command also writes `src/io/hebrewNumbersWithoutEntry.json`, the 47 numbers without
+an entry; three of them are words (`OTHER_WORDS` in the script). H1932 counts the Aramaic pronoun `1931b`.
 
 `npm run generate:roots` emits `public/wordstudy/roots-v1.json`, the words of each
 root. Hebrew: the `etym` links of the Open Scriptures `LexicalIndex.xml` (after BDB),
