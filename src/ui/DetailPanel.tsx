@@ -296,12 +296,12 @@ export function DetailPanel() {
             </dd>
           </div>
         )}
-        {sentence?.subject && (
+        {sentence?.subject?.text && (
           <div className="row">
             <dt>Clause subject</dt>
             <dd>
               <span className="syn-chip syn-s">
-                <span className="grc" lang="el">{sentence.subject.text}</span>
+                <span className={token.language} lang={token.language}>{sentence.subject.text}</span>
               </span>
               <span className="clause-structure">{sentence.subject.ref}</span>
             </dd>

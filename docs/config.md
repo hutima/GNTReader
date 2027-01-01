@@ -6,13 +6,13 @@ One row per configuration axis. Precedence: built-in < config file < env var
 | Name | Type | Default | Allowed | Status | Validated | Owner | Last verified |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `base` (vite) | build const | `./` | `./` only (GitHub Pages subpath) | active | invariant test (no absolute-root URLs in dist) | app | 2026-07-06 |
-| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v65` | `corpus-vN` | active | static check test | app | Bumped when cached data changes shape or URL scheme; v61: doubtful parsings and syntax tags in the LXX |
-| LXX normalized cache | `LXX_CACHE_SOURCE` in `src/io/lxxBooks.ts` | `first1kgreek-swete-tei-v2` | versioned source ID | active | integration | app | The per-work version is suffixed with `LXX_TOKENIZATION_REVISION` (`lxx-syntax-2`). Vite hashes the XML, morphology and syntax per book. The combined version goes into download URLs and the IndexedDB assetVersion field. Missing or mismatched stamps are fallback-only. See FL-009. |
+| `CORPUS_CACHE` | SW const (`src/sw.ts` + loaders) | `corpus-v66` | `corpus-vN` | active | static check test | app | Bumped when cached data changes shape or URL scheme; v61: doubtful parsings and syntax tags in the LXX; v66: LXX sentences |
+| LXX normalized cache | `LXX_CACHE_SOURCE` in `src/io/lxxBooks.ts` | `first1kgreek-swete-tei-v2` | versioned source ID | active | integration | app | The per-work version is suffixed with `LXX_TOKENIZATION_REVISION` (`lxx-syntax-3`). Vite hashes the XML, morphology and syntax per book. The combined version goes into download URLs and the IndexedDB assetVersion field. Missing or mismatched stamps are fallback-only. See FL-009. |
 | `DB_NAME` / `DB_VERSION` | idb consts (`src/persistence/db.ts`) | `gnt-reader` / 2 | bump version with schema change (v2 added token `syntax`) | active | unit test | app | 2026-07-06 |
 | Display mode | localStorage `gr:displayMode` | `both` | `original` \| `gloss` \| `both` | active | zod parse w/ fallback | ui | 2026-07-19 |
 | Theme | localStorage `gr:theme` | `system` | `system` \| `light` \| `dark` (sets `data-theme` on `<html>`) | active | zod parse w/ fallback | ui | 2026-07-06 |
 | Reading size | localStorage `gr:readingScale` | `1` | 0.8–1.8, 0.1 step (CSS var `--reading-scale`, not viewport zoom) | active | clamped on load | ui | 2026-07-06 |
-| Syntax highlight | localStorage `gr:syntax` | `on` | `on` \| `off` (tap-to-highlight clause by role; in the Greek NT, also the sentence's other clauses in grey) | active | default-on unless `off` | ui | 2026-07-06 |
+| Syntax highlight | localStorage `gr:syntax` | `on` | `on` \| `off` (tap-to-highlight clause by role; also the sentence's other clauses in grey) | active | default-on unless `off` | ui | 2026-07-06 |
 | Vocabulary mode | localStorage `gr:vocab` | `on` | `on` \| `off` (hide glosses for known words in Both mode) | active | default-on unless `off` | ui | 2026-07-19 |
 | Hold selects text | localStorage `gr:holdToSelect` | `on` | `on` (native selection) \| `off` (legacy mark/gloss) | active | default-on unless `off`, including upgrades | ui | 2026-10-11 |
 | Quick marking scope (double-tap / legacy hold) | localStorage `gr:vocabMarkLexeme` | `off` | `on` (whole lexeme) \| `off` (just this parse) | active | default-off unless `on` | ui | 2026-07-06 |

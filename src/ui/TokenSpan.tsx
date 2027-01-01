@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type P
 import type { ReadingToken } from '@/domain/schema';
 import type { DisplayMode } from '@/state/store';
 import { inlineLxxGlossForToken, inlineLxxProvisionalGlossForToken } from '@/io/lxxGlosses';
-import { afterParts } from './afterWord';
+import { afterParts, spaceAfter } from './afterWord';
 import { displayGloss } from './morph';
 
 interface Props {
@@ -55,7 +55,7 @@ export function TokenSpan({
   onMark,
   onSelect,
 }: Props) {
-  const { mark, space } = afterParts(token.after);
+  const { mark } = afterParts(token.after);
   const surface = <span className={token.language}>{printedSurface}</span>;
   const contextual = token.lxxContextGloss;
   const provisionalGloss = !contextual && token.lxxAnnotation?.confidence === 'low'
@@ -64,7 +64,7 @@ export function TokenSpan({
   const gloss = contextual?.gloss ?? provisionalGloss ??
     (token.lxxAnnotation ? formGloss ?? inlineLxxGlossForToken(token) : displayGloss(token));
   const suppressMark = mode === 'gloss' && token.language === 'hbo' && mark === '־';
-  const needSpace = !omitSpace && (space || (mode === 'gloss' && token.language === 'hbo' && Boolean(gloss)));
+  const needSpace = !omitSpace && spaceAfter(token, mode);
   const glossLabel = contextual
     ? `Contextual gloss: ${contextual.gloss}`
     : provisionalGloss

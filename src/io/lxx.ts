@@ -2,6 +2,7 @@ import type { ReadingChapter, ReadingVerse } from '@/domain/schema';
 import type { BookInfo } from './books';
 import { LXX_SOURCE } from './lxxBooks';
 import { lxxVerseFingerprint, lxxWordParts, type LxxMorphology } from './lxxMorphology';
+import { addLxxSentences } from './lxxSentences';
 import { lxxTokenSyntax, type LxxSyntax } from './lxxSyntax';
 import { parseXml } from './lowfat';
 
@@ -66,7 +67,7 @@ export function sweteDocumentToChapters(
     if (chapterDivs.length !== book.chapters) throw new Error(`Incomplete Greek text for ${book.name}.`);
     chapters = chapterDivs;
   }
-  return chapters.map((element, index) => {
+  const read = chapters.map((element, index): ReadingChapter => {
     const chapter = index + 1;
     const chapterLabel = book.chapterLabels?.[index] ?? String(chapter);
     if (!chapterless && element.getAttribute('n') !== chapterLabel) {
@@ -167,4 +168,6 @@ export function sweteDocumentToChapters(
     if (!verses.length) throw new Error(`Missing Greek verses for ${book.name} ${chapter}.`);
     return { ...identity, chapterLabel, sourceId: LXX_SOURCE, verses };
   });
+  addLxxSentences(read, syntax);
+  return read;
 }

@@ -68,7 +68,7 @@ describe('Swete reading edition', () => {
     // Works without a revision are cached as v2, so a corrected work must move past it or readers keep the old text.
     const genesis = LXX_WORKS.find((work) => work.bookNum === 1)!.morphologyRevision;
     expect(genesis).toBeGreaterThan(2);
-    expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v${genesis}-lxx-syntax-2/1/1`);
+    expect(chapterKey('ot', 1, 1, 'lxx')).toBe(`${LXX_SOURCE}-v${genesis}-lxx-syntax-3/1/1`);
     expect(chapterCacheKey(LXX_SOURCE, 1, 1, 'lxx-corpus-2')).toBe(`${LXX_SOURCE}-v${genesis}-lxx-corpus-2/1/1`);
     expect(chapterCacheKey(LXX_SOURCE, 1, 1, 'elision-2')).toBe(`${LXX_SOURCE}-v${genesis}-elision-2/1/1`);
     expect(chapterCacheKey(LXX_SOURCE, 32, 2, null)).toBe(`${LXX_SOURCE}-v${LXX_WORKS.find((work) => work.bookNum === 32)!.morphologyRevision}/32/2`);
@@ -104,7 +104,7 @@ describe('Swete reading edition', () => {
     const body = `<root>${Array.from({ length: 50 }, (_, i) =>
       xml.replace('CHAPTER', String(i + 1))).join('')}</root>`;
     const version = lxxAssetVersion(1);
-    expect(version).toMatch(/^lxx-syntax-2(-[a-f0-9]{16}){3}$/);
+    expect(version).toMatch(/^lxx-syntax-3(-[a-f0-9]{16}){3}$/);
     expect(lxxAssetVersion(8)).not.toBe(version);
     const upstream = `${lxxBookUrl(1)}?v=${version}`;
     const fetch = vi.fn(async (url: string) => url === upstream

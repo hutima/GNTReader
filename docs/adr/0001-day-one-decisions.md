@@ -165,14 +165,16 @@ else the nearest role-bearing `<wg>`) and its innermost **clause** (id + rule).
   the groups above their own clause, because `role` is then only "v". It states what
   the MACULA tree marks; time, cause and the like are left to the reader. The LXX
   tags are not covered.
-- 2027-01-01: Greek NT words also carry `sentence`, their place in the source's
+- 2027-01-01: words also carry `sentence`, their place in the source's
   `<sentence>`: its range, the word's clause, where that clause begins and ends, and its
   subject (the verb's `subjref`, else the subject in the clause, through `referent`).
   Tapping a word brackets each clause of the sentence; the tapped one has the role tints,
   the others are grey, darker where the subject is the same. Clause depth is not shown: the tree can
-  set a dependent clause beside the main one (Hebrews 1:3 ἐκάθισεν). Hebrew and the LXX
-  show the tapped clause only: the Hebrew source has one sentence per verse, and the LXX syntax
-  files have no sentences or subject links.
+  set a dependent clause beside the main one (Hebrews 1:3 ἐκάθισεν).
+  In the Hebrew source a sentence is one verse, its links are `subjref` and `participantref`,
+  and one to another chapter has no word to show. The LXX sentences are those its tags were
+  made by; they have no subject links, so a subject is given only where it stands in the clause.
+  The same noun repeated in a sentence counts as the same subject (John 1:1 λόγος).
 - Model impact: `ReadingToken.syntax = { role?, clauseId?, clauseRule? }`
   (optional, open role codes). IndexedDB `DB_VERSION` bumped 1 → 2 so cached
   chapters re-parse (raw XML is SW-cached, so offline-safe).

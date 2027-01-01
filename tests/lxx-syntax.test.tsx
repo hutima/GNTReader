@@ -265,6 +265,7 @@ describe('generated LXX syntax assets', () => {
         mode="original"
         selectedId={selected!.id}
         selectedClauseId={selected!.syntax!.clauseId!}
+        selectedSentence={selected!.syntax!.sentence}
         syntaxOn={true}
         vocabOn={false}
         holdToSelect={true}

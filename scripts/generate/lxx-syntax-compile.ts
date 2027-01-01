@@ -91,6 +91,7 @@ function compileWork(work: string, outDir: string): {
   let crossVerseClauses = 0;
   const clauseLengths: number[] = [];
   let missingSents = 0;
+  const sentences: NonNullable<LxxSyntax['sentences']> = {};
 
   for (const para of extracted.paragraphs) {
     for (const sent of para.sentences) {
@@ -103,6 +104,8 @@ function compileWork(work: string, outDir: string): {
         throw new Error(`Work ${work} S${sent.id}: got ${rec.tags.length} tags, expected ${sent.words.length}`);
       }
       if (rec.fallback) fallbacks++;
+      const first = sent.words[0];
+      if (first) (sentences[first.verseKey] ??= []).push(first.chunkIdx);
 
       const localToGlobal = new Map<number, number>();
       const globalRoles = new Map<number, string[]>();
@@ -181,6 +184,7 @@ function compileWork(work: string, outDir: string): {
     rules,
     clauses,
     verses: versesOut,
+    sentences,
   };
 
   // Validate with Zod before writing

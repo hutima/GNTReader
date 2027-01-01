@@ -178,6 +178,7 @@ async function loadLxxSyntax(work: string, assetVersion: string): Promise<LxxSyn
 async function previousLxxChapter(bookNum: number, chapter: number): Promise<ReadingChapter | undefined> {
   const read = (key: string) => getCachedChapter(key, true);
   return await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter)) ??
+    await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-syntax-2')) ??
     await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-syntax-1')) ??
     await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-2')) ??
     await read(chapterCacheKey(LXX_SOURCE, bookNum, chapter, 'lxx-corpus-1')) ??
@@ -219,7 +220,8 @@ async function loadLxxBook(book: BookInfo): Promise<void> {
 /** Offline after an update: the copy an older version saved, not stored again, so the book is read anew when online. */
 async function previousGntChapter(bookNum: number, chapter: number): Promise<ReadingChapter | undefined> {
   // v4 is left out: its sentences no longer fit the schema.
-  const saved = await getCachedChapter(`macula-greek-sblgnt-lowfat-v3/${bookNum}/${chapter}`) ??
+  const saved = await getCachedChapter(`macula-greek-sblgnt-lowfat-v5/${bookNum}/${chapter}`) ??
+    await getCachedChapter(`macula-greek-sblgnt-lowfat-v3/${bookNum}/${chapter}`) ??
     await getCachedChapter(`macula-greek-sblgnt-lowfat/${bookNum}/${chapter}`);
   return saved && restyleGreekGlosses([saved])[0];
 }
@@ -286,7 +288,9 @@ export async function loadChapter(
       ? await previousLxxChapter(bookNum, chapter)
       : testament === 'gnt' && !bsb
         ? await previousGntChapter(bookNum, chapter)
-        : undefined;
+        : testament === 'ot' && !bsb
+          ? await getCachedChapter(`macula-hebrew-wlc-lowfat-v2/${bookNum}/${chapter}`)
+          : undefined;
     if (previous) return previous;
     throw error;
   }

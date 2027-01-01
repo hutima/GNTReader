@@ -38,6 +38,8 @@ export const LxxSyntaxSchema = z.object({
    *   flatPairs[2 * i + 1] = 1-based index into LXX_SYNTAX_ROLES (0 = no role)
    */
   verses: z.record(z.tuple([z.string(), z.array(z.number().int().nonnegative())])),
+  /** verseKey -> 0-based chunk indexes at which a sentence begins. */
+  sentences: z.record(z.array(z.number().int().nonnegative())).optional(),
 });
 
 export type LxxSyntax = z.infer<typeof LxxSyntaxSchema>;

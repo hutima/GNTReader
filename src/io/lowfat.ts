@@ -7,6 +7,7 @@ import type {
 } from '@/domain/schema';
 import type { BookInfo } from './books';
 import { restyleGreekGlosses } from './divinePronouns';
+import { placeWords, type SentencePlace } from './sentences';
 
 /**
  * MACULA Lowfat XML → reading model. Reads the `<w>` leaves plus a LIGHT slice
@@ -340,22 +341,26 @@ function verseRange(a: ParsedRef, b: ParsedRef): string {
   return a.verse === b.verse ? start : `${start}–${b.verse}`;
 }
 
-type SentencePlace = NonNullable<NonNullable<ReadingToken['syntax']>['sentence']>;
-
 const isClause = (el: Element) => isWg(el) && hasClass(el, 'cl');
+/** One-word clauses are words in the Greek source. */
+const isAnyClause = (el: Element) => isClause(el) || el.getAttribute('rule') === 'v2cl';
+
+const classOf = (el: Element) => el.getAttribute('class') ?? '';
+const FUNCTION_WORD = /^(det|art|conj|cj|ptcl|adv|prep|rel|om)$/;
 
 /**
  * The clause a word is bracketed with: itself when it is a one-word clause, else its
- * innermost clause. Undefined for a word that only joins or introduces clauses (καί, ἵνα,
- * the article of ὁ πιστεύων): it has no role in the group that holds it.
+ * innermost clause. Undefined for a word that only joins or introduces clauses: καί, ἵνα,
+ * the article of ὁ πιστεύων, אֲשֶׁר, the preposition of לַעֲשׂוֹת.
  */
 function bracketClause(w: Element): Element | undefined {
   if (w.getAttribute('rule') === 'v2cl') return w;
   let role = cleanRole(w.getAttribute('role'));
+  const functional = !role && FUNCTION_WORD.test(classOf(w));
+  if (functional && w.parentElement && childrenOf(w.parentElement).some(isAnyClause)) return undefined;
   for (let el = w.parentElement; el; el = el.parentElement) {
     if (isClause(el)) {
-      const joins = !role && Array.from(el.getElementsByTagName('*'))
-        .some((c) => isClause(c) || c.getAttribute('rule') === 'v2cl');
+      const joins = functional && !role && Array.from(el.getElementsByTagName('*')).some(isAnyClause);
       return joins ? undefined : el;
     }
     role ??= cleanRole(el.getAttribute('role'));
@@ -368,45 +373,44 @@ function headWord(el: Element): Element | undefined {
   if (!isWg(el)) return el;
   const children = childrenOf(el);
   const head = children.find((c) => c.getAttribute('head') === 'true')
-    ?? children.find((c) => /^(np|noun|pron)$/.test(c.getAttribute('class') ?? ''))
-    ?? children.find((c) => !/^(det|adv|advp|conj|ptcl|prep|pp)$/.test(c.getAttribute('class') ?? '')) ?? children[0];
+    ?? children.find((c) => /^(np|noun|pron)$/.test(classOf(c)))
+    ?? children.find((c) => !/^(det|art|adv|advp|conj|cj|ptcl|prep|pp|om)$/.test(classOf(c))) ?? children[0];
   return head && headWord(head);
 }
 
-const target = (w: Element, name: string, byId: Map<string, Element>) =>
-  byId.get(w.getAttribute(name)?.trim().split(/\s+/)[0] ?? '');
-
-/** The word a pronoun refers to, where the source says; else the word itself. */
-function referentOf(word: Element, byId: Map<string, Element>): Element {
-  let w = word;
-  for (const seen = new Set<Element>(); !seen.has(w);) {
-    seen.add(w);
-    w = target(w, 'referent', byId) ?? w;
+/**
+ * The word id that a link of the source points to. Hebrew links leave out the "o" of the
+ * id, and some point to another chapter, which is another file.
+ */
+function linkOf(w: Element | undefined, names: string[], byId: Map<string, Element>): string | undefined {
+  for (const name of names) {
+    const id = w?.getAttribute(name)?.trim().split(/[\s;]+/)[0];
+    if (id) return !byId.has(id) && /^\d/.test(id) ? `o${id}` : id;
   }
-  return w;
+  return undefined;
 }
 
-/** A noun in its dictionary form, as the word may stand in another case: ἅγιος for τοῖς ἁγίοις. */
-function subjectText(w: Element): string {
-  const lemma = /^(noun|adj)$/.test(w.getAttribute('class') ?? '') ? w.getAttribute('lemma') : null;
-  return lemma || (w.textContent ?? '').trim();
+/** The word a pronoun refers to, where the source says; else the word itself. */
+function referentOf(id: string, byId: Map<string, Element>): string {
+  let at = id;
+  for (const seen = new Set<string>(); !seen.has(at);) {
+    seen.add(at);
+    at = linkOf(byId.get(at), ['referent', 'participantref'], byId) ?? at;
+  }
+  return at;
 }
 
 /** The subject that stands in a clause. */
-function statedSubject(clause: Element): Element | undefined {
-  const child = isWg(clause) ? childrenOf(clause)
+function statedSubject(clause: Element | undefined): Element | undefined {
+  const child = clause && isWg(clause) ? childrenOf(clause)
     .find((c) => (cleanRole(c.getAttribute('role')) ?? roleByPlace(c, clause)) === 's') : undefined;
   return child && headWord(child);
 }
 
-/** The subject of a clause: the word its verb points to (`subjref`), else the one that stands in it. */
-function subjectOf(clause: Element, own: Element[], byId: Map<string, Element>): Element | undefined {
-  let subject: Element | undefined;
-  for (const w of own) {
-    if (w.getAttribute('class') === 'verb') subject ??= target(w, 'subjref', byId);
-  }
-  subject ??= statedSubject(clause);
-  return subject && referentOf(subject, byId);
+/** A Greek noun in its dictionary form, as the word may stand in another case: ἅγιος for τοῖς ἁγίοις. */
+function subjectText(w: Element): string {
+  const lemma = w.getAttribute('lang') ? null : /^(noun|adj)$/.test(classOf(w)) ? w.getAttribute('lemma') : null;
+  return lemma || (w.textContent ?? '').trim();
 }
 
 /** Word xml:id → its place in its `<sentence>`: range, clause and the clause's subject. */
@@ -424,49 +428,38 @@ function sentencesByWord(words: [string, Element][]): Map<string, SentencePlace>
   }
 
   const places = new Map<string, SentencePlace>();
-  for (const [sentence, group] of groups) {
+  for (const group of groups.values()) {
     const clauses = group.map(({ w }) => bracketClause(w));
-    const joins = clauses.map((clause) => !clause);
-    // A joining word goes with the word after it, or the one before at the end of its group.
-    for (let i = group.length - 1; i >= 0; i--) {
-      if (clauses[i]) continue;
-      const next = group[i + 1];
-      const holder = group[i]!.w.parentElement;
-      if (next && (holder?.contains(next.w) || i === 0)) clauses[i] = clauses[i + 1];
-    }
-    for (let i = 0; i < group.length; i++) clauses[i] ??= clauses[i - 1] ?? sentence;
-
-    const range = verseRange(group[0]!.ref, group[group.length - 1]!.ref);
-    // A subject named in an earlier sentence is shown by the word that stands for it here:
+    const inSentence = new Set(group.map(({ id }) => id));
+    const stated = [...new Set(clauses)].map(statedSubject)
+      .flatMap((w) => (w ? [xmlIdOf(w)!] : [])).filter((id) => inSentence.has(id));
+    // The subject is the word the verb points to (`subjref`), else the one in the clause.
+    // One named in an earlier sentence is shown by the word that stands for it here:
     // ὑμεῖς for the saints of Ephesians 1:1 in 1:13.
-    const inSentence = new Set(group.map(({ w }) => w));
-    const stated = [...new Set(clauses)].map((clause) => statedSubject(clause!)).filter((w) => w !== undefined);
-    const shownBy = (subject: Element) => inSentence.has(subject)
-      ? subject : stated.find((w) => inSentence.has(w) && referentOf(w, byId) === subject) ?? subject;
-    const details = new Map<Element, { clause: number; subject?: SentencePlace['subject'] }>();
-    group.forEach(({ id }, i) => {
-      const clause = clauses[i]!;
-      let detail = details.get(clause);
-      if (!detail) {
-        detail = { clause: details.size + 1 };
-        const subject = subjectOf(clause, group.filter((_, j) => clauses[j] === clause).map(({ w }) => w), byId);
-        const word = subject && shownBy(subject);
-        const ref = word && parseLowfatRef(word.getAttribute('ref'));
-        if (subject && word && ref) {
-          detail.subject = {
-            id: xmlIdOf(subject)!, word: xmlIdOf(word)!,
-            text: subjectText(word), ref: `${ref.chapter}:${ref.verse}`,
-          };
-        }
-        details.set(clause, detail);
+    const subjectOf = (own: number[], clause: Element | undefined): SentencePlace['subject'] => {
+      let link: string | undefined;
+      for (const i of own) {
+        const { w } = group[i]!;
+        if (classOf(w) === 'verb') link ??= linkOf(w, ['subjref'], byId);
       }
-      places.set(id, {
-        id: group[0]!.id, range, ...detail,
-        ...(clauses.indexOf(clause) === i ? { opens: true } : {}),
-        ...(clauses.lastIndexOf(clause) === i ? { closes: true } : {}),
-        ...(joins[i] ? { joins: true } : {}),
-      });
-    });
+      const inClause = statedSubject(clause);
+      link ??= inClause && (xmlIdOf(inClause) ?? undefined);
+      if (!link) return undefined;
+      const id = referentOf(link, byId);
+      const word = inSentence.has(id) ? id : stated.find((s) => referentOf(s, byId) === id) ?? id;
+      const el = byId.get(word);
+      const ref = el && parseLowfatRef(el.getAttribute('ref'));
+      if (!el || !ref) return { id };
+      const noun = classOf(el) === 'noun' ? el.getAttribute('lemma') : null;
+      return { id, word, text: subjectText(el), ref: `${ref.chapter}:${ref.verse}`, ...(noun ? { noun } : {}) };
+    };
+    const last = group[group.length - 1]!;
+    placeWords(
+      { id: group[0]!.id, range: verseRange(group[0]!.ref, last.ref) },
+      clauses,
+      subjectOf,
+      (i) => Boolean(group[i]!.w.parentElement?.contains(group[i + 1]!.w)),
+    ).forEach((place, i) => places.set(group[i]!.id, place));
   }
   return places;
 }
@@ -519,7 +512,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
   const chapters = new Map<number, Map<number, ReadingToken[]>>();
   const subCounter = new Map<string, number>();
   const clauseIds: ClauseIds = { byClause: new Map(), uses: new Map() };
-  const sentences = reader.language === 'grc' ? sentencesByWord(words) : undefined;
+  const sentences = sentencesByWord(words);
 
   for (const [id, w] of words) {
     const ref = w.getAttribute('ref');
@@ -536,7 +529,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
       w, clauseIds,
       reader.language === 'grc' && w.getAttribute('mood') === 'participle' ? participleUse(w) : undefined,
     );
-    const sentence = sentences?.get(id);
+    const sentence = sentences.get(id);
 
     const token: ReadingToken = {
       id,

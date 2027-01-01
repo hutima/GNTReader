@@ -139,8 +139,8 @@ export const ReadingTokenSchema = z.object({
        */
       participle: z.object({ use: z.string(), role: z.string().optional() }).optional(),
       /**
-       * The word's place in its sentence, Greek NT only (in the Hebrew source a
-       * sentence is always one verse): see `sentencesByWord` in lowfat.ts.
+       * The word's place in its sentence: see sentences.ts. In the Hebrew source a
+       * sentence is always one verse.
        */
       sentence: z.object({
         /** Shared by the sentence's words. */
@@ -154,8 +154,13 @@ export const ReadingTokenSchema = z.object({
         closes: z.boolean().optional(),
         /** The word only joins or introduces its clause (καί, ἵνα) and has no role in it. */
         joins: z.boolean().optional(),
-        /** The clause's subject, maybe in another clause or sentence; `word` is the one to show for it. */
-        subject: z.object({ id: z.string(), word: z.string(), text: z.string(), ref: z.string() }).optional(),
+        /** The clause's subject, maybe in another clause or sentence; `word` is the one to show
+         *  for it, absent when that stands in a Hebrew chapter of another file. */
+        subject: z.object({
+          id: z.string(), word: z.string().optional(), text: z.string().optional(), ref: z.string().optional(),
+          /** Lemma of a noun: the same noun again in the sentence counts as the same subject. */
+          noun: z.string().optional(),
+        }).optional(),
       }).optional(),
     })
     .optional(),

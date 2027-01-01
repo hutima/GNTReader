@@ -1,4 +1,6 @@
 import type { ReadingToken } from '@/domain/schema';
+import type { DisplayMode } from '@/state/store';
+import { displayGloss } from './morph';
 
 /**
  * The source `after` attribute is a bare separator: " " (word break), Greek
@@ -12,5 +14,6 @@ export function afterParts(after: string | undefined): { mark: string; space: bo
   return { mark: after, space: after !== '־' };
 }
 
-/** Whether running text has a space after this (Greek) word and its punctuation. */
-export const spaceAfter = (token: ReadingToken) => afterParts(token.after).space;
+/** Whether running text has a space after this word and its punctuation. Hebrew glosses stand apart. */
+export const spaceAfter = (token: ReadingToken, mode: DisplayMode) =>
+  afterParts(token.after).space || (mode === 'gloss' && token.language === 'hbo' && Boolean(displayGloss(token)));
