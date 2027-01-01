@@ -304,7 +304,7 @@ export function SettingsPanel() {
             <p className="settings-note">
               Select text is the default. Mark / gloss restores the previous behaviour: hold to
               toggle known words in Gloss/Both with vocabulary mode on, or reveal the gloss otherwise.
-              Tapping always opens word details and syntax highlighting.
+              Tapping a word opens its details and syntax highlighting; tapping it again closes them.
             </p>
             <div className="segmented" role="group" aria-label="Press and hold">
               <button type="button" aria-pressed={holdToSelect}

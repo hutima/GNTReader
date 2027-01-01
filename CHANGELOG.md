@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- On a phone, swiping the word details away keeps the word and its sentence highlighted. Tapping the same word again turns the highlighting off.
 - 376 sentences of the Greek Old Testament have corrected syntax tags and diagrams, most of them in Genesis, 2 Maccabees, Wisdom and the Old Greek Daniel: a participle that shared a clause with another verb now has its own, with its objects and adverbs (Genesis 43:28 κύψαντες | προσεκύνησαν). Some word glosses follow, such as "he will spare" in Proverbs 16:17. Each of the 497 suspect participles was judged in its sentence; 94 stay as they were (`docs/review/lxx-participle-tags.tsv`).
 - A notice tells when saved books are from an older version of the app and downloads just those again; until now they were read again only when opened. It is also in Settings, under Offline reading.
 - The word details give the order of the clause in a row of its own, with the word's own part in bold: "Verb · Object" stood next to what the word does, so that a participle such as ἀκούσαντες (Ephesians 1:13) seemed to be called an object.
