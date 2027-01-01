@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { OT_BOOKS } from '@/io/books';
 import { hebrewSourceId, loadHebrewLexicon, type HebrewLexicon, type HebrewWord } from '@/io/hebrewLexicon';
-import { bareHebrewStrong, editorialGloss, strongLabel } from '@/io/strongs';
+import { bareHebrewStrong, editorialGloss, isAramaicStrong, strongLabel } from '@/io/strongs';
 import { bookUses, passagesOf, type Passage } from './bookUses';
 import { EntryWindow, Testament } from './EntryWindow';
 
@@ -30,7 +30,8 @@ export function HebrewEntryModal({ word, onClose }: { word: HebrewWord; onClose(
       <span className="hit-ref">{word.strongs.map(strongLabel).join(', ')}</span>
       <span className="hbo" lang="he" dir="rtl">{word.lemma}</span>
     </>}>
-      <p>(OT) - {word.gloss}</p>
+      {/* A row may join a Hebrew and an Aramaic word; its numbers then tell which is which. */}
+      <p>(OT) - {word.strongs.every(isAramaicStrong) && 'Aramaic - '}{word.gloss}</p>
       {error && <div className="notice" role="alert">The list of passages is unavailable. <button type="button" className="link"
         onClick={() => setAttempt(attempt + 1)}>Retry</button></div>}
       {!lexicon && !error && <div className="notice">Loading passages…</div>}
