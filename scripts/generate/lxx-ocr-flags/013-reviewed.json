@@ -1594,7 +1594,7 @@
   },
   {
     "flagId": "013_S181_w5",
-    "verseKey": "2:46n",
+    "verseKey": "2:46h",
     "sentenceId": 181,
     "w": 5,
     "category": "medial_sigma",
@@ -1618,7 +1618,7 @@
   },
   {
     "flagId": "013_S183_w9",
-    "verseKey": "2:46j",
+    "verseKey": "2:46k",
     "sentenceId": 183,
     "w": 9,
     "category": "letter_change",
@@ -8145,7 +8145,7 @@
   },
   {
     "flagId": "013_S180_w8",
-    "verseKey": "2:46n",
+    "verseKey": "2:46h",
     "sentenceId": 180,
     "w": 8,
     "category": "diacritic_only",

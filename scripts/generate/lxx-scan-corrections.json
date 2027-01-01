@@ -4886,7 +4886,8 @@
     }
   },
   "013": {
-    "notes": ["Verse labels set from the print (Wong agrees); no word changed: 11:23 joined to the verse before, 11:24 joined to the verse before, 11:39 joined to the verse before, 12:17 joined to the verse before."],
+    "relabelled": [["2:35h", "2:35I", "35i"], ["2:35k", "2:35i", "35l"], ["2:46g", "2:46n", "46h"], ["2:46i", "2:46j", "46k"]],
+      "notes": ["Verse labels set from the print (Wong agrees); no word changed: 11:23 joined to the verse before, 11:24 joined to the verse before, 11:39 joined to the verse before, 12:17 joined to the verse before.", "3 Kingdoms 2: verse letters misread in the scan set from the print: 35I is 35i, 35i is 35l, 46n is 46h, 46j is 46k; no word changed."],
     "corrections": {
       "22:19": [["οὕτως. εἶδον", "οὕτως, εἶδον"]],
       "16:21": [["αὐτόν. καὶ", "αὐτόν, καὶ"]],
@@ -4995,9 +4996,9 @@
       "2:46d": [["Φερμαὶ", "Θερμαὶ"], ["ᾠκοδόμησεν δόμησεν ", "ᾠκοδόμησεν "]],
       "2:46f": [["Ῥαφεὶ ἔως", "Ῥαφεὶ ἕως"]],
       "2:46g": [["Ἰσυδὰ", "Ἰουδὰ"], ["Βηρςάβεε", "Βηρσάβεε"]],
-      "2:46n": [["Βαςὰ", "Βασὰ"], ["Ὀρνειοὺ υἰὸς", "Ὀρνειοὺ υἱὸς"], ["υἱὸς Σαθὼκ", "υἱὸς Σαδὼκ"]],
+      "2:46h": [["Βαςὰ", "Βασὰ"], ["Ὀρνειοὺ υἰὸς", "Ὀρνειοὺ υἱὸς"], ["υἱὸς Σαθὼκ", "υἱὸς Σαδὼκ"]],
       "2:46i": [["χιλάδες", "χιλιάδες"]],
-      "2:46j": [["ἀπῖο", "ἀπὸ"], ["κ καὶ ἦν", "καὶ ἦν"]],
+      "2:46k": [["ἀπῖο", "ἀπὸ"], ["κ καὶ ἦν", "καὶ ἦν"]],
       "2:46l": [["ἐβαςίλευσεν", "ἐβασίλευσεν"]],
       "3:2": [["κυριῳ", "κυρίῳ"]],
       "3:4": [["ολοκαύτωσιν", "ὁλοκαύτωσιν"], ["καὶ μ(??)γάλη", "καὶ μεγάλη"]],

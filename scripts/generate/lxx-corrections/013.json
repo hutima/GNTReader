@@ -13,7 +13,7 @@
   {"ref": "22:6", "index": 24, "word": "ἐπέχω", "annotation": ["ἐπέχω", "pres subj act 1st sg", "verb"], "note": "Deliberative question paired with πορευθῶ."},
   {"ref": "22:11", "index": 6, "word": "χαανὰ", "annotation": ["Χαανά", "indeclinable", "propernoun"], "note": "Father of Σεδεκίας after υἱός."},
   {"ref": "1:44", "index": 16, "word": "Βαναιοὺ", "annotation": ["Βαναιού", "indeclinable", "propernoun"], "note": "Accusative role beside υἱόν, matching the attested name in -ού."},
-  {"ref": "2:46n", "index": 7, "word": "Ἀζαριοὺ", "annotation": ["Ἀζαρίας", "indeclinable", "propernoun"], "note": "The -ού form is the subject beside υἱός, not a genitive."},
+  {"ref": "2:46h", "index": 7, "word": "Ἀζαριοὺ", "annotation": ["Ἀζαρίας", "indeclinable", "propernoun"], "note": "The -ού form is the subject beside υἱός, not a genitive."},
   {"ref": "6:24", "index": 3, "word": "χεροὺβ", "annotation": ["Χερούβ", "indeclinable", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "7:18", "index": 8, "word": "μεχωνώθ", "annotation": ["μεχωνώθ", "indeclinable", "noun"], "note": "Temple stands, unchanged across cases and numbers."},
   {"ref": "7:20", "index": 9, "word": "μεχωνὼθ", "annotation": ["μεχωνώθ", "indeclinable", "noun"], "note": "Temple stands, unchanged across cases and numbers."},
