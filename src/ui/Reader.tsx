@@ -79,6 +79,7 @@ export function Reader() {
   const markKnown = useAppStore((s) => s.markKnown);
   const unmarkKnown = useAppStore((s) => s.unmarkKnown);
   const selectedClauseId = selectedToken?.syntax?.clauseId ?? null;
+  const selectedSentence = selectedToken?.syntax?.sentence;
 
   // Double-tap (or opt-in long-press) toggles a word known — the whole lexeme or just this parse,
   // per the Settings preference (falls back to parse when there is no lemma).
@@ -585,6 +586,7 @@ export function Reader() {
                         mode={mode}
                         selectedId={selectedToken?.id ?? null}
                         selectedClauseId={selectedClauseId}
+                        selectedSentence={selectedSentence}
                         syntaxOn={syntaxHighlight}
                         vocabOn={vocabMode}
                         holdToSelect={holdToSelect}

@@ -1319,6 +1319,44 @@ button.hit:active {
 .syn-other {
   background: color-mix(in srgb, var(--fg) 14%, transparent);
 }
+/* Greek NT: the other clauses of the tapped word's sentence, in grey; darker where
+   the subject is the same. The tapped clause has the role tints above. */
+.clause {
+  --bracket: color-mix(in srgb, var(--fg) 50%, transparent);
+  background: color-mix(in srgb, var(--fg) 6%, transparent);
+}
+.clause.same-subject {
+  background: color-mix(in srgb, var(--fg) 15%, transparent);
+}
+.clause.current {
+  --bracket: var(--fg);
+  background: none;
+}
+/* Drawn over the gap between words: selecting a word must not move the text. */
+.word-unit.closes-clause {
+  position: relative;
+}
+.opens-clause::before,
+.closes-clause::after {
+  content: '';
+  position: absolute;
+  inset-block: 0;
+  inline-size: 0.1em;
+  border: 1.5px solid var(--bracket);
+  pointer-events: none;
+}
+.opens-clause::before {
+  inset-inline-start: 0;
+  border-inline-end: 0;
+}
+.closes-clause::after {
+  inset-inline-end: 0;
+  border-inline-start: 0;
+}
+/* Unlike a word, a word with punctuation has no padding to draw in. */
+.word-unit.closes-clause::after {
+  inset-inline-end: -0.08em;
+}
 .token.selected {
   /* Keep the selection ring dominant over any role tint. */
   box-shadow: 0 0 0 1.5px var(--accent);

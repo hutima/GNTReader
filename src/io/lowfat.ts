@@ -333,6 +333,121 @@ function participleUse(w: Element): TokenSyntax['participle'] {
   return articular ? { use: 'noun' } : undefined;
 }
 
+/** "1:1–4", "1:5" or "1:51–2:2". */
+function verseRange(a: ParsedRef, b: ParsedRef): string {
+  const start = `${a.chapter}:${a.verse}`;
+  if (a.chapter !== b.chapter) return `${start}–${b.chapter}:${b.verse}`;
+  return a.verse === b.verse ? start : `${start}–${b.verse}`;
+}
+
+type SentencePlace = NonNullable<NonNullable<ReadingToken['syntax']>['sentence']>;
+
+const isClause = (el: Element) => isWg(el) && hasClass(el, 'cl');
+
+/**
+ * The clause a word is bracketed with: itself when it is a one-word clause, else its
+ * innermost clause. Undefined for a word that only joins or introduces clauses (καί, ἵνα,
+ * the article of ὁ πιστεύων): it has no role in the group that holds it.
+ */
+function bracketClause(w: Element): Element | undefined {
+  if (w.getAttribute('rule') === 'v2cl') return w;
+  let role = cleanRole(w.getAttribute('role'));
+  for (let el = w.parentElement; el; el = el.parentElement) {
+    if (isClause(el)) {
+      const joins = !role && Array.from(el.getElementsByTagName('*'))
+        .some((c) => isClause(c) || c.getAttribute('rule') === 'v2cl');
+      return joins ? undefined : el;
+    }
+    role ??= cleanRole(el.getAttribute('role'));
+  }
+  return undefined;
+}
+
+/** The main word of a phrase. */
+function headWord(el: Element): Element | undefined {
+  if (!isWg(el)) return el;
+  const children = childrenOf(el);
+  const head = children.find((c) => c.getAttribute('head') === 'true')
+    ?? children.find((c) => c.getAttribute('class') !== 'det') ?? children[0];
+  return head && headWord(head);
+}
+
+/**
+ * The subject of a clause: the word its verb points to (`subjref`), else the subject
+ * that stands in it. A pronoun gives way to the word it refers to, where the source says.
+ */
+function subjectOf(clause: Element, own: Element[], byId: Map<string, Element>): Element | undefined {
+  const target = (w: Element, name: string) => byId.get(w.getAttribute(name)?.trim().split(/\s+/)[0] ?? '');
+  let subject: Element | undefined;
+  for (const w of own) {
+    if (w.getAttribute('class') === 'verb') subject ??= target(w, 'subjref');
+  }
+  if (!subject && isWg(clause)) {
+    const child = childrenOf(clause)
+      .find((c) => (cleanRole(c.getAttribute('role')) ?? roleByPlace(c, clause)) === 's');
+    subject = child && headWord(child);
+  }
+  for (const seen = new Set<Element>(); subject && !seen.has(subject);) {
+    seen.add(subject);
+    subject = target(subject, 'referent') ?? subject;
+  }
+  return subject;
+}
+
+/** Word xml:id → its place in its `<sentence>`: range, clause and the clause's subject. */
+function sentencesByWord(words: [string, Element][]): Map<string, SentencePlace> {
+  const byId = new Map(words);
+  const groups = new Map<Element, { id: string; w: Element; ref: ParsedRef }[]>();
+  for (const [id, w] of words) {
+    const ref = parseLowfatRef(w.getAttribute('ref'));
+    let el = w.parentElement;
+    while (el && el.tagName.toLowerCase() !== 'sentence') el = el.parentElement;
+    if (!ref || !el) continue;
+    const group = groups.get(el);
+    if (group) group.push({ id, w, ref });
+    else groups.set(el, [{ id, w, ref }]);
+  }
+
+  const places = new Map<string, SentencePlace>();
+  for (const [sentence, group] of groups) {
+    const clauses = group.map(({ w }) => bracketClause(w));
+    const joins = clauses.map((clause) => !clause);
+    // A joining word goes with the word after it, or the one before at the end of its group.
+    for (let i = group.length - 1; i >= 0; i--) {
+      if (clauses[i]) continue;
+      const next = group[i + 1];
+      const holder = group[i]!.w.parentElement;
+      if (next && (holder?.contains(next.w) || i === 0)) clauses[i] = clauses[i + 1];
+    }
+    for (let i = 0; i < group.length; i++) clauses[i] ??= clauses[i - 1] ?? sentence;
+
+    const range = verseRange(group[0]!.ref, group[group.length - 1]!.ref);
+    const details = new Map<Element, { clause: number; subject?: SentencePlace['subject'] }>();
+    group.forEach(({ id }, i) => {
+      const clause = clauses[i]!;
+      let detail = details.get(clause);
+      if (!detail) {
+        detail = { clause: details.size + 1 };
+        const subject = subjectOf(clause, group.filter((_, j) => clauses[j] === clause).map(({ w }) => w), byId);
+        const ref = subject && parseLowfatRef(subject.getAttribute('ref'));
+        if (subject && ref) {
+          detail.subject = {
+            id: xmlIdOf(subject)!, text: (subject.textContent ?? '').trim(), ref: `${ref.chapter}:${ref.verse}`,
+          };
+        }
+        details.set(clause, detail);
+      }
+      places.set(id, {
+        id: group[0]!.id, range, ...detail,
+        ...(clauses.indexOf(clause) === i ? { opens: true } : {}),
+        ...(clauses.lastIndexOf(clause) === i ? { closes: true } : {}),
+        ...(joins[i] ? { joins: true } : {}),
+      });
+    });
+  }
+  return places;
+}
+
 // --- Conversion ----------------------------------------------------------------
 
 interface LowfatReadOptions {
@@ -381,6 +496,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
   const chapters = new Map<number, Map<number, ReadingToken[]>>();
   const subCounter = new Map<string, number>();
   const clauseIds: ClauseIds = { byClause: new Map(), uses: new Map() };
+  const sentences = reader.language === 'grc' ? sentencesByWord(words) : undefined;
 
   for (const [id, w] of words) {
     const ref = w.getAttribute('ref');
@@ -392,6 +508,12 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
     const subKey = `${parsed.chapter}:${parsed.verse}!${parsed.wordIndex}`;
     const subIndex = subCounter.get(subKey) ?? 0;
     subCounter.set(subKey, subIndex + 1);
+
+    const syntax = syntaxOf(
+      w, clauseIds,
+      reader.language === 'grc' && w.getAttribute('mood') === 'participle' ? participleUse(w) : undefined,
+    );
+    const sentence = sentences?.get(id);
 
     const token: ReadingToken = {
       id,
@@ -412,10 +534,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
       strong: reader.strongOf(w),
       pos: reader.posOf(w),
       morphology: reader.morphOf(w),
-      syntax: syntaxOf(
-        w, clauseIds,
-        reader.language === 'grc' && w.getAttribute('mood') === 'participle' ? participleUse(w) : undefined,
-      ),
+      syntax: sentence ? { ...syntax, sentence } : syntax,
       sourceRef: ref ?? undefined,
       provenance: 'given',
     };

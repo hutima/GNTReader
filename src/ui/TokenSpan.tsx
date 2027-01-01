@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type MouseEvent as ReactMouseEvent, type P
 import type { ReadingToken } from '@/domain/schema';
 import type { DisplayMode } from '@/state/store';
 import { inlineLxxGlossForToken, inlineLxxProvisionalGlossForToken } from '@/io/lxxGlosses';
+import { afterParts } from './afterWord';
 import { displayGloss } from './morph';
 
 interface Props {
@@ -11,6 +12,11 @@ interface Props {
   selected: boolean;
   /** Syntax-role highlight class when this token is in the selected clause. */
   synClass?: string;
+  /** Draw a bracket where the word begins or ends its clause. */
+  opensClause?: boolean;
+  closesClause?: boolean;
+  /** The caller writes the space after the word, outside the clause's shade. */
+  omitSpace?: boolean;
   /** LXX: the gloss adjusted to this word's form and phrase (see lxxMorphGloss.ts). */
   formGloss?: string;
   /** Vocabulary mode: the reader has marked this word known — hide its gloss. */
@@ -21,18 +27,6 @@ interface Props {
   doubleTapMark?: boolean;
   onMark?(token: ReadingToken): void;
   onSelect(token: ReadingToken): void;
-}
-
-/**
- * The source `after` attribute is a bare separator: " " (word break), Greek
- * punctuation (· , . ; ’ — a space follows it in running text), Hebrew maqqef
- * "־" (joins the next word, NO space) or sof pasuq "׃". Absent/empty means
- * the next morpheme joins directly (Hebrew prefixes).
- */
-function afterParts(after: string | undefined): { mark: string; space: boolean } {
-  if (!after) return { mark: '', space: false };
-  if (after === ' ') return { mark: '', space: true };
-  return { mark: after, space: after !== '־' };
 }
 
 const LONG_PRESS_MS = 450;
@@ -51,6 +45,9 @@ export function TokenSpan({
   mode,
   selected,
   synClass,
+  opensClause,
+  closesClause,
+  omitSpace,
   known,
   formGloss,
   longPressAction = 'select',
@@ -67,7 +64,7 @@ export function TokenSpan({
   const gloss = contextual?.gloss ?? provisionalGloss ??
     (token.lxxAnnotation ? formGloss ?? inlineLxxGlossForToken(token) : displayGloss(token));
   const suppressMark = mode === 'gloss' && token.language === 'hbo' && mark === '־';
-  const needSpace = space || (mode === 'gloss' && token.language === 'hbo' && Boolean(gloss));
+  const needSpace = !omitSpace && (space || (mode === 'gloss' && token.language === 'hbo' && Boolean(gloss)));
   const glossLabel = contextual
     ? `Contextual gloss: ${contextual.gloss}`
     : provisionalGloss
@@ -187,6 +184,8 @@ export function TokenSpan({
     onSelect(token);
   };
 
+  // Keeps punctuation on the same line as its word, and inside the closing bracket.
+  const unit = !suppressMark && mark && mark !== '־';
   const word = (
     <>
       <span
@@ -201,7 +200,7 @@ export function TokenSpan({
         }}
         className={`token${nativeSelection ? ' selectable' : ''}${selected ? ' selected' : ''}${synClass ? ` ${synClass}` : ''}${
           known ? ' known' : ''
-        }`}
+        }${opensClause ? ' opens-clause' : ''}${closesClause && !unit ? ' closes-clause' : ''}`}
         onClick={onClick}
         onDoubleClick={(e) => {
           // Prevent native double-tap word selection competing with marking.
@@ -244,8 +243,7 @@ export function TokenSpan({
   );
   return (
     <>
-      {/* Keeps punctuation on the same line as its word. */}
-      {!suppressMark && mark && mark !== '־' ? <span className="word-unit">{word}</span> : word}
+      {unit ? <span className={`word-unit${closesClause ? ' closes-clause' : ''}`}>{word}</span> : word}
       {needSpace && ' '}
     </>
   );

@@ -12,7 +12,7 @@ One row per configuration axis. Precedence: built-in < config file < env var
 | Display mode | localStorage `gr:displayMode` | `both` | `original` \| `gloss` \| `both` | active | zod parse w/ fallback | ui | 2026-07-19 |
 | Theme | localStorage `gr:theme` | `system` | `system` \| `light` \| `dark` (sets `data-theme` on `<html>`) | active | zod parse w/ fallback | ui | 2026-07-06 |
 | Reading size | localStorage `gr:readingScale` | `1` | 0.8–1.8, 0.1 step (CSS var `--reading-scale`, not viewport zoom) | active | clamped on load | ui | 2026-07-06 |
-| Syntax highlight | localStorage `gr:syntax` | `on` | `on` \| `off` (tap-to-highlight clause by role) | active | default-on unless `off` | ui | 2026-07-06 |
+| Syntax highlight | localStorage `gr:syntax` | `on` | `on` \| `off` (tap-to-highlight clause by role; in the Greek NT, also the sentence's other clauses in grey) | active | default-on unless `off` | ui | 2026-07-06 |
 | Vocabulary mode | localStorage `gr:vocab` | `on` | `on` \| `off` (hide glosses for known words in Both mode) | active | default-on unless `off` | ui | 2026-07-19 |
 | Hold selects text | localStorage `gr:holdToSelect` | `on` | `on` (native selection) \| `off` (legacy mark/gloss) | active | default-on unless `off`, including upgrades | ui | 2026-10-11 |
 | Quick marking scope (double-tap / legacy hold) | localStorage `gr:vocabMarkLexeme` | `off` | `on` (whole lexeme) \| `off` (just this parse) | active | default-off unless `on` | ui | 2026-07-06 |

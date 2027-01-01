@@ -14,6 +14,7 @@ import { ENGLISH_PSALMS, lxxLines, lxxTitleWords, missingVersesNote } from './gr
 import { englishLinePairs } from './englishLines';
 import { BsbInterlinearText } from './BsbInterlinearText';
 import { DivineName } from './DivineName';
+import { spaceAfter } from './afterWord';
 import { TokenSpan } from './TokenSpan';
 import { stripLxxEditorialMarks, stripLxxEditorialText } from './lxxEditorial';
 import { roleClass } from './syntax';
@@ -95,6 +96,8 @@ interface Props {
   selectedId: string | null;
   /** Clause id of the selected token; its clause-mates are highlighted. */
   selectedClauseId: string | null;
+  /** Place of the selected token in its sentence (Greek NT); the sentence's clauses are bracketed. */
+  selectedSentence?: Sentence;
   /** Whether clause/role highlighting is enabled (Settings). */
   syntaxOn: boolean;
   /** Vocabulary mode: hide glosses for known words (Both mode only). */
@@ -105,6 +108,35 @@ interface Props {
   /** Toggle a word known (double-tap, or opt-in long-press in Gloss/Both). */
   onMark(token: ReadingToken): void;
   onSelect(token: ReadingToken): void;
+}
+
+type Sentence = NonNullable<NonNullable<ReadingToken['syntax']>['sentence']>;
+
+/** Role tint: the words of the tapped clause, and its subject wherever that stands. */
+function roleTint(token: ReadingToken, sentence: Sentence, selected: Sentence): string | undefined {
+  if (sentence.clause === selected.clause) return sentence.joins ? undefined : roleClass(token.syntax?.role);
+  return selected.subject?.id === token.id ? roleClass('s') : undefined;
+}
+
+/** Shade of a clause in the tapped word's sentence: darker where the subject is the tapped clause's. */
+function clauseShade(sentence: Sentence, selected: Sentence | undefined): string {
+  if (sentence.clause === selected?.clause) return 'clause current';
+  return sentence.subject && sentence.subject.id === selected?.subject?.id ? 'clause same-subject' : 'clause';
+}
+
+/**
+ * A line's words, split where the clause changes. Each run keeps its own element
+ * whether shaded or not, so that selecting a word never remounts it.
+ */
+function clauseRuns(tokens: ReadingToken[]): { sentence?: Sentence; tokens: ReadingToken[] }[] {
+  const runs: { sentence?: Sentence; tokens: ReadingToken[] }[] = [];
+  for (const token of tokens) {
+    const sentence = token.syntax?.sentence;
+    const last = runs[runs.length - 1];
+    if (last && last.sentence?.id === sentence?.id && last.sentence?.clause === sentence?.clause) last.tokens.push(token);
+    else runs.push({ sentence, tokens: [token] });
+  }
+  return runs;
 }
 
 const verseGlosses = new WeakMap<ReadingVerse['tokens'], Map<number, string>>();
@@ -123,7 +155,9 @@ function lxxVerseGlosses(verse: ReadingVerse): Map<number, string> {
  * One verse: superscript number + token flow. Hebrew flows right-to-left
  * (dir on the verse text container, not per token) unless gloss mode makes
  * the running text English. When a word is selected and syntax highlighting
- * is on, every token sharing its clause is tinted by grammatical role.
+ * is on, every token sharing its clause is tinted by grammatical role. In the
+ * Greek NT the rest of its sentence is shown too: brackets around each clause, and
+ * the other clauses in grey, darker where they share the word's clause's subject.
  */
 export const VerseView = memo(function VerseView({
   verse,
@@ -135,6 +169,7 @@ export const VerseView = memo(function VerseView({
   mode,
   selectedId,
   selectedClauseId,
+  selectedSentence,
   syntaxOn,
   vocabOn,
   holdToSelect,
@@ -326,9 +361,15 @@ export const VerseView = memo(function VerseView({
   const longPressAction = holdToSelect ? 'select' : vocabActive ? 'mark' : 'gloss';
   const verseNumber = <sup className="verse-num">{verse.verse}</sup>;
 
-  function renderToken(token: ReadingToken) {
-    const synClass =
-      syntaxOn && selectedClauseId && token.syntax?.clauseId === selectedClauseId
+  const shaded = (sentence?: Sentence) =>
+    Boolean(syntaxOn && sentence && sentence.id === selectedSentence?.id);
+
+  function renderToken(token: ReadingToken, index: number, run: ReadingToken[]) {
+    const sentence = token.syntax?.sentence;
+    const inSentence = shaded(sentence);
+    const synClass = sentence
+      ? inSentence && selectedSentence ? roleTint(token, sentence, selectedSentence) : undefined
+      : syntaxOn && selectedClauseId && token.syntax?.clauseId === selectedClauseId
         ? roleClass(token.syntax?.role)
         : undefined;
     return (
@@ -338,6 +379,9 @@ export const VerseView = memo(function VerseView({
         mode={mode}
         selected={token.id === selectedId}
         synClass={synClass}
+        opensClause={inSentence && sentence?.opens}
+        closesClause={inSentence && sentence?.closes}
+        omitSpace={sentence && index === run.length - 1}
         known={vocabOn && isKnown(token, knownLexemes, knownParses)}
         longPressAction={longPressAction}
         doubleTapMark={vocabOn}
@@ -360,7 +404,16 @@ export const VerseView = memo(function VerseView({
             {first && !poetic && verseNumber}
             <span className={poetic ? `verse-text poetry-line poetry-line-${indent}` : 'verse-text'} dir={dir}>
               {first && poetic && verseNumber}
-              {tokens.map(renderToken)}
+              {clauseRuns(tokens).map(({ sentence, tokens: run }) => sentence ? (
+                <Fragment key={run[0]!.id}>
+                  <span
+                    className={shaded(sentence) ? clauseShade(sentence, selectedSentence) : undefined}
+                  >
+                    {run.map(renderToken)}
+                  </span>
+                  {spaceAfter(run[run.length - 1]!) && ' '}
+                </Fragment>
+              ) : run.map(renderToken))}
             </span>
           </Fragment>
         );

@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- In the Greek New Testament, tapping a word shows its whole sentence, across verses, with brackets around each clause. The tapped clause keeps its colours by grammatical role; the others are grey, darker where they have the same subject. In Hebrews 1:1–4 this sets the clauses about God apart from those about the Son. The subject is coloured also where it stands in another clause, and the word details name it and give the range of a sentence longer than a verse.
 - Transliterations in every word search: `hesed`, `chesed` or `khesed` finds חֶסֶד, `psyche` or `psuche` ψυχή. Search by word asks "Did you mean…" with the closest words, unless the text is an English meaning.
 - "Word families" in Search by word: finds a word and the words of its family together, with the other fields and the scope as set.
 - Word families: tick the box above any word list to see it by family, the words of one root that are close in meaning, Greek and Hebrew (with Aramaic). A family lists its words with their counts; each opens its own window, and the ticked ones can be searched together. The search finds a family by any of its words, with or without accents, in Latin letters, by Strong's number or in English.

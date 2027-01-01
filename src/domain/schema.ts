@@ -138,6 +138,25 @@ export const ReadingTokenSchema = z.object({
        * `role` above is then only its place inside that clause (usually "v").
        */
       participle: z.object({ use: z.string(), role: z.string().optional() }).optional(),
+      /**
+       * The word's place in its sentence, Greek NT only (in the Hebrew source a
+       * sentence is always one verse): see `sentencesByWord` in lowfat.ts.
+       */
+      sentence: z.object({
+        /** Shared by the sentence's words. */
+        id: z.string(),
+        /** "1:1–4" */
+        range: z.string(),
+        /** Number of the word's clause in the sentence. */
+        clause: z.number().int().positive(),
+        /** The word begins or ends its clause. */
+        opens: z.boolean().optional(),
+        closes: z.boolean().optional(),
+        /** The word only joins or introduces its clause (καί, ἵνα) and has no role in it. */
+        joins: z.boolean().optional(),
+        /** The clause's subject, maybe in another clause or sentence. */
+        subject: z.object({ id: z.string(), text: z.string(), ref: z.string() }).optional(),
+      }).optional(),
     })
     .optional(),
   lxxContextGloss: z.object({

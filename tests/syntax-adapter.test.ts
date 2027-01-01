@@ -68,4 +68,28 @@ describe('lowfat syntax read', () => {
     expect(oneWord[0]!.syntax).toMatchObject({ role: 'adv', participle: { use: 'adverbial' } });
     expect(oneWord[1]!.syntax!.participle).toBeUndefined();
   });
+
+  it('gives the words of a sentence one id and its range, across verses', () => {
+    const word = (verse: number, n: number) => `<w ref="HEB 1:${verse}!${n}" xml:id="n${verse}${n}">α</w>`;
+    const out = greekXmlToChapters(
+      `<book><sentence><wg>${word(4, 1)}<wg class="cl">${word(1, 1)}</wg></wg></sentence><sentence>${word(5, 1)}</sentence></book>`,
+      { sourceId: 'test', book: bookInfo('gnt', 19)! },
+    ).flatMap((c) => c.verses.flatMap((v) => v.tokens));
+    expect(out.map((t) => [t.syntax!.sentence!.id, t.syntax!.sentence!.range])).toEqual([
+      ['n11', '1:1–4'], ['n11', '1:1–4'], ['n51', '1:5'],
+    ]);
+  });
+
+  it('numbers clauses, keeps joining words with them and finds a shared subject', () => {
+    const out = read(
+      `<wg class="cl" rule="CLaCL"><wg class="cl" rule="ADV-S-V">`
+      + `<wg class="cl" role="adv" rule="V-O">${w(1, 'λαλήσας', `${ptcp()} role="v" subjref="n3"`)}${w(4, 'λόγον', 'role="o"')}</wg>`
+      + `<wg class="np" role="s">${w(2, 'ὁ', 'class="det"')}${w(3, 'θεὸς', 'class="noun" head="true"')}</wg>`
+      + `${w(5, 'ἐλάλησεν', `${finite} subjref="n3"`)}</wg>`
+      + `${w(6, 'καὶ', 'class="conj"')}<wg class="cl" rule="S-V">${w(7, 'ὃς', 'class="pron" role="s" referent="n4"')}${w(8, 'ἦλθεν', finite)}</wg></wg>`,
+    ).map((t) => t.syntax!.sentence!);
+    expect(out.map((s) => s.clause)).toEqual([1, 2, 2, 1, 2, 3, 3, 3]);
+    expect(out.map((s) => s.subject!.text)).toEqual(['θεὸς', 'θεὸς', 'θεὸς', 'θεὸς', 'θεὸς', 'λόγον', 'λόγον', 'λόγον']);
+    expect(out.map((s) => `${s.opens ? '[' : ''}${s.closes ? ']' : ''}`)).toEqual(['[', '[', '', ']', ']', '[', '', ']']);
+  });
 });
