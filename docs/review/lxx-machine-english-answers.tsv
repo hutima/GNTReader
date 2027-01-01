@@ -808,3 +808,86 @@ work	ref	verdict	english	confidence	reason
 056	6:20	keep		high	
 056	6:21	keep		high	
 056	6:22	fix	“O king,{1}|I am{3}|still{2}|alive,{4}|and{5}|God{8,9}|has saved{6}|me{7}|from{10}|the{11}|lions,{12}|because{13}|righteousness{14}|was found{17}|in{15}|me{16}|before{18}|him.{19}|And{20}|before{21}|you{23}|too,{22}|O king,{24}|neither{25}|fault{26}|nor{27}|sin{28}|was found{29}|in{30}|me.{31}|But{33}|you{32}|listened to{34}|men{35}|who mislead{36}|kings,{37}|and{38}|you threw{39}|me{40}|into{41}|the{42}|den{43}|of{44}|lions{45}|for{46}|destruction.”{47}	high	The participle πλανώντων means “who mislead” and βασιλεῖς supplies only “kings.”
+056	6:23	keep		high	
+056	6:24	keep		high	
+056	6:25	keep		high	
+056	6:26	keep		high	
+056	6:27	keep		high	
+056	6:28	fix	And{1}|King{2,3}|Darius{4}|was added{5}|to{6}|his{9}|people,{7,8}|and{10}|Daniel{11}|was set{12}|over{13}|the{14}|kingdom{15}|of Darius.{16}|And{17}|Cyrus{18}|the{19}|Persian{20}|received{21}|his{24}|kingdom.{22,23}	high	The name Darius was tied to the article instead of Δαρεῖος.
+056	7:1	keep		high	
+056	7:2	keep		high	
+056	7:3	keep		high	
+056	7:4	keep		high	
+056	7:5	keep		medium	The Greek gives no explicit subject for the singular verb of speaking.
+056	7:6	keep		high	
+056	7:7	keep		high	
+056	7:8	keep		high	
+056	7:9	keep		high	
+056	7:10	keep		high	
+056	7:11	fix	I was paying attention{1}|then{2}|to the{3}|sound{4}|of the{5}|great{7,8}|words{6}|that{9}|the{10}|horn{11}|was speaking;{12}|I was{14}|watching,{13}|and{15}|the{17}|beast{18}|was beaten to death,{16}|and{19}|its{23}|body{21,22}|was destroyed{20}|and{24}|given over{25}|to{26}|burning{27}|with fire.{28}	medium	The sound is the object of Daniel’s attention and the article supplies no cause.
+056	7:12	keep		high	
+056	7:13	keep		high	
+056	7:14	keep		high	
+056	7:15	fix	And{1}|as I,{3}|Daniel,{4}|grew weary{2}|over{5}|these things{6}|in{7}|the{8}|vision{9}|of the{10}|night,{11}|my{16}|thoughts{14,15}|troubled{12}|me.{13}	high	The opening participle needs a clause in English to distinguish Daniel from his thoughts.
+056	7:16	keep		high	
+056	7:17	keep		high	
+056	7:18	keep		high	
+056	7:19	fix	Then{1}|I wanted{2}|to learn the details{3}|about{4}|the{5,7}|fourth{8}|beast{6}|that{9}|destroyed{10}|everything{11}|and{12}|was exceedingly frightening.{13}|And{14}|look,{15}|its{18}|teeth{16,17}|were of iron{19}|and{20}|its{23}|claws{21,22}|of bronze,{24}|devouring{25}|everyone{26}|all around{27}|and{28}|walking about{29}|on its{30}|feet;{31}	high	The printed περιπατοῦντες means walking about.
+056	7:20	fix	and{1}|about{2}|its{6}|ten{4}|horns{3,5}|that were{7}|on{8}|its head,{9,10}|and{11}|about the{12,14}|one{13}|other{15}|that grew,{16,17}|and{18}|by{20}|which{21}|three{22}|fell out,{19}|and{23}|that{26}|horn{24,25}|had{27}|eyes{28}|and{29}|a mouth{30}|speaking{31}|great things,{32}|and{33}|its{36}|appearance{34,35}|surpassed{37}|the{38}|others.{39}	high	The translated article in “the others” was left in an empty phrase.
+056	7:21	keep		high	
+056	7:22	fix	until{1,2}|the{4}|Ancient{5}|of Days{6}|came,{3}|and{7}|he gave{10}|judgment{8,9}|to the{11}|holy ones{12}|of the{13}|Most High,{14}|and{15}|the{16}|time{17}|was granted,{18}|and{19}|the{23}|holy ones{24}|took possession{22}|of the{20}|kingdom.{21}	high	The passive ἐδόθη says the time was granted.
+056	7:23	fix	And{1}|it was said{2}|to me{3}|concerning{4}|the{5,7}|fourth{8}|beast{6}|that{9}|there will be{12}|a fourth{11}|kingdom{10}|on{13}|the{14}|earth{15}|that{16}|will differ{17}|from{18}|all{19}|the{20}|earth,{21}|and{22}|it will devour{23}|the whole{24,25}|earth{26}|and{27}|devastate{28}|it{29}|and{30}|pulverize{31}|it.{32}	high	The final αὐτήν was aligned to “fine” instead of “it.”
+056	7:24	fix	And{1}|the{2}|ten{3}|horns{4}|of the{5}|kingdom{6}|are ten{7}|kings{8}|who will arise,{9}|and{10}|the{11}|other{12}|king{13}|will arise{16}|after{14}|these,{15}|and{17}|he{18}|will surpass{19,21}|the{22}|former ones{23}|in wickedness,{20}|and{24}|he will humble{27}|three{25}|kings,{26}	high	The comparison with ὑπέρ says the new king exceeds his predecessors in evil.
+056	7:25	keep		high	
+056	7:26	keep		medium	The object of the final infinitives is implicit.
+056	7:27	fix	And{1}|the{2}|kingdom{3}|and{4}|the{5}|authority{6}|and{7}|their{10}|greatness{8,9}|and{11}|the{12}|rule{13}|of all{14}|the{15}|kingdoms{19}|under{16}|heaven{17,18}|he gave{20}|to a holy{22}|people{21}|of the highest rank,{23}|to reign{24}|over an everlasting{26}|kingdom,{25}|and{27}|all{28}|authorities{29}|will be subject{31}|to him{30}|and{32}|obey{33}|him{34}|until{35}|the conclusion{36}|of the{37}|word.’{38}	medium	The dative ὑψίστῳ agrees with λαῷ and describes the people.
+056	7:28	keep		high	
+056	8:1	keep		high	
+056	8:2	keep		high	
+056	8:3	keep		high	
+056	8:4	keep		high	
+056	8:5	keep		high	
+056	8:6	keep		high	
+056	8:7	fix	And{1}|I saw{2}|it{3}|moving{4}|toward{5}|the{6}|ram,{7}|and{8}|it was enraged{9}|at{10}|it{11}|and{12}|struck{13}|the{14}|ram{15}|and{16}|shattered{17}|its{21}|two{19}|horns,{18,20}|and{22}|there was{24}|no longer{23}|strength{25}|in{26}|the{27}|ram{28}|to stand{29}|against{30}|the{31}|goat,{32}|and{33}|it hurled{34}|it{35}|to{36}|the{37}|ground{38}|and{39}|crushed{40}|it,{41}|and{42}|there was{44}|no{43}|one{45}|to rescue{46}|the{47}|ram{48}|from{49}|the{50}|goat.{51}	high	The article ὁ supplies “one” in the phrase about rescue.
+056	8:8	fix	And{1}|the{2}|male goat{3,4,5}|grew very strong,{6,7}|and{8}|when{9}|it had grown strong,{10}|its{12}|great{15,16}|horn{13,14}|was broken,{11}|and{17}|another{19}|four{20}|horns{21}|came up{18}|behind{22}|it,{23}|toward{24}|the{25}|four{26}|winds{27}|of{28}|heaven.{29}	high	The article τῶν was incorrectly linked to “male.”
+056	8:9	keep		high	
+056	8:10	keep		high	
+056	8:11	fix	until{1}|the{2}|commander-in-chief{3}|rescues{4}|the{5}|captives,{6}|and{7}|because of{8}|him{9}|the{10,12}|age-old{13,14}|mountains{11}|were dashed down,{15}|and{16}|their{20}|place{18,19}|and{21}|sacrifice{22}|were removed,{17}|and{23}|he set{24}|it{25}|down to{26}|the ground{27}|upon{28}|the{29}|earth,{30}|and{31}|they prospered,{32}|and{33}|it happened,{34}|and{35}|the{36}|holy place{37}|will be laid waste.{38}	medium	The collective αἰχμαλωσία refers to the people being rescued.
+056	8:12	keep		high	
+056	8:13	fix	And{1}|I heard{2}|another{3}|holy one{4}|speaking,{5}|and{6}|the{8}|other{9}|holy one{10}|said{7}|to the{11}|Phelmoni{12}|who{13}|was speaking,{14}|“How long{15,16}|will the vision{17,18}|stand,{19}|and{20}|the{21}|sacrifice{22}|that{23}|was taken away,{24}|and{25}|the{26}|sin{27}|of desolation{28}|that{29}|was given,{30}|and{31}|the{32}|holy places{33}|lie in ruins{34}|for trampling?”{35,36}	medium	The second “how long” was attached solely to the article τὰ.
+056	8:14	keep		high	
+056	8:15	fix	And{1}|it happened{2}|that while{3,4}|I{6}|was watching{5}|the{9}|vision,{10}|I,{7}|Daniel,{8}|was seeking{11}|to understand it,{12}|and{13}|look,{14}|there stood{15}|before{16}|me{17}|one like{18}|the appearance{19}|of a man.{20}	high	The two first-person pronouns belong to separate clauses and καί introduces the apparition.
+056	8:16	fix	And{1}|I heard{2}|a voice{3}|of a man{4}|in{5}|the midst{6}|of the{7}|Ulai,{8}|and{9}|he called{10}|and{11}|said,{12}|“Gabriel,{13}|explain{14}|to that man{15}|the{16}|vision.”{17}|And{18}|crying out,{19}|the{21}|man{22}|said,{20}|“The{27}|vision{28}|is for{23}|that{26}|command.”{24,25}	high	The causative sense of συνέτισον was partly linked to the pronoun ἐκεῖνον.
+056	8:17	keep		medium	The literal time expression may refer to an appointed hour.
+056	8:18	fix	And{1}|while he{3}|was speaking{2}|with{4}|me,{5}|I fell asleep{6}|on{7}|my face{8}|on the ground,{9}|and{10}|touching{11}|me,{12}|he raised me up{13,14}|in{15}|the{16}|place.{17}	high	The upward movement belongs to ἤγειρέ and ἐπί marks the location.
+056	8:19	keep		high	
+056	8:20	keep		high	
+056	8:21	fix	And{1}|the{2}|male goat{3,4,5}|is{9}|the king{6}|of the{7}|Greeks.{8}|And{10}|the{11}|great{13,14}|horn{12}|that{15}|is between{16,17}|its{20}|eyes{18,19}|is he,{21}|the{22,24}|first{25}|king.{23}	high	The word “male” comes from τράγος and was linked to the article τῶν.
+056	8:22	keep		medium	The two plural participles allow some uncertainty about which horns are in view.
+056	8:23	keep		high	
+056	8:24	fix	And{1}|his{5}|strength{3,4}|will be made firm,{2}|and{6}|not{7}|by{8}|his own{11}|strength,{9,10}|and{12}|he will destroy{14}|astonishingly{13}|and{15}|will prosper{16}|and{17}|will act{18}|and{19}|will destroy{20}|mighty men{21}|and{22}|the people{23}|of the holy ones.{24}	high	The article τῇ belongs with strength and “his own” expresses αὐτοῦ.
+056	8:25	unsure		low	The phrase συναγωγὴν χειρὸς is unclear and the object of the final verb is unstated.
+056	8:26	keep		high	
+056	8:27	keep		high	
+056	9:1	keep		high	
+056	9:2	unsure		low	The object of ἐγεῖραι and the relation of the command to the land are unclear.
+056	9:3	keep		high	
+056	9:4	fix	And{1}|I prayed{2}|to{3}|the Lord{4}|God,{5,6}|I made confession{7}|and{8}|said,{9}|“Look,{10}|Lord,{11}|you{12}|are{13}|the{14,16}|great{17}|God,{15}|and{18}|the{19}|mighty{20}|and{21}|the{22}|awe-inspiring one,{23}|who keeps{24}|the{25}|covenant{26}|and{27}|the{28}|mercy{29}|for those{30}|who love{31}|you{32}|and{33}|for those{34}|who keep{35}|your{38}|ordinances.{36,37}	high	The adjective φοβερός describes God as inspiring fear.
+056	9:5	keep		high	
+056	9:6	keep		high	
+056	9:7	fix	To you,{1}|O Lord,{2}|belongs righteousness,{3,4}|and{5}|to us{6}|the{7}|shame{8}|of face,{9,10}|as on{11}|this day,{12,13,14}|to the men{15}|of Judah{16}|and{17}|those living{18}|in{19}|Jerusalem{20}|and{21}|to all{22}|the{23}|people{24}|of Israel,{25}|to the{26}|nearest{27}|and{28}|the{29}|farther off,{30}|in{31}|all{32}|the{33}|countries{34}|to{35}|which{36}|you have scattered{37}|them{38}|there{39}|in{40}|the{41}|offense{42}|with which{43}|they offended{44}|against{45}|you.{46}	high	The article τῷ at position 29 belongs to the people farther away.
+056	9:8	keep		high	
+056	9:9	keep		high	
+056	9:10	keep		high	
+056	9:11	keep		high	
+056	9:12	fix	And{1}|he has confirmed{2}|for us{3}|his{6}|ordinances,{4,5}|all that{7}|he spoke{8}|against{9}|us{10}|and{11}|against{12}|our{15}|judges,{13,14}|all the judgments{16}|you passed{17}|on us,{18}|to bring{19}|upon{20}|us{21}|great{23}|evils,{22}|such as{24}|had not{25}|happened{26}|under{27}|heaven{28,29}|like what{30}|has happened{31}|in{32}|Jerusalem.{33}	high	The first dative ἡμῖν was omitted.
+056	9:13	keep		high	
+056	9:14	keep		high	
+056	9:15	fix	And{1}|now,{2}|Master,{3}|Lord{4}|our{7}|God,{5,6}|who{8}|brought{9}|your{12}|people{10,11}|out of{13}|Egypt{14}|with your{17}|raised{18,19}|arm{15,16}|and{20}|made{21}|for yourself{22}|a name,{23}|as on{24}|this day,{25,26,27}|we have sinned,{28}|we have acted ignorantly.{29}	high	The preposition “on” belongs with κατά instead of the article τὴν.
+056	9:16	keep		high	
+056	9:17	keep		high	
+056	9:18	keep		high	
+056	9:19	fix	O Lord,{1}|listen{2}|and{3}|act,{4}|and{5}|do not{6}|delay,{7}|for your own sake,{8,9}|O Master,{10}|because{11}|your{14}|name{12,13}|has been called{15}|upon{16}|your{19}|city{17,18}|Zion{20}|and{21}|upon{22}|your{25}|people{23,24}|Israel.”{26}	high	The reflexive σεαυτοῦ was linked only to “sake.”
+056	9:20	keep		high	
+056	9:21	keep		high	
+056	9:22	keep		high	
