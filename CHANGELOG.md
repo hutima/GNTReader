@@ -5,6 +5,7 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- Variant notes of Mark 1:1, 1:40 and Hebrews 9:19: the Byzantine text adds its words too; the notes read as if it had them in place of the word printed here.
 - Tapping a pronoun in the Greek New Testament puts a blue outline around the word it refers to, whatever the pronoun's role: ὃν in Hebrews 1:2 outlines υἱῷ. It follows the "Syntax highlight" setting, and the highlight guide (ⓘ) explains it.
 - On phones, swipe up on the top of the word details to open them to nearly the full screen. Swipe down once for the normal height, and again, or in one long swipe, to close.
 - The Greek New Testament shows where printed editions differ: a small letter follows the words, in the Original and Gloss views, and a tap on it opens what Westcott-Hort, Tregelles, Nestle-Aland, the Byzantine text and others print there, from the apparatus of the SBL Greek New Testament (CC BY 4.0). Settings › Variant notes has Off, Main (the default: where Westcott-Hort, Tregelles or Nestle-Aland has another reading, 1,999 notes) and All (6,934).

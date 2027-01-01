@@ -22,6 +22,10 @@ const book = (num: string) => JSON.parse(readFileSync(resolve(process.cwd(), `pu
 const note = (word: number, editions: string): VariantNote => [word, 'α', 'WH', [['β', editions]]];
 
 describe('variant note parser', () => {
+  it('supplies the plus that the source leaves to be understood', () => {
+    expect(book('02')['1:1']![0]![3]).toEqual([['+ υἱοῦ θεοῦ', 'Treg NA28'], ['+ υἱοῦ τοῦ θεοῦ', 'RP']]);
+  });
+
   it('splits readings only where edition names end, not at a Greek question mark', () => {
     expect(parse('9 ἰδεῖν; προφήτην WH ] προφήτην ἰδεῖν; Treg NA28 RP')).toEqual(
       ['ἰδεῖν; προφήτην', 'WH', [['προφήτην ἰδεῖν;', 'Treg NA28 RP']]]);
