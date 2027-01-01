@@ -355,8 +355,9 @@ export function peekChapter(
   testament: Testament,
   bookNum: number,
   chapter: number,
+  edition?: OtEdition,
 ): ReadingChapter | undefined {
-  return memory.get(chapterKey(testament, bookNum, chapter));
+  return memory.get(chapterKey(testament, bookNum, chapter, edition));
 }
 
 /** Test hook: clear the in-memory cache. */

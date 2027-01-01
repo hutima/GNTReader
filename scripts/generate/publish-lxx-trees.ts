@@ -13,8 +13,7 @@ import { ntLexemeForLxxToken } from '../../src/io/lxxCrosswalk';
 import { inlineLxxGlossForToken, inlineLxxProvisionalGlossForToken } from '../../src/io/lxxGlosses';
 import { LXX_MANIFEST } from '../../src/io/lxxManifest';
 import { lxxMorphGlosses } from '../../src/io/lxxMorphGloss';
-import { lxxWordParts } from '../../src/io/lxxMorphology';
-import { stripLxxEditorialMarks } from '../../src/ui/lxxEditorial';
+import { lxxVisibleChunks } from '../../src/ui/lxxEditorial';
 
 globalThis.DOMParser = DOMParser as unknown as typeof globalThis.DOMParser;
 
@@ -30,16 +29,11 @@ interface Reading { ref: string; surface: string; punct: string; gloss: string; 
 function verseWords(verse: ReadingVerse, chapterLabel: string): Reading[] {
   const label = verse.editionText!.label;
   const display = verse.editionText!.display ?? verse.editionText!.text;
-  const marker = /^[0-9⁰¹²³⁴⁵⁶⁷⁸⁹]+(?=\s|\p{Script=Greek})/u.exec(display)?.[0];
-  const markerLength = marker?.normalize('NFKC') === label ? marker.length : 0;
   const tokens = new Map([...lxxContextTokens(verse, display), ...verse.tokens].map((t) => [t.wordIndex, t]));
   const formGlosses = lxxMorphGlosses(verse.tokens);
   const out: Reading[] = [];
   let prevChunk = '';
-  display.split(' ').forEach((sourceChunk, index) => {
-    const chunk = stripLxxEditorialMarks(index === 0 ? sourceChunk.slice(markerLength) : sourceChunk);
-    if (!chunk) return;
-    const parts = lxxWordParts(chunk);
+  lxxVisibleChunks(display, label).forEach(({ index, chunk, parts }) => {
     let token: ReadingToken | undefined = tokens.get(index + 1);
     const sentenceStart = /[.·;:?!]$/u.test(prevChunk.replace(/[[\]»”’'")]*$/u, ''));
     prevChunk = chunk;

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import type { ReadingToken } from '@/domain/schema';
+import type { ReadingToken, ReadingVerse } from '@/domain/schema';
 import { LXX_SOURCE, LXX_WORKS } from '@/io/lxxBooks';
 import { diagramLink } from '@/ui/diagramLink';
 
@@ -22,7 +22,12 @@ describe('link to Scripture Diagrammer', () => {
       lxxAnnotation: { parsing: '', confidence: 'high', verseLabel: '8a' },
       syntax: { sentence: { id: 's', range: '1:8a', clause: 1 } },
     };
-    expect(open(lxx)).toBe(`open=lxx:${Number(work)}:1:8a:3`);
+    const place = `open=lxx:${Number(work)}:1:8a`;
+    expect(open(lxx)).toBe(place); // the verse is not at hand
+    const printed = (text: string) =>
+      diagramLink({ ...token, ...lxx }, { editionText: { label: '8a', text } } as ReadingVerse)?.split('#')[1];
+    expect(printed('καὶ εἶπεν ὁ')).toBe(`${place}:3`);
+    expect(printed('καὶ ¶ ὁ')).toBe(`${place}:2`); // a detached mark is no word
     expect(open({ ...lxx, syntax: undefined })).toBeUndefined();
   });
 });

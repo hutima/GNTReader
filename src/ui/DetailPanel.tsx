@@ -20,6 +20,7 @@ import { chipHelp, describeMorph, displayGloss, expandLxxParsing, morphChips, po
 import { HelpTerm } from './HelpTerm';
 import { useSheetDrag } from './useSheetDrag';
 import { diagramLink } from './diagramLink';
+import { peekChapter } from '@/io/sources';
 import { humanizeClauseRule, ownClausePart, participleUse, roleClass, roleLabel } from './syntax';
 import { lexemeKey, parseKey } from './vocab';
 import { GntLxxSection } from './GntLxxSection';
@@ -115,7 +116,8 @@ export function DetailPanel() {
   const openLxx = contextual?.source === 'openlxx';
   const isLxx = Boolean(lxx || contextual || token.sourceId === LXX_SOURCE);
   const sentence = token.syntax?.sentence;
-  const diagram = diagramLink(token);
+  const diagram = diagramLink(token, lxx && peekChapter('ot', token.bookNum, token.chapter, 'lxx')
+    ?.verses.find((v) => v.editionText?.label === lxx.verseLabel));
   const ptcpUse = participleUse(token.syntax?.participle);
   const clauseOrder = humanizeClauseRule(token.syntax?.clauseRule, isLxx);
   const ownPart = sentence?.joins ? -1 : ownClausePart(token.syntax?.clauseRule, token.syntax?.role);
