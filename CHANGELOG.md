@@ -5,6 +5,8 @@ at PR time, never reconstructed; cite FL-NNN / ADR-NNNN where relevant.
 
 ## [Unreleased]
 
+- 184 more sentences of the Greek Old Testament, over half of them in 1 and 2 Kingdoms, have corrected syntax tags and diagrams, reviewed by a model.
+
 - Doubtful cases in the Greek Old Testament are decided by a model where one reading is clearly better: the grammar of 21 words (for example Daniel 4:16 ἀπενεώθη, "was struck dumb") and the syntax tags of 13 sentences in 1 Chronicles, 1 Esdras and 2 and 3 Maccabees. The other doubtful cases stay as they were.
 
 - The links from the Greek Old Testament to English verses are corrected for 51 verses; 22 of these Greek verses cover two or more English verses and now show all of them.
