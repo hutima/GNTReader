@@ -220,10 +220,10 @@ button {
 .bsb-text .bsb-pair .under {
   font-size: 0.8em;
 }
-/* A traditional square face: Arial Hebrew, in the .hbo list, looks like the sans-serif English above it. */
+/* Sans-serif: the thin strokes of a serif Hebrew face are hard to read at this size. */
 .bsb-text .bsb-pair .under.hbo {
   direction: rtl;
-  font-family: 'SBL Hebrew', 'Ezra SIL', 'Taamey Frank CLM', 'Times New Roman', serif;
+  font-family: 'Arial Hebrew', 'Noto Sans Hebrew', Arial, sans-serif;
   font-style: normal; /* not slanted under an italic psalm title */
 }
 /* A word the BSB leaves untranslated: a dash, drawn here so that it is never copied. */
