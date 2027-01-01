@@ -1,7 +1,8 @@
 import { foldAccents } from '@/domain/normalize';
-import type { ReadingLanguage } from '@/domain/schema';
+import type { PartOfSpeech, ReadingLanguage, ReadingToken } from '@/domain/schema';
 import aramaicGlosses from './aramaicGlosses.json';
 import aramaicStrongs from './aramaicStrongs.json';
+import numbersWithoutEntry from './hebrewNumbersWithoutEntry.json';
 
 /**
  * Strong's lexicon — whole Greek (~5.5k) and Hebrew (~8.7k) dictionaries as
@@ -83,12 +84,37 @@ export function bareHebrewStrong(strong: string): string {
 
 const ARAMAIC: ReadonlySet<string> = new Set(aramaicStrongs.map(String));
 
-/** MACULA's numbers for the ending "my"; the entry H2967 is another word. */
-const ENDING_MY = /^2967[ab]$/;
+/**
+ * MACULA numbers the article, the prefixes and the endings itself: a number with a letter (`0001b`, the
+ * Aramaic article) that has nothing to do with the entry of the same number (H1 "father"). All other words
+ * with a letter belong to that entry (`1254a`). The part of speech tells them apart, but for these words.
+ */
+const PART_POS: ReadonlySet<PartOfSpeech> = new Set<PartOfSpeech>(['article', 'conjunction', 'preposition', 'pronoun', 'particle', 'unknown']);
+const WHOLE_WORDS = /^(?:859[abc]|870a|1931[ab]|3861a|4478a)$/;
+
+export function isGrammaticalPart({ strong = '', pos }: Pick<ReadingToken, 'strong' | 'pos'>): boolean {
+  const number = normalizeStrong(strong);
+  return /^\d+[a-z]$/.test(number) && PART_POS.has(pos ?? 'unknown') && !WHOLE_WORDS.test(number);
+}
+
+const WITHOUT_ENTRY: ReadonlySet<string> = new Set(numbersWithoutEntry);
+/** The Aramaic "she, it" has the number of the Hebrew pronoun; its entry is H1932. */
+const ENTRY_OF: Readonly<Partial<Record<string, string>>> = { '1931b': '1932' };
+
+/** The dictionary entry of a Hebrew number ("1254a" → "1254"); empty for one that only MACULA has ("0001b"). */
+export function hebrewEntryNumber(strong: string, withoutEntry = WITHOUT_ENTRY): string {
+  const number = normalizeStrong(strong.trim());
+  return withoutEntry.has(number) ? '' : ENTRY_OF[number] ?? bareHebrewStrong(number);
+}
+
+/** The dictionary entry of a word of the Hebrew text. Some numbers stand for a word and for its ending (`4445a`). */
+export function hebrewEntryOf(word: Pick<ReadingToken, 'strong' | 'pos'>, withoutEntry?: ReadonlySet<string>): string {
+  return word.strong && !isGrammaticalPart(word) ? hebrewEntryNumber(word.strong, withoutEntry) : '';
+}
 
 /** Whether the entry of a Hebrew-list number is Aramaic ("Chaldee"), whatever text it is used in. */
 export function isAramaicStrong(strong: string): boolean {
-  return !/^[Gg]/.test(strong.trim()) && !ENDING_MY.test(normalizeStrong(strong)) && ARAMAIC.has(bareHebrewStrong(strong));
+  return !/^[Gg]/.test(strong.trim()) && ARAMAIC.has(hebrewEntryNumber(strong));
 }
 
 /** A number as the reader sees it: "H0002" → "H2(A)", as its entry is Aramaic. For display only, never a key. */
@@ -103,10 +129,22 @@ export function askedAramaicStrong(text: string): string | undefined {
   return number && ARAMAIC.has(number) ? number : undefined;
 }
 
-/** Whether a word of the text has the number that was typed. */
-export function matchesStrong(language: ReadingLanguage, strong: string, asked: string): boolean {
-  if (normalizeStrong(strong) === normalizeStrong(asked)) return true;
-  return language === 'hbo' && isAramaicStrong(strong) && askedAramaicStrong(asked) === bareHebrewStrong(strong);
+/**
+ * The Hebrew entry that a number with a letter asks for ("H1254a", "H2(A)"): empty when it has none ("H1b"),
+ * undefined for a plain number or any other text.
+ */
+export function askedLetteredStrong(text: string): string | undefined {
+  return askedAramaicStrong(text) ?? (/^h?0*[1-9]\d*[a-z]$/i.test(text.trim()) ? hebrewEntryNumber(text) : undefined);
+}
+
+/** Whether a word of the text has the number that was typed; a plain number finds all words of its entry. */
+export function matchesStrong(word: Pick<ReadingToken, 'language' | 'strong' | 'pos'>, asked: string): boolean {
+  if (!word.strong) return false;
+  const number = normalizeStrong(asked);
+  if (normalizeStrong(word.strong) === number) return true;
+  if (word.language !== 'hbo') return false;
+  const entry = hebrewEntryOf(word);
+  return entry !== '' && entry === (/^\d+$/.test(number) ? number : askedAramaicStrong(asked));
 }
 
 const EDITORIAL: Readonly<Partial<Record<string, string>>> = aramaicGlosses;
@@ -122,10 +160,7 @@ export function strongsEntry(
   strong: string,
 ): StrongsEntry | undefined {
   const index = byNumber.get(language);
-  const key = normalizeStrong(strong);
-  // Hebrew strongnumberx letter suffixes ("0871a") may not exist in the
-  // plain lexicon — fall back to the bare number.
-  return index?.get(key) ?? index?.get(key.replace(/[a-z]$/, ''));
+  return index?.get(language === 'hbo' ? hebrewEntryNumber(strong) : normalizeStrong(strong));
 }
 
 export const STRONGS_RESULT_CAP = 40;
@@ -143,8 +178,8 @@ export function searchStrongs(
 ): StrongsEntry[] {
   const q = query.trim();
   if (!q) return [];
-  const aramaic = entries[0]?.language === 'hbo' ? askedAramaicStrong(q) : undefined;
-  if (aramaic) return entries.filter((e) => normalizeStrong(e.strong) === aramaic);
+  const lettered = entries[0]?.language === 'hbo' ? askedLetteredStrong(q) : undefined;
+  if (lettered !== undefined) return entries.filter((e) => normalizeStrong(e.strong) === lettered);
   const digits = q.replace(/^[gh]/i, '').replace(/^0+/, '');
   const numeric = /^\d+[a-z]?$/i.test(digits);
   const needle = foldAccents(q);

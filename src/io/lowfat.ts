@@ -134,7 +134,7 @@ const HBO_POS: Record<string, PartOfSpeech> = {
   suffix: 'pronoun', // pronominal suffix
 };
 
-function hboPosOf(w: Element): PartOfSpeech {
+export function hboPosOf(w: Pick<Element, 'getAttribute'>): PartOfSpeech {
   const cls = w.getAttribute('class') ?? '';
   const type = w.getAttribute('type') ?? '';
   if (cls === 'verb' && /participle/i.test(type)) return 'participle';

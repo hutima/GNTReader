@@ -7,7 +7,7 @@ import { ntLexemeForLxxToken } from '@/io/lxxCrosswalk';
 import { lxxGlossForToken } from '@/io/lxxGlosses';
 import { loadChapter } from '@/io/sources';
 import { hebrewSourceId } from '@/io/hebrewLexicon';
-import { matchesStrong, normalizeStrong } from '@/io/strongs';
+import { hebrewEntryOf, matchesStrong, normalizeStrong } from '@/io/strongs';
 
 /**
  * Morphology/concordance search. Structured fields, no query DSL (reference
@@ -137,7 +137,10 @@ export function parseLxxMorphologyFeatures(parsing: string): LxxParsedFeatures {
 
 /** The id under which the dictionary counts a word; none for an uncertain parsing, which it leaves out. */
 function dictionarySourceId(token: ReadingToken): string | undefined {
-  if (token.language === 'hbo') return token.strong && hebrewSourceId(token.strong);
+  if (token.language === 'hbo') {
+    const entry = hebrewEntryOf(token);
+    return entry ? hebrewSourceId(entry) : undefined;
+  }
   if (!token.lemma || !token.pos) return undefined;
   const key = greekLexicalKey(token.lemma, token.pos);
   if (token.lxxAnnotation) return token.lxxAnnotation.confidence === 'low' ? undefined : `lxx:${key}`;
@@ -165,25 +168,21 @@ export function matchToken(token: ReadingToken, q: SearchQuery): boolean {
     if (!ok) return false;
   }
   const tokenStrong = token.strong ?? ntLexemeForLxxToken(token)?.strong;
+  const hasStrong = (asked: string) => matchesStrong({ language: token.language, strong: tokenStrong, pos: token.pos }, asked);
   if (q.strongsOnly && !tokenStrong) return false;
   if (q.strong?.trim()) {
-    if (!tokenStrong) return false;
-    if (!matchesStrong(token.language, tokenStrong, q.strong)) return false;
+    if (!hasStrong(q.strong)) return false;
   }
   const hasMultiStrongs = (q.strongs?.length ?? 0) > 0;
   const hasMultiLemmas = (q.lemmas?.length ?? 0) > 0;
   if (hasMultiStrongs || hasMultiLemmas) {
-    const normalizedTokenStrong = tokenStrong ? normalizeStrong(tokenStrong) : null;
-    const matchesStrong =
-      hasMultiStrongs &&
-      normalizedTokenStrong !== null &&
-      q.strongs!.some((s) => normalizeStrong(s) === normalizedTokenStrong);
+    const matchesNumber = hasMultiStrongs && q.strongs!.some(hasStrong);
     const foldedTokenLemma = token.lemma ? foldGreekSearch(token.lemma) : null;
     const matchesLemma =
       hasMultiLemmas &&
       foldedTokenLemma !== null &&
       q.lemmas!.some((l) => foldGreekSearch(l) === foldedTokenLemma);
-    if (!matchesStrong && !matchesLemma) return false;
+    if (!matchesNumber && !matchesLemma) return false;
   }
   if (q.pos && token.pos !== q.pos) return false;
   const m = token.morphology;

@@ -9,7 +9,8 @@ import { hebrewFamilies } from './hebrew-roots';
 import { fetchPinned, REPO_ROOT } from './harness';
 import { closeness, closePairs, ideas, translatedAlike, type Meaning } from './meanings';
 import { OT_BOOKS, otChapterFile } from '../../src/io/books';
-import { bareHebrewStrong } from '../../src/io/strongs';
+import { hboPosOf } from '../../src/io/lowfat';
+import { hebrewEntryOf } from '../../src/io/strongs';
 
 const json = <T>(path: string) => JSON.parse(readFileSync(join(REPO_ROOT, path), 'utf8')) as T;
 type Shard = Record<string, [string, GreekLexiconEntry['nt'], GreekLexiconEntry['lxx'], string]>;
@@ -49,7 +50,8 @@ const translations = new Map<Meaning, Map<string, number>>();
 for (const book of OT_BOOKS) for (let chapter = 1; chapter <= book.chapters; chapter++) {
   const xml = readFileSync(await fetchPinned('macula-hebrew', `WLC/lowfat/${otChapterFile(book, chapter)}`), 'utf8');
   for (const [word] of xml.matchAll(/<w [^>]*>/gu)) {
-    const meaning = hebrewMeanings.get(bareHebrewStrong(/ strongnumberx="([^"]*)"/u.exec(word)?.[1] ?? ''));
+    const getAttribute = (name: string) => new RegExp(` ${name}="([^"]*)"`, 'u').exec(word)?.[1] ?? null;
+    const meaning = hebrewMeanings.get(hebrewEntryOf({ strong: getAttribute('strongnumberx') ?? undefined, pos: hboPosOf({ getAttribute }) }));
     if (!meaning) continue;
     const counts = translations.get(meaning) ?? new Map<string, number>();
     for (const idea of ideas(/ english="([^"]*)"/u.exec(word)?.[1] ?? '')) counts.set(idea, (counts.get(idea) ?? 0) + 1);

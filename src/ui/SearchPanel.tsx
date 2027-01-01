@@ -4,7 +4,7 @@ import { booksOf } from '@/io/books';
 import { loadGreekHeadwords } from '@/io/greekHeadwords';
 import { loadGreekLexicon } from '@/io/greekLexicon';
 import { LXX_BOOKS, LXX_SOURCE } from '@/io/lxxBooks';
-import { askedAramaicStrong, loadStrongs, strongsEntry } from '@/io/strongs';
+import { askedLetteredStrong, loadStrongs, strongsEntry } from '@/io/strongs';
 import { preloadLexicons } from '@/io/preloadLexicons';
 import {
   buildRawGreekLexemes,
@@ -303,8 +303,8 @@ export function SearchPanel() {
     if (!raw) return merged;
     const folded = greek ? foldGreekSearch(raw) : foldAccents(raw);
     const lower = raw.toLowerCase();
-    const aramaic = greek ? undefined : askedAramaicStrong(raw);
-    if (aramaic) return merged.filter((row) => row.strongs.includes(`H${aramaic}`));
+    const lettered = greek ? undefined : askedLetteredStrong(raw);
+    if (lettered !== undefined) return merged.filter((row) => row.strongs.includes(`H${lettered}`));
     const found = merged.filter(
       (row) =>
         row.foldedLemma.includes(folded) ||
