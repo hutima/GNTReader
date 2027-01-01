@@ -21,7 +21,8 @@ Decisions: `docs/adr/0001-day-one-decisions.md` and its amendments. Sources: `do
 **Remove what depends on Wong's LXX-Swete-1930, which is GPL v3, by going back to the original scans of Swete on archive.org.** They are public domain; volumes [II](https://archive.org/details/oldtestamenting02swet) and [III](https://archive.org/details/oldtestamenting03swet) are already cited in `docs/data-sources-and-licenses.md`.
 
 - **Text taken from Wong:** 1 Kingdoms 4:22 and 8:22, 2 Kingdoms 23:30, 3 Kingdoms 1:49 and 18:9 (lost clauses), the additions in Wisdom 3:5–3:17, and the closing clause of Jeremiah 45:6. Type each from the scan. The printed Swete skips 2 Kingdoms 23:30, so that verse needs another public domain edition, or a note that Swete leaves it out.
-- **Text only compared with Wong:** the correction waves below used Wong as the first witness. Find out which corrections rest on Wong alone, and check only those against the scans. Do not read the rest again.
+- **Corrections that rest on Wong alone:** find them first by comparing text files and git history, without opening a scan. Where First1KGreek or Jasinski has the same reading, no scan is needed.
+- **Keep scan reading to a minimum (user rule): it is expensive.** Open only the pages of the passages above and of the corrections left on that list, several per page where they fall together. Read no whole books or chapters, and nothing twice: note page and result for each.
 - **Then:** retag only sentences whose words changed, republish `public/lxx-trees/`, drop Wong from `SourcesModal.tsx` and `docs/data-sources-and-licenses.md`, and make the scans the first witness in “Changing LXX text or data”.
 
 ## Architecture map (src/)
