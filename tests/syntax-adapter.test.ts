@@ -69,6 +69,17 @@ describe('lowfat syntax read', () => {
     expect(oneWord[1]!.syntax!.participle).toBeUndefined();
   });
 
+  it('says whom a pronoun refers to, through other pronouns, and nothing for other words', () => {
+    const out = read(
+      `<wg class="cl">${w(1, 'Παύλου', 'class="noun" lemma="Παῦλος" gloss="of Paul"')}${w(2, 'Σιλᾶν', 'class="noun" lemma="Σιλᾶς" gloss="Silas"')}`
+      + `${w(3, 'ἡμεῖς', 'class="pron" referent="n1 n2"')}${w(4, 'ἡμῖν', 'class="pron" referent="n3"')}${w(5, 'ὁ', 'class="det" referent="n1"')}`
+      + `${w(6, 'τοῦτο', 'class="pron" referent="n5"')}${w(7, 'ἐμός', 'class="adj" type="possessive" referent="n1"')}${w(8, 'αὐτός', 'class="pron" referent="n1 n9"')}${w(9, 'ἔχει', finite)}</wg>`,
+    ).map((t) => t.refersTo);
+    const both = [{ text: 'Παῦλος', gloss: 'Paul', ref: '1:1' }, { text: 'Σιλᾶς', gloss: 'Silas', ref: '1:1' }];
+    expect(out).toEqual([undefined, undefined, both, both, undefined, undefined, both.slice(0, 1), undefined, undefined]);
+    expect(read(`<wg class="cl">${w(1, 'Παῦλος', 'class="noun"')}${w(2, 'αὐτός', 'class="pron" referent="n1 gone"')}</wg>`)[1]!.refersTo).toBeUndefined();
+  });
+
   it('gives the words of a sentence one id and its range, across verses', () => {
     const word = (verse: number, n: number) => `<w ref="HEB 1:${verse}!${n}" xml:id="n${verse}${n}">α</w>`;
     const out = greekXmlToChapters(

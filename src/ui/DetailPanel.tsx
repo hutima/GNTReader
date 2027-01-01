@@ -173,6 +173,21 @@ export function DetailPanel() {
             </div>
           </>
         )}
+        {token.refersTo && (
+          <div className="row">
+            <dt>Refers to</dt>
+            <dd>
+              {token.refersTo.map(({ text, gloss, ref }, i) => (
+                <span key={text} className="refers-to">
+                  {i > 0 && '; '}
+                  <span className="grc" lang="grc">{text}</span>
+                  {gloss && ` “${gloss}”`}
+                  <span className="definition-source"> {ref}</span>
+                </span>
+              ))}
+            </dd>
+          </div>
+        )}
         {contextual && (
           <div className="row">
             <dt>Contextual gloss</dt>

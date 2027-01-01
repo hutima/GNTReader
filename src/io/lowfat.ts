@@ -414,6 +414,43 @@ function subjectText(w: Element): string {
   return lemma || (w.textContent ?? '').trim();
 }
 
+/** "of Jesus", "[was the] jar", "the disciples" → the noun alone, as its case is not the pronoun's. */
+const bareGloss = (gloss: string) =>
+  gloss.replace(/^(?:\[[^\]]*\]\s*|(?:of|to|for|in|with|by|from|on|at|the|an?)\s+)+/i, '') || gloss;
+
+/**
+ * The words a Greek pronoun (or ἐμός and the like) stands for. A link to another pronoun is
+ * followed to the word behind it. Nothing where a link leads to an article, a particle or a
+ * finite verb (a whole clause): half an answer would mislead.
+ */
+function antecedents(w: Element, byId: Map<string, Element>): ReadingToken['refersTo'] {
+  if (classOf(w) !== 'pron' && w.getAttribute('type') !== 'possessive') return undefined;
+  const linked = (el: Element) => (el.getAttribute('referent') ?? '').trim().split(/\s+/).filter(Boolean);
+  const found = new Map<string, NonNullable<ReadingToken['refersTo']>[number]>();
+  const seen = new Set([xmlIdOf(w)]);
+  for (let ids = linked(w); ids.length;) {
+    const next: string[] = [];
+    for (const id of ids) {
+      const el = byId.get(id);
+      if (seen.has(id)) continue;
+      if (!el) return undefined;
+      seen.add(id);
+      const further = classOf(el) === 'pron' ? linked(el) : [];
+      if (further.length) next.push(...further);
+      const ref = parseLowfatRef(el.getAttribute('ref'));
+      if (further.length) continue;
+      if (!ref || !/^(noun|adj|verb|pron|num)$/.test(classOf(el)) || isFinite(el)) return undefined;
+      const text = subjectText(el);
+      if (!found.has(text)) {
+        const gloss = classOf(el) === 'verb' ? el.getAttribute('gloss') : bareGloss(el.getAttribute('gloss') ?? '');
+        found.set(text, { text, ...(gloss ? { gloss } : {}), ref: `${ref.chapter}:${ref.verse}` });
+      }
+    }
+    ids = next;
+  }
+  return found.size ? [...found.values()] : undefined;
+}
+
 /** Word xml:id → its place in its `<sentence>`: range, clause and the clause's subject. */
 function sentencesByWord(words: [string, Element][]): Map<string, SentencePlace> {
   const byId = new Map(words);
@@ -533,6 +570,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
   const subCounter = new Map<string, number>();
   const clauseIds: ClauseIds = { byClause: new Map(), uses: new Map() };
   const sentences = sentencesByWord(words);
+  const byId = new Map(words);
   const glosses = reader.glossesOf?.(words);
 
   for (const [id, w] of words) {
@@ -551,6 +589,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
       reader.language === 'grc' && w.getAttribute('mood') === 'participle' ? participleUse(w) : undefined,
     );
     const sentence = sentences.get(id);
+    const refersTo = reader.language === 'grc' ? antecedents(w, byId) : undefined;
 
     const token: ReadingToken = {
       id,
@@ -572,6 +611,7 @@ function readChapters(xml: string, reader: WordReader, opts: LowfatReadOptions):
       pos: reader.posOf(w),
       morphology: reader.morphOf(w),
       syntax: sentence ? { ...syntax, sentence } : syntax,
+      ...(refersTo ? { refersTo } : {}),
       sourceRef: ref ?? undefined,
       provenance: 'given',
     };

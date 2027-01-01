@@ -176,6 +176,8 @@ else the nearest role-bearing `<wg>`) and its innermost **clause** (id + rule).
   and one to another chapter has no word to show. The LXX sentences are those its tags were
   made by; they have no subject links, so a subject is given only where it stands in the clause.
   The same noun repeated in a sentence counts as the same subject (John 1:1 λόγος).
+- 2027-01-01: Greek NT pronouns carry `refersTo`, the words the source's `referent` links lead to,
+  through other pronouns. Shown as the source has them; no rule of ours fills gaps.
 - Model impact: `ReadingToken.syntax = { role?, clauseId?, clauseRule? }`
   (optional, open role codes). IndexedDB `DB_VERSION` bumped 1 → 2 so cached
   chapters re-parse (raw XML is SW-cached, so offline-safe).
