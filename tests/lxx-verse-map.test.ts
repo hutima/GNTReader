@@ -37,6 +37,9 @@ describe('Swete to BSB verse map', () => {
     ['029', '29', '45', ['PRO 31:26', 'PRO 31:27']],
     ['030', '7', '16', ['ECC 7:15']],
     ['049', '1', '19', ['JER 1:19']],
+    ['004', '1', '9', ['NUM 1:9', 'NUM 1:10']],
+    ['015', '1', '51', ['1CH 1:48', '1CH 1:51']],
+    ['053', '2', '1', ['EZK 1:28', 'EZK 2:1']],
   ])('%s %s:%s', (work, chapter, verse, expected) => {
     expect(at(work, chapter, verse)).toEqual(expected);
   });
