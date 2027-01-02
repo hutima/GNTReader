@@ -1,11 +1,10 @@
 [
   {"ref": "8:12", "index": 7, "word": "ἔμπροσθεν", "annotation": ["ἔμπροσθεν", "", "adverb"], "note": "Indeclinable; the case belongs to the article, not to this word."},
-  {"ref": "4:21", "index": 8, "word": "τουτέστιν", "annotation": ["τουτέστιν", "", "adverb"], "note": "Fused τοῦτο ἐστίν introduces a clarification."},
   {"ref": "11:18", "index": 2, "word": "οὗ", "annotation": ["ὅς", "masc gen sg", "pronoun"], "note": "Refers to τροχόν in 11:17."},
   {"ref": "12:7", "index": 6, "word": "Ἑβραΐδι", "annotation": ["Ἑβραΐς", "fem dat sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "13:21", "index": 14, "word": "οὗ", "annotation": ["ὅς", "neut gen sg", "pronoun"], "note": "Temporal ἀφʼ οὗ."},
   {"ref": "16:15", "index": 19, "word": "Ἑβραΐδι", "annotation": ["Ἑβραΐς", "fem dat sg", "adjective"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
-  {"ref": "16:20", "index": 10, "word": "θεοπάτορα", "annotation": ["θεοπάτωρ", "masc acc sg", "adjective"], "note": "Modifies υἱόν."},
+  {"ref": "16:20", "index": 10, "word": "ἐθνοπάτορα", "annotation": ["ἐθνοπάτωρ", "masc acc sg", "adjective"], "note": "Modifies υἱόν."},
   {"ref": "17:9", "index": 15, "word": "Ἑβραίων", "annotation": ["Ἑβραῖος", "masc gen pl", "propernoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "18:3", "index": 6, "word": "προϊέμενοι", "annotation": ["προΐημι", "pres ptc mid masc nom pl", "participle"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "1:33", "index": 11, "word": "αὑτῶν", "annotation": ["ἑαυτοῦ", "fem gen pl", "pronoun"], "note": "Refers back to τροφάς."},
