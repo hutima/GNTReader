@@ -6,7 +6,7 @@
   {"ref": "5:10", "index": 16, "word": "λιβάνου", "annotation": ["λίβανος", "masc gen sg", "noun"], "note": "Frankincense, the common noun; not Lebanon."},
   {"ref": "3:9", "index": 7, "word": "μηδὲν", "annotation": ["μηδείς", "neut nom/voc/acc sg", "pronoun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "5:31", "index": 12, "word": "θοίναν", "annotation": ["θοίνη", "fem acc sg", "noun"], "note": "Doric -αν agrees with τήνδε."},
-  {"ref": "5:45", "index": 10, "word": "κατάστημα", "annotation": ["κατάστημα", "neut nom/voc/acc sg", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
+  {"ref": "5:45", "index": 10, "word": "κατάστεμα", "annotation": ["κατάστημα", "neut nom/voc/acc sg", "noun"], "note": "Grammar for a word without an entry, parsed from its verse (docs/review/lxx-missing-grammar-answers.tsv)."},
   {"ref": "4:1", "index": 1, "word": "Πάντη", "annotation": ["πάντη", "", "adverb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."},
   {"ref": "5:40", "index": 4, "word": "ὣς", "annotation": ["ὥς", "", "adverb"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
 ]

@@ -43,14 +43,5 @@
     "suggest": "πλειόνων",
     "note": "Unicode accent normalization.",
     "batchId": "025_b0001"
-  },
-  {
-    "sentenceId": 140,
-    "chapterLabel": "5",
-    "w": 15,
-    "surface": "διεσκεδάσθαι",
-    "suggest": "διεσκεδάσθαι",
-    "note": "Unicode accent normalization.",
-    "batchId": "025_b0001"
   }
 ]

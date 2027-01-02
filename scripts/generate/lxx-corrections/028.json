@@ -1,5 +1,5 @@
 [
-  {"ref": "2:18", "index": 5, "word": "ἐγκατέλειπες", "annotation": ["ἐγκαταλείπω", "imperf ind act 2nd sg", "verb"], "note": "Present stem λειπ-, unlike aorist λιπ-."},
+  {"ref": "2:18", "index": 5, "word": "ἐνκατέλειπες", "annotation": ["ἐγκαταλείπω", "imperf ind act 2nd sg", "verb"], "note": "Present stem λειπ-, unlike aorist λιπ-."},
   {"ref": "iva:2", "index": 5, "word": "ἐφύτευσαν", "annotation": ["φυτεύω", "aor ind act 3rd pl", "verb"], "note": "Explicit plural ending amid first-person singular verbs."},
   {"ref": "iva:2", "index": 8, "word": "σωρήκ", "annotation": ["σωρήκ", "indeclinable", "noun"], "note": "Vine variety, as in Isa 5:2."},
   {"ref": "14:15", "index": 2, "word": "Χριστέ", "annotation": ["Χριστός", "masc voc sg", "propernoun"], "note": "Low-confidence word, parsed from its verse (docs/review/lxx-low-confidence-answers.tsv)."}
