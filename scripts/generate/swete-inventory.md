@@ -1,5 +1,7 @@
 # Swete comparison inventory
 
+> **Retired witness (2027-01-02):** Wong's `LXX-Swete-1930` (GPL v3) has been retired. All Septuagint corrections now rest directly on the public-domain printed Swete scans (`docs/review/lxx-scan-evidence.tsv`) and Jasinski (`CC BY-SA 4.0`). This document describes the legacy local inventory module only.
+
 `swete_inventory.load(root)` returns reader work IDs mapped to full Wong
 labels (for example `Rut.1:2`) and diplomatic text. Dictionary insertion order
 follows the Wong versification file. `inspect(root)` also returns counts,

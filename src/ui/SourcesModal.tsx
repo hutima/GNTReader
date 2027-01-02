@@ -84,9 +84,11 @@ export function SourcesModal({ onClose }: { onClose: () => void }) {
               <Link href="https://github.com/OpenGreekAndLatin/First1KGreek/tree/eb81494731fd632f582c4b94634127bdbd596b43/data/tlg0527">
                 First Thousand Years of Greek project
               </Link>
-              , {CC_BY_SA}. This app corrects scan errors and restores missing verses, partly from{' '}
-              <Link href="https://github.com/sleeptillseven/LXX-Swete">LXX-Swete</Link> by Christoph Jasinski ({CC_BY_SA}) and{' '}
-              <Link href="https://github.com/eliranwong/LXX-Swete-1930">LXX-Swete-1930</Link> by Eliran Wong (GPL v3).
+              , {CC_BY_SA}. Scan errors and missing passages are verified against the public-domain printed Swete scans on the Internet Archive (
+              <Link href="https://archive.org/details/theoldtestamenti00unknuoft">Vol. I</Link>,{' '}
+              <Link href="https://archive.org/details/oldtestamenting02swet">Vol. II</Link>,{' '}
+              <Link href="https://archive.org/details/oldtestgreek00unknuoft">Vol. III</Link>) and{' '}
+              <Link href="https://github.com/sleeptillseven/LXX-Swete">LXX-Swete</Link> by Christoph Jasinski ({CC_BY_SA}).
               The adapted text stays under {CC_BY_SA}.
             </p>
             <p className="settings-note">

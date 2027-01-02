@@ -1,4 +1,6 @@
-# Wong local comparison
+# Wong local comparison (retired)
+
+> **Retired witness (2027-01-02):** Wong's `LXX-Swete-1930` (GPL v3) is no longer used as a source or witness for GNT Reader. All Septuagint corrections were verified against the public-domain printed Swete scans (`docs/review/lxx-scan-evidence.tsv`). This file documents the legacy local-only loader kept for existing unit tests.
 
 `swete_wong.load(root)` returns three-digit reader work IDs mapped to reader verse labels and Wong Greek. `inspect(root)` also returns a report for all 57 exports. This is comparison data only. No reader files are changed.
 

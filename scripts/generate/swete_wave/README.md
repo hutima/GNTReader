@@ -131,9 +131,9 @@ multiply the batches by that figure and compare that with what is left of the us
 
 ## Standards
 
-- Wong first, Jasinski second. Never supply a reading from memory.
-- Third source: only when Wong and Jasinski cannot settle an uncertain reading (for example both are missing, garbled or disagree), check another online LXX text or an English translation, and use it only as a tiebreaker between readings that fit the damaged Swete text. Name the source in the commit or wave note. Never replace a sound Swete reading with another edition's.
-- Do not commit Wong text dumps, plans or anything under `.generate-cache/`.
+- Printed Swete scans on archive.org (`theoldtestamenti00unknuoft`, `oldtestamenting02swet`, `oldtestgreek00unknuoft`) first, Jasinski (`CC BY-SA 4.0`) second. Wong's `LXX-Swete-1930` (GPL v3) is retired. Never supply a reading from memory.
+- Third source: only when the printed scans and Jasinski cannot settle an uncertain reading (for example damaged type or conflicting printings), check another public-domain or permissively licensed online LXX text or English translation, and use it only as a tiebreaker between readings that fit the damaged Swete text. Name the source in the commit or wave note. Never replace a sound Swete reading with another edition's.
+- Do not commit external text dumps, plans, scan images, or anything under `.generate-cache/`.
 - Worker reports are not proof. Read the `attest.py` flags and sample the tags before finishing a wave.
 
 ## Known follow-ups
@@ -142,7 +142,7 @@ multiply the batches by that figure and compare that with what is left of the us
   2026-12-30, mostly `024`-`026`, `033`, parts of `001`, `002`, `016`). Retag only those sentences, never whole books. Also correct the
   clear mistakes `tag_lint.py` shows in the wave 3-4 tags (`τίς ὁ Δαυείδ` all `s`, `ὄνομα τῷ ἑνὶ Βαανά` all `s`).
 - Catch-up wave, text: previously recorded fixes for shipped books wait in `pending-patches.json`; they include the damaged chapter openings of
-  `011`, `013` and `014`. By hand: add `011` 8:22 from Wong with `lxx_text.py insert` (it was fused into 8:21, which its patch cuts back);
+  `011`, `013` and `014`. By hand: add `011` 8:22 from the printed Swete scan with `lxx_text.py insert` (it was fused into 8:21, which its patch cuts back);
   `013` 14:1 holds only the chapter numeral `XIV` (Swete has no 14:1-20 there).
 
 - `.generate-cache/lxx-syntax/pending-patches.json` lists `[work, verse, before, after]` fixes found while checking reviewed books.

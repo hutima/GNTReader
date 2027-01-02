@@ -1,5 +1,7 @@
 # Swete supplementary sources
 
+> **Status (2027-01-02):** Wong's `LXX-Swete-1930` (GPL v3) has been retired. All Septuagint corrections now rest on the public-domain printed Swete scans (`docs/review/lxx-scan-evidence.tsv`) and Jasinski (`CC BY-SA 4.0`).
+
 ## Local source
 
 Christoph Jasinski, [LXX-Swete](https://github.com/sleeptillseven/LXX-Swete/tree/b54817435e4de153d045fd418385843b1bc716fa), edited from First1KGreek with corrections against manuscripts, is licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Credit Jasinski and the underlying Open Greek and Latin / Harvard College Library contributors, identify modifications, and distribute adaptations under the applicable share-alike terms. See the [First1KGreek Isaiah record](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0527.tlg048.1st1K-grc1%3A1/) for digital-edition attribution. Swete's historical printed edition is public domain in many jurisdictions. The digital transcription has its own license.

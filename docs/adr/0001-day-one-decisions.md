@@ -29,7 +29,7 @@ findings are summarized in `docs/restart.md` (reuse/strip plan).
 | Tests | Vitest + happy-dom; Testing Library for UI smoke |
 | Test verb | `npm test` (Vitest run); `npm run typecheck`; `npm run lint` |
 | Deploy target | GitHub Pages subpath — `base: './'` and relative paths everywhere |
-| License (this repo) | MIT for app code; data provenance in `docs/data-sources-and-licenses.md` |
+| License (this repo) | CC0-1.0 for app code and original files (supersedes initial MIT choice; see `LICENSE` and `package.json`); third-party data provenance and required CC BY-SA 4.0 / CC BY 4.0 terms in `docs/data-sources-and-licenses.md` |
 
 ## Domain model (NOT ScriptureDiagrammer's KrDocument)
 

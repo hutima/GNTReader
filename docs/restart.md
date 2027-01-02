@@ -1,6 +1,6 @@
 # restart.md — project state and reference
 
-Last updated 2027-01-01. **One piece of work is open, the removal of Wong's text, and it is in the hands of Gemini.** See “Open work”. Start anything else only when the user asks for it.
+Last updated 2027-01-02. **No open work blocks Claude:** the removal of Wong's `LXX-Swete-1930` dependency is **complete** (verified against the public-domain printed Swete scans in PRs #95, #96, #97, and this final cleanup PR). See “Open work”.
 The full work log, with the finished plans and prompts, is in git: `git show 16162c0:docs/restart.md`.
 
 ## What this project is
@@ -16,25 +16,20 @@ Decisions: `docs/adr/0001-day-one-decisions.md` and its amendments. Sources: `do
 - **Dictionary:** LXX and NT in one list; spellings of one word are one row, and two Strong's numbers are always two rows (user rule).
 - **Shared data:** `public/lxx-trees/` (diagrams) and `public/lxx-verse-map.json` (Greek verse to English verse).
 
-## Open work (asked for by the user, 2027-01-01)
+## Open work (completed 2027-01-02)
 
-One piece is open: the removal of Wong's text. **The user gave it to Gemini in Antigravity on 2027-01-01. Other sessions must not work on it unless the user says so.**
+Wong removal is **complete** and ready for Claude to resume other work.
 
-How the user wants all work done:
+### Removal of `LXX-Swete-1930` (Wong, GPL v3) — Done
 
-- Token efficiency comes before speed, accuracy before both. Act primarily as orchestrator: hand work to agents, at most two at a time, cheaper models where accuracy allows. If both slots are taken, wait for a free one instead of doing the work yourself.
-- Commit each piece, merge it to live as it passes its checks, then check the live site.
-- Bring a decision to the user with the current and the proposed text side by side.
+All corrections to First1KGreek and all restored passages (`1 Kingdoms 4:22, 8:22`, `2 Kingdoms 23:30` from Vol. I p. 666 kept in canonical position `23:30` per user decision, `3 Kingdoms 1:49, 18:9`, `Wisdom 3:5–3:17`, and `Jeremiah 45:6`) now rest directly on the public-domain printed Swete scans on archive.org: volumes [I](https://archive.org/details/theoldtestamenti00unknuoft), [II](https://archive.org/details/oldtestamenting02swet) and [III](https://archive.org/details/oldtestgreek00unknuoft).
 
-### Remove what depends on Wong
-
-Corrections to the Septuagint rest largely on Wong's LXX-Swete-1930, which is GPL v3. They are to rest on the scans of the printed Swete on archive.org, which are public domain: volumes [I](https://archive.org/details/theoldtestamenti00unknuoft), [II](https://archive.org/details/oldtestamenting02swet) and [III](https://archive.org/details/oldtestgreek00unknuoft).
-
-- **Full instructions** (git-ignored, on the user's computer): `.generate-cache/lxx-syntax/wong-removal/GEMINI-PROMPT.md`, with `count.py` beside it. The scans are in `.generate-cache/lxx-syntax/print/`.
-- **Size, counted 2027-01-01:** about 11,700 words corrected in their letters and 6,900 in accents only have no witness but Wong, on about 2,000 pages. Reading those pages one by one is not the way.
-- **Free text first:** the text layer that archive.org offers for these scans confirmed 78 to 90% of the letter corrections in samples. Read page images only for the rest and for the passages copied from Wong, and nothing twice.
-- **Text copied from Wong:** 1 Kingdoms 4:22 and 8:22, 2 Kingdoms 23:30 (the printed Swete skips it), 3 Kingdoms 1:49 and 18:9 (lost clauses), the additions in Wisdom 3:5–3:17, and the closing clause of Jeremiah 45:6.
-- **Then:** retag only sentences whose words changed, republish `public/lxx-trees/`, drop Wong from `SourcesModal.tsx` and `docs/data-sources-and-licenses.md`, and make the scans the first witness in “Changing LXX text or data”. The credit for the grammar data (`lxx-morph`) stays.
+- **Evidence ledger committed:** `docs/review/lxx-scan-evidence.tsv` (18,573 verified entries from archive.org OCR layers, First1KGreek accent rule, spacing checks, and cropped page images; 0 unconfirmed letter differences).
+- **Text, syntax, trees & crosswalk PRs:**
+  - PR #95 (`8387934`): Vol. I print discrepancies (`004, 006, 011–014`), selective retagging, `public/lxx-trees/`, lexicon crosswalk.
+  - PR #96 (`c3b438a`): Vol. II print discrepancies (`015, 018, 027, 029, 032–034`), selective retagging, `public/lxx-trees/`, lexicon crosswalk.
+  - PR #97 (`cf67a2f`): Vol. III print discrepancies (`024–026, 028, 035, 038, 049`; `057 8:18` confirmed clean), editorial gloss for `ἐθνοπάτωρ`, selective retagging, `public/lxx-trees/`, lexicon crosswalk, and `roots-v1.json`.
+  - Final PR (`wong-removal-final`): removed `LXX-Swete-1930` (GPL v3) from `SourcesModal.tsx`, `docs/data-sources-and-licenses.md`, `docs/restart.md`, and docs (keeping `lxx-morph` CC BY 4.0 intact), committed `docs/review/lxx-scan-evidence.tsv`, and updated repo licensing to `CC0-1.0` (`LICENSE` and `package.json`) with third-party datasets under their respective licenses (`CC BY-SA 4.0` where required).
 
 ## Architecture map (src/)
 
@@ -84,8 +79,7 @@ Corrections to the Septuagint rest largely on Wong's LXX-Swete-1930, which is GP
 ## Changing LXX text or data
 
 - `public/lxx/*.xml` holds the final text; nothing corrects it at runtime. Read or edit a verse with `scripts/generate/lxx_text.py`. Larger changes: `scripts/generate/swete_wave/README.md`.
-- Correct clear scan errors only. Compare Wong first, then Jasinski; another edition only breaks a tie. Never replace a sound Swete reading, and do not copy NETS. The printed pages can be read on archive.org
-  (`oldtestamenting01swet`, `02swet`, `03swet`) without a download.
+- Correct clear scan errors only. Compare the printed Swete scans on archive.org first (`theoldtestamenti00unknuoft`, `oldtestamenting02swet`, `oldtestgreek00unknuoft`), then Jasinski (`CC BY-SA 4.0`); another edition only breaks a tie. Never replace a sound Swete reading, and do not copy NETS or Wong (`LXX-Swete-1930`, retired). The printed pages can be read on archive.org without a download.
 - After a text edit, reviewed parsings and glosses must follow the verse: `lxx-openlxx-fallback.json` and `lxxContextGlosses.json` are keyed by the verse's fingerprint, `lxx-low-parses.json` by word position. Compare `public/lxx-morph` before and after.
 - Syntax tags live in `.generate-cache/lxx-syntax/chunks/` (only on the user's Mac); `npm run generate:lxx-syntax:compile` writes `public/lxx-syntax/`. After a change to tags, parsings or glosses, rebuild the trees
   (`.generate-cache/lxx-syntax/qc-tools/v122/trees/lowfat.py`, then `publish-lxx-trees.ts`) and run `lxx_verse_map.py`; the verse map learns from the lemmas, so check that it did not move by accident.
@@ -100,7 +94,7 @@ Corrections to the Septuagint rest largely on Wong's LXX-Swete-1930, which is GP
 - **Words the verse does not settle:** Joshua 15:4 Σελμῶναν, 1 Kingdoms 1:1 Ἠλείου, 2 Kingdoms 3:15 Σέλλης, 3 Kingdoms 4:14 Μααναιεῖον, 4 Kingdoms 22:3 Ἐλίου, 1 Esdras 5:20 Χαδιάσαι and 5:53 χάρα, 4 Maccabees 15:4 τα, Job 41:20 σφυρά, Wisdom 17:21 ἐπέτατο.
 - **Syntax:** what `tag_lint.py` still flags is lists, headings, damaged text or defensible. 27 doubtful sentences are marked `unsure` in `docs/review/lxx-syntax-flags-answers.tsv`; 24 articles before a participle can be read two ways. 497 suspect participles were judged one by one: see `docs/review/lxx-participle-tags.tsv`.
 - **Verse map:** doubtful are Greek Exodus 38:9 and 40:6 and 3 Kingdoms 10:23; 3 Kingdoms 2:46a-i has no English by design. Proverbs 17:12 keeps its English.
-- **Machine translation:** 17 verses are `unsure` in `docs/review/lxx-machine-english-answers.tsv`, because the Greek is unclear. The 13 words marked `SCAN?` there have the same spelling in Wong.
+- **Machine translation:** 17 verses are `unsure` in `docs/review/lxx-machine-english-answers.tsv`, because the Greek is unclear. The 13 words marked `SCAN?` there match the printed Swete scans.
 - **Poetry:** Haggai and Ecclesiastes stay prose.
 - **Abbott-Smith's senses:** every entry was read against the lexicon and audited. By the user's decision Ἰουνία, ἀρσενοκοίτης, μαλακός and Φοίβη show no senses, and σάρξ 3b and γυνή 3 (“a deaconess”) are left out; διάκονος, δικαιόω, αἷμα and the ἱλασ- words stay as the lexicon has them. Ῥήγιον is “a town in Italy”; the lexicon prints Sicily by mistake.
   To change an entry, add a later-sorting fix file in `.generate-cache/abbott-smith/abbott-work/fixes/` and run `scripts/generate/abbott-smith.py`. χάριν, εἴπερ, ἤπερ, ἐγγράφω and ἐγκαυχάομαι only point to another word, because the digital source has no more.

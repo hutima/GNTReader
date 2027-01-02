@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "A reading-focused PWA for the Greek New Testament and Hebrew Old Testament: morphology, glosses, Strong's, and offline reading.",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "engines": {
     "node": ">=20"
   },

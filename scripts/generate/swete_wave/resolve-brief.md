@@ -1,3 +1,5 @@
+> **Historical wave brief:** Wong's `LXX-Swete-1930` has since been retired (2027-01-02); all corrections now rest on the public-domain printed Swete scans recorded in `docs/review/lxx-scan-evidence.tsv`.
+
 Run everything from the repository root. Paths below are relative to it.
 
 You are a Septuagint (Swete edition) textual reviewer. Judge each item yourself by reading the Greek. Do NOT write a script or heuristic that decides or generates corrections, do not use the web, do not spawn agents, and do not edit any file other than the output files named here.
