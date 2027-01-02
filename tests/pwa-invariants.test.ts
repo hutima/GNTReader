@@ -48,6 +48,13 @@ describe('PWA config invariants', () => {
     expect(swSource).toMatch(/isCorpusRequest[\s\S]*wordstudy/);
   });
 
+  it('keeps the Abbott-Smith senses offline without precaching them', () => {
+    expect(viteConfig).toMatch(/globIgnores:\s*\[[^\]]*'wordstudy\/abbott-smith\.json'/);
+    // A new revision replaces the earlier one, which serves while the new one cannot be fetched.
+    expect(swSource).toMatch(/searchParams\.has\('rev'\)[\s\S]*ignoreSearch: true/);
+    expect(swSource).toMatch(/isCorpusRequest[\s\S]*wordstudy/);
+  });
+
   it('never precaches generated LXX syntax files', () => {
     expect(viteConfig).toContain("'lxx-syntax/**'");
     expect(swSource).toMatch(/isCorpusRequest[\s\S]*lxx-syntax/);
@@ -91,6 +98,7 @@ describe('build output invariants (skipped when dist/ absent)', () => {
       expect(url).not.toMatch(/^fixtures\//);
       expect(url).not.toMatch(/^progress\//);
       expect(url).not.toBe('wordstudy/gnt.json');
+      expect(url).not.toBe('wordstudy/abbott-smith.json');
       expect(url).not.toMatch(/^(lxx|lxx-morph|bsb-interlinear)\//);
       expect(url).not.toMatch(/^lxx-syntax\//);
       expect(url).not.toMatch(/^variants\//);

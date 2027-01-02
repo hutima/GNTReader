@@ -79,6 +79,15 @@ function isCorpusRequest(url: URL): boolean {
   );
 }
 
+/** Keeps a response; a file with a `rev` in its URL replaces its earlier revisions. */
+async function store(cache: Cache, request: Request, response: Response, revised: boolean): Promise<void> {
+  await cache.put(request, response);
+  if (!revised) return;
+  for (const key of await cache.keys(request, { ignoreSearch: true })) {
+    if (key.url !== request.url) await cache.delete(key);
+  }
+}
+
 self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
@@ -87,8 +96,17 @@ self.addEventListener('fetch', (event) => {
     caches.open(CORPUS_CACHE).then(async (cache) => {
       const hit = await cache.match(event.request);
       if (hit) return hit;
-      const res = await fetch(event.request);
-      if (res.ok) cache.put(event.request, res.clone());
+      const revised = url.searchParams.has('rev');
+      let res: Response;
+      try {
+        res = await fetch(event.request);
+      } catch (error) {
+        // Offline after an app update: the earlier revision of the data still serves.
+        const earlier = revised && await cache.match(event.request, { ignoreSearch: true });
+        if (earlier) return earlier;
+        throw error;
+      }
+      if (res.ok) event.waitUntil(store(cache, event.request, res.clone(), revised));
       return res;
     }),
   );
