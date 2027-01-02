@@ -102,7 +102,7 @@ Corrections to the Septuagint rest largely on Wong's LXX-Swete-1930, which is GP
 - **Verse map:** doubtful are Greek Exodus 38:9 and 40:6 and 3 Kingdoms 10:23; 3 Kingdoms 2:46a-i has no English by design. Proverbs 17:12 keeps its English.
 - **Machine translation:** 17 verses are `unsure` in `docs/review/lxx-machine-english-answers.tsv`, because the Greek is unclear. The 13 words marked `SCAN?` there have the same spelling in Wong.
 - **Poetry:** Haggai and Ecclesiastes stay prose.
-- **Abbott-Smith's senses:** every entry was read against the lexicon and audited. By the user's decision Ἰουνία, ἀρσενοκοίτης, μαλακός and Φοίβη show no senses, and σάρξ 3b and γυνή 3 (“a deaconess”) are left out; διάκονος, δικαιόω, αἷμα and the ἱλασ- words stay as the lexicon has them.
+- **Abbott-Smith's senses:** every entry was read against the lexicon and audited. By the user's decision Ἰουνία, ἀρσενοκοίτης, μαλακός and Φοίβη show no senses, and σάρξ 3b and γυνή 3 (“a deaconess”) are left out; διάκονος, δικαιόω, αἷμα and the ἱλασ- words stay as the lexicon has them. Ῥήγιον is “a town in Italy”; the lexicon prints Sicily by mistake.
   To change an entry, add a later-sorting fix file in `.generate-cache/abbott-smith/abbott-work/fixes/` and run `scripts/generate/abbott-smith.py`. χάριν, εἴπερ, ἤπερ, ἐγγράφω and ἐγκαυχάομαι only point to another word, because the digital source has no more.
 
 ## Checking a release
