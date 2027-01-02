@@ -35,10 +35,10 @@ BOOKS = (
 )
 FIELDS = {"n", "g", "d", "h", "t", "s", "r", "o", "x"}
 CONTENT = ("g", "d", "h", "t", "s", "r")
-# A few words have no Strong's number ("ἄμωμον|G") or a joined one ("G5228+1537").
 # Decided by the user: no senses, only the short definition (docs/restart.md):
 # ἀρσενοκοίτης, Ἰουνία, μαλακός, Φοίβη.
 LEFT_OUT = {"G733", "G2458", "G3120", "G5402"}
+# A few words have no Strong's number ("ἄμωμον|G") or a joined one ("G5228+1537").
 KEY = re.compile(r"[^|]+\|G([1-9]\d*[a-z]?(\+[1-9]\d*[a-z]?)*)?")
 
 

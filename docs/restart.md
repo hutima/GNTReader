@@ -1,6 +1,6 @@
 # restart.md — project state and reference
 
-Last updated 2027-01-01. **Two pieces of work are open, in this order: the dictionary, then the removal of Wong's text.** See “Open work”. Start anything else only when the user asks for it.
+Last updated 2027-01-01. **One piece of work is open, the removal of Wong's text, and it is in the hands of Gemini.** See “Open work”. Start anything else only when the user asks for it.
 The full work log, with the finished plans and prompts, is in git: `git show 16162c0:docs/restart.md`.
 
 ## What this project is
@@ -18,31 +18,23 @@ Decisions: `docs/adr/0001-day-one-decisions.md` and its amendments. Sources: `do
 
 ## Open work (asked for by the user, 2027-01-01)
 
-How the user wants it done:
+One piece is open: the removal of Wong's text. **The user gave it to Gemini in Antigravity on 2027-01-01. Other sessions must not work on it unless the user says so.**
 
-- Finish 1 before starting 2. Commit each piece, and merge it to live as it passes its checks; then check the live site.
-- At 95% of the 5-hour limit start nothing new, write the state here, and schedule a restart for when the limit resets.
-- Orchestrate: hand work to at most two subagents at a time, cheaper models where accuracy allows. Cost matters more than speed, accuracy more than both.
+How the user wants all work done:
+
+- Token efficiency comes before speed, accuracy before both. Act primarily as orchestrator: hand work to agents, at most two at a time, cheaper models where accuracy allows. If both slots are taken, wait for a free one instead of doing the work yourself.
+- Commit each piece, merge it to live as it passes its checks, then check the live site.
 - Bring a decision to the user with the current and the proposed text side by side.
 
-### 1. Abbott-Smith's lexicon in the word details
+### Remove what depends on Wong
 
-The senses of Abbott-Smith (1922, public domain), lightly modernized, go below today's definition. The user wants all words in, and every entry checked against the original first.
+Corrections to the Septuagint rest largely on Wong's LXX-Swete-1930, which is GPL v3. They are to rest on the scans of the printed Swete on archive.org, which are public domain: volumes [I](https://archive.org/details/theoldtestamenti00unknuoft), [II](https://archive.org/details/oldtestamenting02swet) and [III](https://archive.org/details/oldtestgreek00unknuoft).
 
-- **Files** (git-ignored, on the user's computer): `.generate-cache/abbott-smith/`. `abbott-work/entries.json` is the condensed lexicon (5,407 entries). `abbott-work/review/001.md` to `014.md` set each entry's SOURCE beside PROPOSED; `simple.md` has 1,803 one-gloss entries that a script compared. `abbott/src` is the original XML. `samples.md` shows the form.
-- **Checking:** readers go through the sheets in order and write corrected entries to `abbott-work/fixes/NAME.json` ({key: entry}), with `.tsv` (error, current, corrected), `-pattern.md` (repeated script errors) and `-progress.md` (where they stopped). About three sheets to a reader. The first has 001 to 003. Then audit a sample of each reader's work.
-- **Display:** branch `abbott-smith`: `scripts/generate/abbott-smith.py` joins entries and fixes into `public/wordstudy/abbott-smith.json`; a “Senses” row in `DetailPanel.tsx`; credits, tests.
-- **Decided, and approved by the user:** no senses, only today's definition, for Ἰουνία, ἀρσενοκοίτης, μαλακός and Φοίβη; left out: σάρξ 3b and γυνή 3 (“a deaconess”). διάκονος, δικαιόω, αἷμα and the ἱλασ- words stay as the lexicon has them.
-- **Done when** all sheets are read, patterns are fixed in the script, corrections are in, and the release is live.
-
-### 2. Remove what depends on Wong
-
-Replace what comes from Wong's LXX-Swete-1930, which is GPL v3, by going back to the original scans of Swete on archive.org. They are public domain; volumes [II](https://archive.org/details/oldtestamenting02swet) and [III](https://archive.org/details/oldtestamenting03swet) are already cited in `docs/data-sources-and-licenses.md`.
-
-- **Text taken from Wong:** 1 Kingdoms 4:22 and 8:22, 2 Kingdoms 23:30, 3 Kingdoms 1:49 and 18:9 (lost clauses), the additions in Wisdom 3:5–3:17, and the closing clause of Jeremiah 45:6. Type each from the scan. The printed Swete skips 2 Kingdoms 23:30, so that verse needs another public domain edition, or a note that Swete leaves it out.
-- **Corrections that rest on Wong alone:** find them first by comparing text files and git history, without opening a scan. Where First1KGreek or Jasinski has the same reading, no scan is needed.
-- **Keep scan reading to a minimum (user rule): it is expensive.** Open only the pages of the passages above and of the corrections left on that list, several per page where they fall together. Read no whole books or chapters, and nothing twice: note page and result for each.
-- **Then:** retag only sentences whose words changed, republish `public/lxx-trees/`, drop Wong from `SourcesModal.tsx` and `docs/data-sources-and-licenses.md`, and make the scans the first witness in “Changing LXX text or data”.
+- **Full instructions** (git-ignored, on the user's computer): `.generate-cache/lxx-syntax/wong-removal/GEMINI-PROMPT.md`, with `count.py` beside it. The scans are in `.generate-cache/lxx-syntax/print/`.
+- **Size, counted 2027-01-01:** about 11,700 words corrected in their letters and 6,900 in accents only have no witness but Wong, on about 2,000 pages. Reading those pages one by one is not the way.
+- **Free text first:** the text layer that archive.org offers for these scans confirmed 78 to 90% of the letter corrections in samples. Read page images only for the rest and for the passages copied from Wong, and nothing twice.
+- **Text copied from Wong:** 1 Kingdoms 4:22 and 8:22, 2 Kingdoms 23:30 (the printed Swete skips it), 3 Kingdoms 1:49 and 18:9 (lost clauses), the additions in Wisdom 3:5–3:17, and the closing clause of Jeremiah 45:6.
+- **Then:** retag only sentences whose words changed, republish `public/lxx-trees/`, drop Wong from `SourcesModal.tsx` and `docs/data-sources-and-licenses.md`, and make the scans the first witness in “Changing LXX text or data”. The credit for the grammar data (`lxx-morph`) stays.
 
 ## Architecture map (src/)
 
@@ -110,6 +102,8 @@ Replace what comes from Wong's LXX-Swete-1930, which is GPL v3, by going back to
 - **Verse map:** doubtful are Greek Exodus 38:9 and 40:6 and 3 Kingdoms 10:23; 3 Kingdoms 2:46a-i has no English by design. Proverbs 17:12 keeps its English.
 - **Machine translation:** 17 verses are `unsure` in `docs/review/lxx-machine-english-answers.tsv`, because the Greek is unclear. The 13 words marked `SCAN?` there have the same spelling in Wong.
 - **Poetry:** Haggai and Ecclesiastes stay prose.
+- **Abbott-Smith's senses:** every entry was read against the lexicon and audited. By the user's decision Ἰουνία, ἀρσενοκοίτης, μαλακός and Φοίβη show no senses, and σάρξ 3b and γυνή 3 (“a deaconess”) are left out; διάκονος, δικαιόω, αἷμα and the ἱλασ- words stay as the lexicon has them.
+  To change an entry, add a later-sorting fix file in `.generate-cache/abbott-smith/abbott-work/fixes/` and run `scripts/generate/abbott-smith.py`. χάριν, εἴπερ, ἤπερ, ἐγγράφω and ἐγκαυχάομαι only point to another word, because the digital source has no more.
 
 ## Checking a release
 
