@@ -1,6 +1,6 @@
 # restart.md — project state and reference
 
-Last updated 2027-01-02. **No open work blocks Claude:** the removal of Wong's `LXX-Swete-1930` dependency is **complete** (verified against the public-domain printed Swete scans in PRs #95, #96, #97, and this final cleanup PR). See “Open work”.
+Last updated 2027-01-02. **Nothing is open.** The Abbott-Smith dictionary and the removal of Wong's `LXX-Swete-1930` are finished and live (PRs #93 to #98). Start new work only when the user asks.
 The full work log, with the finished plans and prompts, is in git: `git show 16162c0:docs/restart.md`.
 
 ## What this project is
@@ -18,7 +18,7 @@ Decisions: `docs/adr/0001-day-one-decisions.md` and its amendments. Sources: `do
 
 ## Open work (completed 2027-01-02)
 
-Wong removal is **complete** and ready for Claude to resume other work.
+Nothing is open. After a change to `public/lxx/`, refresh the local export from an up-to-date `main` (`node --import tsx scripts/generate/swete-export.ts`), or `verify.sh` reports a SHA256 mismatch.
 
 ### Removal of `LXX-Swete-1930` (Wong, GPL v3) — Done
 
